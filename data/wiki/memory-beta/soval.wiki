@@ -1,0 +1,148 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Soval", revision 954897. https://memory-beta.fandom.com/wiki/Soval?oldid=954897
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{otheruses}}
+{{Characterbox
+| type = fed
+| Character Name = Soval of Vulcan
+| Image = soval2154.jpg
+| Caption = Soval in [[2154]].
+| Nickname = Ambassador Pointy<ref name="Broken Bow">{{en|ENT|Broken Bow}}.</ref>
+| Species = [[Vulcan]]<ref name="Broken Bow"/>
+| Gender = male<ref name="Broken Bow"/>
+| Born = c. [[2032]]<ref name="Tears of Eridanus">{{n|TOS|sub={{st|Myriad Universes}}|sub2=Shattered Light|The Tears of Eridanus}}.</ref>
+| Affiliation = [[Confederacy of Vulcan]],<ref name="Broken Bow"/> [[Coalition of Planets]],<ref name="The Good That Men Do">{{n|ENT|The Good That Men Do}}.</ref> [[United Federation of Planets]]<ref name="A Choice of Futures">{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}.</ref>
+| Occupation = [[diplomat]]<ref name="Broken Bow"/>, [[politician]]<ref name="A Choice of Futures"/>
+| Office = [[Federation Commissioner of Foreign Affairs]] ([[2160s]])<ref name="A Choice of Futures"/>
+| InOffice        = c. [[2161]]<ref name="A Choice of Futures"/>
+| HomeMemberState = [[Confederacy of Vulcan]]
+| PreviousOffices = [[Vulcan Ambassador to United Earth]],<ref name="Broken Bow"/> [[Foreign Minister of the Confederacy of Vulcan]]
+}}
+'''Soval''' was a [[Vulcan]] male in the [[22nd century]] who served as [[Vulcan Ambassador to United Earth|Vulcan Ambassador]] to [[United Earth]] from United Earth's formation before becoming [[Vulcan Foreign Minister]] in [[2155]]. Soval was a controversial figure who began his career favoring restricting [[Human|Humanity's]] attempts to explore space until they were "ready;" in later years, however, he became an advocate of Earth in the Vulcan government. Soval had a great deal of influence on the development of the [[Coalition of Planets]] and was one of the signatories of the [[Articles of the Federation]].
+
+==Biography==
+===Early life===
+Soval was born circa 260 [[Earth]] [[year]]s, or 478 local years, before [[2292]], circa [[2032]]. In at least one [[timeline]], Soval lived in [[T'lingShar]] in the [[Tekeh Province]]. ({{n|TOS|sub={{st|Myriad Universes}}|sub2=Shattered Light|The Tears of Eridanus}})
+
+===Early career===
+In the [[2050s]], Soval enrolled at [[Vulcan Ministry of Security]] and was made a low-level intelligence operative. One of his first missions was to accompany a Vulcan occupation force to the [[planetoid]] [[Paan Mokar]], in an attempt to remove forces of the [[Andorian Empire]] from the surface. At the time, he was an intelligence officer that was attached to the Vulcan forces that were attempting to secure the planet. He was also pivotal in the formation of the [[Territorial Compromise]] between the Vulcan government and the Andorians. ({{e|ENT|Cease Fire}})
+
+===Earth Politics===
+By the early [[2100s]], Soval had ended his career as an intelligence operative and instead began to take an interest in peace and diplomacy. By the early [[2120s]], Soval was assigned by the [[Vulcan High Command]] as the [[Vulcan]] [[Ambassador]] to [[Earth]], based at the [[Vulcan Compound]] in [[Sausalito]]. ({{e|ENT|Broken Bow}}) It was known that during his early career as an ambassador, he engaged in a mind meld with his diplomatic mentor who had lived during the century long [[Vulcan-Romulan War]]. This led to him becoming aware of the kinship between the Vulcans and the [[Romulan]] races which was one of the darkest secrets his species held and refused to share with other races. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+:''Soval's position would originally have been serving as ambassador to the nations of Earth, later becoming Ambassador to [[United Earth]] when it was formed in [[2130]].''
+
+Soval often urged caution at the rate of Human advancement into the cosmos, and took steps to impede the progress of the [[Warp 5 Project]] under the direction of [[Henry Archer]]. As the official representative of the [[Confederacy of Vulcan]], Soval held strong influence over the government of United Earth; indeed, many came to regard him and other Vulcans as the "powers behind the throne," with United Earth seen as having a puppet government. In particular, Soval's attempts to impede the advancement of the Warp 5 Project caused resentment between Soval and Archer's son, [[United Earth Starfleet]] officer [[Jonathan Archer]]. Unbeknownst to the world at large, however, Soval had privately begun to soften his previously hardline views towards Human development, developing a great deal of affection and admiration for Human progress. Nonetheless, he continued to effectively represent the High Command's rather high-handed policies towards Earth, which reflected its general foreign policy. ({{e|ENT|Awakening|Broken Bow|{{ed|Terra Prime}}}})
+
+===''Enterprise'' NX-01===
+[[File:Soval2151.jpg|thumb|Ambassador Soval in 2151.]]
+Following the crash-landing of a [[Klingon]] [[shuttlecraft]] in [[Broken Bow (town)|Broken Bow]], [[Oklahoma]], in [[2151]], Soval suggested that the [[United Earth Starfleet]] postpone the launch of [[Enterprise (NX-01)|''Enterprise'' (NX-01)]], Earth's first Warp 5-capable starship, until the situation with the [[Klingon Empire]] could be resolved. However, Captain Jonathan Archer managed to convince his superiors, to allow ''Enterprise'' to return [[Klaang]] to [[Qo'noS|his homeworld]]. Soval then used his considerable influence to have his aide, [[T'Pol]], stationed aboard ''Enterprise'' as science officer as a condition of Starfleet's use of Vulcan starcharts; many regarded it as an attempt to spy upon Human progress or to retain control of their actions. T'Pol later chose to become a permanent member of the crew with the consent of Captain Archer, the [[United Earth Starfleet Command]], and the [[Vulcan High Command]]. ({{e|ENT|Broken Bow}})
+
+In [[February]] [[2152]], ''Enterprise'' was accused of destroying the [[Paraagan colony]] and its mission was canceled. Soval suggested that the complete Human space exploration program be canceled for twenty years, as they were not ready to explore the galaxy. However, after the ''Enterprise'' crew were found innocent and with a statement by T'Pol, Starfleet Command ignored Soval's recommendation and the mission was reinstated. ({{e|ENT|Shockwave}})
+
+Later that year, fighting once again broke out between the Confederacy of Vulcan and the [[Andorian Empire]] over the disputed planetoid Paan Mokar. [[Andorian Imperial Guard]] [[Commander]] [[Hravishran th'Zoarhi]] requested that Jonathan Archer, a third party he trusted, to mediate cease-fire talks. Ambassador Soval was ordered by the High Command to contact the United Earth Starfleet and Captain Archer. Soval and Vulcan Subcommander [[Muroc]] rendezvoused with ''Enterprise'' to relay the message. Soval was not initially in favor of Archer's presence, and was suspicious of the Andorians' request for his mediation. Nonetheless, he agreed to meet with Commander th’Zoarhi in Captain Archer's company on Paan Mokar's surface. Unfortunately, their shuttle was shot down by renegade Andorian forces; Soval initially sought to meet up with Vulcan forces afterward, but Archer insisted on speaking to th’Zoarhi. Soval was injured in an attempt to reach th’Zoarhi's headquarters by the renegade Guardsmen, but nonetheless provided Archer with cover fire while in combat. Eventually, Soval, Archer, and Vulcan Subcommander T'Pol were captured by th’Zoarhi's forces, leading to the identification and arrest of the renegades. Archer then began to mediate a cease-fire aboard ''Enterprise'' -- an agreement that proved mutually acceptable to all, and held for over two years. To celebrate, th’Zoarhi insisted that they drink to it with [[Andorian ale]]. Although reluctant, Soval did not wish to offend th’Zoarhi, and partook in the gesture. As T'Pol escorted the Ambassador to the Vulcan ship, he admitted to Captain Archer that "[his] presence here [had] not been... overly meddlesome." Soval's view of Captain Archer and Humanity was beginning to change. ({{e|ENT|Cease Fire}})
+
+Following the [[Xindi]] attack on Earth in [[March]] [[2153]], Soval was skeptical of the information that Captain Archer had obtained from the [[Suliban Cabal]] about the perpetrators of the attack. As instructed by his government, he explained that Vulcan would not become embroiled in Earth's conflict, nor would it aide in Earth's attempts to locate the attackers. Believing Archer's claims of receiving information from the far future to be quite fantastical, he sent [[Fer'at]], a Vulcan psychologist, undercover to ''Enterprise'' to ascertain whether Archer was under mental pressure. When Starfleet Command approved Archer's proposal to enter the [[Delphic Expanse]] and track down the Xindi, Soval, acting on behalf of the High Command, demanded that T'Pol return to Vulcan for a new assignment. However, she refused and resigned her commission. Soval remained on Earth throughout the duration of the [[Xindi Crisis]]. ({{e|ENT|The Expanse}})
+
+Upon ''Enterprise''{{'}}s successful return from the [[Delphic Expanse]] in [[2154]], Ambassador Soval participated in a Starfleet board of investigations which reviewed Captain Archer's mission. Soval initially reprimanded Captain Archer for several concerns regarding the Vulcan ship ''[[Seleya (ship)|Seleya]]'', which ''Enterprise'' had been forced to destroy during the Xindi Crisis. Soval complained that Archer's boarding party had not retrieved the ''Seleya''{{'}}s data recorder, so the panel could truly know what happened aboard the ship. However, Ambassador Soval subsequently thanked Captain Archer for saving their region of the galaxy from the [[Sphere Builders]] upon learning from T'Pol that the Delphic Expanse would have grown to destroy all of known space, including {{planet|Vulcan}}. ({{e|ENT|Home}})
+
+===Vulcan Reformation===
+In [[June]] [[2154]], Soval returned to Vulcan with United Earth Starfleet Admiral [[Maxwell Forrest]] to participate in a High Command review of future joint operations between the High Command and the UE Starfleet. After both gave testimony, Soval confessed to Admiral Forrest his opinion that the Vulcan High Command would likely suspend future joint operations out of fear of Humanity's rapid technological and societal progress. At the [[United Earth Embassy on Vulcan]], Soval and Forrest were nearly killed when the Embassy was bombed; Forrest died saving Soval's life. The High Command blamed a ''[[Cthia|Cthian]]'' sect known as the [[Syrannites]] for the bombing, specifically implicating Syrannite leader [[T'Pau]]. Profoundly shaken, Soval became deeply skeptical of his government's claims, and when ''Enterprise'' arrived at Vulcan to conduct United Earth's official investigation, Soval encouraged Archer to pursue his investigation against Vulcan objections. When a single survivor of the bombing was deemed likely to have seen the bomber but was still in a coma, Soval revealed his hidden nature as one of the oppressed [[Vulcan Melders|melders]], mind-melding with the survivor and discovering Vulcan High Command Security Director [[Stel]] to have been responsible for the attack. Telepathy was considered a major taboo in Vulcan society at the time, and when it was publicly disclosed, [[Administrator of the Vulcan High Command|Administrator]] [[V'Las]] personally stripped Soval of his position as Vulcan Ambassador to United Earth. ({{e|ENT|The Forge}})
+
+Soval came to realize that the bombing had been conducted by the High Command to discredit the growing Syrannite movement because of its pacifist philosophy as part of a plot to increase support for a planned preemptive invasion of the [[Andorian Empire]]. V'Las planned to justify the invasion by releasing information alleging Andorian development of a weapon of mass destruction based upon Xindi technology -- evidence that Soval now doubted. Realizing how devastating the ensuing war would be to Vulcan, Soval informed Starfleet Commander [[Charles Tucker III]], in command of ''Enterprise'' while Captain Archer and now-Starfleet Commander T'Pol investigated the Syrannites on the Vulcan surface, of Administrator V'Las's plot. Soval and Tucker agreed to warn the Andorians of the incoming invasion, traveling to the edge of Andorian space.
+
+[[File:SovalIsTortured.jpg|thumb|left|Soval suffering Andorian torture.]]
+A skeptical Hravishran th’Zoarhi, in charge of Andorian forces, was unable to believe that the distinguished ambassador would so easily betray his own government. Commander th’Zoarhi abducted Soval from ''Enterprise'' and subjected him to a mental torture that lowered his emotional threshold in order to confirm his story. Soval's insistence -- and a few warning shots from ''Enterprise'' -- persuaded th’Zoarhi to return Soval and advise the Andorian Imperial Guard of the imminent invasion. ({{e|ENT|Awakening}})
+
+In the ensuing [[Battle of Andoria|battle]], Soval served aboard ''Enterprise'', providing the crew with technical and tactical support as the ''Enterprise'' crew attempted to get between the alien forces. With the element of surprise gone, the Vulcan invasion force met stiff resistance, giving enough time for the ''[[Kir'Shara]]'' to reach the Vulcan capital of [[ShiKahr]] from [[Vulcan's Forge|the Forge]]. Upon the activation of the ''Kir'Shara''{{'}}s writings, Administrator V'Las was relieved and the invasion stopped by Minister [[Kuvak]]. Having already confessed his more liberal attitudes towards Humanity to Commander Tucker, Soval later informed Captain Archer of the dissolution of the High Command and a more encouraging foreign policy to be adopted towards Earth. ({{e|ENT|{{ed|Kir'Shara}}}})
+
+===Coalition of Planets===
+[[File:SovalClaps.jpg|thumb|Ambassador Soval gives Captain Archer a standing ovation in support of the Coalition of Planets in 2155.]]
+Soval was re-instated as Vulcan's Ambassador to United Earth with the establishment of the new Vulcan government. Ambassador Soval attended United Earth [[Prime Minister of United Earth|Prime Minister]] [[Nathan Samuels]]' opening negotiations for the establishment of a [[Coalition of Planets]] in [[San Francisco]] in January [[2155]]. He, like all non-Humans, was amongst those threatened with death by the terrorist organization [[Terra Prime]] if he did not leave the [[Sol system]] within one day of the opening of negotiations. Ambassador Soval noted that the apparent public support for much of Terra Prime's xenophobic message, if not its overt threats, was a troubling facet of Human society. Nonetheless, when Captain Archer of ''Enterprise'' defeated the terrorist organization and gave a speech in support of the establishment of the Coalition to the assembled emissaries of prospective Coalition members, Soval was the first to rise, giving a standing ovation to Jonathan Archer and extending his support to Prime Minister Samuels' plans for the Coalition of Planets. Soval had firmly established himself as a new and strong ally of United Earth and Captain Archer. ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}; {{n|ENT|The Good That Men Do}})
+
+With the rise of [[T'Pau]] to the position of [[Vulcan First Minister]], Soval was appointed [[Foreign Minister of the Confederacy of Vulcan]] in [[2155]], shortly after the [[Romulan]] attack on [[Coridan Prime]]. Minister Soval spent much of July 2155 on Earth, representing Vulcan on the [[Coalition of Planets Security Council]] during the escalating Coalition-Romulan crisis. ({{n|ENT|{{nd|Kobayashi Maru}}}})
+
+Later in 2155, Soval opposed T'Pau's move to keep Vulcan out of the [[Earth-Romulan War]] and attempted to convince her to bring Vulcan into the war, but T'Pau remained adamant. Soval was then responsible for defending the policy in front of the Coalition government. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+in [[2160]], after learning of the impending massive Romulan invasion on Earth, Soval went to T'Pau again, in a final effort to convince her about joining the war. This time he was successful and after some meditation on the matter, T'Pau sent a fleet of Vulcan ships to [[83 Leonis B V|Cheron]] to assist the Starfleet [[Battle of Cheron|pre-emptive strike]] against the amassing Romulan fleet. This contribution ensured Earth's victory and essentially put an end to the Earth-Romulan War. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}})
+
+===United Federation of Planets===
+Soval established himself as a multilateralist in his later years. To that end, Soval was amongst the signatories of the [[Articles of the Federation (document)|Articles of the Federation]] on [[August|12 August]] [[2161]] at the [[Candlestick Auditorium]] on [[Earth]], cementing his place in history as one of the Founders of the Federation.  ({{n|ENT|Last Full Measure|To Brave the Storm}})
+
+In [[2162]], Soval served as [[Federation Commissioner of Foreign Affairs]] and accompanied [[Captain]] [[Bryce Shumar]] of the {{USS|Essex|NCC-173}} on a [[first contact]] mission with the [[Saurian]]s, an advanced  pre-warp race that was discovered in [[2157]] by the {{ECS|Silk Road}}. However, as soon as they arrived at the planet, the crew of the ''Essex'' was contacted by two space stations representing two different factions of the Saurians. Trying to avoid any favouritism, Soval decided that they should visit the two factions at the same time, so Commissioner Soval went to the [[M'Tezir]] facility while Captain Shumar went to the [[Global League]] station.
+
+In the following months Soval and the ''Essex'' returned several times to [[Sauria]] for trade negotiations. It turned out that most of the planets' valuable minerals, such as dilithium and tritanium, are located on the continent of the M'Tezir Empire; an outdated monarchy ruled by a tyrant named [[Maltuvis (Saurian)|Maltuvis]]. This discovery gave relevance to the dying empire, shifting the balance of power. Soval, in his negotiations tried to compensate for this and include the more enlightened Global League. 
+
+In April [[2163]], he accompanied [[President of the United Federation of Planets|Council President]] [[Thomas Vanderbilt]] to [[Vega colony]] for the finalizing talks and the trade agreement between Sauria and the Federation. During the talks Maltuvis approached Captain Shumar with an offer: Federation weapons for Saurian resources. After Shumar rejected the offer, he immediately briefed Soval and Vanderbilt. Soval suggested that they sever contact with the Saurians, as they had already compromised their world enough, but ultimately decided that would be even more harmful, so the trade agreement was finalized. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}})
+
+===Legacy===
+A [[24th century]] Federation Starfleet starship, the {{USS|Soval}}, was named in his honor. ({{eb|SCE|{{ebd|Security}}}})
+
+In the [[25th century]], the [[Vulcan Space Council]] operated the {{class|D'Kyr}} [[science vessel]] {{pre|VSS|Soval}}. ({{sTO|sub=Delta Rising|Welcome to Earth Spacedock}})
+
+==Alternate timelines==
+[[file:s'oval.jpg|thumb|S'oval, follower of [[S'Task]].]]
+In an [[alternate timeline]] where Vulcans had remained a violent and emotional species, Soval became a follower of [[S'Task]]'s ''[[mnhei'sahe]]'' [[philosophy]]. In honor of the {{dis|poet|profession}} S'Task, Soval named himself S'oval, with a [[glottal stop]]. S'oval meant "the one who bows". In [[2281]], he left T'lingShar in the Tekeh Province and moved into a [[cave]] in [[Vulcan's Forge]], where he lived as [[hermit]]. S'oval carried the [[katra]] of S'Task and had a [[pet]] ''[[sehlat]]'' named [[Czei]]. In [[2292]], S'oval died but not before making [[telepathic]] contact with [[Ensign]] [[Demora Sulu]] of the [[Interstellar Guard]]. He transferred S'Task's katra to Sulu. ({{n|ST|sub={{st|Myriad Universes}}|sub2=Shattered Light|The Tears of Eridanus}})
+
+In another alternate timeline where [[Terra Prime]] succeeded in keeping Humans out of the fledgling [[Coalition of Planets]] in [[2155]], the {{class|Soval}} was an [[Interstellar Coalition Space Command]] [[starship]] class named after the ambassador. ({{n|ST|sub={{st|Myriad Universes}}|sub2=Infinity's Prism|A Less Perfect Union}}) 
+
+==Appendices==
+===Connections===
+{{start box}}
+{{succession box|title=[[Confederacy of Vulcan|Vulcan]] Ambassador to [[Earth]]
+|before=''[[Sasav]]'' | after=''None'' | years=[[2123]]&ndash;[[2130]]}}
+{{succession box|title=[[Vulcan Ambassador to United Earth]]
+|before=''None: Inaugural Holder'' | after={{dis|L'Nel|22nd century}} | years=[[2130]]&ndash;[[2155]]}}
+{{succession box|title=[[Foreign Minister of the Confederacy of Vulcan|Foreign Minister]] of the [[Confederacy of Vulcan]]
+|before=''Unspecified'' | after=''Unspecified'' | years=[[2155]]&ndash;c.[[2161]]}}
+{{succession box|title=[[Federation Commissioner of Foreign Affairs]]
+|before=''None: Inaugural Holder'' | after=''Unspecified'' | years=c.[[2161]]&ndash;''Unestablished''}}
+{{end box}}
+
+{{Vulcan ambassadors to Earth}}
+
+===Appearances===
+{{Scroll box|width=100%|content=
+2151
+* {{e|ENT|Broken Bow}}
+* {{n|TNG|A Time to Sow}}
+* {{e|ENT|Shadows of P'Jem}}
+2152
+* {{en|ENT|Shockwave}}
+* {{e|ENT|Cease Fire}}
+2153
+* {{en|ENT|The Expanse}}
+* {{e|ENT|{{ed|Twilight}}}} (''Alternate'')
+2154
+* {{e|ENT|Home}}
+* {{e|ENT|The Forge}}
+* {{e|ENT|Awakening}}
+* {{e|ENT|{{ed|Kir'Shara}}}}
+2155
+* {{e|ENT|{{ed|Terra Prime}}}}
+* {{n|ENT|The Good That Men Do}}
+* {{n|ENT|{{nd|Kobayashi Maru}}}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2156
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2160 & 2161
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2162 & 2163
+* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2164
+* {{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2165
+* {{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+}}
+
+====References====
+<references />
+
+===External link===
+* {{memoryalpha}}
+
+[[Category:Vulcans]]
+[[Category:21st century births]]
+[[Category:Ambassadors]]
+[[Category:Federation Commissioners]]

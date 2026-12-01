@@ -1,0 +1,58 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Humpback whale", revision 919655. https://memory-beta.fandom.com/wiki/Humpback_whale?oldid=919655
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{species|
+| type = 
+| biology =
+| Species Name = Humpback whale
+| Image = [[file:george&Gracie.jpg|220px|Male and female humpback whales.]]
+| Caption = [[George]] and [[Gracie]].
+| Planet = [[Earth]]
+| Classification= [[mammal]]ian [[cetacean]]
+| Environmental = [[class M]], aquatic
+| Sexes = male, female
+| Blood = red ([[iron]]-based)
+| altimage = [[file:humpback whale display.jpg|220px|Display image.]]
+|}}
+'''Humpback whales''' (''Megaptera novaeangliae'') were a type of intelligent [[cetacean]] [[lifeform]], [[baleen whale]]s, native to the [[planet]] [[Earth]]. In the [[Russian language]], they were known as ''vessyl kit'' - the 'merry [[whale]]'.
+
+==Biology==
+A mature humpback whale measured an average of 18 [[meter]]s long and weighed about 40 [[ton]]s. 12 meter juveniles weighed approximately 20.5 tons. They were a dark blue-black in colour with long white pectoral fins.
+
+==History==
+In [[1756]], the humpback whale species was first identified by [[Mathurin Jacques Brisson]]. ({{e|Starfleet Academy SCISEC Briefs|SCISEC Brief 004: The Whale Probe}})
+
+In [[18th century]], there were many hundreds of thousands of humpback whales in Earth's [[ocean]]s, unfortunately in the following [[year]]s, over-hunting reduced their population severely.
+
+In [[1846]], the species was classifed under the genus ''Megaptera''. ({{e|Starfleet Academy SCISEC Briefs|SCISEC Brief 004: The Whale Probe}})
+
+By the [[1980s]], less than 7,000 humpback whales were thought to exist in the wild. The [[Cetacean Institute]] in [[Sausalito]], [[California]], temporarily housed two humpbacks, a male and a female, after they swam into [[San Francisco Bay]] as calves. Named [[George]] and [[Gracie]], and under the care of [[Assistant Director]] [[Gillian Taylor]], the whales grew into young adults with Gracie eventually becoming [[pregnancy|pregnant]].
+
+In [[1985]], [[doctor|Dr.]] Taylor observed a pod of humpback whales off the coast of [[Alaska]]. One of the whales, a female, played with a [[sea lion]] and came within close proximity of the researchers' [[boat]]. Taylor was convinced the whale was listening to [[music]] by [[Emmylou Harris]] that they were playing.
+[[file:humpback whale.jpg|thumb|A model of a humpback whale in the Cetacean Institute.]]
+In [[1986]], George and Gracie were due to be released into the wild so Gracie could give birth. However, they, and Dr. Taylor, were taken into the future by [[Admiral]] [[James T. Kirk]] and his crew to communicate with a [[Cetacean Probe]] that was devastating Earth in [[2286]]. 
+
+In the [[21st century]], along with the other great whales, humpbacks had been hunted to extinction.
+
+In [[2275]], while undertaking a spacewalk from the {{ship|USS|Enterprise|NCC-1701}} in intergalactic [[space]], [[Captain]] Kirk recalled encountering a humpback whale whilst night diving off the northern [[California]] coast. ({{n|TOS|The Wounded Sky}})
+:''As humpbacks were still extinct in 2275, this recollected experience could have been from a simulation; brought about by the testing of the [[inversion drive]]; or something that happened in an [[alternate reality]] or timeline.''
+
+Under the supervision of Dr. Taylor, the humpback whale species was reintroduced in the late-[[23rd century]], beginning with George, Gracie and their son, [[Harpo]]. ({{mnc|TOS|Star Trek IV: The Voyage Home}}; {{ss|TOS|The Hero of My Own Life}})
+
+In [[2354]], [[Benjamin Sisko]] swam with humpback whales in the [[Red Sea]]. ({{n|DS9|The Autobiography of Benjamin Sisko}})
+==Known humpback whales==
+{{categoried|Humpback whales}}
+* [[George]]
+* [[Gracie]]
+* [[Harpo]]
+
+==Appendices==
+===Connections===
+{{earth cetacean species}}
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+[[category:Cetacean races and cultures]]
+[[Category:Non-humanoid species]]
+[[Category:Earth animals]]
+[[Category:Aquatic races and cultures]]

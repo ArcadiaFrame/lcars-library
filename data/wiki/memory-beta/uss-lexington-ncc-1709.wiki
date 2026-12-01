@@ -1,0 +1,204 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "USS Lexington (NCC-1709)", revision 978670. https://memory-beta.fandom.com/wiki/USS_Lexington_(NCC-1709)?oldid=978670
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Lexington}}
+{{otheruses|NCC-1709}}
+{{starship
+| registry = NCC-1709{{small| / NCC-1703 / NCC-1704}}
+| class = {{class|Constitution}} [[cruiser]]
+| launched = [[reference stardate]] [[reference stardate 2189|1/8912]]
+| affiliation = [[Federation]], [[Starfleet]]
+| commander = {{dis|Korolev|Captain}}, [[mark Rousseau|M. Rousseau]], [[robert Wesley|R. Wesley]], [[william C. Perinal|W.C. Perinal]]
+| status = active ([[2285]]); succeeded in name by [[prototype]] {{uSS|Lexington|NCC-3092}} by [[stardate]] [[reference stardate 2225|2/2506]])
+| name = USS ''Lexington''
+| image = uSS Lexington.jpg
+| altimage = lexington CCG.jpg
+| icon1 = {{iconUFP|later23rd}} {{icon|starfleet 2280s insignia.jpg|Starfleet}}
+| type = fed
+}}
+The '''USS ''Lexington''''' (alternately [[registry|registered]] as '''[[NCC-1703]]''', '''[[NCC-1704]]''', or '''[[NCC-1709]]''') was a [[Federation]] [[starship]], a {{class|Constitution}} [[cruiser]] in service to [[Starfleet]] in the late [[23rd century]]. ({{e|TOS|The Ultimate Computer}})
+
+==Service history and disposition==
+One of the original batch of thirteen ''Constitution''-class [[heavy cruiser]]s<ref name="SFTM">{{r|ST|Star Fleet Technical Manual}}.</ref> built, the ''Lexington'' was [[ship commissioning|commissioned]] and launched on [[reference stardate]] [[reference stardate 2189|1/8912]]<ref name="FSRM">{{rpg|FASA RPG|Federation Ship Recognition Manual}}.</ref>, having been authorized for construction on [[stardate]] 0965<ref name="SFTM" />. ({{r|ST|Star Fleet Technical Manual}}; {{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+===History===
+[[file:lexington-1709.jpg|thumb|''Lexington'' in the [[Shackleton Expanse]].]]
+In the late [[2240s]] [[decade]], the ''Lexington'' was under the [[command]] of [[Captain]] {{dis|Korolev|Captain}}. The ''Lexington'' had [[shore leave]] at [[Risa]], and her [[officer]]s had regaled [[Elisa Corso]] with tales of their own [[Starfleet Academy]] experiences. She had been the only applicant accepted from Risa that [[year]]. [[Specialist]]s from every department had run a spin on their departments' advantages, with Captain Korolev even letting her sit in the [[center seat]]. ({{n|SA|Academy: Collision Course}})
+
+In the early [[2250s]], the ''Lexington'', along with the {{uSS|Potemkin|NCC-1657}}, were en route to join the {{uSS|Enterprise|NCC-1701}}, the {{uSS|Excalibur|NCC-1664}}, and the {{uSS|Hood|NCC-1703}} to reinforce the [[fleet]], due to the gathering crisis over the destruction of [[Starbase 18]]. ({{n|TOS|The Children of Kings}})
+
+The ''Lexington'' completed two five-year missions ([[2248]]-[[2253]] and [[2253]]-[[2257]]), before [[Captain]] [[Mark Rousseau]] assumed command in [[2258]]. Rousseau commanded the ''Lexington'' until [[2264]], when he retired from [[Starfleet]], and was relieved by [[Commodore]] [[Robert Wesley|Bob Wesley]]. ({{n|TOS|The Better Man}})
+
+On [[reference stardate]] [[reference stardate 2203|2/0304]], the ''Lexington'' was [[refit]] as a mk III {{subclass|Achernar}} [[starship]]. ({{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+On reference stardate [[reference stardate 2207|2/0702]], the ''Lexington'' was reported as being lost, her whereabouts unknown. ({{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+:''The [[FASA]] continuity indicates that this ''Lexington'' remained missing, and eventually replaced with a new {{subclass|Enterprise|23rd century}} ''Lexington'' with the same registry in the [[2280s]]. However, the ''Lexington''{{'}}s appearance in interim media following this date could indicate that the ''Lexington'' was eventually recovered, and this inference is followed for the purposes of this wiki.''
+
+In [[2267]], the ''Lexington'' was one of several starships undergoing repairs at [[Starbase 11]]. ({{e|TOS|Court Martial}})
+
+A few months later, the ''Lexington'' rendezvoused with the USS ''Enterprise'', so that they could transport [[Ambassador]] [[Robert Fox]] to [[Eminiar VII]]. ({{n|SCE|sub=Foundations|{{a|Foundations, Book Two|Book Two}}}})
+
+In mid-[[2267]], the ''Lexington'' led a fleet to [[Organia]] that included the {{USS|Enterprise|NCC-1701}}, {{USS|Constitution|NCC-1700}}, eight other unnamed {{class|Constitution}} starships, two {{class|Miranda}} starships, a few {{class|Icarus}} ships, and various cargo and support vessels. ({{e|TOS|Errand of Mercy}}; {{n|TOS|sub=Errand of Fury|Sacrifices of War}})
+
+Not long afterwards, while ''en route'' to [[Deep Space Station K-7]], the Klingon Empire succeeded in slipping aboard the ''Lexington'' the [[surgery|surgically]]-altered [[Human]]-lookalike agent [[Gralmek]], who, while wearing a Starfleet [[crew]] [[uniform]], [[assassin]]ated Federation [[VIP]] [[Arne Darvin]], disposed of the corpse, and assumed Darvin's identity during the subsequent [[Tribble]] incident on the [[space station]]. ({{c|ST|sub={{st|Klingons}}|sub2=Blood Will Tell|{{a|Blood Will Tell, Issue 2|Issue 2}}}})
+
+In late 2267, the ''Lexington'' was assigned a [[diplomatic]] [[mission]] with the [[Rithrim]]. Because of the possible [[language]] problems, the ''Enterprise''{{'}}s [[Lieutenant]] [[Nyota Uhura]] was temporarily assigned aboard. The ''Lexington'' succeeded in its mission with the Rithrim, and assisted the ''Enterprise'' in stopping [[raider]]s from attacking [[colonies]] in the [[Xaridian system]]. ({{n|TOS|The Disinherited}})
+
+In late 2267, the ''Lexington'' and the {{USS|Excalibur|NCC-1664}} came to the aid of the ''Enterprise'', when she was left powerless after [[slingshot]]ting through a [[star]] when attempting to escape [[Adrik Thorsen]] and his allies. ({{n|ST|{{nd|Federation}}}})
+
+Likewise around the same time (in late 2267), the ''Lexington'' encountered the {{pre|ChR|Revoth}} after crossing the [[Romulan Neutral Zone|Neutral Zone]] in order to rescue a ship in distress. Fortunately, Commodore Wesley was able to avoid combat, and both ships went on their way. ({{n2|ST|The First Peer}})
+
+[[file:constitutions formation.jpg|thumb|The ''Lexington'' in battle formation.]]
+In [[2268]], the ''Lexington'' led [[war game]]s against the ''Enterprise'' to assess the capabilities of the [[M-5]] [[multitronic]] [[computer]], along with the USS ''Excalibur'', {{USS|Hood|NCC-1703}}, and the {{USS|Potemkin|NCC-1657}}. The war games became a real war when the M-5 went [[insanity|insane]] and started attacking the fleet with full weapons. The ''Enterprise'' crew was able to stop the computer, but not before [[USS Excalibur personnel|the entire crew]] of the ''Excalibur'' was killed. ''Lexington'' herself was severely damaged, with 53 members of [[USS Lexington personnel|her crew]] dying in the attack. ({{e|TOS|The Ultimate Computer}})
+
+Later that year, the ''Lexington'' escorted a damaged ''Enterprise'' back to the [[Wagner Trading Post]] after she had suffered an attack by the [[Raven]]s. ({{n|TOS|Dreams of the Raven}})
+
+Sometime prior to [[2269]], Commodore Wesley retired from Starfleet and accepted the [[governor]]ship of [[Mantilles]] [[colony]]. ({{enlk|TAS|One of Our Planets Is Missing}})
+
+In mid-[[2269]], while ferrying emergency [[medical]] supplies to [[Dourap IV]], the ''Lexington'' was sabotaged and became trapped within a [[subspace]] anomaly. ({{rpg|Adventures RPG|sub=TOS Living Campaign|Adrift}})
+
+The ''Lexington'' then visited [[Omega Draconis I]] and rescued its inhabitants when its [[star]], the [[black hole]] [[Omega Draconis A*]], further endangered the planet. ({{rpg|Adventures RPG|sub=TOS Living Campaign|Abyss Station}})
+
+Afterward, the ''Lexington'' [[orbit]]ed [[Bacchus IV]], discovering that those who stole a [[cargo ship]] and a [[Klingon bird-of-prey]] were responding to [[siren]]-like [[transmission]]s. ({{rpg|Adventures RPG|sub=TOS Living Campaign|Bacchus' Irresistible Call}})
+
+Based on data found on Bacchus IV, [[Admiral]] [[Banna Stoker]] sent the ''Lexington'' to investigate ruins on the surface of [[51 Pegasi V]], where some of her crew were sent by a [[long distance transporter]] to the edge of [[the galaxy]]. ({{rpg|Adventures RPG|sub=TOS Living Campaign|We Came Forth To Contemplate the Stars}})
+
+Stoker arrived aboard the ''Lexington'' to personally oversee a visit to the planet [[Pasqual I]]. ({{rpg|Adventures RPG|sub=TOS Living Campaign|Simplicity}})
+
+Stoker and the crew of the ''Lexington'' faked the ship's destruction in order to investigate a potential hostile Starfleet conspiracy. ({{rpg|Adventures RPG|sub=TOS Living Campaign|Punishment and Crime}})
+
+By the later part of 2269, Wesley had returned to Starfleet, and was once again in command of the ''Lexington'' when that vessel responded to a [[distress call]] from the {{USS|Lovell}} in the [[Delta Triangle]] region. ({{eb|SCE|Where Time Stands Still}})
+
+In late 2269, the ''Lexington'' along with the {{USS|Intrepid|NCC-1730}} rendezvoused with the ''Enterprise'' delivering [[Ambassador]] [[Richard Jourdan]] and [[Secretary of Protocol]] [[Kim Li Wing]] of the [[Federation Council of Intercultural Affairs]] to open diplomatic affairs with the [[Patrian Republic]]. The ''Lexington'' later returned to pick up Ambassador Jourdan and Secretary Wing. ({{n|TOS|The Patrian Transgression}})
+
+The ''Lexington'' had been assigned to survey the [[Kondaii]] [[system]], but was deployed elsewhere on a task of greater priority, leaving the assignment to the {{USS|Huang Zhong}} and the USS ''Enterprise'' instead. ({{n|TOS|That Which Divides}})
+
+In [[2270]], the ''Lexington'' arrived at [[Starbase 25]], where they had shore leave scheduled. The ''Enterprise'' had arrived a [[week]] earlier. ({{n|TOS|Allegiance in Exile}})
+
+As of 2270, the ''Lexington'' was assigned to [[Sector 90.4]] to defend the [[planet]] {{planet|Gateway}} and the [[Guardian of Forever]] located on the planet's surface. Shortly thereafter, the ''Lexington'', with assistance from Captain Kirk and the ''Enterprise'', fought off a [[Romulan]] attack on Gateway that was being led by [[Commander]] [[Che'srik Tal|Tal]]. ({{n|TOS|sub=The Yesterday Saga|Yesterday's Son}})
+
+In [[2270]], the ''Lexington'' investigated a temporal wormhole near the [[Beta Niobe]] [[supernova]] caused by the [[atavachron]] and were drawn into an [[alternate reality]]. ({{rpg|Star Trek Adventures RPG|sub=Shackleton Expanse Campaign Guide|Return to Beta Niobe}})
+
+''Circa'' early [[2282]], the ''Lexington'' repelled a brutal force of [[Cuthkuran]] [[pirate]] vessels at [[Gamme Rhejia]], the site of a [[Federation colony]], forcing one of the attacking Cuthkuran [[fighter]]craft to crashland on the planet. However, in direct violation of orders, [[Chief Medical Officer]] [[Doctor]] [[Abigail Wilson]] commandeered a [[shuttlecraft]] from the starship, and ventured planetside to treat any injured Cuthkuran survivors and save them from vengeful colonists, placing the ''Lexington'' herself at risk and forcing delay of pursuit of the remaining intruders. As a result, Dr. Wilson was forced to "retire" from [[Starfleet]] under charges of [[insubordination]]. ({{c|TOS|sub=Tests of Courage|Battle Stations!}})
+
+In [[2285]], the ''Lexington'' was a part of the [[Federation]] fleet led by the {{USS|Christopher Pike|Constitution class}} to stop an invasion from the [[mirror universe]], but greeted the {{USS|Excelsior|NX-2000}} instead. The ''Lexington'' escorted the ''Excelsior'' to [[Spacedock]]. ({{c|TOS|sub=The Mirror Universe Saga|Homecoming...}})
+
+Sometime during the ''Lexington''{{'}}s service life, she was commanded by [[Captain]] [[William Perinal|William C. Perinal]]. During his command, the ''Lexington'' discovered the [[homeworld]] of the mysterious race known as "the {{dis|Preserver|race}}s". ({{c|TOS|Who's Who in Star Trek, Issue 2}})
+
+Prior to her being refitted, both the ''Lexington'' and the ''Enterprise'' defend a Federation colony from attack by [[Klingon]] [[battlecruiser]]s. ({{r|ST|{{bd|Ships of the Line}}}})
+
+The ''Lexington'' was [[refit]] to the {{subclass|Enterprise|23rd century}} specifications, outfitted as a [[command cruiser]] (CC), by the [[2280s]] [[decade]]. The ship was easily modifiable with additional [[technology]] to become the advanced command cruiser (CC+). ({{sFCmd}}) 
+
+To validate the refit, the ship would begin a shakedown cruise under the command of Captain [[Grant Franklin]], serving routine border patrol along the [[Federation-Klingon Neutral Zone]]. During this testing phase, the ''Lexington'' began experiencing issues with its engines, requiring continued on-the-fly repairs to keep the vessel in working order. Eventually, Captain Franklin made the decision that the engines would need to be overhauled, and set course for [[Starbase 12]]. However, Starfleet Command had other ideas, and sent the ''Lexington'' to investigate two freighters that had been destroyed in the vicinity, before the ''Lexington'' was authorized to proceed. Discovering recent wreckage, Captain Franklin devised a plan to lure out the perpetrators - mimic a distress signal from one of the destroyed ships, using civilian frequencies. When the pirate ship appeared, a standoff ensued, eventually resulting in the pirate captain destroying their own ship in an effort to take out the ''Lexington''. While the pirates were not fully successful in destroying the ''Lexington'', the damage was severe, rendering the ship's jury-rigged engines almost completely destroyed. Eventually, the ship's engineers were able to get engines functioning at 20% power, only enough for limited Warp 2 flight. Captain Franklin set course for the nearest place that could reasonably repair the ship, [[Defense Outpost 1121]], a journey that would take several weeks. While the ''Lexington'' was moored at the outpost for repairs, both Captain Franklin, and several of the ship's bridge officers, would get involved with the [[court martial]] of [[Kristine Reardon]]. During the diplomatic incident, the partially-repaired, but still warp-incapable ''Lexington'' was involved in a standoff involving the Defense Outpost, and a commandeered {{uSS|Strider}}. The crew of the ''Lexington'' were further involved with the uncovering of [[Commodore]] [[Bram Harmonson]] as a Klingon spy. The entire situation was resolved before the ''Lexington'' was fully repaired. ({{rpg|FASA RPG|The Strider Incident}})
+
+Some time after being [[refit]], both the ''Lexington'' and the ''Enterprise'' were ordered by [[Starfleet Intelligence]] to rendezvous in an asteroid field near the [[United Federation of Planets|Federation]]-[[Klingon]] border. ({{r|ST|{{bd|Ships of the Line}}}})
+
+''Lexington'' remained in service as a {{class|Constitution II}} [[cruiser]] (CA) in the [[2280s]] and [[2290s]] [[decade]]s, with the re-registration as NCC-1703. This vessel had the capability of being [[refit|modified]] for service as a [[rear-fire cruiser]] (CAR in the {{ship|USS|Defiance|NCC-1717}} series), an [[advanced cruiser]] (CA+ in the {{ship|USS|Excalibur|NCC-1705}} series). ({{sFC2}}, {{sFC:OP}})
+
+''Lexington'' could also be refit as the lead ship in a series of [[command cruiser]]s (CC) or [[advanced command cruiser]]s (CC+). ({{sFCmd}})
+
+:''Lexington''{{'}}s position as lead ship is based on the vessel's placement at the top of the list of available CC and CC+ ships in the game's software.''
+
+It was also capable to modify ''Lexington'' as a [[heavy command cruiser]] (CB in the {{ship|USS|C. Lewis|NCC-1718}} series). ({{sFC2}}, {{sFC:OP}})
+
+:''No [[history]] or fate is established for this vessel in the ''SFC'' game series as its name was randomly selected for a heavy dreadnought by the ''SFC'' games' software.''
+
+[[Tyler Garth]] served aboard the ''Lexington'' at some point in his career. ({{g|TOS|Judgment Rites}})
+
+==Crew manifest==
+:''See [[USS Lexington personnel]].''
+* Commanding Officer:
+** Captain {{dis|Korolev|Captain}} (from 2240s)
+** Captain Mark Rousseau (2258-2264)
+** Commodore Robert Wesley (2264-2269, 2269-2270)
+** Captain Grant Franklin (2280s refit onwards)
+** Captain William C. Perinal (unknown)
+* First Officer:
+**Commander [[Wanda Worrenstill]] (2280s refit onwards)
+* Executive Officer:
+** [[Wynn Samuels]] (2260s)
+** Lieutenant Commander [[Tivra Ivari]] (2270s)
+* Chief Engineer:
+** Lieutenant Commander Tivra Ivari (2260s)
+** Commander [[Wendall Manyard]] (2280s refit onwards)
+* Chief Medical Officer:
+** [[Peder Coss]] (2260s)
+** Dr. [[Abigail Wilson]] (2280s) 
+** Dr. [[Winston Driveon]] (2280s refit onwards)
+* Chief Science Officer:
+** Lieutenant Commander [[Megan Trellan]] (2280s refit onwards)     
+* Chief of Security:
+** Lieutenant Commander [[David Ralston]] (2280s refit onwards)    
+* Communications:
+** Lieutenant Baila (2260s)
+** Lieutenant Nyota Uhura (2267)
+** Lieutenant [[Marvin Wanglestien]] (2280s refit onwards)
+* Helmsman:
+** [[Lieutenant]] [[Lee Kelso]]
+** [[Berriman]] (2267)
+** Lieutenant [[James Turnman]] (2280s refit onwards)
+* Navigator:
+** [[Ito]] (2267)
+** Lieutenant Commander [[V'Shall]] (2280s refit onwards)
+
+==Appendices==
+===Background===
+*The {{r|ST|Star Fleet Technical Manual}} referred to ''Lexington'' as a "[[class I starship|class I]]" "mk-IX" ship with [[registry number]] of '''[[NCC-1703]]''', which was perpetuated in {{sFCmd}}. Later [[FASA RPG]] publications identified it as "[[class XI starship|class XI]]" "mk I", with registry agreeing with [[canon]] at '''[[NCC-1709]]''', while {{n|TOS|sub=The Yesterday Saga|Yesterday's Son}} gave registry as '''[[NCC-1704]]'''.
+
+===Connections===
+{{ships named Lexington}}
+{{constitution class}}
+{{achernar class}}
+{{enterprise class}}
+
+===Appearances and references===
+* {{n|SCE|sub=Foundations|{{a|Foundations, Book Two|Book Two}}}}
+* {{n|TOS|The Children of Kings}}
+* {{n|TOS|The Better Man}}
+* {{e|TOS|Errand of Mercy}}
+* {{n|TOS|sub=Errand of Fury|Sacrifices of War}}
+* {{c|ST|sub={{st|Klingons}}|sub2=Blood Will Tell|{{a|Blood Will Tell, Issue 2|Issue 2}}}}
+* {{n|ST|{{nd|Federation}}}}
+* {{n2|ST|The First Peer}}
+* {{n|TOS|Dreams of the Raven}}
+* {{n|SA|Academy: Collision Course}}
+* {{eb|SCE|Where Time Stands Still}}
+* {{n|TOS|The Patrian Transgression}}
+* {{n|TOS|That Which Divides}}
+* {{n|TOS|Allegiance in Exile}}
+* {{n|TOS|sub=The Yesterday Saga|Yesterday's Son}}
+* {{c|TOS|Battle Stations!}}
+* {{g|TOS|Judgment Rites}}
+
+====Appearances====
+* {{e|TOS|The Ultimate Computer}}
+* {{e|TOS|Court Martial}}
+* {{n|TOS|The Disinherited}}
+* {{c|TOS|sub=The Mirror Universe Saga|Homecoming...}}
+* {{rpg|FASA RPG|The Strider Incident}}
+* {{sFCmd}}
+* {{sFC2}}
+* {{sFC:OP}}
+* {{r|ST|{{bd|Ships of the Line}}}}
+
+====References====
+* {{r|ST|Star Fleet Technical Manual}}
+* {{rpg|FASA RPG|Federation Ship Recognition Manual}}
+* {{c|ST|Who's Who in Star Trek, Issue 2}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Lexington 001709}}
+[[category:Federation starships]]
+[[Category:23rd century Federation starships]]
+[[category:Constitution class starships]]
+[[category:Achernar class starships]]
+[[category:Enterprise class starships]]
+[[category:Federation cruisers]]
+[[category:federation advanced cruisers]]
+[[category:command cruisers]]
+[[category:rear-fire cruisers]]
+[[category:advanced command cruisers]]
+[[category:heavy command cruisers]]

@@ -1,0 +1,106 @@
+id: source.memory-beta-khan-noonien-singh
+type: source
+title: 'Memory Beta: Khan Noonien Singh'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-khan-noonien-singh
+    revision_id: 969496
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Khan Noonien Singh
+    url: https://memory-beta.fandom.com/wiki/Khan_Noonien_Singh
+    revision_id: 969496
+    retrieved: '2026-12-01'
+    pageid: 2759
+    timestamp: '2026-06-11T02:39:19Z'
+    categories:
+    - 1970 births
+    - 2010s births
+    - 2285 deaths
+    - Augments
+    - Dictators
+    - Humans
+    - Humans (20th century)
+    - Humans (21st century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Political leaders
+    - SS Botany Bay personnel
+    redirects_from:
+    - Khan Singh
+    infobox:
+      template: characterbox
+      fields:
+        type: ear
+        name: Khan Noonien Singh
+        alias: Khan, Noonien "Noon" Singh, Sibahl Khan Noonien
+        species: Augment (Human)
+        gender: male
+        height: 182cm (6')
+        weight: 79kg (175 lbs.)
+        eye color: brown
+        hair color: brown (grayed)
+        homeworld: Earth
+        birthplace: India, Earth (originally); Earth(post-Temporal Wars)
+        born: 1970 (originally); early 21st century (post-Temporal Wars)
+        temporal displacement: cryogenic suspension, 1996-2267 (original timeline); cryogenic suspension, early
+          21st century-2267
+        died: 2285, Mutara Nebula
+        affiliation: Great Khanate
+        mother: Sarina Kaur (original timeline)
+        marital status: widower
+        spouse(s): Marla McGivers (2268-2274)
+        occupation: leader
+        insignia: 75px|Khan's flag
+        office: commander in chief
+        inoffice: 1989 to 1996 (original timeline); mid-21st century (post-Temporal Wars)
+        succeededby: none
+        other relatives: Sa'an Noonien-Singh, Manu Noonien-Singh, La'An Noonien-Singh (descendants)
+    sections:
+    - Biography
+    - Original timeline
+    - Early life
+    - Post-Temporal Wars
+    - Early history
+    - Ruler of the Earth
+    - Exile
+    - Legacy
+    - Appendices
+    - Background
+    - Attributes
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Khan Noonien Singh", revision 969496
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/khan-noonien-singh.wiki

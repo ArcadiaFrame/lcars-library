@@ -1,0 +1,97 @@
+id: source.memory-alpha-julian-bashir
+type: source
+title: 'Memory Alpha: Julian Bashir'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-julian-bashir
+    revision_id: 3481817
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Julian Bashir
+    url: https://memory-alpha.fandom.com/wiki/Julian_Bashir
+    revision_id: 3481817
+    retrieved: '2026-12-01'
+    pageid: 235
+    timestamp: '2026-06-10T04:04:10Z'
+    categories:
+    - Athletes
+    - Augments
+    - Deep Space 9 personnel
+    - Humans
+    - Medical practitioners
+    - Scientists
+    - Section 31 personnel
+    - Starfleet sciences personnel
+    redirects_from:
+    - Julian Bashir (alternate timeline)
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2375'
+        tab2: '2373'
+        tab3: '2369'
+        species: Human Augment
+        born: '2341'
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Chief medical officer; Deep Space 9; USS Defiant (2375)
+        status: Active
+        datestatus: '2375'
+        father: Richard Bashir
+        mother: Amsha Bashir
+        relative: (great-grandmother); Bashir's great-grandfather (great-grandfather); Singh el Bashir (ancestor)
+        mstatus: Single
+        blood type: B-negative
+        actor: Alexander Siddig
+    sections:
+    - Childhood
+    - Starfleet Medical Academy
+    - Deep Space 9
+    - Dominion War
+    - Research projects
+    - Section 31
+    - Physiology
+    - Legacy
+    - Personal life
+    - Family
+    - Friendships
+    - Miles O'Brien
+    - Martok
+    - Elim Garak
+    - Relationships
+    - Jadzia Dax
+    - Melora Pazlar
+    - Leeta
+    - Sarina Douglas
+    - Ezri Dax
+    - Alternate realities and timelines
+    - Holograms
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Julian Bashir", revision 3481817
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/julian-bashir.wiki

@@ -1,0 +1,93 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Boreth", revision 3508462. https://memory-alpha.fandom.com/wiki/Boreth?oldid=3508462
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+{{sidebar planet
+| name         = Boreth
+| orbital      = Boreth, 2257.jpg
+| ocaption     = Boreth and companion
+| surface      = Boreth, 2369.jpg
+| scaption     = The Boreth Monastery in 2369
+| type         = [[Planetary body]]
+| class        = [[Class M|M]]
+| satellites   = A [[Boreth companion 001|companion body]]
+| affiliation = [[Klingon Empire]]
+| status       = Habitable
+| location     = [[Boreth system|Boreth]] [[star system|system]]<br>[[Beta Quadrant]]
+| datestatus   = 3196
+}}
+
+{{disambiguation|the Vorta with a similar name|Borath}}
+'''Boreth''' was an [[inhabited planets|inhabited]] [[class M]] [[planetary body]] in the [[Boreth system|Boreth]] [[star system|system]], [[Beta Quadrant]]. This world was home to the [[Boreth Monastery]]. This [[monastery]] was dedicated to [[Kahless the Unforgettable]] and was the most sacred place in the [[Klingon Empire]]. ({{DIS|Through the Valley of Shadows}}; {{SNW|Strange New Worlds}})
+
+== Astronomical data ==
+[[File:Boreth planet, remastered.png|thumb|150px|left|Boreth in 2369]]
+Boreth was one of a [[Boreth companion 001|pair]] of closely [[orbit]]ing planetary bodies and thus has been described both as a [[planet]] and as a [[moon]]. Its [[climate]] was frigid and [[snow]]y. It had [[mountain]]ous [[surface]] [[terrain]] with extensive [[lava flow]]s. It was one of the only known locations where [[time crystal]]s occurred naturally. ({{DIS|Through the Valley of Shadows}}; {{SNW|Strange New Worlds}})
+
+== History ==
+According to [[The Story of the Promise]], upon departing for ''[[Sto-vo-kor]]'', Kahless promised he would return one [[day]] and pointed to a [[star]]: "''Look for me there, on that point of light.''" Once the Klingons developed [[spaceflight]], the [[Followers of Kahless]] traveled there and built a [[monastery]] on Boreth, a world in that [[star system]]. ({{TNG|Rightful Heir}})
+
+For [[century|centuries]], the monastery had virtually no contact with outsiders. [[Generation]]s of Klingon [[cleric]]s had served not only to guard the spiritual legacy of Kahless, but also the time crystals. As of the mid-[[23rd century]], even the [[Chancellor of the Klingon High Council]] had no [[authority]] on Boreth. ({{DIS|Through the Valley of Shadows}})
+
+[[File:Boreth monastery, 2257.jpg|thumb|The Boreth Monastery in 2257]]
+In [[2257]], the [[Section 31]] ship [[NCIA-93]] delivered the [[infant]] [[Tenavik|child]] of Chancellor [[L'Rell]] and [[Voq]] to Boreth, to be placed in the care of its {{dis|monk|occupation}}s. ({{DIS|Point of Light|Through the Valley of Shadows}})
+
+Later that year, a [[red burst]] appeared over the planet. The {{USS|Discovery}} managed to negotiate passage to Boreth from Chancellor L'Rell. After using the [[spore drive]] to reach the planet, {{Captain}} [[Christopher Pike]] visited the monastery and managed to obtain a time crystal from the [[Timekeepers]]. ({{DIS|Through the Valley of Shadows}})
+
+''In an [[alternate timeline]] where the [[Federation]] became embroiled in a brutal [[war]] with the [[Romulan Star Empire]] in the [[2260s]], Pike traveled to Boreth and was given a time crystal with which to change his past.'' ({{SNW|A Quality of Mercy}})
+
+In the [[24th century]], the planet was about a day's travel from [[Qo'noS]] and twelve days' travel by [[shuttle]] from the [[Gariman sector]]. ({{TNG|Rightful Heir}})
+
+In [[2369]], [[Worf]] visited Boreth due to experiencing a crisis of [[faith]]. During his time there, he uncovered a [[conspiracy]] by the clerics to create a [[Kahless (clone)|clone of Kahless]] and install him as the [[Klingon emperor]]. ({{TNG|Rightful Heir}})
+
+Worf again spent some time on Boreth after the destruction of the {{USS|Enterprise|NCC-1701-D|-D}} in [[2371]]. ({{DS9|The Way of the Warrior}})
+
+An image of the Boreth Monastery was displayed on several screens on [[Deep Space 9]]'s [[Promenade]] and [[Replimat]] in [[2372]]. ({{DS9|The Muse}})
+
+In the [[32nd century]], this planet was outside of the [[Klingon Zone]]. ({{SA|300th Night|Rubincon}})
+
+== Inhabitants ==
+{{see-list|Boreth inhabitants}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|Point of Light}}
+** {{e|Through the Valley of Shadows}}
+* {{TNG|Rightful Heir}}
+* {{DS9|The Muse}}
+</div>
+
+=== Background information ===
+This planet's quadrant of origin was inferred based on the position of its star system as seen in the [[star chart]] appearing in the ''Star Trek: Discovery'' episode "Through the Valley of Shadows".
+
+The {{st-minutiae|resources/scripts/249.txt|script}} for "Rightful Heir" described Boreth as "''[[mountain]]ous... desolate... no [[city|cities]] or dwellings of any kind except for a single {{dis|temple|architecture}} situated high up on the tallest mountaintop.''"
+
+The pronunciation of "Boreth" had been explained by different sources as:
+* "Rightful Heir" pronunciation guide: "BOR-reth" {{st-minutiae|resources/scripts/249.txt}}
+* "The Way of the Warrior" pronunciation guide: "BOR-eth" {{st-minutiae|resources/scripts/474.txt}}
+* [[StarTrek.com]]: "bore-OTH" {{st.com|bl=1|archivedate=20230000000000|database_article/boreth}}
+
+=== Apocrypha ===
+The {{novel}}ization of ''{{dis|The Way of the Warrior|novel}}'' had several scenes set on Boreth.
+
+The {{mb|Bajoran Ascendancy}}, from a horrific alternate future in the ''[[Star Trek: Deep Space Nine - Millennium]]'' trilogy, named a Klingon [[warship]] after the planet.
+
+Boreth was the location of a battle between the forces of [[Martok]] and {{mb|Morjod, son of Martok|Marjod}} in ''[[The Left Hand of Destiny, Book Two]]''.
+
+[[B'Elanna Torres]], in the ''Voyager'' relaunch book series, traveled to Boreth to find her [[mother]], [[Miral]]. Torres later decided to stay on Boreth and immerse herself in [[Klingon#Religion and Tradition|Klingon tradition]].
+
+Taking place in 2409, Boreth was also featured in the {{video game}} ''[[Star Trek Online]]''. Alongside the [[clone]] of {{dis|Kahless|clone}}, the player had to fight [[demon]]ic forces of the [[Fek'Ihri]] in the lava caves of the planet.
+
+=== External links ===
+* {{mbeta}}
+* {{eas|/inconsistencies/tng_planets.htm|Re-Used Planets in TNG|external}}
+
+[[de:Boreth]]
+[[es:Boreth]]
+[[fr:Boreth]]
+[[nl:Boreth]]
+
+[[Category:Planets]]
+[[Category:Moons]]

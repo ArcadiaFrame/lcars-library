@@ -1,0 +1,74 @@
+id: source.memory-beta-mestiko
+type: source
+title: 'Memory Beta: Mestiko'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-mestiko
+    revision_id: 868629
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Mestiko
+    url: https://memory-beta.fandom.com/wiki/Mestiko
+    revision_id: 868629
+    retrieved: '2026-12-01'
+    pageid: 11499
+    timestamp: '2023-07-22T18:50:12Z'
+    categories:
+    - Alpha and Beta Quadrant planets
+    - Federation worlds
+    - Hertex system
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from novels
+    - Planets
+    redirects_from: []
+    infobox:
+      template: planetInfobox
+      fields:
+        bodytype: planet
+        planet name: Mestiko
+        classification: class M (prior to 2265), class-L
+        location: Hertex system, Sector 418-D
+        moons: Varnex, Kifau
+        species: Payav
+        warp: early 2260s
+        capital: Space Central, vosTraal
+        point(s) of interest: Yabapmat
+    sections:
+    - History
+    - Geography
+    - Nation-States
+    - Cities and Other Settlements
+    - Geographic Regions
+    - Rivers and Waterways
+    - Flora and Fauna
+    - Flora
+    - Fauna
+    - Appendices
+    - Connections
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Mestiko", revision 868629
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/mestiko.wiki

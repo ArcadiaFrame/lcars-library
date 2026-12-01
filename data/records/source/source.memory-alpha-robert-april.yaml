@@ -1,0 +1,86 @@
+id: source.memory-alpha-robert-april
+type: source
+title: 'Memory Alpha: Robert April'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-robert-april
+    revision_id: 3501639
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Robert April
+    url: https://memory-alpha.fandom.com/wiki/Robert_April
+    revision_id: 3501639
+    retrieved: '2026-12-01'
+    pageid: 256
+    timestamp: '2026-08-13T21:18:30Z'
+    categories:
+    - Ambassadors
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Robert M. April
+    - Robert T. April
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Fleet admiral
+        occupation: Flag officer Ambassador-at-large
+        status: Active
+        datestatus: '2270'
+        born: '2195'
+        mstatus: Married
+        partner: Sarah April (wife)
+        actor: James Doohan (voice) Adrian Holmes (primary)
+    sections:
+    - Early life
+    - Starfleet career
+    - Early career
+    - 2240s
+    - Commanding the USS Enterprise
+    - '2245'
+    - '2246'
+    - '2248'
+    - Admiralty
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - Retirement
+    - Awards and honors
+    - Relationships
+    - Sarah April
+    - Christopher Pike
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Robert April", revision 3501639
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/robert-april.wiki

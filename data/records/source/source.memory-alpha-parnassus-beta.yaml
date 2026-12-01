@@ -1,0 +1,61 @@
+id: source.memory-alpha-parnassus-beta
+type: source
+title: 'Memory Alpha: Parnassus Beta'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-parnassus-beta
+    revision_id: 3510935
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Parnassus Beta
+    url: https://memory-alpha.fandom.com/wiki/Parnassus_Beta
+    revision_id: 3510935
+    retrieved: '2026-12-01'
+    pageid: 292742
+    timestamp: '2026-09-13T00:45:41Z'
+    categories:
+    - Colonies
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Parnassus Beta
+        orbital: USS Cayuga over Parnassus Beta.jpg
+        ocaption: Parnassus Beta from orbit
+        type: Planet
+        class: M
+        satellites: Parnassus moon
+        affiliation: Gorn Hegemony
+        location: Parnassus system; Alpha or Beta Quadrant
+        status: Habitable
+        datestatus: '2259'
+        surface: Parnassus Beta surface.jpg
+        scaption: The surface of Parnassus Beta
+    sections:
+    - Astronomical data
+    - History
+    - Inhabitants
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Parnassus Beta", revision 3510935
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/parnassus-beta.wiki

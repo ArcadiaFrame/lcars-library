@@ -1,0 +1,209 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Robert April", revision 3501639. https://memory-alpha.fandom.com/wiki/Robert_April?oldid=3501639
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{Sidebar individual
+|image       = Robert April, old.jpg
+|caption     = Robert April in 2270
+|image2      = Robert April, 2259.jpg
+|caption2    = Robert April in 2259
+|species     = [[Human]]
+|affiliation = [[Federation]] [[Starfleet]]
+|rank        = [[Fleet admiral]]
+|occupation  = {{Plainlist|
+* [[Flag officer]]
+* [[Ambassador-at-large]]
+}}
+|status      = Active
+|datestatus  = 2270
+|born        = [[2195]]
+|mstatus     = [[Married]]
+|partner     = [[Sarah April]] ([[wife]])
+|actor       = {{Plainlist|
+* [[James Doohan]] (voice)
+* [[Adrian Holmes]] (primary)
+}}
+}}
+{{aquote|No matter where I've traveled in [[Milky Way Galaxy|the galaxy]], [[James T. Kirk|Jim]], this [[bridge]] is more like [[home]] than anywhere else.|Robert April''' to [[James T. Kirk]]'''|2270|The Counter-Clock Incident}}
+'''Robert "{{dis|Bob|nickname}}" April''' was a prominent [[23rd century]] [[Human]] [[male]] [[Starfleet]] [[officer]]. In [[2245]], he was given [[Commanding officer|command]] of the {{class|Constitution}} {{USS|Enterprise|NCC-1701}}. [[Captain]] April's command of the ''Enterprise'' came to an end in [[2250]] where he turned command over to his [[first officer]] [[Christopher Pike]]. By [[2256]], he was considered one of the most [[Decoration|decorated]] captains in Starfleet [[history]]. ({{DIS|Brother|Choose Your Pain}})
+
+At some point following his stint as captain of the ''Enterprise'', April was [[promote]]d to [[admiral]]. By the time of his mandatory retirement at age 75, April was a [[commodore]] who had served as a Federation [[ambassador-at-large]] for twenty years. ({{SNW|Strange New Worlds}}; {{TAS|The Counter-Clock Incident}}) His final rank was [[fleet admiral]]. ({{SA|Kids These Days}} ''set decoration'')
+
+== Early life ==
+April was [[Childbirth|born]] in [[2195]]. He eventually joined Starfleet and [[married]] his [[wife]], [[Sarah April|Sarah]]. ({{TAS|The Counter-Clock Incident}})
+
+== Starfleet career ==
+=== Early career ===
+In the [[2230s]], he [[sponsor]]ed [[Una Chin-Riley]]'s application to Starfleet Academy. After her many years of service under his command, he also promoted Chin-Riley. However, he was forced to admit at her court-martial that had he known about her [[Illyrian]] heritage, he would not have sponsored her application. ({{SNW|Ad Astra per Aspera}})
+
+{{bginfo|Dialogue from ''[[Star Trek: Countdown to Darkness]]'' [[Countdown to Darkness, Issue 2|Issue 2]] suggests that April became [[captain]] in [[2229]].}}
+
+==== 2240s ====
+During the early [[2240s]], April oversaw the construction of components for a {{class|Constitution}} starship at the [[San Francisco Navy Yards]]. That vessel eventually became the {{USS|Enterprise|NCC-1701}}. ({{TAS|The Counter-Clock Incident}})
+
+=== Commanding the USS ''Enterprise'' ===
+==== 2245 ====
+[[File:Pike and April picture.jpg|thumb|left|April and Pike]]
+Robert April's mission as captain of the ''Enterprise'' began on [[April|April 11]]th, [[2245]] when the ''Enterprise'' was launched from the [[San Francisco Fleet Yards]]. His wife Sarah served as his [[chief medical officer]] while [[Christopher Pike]] served as [[first officer]]. ({{TAS|The Counter-Clock Incident}}; {{DIS|Brother}}; {{SNW|Strange New Worlds}} ''[[dedication plaque]]'')
+
+==== 2246 ====
+In [[2246]], April chose to break [[General Order 1]] and warn a [[pre-warp civilization]], the [[Perrican]]s, about a possible apocalyptic [[meteor shower]] that was due to hit [[Perrican (planet)|their planet]]. ({{SNW|Ad Astra per Aspera}})
+
+==== 2248 ====
+In [[2248]], April sent [[Unnamed USS Enterprise (NCC-1701) sciences personnel|his science officer]] to the industrial-age planet [[Na'rel]] to solve the imminent threat of an extinction-level [[drought]] by sharing Federation technology. The same year, April was involved with the aftermath of the [[Marcel disaster]]. ({{SNW|Ad Astra per Aspera}})
+
+He also visited [[Man-us II]] without his security officer, during which he chose to reveal the ''Enterprise'' to the [[Ohawk]], a pre-warp civilization. ({{SNW|Ad Astra per Aspera}})
+
+{{bginfo|Christopher Pike was also April's first officer in the book ''[[Crisis on Vulcan]]'', written by [[Brad Strickland|Brad]] and [[Barbara Strickland]]. However, in the [[novels|books]] ''{{dis|Final Frontier|novel}}'' and ''[[Best Destiny]]'', both written by [[Diane Carey]], it was stated that James Kirk's father, [[George Kirk]], was the ''Enterprise''{{'}}s first officer during April's captaincy.|According to ''[[Star Trek: Federation - The First 150 Years]]'', April assumed command of the ''Enterprise'' on its launch day which was [[April|April 11]], 2245.|In the {{s|DIS}} [[novel]] ''[[Drastic Measures]]'', April and the ''Enterprise'' aided the [[Tarsus IV]] colony in the aftermath of [[Kodos the Executioner]]'s infamous massacre in [[2246]].}}
+
+=== Admiralty ===
+Following the end of his [[five-year mission]] in 2250, April was promoted to [[admiral]] and passed command of the ''Enterprise'' to Captain Pike. ({{DIS|Brother}}; {{SNW|Strange New Worlds}})
+
+==== 2259 ====
+[[File:Starfleet Arctic Jacket, 2259.jpg|thumb|left|Robert April in Montana]]
+In [[2259]], April traveled to [[Bear Creek]], [[Montana]] where Pike was staying on [[Earth]] to inform him that Pike's own first officer, [[Lieutenant Commander]] Chin-Riley had gone missing on [[Kiley 279]]. ({{SNW|Strange New Worlds}})
+
+After the ''Enterprise'' returned from Kiley 279, April informed Pike, Chin-Riley and [[Spock]] that he had to use all the pull he had to convince the [[Federation High Court]] not to throw them all in [[jail]] for violating the [[Prime Directive]] on Kiley 279. He also informed the trio that he went to Starfleet's [[commander-in-chief]] personally to be read in on the events surrounding the {{USS|Discovery}}. ({{SNW|Strange New Worlds}})
+
+[[File:Pike and April, 2259.jpg|thumb|April and Pike negotiate with the R'ongovians]]
+On stardate 2341.4, April was tasked with convincing the [[R'ongovian Protectorate]] to join the Federation, as they controlled a vital piece of territory in between [[Klingon space|Klingon]] and [[Romulan space]]. April hosted the talks at [[Starbase 1]], and enlisted the assistance of Captain Pike, and later, Spock, for the negotiations. ({{SNW|Spock Amok}})
+
+Spock reported a transmission from [[La'An Noonien-Singh]], reporting an "anti-Federation threat" on [[Cajitar IV]]. April rejected Spock's request to take the ''Enterprise'' to go follow up on it, but Spock stole the ''Enterprise'' and left anyways. After Spock thwarted the threat of a renewed {{dis|Federation-Klingon War|2256-57}}, April chose to be lenient with Spock, despite his anger at being disobeyed. He confided in [[Commodore]] [[Tafune]] that Spock had unknowingly averted a potential war on two fronts, as they were aware of the incursion of a [[Gorn attack ship]] near the [[Galdonterre system|Galdonterre]] system. ({{SNW|The Broken Circle}})
+
+[[File:Robert April, dress uniform, 2259.jpg|thumb|left|Admiral April testifying at Lt. Cmdr. Chin-Riley's court-martial.]]
+April was called as a witness during Commander Chin-Riley's [[court martial]] and was attacked by Chin-Riley's [[lawyer]], [[Neera Ketoul]], for his past decisions that violated Starfleet regulations. April's testimony was ordered to be stricken from the trial records, and he expressed to Captain Pike his anger at not being able to defend Una as he had wanted. ({{SNW|Ad Astra per Aspera}})
+
+He later informed Commander Chin-Riley that the [[improbability field]] had spread to 12 Federation starships. He let Chin-Riley know (in a 'surprisingly beautiful baritone' singing voice) that he wanted the ''Enterprise'' to stop it. ({{SNW|Subspace Rhapsody}})
+
+==== 2260 ====
+[[File:April talking to Pike on viewscreen.jpg|thumb|Admiral April talking to Captain Pike about the situation regarding the Gorn Hegemony.]]
+On stardate 2344.2, April informed Captain Pike of the Federation's relationship with the [[Gorn Hegemony]] when the {{USS|Cayuga}} was attacked and destroyed over [[Parnassus Beta]]. April informed Pike that he was to exercise caution when looking for survivors. April later ordered the ''Enterprise'' to withdraw from Parnassus Beta after the situation with the Gorn escalated. ({{SNW|Hegemony}})
+
+April personally rendezvoused with the ''Enterprise'', arriving on the {{USS|Pablo Picasso}}. April revealed that Starfleet was going to leave all of the colonies on the other side of [[Hegemony line]] to the Gorn and only intended to make a show of force, still too weak from the {{dis|Federation-Klingon War|2256-57|Klingon War}} to risk war with the Gorn. However, sharing Pike's frustrations and concerns, April unofficially authorized him to take the ''Enterprise'' after the Gorn. April later contacted Pike after receiving his warning about a massive Gorn [[invasion]] fleet heading for Federation space, only to learn that the ''Enterprise'' had managed to stop it by triggering the Gorn to enter a long [[hibernation]] cycle. ({{SNW|Hegemony, Part II}})
+
+==== 2261 ====
+Three months later, Captain [[Marie Batel]] told Pike that April had promised her her pick of a new ship following the destruction of the ''Cayuga''. However, Batel was having a hard time making a decision. ({{SNW|Wedding Bell Blues}})
+
+==== 2262 ====
+In [[2262]], April revealed to Pike that he was being considered for a [[promotion]] to [[Commodore]] which was a stepping stone towards the admiralty for Pike. April urged Pike to consider the promotion, and give Pike one mission's time to make a decision. 
+
+When Pike returned from the mission, he debriefed April on the ''Enterprise'''s experiences being sent 65 million years into the past. While April was impressed that the ''Enterprise'' was responsible for the evolution of humanity, he warned Pike that it needed to remain a secret. Pike ultimately declined the promotion, but on his recommendation, April promoted [[Una Chin-Riley]] to [[Commander]]. ({{SNW|Valles Marineris}})
+
+=== Retirement ===
+[[File:Robert April in charge.jpg|thumb|left|Robert April temporarily in command of the ''Enterprise'' in 2270.]]
+By [[2270]], April held the rank of [[commodore]] and was a respected [[Federation]] [[ambassador-at-large]]. Along with his wife, Sarah, he was transported to [[Babel]] aboard the ''Enterprise'', where April would [[mandatory retirement|retire]] from Starfleet. ({{TAS|The Counter-Clock Incident}})
+
+During his trip, the Aprils, along with current Captain of the ''Enterprise'', [[James T. Kirk]] and his [[USS Enterprise (NCC-1701) personnel|crew]] would encounter [[Karla Five]] and her [[reverse universe]]. That encounter would cause everyone to age backwards, including April and Sarah.
+
+Following this incident, exceptional circumstances made Starfleet consider his appeal to have his mandatory retirement rescinded. ({{TAS|The Counter-Clock Incident}}) At some point thereafter, April was promoted to the rank of [[fleet admiral]]. ({{SA|Kids These Days}} ''set decoration'')
+
+== Awards and honors ==
+By [[2256]], April was one of Starfleet's most decorated captains, ranked among other legends such as [[Jonathan Archer]], [[Matthew Decker]], [[Philippa Georgiou]] and his former first officer Christopher Pike. ({{DIS|Choose Your Pain}})
+
+In [[3195]], [[Fleet Admiral]] Robert April was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+<gallery>
+File:Starfleet database, decorated captains.jpg|April's recognition
+File:Robert April's awards, 2259.jpg|Robert April's ribbon rack, 2259
+File:Dress uniform April.jpg|Robert April's ribbon rack, 2270
+</gallery>
+
+== Relationships ==
+=== Sarah April ===
+[[File:Aprils kissing.jpg|thumb|Robert and Sarah April]]
+At some point in his life, Robert fell in love with Sarah and married her. In [[2270]], the two were given a chance to relive their youth, as the two had become de-aged. Robert explained that they didn't want to relive their lives, as he felt he could not improve one bit on what they had together. ({{TAS|The Counter-Clock Incident}})
+
+=== Christopher Pike ===
+April chose [[Christopher Pike]] as his first officer. During their tenure aboard the ''Enterprise'' together, April learned that Pike never did [[R&R|downtime]] well. Even after April left the ''Enterprise'' and command was transferred to Pike, the two kept a close enough friendship for Pike to frequently call him "Bob". ({{DIS|Brother}}; {{SNW|Strange New Worlds|Spock Amok}})
+
+April would tell Pike that every good captain needs a first officer who will tell him when he's wrong. Pike would later recall those words during a conversation with Captain [[Marie Batel]] in 2259. ({{SNW|Ad Astra per Aspera}})
+
+Sometime prior to April's promotion, he and Pike took a picture when they were both still wearing an earlier version of the [[Starfleet uniform]]. ({{SNW|Children of the Comet|A Quality of Mercy}})
+
+April liked [[Aldebaran whiskey]]; knowing this, Pike suggested that [[Acting Captain]] [[James T. Kirk]] bring a bottle after losing both nacelles of the {{USS|Farragut|NCC-1647}}. ({{SNW|The Sehlat Who Ate Its Tail}})
+
+== Key dates ==
+* [[2195]]: Year of birth
+* [[2245]]: Appointed captain of the {{USS|Enterprise|NCC-1701}}
+* [[2250]]:
+** Transfers command of the ''Enterprise'' to Christopher Pike
+** Appointed [[Federation]] [[ambassador-at-large]]
+* [[2259]]:
+** Holds the rank of [[admiral]]
+** Assigned to [[Starbase 1]]
+* [[2270]]:
+** Holds the rank of [[commodore]]
+** Destined for Babel for mandatory retirement
+** Temporarily suffers from reverse aging and regains command of the ''Enterprise''
+
+{{Enterprise COs}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TAS|The Counter-Clock Incident}}
+* {{SNW}}
+** {{e|Strange New Worlds}}
+** {{e|Children of the Comet}} {{small|(picture only)}}
+** {{e|Spock Amok}}
+** {{e|A Quality of Mercy}} {{small|(picture only)}}
+** {{e|The Broken Circle}}
+** {{e|Ad Astra per Aspera}}
+** {{e|Hegemony}}
+** {{e|Hegemony, Part II}}
+** {{e|Valles Marineris}}
+</div>
+
+=== Background information ===
+April was voiced by [[James Doohan]] in {{s|TAS}} and portrayed by [[Adrian Holmes]] in {{s|SNW}}. His was the first character introduced in an animated ''Star Trek'' production to later appear in live action.
+
+The name "Robert April" originated from the first ''[[Star Trek: The Original Series|Star Trek]]'' [[Star Trek is...|pitch]], as the name of the lead character ("Robert M. April"). On [[StarTrek.com]] and in the {{ste|4|1|36}}, his name is listed as "Robert T. April".
+
+Prior to this, the name "Robert April" was used by [[Gene Roddenberry]] for a prison chaplain in two episodes of {{wt|Have Gun &ndash; Will Travel|Have Gun &ndash; Will Travel}}. The name for the featured ''Enterprise'' captain was later changed to "Christopher Pike" for {{e|The Cage}} and then to "James T. Kirk" for later episodes.
+
+According to the [[script]] for "The Counter-Clock Incident", April was described as "''a 75-year-old man whose looks belie his age. He has a full head of grey hair; he is rather trim and in good physical condition. He is wearing what we would consider a "fulldress" uniform, more formal than the ''Enterprise'' crew.''"
+
+[[File:Robert April.jpg|thumb|[[Gene Roddenberry]] as April]]
+The {{STE|2|18}} uses an image of Gene Roddenberry (manipulated from a photo of William Shatner by [[Michael Okuda]]{{twitter|MikeOkuda/status/1520912452862455808}}) in an early-style uniform to illustrate its entry on April, as does the {{ste|c}} for its entry on 2245.
+
+When "The Counter-Clock Incident" writer [[Fred Bronson]] first heard about the prequel premise of {{s|ENT}}, he mistakenly assumed, much to his excitement, that April was prominently featured in the upcoming series. He was later disappointed to discover this was not the case. Added ENT Co-Executive Producer [[Chris Black]], "''I was not the uber-fan that would have said, 'Wait, it should have been Robert April.{{'}}''" (''[[The Fifty-Year Mission: The Next 25 Years]]'', p. 646)
+
+Unused material for [[Jonathan Archer]]'s bio, featured in {{ENT|In A Mirror, Darkly, Part II}}, stated that Archer passed away one day following the christening of the USS ''Enterprise'' (NCC-1701), in 2245. If [[canon]]ical, it would suggest that April and Archer knew each other.
+
+[[Roberto Orci]] once revealed he had considered a rogue April as a villain in {{film|12}}. {{TrekMovie.com|2013/05/20/sticky-into-darkness-open-week-thread-polls}}
+
+=== Apocrypha ===
+In the [[novels|books]] ''{{dis|Final Frontier|novel}}'' and ''[[Best Destiny]]'', both written by [[Diane Carey]], it was stated that Captain April was born in Coventry, UK. In developing April for ''Final Frontier'', having only the ''Animated Series'' episode as a basis, Carey decided to give him "''a warm, funny, visionary personality, and made him a gentle and wise counterpoint to the very volatile and action-oriented George Kirk [... The] idea is that somehow James Kirk is the composite of the better qualities of both April and George Kirk, the visionary wisdom with the proactive reactionary hero.''" ({{VoI|122}})
+
+In the ''[[Star Trek: Early Voyages]]'' [[comics|comic series]], April made several appearances and was often referenced. The first issue, "[[Flesh of My Flesh]]", established that April commanded a USS ''Tiberius'' for three five-year missions prior to commanding the ''Enterprise'' on his fourth five-year mission and that [[J.M. Colt]] and [[José Tyler]] served under April on the ''Tiberius''. In the same comic, April walked Christopher Pike to the ''Enterprise'' in spacedock, and in another scene, set two years later, it was shown that it was due to April's recommendation that Pike recruited [[Spock]] to the ''Enterprise'' crew.
+
+The fourth issue, "[[Nor Iron Bars a Cage]]", stated that April, then a commodore at [[Starfleet Command]], personally reassigned J.M. Colt to the ''Enterprise'' to take up her position as [[yeoman]]. In the final story in the ''Early Voyages'' series, presented in the comics "{{dis|Nemesis|comic}}" and "[[Thanatos]]", April, then an [[admiral]], returned to the ''Enterprise'' to temporarily take command while Captain Pike conducted an undercover mission. April displayed questionable conduct in the story, but the tale was never concluded, as the series was canceled.
+
+[[File:Robert April, Countdown to Darkness.jpg|thumb|Robert April of the alternate reality]]
+The {{NIR}} version of {{mb|Robert April (Kelvin timeline)|Robert April}} appears in the [[IDW Publishing|IDW]] comic mini-series ''[[Star Trek: Countdown to Darkness]]''. In the new timeline, he was captain of a previous {{mb|USS Enterprise (Kelvin timeline 2230s)|starship ''Enterprise''}}, which existed subsequent to {{EnterpriseNX}}, but prior to the {{USS|Enterprise|NCC-1701 alternate reality}} launched in [[2258]] with {{NIR|Alexander Marcus}} as his [[first officer]]. While surveying the planet Phaedus IV in [[2239]], he was declared [[killed in action]], when in reality, he deliberately went against the [[Prime Directive]] to assist the [[planet]]'s inhabitants in an ongoing [[rebellion]] until he was discovered by Captain {{NIR|James T. Kirk|Kirk}} and Commander {{NIR|Spock}} [[2259|twenty years later]]. Additionally, April recalled he had been captain "going on 10 years" in 2239, suggesting his prime reality counterpart would have also achieved the rank of captain in or around [[2229]], as this occurred before [[attack on the USS Kelvin|the creation]] of the alternate reality.
+
+April later reappeared in the [[Star Trek After Darkness, Part 1|twentieth issue]] of IDW's ''[[Star Trek: Ongoing]]'' comic series, in which Captain Kirk visited April after the events of {{Film|12}} to let him know that his plan to start a war with the [[Klingon Empire]] had failed.
+
+The novel ''[[Captain to Captain]]'' gives his full name as Robert Timothy April.
+
+The reference book ''[[Star Trek: Federation - The First 150 Years]]'' depicts April as the principal designer of the {{class|Constitution}}, having grown dissatisfied with current Starfleet vessels' lack of self-sufficiency.
+
+The {{s|DIS}} tie-in novel ''[[Drastic Measures]]'' shows April in the year 2246 aiding the colony of [[Tarsus IV]] in the aftermath of [[Kodos]] the Executioner's infamous massacre. He is described as having an English accent and already married to his chief medical officer Sarah.
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+
+{{DEFAULTSORT:April, Robert}}
+
+[[de:Robert April]]
+[[es:Robert April]]
+[[fr:Robert April]]
+[[ja:ロバート・エイプリル]]
+[[nl:Robert April]]
+[[Category:Humans]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet flag officers]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:Ambassadors]]

@@ -1,0 +1,81 @@
+id: source.memory-beta-katrina-cornwell
+type: source
+title: 'Memory Beta: Katrina Cornwell'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-katrina-cornwell
+    revision_id: 942673
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Katrina Cornwell
+    url: https://memory-beta.fandom.com/wiki/Katrina_Cornwell
+    revision_id: 942673
+    retrieved: '2026-12-01'
+    pageid: 113529
+    timestamp: '2025-09-18T00:16:21Z'
+    categories:
+    - 2258 deaths
+    - 22nd and 23rd century births
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Psychiatrists
+    - Section 31 associates
+    - Starfleet admirals
+    - Starfleet casualties
+    - Starfleet flag officers
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Katrina Cornwell
+        name: Katrina Cornwell
+        nickname: Kat, Doc
+        species: Human
+        gender: female
+        hair color: brown
+        died: '2258'
+        affiliation: Federation, Starfleet, Section 31
+        marital status: single
+        occupation: flag officer/doctor
+        finalassign: USS Enterprise (NCC-1701)
+        rank: vice admiral
+        insignia: 110px
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Katrina Cornwell", revision 942673
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/katrina-cornwell.wiki

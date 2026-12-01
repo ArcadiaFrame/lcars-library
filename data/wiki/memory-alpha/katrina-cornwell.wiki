@@ -1,0 +1,158 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Katrina Cornwell", revision 3477501. https://memory-alpha.fandom.com/wiki/Katrina_Cornwell?oldid=3477501
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Katrina Cornwell.jpg
+|caption       = Admiral Cornwell in 2257
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Vice Admiral]]
+|occupation    = [[Flag officer]]
+|status        = [[Deceased]]
+|datestatus    = 2258
+|died          = [[2258]], {{USS|Enterprise|NCC-1701}}
+|actor         = [[Jayne Brook]]
+}}
+{{aquote|You sat out the war because if we'd lost to the Klingons, we wanted the best of Starfleet to survive. And as this conversation makes clear, that was you... and all you represent.|Katrina Cornwell''' to Christopher Pike'''<nowiki/>|2257|Project Daedalus}}
+[[Vice Admiral]] '''Katrina "Kat" Cornwell''' was a [[Human]] [[female]] [[Starfleet]] [[flag officer]] who lived during the mid-[[23rd century]]. At one time she had been a [[therapist]], and she had experience treating [[PTSD]]. ({{DIS|The Red Angel|Into the Forest I Go}})
+
+== History ==
+[[File:Katrina Cornwell decorations.jpg|thumb|Admiral Cornwell's decorations, 2257]]
+Cornwell was an old acquaintance of [[Gabriel Lorca]], with the two of them being on a first-[[name]] basis. ({{DIS|Choose Your Pain}})
+
+At some point before the Federation-Klingon War, Cornwell visited [[Section 31 Headquarters]]. She did not visit it during the war. ({{DIS|Project Daedalus}})
+
+=== Federation-Klingon War ===
+==== Ordering Lorca to Corvan II ====
+In [[November]] [[2256]], she informed Lorca &ndash; who had by then been replaced by {{mu|Gabriel Lorca|an impostor}} from a [[Mirror universe|parallel universe]] and made [[captain]] of the {{USS|Discovery}} &ndash; about a concurrent [[Klingon]] [[attack on Corvan II]] and ordered him to protect that [[planetoid]]. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+==== Strategy meeting ====
+[[File:Cornwell at Starbase.jpg|thumb|left|Cornwell at a Starfleet starbase]]
+In [[December]] 2256, she attended a strategy briefing with Lorca, [[Terral]], and three other admirals. She ordered Lorca to restrict the use of the [[spore drive]] since the Klingons might have learned of it and might target the ''Discovery''. ({{DIS|Choose Your Pain}})
+
+==== Visiting ''Discovery'' ====
+A week later, she visited the ''Discovery'' after Lorca launched an unauthorized rescue mission for [[Ambassador]] [[Sarek]], whose ship had been disabled on the way to a diplomatic mission by an [[bomb|explosion]] that had deliberately been caused by [[V'Latak|an aide]] who had turned out to be a [[logic extremist]]. Cornwell and Lorca attempted to rekindle their romantic relationship. However, Cornwell made the decision to declare Lorca unfit for command after she tenderly awoke him the morning after, and he responded with a [[phaser]] in one [[hand]] and his other at her [[throat]] (due to lingering trauma relating to Lorca having recently served time in a Klingon [[prison]]; she was quite upset he kept a phaser under his [[pillow]]).
+
+==== Capture on Cancri IV ====
+[[File:Cornwell on Cancri IV.jpg|thumb|Cornwell meets with Klingons on Cancri IV]]
+However, Sarek was too injured to attend his diplomatic mission to [[Cancri IV]], a meeting with a supposed dissenting Klingon faction which could end the war, so Cornwell took Sarek's place, planning to recommend Lorca be stripped of command afterward. The mission turned out to be a trap orchestrated by Klingon [[General]] {{dis|Kol|Klingon}}, and Cornwell was captured by [[Dennas]] and [[Ujilli]]. ({{DIS|Lethe}})
+
+==== Prisoner of war ====
+Sometime later, Cornwell was kept prisoner by Kol aboard the ''[[Sarcophagus]]''. Despite weeks of torture, she refused to give up any information. [[L'Rell]] offered her services to Kol as an interrogator in exchange for a [[cloaking device]], but this was a ruse in order to get close to Cornwell. The imprisoned admiral met L'Rell when the latter arrived in her cell. At her insistence, Cornwell screamed, which she used to distract a guard away from the area. The admiral also learned that L'Rell wanted to [[defector|defect]] to the Federation in exchange for helping her escape, the Klingon having grown disillusioned with how easy her people fell in line with Kol.
+
+===== Attempted escape with L'Rell =====
+[[File:Cornwell and L'rell attempt escape.jpg|left|thumb|Cornwell and L'Rell attempt escape]]
+However, during the escape, L'Rell and Cornwell were confronted by Kol. Realizing they were unlikely to escape, Cornwell grabbed L'Rell's blade and attacked her, in order to maintain the illusion in front of Kol's men. Afterward, L'Rell hid the unconscious Cornwell in a side room &ndash; a room which, to L'Rell's horror, was filled with corpses. ({{DIS|Si Vis Pacem, Para Bellum}})
+
+==== Rescue ====
+When {{dis|Ash Tyler|Klingon}} and [[Michael Burnham]] infiltrated the ''Sarcophagus'' to place sensors on the ship to allow ''Discovery'' to detect the Klingon ship while it was cloaked, the pair picked up Cornwell's life signs and found her in the side room where she had been placed earlier. Discovering L'Rell present in the same room, Tyler began experiencing intense flashbacks, and was unable to continue the mission. Burnham went on to complete the placement of the sensor on the bridge, while Cornwell tried to bring Tyler back to reality.
+
+After Burnham successfully completed the placement of the sensors, Cornwell was beamed back to the ''Discovery'' along with Tyler, Burnham, and L'Rell. Cornwell was sent by emergency medical shuttle to [[Starbase 88]] where she underwent surgery. She was expected to make a total recovery. ({{DIS|Into the Forest I Go}})
+
+==== ''Discovery''{{'}}s return ====
+[[File:Katrina Cornwell aboard Discovery.jpg|thumb|Admiral Cornwell in temporary command of ''Discovery'']]
+{{Aquote|But ask yourself: why did you put this mission in the hands of a {{mu|Terran}}, and why the secrecy? Because you know it's not who we are."<br>"It very soon will be. We do not have the luxury of principles."<br>"'''That is all we have, Admiral!'''|[[Michael Burnham]]''' and '''Katrina Cornwell|2257|Will You Take My Hand?}}
+Following the ''Discovery''{{'}}s return from the mirror universe without Captain Lorca, Cornwell was visibly angered upon hearing of his betrayal, and upset at the presumed death of his prime universe counterpart. She assumed temporary command of the ''Discovery'' and took it to [[Starbase 1]], only to discover that the starbase had been overrun and occupied by Klingon forces. When the mirror universe version of {{mu|Philippa Georgiou}} proposed that the Federation strike the Klingon homeworld of [[Qo'noS]] directly by detonating a [[hydro bomb]] inside its mantle, leading to a [[phreatic eruption]] that would render it uninhabitable, Cornwell supported the plan, even going so far as to help Georgiou masquerade as her deceased counterpart.
+
+[[File:Discovery crew honored in Paris.jpg|thumb|Cornwell honors the crew of ''Discovery'' after the war]]
+However, upon discovering Georgiou's plan, the ''Discovery''{{'}}s crew refused to be complicit in this act of [[genocide]] and threatened [[mutiny]]. When Specialist Burnham pointed out that Cornwell was making the same mistake she herself had made just before the [[Battle of the Binary Stars]] &ndash; forgoing Starfleet principles for the sake of survival &ndash; Cornwell abandoned the plan. Instead, she authorized Burnham to give L'Rell the bomb's detonator so that L'Rell could use it as leverage to take charge of the Klingon Empire and end hostilities. Cornwell later honored the crew of the ''Discovery'' for their actions during the war. ({{DIS|The War Without, The War Within|Will You Take My Hand?}})
+
+=== Post-war ===
+==== The red bursts ====
+Some weeks following the appearance of the [[red burst]]s across the galaxy, Cornwell learned that ''Discovery'' and [[Section 31]], in spite of having the same objective (to find [[Spock]] and to find out what links him to the [[Red Angel]]), were starting to step on each other's toes at the expense of their mission. Cornwell arranged a meeting with Pike, captain of the ''Discovery'', and Leland, the Section 31 agent handling the Spock case, to force them to find common ground concerning the search for Spock. During the meeting, she made it explicitly clear that Philippa Georgiou - who had since been recruited for Section 31 - was not to be assigned to ''Discovery'' for the search. ({{DIS|Saints of Imperfection}})
+
+She later arrived aboard ''Discovery'' via shuttlecraft to interrogate Spock herself. The questioning revealed that Spock was telling the truth when he denied being a murderer, or at least that he was convinced that he was telling the truth. She also revealed to Pike that [[Admiral]] [[Patar]] was a [[logic extremist]]. She remained on board the ''Discovery'' for a mission to [[Section 31 Headquarters]]. It was there that she learned that Patar, and most of Section 31's leadership, had been killed by [[Control]]. ({{DIS|Project Daedalus}})
+
+She was still on board during a joint mission between ''Discovery'' and [[NCIA-93]] to [[Essof IV]] to capture the Red Angel. ({{DIS|The Red Angel}})
+
+==== Death ====
+Cornwell died in the line of duty in [[2258]], during a pitched battle against Control. After a torpedo, fired from Control's fleet, lodged itself in the hull of the {{USS|Enterprise|NCC-1701}}, Cornwell attempted to disable the torpedo. However, the attempt was unsuccessful, and Cornwell was forced to seal the blast doors from the inside. The torpedo detonated, killing Cornwell and causing considerable damage to the ''Enterprise'', but Cornwell's sacrifice prevented the device from destroying the ship outright. ({{DIS|Such Sweet Sorrow, Part 2}})
+
+== Legacy ==
+In [[3195]], she was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+{{bginfo|On the wall, her rank was given as [[admiral]].}}
+
+== Key dates ==
+* Between [[2256]] and [[2257]]: Orders the USS ''Enterprise'' to sit out the Federation-Klingon war
+* [[2257]]:
+** Temporarily assumes command of the {{USS|Discovery}} after its return from the [[Mirror universe|mirror universe]]. Later gives commands to {{mu|Philippa Georgiou}}.
+* [[2258]]:
+** Temporarily assumes command of the {{USS|Enterprise|NCC-1701}} before transferring command back to Christopher Pike
+** Dies during the [[Battle near Xahea]], sacrificing herself in order to prevent the ''Enterprise'' from being completely destroyed by an undetonated [[photon torpedo]].
+
+== Memorable quotes ==
+"''I can't leave Starfleet's most powerful weapon in the hands of a broken man.''"<br>
+"''Don't take my ship away from me. She's all I got. Please, I'm begging you.''"
+:- '''Katrina Cornwell''' and '''Gabriel Lorca''', on Lorca's ability to command the USS ''Discovery'' ({{DIS|Lethe}})
+
+
+"''The ''Discovery''{{'}}s been through&ndash; an inconceivable ordeal.''"<br>
+"''Then where the hell is her commanding officer?''"<br>
+"''Captain {{mu|Gabriel Lorca|Lorca}}&ndash; is dead.''"
+:- '''Sarek''' and '''Katrina Cornwell''' ({{DIS|The War Without, The War Within}})
+
+
+"''Bastard! The [[Gabriel Lorca|Lorca]] I came up with was measured, he was reasoned. I couldn't have imagined...''"<br>
+"''That Lorca was an impostor from [[Mirror universe|an alternate universe]] was not the most obvious conclusion. We were all deceived.''"
+:- '''Katrina Cornwell''' and '''Sarek''', on Lorca's true colors ({{DIS|The War Without, The War Within}})
+
+
+"''You sat out the war because if we'd lost to the Klingons, we wanted the best of Starfleet to survive. And as this conversation makes clear, that was you... and all you represent.''"<br>
+"''Thank you.''"<br>
+"''You're welcome. Now, will you get off my ass so we can get back to work?''"
+:- '''Cornwell''' and '''Pike''', on why the ''Enterprise'' was kept out of the war ({{DIS|Project Daedalus}})
+
+
+"''Admiral, we have a solution.''"<br>
+"''I'm cringing already.''"
+:- '''Leland''' and '''Cornwell''' on capturing the Red Angel ({{DIS|The Red Angel}})
+
+
+"''And Chris? Whatever your path may be, you can handle it.''"
+:- '''Katrina Cornwell'''{{'}}s last words to Christopher Pike ({{DIS|Such Sweet Sorrow, Part 2}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+** {{e|Choose Your Pain}}
+** {{e|Lethe}}
+** {{e|Si Vis Pacem, Para Bellum}}
+** {{e|Into the Forest I Go}}
+** {{e|The War Without, The War Within}}
+** {{e|Will You Take My Hand?}}
+** {{e|Saints of Imperfection}}
+** {{e|Project Daedalus}}
+** {{e|The Red Angel}}
+** {{e|Such Sweet Sorrow}}
+** {{e|Such Sweet Sorrow, Part 2}}
+</div>
+
+=== Background information ===
+Cornwell was portrayed by actress [[Jayne Brook]].
+
+The first name "Katrina" was initially only mentioned in the [[Netflix]] German voice dubbing list for {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}, but was first spoken in the following episode, {{e|Choose Your Pain}}.
+
+In the {{after|Choose Your Pain|fourth episode}} of {{s|AT}}, shown after "Choose Your Pain", showrunners [[Gretchen Berg]] and [[Aaron Harberts]] mentioned that Cornwell is a psychiatrist by training, who is not only old friends with Lorca, but is assessing him as she supervises him, and is worried about him.
+
+When asked how Cornwell would handle [[Saru]]'s "break from reality" in {{e|Si Vis Pacem, Para Bellum}}, Jayne Brook commented that the admiral would try to talk Saru down slowly rather than threaten to remove him from serving on his ship. Brook went on to say, "''I think that she would give him time. I think she's a measured person who gives people the space, or wants to give them the space, to heal, and to observe herself. I think she would observe him and give him time.''" ({{AT|Si Vis Pacem, Para Bellum}})
+
+Dialog in {{e|Choose Your Pain}} and {{e|Lethe}} further implies that Cornwell had the title of [[doctor]].
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+
+{{DEFAULTSORT:Cornwell, Katrina}}
+[[ca:Katrina Cornwell]]
+[[cs:Katrina Cornwellová]]
+[[de:Katrina Cornwell]]
+[[es:Katrina Cornwell]]
+[[fr:Katrina Cornwell]]
+[[pt:Katrina Cornwell]]
+[[ru:Катрина Корнуэлл]]
+[[Category:Humans]]
+[[Category:Starfleet flag officers]]
+[[Category:Starfleet personnel (23rd century)]]

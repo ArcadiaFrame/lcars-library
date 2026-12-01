@@ -1,0 +1,74 @@
+id: source.memory-alpha-andoria
+type: source
+title: 'Memory Alpha: Andoria'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-andoria
+    revision_id: 3505029
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Andoria
+    url: https://memory-alpha.fandom.com/wiki/Andoria
+    revision_id: 3505029
+    retrieved: '2026-12-01'
+    pageid: 389
+    timestamp: '2026-08-26T15:00:38Z'
+    categories:
+    - Andoria
+    - Homeworlds
+    - Mirror universe
+    - Moons
+    redirects_from:
+    - Andor
+    - Andor (mirror)
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Andoria
+        aka: Andor
+        orbital: Andoria.jpg
+        surface: Andorian surface.jpg
+        type: Moon
+        species: Andorians Aenar
+        location: In orbit of a a gas giant; Andorian system; Andorian space; Andorian sector; Beta Quadrant; ~11
+          light years from Sol
+        affiliation: Andorian Empire; Coalition of Planets; United Federation of Planets (3196); Emerald Chain (3189)
+        status: Habitable
+        datestatus: '3196'
+    sections:
+    - History
+    - Mirror universe
+    - Alternate timeline
+    - Climate and geography
+    - Points of interest
+    - Flora and fauna
+    - Stellar cartography
+    - Appendices
+    - Background information
+    - Depiction on Enterprise
+    - Reference material
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Andoria", revision 3505029
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/andoria.wiki

@@ -1,0 +1,69 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Katrina Cornwell", revision 942673. https://memory-beta.fandom.com/wiki/Katrina_Cornwell?oldid=942673
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}
+{{characterbox
+| type = fed
+| Character Name = Katrina Cornwell
+| Image = katrinaCornwell.png
+| Caption = Admiral Cornwell in December 2256.
+| Name = Katrina Cornwell
+| Nickname = Kat, Doc
+| Species = [[Human]]
+| Gender = female
+| Hair Color = brown
+| Died = [[2258]]
+| Affiliation = [[Federation]], [[Starfleet]], [[Section 31]]
+| Marital Status = single
+| Occupation = [[flag officer]]/[[doctor]]
+| FinalAssign = {{uSS|Enterprise|NCC-1701}} 
+| Rank = [[vice admiral]]
+| Insignia = [[file:dIS vice adm insignia.png|110px]]
+}}
+[[Vice Admiral]] '''Katrina Cornwell''' was a [[23rd century]] [[human]] woman, a [[Starfleet]] [[flag officer]] and [[psychiatrist]] in the [[2250s]] [[decade]]. ({{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+==Biography==
+In [[2256]], Cornwell attempted to relieve {{mu|Gabriel Lorca}} due to lingering trauma from his time as prisoner of the klingons and from his previous time in the [[Mirror universe|Terran universe]] unknown to Cornwell.({{e|DSC|{{ed|Lethe}}|The War Without, The War Within}})
+
+In 2257 Cornwell held a leadership role within [[Section 31]], with both [[Leland]] and [[Captain]] [[Christopher Pike]] reporting to her. ({{e|DSC|Saints of Imperfection}})
+
+Admiral Cornwell died when she manually sealed a bulkhead to prevent a torpedo lodged in the hull of the {{USS|Enterprise|NCC-1701}} from destroying the ship. Her sacrifice allowed the damage from the torpedo's detonation to be contained, and minimized casualties from the torpedo detonation. ({{e|DSC|Such Sweet Sorrow}}) 
+
+==Appendices==
+===Connections===
+{{section 31 members}}
+
+===Appearances and references===
+====Appearances====
+;[[2256]]
+* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}{{1st}}
+* {{e|DSC|Choose Your Pain}}
+* {{e|DSC|{{ed|Lethe}}}}
+* {{e|DSC|Si Vis Pacem, Para Bellum}}
+* {{e|DSC|Into the Forest I Go}}
+;[[2257]]
+* {{e|DSC|The War Without, The War Within}}
+* {{e|DSC|Will You Take My Hand?}}
+* {{c|DSC|Captain Saru}}
+* {{e|DSC|Saints of Imperfection}}
+* {{e|DSC|Project Daedalus}}
+* {{e|DSC|The Red Angel}}
+;[[2258]]
+* {{e|DSC|Such Sweet Sorrow}}
+
+===External link===
+* {{memoryalpha}}
+*{{sttimelineswiki|Cornwell|{{PAGENAME}}}}
+
+{{DEFAULTSORT:Cornwell, Katrina}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:psychiatrists]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet admirals]]
+[[category:starfleet flag officers]]
+[[category:2258 deaths]]
+[[category:starfleet casualties]]
+[[category:22nd and 23rd century births]]
+[[Category:Section 31 associates]]

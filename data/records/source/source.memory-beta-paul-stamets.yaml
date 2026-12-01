@@ -1,0 +1,86 @@
+id: source.memory-beta-paul-stamets
+type: source
+title: 'Memory Beta: Paul Stamets'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-paul-stamets
+    revision_id: 983035
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Paul Stamets
+    url: https://memory-beta.fandom.com/wiki/Paul_Stamets
+    revision_id: 983035
+    retrieved: '2026-12-01'
+    pageid: 113146
+    timestamp: '2026-11-21T16:53:30Z'
+    categories:
+    - Articles with spoilers
+    - Humans
+    - Humans (23rd century)
+    - Humans (32nd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from reference works
+    - Starfleet Medal of Honor recipients
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (32nd century)
+    - Starfleet science officers
+    - Starfleet sciences personnel
+    - Time travellers
+    - USS Discovery personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: male
+        affiliation: Federation, Starfleet
+        other relatives: (uncle), (aunt)
+        occupation: astromycologist, Starfleet officer
+        assign: research engineer, USS Discovery
+        rank: lieutenant commander
+        insignia: ''
+        temporal displacement: 2258–3189
+        mother: His mother
+        father: His father
+        sibling(s): An older sister
+        marital status: Married
+        spouse(s): Hugh Culber
+    sections:
+    - Biography
+    - Quotes
+    - Appendices
+    - Connections
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Paul Stamets", revision 983035
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/paul-stamets.wiki

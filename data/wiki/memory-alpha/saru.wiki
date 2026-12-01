@@ -1,0 +1,299 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Saru", revision 3514893. https://memory-alpha.fandom.com/wiki/Saru?oldid=3514893
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Saru, 3191.jpg
+|caption       = Saru in 3191
+|tab           = 3191
+|image2        = Saru in 2256.jpg
+|caption2      = Saru in 2256
+|species       = [[Kelpien]]
+|affiliation   = [[United Federation of Planets]]
+|rank          = [[Admiral]]
+|occupation    = [[Ambassador]]
+|status        = Active
+|datestatus    = 3191
+|born          = Before [[2230s]], [[Kaminar]]
+|father        = [[Aradar]]
+|mother        = [[Saru's mother 001|Saru's mother]]
+|sibling       = [[Siranna]] ([[sister]])
+|relative      = [[Su'Kal]] ([[legal ward]])
+|mstatus       = Married
+|spouse        = [[T'Rina]]
+|actor         = [[Doug Jones]]
+|tab2          = 2256
+|tab3          = 2239
+|image3        = Saru looks into the sky-cropped.jpg
+|caption3      = Saru in 2239}}
+{{mirror disambiguation|Saru (mirror)}}
+{{aquote|It is well known that my species has the ability to sense the coming of [[death]]. I do not sense it today. I may not have all the answers; however, I do know that I am surrounded by a team I trust. The finest a captain could ever hope to command. {{mu|Gabriel Lorca|Lorca}} abused our idealism. And make no mistake, ''[[USS Discovery|Discovery]]'' is no longer Lorca's; she is ours. And today will be her maiden voyage. We have a duty to perform and we will not accept a [[no-win scenario]]. You have your orders. On your way.|Saru''' to the crew of the ''Discovery'''''|2257|What's Past Is Prologue}}
+
+Ambassador '''Saru''' was a [[male]] [[Kelpien]] and former [[Starfleet]] [[officer]] from [[Kaminar]] who lived during the mid-[[23rd century]]. The first Kelpien to have voluntarily left his [[homeworld]], and the first of his species to enter Starfleet service, Saru served aboard at least two [[Federation]] [[starship]]s, the {{USS|Shenzhou}} and the {{USS|Discovery}}, and served through much of the {{dis|Federation-Klingon War|2256-57}} of [[2256]]-[[2257|57]]. On more than one occasion, he [[Acting captain|took command]] of the ''Discovery'' in place of the [[captain]], [[Gabriel Lorca]]. Saru eventually took command permanently, albeit as acting captain, after Lorca surreptitiously took the ''Discovery'' into the [[mirror universe]], where it was discovered that Lorca was in fact his [[Gabriel Lorca (mirror)|mirror counterpart]]. ({{DIS|Choose Your Pain|Despite Yourself|What's Past Is Prologue}})
+
+Following ''Discovery''{{'}}s escape from the mirror universe and Lorca's death, Saru commanded the vessel's mission to [[Qo'noS]] in mid-[[2257]], where it successfully forced a truce with the [[Klingon]]s. For his part in ending the war, Saru was awarded the [[Starfleet Medal of Honor]], the first Kelpien to be so honored. ({{DIS|The War Without, The War Within|Will You Take My Hand?}})
+
+==Early life==
+[[File:Saru on Kaminar.jpg|Saru|thumb|Saru in his village on Kaminar]]
+{{aquote|I saw hope, in the stars. It was stronger than fear. And I went towards it.|Saru|2239|The Brightest Star}}
+In his youth, Saru lived an [[agrarian society|agrarian life]] on his home [[planet]] [[Kaminar]], with his sister, [[Siranna]], and father, [[Aradar]]. Saru and his family were scared of the [[Ba'ul]]'s watchful eye, as it took Kelpiens as they experienced the ''vahar'ai''. ({{ST|The Brightest Star}})
+
+Saru remembered listening to [[children's story|children's stories]] told by village [[elder]]s around a fire, including one about a [[kelp]] [[monster]]. ({{DIS|Su'Kal}})
+
+Though discouraged by his father, Saru contemplated his people's place in the universe and questioned the ritual sacrifice of his people to the Ba'ul. On one occasion, Aradar instructed Saru to dispose of debris fallen from the [[Ba'ul ship]]. Saru instead built an interstellar [[communicator|communications device]], identified by [[Lieutenant]] [[Philippa Georgiou]] as the first of his species to show the technical capability of doing so. ({{ST|The Brightest Star}})
+
+[[File:Georgiou and Saru board SHN 03.jpg|thumb|Saru follows Georgiou to the stars, expecting to never see his people again.]]
+After corresponding with Saru, Georgiou was given special permission by [[Starfleet]] to retrieve Saru. As his people were a [[pre-warp civilization]], Saru accepted the caveat that he could never return (and potentially [[Cultural contamination|contaminate]] his culture) and departed with Georgiou for the {{USS|Archimedes|23rd century}}. ({{ST|The Brightest Star}}; {{DIS|The Sound of Thunder}}) He took with him a handful of [[seed]]s and a [[Kelpien knife|knife]] that had belonged to his sister. ({{DIS|An Obol for Charon}})
+
+After being granted [[refugee]] status by the Federation, Saru was processed at [[Starbase 7]], where he saw for the first time a diversity of [[lifeform]]s. Listening to their stories and aspirations, Saru resolved to join Starfleet to help those in need, as he had been helped. ({{DIS|An Obol for Charon}})
+
+==Starfleet career==
+Saru was the first Kelpien to join Starfleet. ({{DIS|The Vulcan Hello}}) As such, he felt pressured to perform well, which led him to attempt to learn 94 Federation [[language]]s to the detriment of his personal health. ({{DIS|New Eden|An Obol for Charon}}) He had a [[first contact specialist]] qualification. ({{DIS|Si Vis Pacem, Para Bellum}})
+
+=== Science officer of the USS ''Shenzhou''===
+[[File:Saru, 2249.jpg|thumb|Saru at his post aboard the ''Shenzhou'']]
+{{aquote|[[Earth|Your world]] has [[food chain]]s. [[Kaminar|Mine]] does not. Our species map is binary; we are either predator or prey. [[Kelpien|My people]] were {{dis|hunter|occupation|hunted}}, [[breeder|bred]], [[agriculture|farmed]]... we are your [[livestock]] of old. We were biologically determined for one purpose, and one purpose alone &ndash; to sense the coming of [[death]]. I sense it [[Battle of the Binary Stars|coming now]].|Saru''', to Michael Burnham'''|2256|The Vulcan Hello}}
+In [[2249]], Saru had obtained the rank of [[lieutenant]] and was serving in the [[sciences division]] aboard the {{USS|Shenzhou}} under [[Captain]] Philippa Georgiou as a [[bridge officer]]. He was present when [[Michael Burnham]] arrived on the [[starship]]. ({{DIS|Battle at the Binary Stars}})
+
+By [[2256]], he had been [[promote]]d to [[lieutenant commander]] and worked as the ship's [[chief science officer]]. ({{DIS|The Vulcan Hello}})
+
+That year, Saru participated in the [[Battle of the Binary Stars]], and later evacuated the ''Shenzhou'' with the remaining crew after the death of Captain Georgiou. ({{DIS|Battle at the Binary Stars}})
+
+===The Federation-Klingon War===
+==== First officer of the USS ''Discovery''====
+[[File:Saru, 2256.png|left|thumb|Saru stands watch on the bridge of ''Discovery'']]
+About six months later, Saru had been promoted to [[commander]], transferred to the [[command division]], and made [[first officer]] of the {{USS|Discovery}} under {{mu|Gabriel Lorca}}.
+
+When the prison transport shuttle carrying the disgraced former Starfleet officer Michael Burnham was brought aboard the ''Discovery'' for repairs, Saru escorted the former officer to engineering so that she would work as a "data cruncher" under Lieutenant [[Paul Stamets]].
+
+When the {{USS|Glenn}}, the ''Discovery''{{'}}s [[sister ship]], suffered a catastrophe, Saru spoke up in Burnham's defense, describing her as the "''smartest Starfleet officer [he] had ever met.''" ({{DIS|Context Is for Kings}})
+
+[[File:Saru contacts Pahvans.jpg|thumb|Saru comes in contact with the Pahvans]]
+According to Saru, Kelpiens lived in a state of constant [[fear]] from the moment of [[birth]]. Saru may have been the first of his species to have this alleviated, as after encountering the native energy lifeforms of [[Pahvo]], he briefly experienced relief from this state while on the planet. He became so desperate to continue experiencing this lack of fear that he proceeded to first deceive, and then attack his fellow officers in an attempt to keep the planet out of the Federation-Klingon war. These actions eventually led to the Pahvans withdrawing their influence on him, as they came to believe it was generating disharmony among their Starfleet guests. ({{DIS|Si Vis Pacem, Para Bellum}})
+
+==== Mirror universe and captain of USS ''Discovery'' ====
+Following the victory over [[General]] {{dis|Kol|Klingon}} and the ''[[Sarcophagus]]''{{'}} destruction, Saru confirmed that the spore drive had dropped ''Discovery'' into [[Mirror universe|unknown space]]. After learning that they were in a [[parallel universe]], Saru then helped [[Cadet]] [[Sylvia Tilly]] to pose as her {{mu|Sylvia Tilly|counterpart}} after Lorca decided to have ''Discovery'' pose as the {{ISS|Discovery}}. After Lorca and Burnham boarded the {{ISS|Shenzhou}}, Saru was left in command of the ''Discovery''. ({{DIS|Into the Forest I Go|Despite Yourself}})
+
+[[File:Saru and Tilly help Stamets.jpg|thumb|left|Saru and Tilly attempt to revive Stamets]]
+Saru, along with Tilly, then found Dr. Culber dead and in the arms of Lieutenant Stamets. With Tilly, Saru agreed to use the [[mycelium spore]]s to treat and heal him. Saru then had Tyler (who had been revealed to be Klingon sleeper agent [[Voq]]) beamed back aboard the ''Discovery'' with information on the {{USS|Defiant|NCC-1764}}'s arrival to the mirror universe. Saru was able to decrypt the information on the ''Defiant'', but much of the information was redacted. When Dr. [[Tracy Pollard|Pollard]] and her medical team were unable to help Tyler/Voq, Saru then allowed [[L'Rell]] in helping Tyler/Voq in easing his pain. Saru was then contacted by Burnham to come to the {{ISS|Charon}}. ({{DIS|The Wolf Inside|Vaulting Ambition}})
+
+En route to the ''Charon'', Lt. Stamets came to and told Saru of his {{mu|Paul Stamets|counterpart}}'s damage to the [[mycelial network]] and the eventual destruction of the entire [[multiverse]]. Saru was then contacted by Burnham, who told them that Lorca was really a Terran posing as his [[Gabriel Lorca|counterpart]]. After this revelation, Saru decided to take command and destroy the ''Charon'' before it destroys the entire multiverse. Following ''Discovery''{{'}}s arrival at the ''Charon''{{'}}s coordinates, Saru then spoke with Lorca, who offered to spare him and ''Discovery''{{'}}s crew in exchange for Burnham. At first, Saru agreed. However, when Burnham and Georgiou attacked Lorca, Saru ordered ''Discovery'' to open fire.
+
+''Discovery'' was successful in disabling the ''Charon''{{'}}s shields. Saru then ordered Burnham beamed aboard prior to destroying the ''Charon''. Following the ''Charon''{{'}}s destruction, Saru and the crew then used the destruction's shock wave to return to their universe. ({{DIS|What's Past Is Prologue}})
+
+==== Return to the War ====
+Unfortunately, Saru, Stamets, and the crew then discovered that they overshot their return by nine months, by which time the war was going badly. Saru also discovered that Burnham had saved Emperor Georgiou and lied about the mirror universe Kelpiens. ''Discovery'' was then boarded by Admirals [[Shukar]], {{dis|Gorch|Admiral}}, and Cornwell, and [[Ambassador]] [[Sarek]]. At first, Saru demanded to know the reason as to why they boarded. Saru then had [[mind meld]] with the ambassador, who learned about ''Discovery''{{'}}s trip to a parallel universe, Lorca's true colors and apparent demise. Saru was debriefed on the specifics of the disastrous turn the war had taken since ''Discovery'' was seemingly destroyed, and subsequently relinquished command to Cornwell for ''Discovery''{{'}}s trip to [[Starbase 1]]. However, he sensed danger on approach, and Starbase 1 immediately turned out to be occupied by the [[House of D'Ghor]]. With several Birds-of-Prey converging on ''Discovery'' and Cornwell too shocked by this turn of events to give orders, Saru was forced to order a retreat.
+
+Saru became first officer under Emperor Georgiou, posing as her [[Philippa Georgiou|prime counterpart]], during a mission that was supposed to map Qo'noS' volcanic system for a future military strike. However, the mission turned out to ''be'' the military strike; rather than a [[mapping drone]], Georgiou had brought a [[hydro bomb]], which she intended to detonate in a volcanic vent, producing catastrophic results. After Burnham alerted him to the true mission, Saru contacted Cornwell and threatened to mutiny with Burnham if [[Starfleet Command]] did not back down. Burnham was authorized to prevent Georgiou from detonating the bomb, and handed the detonator to [[L'Rell]], who took leadership of the Klingon High Council and rapidly enacted a [[cease fire]]. Saru was awarded the [[Starfleet Medal of Honor]] for his actions, the first received by a Kelpien. Soon after, Saru led the ship on a voyage to {{dis|Vulcan|planet}} to pick up the ''Discovery''{{'}}s new commanding officer, but was sidetracked along the way to respond to a [[distress call]] from the {{USS|Enterprise|NCC-1701}}. ({{DIS|What's Past Is Prologue|The War Without, The War Within|Will You Take My Hand?}})
+
+===Post War===
+====The Red Bursts====
+Saru met with the ''Enterprise''{{'}}s [[CO]], Captain [[Christopher Pike]], along with Commander [[D. Nhan|Nhan]] and Lieutenant [[Evan Connolly]]. He was told that Pike would be taking command of ''Discovery'' under [[Starfleet]] [[General Orders and Regulations|Regulation 19, Section C]] in order to investigate seven [[red burst]]s that had appeared. Saru believed the red bursts could be either temporal anomalies or [[black hole]]s. As the ''Discovery'' investigated the first red burst, they found the {{USS|Hiawatha}} on a [[interstellar asteroid]]. Saru kept ''Discovery''{{'}}s shields down to ensure that the landing party and the ''Hiawatha''{{'}}s crew were able to beam back. After Burnham was beamed back, Saru had piece of the asteroid brought into ''Discovery''{{'}}s shuttle bay and ''Discovery'' left the system. Saru and Captain Pike agreed to a "joint custody" of ''Discovery'' for the duration of the investigation. ({{DIS|Brother}})
+
+Saru convinced Pike to use the spore drive to reach the second burst, knowing Starfleet would allow it. Saru was left in command of ''Discovery'' as Pike and his landing party investigated a distress signal from a [[White Church|white]] [[church]] at the [[New Eden]] colony on [[Terralysium]]. During this time, Saru warned Ensign Tilly that her reckless behavior could endanger her position in the Command Training program. ({{DIS|New Eden}})
+
+==== The ''Vahar'ai'' ====
+As ''Discovery'' tracked down Lt. Spock's shuttle, Saru began to feel the early effects of [[Vahar'ai]]. Saru believed he would need to be killed due to the madness brought on by Vahar'ai. However, after the {{Dis|Sphere|lifeform}} died, Saru and Burnham discovered that his [[threat ganglia]] had fallen off on its own and that he was not dying. He realized that the Ba'ul had been lying to his people for centuries. ({{DIS|An Obol for Charon}})
+
+When a third red burst was found at Kaminar, Saru was eager to tell his people the truth about Vahar'ai, despite Captain Pike's concerns. Saru and Burnham went to the surface to speak with his village priest. Upon his return, Saru found out that his father had died and his sister [[Siranna]] had becom their village priest. However, Siranna was upset that he had lived and that he was only interested in finding the Red Angel. When Saru returned to ''Discovery'', the Ba'ul contacted the ship and demanded that Saru be returned in order to maintain the Great Balance. Saru, angered by the Ba'ul's actions, refused to be returned until the Ba'ul threatened his village. Saru, over Burnham and Pike's objections beamed himself down to Kaminar.
+
+Saru was then taken to the Ba'ul's [[Ba'ul stronghold|stronghold]] along with his sister. There, Saru tried to convince the Ba'ul let his sister go to no avail. As the Ba'ul attempted to study and dissect him and his sister, Saru was able to free himself and his sister. This convinced his sister that he had truly survived vahar'ai. Saru was able to contact ''Discovery'', who told him that the Kelpiens were once the Ba'ul's predators. After hearing this, Saru and sister decided to initiate Vahar'ai in all the Kelpiens. Using the Ba'ul's own technology as he did when he contacted Captain Georgiou, Sa'ru and ''Discovery'' were able to initiate Vahar'ai in the Kelpiens. However, the Ba'ul attempted to activate their [[Ba'ul pylon|pylon]] in Kelpien villages in order to stop the Kelpiens from experiencing Vahar'ai. However, the pylons and the Ba'ul's stronghold's shield were de-activated by the [[Red Angel]]. Saru and his sister saw that the Angel was a humanoid equipped with an advanced suit way beyond current technology. Saru said goodbye to his sister, as she chose to create a new balance with the Ba'ul on Kaminar.({{DIS|The Sound of Thunder}})
+
+==== Search for the Red Angel ====
+Saru continued to assist in searching for both Lieutenant Spock and the Red Angel. However, Saru continued to feel the aftereffects of Vahar'ai when he allowed a fight between Dr. Culber and Tyler to continue on. ({{DIS|Light and Shadows|If Memory Serves}})
+
+=== 32nd century ===
+Following the [[Battle near Xahea]], Saru and 88 crewmembers took ''Discovery'' through the wormhole. ''Discovery'' was able to exit the wormhole in [[3189]] and crash-landed on [[The Colony]]. With Tilly, he was able to get help from the Colonists despite his encounter with the courier [[Zareh]]. With Burnham's and the crew's support, he became ''Discovery''{{'}}s captain. In that capacity as Captain, Saru was able to help negotiate a truce between [[United Earth]]'s [[United Earth Defense Force|Defense Force]] and [[Titan]]'s raiders under [[Wen]]. He also allowed Inspector [[Adira Tal]] to remain onboard to help them find [[Federation Headquarters]]. ({{DIS|Such Sweet Sorrow, Part 2|Far From Home|People of Earth}})
+
+When ''Discovery'' arrived at {{dis|Trill|planet}}, Saru had a dinner party for his senior officers. However, dinner was cut short by some harsh remarks by Detmer, Tilly, and Stamets. Despite this, Saru then initiated [[movie night]] for the crew in the shuttle bay. With Tal's memories, Saru and ''Discovery'' were able find [[Federation Headquarters]]. Saru, Burnahm and Tal were then brought aboard the {{USS|Federation}} and met with Starfleet's [[Commander in chief|C-in-C]], [[Fleet Admiral]] [[Charles Vance]]. Following his debriefing about ''Discovery''{{'}}s jump from 2258 to 3189, Vance told Saru that despite Kaminar's joining, the Federation went from 350 to 38 member worlds. ({{DIS|Forget Me Not|Die Trying}})
+
+==== Dark Matter Anomaly ====
+In [[3190]], Saru, known as "Great Elder" became a member of his village council. He later spoke with the [[Ba'ul]] and [[Kelpien]] [[Kaminar High Council|High Council]] about returning to the stars to assist the Federation. ({{DIS|Kobayashi Maru|Anomaly (DIS)}}) Following this and the destruction of {{dis|Kwejian|planet}}, Saru returned to ''Discovery'' to resume the role of first officer under Captain [[Michael Burnham]], remaining a member of his village council in absentia. He retained the rank of captain but asked to be addressed as simply "Saru," though he acquiesced to Burnham's suggestion of "Mr. Saru." ({{DIS|Anomaly (DIS)}})
+
+Saru worked with Commander Stamets and Dr. [[Ruon Tarka]] in studying the [[Dark Matter Anomaly]] during ''Discovery''{{'}}s evacuation of [[Radvek V]]. He allowed Tark to recreate a small version of the DMA but stopped the experiment. ({{DIS|The Examples}})
+
+==== Resignation from Starfleet ====
+In [[3191]], Saru was offered a position as a Federation [[Ambassador]], although it would require him to resign from Starfleet. In addition, [[T'Rina]] proposed to Saru, and they got engaged. Saru embarked upon one final mission with ''Discovery'' to [[Lyrek]] before officially resigning to assume his new post. Saru was subsequently replaced as first officer by [[Commander]] [[Rayner]]. ({{DIS|Red Directive|Under the Twin Moons}})
+
+== Federation Ambassador ==
+As part of his new duties, Saru attempted to soothe the fears of member worlds due to increased [[Breen]] aggression. He also became concerned about the political implications of his engagement to T'Rina, but she alleviated his concerns. ({{DIS|Jinaal}})
+
+Shortly thereafter, Saru -- who was still referred to as Captain Saru by T'Rina despite his resignation -- embarked upon a diplomatic mission near [[Breen space]], sending back a report on the [[Breen Civil War]] and the six [[Primarch]]s fighting it, helping T'Rina, Admiral [[Charles Vance]], and ''Discovery''{{'}}s crew to figure out how to proceed in negotiations with Primarch [[Ruhn]]. ({{DIS|Erigah}})
+
+When Saru returned from his mission, T'Rina revealed that ''Discovery'' was closing in on the [[Progenitor]]s' technology, but so were the Breen. With [[Moll]] having killed Ruhn, the other five Primarchs were moving to consolidate their claims to the throne, {{dis|Tahal|Breen}} in particular who was chasing down [[Ruhn's dreadnought]] with her fleet. Saru warned that this could cause panic in the worlds near Breen space who were already tense. With Tahal not responding to communication attempts and too far away for most of Starfleet to intercept in time, Saru volunteered to take a shuttle equipped with the new [[pathway drive]] in an attempt to stall Tahal. Saru cited his tactical and diplomatic experience as well as the fact that Tahal was posing a danger to his friends on board ''Discovery'', but T'Rina was reluctant to let him go out of fear for Saru's safety. ({{DIS|Lagrange Point}})
+
+Accompanied by [[Commander]] [[Nhan]], Saru intercepted Tahal and opened diplomacy with her, offering the Primarch a trade route through the [[L'Tar Nebula]] in exchange for Tahal standing down. When the Primarch refused, Saru took on a more aggressive approach that impressed Nhan, telling Tahal that as a [[Kelpien]], he was a predator and the Primarch had become his prey. Saru was already well aware that Tahal had bases in the nebula and threatened to use his connections on the worlds in the region to have them assault those bases, costing many lives but weakening Tahal's power. Determining that Saru was apparently not bluffing, Tahal called him [[insane]], but called off her fleet, although the Primarch did leave behind a scout ship to observe matters. As a part of Commander [[Rayner]]'s plan, Saru and Nhan lured the scout ship in so that ''Discovery'' could use its spore drive to send both Breen vessels to the [[galactic barrier]] where they would need decades to return from. Afterwards, Saru boarded ''Discovery'' where he took part in the discussion of what to do with the technology that had been found. Although he objected at first, Saru was the first one to agree with Burnham that letting the technology go as it was too dangerous for one person or one culture to have was the right thing to do.
+
+After the conclusion of the mission, Saru returned to Starfleet and was promoted to [[admiral]], although he continued his duties as an ambassador.
+
+Several weeks later, Saru and T'Rina were married in a beach wedding attended by all of their friends. Seeing everyone gathered, Saru was reminded of their shared ancestor in the Progenitors and how everyone was connected in the most fundamental ways. ({{DIS|Life, Itself}})
+
+== Personal interests ==
+=== Professional development ===
+As the first and potentially only Kelpien to enter Starfleet, Saru felt pressure to over-perform at Starfleet Academy and in his career. By 2257, he understood 94 languages including [[English language|English]], [[Mandarin Chinese]], [[Wolof]], [[Spanish]], and [[Russian]]. ({{DIS|New Eden|An Obol for Charon}})
+{{bginfo|It is unclear if Saru's native [[Kelpien language]] is included in the 94.}}
+
+Even while serving aboard the ''Shenzhou'', he imagined a path where First Officer Michael Burnham would be mentored by Captain Georgiou, move on to her own command, and he would take her place as Georgiou's mentee. As first officer aboard ''Discovery'', he sought to emulate the command decisions of Starfleet's most decorated captains, including Georgiou, Pike, [[Robert April]], and [[Jonathan Archer]]. ({{DIS|Choose Your Pain}})
+
+In developing his skills, Saru memorized some of the writings of [[Sun Tzu]]. ({{DIS|Such Sweet Sorrow, Part 2}})
+
+== Relationships ==
+=== Romance ===
+==== T'Rina ====
+In [[3190]], Saru began a courtship of President [[T'Rina]]. Initially neither Saru and T'Rina were anxious to allow themselves to be emotionally vulnerable but, following advice from friends and colleagues and the events of first contact with [[Species 10-C]], they decided to pursue a closeness with one another. ({{DIS|The Galactic Barrier|Species Ten-C|Coming Home}})
+
+In [[3191]], Saru and T'Rina became engaged, although Saru briefly became concerned about the political implications of their engagement. The two were eventually married. ({{DIS|Under the Twin Moons|Jinaal|Life, Itself}})
+
+{{bginfo|Doug Jones indicated in an interview following {{e|Unification III}} that he thought Saru might have "had the hots" for [[T'Rina]], though that was not the writers' original intention. {{trekmovie.com|2020/12/24/interview-doug-jones-on-the-Human-side-of-saru-and-keeping-the-captains-chair-in-star-trek-discovery}}}}
+
+=== Friendships ===
+==== Michael Burnham ====
+[[File:Burnham and saru after vaharai.jpg|thumb|Burnham relieved that Saru has survived ''vahar'ai'']]
+{{Aquote|After all this time, after everything that we have been through together, I realize now that you are my family Saru."<br>"I feel the same about you. You are the only one who knows me. You replaced the sister I had on Kaminar, [[Siranna]].|Michael Burnham''' and '''Saru|2257|An Obol for Charon}}
+Beginning in [[2249]], Saru served with Burnham for seven years aboard the ''Shenzhou''. They often disagreed with the handling of various situations, so much so that [[Captain]] Georgiou found it remarkable when they did concur. ({{DIS|The Vulcan Hello}}) Nevertheless, Saru highly esteemed Burnham's intelligence and skills. He also held a great deal of affection for her, and in fact had come to view her as a surrogate sister. ({{DIS|Context Is for Kings|An Obol for Charon}})
+
+Burnham's actions before the Battle of the Binary Stars in [[2256]] drove a rift between them. Saru had expected that, once Burnham was promoted to her own command, he would then have the opportunity to be mentored by Georgiou as she had been. After Georgiou's death, Saru was resentful of Burnham, which caused him to act coldly toward her when Lorca brought her to the ''Discovery''. The two reconciled once Saru admitted his thoughts to Burnham, and Burnham gifted him Georgiou's [[telescope]]. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry|Choose Your Pain}})
+
+==== Sylvia Tilly ====
+Tilly respected Saru as a superior officer, and asked for his recommendation to the [[Command Training Program]]. ({{DIS|The Wolf Inside}}) Upon acceptance, Tilly often worked with Saru as her CTP director. ({{DIS|New Eden}})
+
+When Tilly tended to get overexcited and ramble informally in tense situations, Saru often advised her to maintain her professionalism. ({{DIS|Light and Shadows}}) Though when appropriate, he also allowed her to do so if it helped her remain calm, such as when they hiked together to a settlement on "[[The Colony]]" in [[3189]]. ({{DIS|Far From Home}})
+
+==Key dates==
+*[[2239]]: Leaves Kaminar and joins Starfleet.
+*[[2240s]]: Assigned to the {{USS|Shenzhou}}.
+*[[2250s]] &ndash; [[2256]]: [[Chief science officer]] of the USS ''Shenzhou''.
+*2256:
+**Participates in the [[Battle of the Binary Stars]]; abandons the ''Shenzhou'' with the remaining crew after the death of Captain Georgiou.
+**Is assigned to the {{USS|Discovery}} as [[first officer]], serving under Captain {{mu|Gabriel Lorca}}.
+**Participates in helping the ''Discovery'' defeat the Klingons during the [[Attack on Corvan II]].
+**Takes charge as [[acting captain]] of the ''Discovery'' after the capture of Captain Lorca until his return.
+*[[2257]]:
+**Helps the ''Discovery'' to win a victory against {{dis|Kol|Klingon}}, destroying the ''[[Sarcophagus]]'' during the [[Battle at Pahvo]].
+**Ends up in the [[mirror universe]] after the ''Discovery''{{'}}s [[spore drive]] appears to malfunction during a jump, though this was a part of Lorca's plan, as he was actually from this universe; once again becomes acting captain of the ''Discovery''.
+**Takes over command of the ''Discovery'' on a permanent basis when Lorca is exposed as an impostor.
+**Led the ''Discovery'' on a mission to [[Qo'noS]], which resulted in the end of the war; awarded the [[Starfleet Medal of Honor]] for his actions, the first awarded to a Kelpien.
+**Continues his command of the ''Discovery'' on a voyage to {{dis|Vulcan|planet}} to pick up its new commanding officer, but is sidetracked along the way to respond to a distress call from the {{USS|Enterprise|NCC-1701}}, leading to ''Discovery'' taking [[Christopher Pike]] as interim commanding officer.
+**Undergoes ''[[vahar'ai]]'', a condition which is supposedly fatal, due to the influence of a living {{dis|sphere|lifeform}}, but survives and realizes that the [[Great Balance]] may have been a lie.
+**Returns to Kaminar and liberates the Kelpiens from the [[Ba'ul]].
+*[[2258]]:
+**Takes command of ''Discovery'' in the battle against the [[Section 31]] drone fleet.
+**Presumed dead by [[Starfleet]] after taking ''Discovery'' and her crew forward to the [[32nd century]].
+*[[3189]]:
+**Officially becomes the captain of the ''Discovery''.
+**Goes on sabbatical and returns to Kaminar to support [[Su'Kal]], who spent his entire life in a holoprogram on [[KSF Khi'eth|a derelict science ship]], leaving ''Discovery'' in [[Michael Burnham]]'s command.
+* [[3190]]:
+**After five months spent on Kaminar assisting Su'Kal, returns to ''Discovery'' to serve as Michael Burnham's first officer.
+* [[3191]]
+**Resigns from Starfleet in favor of a position as a Federation [[Ambassador]].
+**Becomes engaged to [[President]] [[T'Rina]] of [[Ni'Var]].
+**Promoted to [[admiral]]
+**Marries T'Rina.
+
+{{Discovery 1st officers}}
+{{Discovery COs}}
+
+== Appendices ==
+[[File:Saru.jpg|thumb|Doug Jones wearing "squinted" contact lenses, discarded during pilot filming]]
+=== Appearances ===
+<div class="appear">
+*{{DIS}}
+**{{e|The Vulcan Hello}}
+**{{e|Battle at the Binary Stars}}
+**{{e|Context Is for Kings}}
+**{{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+**{{e|Choose Your Pain}}
+**{{e|Lethe}}
+**{{e|Magic to Make the Sanest Man Go Mad}}
+**{{e|Si Vis Pacem, Para Bellum}}
+**{{e|Into the Forest I Go}}
+**{{e|Despite Yourself}}
+**{{e|The Wolf Inside}}
+**{{e|Vaulting Ambition}}
+**{{e|What's Past Is Prologue}}
+**{{e|The War Without, The War Within}}
+**{{e|Will You Take My Hand?}}
+**{{e|Brother}}
+**{{e|New Eden}}
+**{{e|Point of Light}}
+**{{e|An Obol for Charon}}
+**{{e|Saints of Imperfection}}
+**{{e|The Sound of Thunder}}
+**{{e|Light and Shadows}}
+**{{e|If Memory Serves}}
+**{{e|Project Daedalus}}
+**{{e|The Red Angel}}
+**{{e|Perpetual Infinity}}
+**{{e|Through the Valley of Shadows}}
+**{{e|Such Sweet Sorrow}}
+**{{e|Such Sweet Sorrow, Part 2}}
+**{{e|Far From Home}}
+**{{e|People of Earth}}
+**{{e|Forget Me Not}}
+**{{e|Die Trying}}
+**{{e|Scavengers}}
+**{{e|Unification III}}
+**{{e|The Sanctuary}}
+**{{e|Terra Firma, Part 1}}
+**{{e|Terra Firma, Part 2}}
+**{{e|Su'Kal}}
+**{{e|That Hope Is You, Part 2}}
+**{{e|Kobayashi Maru}}
+**{{e|Anomaly (DIS)}}
+**{{e|Choose to Live}}
+**{{e|All Is Possible}}
+**{{e|The Examples}}
+**{{e|Stormy Weather}}
+**{{e|...But to Connect}}
+**{{e|All In}}
+**{{e|Rubicon}}
+**{{e|The Galactic Barrier}}
+**{{e|Rosetta}}
+**{{e|Species Ten-C}}
+**{{e|Coming Home}}
+**{{e|Red Directive}}
+**{{e|Under the Twin Moons}}
+**{{e|Jinaal}}
+**{{e|Face the Strange}} {{small|(archive footage)}}
+**{{e|Lagrange Point}}
+**{{e|Life, Itself}}
+*{{ST|The Brightest Star}}
+*{{VST}}
+**{{e|Holiday Party}}
+**{{e|Holograms All the Way Down}} {{small|(hologram)}}
+**{{e|Walk, Don't Run}} {{small|(background only)}}
+</div>
+
+=== Background information ===
+Saru was played by actor [[Doug Jones]].
+
+Saru and Michael Burnham are the only two characters to appear in every episode of {{s|DIS}}'s first two seasons.
+
+Doug Jones did not have to audition for Saru, as the show was pitched to him.
+
+Saru is the second character shown to serve as first officer while holding the rank of Captain, following [[Spock]] on the {{USS|Enterprise|NCC-1701-A|-A}}.
+
+=== Apocrypha ===
+In the early novel ''[[Desperate Hours]]'' by [[David Mack]], it is claimed that Saru is from a world called Kelpia and that he was rescued from that world by Starfleet officers. Saru later appears in ''[[Fear Itself]]'' by [[James Swallow]], where his home planet is instead called [[Kaminar]]. The release of the ''Short Treks'' episode "The Brightest Star", months later, confirmed the latter name as the name of Saru's planet in canon.
+
+=== External links ===
+*{{mbeta}}
+
+{{DEFAULTSORT|Saru}}
+[[ca:Saru]]
+[[cs:Saru]]
+[[de:Saru]]
+[[es:Saru]]
+[[fr:Saru]]
+[[it:Saru]]
+[[pl:Saru]]
+[[pt:Saru]]
+[[ru:Сару]]
+[[sr:Сару]]
+[[Category:Kelpiens]]
+[[Category:USS Shenzhou personnel]]
+[[Category:USS Discovery personnel]]
+[[Category:Starfleet sciences personnel]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet flag officers]]
+[[Category:Ambassadors]]

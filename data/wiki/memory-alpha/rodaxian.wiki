@@ -1,0 +1,28 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Rodaxian", revision 3500022. https://memory-alpha.fandom.com/wiki/Rodaxian?oldid=3500022
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{Sidebar species
+| name = Rodaxian
+| image = [[File:Rodaxian.jpg]]
+| caption = [[Co'Rah]], a [[male]] Rodaxian
+| type = [[Humanoid]]
+| planet = [[Rodaxian homeworld]]
+| date = [[2262]]
+| image2 = No'Mahc.jpg
+| caption2 = [[No'Mahc]], a [[female]] Rodaxian
+}}
+The '''Rodaxians''' were a [[warp-capable]] [[humanoid]] [[species]] native to [[Rodaxian homeworld|a planet]] in the [[Rodaxian system]]. They were characterized by enlarged [[head]]s with two lobes over the [[ear]]s, pale gray [[skin]] and [[hair]], and light blue [[eye]]s. Rodaxians were known for being exacting in their [[spoken language]] and were easily offended by improper [[word]] choices; for example, an important introduction would begin with the [[phrase]] "''formal hello''".
+
+During the [[23rd century]], the Rodaxians were embroiled in a [[civil war]]. In [[2262]], the {{USS|Enterprise|NCC-1701}} was scheduled to host peace talks between the two [[faction]]s. To alleviate his [[crew]]'s {{dis|stress|biology}} beforehand, [[Captain]] [[Christopher Pike]] arranged for [[shore leave]] on [[Cesnar]], a [[planet]] with an [[intoxication|intoxicating]] [[atmosphere]]. However, under the influence of the [[gas]]es, he requested that the Rodaxians move the talks forward, leaving scant time for preparations.
+
+The Rodaxian faction leaders, [[Co'Rah]] and [[No'Mahc]], arrived at the ''Enterprise'' on [[Rodaxian starship|a starship]]. The proceedings began poorly as Pike, still partly inebriated from Cesnar, mishandled the formal kickoff [[speech]]. However, the leaders then witnessed the detonation of a [[bomb]] that had been planted on the [[shuttlecraft]] ''{{dis|Galileo|2259}}'' by a militant seeking to disrupt the talks by [[assassination|assassinating]] them. As the bomb contained rare [[quadrium]] [[particle]]s, Co'Rah and No'Mahc mistook the colorful [[explosion]] for the Rodaxian [[Formal Rite of Peace]], an ancient [[ritual]] not seen for [[generation]]s. Deeply impressed and honored, they eagerly commenced the talks. ({{SNW|Human Best Friend}})
+
+==Individuals==
+;Named
+* [[Co'Rah]]
+* [[No'Mahc]]
+;Unnamed
+* [[Unnamed Rodaxians]]
+
+[[Category:Species]]

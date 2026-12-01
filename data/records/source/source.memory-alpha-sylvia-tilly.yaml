@@ -1,0 +1,91 @@
+id: source.memory-alpha-sylvia-tilly
+type: source
+title: 'Memory Alpha: Sylvia Tilly'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-sylvia-tilly
+    revision_id: 3514166
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Sylvia Tilly
+    url: https://memory-alpha.fandom.com/wiki/Sylvia_Tilly
+    revision_id: 3514166
+    retrieved: '2026-12-01'
+    pageid: 226813
+    timestamp: '2026-09-25T17:49:12Z'
+    categories:
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - Starfleet personnel (33rd century)
+    - USS Discovery personnel
+    redirects_from:
+    - Stilly
+    - Tilly
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '3196'
+        tab2: '3189'
+        tab3: '2257'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Theoretical engineer; Instructor, Starfleet Academy
+        serial number: SFA034-0647CDT
+        status: Active
+        datestatus: 33rd century
+        born: 2233, Earth
+        mother: Siobhan
+        sibling: A stepsister
+        relative: (grandmother); Tilly's other grandmother; Tilly's cousins
+        actor: Mary Wiseman
+    sections:
+    - Early life
+    - Starfleet career
+    - USS Discovery
+    - The war
+    - Post-war
+    - 32nd century
+    - 33rd century
+    - Alternate timelines and realities
+    - Personal relationships
+    - Friendships
+    - Michael Burnham
+    - Me Hani Ika Hali Ka Po
+    - Paul Stamets
+    - May Ahearn
+    - Saru
+    - Romance
+    - Personal interests
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - References
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Sylvia Tilly", revision 3514166
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/sylvia-tilly.wiki

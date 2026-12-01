@@ -1,0 +1,25 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Cassell", revision 3496158. https://memory-alpha.fandom.com/wiki/Cassell?oldid=3496158
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{Sidebar individual
+|image=Cassell.jpg
+|species       = {{dis|Martian|prehistoric}}
+|rank          = [[Battle commander]]
+|status        = [[Deceased]]
+|datestatus    = 65 million years ago
+|actor         = [[Saffron Burrows]]
+}}
+[[Battle Commander]] '''Cassell''' was a {{dis|Martian|prehistoric}} who commanded a [[Martian warship|warship]] [[65 million years ago]]. In addition to her [[military]] training, she was also trained in [[medicine]].
+
+After the {{USS|Enterprise|NCC-1701}} was transported backwards in time from [[2262]] by an [[interstellar squall]], Cassell seized the [[starship]] for use in her people's [[war]] against the [[Dol'drm]], as per Martian [[wartime covenant]]s. At [[Captain]] [[Christopher Pike]]'s mention that they possessed [[weapon]]s, she and two [[guard]]s boarded the ''Enterprise'' to inspect them.
+
+Cassell was intrigued by the [[Federation]] as a multi-[[species]] [[alliance]] built on cooperation, which was alien to her own sensibilities born of grinding conflict. Despite her conviction that force was the only option against the Dol'drm, she was willing to entertain Pike's proposal to use Federation knowledge to communicate with them. However, upon gaining access to the ''Enterprise'' [[computer]], she also learned that the ship was from the far future, one where [[Mars]] had long been a lifeless wasteland.
+
+Using [[phasing technology]], Cassell and her guards [[stole]] the ''Enterprise''{{'}}s primary [[antimatter fuel cell]] and returned to their vessel. She then proceeded to launch the [[antimatter]] at close range towards the Dol'drm [[homeworld]] of [[Sol V]], knowingly sacrificing herself and her crew for victory in their war. The resulting [[explosion]] destroyed the [[planet]] along with Cassell's ship.
+
+Ironically, Cassell's actions would lead to the outcome she most feared. The destruction of Sol V shifted Mars' [[orbit]] farther from [[Sol]], cooling its [[atmosphere]] and eventually rendering it uninhabitable, all but ending the Martian [[civilization]]. ({{SNW|Valles Marineris}})
+
+{{bginfo|Cassell was played by [[Saffron Burrows]].}}
+
+[[Category:Martians]]

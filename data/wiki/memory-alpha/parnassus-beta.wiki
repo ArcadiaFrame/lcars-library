@@ -1,0 +1,45 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Parnassus Beta", revision 3510935. https://memory-alpha.fandom.com/wiki/Parnassus_Beta?oldid=3510935
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name        = Parnassus Beta
+| orbital     = USS Cayuga over Parnassus Beta.jpg
+| ocaption    = Parnassus Beta from orbit
+| type        = [[Planet]]
+| class       = [[Class M|M]]
+| satellites  = [[Parnassus moon]]
+| affiliation = [[Gorn Hegemony]]
+| location    = [[Parnassus system]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]
+| status      = Habitable
+| datestatus  = 2259
+| surface     = Parnassus Beta surface.jpg
+| scaption    = The surface of Parnassus Beta
+}}
+'''Parnassus Beta''' was the [[Inhabited planets|inhabited]] [[Second planets|second]] [[planet]] in the [[Parnassus system|Parnassus]] [[star system]]. This [[class M]] world was [[orbit]]ed by a single [[moon]], with several other [[planetary body|planetary bodies]] nearby. ({{SNW|Hegemony}})
+
+== Astronomical data ==
+[[File:Parnassus Beta planetary data.jpg|thumb|left|Planetary data for Parnassus Beta]]
+Parnassus Beta was located at [[coordinates]] 3480.7149, just outside [[Federation space]]. It had a [[rotation period]] of 28.5 hours and a [[revolution period]] of 402 days. Its [[mass]] was estimated to be 6.89104{{exp|24}} [[kilogram]]s and its age at 7.078 billion years. Its [[atmosphere]] was composed of 79% molecular [[nitrogen]], 19% molecular [[oxygen]], 0.9% [[argon]], 0.6% [[carbon dioxide]], 0.4% [[water vapor]], and trace amounts of [[methane]] and [[nitrous oxide]]. The surface had a mean [[temperature]] of 14.8 [[degree]]s [[Celsius]] and 69% [[water]] coverage. The planet harbored indigenous [[Carbon-based lifeform|carbon-based]] [[plant]] and [[animal]] life. ({{SNW|Hegemony}})
+
+== History ==
+[[File:Parnassus Beta colony.jpg|thumb|left|The colony on Parnassus Beta]]
+In the [[23rd century]], Parnassus Beta was the site of a [[Human]] [[colony]] with a [[population]] of five thousand. Their settlement was designed to resemble a small [[town]] in the old [[Midwest]]ern [[United States]]. The [[Parnassian]]s were reluctant to join the [[United Federation of Planets]] due to concerns of drawing attention from the Federation's adversaries.
+
+In [[2259]], the {{USS|Cayuga}} was assigned to assist in stabilizing the colony's [[agricultural]] crop and providing [[vaccination]]s. During the [[mission]], the ''Cayuga'' was attacked and destroyed without warning by the [[Gorn]]. The Gorn deployed an [[interference field]] on the surface that blocked all [[scan]]s, [[transporter]]s, and [[communication]]s on and around the planet. With the colony overrun by Gorn [[hatchling]]s, [[Captain]] [[Marie Batel]], a few ''Cayuga'' crew members, and several hundred colonists managed to shelter inside a [[diner]].
+
+Around the same time, the {{USS|Stardiver}} was also attacked by the Gorn in the neighboring [[Shangdi system]]. The sole surviving crew member, [[Lieutenant jg]] [[Montgomery Scott]], reached Parnassus Beta on a [[shuttle]] and joined Batel's group.
+
+[[File:USS Cayuga wreckage.png|thumb|Wreckage of the ''Cayuga'' over Parnassus Beta]]
+After destroying the ''Cayuga'', the Gorn transmitted a message to [[Starfleet Command]] demarcating a border through the system, with Parnassus Beta on their side. The {{USS|Enterprise|NCC-1701}} had just arrived at the planet, but was ordered not to cross the line lest they trigger a [[war]]. [[Captain]] [[Christopher Pike]] decided to deploy a team surreptitiously to the colony by disguising a shuttle as a piece of falling [[debris]], and was able to make contact with the survivors.
+
+Meanwhile, [[Lieutenant]] [[Spock]], in an [[EV suit]], attached [[retro rocket]]s to the wrecked ''Cayuga'' [[saucer section]] so as to nudge it out of orbit on a trajectory to crash into the Gorn's interference field emitter. In the process, he discovered [[Nurse]] [[Christine Chapel]] still alive inside. Once the field was disabled, the ''Enterprise'' beamed Pike, Batel, Spock, Scott, and Chapel aboard, though the remaining colonists and [[Starfleet]] personnel on Parnassus Beta were taken by the Gorn. The ''Enterprise'' then came under fire by three [[Gorn hunter]]s and a [[Gorn destroyer]], with more Gorn reinforcements en route. ({{SNW|Hegemony}})
+
+The ''Enterprise'' later rescued several hundred colonists from the Gorn, as well as the captured Starfleet personnel. ({{SNW|Hegemony, Part II}})
+
+== Inhabitants ==
+* [[Parnassus Beta inhabitants]]
+
+{{bginfo|Scenes on this planet were filmed on a [[Pickering backlot|backlot]] in Pickering, Ontario, originally built for the [[Amazon Prime Video]] series ''Reacher''. ''{{TrekMovie.com|/2023/08/10/recap-review-star-trek-strange-new-worlds-scares-up-a-season-finale-with-hegemony}}''|This planet and many of the stores in the colony are named after mountains in Greece: Mount Parnassus, Mount [[Ainos Barbershop|Ainos]], Mount [[Giona Mercantile|Giona]], Mount [[Kyllini Bakery|Kyllini]], Mount [[Lapithas Market|Lapithas]], and Mount [[Lykaion Cafe|Lykaion]].}}
+
+[[Category:Planets]]
+[[Category:Colonies]]

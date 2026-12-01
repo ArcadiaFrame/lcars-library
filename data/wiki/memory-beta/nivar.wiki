@@ -1,0 +1,201 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Ni'Var", revision 982078. https://memory-beta.fandom.com/wiki/Ni'Var?oldid=982078
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried|Vulcan}}{{mirror counterpart1|Vulcan (planet)}}{{planetInfobox
+| type = fed
+| Planet Name = Vulcan{{bsmall|Ni'Var}}
+| Image = vulcan-Decipher.jpg
+| altimage = vulcan.jpg
+| altcaption = '''Vulcan''' from [[orbit]] in [[2154]].
+| Caption = [[Planet]] image.
+| Alternate name = Minshara, Vulcan II, Vulcanis A II, T'Khasi, Ti'Valka'ain, 40 Eridani A II, Nevasa II, Ni'Var
+| Classification = [[arid world]], [[class M planet]]
+| Affiliation = [[Federation]], [[Confederacy of Vulcan]]
+| Location = [[Vulcan system]], [[Vulcan sector]], [[the galaxy]]'s [[Beta Quadrant]]
+| Moons = none, locked in [[trojan orbit|double orbit]] with [[T'Khut]]
+| Gravity = 1.4 [[G]]
+| Length of day = 24 [[hour]]s
+| Species = [[Vulcan]]s, [[Romulan]]s, [[Romulo-Vulcan]]s, [[underlier]]s
+| Warp = yes
+| Population = 7 billion ([[2285]]); 4.9 billion ([[2370s]]); 0 ([[Kelvin timeline]])
+| Capital = [[ShiKahr]]}}
+'''Ni'Var''' (also known as '''Vulcan'''/'''Vulcanis A II''', '''Nevasa II''' or '''40 Eridani A II''') is a [[planet]], the [[second planet]] in the [[40 Eridani]] [[star]] [[system]], in [[orbit]] of the [[star]] [[40 Eridani A]]. A [[class M]] [[desert]] planet, Vulcan is inhabited by the [[Vulcan]] [[civilization]], who refer to their world as '''T'Khasi''', '''Minshara''' or '''Ti-Valka'ain''', and later their distant cousins, the [[Romulan]] people, who left in a mass exodus at the time of [[Surak]] and later returned after the centuries-long work of the [[Unification movement|reunification movement]] that both sides established bore fruit, whereupon the planet was renamed. In addition, since the latter returned, the planet also served as home for a significant population of [[Romulo-Vulcan]] [[hybrid]]s descended from both races.
+
+==History and specifics==
+As the Vulcan [[homeworld]], Vulcan was the capital planet of the [[Confederacy of Vulcan]], and a founding world in both the [[Coalition of Planets]] and [[United Federation of Planets]]. ({{rpg|Last Unicorn RPG|The Way of Kolinahr|Planets of the UFP}}; {{rpg|Decipher RPG|Aliens}}; {{r|ST|Star Charts|The Worlds of the Federation}}; {{n|ENT|{{nd|Kobayashi Maru}}}}) 
+
+Following the [[Romulan Supernova]] of [[2387]] and prior to the [[32nd century]], [[Romulan]]s settled on the planet after the successul [[unification movement|Reunification]]. The joined inhabitants renamed their world to '''Ni'Var'''. ({{e|DSC|Unification III}})
+
+This world is known as '''''vulqan''''' to speakers of [[Klingonese]]. ({{r|ST|The Klingon Dictionary}})
+
+===Astrometrics===
+[[file:vulcan system.jpg|thumb|left|The [[vulcan system|Vulcan star system]].]]
+Vulcan orbits [[40 Eridani A]], known as [[Nevasa]] to the Vulcans, the primary orange [[K class star]] in the trinary [[Vulcan system]]. The other two stars in the system, [[40 Eridani B]] and [[40 Eridani C|C]], blue and red dwarfs respectively, co-orbited the A star at some distance and were not immediately visible in the Vulcan sky. ({{r|ST|The Worlds of the Federation|Star Charts}}; {{n|TOS|sub=Vulcan's Soul|{{nd|Exodus}}}}; {{rpg|Decipher RPG|Aliens}})
+:''The {{r|ST|Star Trek Maps}} identified the system's first world as the planet Vulcan itself, omitting all references to additional planets beside Vulcan's sister world. While most other licensed sources mention Vulcan as the second planet, some (such as {{rpg|FASA RPG|The Federation}}) refer to it as the third world, although this is an understandable notation as Vulcan is locked in orbit with third planet [[T'Khut]]). The {{r|ST|Spaceflight Chronology}} mentions Vulcan as the third planet, but contradicts [[canon]] in stating that Vulcan is located at [[Epsilon Eridani]]. Likewise, the ''[[Star Trek Online]]'' website's defunct Points of Interest section stated that Vulcan is located in the [[Sirius]] system, though ''STO'' itself uses the 40 Eridani location. All other sources since {{r|ST|Star Fleet Technical Manual}} agree that 40 Eri is the system.''
+
+Vulcan's orbital period (year) is 203 days long. {{minicite}} According to another source, Vulcan has an orbital radius of 0.56 [[Astronomical unit|AU]], giving it a period of 177.6 standard days. However, the Vulcan calendar has set the Vulcan year to be about 1.5 times that, or 266.4 standard days. ({{n|DTI|Watching the Clock}})
+
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Vulcan vicinity.]]
+Vulcan has no moon, but did have a number of nearby planets, most notably [[T'Khut]], with which it shares an orbit around a common center of gravity; the two worlds were a mere 149,895.3579 [[kilometer]]s apart, and T'Khut would fill the sky of the single hemisphere of Vulcan it was visible from due to the planets being tidally locked. ({{e|TOS|The Man Trap}}; {{r|ST|The Worlds of the Federation}}; {{n|TOS|{{nd|Sarek}}}})
+
+T'Khut itself does have a moon, called [[T'Rukhemai]], home of the [[Vulcanis Lunar Colony]]. ({{n|TOS|{{nd|Sarek}}}}; {{e|VOY|{{dis1|Unimatrix Zero|episodes}}}}; {{n|VOY|Pathways}})
+
+Also passing near enough in its orbit that Vulcan can be clearly seen in the sky was the icy planet {{dis|Delta Vega|Vulcan system}}. ({{m|TOS|{{dis1|Star Trek|2009}}}}; {{c|TOS|Nero, Number Four}})
+
+[[file:explored Galaxy.jpg|thumb|Vulcan on the [[explored galaxy]] map.|alt=|left]]
+Vulcan was noted on [[star chart]]s of [[the galaxy]]'s explored regions in the [[23rd century|23rd]] and [[24th century|24th centuries]], in an area of the projection also containing [[Sirius]], [[Altair VI]] and [[Aldeberan]]. ({{m|TOS|The Undiscovered Country}}, {{e|TNG|{{ed|Conspiracy}}|The Measure of a Man|The Emissary|The Mind's Eye|The Game}}, {{e|DS9|In the Hands of the Prophets|Cardassians}})
+
+===Environment===
+[[file:vulcan 2137.jpg|thumb|[[Vulcan's Forge]], ''circa'' [[2137]].]]
+Vulcan is a harsh, desert planet with barely a quarter of its surface area containing water. It possesses a thin atmosphere and high gravity (1.4 G). ({{rpg|Decipher RPG|Aliens}}) Furthermore, solar radiation is noted to be much higher when compared to other M-class planets such as Earth. ({{n|TOS|Captain's Glory}})
+
+Vulcan has three primary continents called [[Na'nam]], [[Han-shir]] and [[Xir'tan]]. The first are enormous land masses that were divided into various provinces while the third was an island somewhat larger than the [[Earth]] continent of [[Australia]]. ({{rpg|Last Unicorn RPG|The Way of Kolinahr: The Vulcans}}) Due to the strong tidal forces brought about by the planet's interaction with T'Khut Vulcan was highly volcanically active. This generates a number of impressive lava spectacles, such as the [[Fire Plains]]. ({{ss|ST|sub=New Worlds, New Civilizations|Tempered by the Forge}}; {{e|ENT|Home}}) Around four to five billion years ago, Vulcan was a highly geologically active environment. ({{n|TOS|Firestorm}})
+
+Furthermore, there are frequent [[energy]] discharges in the air that shimmered in the red sky in a region near the {{dis|Gateway|Vulcan}} where there was an area that had a distorted magnetic field as a result of Vulcan's ancient atomic wars. This serves as a form of third magnetic pole that disrupted most electrical as well as transtator currents in the region that are instead absorbed energy leak out into the wind. This is responsible for creating the spectacular lightning displays that are often seen in the clouds of sand. ({{n|TOS|Captain's Glory}})
+
+Vulcan's [[geology]] and desert environment produce starkly up-thrust craggy and inhospitable mountains, with jagged and steep formations cut out by wind swept sand. ({{rpg|Decipher RPG|Aliens|Worlds}})
+
+Vulcan maintains the oxygen in its atmosphere by deriving [[phytoplankton]] from its oceans, which existed as microscopic organisms that make up 90% of all planetary oxygenation processes, including those of [[Earth]]. Despite being a desert planet and not having a suitable source of oxygen in viable plant-life throughout most of their year, there is a sufficient amount of oxygenation occurring within the environment from the microbic water. {{minicite}}
+
+===History===
+[[file:vulcan's surface.jpg|thumb|Vulcan's surface.]]
+:''See main article [[Vulcan history]].''
+Though a dry desert occupied 96% of the planet's surface by the [[23rd century]], fossil records indicated that early Vulcan possessed 90% water along with a few islands with nothing but a hot sea present on the planet. Thousands of years later, when the proto-Vulcans developed and began to form tribes, [[40 Eridani A]] erupted a massive [[solar flare]] that scorched the planet's surface; resulting in many native creatures dying, those which survived taking shelter in caves or other safe places on the opposite end of the planet. ({{n|TOS|Spock's World}})
+
+Early in the [[Dominion War]], [[Benjamin Sisko]] expressed his concerns to Admiral [[Zach Warner]] that the [[Dominion]] would eventually be able to invade Vulcan if Starfleet kept up its defense posture. The routes between Vulcan and Earth and [[Alpha Centauri]] were critical to the Federation. ({{n1|DS9|Call to Arms...|...Sacrifice of Angels}}) The concerns for Vulcan lasted throughout the year, with fighting near the Vulcan border. Later, the fall of [[Betazed]] made the possibility of an invasion of Vulcan very likely. ({{e|DS9|Favor the Bold|In the Pale Moonlight|The Reckoning}})
+
+During the [[Borg Invasion of 2381]], several Borg cubes moved to attack Vulcan. They managed to begin an orbital bombardment which inflicted severe damage to notable locations on the planet, including the Vulcan's Forge. However, the planet was saved from destruction when former Earth Captain [[Erika Hernandez]] managed to influence the collective to attack itself, severely damaging the cubes attacking Vulcan, which were later destroyed by a Starfleet task force including the {{USS|Atlas|Sovereign class}} and {{USS|Prometheus|NX-59650}}. ({{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+In [[2468]] of a timeline where the [[Federation]] chose not to intervene in the fight between the [[Borg]] and [[Cybermen]], the Cybermen invaded Vulcan. Using his [[TARDIS]], {{dis|The Doctor|Time Lord}} and [[Jean-Luc Picard]] from [[2368]] witnessed these events. ({{c|TNG|Assimilation², Issue 5}})
+
+Eventually, the Vulcans allowed the Romulans to return to their ancestral home. Eventually, they were able to share their planet and eventually rename it Ni'Var. ({{E|DSC|Unification III}})
+
+[[file:vulcans end.jpg|thumb|left|Destruction of Vulcan.]]
+
+===Geography===
+<gallery>
+vulcanMap-Decipher.jpg|A map of Vulcan's surface. ({{rpg|Decipher RPG|Worlds}})
+vulcan planet atlas.jpg|A map of Vulcan's surface. ({{rpg|Last Unicorn RPG|The Way of Kolinahr: The Vulcans}})
+vulcan (Worlds of the Federation).jpg|A map of Vulcan's surface. ({{r|ST|The Worlds of the Federation}})
+vulcan (Planets of the UFP).jpg|A map of Vulcan's surface. ({{rpg|Last Unicorn RPG|Planets of the UFP}})
+</gallery>
+:''The {{rpg|Decipher RPG|Worlds}} and {{rpg|Last Unicorn RPG|The Way of Kolinahr: The Vulcans}} exhibit some consistency in their depiction of Vulcan geography, while the early ''[[The Worlds of the Federation]]'' shows a different Vulcan surface, which has much less ocean and more minor lakes.''
+
+====Continents and provinces====
+* [[Han-shir]]
+** [[Kel Province]]
+* [[Na'nam]]
+** [[Gol]] • [[Khomi]] • [[Kir Province]] • [[Raal]] • [[Shi'al]] • [[Tat'Sahr]]
+* [[Xir'tan]]
+
+====Bodies of water====
+:[[Great T'Kala Sea]] • [[Lake Yuron]] • [[Straits of Ha'zen]] • [[Thanor Sea]] • [[Voroth Sea]]
+
+====Mountains and volcanos====
+:[[Llangon Mountains]] • [[Mount P-Ta]] • [[Mount Tarhana]] • [[Mountains of Gol]] ([[Mount Seleya]]) • [[T'raan]] • [[T'regar]] • [[T'riall]]
+
+====Other regions====
+:[[Caves of Kolinar]] • [[Cheleb-khor]] • [[Fire Plains]] • [[Go'an]] • [[Ishaya plain]] • [[Kendha-Ya]] • [[Nal'shin]] • [[Na'ree]] • [[Osana caverns]] • [[Raal]] • [[Shival Flats]] • [[T'Ralor]] • [[Vulcan's Forge]] ({{dis|Gateway|Vulcan}} • [[Plain of Blood]] • [[Womb of Fire]]) • [[Vuldi Gorge]]
+
+====Vulcan settlements====
+Typically, there are no lost civilizations on the planet as new cities were always integrated into the older ones which meant that ruins remained. In addition, the planet's manufacturing and heavy industry has, for centuries, been conducted in the asteroid belt within the system. The only industry that was allowed on the surface were those that neither despoiled the environment nor disturbed its tranquility such as music crafting. ({{n|TOS|Dwellers in the Crucible}})
+
+The Vulcan population was approximately 4.9 billion in the year [[2378]]. ({{r|ST|Star Charts}})
+
+=====Cities=====
+:[[AraKahr]] • [[Da'kum'ulcha]] • [[Da'Leb]] • [[Fort Aba'kur]] • [[Jaleyl]] • [[Khir Ahl]] • {{dis|Kir|city}} • [[K'Lan-ne]] • [[Kwil'inor]] • [[Naweeth City]] • [[Rh'Iahr]] • [[SanaiKahr]] • [[ShanaiKahr]] • [[ShiGral]] • [[Shi'Kahr]] • [[T'lingShar]] • {{dis|T'Paal|city}} • [[Ta'Vistar]] • [[Vulcana Regar]] • [[Vulcinis]]
+
+=====Other locations=====
+:[[Ancients of Days]] • [[Diplomatic Institute]] • [[Hall of Ancient Thought]] • [[Hall of Voices]] • [[Temple of T'Panit]] • [[Temple of Amonak]] • [[Temple of Logic]] • [[T'Karath Sanctuary]] • [[Sarek School of Diplomacy and Ambassadorial Studies]] • [[ShiKahr Academy]] • [[Vulcan Science Academy]] • [[Vulcan Space Central]] • [[Vulcan Space Institute]]
+
+===Natural history===
+The heat of Vulcan's summer often kills off most vegetation, with plant life only flourishing once the rains come. In times of drought, out in the desert carnivorous plants are able to survive by catching any animal weakened by thirst. ({{n|TOS|The Vulcan Academy Murders}}) 
+
+====Flora====
+:[[Adun cactus|''Adun'' cactus]] • [[Ches'lintak]] • [[Cholla]] • [[Cir-cen]] • [[Crying Plant]] • ''[[d'mallu]]'' • [[Favinit]] • [[G'teth]] • [[Gal-en-du'un]] • [[Gesper]] • [[Induku tree]] • [[Isuke bush]] • [[Kal'ta]] • [[Karanji]] • [[Kylin'the]] • [[Pel-tar'uk]] • [[S'gagerat]] • [[Shin-Ka-Ti]] • [[Sir-soss'im]] • [[Tir-nuk]] • [[Vulcan palm tree]] • [[White Star of Night|Death Star]] • [[Wahmlat]]
+
+====Fauna====
+:[[A'lazb]] • [[Aylak]] • [[Ch'kariya]] • [[Firebird]] • [[K'karee]] • [[Krovill]] • [[Lanka-gar]] • [[Le-matya]] • [[Mah-tor-pahlah]] • [[Myrmidex]] • [[Sa-te kru]] • [[Sand worm]] • [[Sand viper]] • [[Sehlat]] • [[Shatarr]] • [[Shavokh]] • [[Sundweller]] • [[Tcha'besheh]] • [[Valit]] • [[Vai-sehlat]]
+
+===Alternate realities===
+In an [[alternate reality|alternate timeline]] in which [[Khan Noonien Singh]] won the [[Eugenics Wars]] and [[Human]]ity underwent [[genetic engineering]] en masse, the [[Khanate of Earth]] conquered Vulcan during the [[21st century]]. The Vulcan government's unconditional surrender was presented to Khan in the rubble of the temple atop of [[Mount Seleya]]. The Vulcans remained [[helot]]s of Humans well into the [[24th century]]. ({{n|DS9|sub={{st|Myriad Universes}}|Seeds of Dissent}})
+
+In the [[alternate timeline]] created by {{dis|Nero|Romulan}}'s [[Temporal displacement|temporal incursion]], Vulcan was destroyed in the year [[2258]]. The planet was obliterated by an artificial [[Quantum singularity|singularity]] created when Nero launched a [[red matter]] device into the planet's core. Of a population of 6 billion, approximately ten thousand escaped the devastation, and though their cultural legacy would survive, the Vulcan people became an endangered species. ({{mn|TOS|{{dis1|Star Trek|2009}}}})
+
+==Appendices==
+===Connections===
+{{vulcan system}}
+{{nCC-1701 planets (2265-2270)}}
+{{nCC-1701 planets (2273-2285)}}
+{{nCC-1701 planets (alternate reality)}}
+{{nCC-1701-D planets}}
+{{nCC-1701-E planets}}
+{{stargazer planets}}
+{{explored galaxy}}
+{{vulcan worlds}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|width=100%|content=
+;[[2154]]:
+* {{e|ENT|Home}}
+* {{e|ENT|The Forge}}
+* {{e|ENT|Awakening}}
+* {{e|ENT|Kir'Shara}}
+;[[2155]]:
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+;[[2156]]:
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+;[[2186]]:
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+;[[2237]]:
+* {{e|TAS|Yesteryear}}
+;[[2258]]:
+* {{mn|ST|Star Trek}} ([[Kelvin timeline]])
+;[[2267]]:
+* {{e|TOS|Amok Time}} (first appearance)
+;[[2268]]:
+* {{e|TOS|Journey to Babel}}
+;[[2273]]:
+* {{mn|ST|The Motion Picture}}
+;[[2280]]:
+* {{e|VOY|{{ed|Gravity}}}} (flashback)
+;[[2285]]:
+* {{mn|ST|The Search for Spock}}
+;[[2286]]:
+* {{mn|ST|The Voyage Home}}
+;[[2366]]:
+* {{e|TNG|{{ed|Sarek}}}}
+;[[2368]]:
+* {{en|TNG|Unification}}
+;[[2370]]:
+* {{e|TNG|Gambit}}
+;[[2372]]:
+* {{e|VOY|Persistence of Vision}} (hallucination)
+;[[2381]]:
+* {{n|ST|sub={{st|Destiny}}|Lost Souls}}
+;[[2409]]:
+* {{sTO|Diplomatic Orders}}
+* {{sTO|Ancestral Sin}}
+}}
+
+====References====
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{rpg|FASA RPG|Trader Captains and Merchant Princes, 1st edition}}
+* {{g|ST|Klingon Academy}}
+* {{g|ST|Infinite}}
+
+===External links===
+* {{memoryalpha}}
+* {{stowikia|Vulcan (planet)|Vulcan}}
+
+[[category:planets]]
+[[category:beta Quadrant planets]]
+[[category:federation worlds]]
+[[category:planets attacked by the Borg (2381)]]
+[[category:confederacy of Vulcan]]
+[[category:second planets]]
+[[category:vulcan system]]
+[[category:vulcan sector planets]]
+[[category:vulcan worlds]]

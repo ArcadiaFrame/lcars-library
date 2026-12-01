@@ -1,0 +1,92 @@
+id: source.memory-beta-david-marcus
+type: source
+title: 'Memory Beta: David Marcus'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-david-marcus
+    revision_id: 935143
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: David Marcus
+    url: https://memory-beta.fandom.com/wiki/David_Marcus
+    revision_id: 935143
+    retrieved: '2026-12-01'
+    pageid: 12468
+    timestamp: '2025-06-28T15:32:59Z'
+    categories:
+    - 2261 births
+    - 2285 deaths
+    - Doctors
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Scientists
+    - USS Grissom (NCC-638) personnel
+    - Vanguard residents
+    redirects_from:
+    - David Kirk
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: male
+        birthplace: Earth
+        born: c.2260
+        died: '2285'
+        affiliation: Federation
+        father: James T. Kirk
+        mother: Carol Marcus
+        sibling(s): Joseph Kirk (half-brother)
+        marital status: single
+        other relatives: George Samuel Kirk, Sr. (paternal grandfather), Winona Kirk (paternal grandmother), Alexander
+          Marcus (maternal grandfather), George Samuel Kirk, Jr. (uncle), Peter Kirk (cousin), Alexander Kirk (cousin),
+          Julius Kirk (cousin)
+        occupation: scientist (geneticist)
+        prevassign: Project Genesis, Regula I
+        finalassign: Genesis Planet survey
+        height: 180cm
+        weight: 75 kg
+        eye color: brown
+        hair color: blond
+    sections:
+    - Biography
+    - Alternate timelines
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "David Marcus", revision 935143
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/david-marcus.wiki

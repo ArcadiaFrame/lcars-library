@@ -1,0 +1,68 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Nomad", revision 3468400. https://memory-alpha.fandom.com/wiki/Nomad?oldid=3468400
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar starship
+|name       = ''Nomad MK-15c''
+|dt         = ''Nomad''
+|image      = Nomad schematic.jpg
+|caption    = Nomad schematics (2002)
+|owner      = [[Earth]]
+|status     = Destroyed
+|datestatus = 2267
+|image2     = Nomad model.jpg
+|caption2   = Meriweather's Nomad model (2152)
+}}
+{{disambiguation|the type of people|nomad (people)}}
+{{aquote|I am ''Nomad''. I am [[perfection|perfect]]. That which is imperfect must be [[sterilization (microbiology)|sterilized]].|''Nomad''|2267|The Changeling}}
+The '''''Nomad MK-15c''''' ([[International Designator|NSSDC ID: 2002-045b]]) [[Probe|space probe]] was a Nomad Program spacecraft that was in service in the early [[21st century]]. [[Dr.]] [[Jackson Roykirk]] designed the probe with two goals in mind: to create a probe that could function as a perfect [[thinking]] [[machine]] capable of independent [[logic]] and that could seek out new [[lifeform]]s in [[interstellar space]].
+
+== History ==
+''Nomad'' was launched from [[Earth]] in [[2002]] as the [[planet]]'s first interstellar vessel to seek out new life. It was a [[prototype]] and the only one of its program to be built. 
+
+[[File:Nomad-Tanru hybrid.jpg|thumb|''Nomad'' after merging with ''Tan Ru'' (2267)]]
+In [[2005]], ''Nomad'' was damaged by a [[meteoroid]] and lost contact with Earth, wandering without purpose. It later encountered an [[alien]] probe called ''[[Tan Ru]]'' in [[deep space]]. The two units merged, resulting in a powerful new construct with faulty programming, which sought to destroy anything that was perceived as imperfect; a condition that it evidently applied to any [[organic]] living being. 
+
+[[File:Picard and Nomad.png|thumb|Picard standing next to a model of Nomad|left]]
+In [[2024]], there was a [[model]] of the ''Nomad'' [[space probe]] at the [[Europa Mission]] [[gala]] in [[Los Angeles]], [[California]]. ({{PIC|Two of One}})
+
+[[Travis Mayweather]] had a [[model]] of the ''Nomad'' probe in his [[quarters]] aboard {{NX|Enterprise}}. ({{ENT|Dead Stop}})
+
+''Nomad'' was eventually discovered by the {{USS|Enterprise|NCC-1701}} in [[2267]], shortly after it wiped out [[Malurian population 001|four billion inhabitants]] of the [[Malurian system]]. Originally deeming the ''Enterprise'' to be as imperfect as the [[Malurian]]s, it opened fire on the vessel, nearly destroying it. It halted its attack when [[Captain]] [[James T. Kirk]] hailed the probe and introduced himself, confusing Captain Kirk for Dr. Roykirk.
+
+Upon coming aboard the ''Enterprise'', ''Nomad'' found the [[crew]] to be imperfect and wiped out the [[memory]] of [[Lieutenant]] [[Nyota Uhura|Uhura]] as well as killing [[Montgomery Scott]]. Fortunately for Scotty, ''Nomad'' was able to "repair" him &ndash; i.e. bring him back to life &ndash; on the orders of Kirk. Using the ship's [[star chart]]s, ''Nomad'' was able to fix [[coordinates]] on Earth and planned to return. Kirk was concerned that if ''Nomad'' returned to Earth and found it to be populated with imperfect lifeforms, it would sterilize the planet. Captain Kirk managed to convince the probe that ''it'' was imperfect because it had mistaken Kirk for Roykirk, its creator. This led ''Nomad'' to [[Induced self-destruction|violently self-destruct]], though Kirk was able to beam it out into [[space]] before it did so. ({{TOS|The Changeling}})
+
+There was a ''Nomad'' probe present in a storage closet on the {{USS|Cerritos}} in [[2380]], and in the [[anomaly storage room]] in [[2381]]. ({{LD|Second Contact|In the Cradle of Vexilon}})
+
+==Capabilities==
+''Nomad'' revealed a number of advanced capabilities during the encounter. It could travel at [[warp speed]]. It fired energy bolts approximately equivalent to ninety of the era's [[photon torpedo]]es, that traveled at approximately [[Warp factor|warp 15]] and could track a [[starship]]. Its own [[shields|defensive screen]]s could entirely absorb the [[energy]] of a photon torpedo the ''Enterprise'' fired at it, despite its small [[size]]. They were also entirely opaque to [[sensor]] signals. Its communications equipment could absorb data from the ''Enterprise'' [[computer]]s far faster than their maximum transmission rate, an act that damaged the [[computer]] interface. It could drain all knowledge from a living being. It successfully repaired Montgomery Scott after contact with its defensive screens killed him, in essence restoring him from [[death]]. To do this, it required only a few moments to study tapes of his "structure." It also effected mechanical changes to the ''Enterprise'' [[propulsion system]] that improved its efficiency (to the point that the power of the engines threatened the structure of the ship). It was able to both "repair" Scott and "upgrade" the engines without making physical contact. It was also able to fire [[red]] beams of energy, which disintegrated anything they hit.
+
+{{Nomad components}}
+
+==Appendices==
+===Background information===
+[[File:Nomad, Enterprise-D MSD.jpg|thumb|''Nomad'']]
+''Nomad'' was voiced by [[Vic Perrin]].
+
+The ''Nomad'' prop was designed by [[Matt Jefferies]] and built by [[Jim Rugg]] and [[Irving Feinberg]], the former moving and operating it via different methods. In fact, three ''Nomad'' props were built, each of them designed for different purposes.
+
+Pieces of ''Nomad'' showed up again in the [[Romulan]] [[cloaking device]] in {{TOS|The Enterprise Incident}} and [[Flint]]'s [[M-4]] [[robot]] in {{TOS|Requiem for Methuselah}}. The prop for ''Nomad''{{'}}s head was placed atop [[Sargon]]'s storage vessel from {{TOS|Return to Tomorrow}} in order to create the Romulan cloaking device. 
+
+Among the in-jokes that appeared on the engineering cutaway of the {{USS|Enterprise|NCC-1701-D|-D}} was an image of ''Nomad'' located where the ship's launch probes were supposed to be.
+
+The model prop used for Mayweather's quarters in {{ENT|Dead Stop}} was created by Paul M. Newitt. {{facebook|groups/starshipmodeler/posts/10158348636536319/?comment_id{{=}}10158348655951319}} Newitt would later be asked to create the Nomad model prop for {{PIC|Two of One}}, with just a twenty-day construction window. {{facebook|groups/starshipmodeler/posts/10158348636536319}} {{facebook|groups/starshipmodeler/permalink/10158354451456319}}
+
+The backlit graphic describing ''Nomad''{{'}}s mission was designed by [[Geoffrey Mandel]], and shared on Twitter by Art Director [[Liz Kloczkowski]]. {{twitter|lizklocz/status/1513228531739860997}}
+
+=== Apocrypha ===
+According to [[IDW Publishing]]'s ''[[Star Trek: Defiant]]'' 's [[Star Trek: Defiant, Issue 11|11th issue]], no debris from Nomad was found after its self-destruction. The names of the of the security officers vaporized were {{mb|Ward}}, {{mb|Cordry}}, {{mb|Kessler (Ensign)|Kessler}} and {{mb|Real}}. Nomad apparently survived, was found in the [[Typhon Expanse]] and became a partner to [[Hugh]]. However, Hugh used Nomad to disable a [[Borg scout ship]] and free its drones as part of the [[Borg Reclamation Project]].
+
+===External link===
+*{{mbeta-title}}
+
+[[de:Nomad]]
+[[es:NOMAD]]
+[[fr:Nomad]]
+[[it:Nomad]]
+
+[[Category:Earth probes]]
+[[Category:Artificial lifeforms]]

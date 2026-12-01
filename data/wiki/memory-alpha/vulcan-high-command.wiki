@@ -1,0 +1,117 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Vulcan High Command", revision 3480068. https://memory-alpha.fandom.com/wiki/Vulcan_High_Command?oldid=3480068
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+
+{{Sidebar government
+|name               = Vulcan High Command
+|image             = Vulcan high command.jpg
+|caption            = The building of the Vulcan High Command in the Vulcan capital city in 2154
+|founded            = Before [[1957]]
+|location           = [[Vulcan space]], [[Alpha Quadrant]]
+|affiliation        = {{Federation}}
+|capital            = {{dis|Vulcan|planet}}
+|head of state      = [[Administrator]]
+|head of government =
+|legislature        =
+|judiciary          =
+|major species      = [[Vulcan]]s
+|military           = [[Vulcan military forces]]
+|intelligence       = [[Vulcan Intelligence]]<br>[[V'Shar]]
+|language           = [[Vulcan language]]
+|currency           =
+}}
+{{aquote|Vulcans do not lie.''"<br>"''I've dealt with the High Command. Vulcans can lie and cheat with the best of them.|[[Syrran]]''' and '''[[Jonathan Archer]]|2154|The Forge}}
+The '''Vulcan High Command''' was the [[military]] [[government]] on {{dis|Vulcan|planet}} during the early [[22nd century]].
+
+The High Command was responsible for overseeing [[Vulcan military forces]] and [[civilian]] organizations, as well as Vulcan's [[space fleet]], [[diplomatic]] [[mission]]s, and [[scientific]] research.
+
+== History ==
+:''See also: [[Vulcan history]]''
+[[File:Vulcan ministry of security insignia.jpg|thumb|The symbol for the Vulcan High Command]]
+The Vulcan High Command existed at least as early as [[1957]]. In that [[year]], a {{dis|Tellarite freighter|20th century}} relayed a [[distress call]] to the High Command from a [[Vulcan]] [[research team]] stranded on [[Earth]]. ({{ENT|Carbon Creek}})
+
+At first, the High Command was in charge of Vulcan's space exploration program, but transformed into a governmental body at some point. ({{ENT|The Forge}})
+
+In [[2097]], the High Command [[annex]]ed [[Weytahn]], calling it "Paan Mokar". ({{ENT|Cease Fire}})
+
+In [[2151]], the High Command reassigned [[T'Pol]] as [[sub-commander]] on board {{EnterpriseNX}}, to act as a "chaperone" for its first mission. It was a prerequisite for the High Command in order to provide the [[Human]]s with [[Vulcan star charts]] and the [[Klingon]] [[linguistic database]]. ({{ENT|Broken Bow}}) Later that year, T'Pol's presence led [[Thy'lek Shran]] to suspect that Humans took [[order]]s from the Vulcan High Command. ({{ENT|The Andorian Incident}})
+
+In [[May]] [[2153]], however, the High Command ordered T'Pol (via [[Ambassador]] [[Soval]]) to return to Vulcan rather than join ''Enterprise'' on [[Xindi incident|its mission]] into the [[Delphic Expanse]]. T'Pol resigned her [[commission]] to stay on ''Enterprise''. ({{ENT|The Expanse}})
+
+[[File:Vulcan High Command Building, 2154.jpg|thumb|The building of the Vulcan High Command in the Vulcan [[Vulcan capital city|capital city]] in [[2154]]]]
+In [[2154]], [[V'Las]], head of the High Command, planned to attack [[Andoria]], tricking the [[Vulcan High Council]] into believing that the [[Andorian]]s were developing a [[Xindi weapon|planet-destroying weapon based on Xindi technology]]. ({{ENT|Awakening}}) After ''Enterprise'' thwarted that incident, the High Command was disbanded, ending their diplomatic influence on Earth's decisions and undoing decades of the work made to prepare Vulcan for subjugation beneath their distant sister race, the [[Romulan]]s, who sought to enact the "reunification" of their two people through infiltrators like [[Talok]] and contacts such as V'Las, who [[Collaborator|collaborated]] with the former to pave the way for the [[Romulan Star Empire]] to invade. ({{ENT|Kir'Shara}})
+
+Upon this occasion, the newly-instated [[minister]] [[T'Pau]] began cleaning house, which resulted in many former High Command [[ship]]s being undercrewed by the time of the [[Babel Crisis]]. During that incident, she was only able to dispatch twenty-three [[starship]]s to add to a combined Andorian-Human-Tellarite intercept fleet. ({{ENT|United}})
+
+{{bginfo|Sometime after 2154, the Vulcan High Command was apparently reestablished. The High Command is known to operate again in the 2240s (per {{e|Point of Light}}), and 2258 in the {{NIR}} (per {{film|11}}).}}
+
+In the [[2240s]], following the [[bomb]]ing of the [[Vulcan Learning Center]] by [[logic extremist]]s, The High Command was about to be alerted by [[Sarek]] and [[Amanda Grayson]] when their ward [[Michael Burnham]] ran away from home. ({{DIS|Point of Light}})
+
+In [[2257]], the Vulcan High Command asked [[Ambassador]] Sarek to work with Starfleet in assembling a [[Federation]] task force in deciphering the red bursts that the {{USS|Enterprise|NCC-1701}} was investigating. ({{DIS|Brother}})
+
+''In the {{NIR}} in [[2258]], the Vulcan High Command sent out a distress signal, answered by Starfleet, due to their being attacked by [[Nero]].'' ({{film|11}})
+
+[[Lorot]] was a member of the High Command who had been [[assimilate]]d by the [[Borg]]. ({{VOY|Infinite Regress}})
+
+The High Command continued to operate their own starship independently through the early [[2380s]]. Discipline of those who served aboard such vessels was issued through the High Command. ({{LD|wej Duj}})
+
+== Organizations ==
+* [[Ministry of Information]]
+* [[Security Directorate]]/[[Ministry of Security]]
+* [[Space Council]]
+* [[Vulcan Expeditionary Group]]
+* [[Vulcan Science Council]]
+* [[Vulcan Science Directorate]]
+* [[Vulcan Space Program]]
+
+== Education ==
+* [[Vulcan Science Academy]]
+
+== High command officials ==
+[[File:Vulcan high command.jpg|thumb|The High Command in 2154]]
+
+=== High council ===
+* [[Administrator]] [[V'Las]], Head of Vulcan High Command
+
+=== Ministers ===
+* [[Minister]] [[Kuvak]]
+
+=== Diplomats ===
+* [[Ambassador]] [[Soval]]
+* Ambassador [[Tos]]
+* Ambassador [[V'Lar]]
+
+=== Others and unknown ===
+* [[Chief investigator]] [[Stel]], [[Security Directorate]]
+* [[Subaltern]] [[Lorot]]
+* [[Sub-Commander]] [[T'Pol]]
+
+== See also ==
+* [[Vulcan High Council]]
+* [[Ni'Var Government]]
+
+== Appendices ==
+=== Background information ===
+In the first draft [[script]] of {{ENT|Fortunate Son}}, the Vulcan High Command was mentioned as having been contacted about diplomatic difficulties between Starfleet and the [[Nausicaan]]s, caused by the activities of Nausicaan [[pirate]]s operating in a [[Unnamed Alpha and Beta Quadrant sectors#Sector attacked by the Nausicaans|particular sector]]. According to [[Admiral]] [[Maxwell Forrest|Forrest]], however, the High Command hadn't been of much assistance because the Vulcans didn't have formal relations with the Nausicaans.
+
+In the script of {{ENT|Awakening}}, the exterior of the Vulcan High Command building was described as "''an imposing structure in the midst of a large Vulcan metropolis,''" and a "conference chamber" inside the building was described as "''a regal setting, furnished with a conference table and monitors.''"
+
+=== Apocrypha ===
+The ''[[Vulcan's Soul]]'' book ''[[Exodus]]'' mentions a High Command present during the time of [[Surak]]. Whether this is a separate High Command or the same organization is unknown.
+
+The {{s|DS9}} comic ''[[Star Trek: Deep Space Nine - Too Long a Sacrifice]]'' and the [[Kelvin timeline]]  prequel ''Countdown'' both mention the High Command as existing in the 24th century.
+
+=== External link ===
+* {{mbeta}}
+[[Category:Vulcan agencies|High Command]]
+[[Category:Governments]]
+[[Category:Military organizations]]
+
+[[cs:Vulkánské vrchní velení]]
+[[de:Vulkanisches Oberkommando]]
+[[fr:Haut commandement vulcain]]
+[[it:Alto Comando Vulcaniano]]
+[[ja:ヴァルカン最高司令部]]
+[[nl:Vulcan hoge commando]]
+[[sr:Вулканска врховна команда]]

@@ -1,0 +1,69 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Klingon space", revision 3527693. https://memory-alpha.fandom.com/wiki/Klingon_space?oldid=3527693
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar planet
+| name            = Klingon space
+| aka             = Klingon territory
+| type            = [[Territory|Territorial]] [[region]]
+| location        = [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s
+| affiliation     = [[Klingon Empire]]
+| image = Alpha Beta Quadrant Overview star chart.jpg
+}}
+
+'''Klingon space''' or '''Klingon territory''' was the [[territory|territorial region]] of [[space]] claimed by the [[Klingon Empire]] in the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s. By the [[32nd century]], much of this space would be found within the [[Klingon Zone]].
+
+[[Qo'noS]] and many other Klingon systems, including [[Ty'Gokor]] which was said to lie deep within Klingon territory, were located in the [[Beta Quadrant]]. ({{film|12}} ''display graphic''; {{DIS|Context Is for Kings}} ''display graphic''; {{DS9|Apocalypse Rising}}; {{DIS|Scavengers}})
+
+== Expansion ==
+The Empire contained Klingon [[colony|colonies]] as well as [[annexation|annexed]], previously inhabited worlds. (e.g., {{ENT|Judgment}}; {{TNG|The Mind's Eye}}) The foundation of a Klingon colony could be preceded by [[bio-survey]]ing potentially suitable [[planet]]s. ({{DS9|Dramatis Personae}}) For conquered inhabited worlds, the traditional Klingon practice called for the execution of all [[government official]]s, and the installation of an [[Imperial Overseer]], e.g., a [[governor]], to put down any further resistance. An alternative approach was the creation of a puppet regime under a native governor. ({{TOS|Errand of Mercy|A Private Little War}}; {{DS9|The Way of the Warrior}})
+
+The [[planet]] [[Krios]] was a Klingon [[colony]] on the border of Federation space. In [[2367]], the [[Kriosian]]s sought [[independence]] from the Empire. According to Klingon [[Ambassador]] {{dis|Kell|Ambassador}}, "''There was a time when the Empire would crush a [[rebellion]]. Now it is tolerated. We have enough problems on the home planet. We don't wish to divert resources to such a trivial war.''" When asked if the Empire considered granting them independence, Kell responded, "''Perhaps. We'll conquer them again later, if we wish.''" ({{TNG|The Mind's Eye}})
+
+== Notable incursions ==
+Klingons were a very territorial species, vigorously patrolling the borders of their Empire with severe consequences for any trespassers. The Klingon Empire shared borders with the [[Romulan Star Empire]] and the Federation, the latter of which was protected by a [[neutral zone]] during the later [[23rd century]]. (e.g. {{ENT|Bounty}}; {{film|2}}; {{TNG|Aquiel}}; {{film|11}})
+
+In [[2016]], a [[Vulcan 21st ship 001|Vulcan ship]] crossed into Klingon space near [[H'atoria]] and was immediately destroyed by the [[Klingon]]s. ({{DIS|The Vulcan Hello}})
+
+In [[2152]], the {{IKS|Bortas|D5 class}} tracked a [[Klingon transport|refugee ship]] from the Klingon [[protectorate]] of [[Raatooras]] to a [[star system|system]] just outside of Klingon territory, where they discovered that it had been rescued by the [[Human]] vessel {{NX|Enterprise}}. Following an engagement between the two [[vessel]]s, ''Enterprise'' [[Captain]] [[Jonathan Archer]] was put on [[trial]] on [[Narendra III]], under the suspicion of [[conspiracy|conspiring]] against the [[Klingon Empire]]. While awaiting sentence, Archer was relying on [[Sub-commander]] [[T'Pol]] and [[Commander]] [[Charles Tucker III]] to get ''Enterprise'' safely out of Klingon territory whatever the outcome. Archer was sentenced to lifelong exile on [[Rura Penthe]]. As ''Enterprise'' was deep inside Klingon territory, T'Pol noted that an attempt to rescue the Captain was out of the question. However, she was able to recover Archer using diplomatic channels. ({{ENT|Judgment}})
+
+The ''[[Tezra]]'', a ship of the [[Tellarite Mining Consortium]], was seized by the Klingons after Captain [[Skalaar]] crossed into Klingon territory while hauling [[firesalt]]. As Skalaar recalled, he hoped to trim two or three [[day]]s off his journey by cutting across the most insignificant corner of Klingon space, only to learn very quickly that there was no thing as an insignificant corner of Klingon space. To pay his [[impound fee]], Skalaar became a [[bounty hunter]]. In {{dis|March|month}} [[2153]], he captured Jonathan Archer, intending to deliver him to the Klingons. Following Archer's abduction, ''Enterprise'' learnt from [[Kago]] that he was halfway through Klingon space. Less than six [[light year]]s from Klingon space, ''Enterprise'' set a course to search and ultimately recovered their captain. ({{ENT|Bounty}})
+
+In [[May]] [[2154]], a group of [[Augment]]s crossed into Klingon space aboard a highjacked [[Malik's Bird-of-Prey|Bird-of-Prey]]. [[Arik Soong]] suggested the [[Briar Patch]] as a hiding place once they were safely through Klingon space but his suggestion was rejected by [[Malik]], the self-appointed leader of the Augments. Later, ''Enterprise'' used a Klingon [[warp signature]] and a [[universal translator]] programmed with seven [[Klingon language]] [[dialect]]s to pass as a Klingon vessel within Klingon territory to intercept the Augments. ({{ENT|The Augments}})
+
+Later that year, ''Enterprise'' set course for Klingon territory after [[Doctor]] [[Phlox]] was abducted. Captain Archer requested the assistance of {{NX|Columbia}} in their search, noting in his [[starlog]] "''We'll have a better chance of making it through Klingon territory with twice the firepower.''" ({{ENT|Affliction|Divergence}})
+
+''In [[2233]] of the {{NIR}}, the {{USS|Kelvin}} was on the edge of Klingon space when it was attacked by the ''[[Narada]]'', a [[Romulan]] vessel from [[2387]] of the [[prime timeline]].'' ({{film|11}})
+
+In [[2256]], during the [[Battle of the Binary Stars]], [[T'Kuvma]] broadcast a message from his [[Sarcophagus|flagship]] on all [[subspace band]]s: "''Members of the [[Federation]]. What you call your most remote borders, I call too close to Klingon territory.''" ({{DIS|Battle at the Binary Stars}})
+
+Six [[month]]s after the start of the {{dis|Federation-Klingon War|2256-57|war}}, the {{USS|Discovery}} was running drills near Klingon space. It was later responsible for [[scuttle|scuttling]] the {{USS|Glenn}}, a [[sister ship]] which was adrift in Klingon territory. ({{DIS|Context Is for Kings}})
+
+When Captain {{mu|Gabriel Lorca}} was abducted in a [[shuttlecraft]] by a {{class|D7|2256}} vessel, [[Acting captain]] [[Saru]] ordered [[Commander]] [[Airiam]] to inform [[Lieutenant]] [[Paul Stamets]] that ''Discovery'' may be making multiple [[spore jump]]s in rapid succession throughout Klingon space in an attempt to track Lorca's captors. Repeated use of the spore drive in attempts to rescue Lorca resulted in [[Ripper]] entering an extreme state of cryptobiosis and becoming unresponsive. Stamets resorted to injecting himself with a sample of {{dis|tardigrade|macroscopic}} [[DNA]] and entering the spore chamber to act as the navigation computer. The jump was a success and Lorca was recovered, along with another Starfleet prisoner, [[Lieutenant]] {{dis|Ash Tyler|Klingon}}, with ''Discovery'' departing Klingon space. ({{DIS|Choose Your Pain}})
+
+''In [[2259]], {{NIR|Khan Noonien Singh}} took refuge in the [[Ketha Province]] on [[Qo'noS]], knowing that for [[Starfleet]] to approach Klingon space would risk a [[war]]. After using a [[K'normian trading ship]] to recover Khan from Qo'noS against the orders of [[Admiral]] [[Alexander Marcus]], Captain {{NIR|James T. Kirk}} found that a [[warp core]] malfunction had stranded his ship on the edge of Klingon space. As it transpired, Marcus had the ''Enterprise'' warp core [[sabotage]]d, intending for the ''Enterprise'' to use [[advanced long-range torpedo]]s against Khan on Qo'noS. The plan was for the Klingons to discover the Enterprise and in response to the torpedo attack, start a war with the Federation. Thankfully, {{NIR|Pavel Chekov}} was able to repair the [[warp drive]], allowing the ''Enterprise'' to return to [[Federation space]].'' ({{film|12}})
+
+In [[2293]], the {{USS|Enterprise|NCC-1701-A|-A}} entered Klingon space, masquerading as the freighter ''[[Ursva]]'', to rescue Captain [[James T. Kirk]] and [[Doctor]] [[Leonard McCoy]] from [[Rura Penthe]]. Meanwhile, Captain [[Hikaru Sulu]] ordered the {{USS|Excelsior|NCC-2000}} on an aborted raid into Klingon territory from [[Sector 21185]] on an ill-advised rescue attempt. Sulu, who attempted to sneak the ''Excelsior'' into Klingon territory by traversing the [[Azure Nebula]] at maximum warp, was discovered by [[Kang's battle cruiser (2293)|a Klingon battle cruiser]] commanded by [[Kang]]. While Sulu explained that the ''Excelsior'' was on a [[survey mission]], studying the nebula, and had gotten lost due to a malfunction in the [[navigation system]], Kang offered to escort the ''Excelsior'' back to Federation space. As the ''Excelsior'' emerged, she fired a modulated [[positron beam]] that triggered a thermochemical reaction, and successfully disabled Kang's ship. The ''Excelsior'' then made a break for [[Qo'noS]], but was almost immediately intercepted by [[Klingon 23rd battle cruisers 001|three Klingon battle cruisers]]. The ''Excelsior'' and Klingon ships continued to exchange fire until the ''Excelsior'' was forced to retreat back to Federation space. ({{film|6}}; {{VOY|Flashback}})
+
+Following the outbreak of [[Klingon Civil War|civil war]] in the Empire in late [[2367]], [[Captain]] [[Jean-Luc Picard]] of the {{USS|Enterprise|NCC-1701-D|-D}} led a [[Federation]] [[fleet]] into Klingon territory in order to prevent Romulan forces from covertly supplying the [[House of Duras]]. Though [[Commander]] [[Sela]] noted that Romulan vessels could slip through Klingon territory at will via [[cloak]], Picard employed a [[tachyon detection grid]] to detect them. ({{TNG|Redemption II}})
+
+In [[2369]], the ''Enterprise'' found [[Relay Station 47]] abandoned, with evidence suggesting that encrypted messages sent from there had been tampered with. As the station was close to Klingon space, the Klingons came under suspicion in connection to the disappearance of the crew. The lone survivor, [[Aquiel Uhnari]], took the station's shuttlecraft ''[[Verne]]'', which was later found by [[Klingon patrol ship]] on the Klingon side of the border, on a course for [[Sector 2520]]. According to [[Governor]] {{dis|Vagh|Governor}}, who was in charge of that region, "''[s]he [was] lucky my patrol ship did not destroy her vessel on sight.''" ({{TNG|Aquiel}})
+
+In [[2372]], during the [[Klingon-Cardassian War]], the [[Pentath system]] [[border]]ed Klingon territory. When an outbreak of [[Rudellian plague]] struck the [[Cardassian]] [[colony]] on [[Pentath III]], the Cardassians feared [[raid]]s and so requested protection from [[Starfleet]] for their [[convoy]]s of medical supplies and relief workers. ({{DS9|Rules of Engagement}})
+
+In [[2373]], a [[memory virus]] that [[Lieutenant Commander]] [[Tuvok]] had contracted aboard the ''Excelsior'' eighty [[year]]s earlier led him to advise extreme caution when close to Klingon space. Now aboard the {{USS|Voyager}}, Tuvok was reminded by {{Lieutenant}} [[B'Elanna Torres]] that the Klingon Empire was on the other side of [[Milky Way|the galaxy]]. ({{VOY|Flashback}})
+
+During the {{dis|Federation-Klingon War|2372-73}}, Starfleet sent an [[infiltration team]] to Klingon territory in order to prove that [[Klingon Chancellor]] [[Gowron]] was a [[shapeshifter]]. This team consisted of [[Captain]] [[Benjamin Sisko]], [[Lieutenant Commander]] [[Worf]], [[Constable]] [[Odo]] and [[Chief]] [[Miles O'Brien]]. Their mission was complicated when they learnt from [[Starfleet Intelligence]] that Gowron had relocated Klingon military headquarters to [[Ty'Gokor]]. Located in an [[asteroid field]] deep in Klingon space, Ty'Gokor was considered the heavily fortified installation in the Empire. ({{DS9|Apocalypse Rising}})
+
+In an [[anti-time future|unknown, future timeframe]], the {{USS|Pasteur}} crossed the [[border]] into Klingon territory to [[scan]] the [[Devron system]] for a [[temporal anomaly]]. ({{TNG|All Good Things...}})
+
+== Collapse ==
+During [[the Burn]], the Klingon Empire was annihilated as Qo'noS and several other worlds were destroyed by the explosion of their planetary [[dilithium]] reactors. During the subsequent [[Klingon diaspora]], the surviving eight Klingon Houses were reduced to [[refugee]]s with no worlds of their own. By [[3195]], the only planet that could conceivably be considered Klingon territory was [[Faan Alpha]], a previously uninhabited world in [[Federation space]] that the Klingons won as the ''"[[Battle of Faan Alpha|spoils of war]]"'' to serve as their new homeworld. ({{SA|Vox In Excelso}})
+
+== See also ==
+* [[Klingon planets]]
+* [[Klingon-Romulan border]]
+* [[Federation-Klingon border]]
+
+[[Category:Qo'noS]]
+[[Category:Regions]]

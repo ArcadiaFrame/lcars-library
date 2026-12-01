@@ -1,0 +1,105 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Alpha Centauri", revision 958586. https://memory-beta.fandom.com/wiki/Alpha_Centauri?oldid=958586
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+[[file:alpha Centauri TWotF.jpg|thumb|Inner system of '''Alpha Centauri''' primary [[Rigil Kentaurus]].]]{{Star|name=Alpha Centauri|class=Triple Star System|classdetail=|color=|affiliation=[[United Federation of Planets]], [[Alpha Centauri Concordium of Planets]]|location=[[Alpha Centauri sector]], [[Beta Quadrant]]|coordinates=1.6, 1.4, -3.8|neighborhood=[[Sol system]]|soldist=4.3 [[light-years]]|constellation=Centaurus}}
+'''Alpha Centauri''' is a [[trinary star|trinary]] [[star system]] consisting of the three companion [[star]]s [[Rigil Kentaurus]], [[Quindar]] and [[Proxima]].
+
+==History and specifics==
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Alpha Centauri vicinity.]]
+At a little over four [[light-year]]s distant, this is the closest star system to [[Earth]] in the [[Sol system]]. By the [[24th century]], the system's three inhabited planets and various [[space station]]s and [[outpost]]s supported a population of over 21 billion sentient individuals. ({{r|TOS|Star Fleet Technical Manual}}; {{r|ST|The Worlds of the Federation}}; {{n|TOS|Crisis on Centaurus|Time for Yesterday}})
+
+It is located in the [[Beta Quadrant]].
+
+In an early extraterrestrial observation, Alpha Centauri was surveyed by the [[Vulcan]] [[civilization]]'s [[starship]] ''[[Fal Chaya]]''. ({{rpg|Decipher RPG|Starships}})
+
+Earth's first permanent colony on one of the Alpha Centauri planets was established in the [[year]] [[2116]]. ({{ss|VAN|sub=Declassified|Hard News}})
+
+The [[Federation]] worlds here are sometimes also referred to simply as Alpha Centauri. According to [[Starfleet Intelligence]] outpost maps, this system's [[coordinates]] are 1.27N 2.92W, placing it in the [[Starfleet Intelligence sector 1]]. ({{rpg|FASA RPG|Star Fleet Intelligence Manual}})
+
+During the [[Dominion War]], Alpha Centauri was a pivotal planet in the Federation's defense, with its supply lines to [[Vulcan (planet)|Vulcan]] being the Federation's "life's blood", as [[Admiral]] [[Sitak]] told [[Benjamin Sisko]] in [[2374]]. Captain Sisko thought it was a mistake to devote so many ships to protect them from the [[Jem'Hadar]] in a bid to "defend our way to victory". ({{n1|DS9|...Sacrifice of Angels}})
+
+Later [[2374|that year]], Alpha Centauri, along with Vulcan, [[Andor]] and [[Tellar Prime]], were threatened by the fall of [[Betazed]] to the [[Dominion]]. ({{e|DS9|In the Pale Moonlight}})
+
+A Federation [[transwarp]] hub was opened in the system in the year [[2404]], an event which was attended by Admiral [[Chakotay]]. ({{web|ST|The Path to 2409}})
+
+===Alternate timelines===
+In an [[alternate timeline]], Alpha Centauri was wiped out by the [[Xindi]] following their destruction of [[Earth#Alternate Timelines|Earth]] in [[2154]]. ({{e|ENT|{{ed|Twilight}}}})
+
+In another alternate timeline in which [[Montgomery Scott]] rescued [[James T. Kirk]] before he could be absorbed into the [[Nexus]], Alpha Centauri was the first world that had been assimilated and was in the process of being converted into raw materials after the fall of [[Earth]], decades after the assimilation of Earth in 2063. By [[2293]], the [[Alliance]] had secretly placed several hundred [[interphase cloaking device|cloaked]] [[photon torpedo]]es near the system, intent on destroying the [[Borg]] presence there. ({{n|Star Trek|Engines of Destiny}})
+
+In another alternate timeline created by the death of [[Gabriel Bell]] prior to the [[Bell Riots]] in [[2024]], [[Earth#Alternate timelines|Earth]] remained a [[pre-warp civilization]] and never expanded beyond the [[Sol]] system. Consequently, neither the [[United Federation of Planets]] nor [[Federation Starfleet|Starfleet]] ever existed. The {{USS|Defiant|NX-74205) (I}}, having been protected from the changes in the timeline by a [[subspace bubble]], detected [[Romulan]] transmissions emanating from Alpha Centauri. This would indicate that the [[Romulan Star Empire#Alternate timeline|Romulan Star Empire]] was able to expand considerably further in this timeline due to the lack of Federation interference. ({{e|DS9|Past Tense, Part I}})
+
+===In fiction===
+One story in the [[literature]] of [[Captain Proton]] featured this system. In "[[Captain Proton's Adventure at Alpha Centauri]]", one of its inhabited worlds planned an invasion of [[Earth]] in the [[year]] [[2000]]. ({{ss|ST|sub=Captain Proton: Defender of the Earth|Letters to Captain Proton}})
+
+==System makeup==
+* [[Rigil Kentaurus]] (A) and [[Quindar]] (B)*, [[binary star|binary pair]]
+** [[Alpha Centauri I]]
+** [[Behemoth]] (Alpha Centauri II)
+*** [[Alpha Centauri II-A]]
+** [[Alpha Centauri III]]
+*** one [[moon]]
+** [[Alpha Centauri IV]] (Centaurus)
+*** [[Nykos]]
+*** [[Tharon]]
+** [[Alpha Centauri V]]
+*** two [[moon]]s
+** [[Alpha Centauri VI]]
+*** 8 [[moon]]s
+** [[Alpha Centauri VII]] (Al Rijil, the Alpha Centauri planet)
+** [[Alpha Centauri VIII]]
+** [[Alpha Centauri IX]]
+** [[Alpha Centauri X]]
+** [[Alpha Centauri XI]]
+** [[Alpha Centauri XII]]
+** [[Alpha Centauri XIII]]
+** [[Nova Vestroia]]
+* [[Quindar]] (B)
+** {{planet|Olson}}
+** [[New Montana]]/[[Perry]]
+** {{planet|Lang}}
+** {{planet|Kent}}
+* [[Proxima]] (C), third star component
+** [[Proxima Centauri II]]
+** [[Proxima Alpha]]
+** [[Proxima Beta]]
+** [[Proxima Maintenance Yards]]
+
+Other worlds:
+[[Toralon]]
+
+===See also===
+* [[Alpha Centauri colony]]
+
+==Appendices==
+
+A statement in {{n|ENT|Kobayashi Maru (novel)}} indicates, that Alpha Centauri's is only populated by human settlers:
+
+:''If it had been up to the Vulcans, thered be nothing in the Alpha Centauri system right now but ancient ruins and tumbleweeds. And the idea of humans flying a fuel carrier like the Maru under the flag of a settlement on Altair VI would be just another one of Doctor Cochranes pipe dreams.''
+
+According to {{n|TOS|Memory Prime}} however [[Alpha Centauri IV]] is home to the alien [[Alpha Centauran]]s. 
+
+===Connections===
+{{alpha Centauri sector}}
+{{centauran stars and systems}}
+{{alpha and Beta Quadrant stars and systems (A)}}
+
+===References===
+* {{e|TOS|Tomorrow is Yesterday}}
+* {{e|TOS|{{ed|Metamorphosis}}}}
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{g|ST|Klingon Academy}}
+
+===External links===
+* {{wikipedia}}
+* {{memoryalpha}}
+
+[[category:star systems]]
+[[category:federation stars and systems]]
+[[category:centauran stars and systems]]
+[[category:beta Quadrant stars and systems]]
+[[category:trinary star systems]]
+[[category:alpha Centauri sector]]
+[[category:alpha Centauri sector block]]
+[[category:quadrant 0 stars and systems]]

@@ -1,0 +1,54 @@
+id: source.memory-alpha-coalition-of-planets
+type: source
+title: 'Memory Alpha: Coalition of Planets'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-coalition-of-planets
+    revision_id: 3442678
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Coalition of Planets
+    url: https://memory-alpha.fandom.com/wiki/Coalition_of_Planets
+    revision_id: 3442678
+    retrieved: '2026-12-01'
+    pageid: 20793
+    timestamp: '2026-02-23T10:36:15Z'
+    categories:
+    - Intergovernmental organizations
+    redirects_from: []
+    infobox:
+      template: Sidebar organization
+      fields:
+        name: Coalition of Planets
+        founded: Sometime after 2155
+        dissolved: 2161, with the formation of the United Federation of Planets
+        founder: United Earth
+        status: Dissolved
+        datestatus: '2161'
+    sections:
+    - Formation
+    - Representatives at the conference
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Coalition of Planets", revision 3442678
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/coalition-of-planets.wiki

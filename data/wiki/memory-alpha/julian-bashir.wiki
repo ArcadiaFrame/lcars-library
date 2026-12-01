@@ -1,0 +1,486 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Julian Bashir", revision 3481817. https://memory-alpha.fandom.com/wiki/Julian_Bashir?oldid=3481817
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar individual
+|image         = Julian Bashir, 2375.jpg
+|caption       = Julian Subatoi Bashir in 2375
+|tab           = 2375
+|tab2          = 2373
+|image2        = Julian Bashir in Internment Camp 371.jpg
+|caption2      = Julian Subatoi Bashir in 2373
+|image3        = Julian Bashir, 2369.jpg
+|caption3      = Julian Subatoi Bashir in 2369
+|tab3          = 2369
+|species       = [[Human]] [[Augment]]
+|born          = [[2341]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant]]
+|occupation    = [[Chief medical officer]]<br>[[Deep Space 9]]<br>{{USS|Defiant|2375}}
+|status        = Active
+|datestatus    = 2375
+|father        = [[Richard Bashir]]
+|mother        = [[Amsha Bashir]]
+|relative      = {{dis|Watley|Julian Bashir's great-grandmother}} (great-grandmother)<br>[[Bashir's grandfather 001|Bashir's great-grandfather]] (great-grandfather)<br>[[Singh el Bashir]] (ancestor)
+|mstatus       = Single
+|blood type    = [[B-negative]]
+|actor         = [[Alexander Siddig]]
+}}
+
+{{mirror disambiguation}}
+{{disambiguation|the Changeling who impersonated this individual|Julian Bashir (Changeling)}}
+{{aquote|I had my choice of any [[job]] in [[Starfleet|the fleet]]. [...] I didn't want some cushy job or a [[research grant]]. I wanted this. The farthest reaches of [[Milky Way Galaxy|the galaxy]]. One of the most [[Deep Space 9|remote outposts]] available. This is where the adventure is. This is where heroes are made. Right here... in the wilderness.|Julian Bashir|2369|Emissary}}
+
+'''Julian Subatoi Bashir''' was a [[24th century]] [[Human]] [[Starfleet]] officer who served as [[chief medical officer]] of the [[Federation]] [[space station]] [[Deep Space 9]].
+
+== Childhood ==
+[[File:Bashir and parents.jpg|thumb|Bashir and his parents, Amsha and Richard in [[2373]]]]
+Julian Bashir was born in late [[2341]], the [[only child]] of [[Richard Bashir|Richard]] and [[Amsha Bashir]]. As a child, he was known as "Jules," a name his parents called him well into adulthood. He stopped calling himself Jules when he was [[2356|age 15]] and referred to himself by his full first name, Julian. ({{DS9|Doctor Bashir, I Presume}})
+
+[[File:Kukalaka.jpg|thumb|left|Kukalaka, Bashir's teddy bear]]
+One of Julian's most prized possessions as a child was his stuffed [[teddy bear]], [[Kukalaka]]. When Julian was a boy, he took him everywhere he went. In [[2346]], at the tender age of five, Bashir performed his first [[surgery]] when he re-stuffed his well-worn Kukalaka. Bashir continued to hang on to Kukalaka well into his adulthood. ({{DS9|The Quickening|In the Cards|Inquisition}})
+{{bginfo|According to a line cut from "Doctor Bashir, I Presume", his favorite food, at age five, was {{w|Brussels sprouts}}.}}
+
+At age six, Bashir, in his own words, was "''Small for my age, a bit awkward physically, not very bright. In the [[first grade]], while the other children were learning how to [[read]] and [[Writing|write]] and use the [[computer]], I was still trying to tell a [[dog]] from a [[cat]], a [[tree]] from a [[house]]. I didn't really understand what was happening. I knew that I wasn't doing as well as my [[classmate]]s. There were so many concepts that they took for granted that I couldn't begin to master and I didn't know why. All I knew was that I was a great [[disappointment]] to my parents.''"
+
+In [[2348]], just before Julian's seventh birthday, the Bashir family left [[Earth]] for [[Adigeon Prime]]. At first, he was excited to see all the aliens in the [[hospital]], but then they gave him a room and started a series of treatments. These treatments, known as "[[accelerated critical neural pathway formation]]," were a method of [[genetic engineering]] that involved the [[DNA resequencing|resequencing]] of his [[DNA]]. Over the course of two months, his genetic structure was manipulated to accelerate the growth of the neuronal networks in his cerebral cortex, and a new Julian Bashir was made.
+
+The focus of his "enhancements" were to increase his mental abilities and as such, his [[IQ]] jumped five points a day for over two weeks. Further treatments led to improvements in his [[hand-eye coordination]], reflexes, vision, stamina, height, and weight. Genetic augmentation of this kind was illegal in the Federation since the [[Eugenics Wars]] and the creation of the dangerous [[Augment]] known as [[Khan Noonien Singh]], so the Bashirs kept Julian's enhancements secret. In the end, everything but his name had been altered in some way, Julian said.
+
+The Bashirs returned to Earth and moved to a different city, where Julian was enrolled in a new school using falsified records his parents obtained somewhere. Instead of being the slowest learner in his class, Bashir was the star pupil. ({{DS9|Doctor Bashir, I Presume|Statistical Probabilities}})
+
+As a child, Bashir was afraid of doctors because they seemed to know everything, as if they held the power of life and death in their hands. He used to think that if he didn't behave, they would make him sick. ({{DS9|Equilibrium}}) In [[2351]], at the age of ten, he was living with his family on [[Invernia II]]. He and his father got caught in an [[ionic storm]] and found shelter with a girl who became ill and later died because no one present knew that a nearby herb could have saved her. This memory further influenced Bashir's choice to become a doctor. ({{DS9|Melora}}) As he got older, he decided that he wanted to know what doctors knew, to be as smart as they were. Upon furthering his education, he learned that all he really wanted to do was help people. ({{DS9|Equilibrium}})
+
+In [[2356]], at the age of fifteen, Julian stopped calling himself Jules when he found out his parents had him genetically enhanced, believing that his parents had had him altered because they considered him defective. ({{DS9|Doctor Bashir, I Presume}})
+
+Julian, however briefly, considered becoming a professional [[tennis]] player. Although good enough to play professionally, he decided to give it up and become a doctor instead, knowing that his parents would approve more of his career choice. He retained a passion for tennis throughout adulthood: along with [[medicine]] and [[biology]], it was one of the things he knew most about, being able to geek out about the material composition of rackets. ({{DS9|Distant Voices|The Wire}})
+
+{{bginfo|In {{e|Melora}} Bashir said he gave up pursuing a tennis career because he realized during his first professional game that he wasn't up to standard. This, however, was shown to be somewhat inaccurate in {{e|Distant Voices}} when a [[Lethean|telepathic lifeform]] understands that he dropped tennis because he knew his parents wouldn't approve of it.}}
+
+== Starfleet Medical Academy ==
+While at Starfleet Medical Academy, Bashir took engineering extension classes that focused mainly on [[operations division|starship operations]]. ({{DS9|Battle Lines|Armageddon Game|Distant Voices}})
+
+On [[New Year's Eve]] in [[2367]], Bashir attended a party at the home of [[Bruce Lucier]], with his [[Andorian]] friend, [[Erit]] &ndash; [[Elizabeth Lense]] also attended. At the party, Erit (the Andorian) was pointed out to Lense as being Bashir, causing her to have mistaken Bashir for an Andorian for four years. ({{DS9|Explorers}})
+
+[[File:Elizabeth Lense.jpg|thumb|left|Doctor Elizabeth Lense in 2371]]
+While attending [[Starfleet Medical Academy]], Bashir designed an incredible [[candy bar]] that was far superior in food value to Starfleet [[combat ration]]s. ({{DS9|The Siege}})
+
+Bashir was the captain of the Medical Academy [[racquetball]] team. His team won the sector championships in [[2368|his final year]]. When he played against a [[Vulcan]] [[Vulcan 24th racquetball player 001|rival]] in his final match, however, he found his greatest opponents were the ones with no formal training. At another tournament, he picked up a five-thousand-year-old battle warm-up exercise from [[Racquetball player 001|a top player]]. According to legend, the warm-up makes the heart a friend to the hand. ({{DS9|Rivals}})
+
+Julian graduated in 2368 as [[salutatorian]], missing one question on the final, where he mistook a [[preganglionic fiber]] for a [[postganglionic nerve]] during the oral exam phase of his Starfleet Medical finals. ({{DS9|Emissary|Q-Less|Distant Voices}}) The [[valedictorian]] of his class was Elizabeth Lense. ({{DS9|Explorers}}) Despite graduating salutatorian, he did graduate first in his class in pediatric medicine. ({{DS9|To the Death}})
+{{bginfo|The part of Bashir's psyche embodied by [[Elim Garak]] in {{e|Distant Voices}} implied that Bashir deliberately got the question wrong. This was perhaps to cover-up his genetic status, as was later revealed in {{e|Doctor Bashir, I Presume}}.}}
+
+After graduation, Bashir was offered the choice of any job in the fleet. He was also offered a position at a prestigious medical complex in [[Paris]] by its top administration, Mr. Delon, the father of Bashir's then-girlfriend, [[Palis Delon]]. He promised Bashir he would be chief of surgery within five years, which meant Bashir would have to give up his [[Starfleet]] career. Bashir came very close to taking the position but subsequently gave it up, as did Palis. ({{DS9|Armageddon Game}})
+
+== Deep Space 9 ==
+[[File:Kira, Bashir, Dax, and Sisko, 2369.jpg|thumb|Bashir's arrival on Deep Space 9, along with Jadzia Dax]]
+Choosing to stay in Starfleet, and not wanting a cushy job or a research grant, Bashir chose an assignment aboard [[Starbase]] [[Deep Space 9]]. At the time, it was one of the most remote [[outpost]]s available, located beyond the farthest reaches of the Federation, allowing Bashir the chance to study "real frontier medicine". [[2369|On stardate 46379]], 27-year-old [[Lieutenant Junior Grade]] Bashir was transported to his new posting at Deep Space 9 by the {{USS|Cochrane|NCC-59318}}. It did not take Bashir long to experience frontier medicine. During the first week of the [[Federation]] take-over of Deep Space 9, the station was attacked by [[Gul]] [[Jasad]] of [[Cardassia]], who believed that the station had destroyed a [[Cardassian]] vessel. The vessel had really entered a stable [[wormhole]] near the station. Bashir was called to the station's [[Promenade]] to treat the wounded. ({{DS9|Emissary}})
+
+While serving on Deep Space 9, he met [[Elim Garak]], a Cardassian tailor, who Bashir thought might have been a spy. ({{DS9|Past Prologue}}) Bashir was enthralled by him and they became friends, with Bashir frequently trying to pry secrets from Garak. ({{DS9|Past Prologue|Cardassians|The Wire}})
+
+Later that year, he accompanied [[Benjamin Sisko]], [[Kira Nerys]], and [[Kai]] [[Opaka]] on a journey through the [[Gamma Quadrant]]. They [[Crash landing|crash landed]] on a [[Penal moon 001|moon]] where war was eternal, and the combatants did not die. He, along with [[Miles O'Brien]], visited a village on Bajor and helped the people pick a new {{dis|Sirah|title}} to drive off the [[Dal'Rok]], an energy being, from the village. ({{DS9|Battle Lines|The Storyteller}})
+
+During an away mission, Bashir rescued a [[Kobliad]] security officer from a burning ship. The criminal she was transporting transferred his mind into Bashir's mind and controlled Bashir into committing criminal acts, until he was driven out of his consciousness and destroyed. ({{DS9|The Passenger}})
+
+At one point, Bashir became a Human game-piece in a [[Wadi]] game that [[Quark]] was forced to play to teach him a lesson in honesty. Quark believed that if he lost, his friends would die, but it was only a game. ({{DS9|Move Along Home}})
+
+During an accident on the space station, Bashir saved the lives of a group of Federation ambassadors. ({{DS9|The Forsaken}})
+
+He began a friendship with [[Elim Garak]], the only Cardassian on the station. He saved his life by removing an implant from his brain that had been put there by [[Enabran Tain]], the former head of the [[Obsidian Order]]. Together, they also exposed Gul [[Dukat]]'s plot to embarrass [[Kotan Pa'Dar]], whose son was left on Bajor during the [[Cardassian Withdrawal]] from the [[planet]]. ({{DS9|The Wire|Cardassians}})
+
+Bashir and O'Brien helped destroy the [[nano-biogenic weapon]]s of the [[T'Lani]] and [[Kellerun]]. Officials of both races ordered the assassination of both men in order to make sure that the secrets of the weapons would not become known. ({{DS9|Armageddon Game}})
+
+In [[2370]], he became the first Starfleet officer to cross over to the [[mirror universe]] in more than a hundred years. His {{mu|Julian Bashir|counterpart}} was one of the leaders of the [[Terran Rebellion]] against the [[Klingon-Cardassian Alliance|Alliance]]. ({{DS9|Crossover}})
+
+He unknowingly took part in a fixed racquetball game against O'Brien. A swindler had opened a new bar on the station and was hurting Quark's business. Bashir was the favorite in the game, and by fixing it so O'Brien won, would have garnered Quark huge profits. ({{DS9|Rivals}})
+
+[[File:Julian Bashir and Odo, 2371.jpg|thumb|Bashir with Odo in 2371]]
+In [[2371]], Bashir, along with [[Jadzia Dax]] and Sisko, was accidentally transported back in time. They went back three hundred years to the time of the [[Bell Riots]] on Earth. It was a time of social upheaval and they were instrumental in helping the government become aware of the poor. Later in 2371, he was attacked by [[Altovar]], a [[Lethean]] who was attempting to steal [[bio-mimetic gel]] from the [[infirmary]]. The Lethean's [[telepathy|telepathic attack]] put Bashir into a [[coma]], but Bashir managed to fight his way back to consciousness. Shortly thereafter, he helped O'Brien expose a [[Romulan]] plot to destroy the wormhole through a series of time jumps. ({{DS9|Past Tense, Part I|Past Tense, Part II|Distant Voices|Visionary}})
+
+After an attack by the [[Jem'Hadar]], the {{USS|Defiant|2370}} was heavily damaged. Bashir and Dax were trapped in a [[turbolift]], with a limited supply of air. Just as their air ran out, they were freed from the lift. ({{DS9|Starship Down}})
+
+During the war with the [[Klingon]]s, Bashir saw war close up. He attended to the wounded on a colony attacked by the Klingons. With limited medical facilities, he was still able to treat and save many of the wounded. ({{DS9|Nor the Battle to the Strong}})
+
+Bashir was promoted to full [[lieutenant]] in [[2372]]. Early that year, Bashir participated in drills aboard Deep Space 9, in preparation for potential [[Changeling]] infiltrators, where he coordinated [[phaser]] sweeps of the Promenade. On stardate 49011, Bashir prepared his staff for the pending Klingon assault on the station. ({{DS9|The Way of the Warrior}})
+
+On stardate 49066, Bashir and Chief O'Brien conducted a mission to the [[Gamma Quadrant]] that included a bio-survey of [[Merik III]]. En route to the [[Bajoran wormhole]], their [[runabout]], the ''[[USS Rubicon|Rubicon]]'', detected a [[subspace]] [[magneton pulse]] in the [[Bopak system]]. The source was later determined to be coming from a [[Jem'Hadar attack ship]], located on the planet [[Bopak III]]. ({{DS9|Hippocratic Oath}})
+
+[[File:Julian Bashir in Internment Camp 371.jpg|thumb|Held captive by the Dominion in 2373]]
+Later that year, Bashir was at a [[Meezan IV Conference|burn treatment conference]] on [[Meezan IV]]. He went to bed one night and woke up in the Dominion [[Internment Camp 371]]. Meanwhile, a {{dis|Julian Bashir|Changeling|Changeling}} had replaced the doctor aboard the station for over a month. ({{DS9|In Purgatory's Shadow}}) The Changeling Bashir remained aboard Deep Space 9, secretly laying the pieces of a plan to trigger a [[supernova]] in the [[Bajoran sun]] with a bomb composed of [[trilithium]], [[tekasite]], and [[protomatter]], in order to wipe out a large chunk of the combined Alpha Quadrant fleet at once. When the time came, the Changeling Bashir hijacked the runabout ''[[USS Yukon|Yukon]]'' to perform his mission, but at about the same time, the real Bashir and his fellow prisoners escaped the internment camp. Bashir was able to alert the station that the other Bashir was a fake just in time, and the Changeling plot was thwarted by the ''Defiant''. ({{DS9|By Inferno's Light}})
+
+Bashir enjoyed the [[holosuite]]s at [[Quark's]]. One of his favorite programs was a spy novel, with Bashir in the title role. When the explosion from a sabotaged runabout blew out the station's transporter, [[Michael Eddington]] was forced to save the patterns of Sisko, Dax, Kira, O'Brien, and [[Worf]] in the station's computer. Their neural patterns took up so much space in the main computer that it had to store their physical patterns in the holosuite Bashir was running, causing the [[senior staff]] to appear as characters in his program. ({{DS9|Our Man Bashir}})
+
+[[File:LMH presentation.jpg|thumb|Working with Lewis Zimmerman in 2373]]
+Bashir's genetically engineered status was revealed in 2373, after [[Lewis Zimmerman]] chose him to be the template for the [[Long-term Medical Holographic program]]. Bashir was nearly expelled from Starfleet service upon this revelation, due to regulations barring any genetically augmented personnel from serving in their ranks, citing the danger that "for every Julian Bashir that can be created, there's a [[Khan Noonien Singh|Khan Singh]] waiting in the wings." However, a special exception was eventually made provided Bashir's father accept incarceration for violation of eugenics laws, which he did. Their interactions during this stressful period eventually brought Bashir and his parents closer together - they had been estranged from each other for years because Bashir thought they had had him genetically enhanced as a child because they were disappointed by him. ({{DS9|Doctor Bashir, I Presume}})
+
+Bashir later encountered other genetically enhanced Humans who had undergone the same [[accelerated critical neural pathway formation]] process he did as a child. Their enhancements left them as savants who were confined to a specialized [[Institute]] and unable to function in normal society, where their "genetic status" prevented them from joining Starfleet or performing certain professions in the Federation. However, Bashir encouraged them to find ways to be productive members of society; but after they briefly considered forcing Starfleet to surrender to the [[Dominion]] to prevent undue bloodshed, Bashir managed to convince them to return to the Institute. ({{DS9|Statistical Probabilities}})
+
+=== Dominion War ===
+Bashir participated in numerous military operations during the war. He was with Sisko when they destroyed the [[ketracel-white]] storage depot. The Jem'Hadar ship they used suffered heavy damage and lost its warp drive. When the ship crashed, it was on a planet where a Jem'Hadar ship had previously crashed. A battle ensued between the crews. Elim Garak and [[Nog]] were captured by the Jem'Hadar. But with [[Keevan]], the [[Vorta]] leader hurt, they were released in exchange for Bashir treating Keevan. Bashir operated on him and saved his life. Keevan then betrayed his forces because he had run out of ketracel-white and worried that the Jem'Hadar would kill him. ({{DS9|A Time to Stand|Rocks and Shoals}})
+
+[[File:Bashir, AR-558.jpg|left|thumb|Bashir fighting the Jem'Hadar on AR-558]]
+Bashir took part in the recapturing of the station and driving the Dominion back to Cardassian space. Later that year, he was a part of Worf's and Jadzia's wedding. He and O'Brien used Ma'Stakas to attack Worf and Jadzia at the end of the wedding, which was a Klingon tradition (as well as an opportunity for the two to vent their frustrations over the trials and suffering endured during the symbolic lead-up to the wedding ceremony itself). While studying genetically-engineered Humans, he learned from them that the attempt by the Dominion to open peace talks and cede territory was a ruse in order to acquire planets that could help produce ketracel-white. ({{DS9|Favor the Bold|Sacrifice of Angels|You Are Cordially Invited|Statistical Probabilities}})
+
+Bashir took part in the defense of [[AR-558]], which was a planet that guarded the supply route of the Federation. He found a cure for the [[virus]] that [[Section 31]] infected Odo with, saving Odo's life. Bashir took part in the final battle of the war. After the war was won by the [[Federation Alliance]], Bashir said goodbye to his friend, Miles O'Brien and began a relationship with Ezri Dax. ({{DS9|The Siege of AR-558|Extreme Measures|What You Leave Behind}})
+
+=== Research projects ===
+[[File:Bashir meets Data.jpg|thumb|left|Bashir and Data (2369)]]
+[[2369|On stardate 46578]], Bashir boarded the {{USS|Enterprise|NCC-1701-D|-D}} to access its computer's [[bio-imaging system]]s in [[sickbay]], following the discovery of what he believed was a [[scanner|medical scanner]] discovered in the Gamma Quadrant. With the assistance of [[Commander]]s [[Data]] and [[Geordi La Forge|La Forge]], they ran a full circuit pathway diagnostic on the device in [[engineering]]. While working with Data, Bashir became interested in cybernetic research. Bashir was fascinated by all the trouble [[Noonien Soong|his creator]] took to make Data, who he referred to as a "[[Soong-type android|synthetic lifeform]]", seem "Human". He was especially surprised by how "personable" Data was, and among other things, questioned Data about whether his hair grew, and observed that Data was "breathing" and had a "pulse", questions that Data had never been asked before, people being more focused on how he was ''different'' from Humans rather than how he was ''similar'' to them.
+
+During their investigation of the device, it emitted a plasma shock that overloaded Data's [[neural net|positronic net]], activating a series of previously dormant circuits that subsequently allowed Data the ability to [[dream]]. With Data's permission, Bashir took this opportunity to author a paper on the subject with the intentions of getting published in the ''[[Starfleet Cybernetics Journal]]''. ({{TNG|Birthright, Part I}})
+
+One of Bashir's notable projects was on [[biomolecular replication]]. His work was submitted by Jadzia Dax and later nominated by the [[Federation Medical Council]] for [[2371]]'s [[Carrington Award]] for his work, which was, according to Dax, "both audacious and groundbreaking." This made Bashir the youngest nominee in the history of the Carrington Award. He was honored to be nominated, but felt that the undeniable truth was that he was far too young to be a serious candidate for the award. ({{DS9|Prophet Motive}})
+{{bginfo|In a line cut from {{e|The Die is Cast}}, [[Vice Admiral]] [[Toddman]] mentioned to Bashir that he was "in trouble", because the admiral had bet two cases of [[Saurian brandy]] that he was going to win the Carrington Award this year. Toddman told Bashir "''You lost, which means I lost. And I don't like to lose.''"}}
+
+Another of Bashir's early research topics on Deep Space 9 was an immuno-therapy project of T-cell anomalies conducted on Bajor. Doctor Lense had read Bashir's research and was extremely interested in his work. ({{DS9|Explorers}})
+
+While on Bopak III, [[Goran'Agar]], a Jem'Hadar, implored Bashir to conduct some scientific research in order to find the cure for their addiction to [[ketracel-white]]. Bashir agreed, and initially tested for potential matches containing the molecular structure of the enzyme receptors in the Jem'Hadar's bodies. Upon further investigation, it was determined that there was no cure on the planet and that Goran'Agar was a genetic anomaly. ({{DS9|Hippocratic Oath}})
+
+Another project Bashir worked on at this time was a treatment for the [[Teplan blight]], a fearsome [[biogenic weapon|bioweapon]] used by the [[Dominion]] to punish at least one planet, [[Teplan]], for resisting them. However, his initial attempt to treat a number of patients ended disastrously with Bashir discovering too late that Dominion had prepared the weapon to fatally accelerate its symptoms when subjected to the electromagnetic fields of modern medical equipment. Although deeply despondent at this failure, Bashir inadvertently discovered an in-vitro vaccine that would allow the population to give birth to children immune to the blight. Despite this breakthrough, which earned a commendation from his superiors, Bashir still researched the disease for some time before apparently giving up and presumably delegating the project to [[Starfleet Medical]]. ({{DS9|The Quickening}})
+
+By [[2373]], he was working on two studies of [[prion]] replication in ganglionic cell clusters. ({{DS9|Doctor Bashir, I Presume}})
+<!--considerations to add: "The Quickening"...-->
+
+== Section 31 ==
+In late [[2374]], Bashir was selected by [[Luther Sloan]], a member of the covert Federation intelligence group, [[Section 31]], as a potential operative. While the crew of DS9 believed he was attending a [[Casperia Prime medical conference|medical conference]] on [[Casperia Prime]], he was abducted by the group and placed in a holographic simulation to determine his potential of being a Section 31 operative. Although offered a position as part of their organization, he turned down the offer. However, Sisko ordered him to join Section 31 as a double agent. ({{DS9|Inquisition}})
+
+[[2375|A year later]], Bashir was contacted by Sloan to serve as an operative for Section 31 during Bashir's trip to lecture at a [[Romulan Conference|conference]] on [[Romulus]]. Sloan led Bashir to believe that he was planning to assassinate the chairman of the [[Tal Shiar]], [[Koval]]. In reality, it was an operation to prevent [[Kimara Cretak]] from ascending to a position on the [[Continuing Committee]]. ({{DS9|Inter Arma Enim Silent Leges}})
+
+Several months later, Bashir and O'Brien realized that Section 31 was responsible for the [[morphogenic virus]] that was killing the [[Founder]]s of the Dominion, as well as their friend Odo. Bashir sent a false message to [[Starfleet Medical]], informing them that he had found a "cure". Sloan traveled to Deep Space 9 with the intent of destroying the cure. Bashir and O'Brien were successful in restraining him and, using [[Romulan mind probe]]s, were successful in extracting the cure from Sloan's mind before he died. ({{DS9|Extreme Measures}})
+
+== Physiology ==
+Due to his genetic enhancements, Julian, in many ways, possessed a superior physiology to other Humans. His intellect was the most obvious example of this, as he was able to perform complex computations faster than a computer ({{DS9|A Time to Stand|Rocks and Shoals}}), and his [[total recall]] was almost absolute. ({{DS9||Inter Arma Enim Silent Leges}}) This also made him one of a few Humans who could play [[Tongo]] on a [[Ferengi]] level, and he got to the point that he could beat several experienced Ferengi after a few games. ({{DS9|Extreme Measures|Change of Heart}})
+
+Physically he was also enhanced, although his physical abilities were mostly less remarkable. His hand-eye coordination was greatly enhanced to the point where he could hit the smallest part of a dartboard with ease at over eight feet, ({{DS9|Doctor Bashir, I Presume|Extreme Measures}}) his hearing was also enhanced beyond that of a normal Human ({{DS9|Statistical Probabilities}}), and his strength and reflexes were at least on par with a [[Vulcan]]'s. ({{DS9|Take Me Out to the Holosuite}})
+
+In 2375, [[Koval]] found that as an apparent result of Bashir's enhanced [[Parietal lobe|parietal cortex]], his brain's neurocellular structure was not susceptible to Romulan mind probes. ({{DS9|Inter Arma Enim Silent Leges}})
+
+He also had limited control of his vital signs, although he lost control if significantly weakened. ({{DS9|Extreme Measures}})
+
+== Legacy ==
+In [[3195]], Julian Bashir was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Personal life ==
+=== Family ===
+One of Bashir's early ancestors was the [[15th century]] poet, [[Singh el Bashir]]. ({{DS9|Statistical Probabilities}})
+
+Bashir's [[great-grandmother]]'s [[name]] was {{dis|Watley|Julian Bashir's great-grandmother}}, and she served as a Starfleet officer during the mid-[[23rd century]]. In [[2373]], when the {{USS|Defiant|2370}} traveled back to [[2268]] by way of the [[Orb of Time]], he encountered a Lieutenant {{dis|Watley|Lieutenant}} aboard the {{USS|Enterprise|NCC-1701}}. Bashir became momentarily convinced that Lieutenant Watley was his great-grandmother, and that he may be facing a [[predestination paradox]]. Since no one ever knew [[Bashir's grandfather 001|his great-grandfather]], he thought that he might be destined to fall in love with Lieutenant Watley and become his own great-grandfather. ({{DS9|Trials and Tribble-ations}})
+
+Bashir did not have a positive relationship with his parents for many years. Bashir believed his parents had had him genetically enhanced as a child because they were disappointed by him. He lived his life as a child and a young adult to try to please his parents, even choosing a medical career because of them instead of one in tennis. His father thought that Bashir considered himself better than his parents because of the enhancements. They would often argue, and Bashir felt compelled to stay away from his parents. He blamed them for changing him and he felt "unnatural", a "freak". Both Bashir and his parents misunderstood each other, however: Bashir's parents had had him genetically enhanced because they loved him and were worried about him, fearing that they had somehow passed down some unknown genetic difficulties to their son; and Bashir didn't think himself better than his parents, but along with thinking his parents were disappointed in him, believed his father didn't take responsibility for the problems he brought on himself and his family. When the family secret about Bashir's illegal enhancements became public by accident, Bashir's father brokered a deal with Starfleet to be incarcerated so that Bashir could retain his position in Starfleet. Their interactions during this stressful time brought the family closer together and helped them understand each other. ({{DS9|Doctor Bashir, I Presume|Distant Voices}})
+
+=== Friendships ===
+==== Miles O'Brien ====
+[[File:Obrien and Bashir drunk.jpg|thumb|O'Brien and Bashir sing "Jerusalem" together]]
+Bashir's best friend was Miles O'Brien. At first, they did not get along; O'Brien felt that Bashir was annoying. This all changed when both men were marked for [[assassination]] after helping to destroy biological weapons. O'Brien was wounded, and Bashir helped save him. They enjoyed playing darts and racquetball. Together they had many adventures in the holosuites, the most noteworthy being the [[Battle of Britain]] and [[The Alamo]]. They even built a scale model of the [[Battle of the Alamo]]. ({{DS9|The Storyteller|Armageddon Game|Rivals|Homefront|The Changing Face of Evil}})
+
+[[File:Bashir, surprised.jpg|thumb|Bashir is surprised by Miles' admission]]
+When O'Brien was given twenty years of prison memories for a crime he did not commit by the [[Argrathi]] and could not adjust, he attempted to kill himself. One of the false memories was that he had killed his best friend in prison. It was Bashir who was able to talk him out of the attempt and get him help. Bashir was dismayed when during the final battle of the Dominion War, O'Brien told him he was leaving for Earth to become a professor at Starfleet Academy. ({{DS9|Hard Time|What You Leave Behind}})
+
+Although Bashir fell in love with [[Ezri Dax]] in 2375, he confessed that he liked Miles "a little bit more", indicating the strong bond of friendship that formed between the two over their seven years of service together on Deep Space 9. ({{DS9|Extreme Measures}})
+
+==== Martok ====
+Martok and Bashir were both prisoners at Internment Camp 371. Ever since their escape, Martok had always trusted and respected Bashir's medical expertise.
+
+==== Elim Garak ====
+[[File:Elim Garak and Julian Bashir, 2371.jpg|thumb|An amused Bashir with Garak in 2371]]
+Bashir struck up an unlikely friendship with Elim Garak. He was interested in him because he thought Garak might be a spy. Garak first introduced himself to Bashir during the [[Tahna Los]] incident on the station, in such a [[Sexuality|flirtatious way]] it confused Bashir and left him quite flustered. They worked together to expose a plot by Dukat to embarrass a Cardassian official who wished to reconcile Cardassia with Bajor.
+
+They had many [[lunch]]es together. It was during one of these luncheons that Bashir discovered an [[cranial implant|implant]] that was killing Garak and he was able to save him. Bashir and Garak often discussed literature during their lunches and frequently debated the differences between [[Human]] and [[Cardassian]] written works. Garak also became Bashir's sidekick in Bashir's holoprogram about international spies. Together, they saw many combat duties during the Dominion War. ({{DS9|Past Prologue|Cardassians|The Wire|Distant Voices|Our Man Bashir}})
+
+{{Bginfo|Although never stated explicitly on screen, both [[Andrew Robinson]] and Alexander Siddig have said in interviews that they choose to portray Garak's and Bashir's early encounters with mutual sexual attraction and curiosity in mind. {{el|https://www.comicsbeat.com/interview-star-treks-alexander-siddig-celebrates-arab-american-heritage-month/}}}}
+
+=== Relationships ===
+==== Jadzia Dax ====
+[[File:Dax and Bashir, 2371.jpg|thumb|Dax having a personal conversation with Bashir on the ''Defiant'']]
+Bashir was infatuated with Dax from the very beginning, when they met on a transport to Deep Space 9, and since then desperately pursued her. [[Quark]] once said of Bashir as being there every other day "crying into his [[synthale]] over her". ({{DS9|Emissary|Playing God}}) She enjoyed his flirtatious attempts to become intimately involved with her, and according to [[Ezri Dax]], would have entered a romantic relationship with him had Worf not come along. ({{DS9|Emissary|A Man Alone|Starship Down|Afterimage}})
+
+==== Melora Pazlar ====
+Melora was an [[Elaysian]] who was briefly commissioned to Deep Space 9. She and Bashir had a brief romantic affair, during which Bashir worked on a way to adapt Nathaniel Tero's neuromuscular adaptation theory into a working, long-term solution to Melora's gravity problems. Melora ends up pulling the plug on the treatment, as she wants to be able to return home. She leaves the station and her and Bashir's relationship presumably ends. ({{DS9|Melora}})
+
+==== Leeta ====
+[[File:Bashir, Dax, and Leeta, 2371.jpg|thumb|Leeta's first meeting with Bashir and Dax]]
+[[Leeta]] first showed interest in Bashir in 2371, faking a cold in order to meet him. ({{DS9|Explorers}})
+
+They broke up a year later, in 2373 and went to [[Risa]] to complete the Bajoran [[Rite of Separation]]. ({{DS9|Let He Who Is Without Sin...}})
+
+Later that year, Nog helped Bashir retrieve his teddy bear, Kukalaka, from Leeta, who had failed to give it back after their break-up. ({{DS9|In the Cards}})
+
+==== Sarina Douglas ====
+Bashir first met [[Sarina Douglas]] when he was studying a group of genetically-enhanced Humans. ({{DS9|Statistical Probabilities}})
+
+The following year, he helped restore her to a normal life by using a neurocortical probe, helping her relate to other Humans. He fell in love with her, and she appeared to fall in love with him as well. In the end, Julian's affection for her almost drove her back into seclusion, so he let her go. ({{DS9|Chrysalis}})
+
+==== Ezri Dax ====
+[[File:Julian Bashir and Ezri Dax, the morning after.jpg|thumb|Julian and Ezri, the morning after]]
+When Ezri arrived on the station, Bashir was drawn to her because she carried Jadzia's memories. At first, they tried to avoid each other. But nothing could stop their attraction to each other, culminating in a passionate kiss in a [[turbolift]] on the way up to Ops. An annoyed Worf sent them back down, but they didn't appear to notice. They spent their first romantic night together on the eve of the [[Battle of Cardassia|final battle of the Dominion War]]. ({{DS9|The Dogs of War|What You Leave Behind}})
+
+== Alternate realities and timelines ==
+In [[2371]], Chief [[Miles O'Brien]] experienced a series of [[alternate timeline]]s after becoming infected with [[delta radiation|delta-series radioisotopes]] following an accident aboard [[Deep Space 9]]. This, coupled with the presence of a [[cloak]]ed [[Romulan]] [[warbird]] nearby, had the effect of shifting him forward in time by several [[hour]]s. In one timeline, O'Brien died due to the damage that the radioisotopes did to the [[basilar artery|basilar arteries]] in his brain stem which was not discovered until Bashir performed an [[autopsy]] on him after having tried and failed to save O'Brien for over an hour. Bashir warned the time-displaced O'Brien who had the past Bashir perform a [[basilar arterial scan]], allowing him to fix the damage in time. In another timeline, the station was destroyed by the warbird and it's unknown if Bashir was one of the personnel who managed to escape or not. ({{DS9|Visionary}})
+
+[[File:Julian Bashir, 2422.jpg|thumb|Doctor Bashir, in the 25th century]]
+
+In an alternate timeline created in [[2373]], the USS ''Defiant'' was thrown several hundred years in the past, where it crash-landed on the planet [[Gaia]] in the year [[2173]]. After the crash, Bashir married one of the ships' crewmembers, [[Angie Kirby]]. After several generations, the colony encountered the ''Defiant'' once again, where Bashir learned that the planet was "crawling with Bashirs". He made a special point to get down to the planet to meet some of his descendants. While on the surface, Bashir surveyed of the settlement's clinic to determine what supplies needed to be left behind, where he met his great-great-great-great granddaughter: the doctor. She made quite a fuss over Bashir, whose "[[healing]] touch" was something of a legend on the planet. ({{DS9|Children of Time}})
+
+In a future alternate timeline, during the early-[[25th century|2400s]], Bashir held the rank of full commander, and was among the crew aboard the USS ''Defiant'' that traveled to the [[Bajoran system]] in an attempt to recreate the conditions that caused the disappearance of Captain Sisko. It was revealed during this timeline that he had multiple offspring. Bashir also commented on how long it had been since he used a two-dimensional control panel, and later suggested they drop by [[Morn]]'s bar for a drink. ({{DS9|The Visitor}})
+
+== Holograms ==
+Bashir was [[Holographic duplicate|holographically duplicated]] at least once in the [[prime universe]].
+* In [[2373]], [[Doctor]] [[Lewis Zimmerman]] based his [[LMH test program 1|initial test version]] of the [[Long-term Medical Holographic program]] on Bashir's likeness. ({{DS9|Doctor Bashir, I Presume}})
+* ''In an [[alternate universe]], an [[Emergency Medical Hologram]] of Bashir was present aboard the ''[[Anaximander]]'', and married to a version of [[Elim Garak#Alternate realities and timelines|Elim Garak]] from a different reality than the one of the hologram's origin.'' ({{LD|Fissure Quest}})
+
+== Memorable quotes ==
+* ''See: [[I'm a doctor, not a...]]''
+"''...before you can be loyal to another, you must be loyal to yourself.''" ({{DS9|Profit and Loss}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TNG|Birthright, Part I}}
+* {{DS9}}
+** {{e|Emissary}} {{small|(first appearance)}}
+** {{e|Past Prologue}}
+** {{e|A Man Alone}}
+** {{e|Babel}}
+** {{e|Captive Pursuit}}
+** {{e|Q-Less}}
+** {{e|Dax}}
+** {{e|The Passenger}}
+** {{e|Move Along Home}}
+** {{e|The Nagus}}
+** {{e|Vortex}}
+** {{e|Battle Lines}}
+** {{e|The Storyteller}}
+** {{e|Progress}}
+** {{e|If Wishes Were Horses}}
+** {{e|The Forsaken}}
+** {{e|Dramatis Personae}}
+** {{e|Duet}}
+** {{e|In the Hands of the Prophets}}
+** {{e|The Homecoming}}
+** {{e|The Circle}}
+** {{e|The Siege}}
+** {{e|Invasive Procedures}}
+** {{e|Cardassians}}
+** {{e|Melora}}
+** {{e|Rules of Acquisition}}
+** {{e|Necessary Evil}}
+** {{e|Second Sight}}
+** {{e|Sanctuary}}
+** {{e|Rivals}}
+** {{e|The Alternate}}
+** {{e|Armageddon Game}}
+** {{e|Whispers}}
+** {{e|Shadowplay}}
+** {{e|Playing God}}
+** {{e|Profit and Loss}}
+** {{e|The Maquis, Part I}}
+** {{e|The Maquis, Part II}}
+** {{e|The Wire}}
+** {{e|Crossover}}
+** {{e|Tribunal}}
+** {{e|The Jem'Hadar}}
+** {{e|The Search, Part I}}
+** {{e|The Search, Part II}}
+** {{e|The House of Quark}}
+** {{e|Equilibrium}}
+** {{e|Second Skin}}
+** {{e|The Abandoned}}
+** {{e|Civil Defense}}
+** {{e|Meridian}}
+** {{e|Defiant}}
+** {{e|Fascination}}
+** {{e|Past Tense, Part I}}
+** {{e|Past Tense, Part II}}
+** {{e|Life Support}}
+** {{e|Heart of Stone}}
+** {{e|Destiny}}
+** {{e|Prophet Motive}}
+** {{e|Visionary}}
+** {{e|Distant Voices}}
+** {{e|Improbable Cause}}
+** {{e|The Die is Cast}}
+** {{e|Explorers}}
+** {{e|Family Business}}
+** {{e|Shakaar}}
+** {{e|Facets}}
+** {{e|The Adversary}}
+** {{e|The Way of the Warrior}}
+** {{e|The Visitor}}
+** {{e|Hippocratic Oath}}
+** {{e|Indiscretion}}
+** {{e|Rejoined}}
+** {{e|Starship Down}}
+** {{e|Little Green Men}}
+** {{e|The Sword of Kahless}}
+** {{e|Our Man Bashir}}
+** {{e|Homefront}}
+** {{e|Paradise Lost}}
+** {{e|Crossfire}}
+** {{e|Return to Grace}}
+** {{e|Sons of Mogh}}
+** {{e|Bar Association}}
+** {{e|Accession}}
+** {{e|Rules of Engagement}}
+** {{e|Hard Time}}
+** {{e|The Muse}}
+** {{e|For the Cause}}
+** {{e|To the Death}}
+** {{e|The Quickening}}
+** {{e|Body Parts}}
+** {{e|Broken Link}}
+** {{e|Apocalypse Rising}}
+** {{e|The Ship}}
+** {{e|Looking for par'Mach in All the Wrong Places}}
+** {{e|Nor the Battle to the Strong}}
+** {{e|The Assignment}}
+** {{e|Trials and Tribble-ations}}
+** {{e|Let He Who Is Without Sin...}}
+** {{e|Things Past}}
+** {{e|The Ascent}}
+** {{e|Rapture}}
+** {{e|The Darkness and the Light}}
+** {{e|The Begotten}}
+** {{e|In Purgatory's Shadow}}
+** {{e|By Inferno's Light}}
+** {{e|Doctor Bashir, I Presume}}
+** {{e|A Simple Investigation}}
+** {{e|Business as Usual}}
+** {{e|Ties of Blood and Water}}
+** {{e|Ferengi Love Songs}}
+** {{e|Soldiers of the Empire}}
+** {{e|Children of Time}}
+** {{e|Blaze of Glory}}
+** {{e|Empok Nor}}
+** {{e|In the Cards}}
+** {{e|Call to Arms}}
+** {{e|A Time to Stand}}
+** {{e|Rocks and Shoals}}
+** {{e|Sons and Daughters}}
+** {{e|Behind the Lines}}
+** {{e|Favor the Bold}}
+** {{e|Sacrifice of Angels}}
+** {{e|You Are Cordially Invited}}
+** {{e|Resurrection}}
+** {{e|Statistical Probabilities}}
+** {{e|The Magnificent Ferengi}}
+** {{e|Waltz}}
+** {{e|Who Mourns for Morn?}}
+** {{e|Far Beyond the Stars}}
+** {{e|One Little Ship}}
+** {{e|Honor Among Thieves}}
+** {{e|Change of Heart}}
+** {{e|Wrongs Darker Than Death or Night}}
+** {{e|Inquisition}}
+** {{e|In the Pale Moonlight}}
+** {{e|His Way}}
+** {{e|The Reckoning}}
+** {{e|Valiant}}
+** {{e|Profit and Lace}}
+** {{e|Time's Orphan}}
+** {{e|The Sound of Her Voice}}
+** {{e|Tears of the Prophets}}
+** {{e|Image in the Sand}}
+** {{e|Shadows and Symbols}}
+** {{e|Afterimage}}
+** {{e|Take Me Out to the Holosuite}}
+** {{e|Chrysalis}}
+** {{e|Treachery, Faith and the Great River}}
+** {{e|Once More Unto the Breach}}
+** {{e|The Siege of AR-558}}
+** {{e|Covenant}}
+** {{e|It's Only a Paper Moon}}
+** {{e|Prodigal Daughter}}
+** {{e|The Emperor's New Cloak}}
+** {{e|Field of Fire}}
+** {{e|Chimera}}
+** {{e|Badda-Bing, Badda-Bang}}
+** {{e|Inter Arma Enim Silent Leges}}
+** {{e|Penumbra}}
+** {{e|'Til Death Do Us Part}}
+** {{e|Strange Bedfellows}}
+** {{e|The Changing Face of Evil}}
+** {{e|When It Rains...}}
+** {{e|Tacking Into the Wind}}
+** {{e|Extreme Measures}}
+** {{e|The Dogs of War}}
+** {{e|What You Leave Behind}}
+* {{LD}}
+** {{e|Fissure Quest}} {{small|(alternate hologram)}}
+** {{e|The New Next Generation}} {{small|(alternate hologram; background only)}}
+</div>
+
+=== Background information ===
+Julian Bashir was played by [[Alexander Siddig]].
+
+In March 2015, Executive Producer [[Rick Berman]] related on his Twitter account, "''When I first saw Siddig on film I wanted him as Sisko. Then I learned he was in his 20s (couldn't have a teenage son) so he became the doc.''" {{twitter|berman_rick/status/577942011090702336}} Another actor who auditioned for the role was [[Edward Rawle Hicks]]. {{twitter|trekdocs/status/905820506233982977/photo/1}} Siddig commented: "''This doctor who was gonna be called Amoros, who was gonna be from Central America, ended up being me''. {{el|avclub.com/alexander-siddig-on-being-bashir-quitting-24-and-gett-1798282506}}
+
+Julian Bashir was originally called "Julian Amoros", and his name was only changed at the last minute prior to the filming of {{e|Emissary}}. In the "DS9 Bible", while most of the characters had several pages describing their back-story and giving information on their psychology, Amoros' description was simply, "a Human male in his mid-twenties; may have an accent depending on casting." In the first draft script of "Emissary", Amoros was described as "Human, male, mid-twenties, wide shouldered with a boyish face, trying to appear confident." The character was described in much the same way in the final draft of the "Emissary" script, though his surname was changed to "Bashir" by then and the latter statement of the initial description was now altered to refer to him as "cocky with a little too much confidence." As Alexander Siddig pointed out in 2002, "''He was a completely blank canvas, no one knew anything about him''." He believes that the only reason the character was created was because the producers knew there ''had'' to be a doctor on the show, but beyond the fact that he was a doctor, "they were all scratching their heads." (''Crew Dossier: Julian Bashir'', [[DS9 Season 6 DVD]] special features)
+
+In a 2024 interview, Alexander Siddig reflected on several aspects of representation that the character of Julian Bashir brought to ''Deep Space Nine''. Siddig noted that Bashir was an Arab character, although the Doctor did not showcase any ethnic traits and was not considered a token character. "''I think if we had stressed [Bashir's] ethnicity, it would have been a distraction from the fact that he's a doctor, a young man struggling to get ahead in life, struggling to be somebody, struggling to find his identity. I'm glad we didn't.''" Siddig also speculated that he might not have gotten a chance for such a free portrayal, had the series been made only a few years later, following the September 11, 2001 terrorist attacks in the US. "''I have in my career identified strongly as an Arab, but that was after'' Star Trek'', and after 9-11, which was a very different time. Muslims were vilified, specifically Arab muslims, so it became important to join the tribe for a while. [...] But it wasn't so necessary during the 90s. [...] It wasn't really disgusting to people to be a Muslim in the 90s. It only became disgusting after the horrific events of 9-11. [...] I'm relieved that the show ended before 9-11 so we didn't have to answer to that. If it happened before'' Deep Space Nine ''happened at all I probably wouldn't have been cast. I would probably have been cast as Major Kira, and Major Kira might have been cast as the doctor.''" {{El|https://www.comicsbeat.com/interview-star-treks-alexander-siddig-celebrates-arab-american-heritage-month/}}
+
+In the same interview, Siddig also noted that he himself portrayed Bashir as a character who was not entirely straight, most notably in the early encounters with {{Garak}}, whom [[Andrew J. Robinson|Andrew Robinson]] opted to portray as sexually ambiguous as well. Both actors choose to portray the first interactions between their characters with sexual tension and curiosity. On the slight [[Sexuality|queerness]] he injected into the character of Bashir, Siddig noted: "''I subconsciously keep that door open with just about every character that I play, and I always keep it as ambiguous as possible. One of my first roles was in'' A Dangerous Man: Lawrence After Arabia ''with Ralph Fiennes and I played Feisal and again, not in the script, but that was charged with homoerotica and implied homosexuality. I'd just come fresh off that project. And I've done it numerous times since, characters that are written straight I just make sure are not quite straight. That's just one of my things, probably because I'm not quite straight myself and that's probably perfect''." Although the character was often written as overtly heterosexual, Siddig found the subversive and subtle portrayal of Bashir's sexuality to be successful: "''My first review was "And Bashir throws like a girl!" So hey, there you go, someone picked it up. They got it. They didn't like it, but they got it. It was just very pleasing to me to watch, over the 7 years, millions of Americans coming around. Because they did not like it, they did not understand what the fuck was going on for the first two years. [...] Obviously now, with the benefit of hindsight, and 21st century sensibilities overlaid on that, people like him a lot because he represents people that they know, because everybody else has caught up."''{{El|https://www.comicsbeat.com/interview-star-treks-alexander-siddig-celebrates-arab-american-heritage-month/}}
+
+In {{e|Emissary}}, it was stated that Bashir was twenty-seven, which would make his birth date late in the year of [[2341]] or early in [[2342]]. This is confirmed by the mention of his birth date in 2341 in {{e|Distant Voices}}.
+
+According to [[Michael Piller]], "''We wanted to do something that very rarely happens on ''Star Trek''; we wanted to create an ''imperfect'' character, we wanted to create the tenderfoot in the old western town, somebody who's ready to go out to the great unknown, but isn't quite ready for it. We saw the potential of having the character grow into his role as a hero''." (''New Frontiers: The Story of Deep Space Nine'', [[DS9 Season 2 DVD]] special features) Ira Behr elaborates on this, "''Doctor Bashir began as probably the least liked character on the series by the fans, tremendous resistance to Dr. Bashir for some reason. They felt he was too green, too arrogant, too wet-behind-the-ears, too fumbling. And we said 'We are going to make this character great, because Sid is a great actor, and we are going to make this character great.' And again, over the years, this character has grown by leaps and bounds''." (''Crew Dossier: Julian Bashir'', [[DS9 Season 6 DVD]] special Features)
+
+Speaking in {{y|1992}}, shortly after filming had begun on {{e|Emissary}}, [[Siddig El Fadil]] said of Bashir, "''He's a brilliant medic, knows very much how to apply himself, and cares very much about being a doctor, and people, and general things in that sense. But there's a chink there, something that makes him lose his concentration a little bit, and it's his zealousness, his enthusiasm for things. But he also has a romantic vision of what he's capable of, which might get him into an awful lot of trouble''." (Hidden File 08, [[DS9 Season 1 DVD]] special features)
+
+[[Ronald D. Moore]] commented "''In my mind, Julian was of Sudanese (like Sid), Indian, or Pakistani extraction, but that the family's roots were probably in England, hence the accents.''" {{AOLchat|Ronald D. Moore|ron049|1997}}
+
+Making Bashir genetically engineered in {{e|Doctor Bashir, I Presume}} was a last-minute decision. As [[Ira Steven Behr]] explains, "''at the time we were working on {{e|In Purgatory's Shadow}} and {{e|By Inferno's Light}}, we had no idea that Bashir would turn out to be genetically engineered... even though it was the very next episode...''" In [[Jimmy Diggs]]' original version of {{e|Doctor Bashir, I Presume}}, the Bashir/[[Louis Zimmerman|Zimmerman]] plot was the B-story. The producers were uninterested in the A-story, but they loved the idea of Zimmerman using Bashir as the model for the [[LMH]] and decided that it was worthy of being an A-story in and of itself. However, they were aware that a comedy show dealing with holographic doctors would not be enough to sustain an entire episode, and they decided that to make things more interesting, Zimmerman would have to discover some dark secret from Bashir's past. As [[René Echevarria]] says of [[Ronald D. Moore]], "''his instinct was that there needed to be some big secret that Zimmerman uncovers, but we couldn't, for the life of us, think what it would be''." According to Moore, "''I kept saying 'What's the secret of Bashir's past? What's the thing that this guy Zimmerman is going to find that's so interesting?' I remember that René and I started talking about genetics, and René pointed out that [[genetic engineering]] is one of the things that is oddly missing in the ''Star Trek'' universe. It's a concept that's very much out there in science fiction, and even in the real world of science, but in ''Star Trek'', it's virtually never discussed, aside from the fact that there was this thing called the [[Eugenics Wars]] at some point, and [[Khan Noonien Singh|Khan]] came out of it''." That conversation ultimately led Moore to come up with the idea that Bashir was genetically enhanced. ({{ds9c|430-431}}) Alexander Siddig was not happy about this sudden development in his character: "''I didn't know about it on Tuesday, and on Thursday the script arrived &ndash; we started shooting on Friday. I was so shocked. You know you get the impression that maybe the producers sit down and talk about strategies and character arcs with actors but this thing came out of the blue and pissed me off so royally.''" Siddig interpreted the change as an attempt to turn his character into [[Data]], a tendency which he fought against by deliberately playing any "Data-esque" lines badly. {{el|ugo.com/movies/conflicts-during-production}} Siddig did enjoy the episode: "''I think 'Doctor Bashir, I Presume' was probably the best one I got to do. It was a really good idea for an episode, and it had some interesting elements in it. Bob Picardo was great. The guy is a blast, a lot of fun. I'd known him before doing the show, but only on an acquaintance level. We'd met at a convention in Australia and in a couple of other places. He's really good. He can come back again if he wants to &ndash; I'd hire him! I also liked in that episode they finally gave Bashir parents, because we hardly knew anything about his family before then. And on top of that they have me parents who'd given me a tricky life. The whole genetic engineering issue, I thought, was an interesting double whammy. I went from getting Bashir ready to become this wonderful holographic doctor to realizing that he was actually a fraud. That's really good stuff''". ("A Truly Model Doctor", {{STM|30}})
+* Despite claims that the decision to make Bashir genetically engineered was last-minute, the so-called "Shatnerverse" novel ''The Return'' hints at Bashir's enhanced abilities (Bashir is operating on Kirk when a proximity alarm goes off and Data - observing the operation - instinctively holds his arm up to block the expected spray of blood from Bashir being caught off guard. However, Bashir manages to keep his surgical hand perfectly still). The novel was published 10 months before this episode first aired.
+
+The relationship built up between O'Brien and Bashir was very important to all of the writers, as well as both actors. According to [[Ronald D. Moore]], after the scene where they sing "{{dis|Jerusalem|hymn}}" together in {{e|Explorers}}, all of the staff writers wanted to write scenes involving their friendship. According to [[Alexander Siddig]], "''it's been said, by even the producers, that O'Brien and Bashir are the only ''real'' friendship that's ever happened on ''Star Trek''. These two ''really'' are friends. It's not like some kind of odd couple scenario, like [[Spock]] and [[James T. Kirk|Kirk]]. It's a ''real'' friendship. These people talk about inane things, and I think that's been really refreshing''." [[Robert Hewitt Wolfe]] elaborates, "''It was just great. There was just great chemistry between the two actors, great chemistry between the two characters. It was brilliant of [[Michael Piller|Michael]] and [[Rick Berman|Rick]] to create these two characters as foils for each other. And to then see this relationship develop over the years till they're best friends, till Miles actually likes Bashir kind of almost better than his wife some days, which is very real, I mean there's days that everybody, you know, it's easier to be friends with a friend than with your wife some days''." (''Crew Dossier: Miles O'Brien'', [[DS9 Season 5 DVD]], Special Features) Ira Behr goes even further, and cites it as his favorite relationship in all of ''[[Star Trek]]''; "''The relationship between Bashir and O'Brien is the best relationship, the best friendship, in the history of the franchise. Spock and Kirk were still about the captain and his number one. This is a friendship with two equals, two guys. It's a wonderful thing to watch how this relationship has grown''." (''Crew Dossier: Julian Bashir'', [[DS9 Season 6 DVD]] special features)
+
+Early in the run of ''Star Trek: Deep Space Nine'', [[Michael McGreevey]] pitched a story to the writers that featured Jadzia and Bashir falling in love. McGreevey commented "''It was a love story, a simple concept. I don't know why they didn't want to do it. The [[Trill symbiont|symbiont]] inside Dax becomes ill, making her ill, and Dr. Bashir must separate them in order to treat the symbiont. We would come to see the personality of ''Jadzia'', which of course is different from Dax. Bashir falls in love with her, and she feels for him, too. But the most important thing in life is to be joined with the symbiont. Bashir realizes that the only way to save the symbiont is to put it back into Jadzia, and thereby lose the girl he loves''". ({{STDS9|8}})
+
+Bashir, [[Quark]], [[Morn]], Admiral [[Chekote]], and Gul [[Evek]] are the only characters to appear in {{s|DS9}} prior to appearing in {{s|TNG}}.
+
+Bashir is one of the few regular characters to be referenced in an episode name. The other similarly-honored regulars are [[Spock]], [[Data]], [[Deanna Troi]], [[Jadzia Dax]], [[Quark]], [[Brad Boimler]] and [[Tom Paris]]. While [[Jean-Luc Picard]] does not have an ''episode'' title referencing him, he has in fact [[Star Trek: Picard|an entire series]] named after him.
+
+=== Apocrypha ===
+According to the video game ''[[Star Trek: Starship Creator]]'', Bashir was born in London. The cover art for the Section 31 novel ''{{dis|Control|novel}}'' states his date of birth to be August 29, 2341 (though this date of birth is never confirmed officially).
+
+The novel ''{{dis|The Siege|novel}}'' establishes that Bashir was on Earth attending the Academy during the impending [[Borg]] attack of [[2367]].
+
+In the DS9 relaunch novels, Bashir and Ezri break up when Ezri begins to pursue a more command-based career path after incorporating her past hosts into her personality. Ezri went on to receive a battlefield promotion to [[captain]] of the USS ''Aventine'' when most of the ship's senior staff were killed and remained as its commanding officer.
+
+In ''[[Zero Sum Game]]'', Bashir reunited with Sarina Douglas and renewed their relationship during a mission to sabotage a [[Breen]] shipyard. Bashir contemplated a transfer to [[Starfleet Intelligence]], as he now felt more like just another Starfleet doctor without the opportunities for "frontier medicine" he had originally come to the station to practice, as well as the fact that almost all of his old friends in the station's command structure had left the station. However, Bashir eventually decided to remain on Deep Space 9 in ''[[Plagues of Night]]''.
+
+As a result of his work to save the [[Andorian]]s from extinction (by providing them with extremely classified information concerning a meta-genome) in ''[[A Ceremony of Losses]]'', Bashir was court-martialed by Starfleet and dishonorably discharged. However, due to a pardon from the newly-elected Andorian Federation President, the discharge was changed to an honorable one in ''[[Disavowed]]''.
+
+Bashir and Douglas continued their quest to destroy Section 31. Ultimately, in ''{{dis|Control|novel}}'', he discovered that Section 31 was being run by an [[artificial intelligence]] called Uraei, also known as "[[Control]]", which had its origins in the [[22nd century]]. With [[Data]]'s help, he managed to eliminate Uraei, but in the process, Douglas died, and Bashir himself was rendered catatonic. Section 31 was exposed to the public and dismantled, but unknown to anyone, the Control persona survived independently of Uraei and went into hiding. Bashir, still catatonic, was taken to Cardassia, where, as of ''[[Enigma Tales]]'', he remains under the care of Castellan Garak's staff.
+
+Bashir appears in the "Victory is Life" expansion of ''[[Star Trek Online]]'', played once more by Alexander Siddig. Set over 30 years after the events of DS9, Bashir had retired from Starfleet to run a private practice on {{dis|Trill|planet}} but was asked to return to Starfleet by now-Kai Kira and Captain Ezri Dax due to the [[Hur'q]] threat. Despite the promotional materials showing him with the rank of captain, he appears in the game at the lower rank of lieutenant commander. During the campaign in the Gamma Quadrant, Bashir accompanies Kira and the player character to the moon where Kai [[Opaka]] had been marooned four decades before ({{e|Battle Lines}}) and administers a cure for the microbes that keep Opaka and the now-peaceful [[Ennis]] and [[Nol-Ennis]] prisoners trapped on the surface, allowing them to leave. When Quark and his Ferengi team recover the [[Sword of Kahless]] from an [[Iconian]] dreadnought, Bashir is able to determine that its blade was created from a four-thousand-year-old Hur'q carapace, originally from the planet Havas-Kul in the Gamma Quadrant. In the mission "Home", Bashir and the Vorta Loriss work to introduce a ketracel-based compound into the Hur'q's organic computer system in order to restore their cognitive function, an effort that is successful due to the sacrifice of the Jem'Hadar Elder [[Jem'Hadar youth 001|Dukan'Rex]]. At the mission's end on DS9, he mentions that he will be deployed to Havas-Kul aboard the USS ''Aventine'', and that he is also married to the ship's captain (confirmed, like in the DS9 relaunch novels, to be Ezri Dax in the STO fiction blog "Spores", which links to the "Age of Discovery" expansion; "Home" also establishes that they have multiple children). Bashir also replaces the Andorian doctor [[Ghee P'Trell]] in the earlier mission "The Ultimate Klingon", dealing with a mad scientist working to create [[Klingon]] [[Augment]]s.
+
+[[File:Julian Bashir (alternate reality).jpg|thumb|Julian Bashir of the alternate reality]]
+The {{NIR}} version of Julian Bashir appears in the [[The Q Gambit, Part 3|third issue]] of the ''[[Star Trek: Ongoing]]'' story arc ''[[Star Trek, Volume 9: The Q Gambit|The Q Gambit]]'', where he serves as a doctor at a Dominion [[labor camp]] on [[Bajor]]. When the [[sciences division]] officers of the {{USS|Enterprise|NCC-1701 alternate reality}} are taken prisoner and brought to the camp, he meets {{NIR|Spock}} and Dr. {{NIR|Leonard McCoy}} after saving McCoy from being brutalized by a Cardassian overseer. They explain to Bashir that they were brought [[24th century|over a hundred years]] into the future by [[Q]], and he explains to them that the Federation no longer exists. He then eagerly offers to help them by paying Quark off to smuggle Spock and McCoy off-world in [[cargo container]]s and pass the [[Vorta]] supervisors in exchange for [[Romulan ale]].
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+
+{{DEFAULTSORT:Bashir, Julian}}
+[[ca:Julian Bashir]]
+[[bg:Джулиан Башир]]
+[[de:Julian Subatoi Bashir]]
+[[es:Julian Bashir]]
+[[fr:Julian Bashir]]
+[[it:Julian Bashir]]
+[[ja:ジュリアン・ベシア]]
+[[mu:Julian Bashir (mirror)]]
+[[nl:Julian Bashir]]
+[[pl:Julian Bashir]]
+[[pt:Julian Bashir]]
+[[ro:Julian Bashir]]
+[[ru:Джулиан Башир]]
+[[sr:Џулијан Башир]]
+[[Category:Augments]]
+[[Category:Humans]]
+[[Category:Starfleet sciences personnel]]
+[[Category:Deep Space 9 personnel]]
+[[Category:Section 31 personnel]]
+[[Category:Athletes]]
+[[Category:Scientists]]
+[[Category:Medical practitioners]]

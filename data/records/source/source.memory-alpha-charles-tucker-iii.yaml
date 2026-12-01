@@ -1,0 +1,109 @@
+id: source.memory-alpha-charles-tucker-iii
+type: source
+title: 'Memory Alpha: Charles Tucker III'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-charles-tucker-iii
+    revision_id: 3526835
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Charles Tucker III
+    url: https://memory-alpha.fandom.com/wiki/Charles_Tucker_III
+    revision_id: 3526835
+    retrieved: '2026-12-01'
+    pageid: 43627
+    timestamp: '2026-11-16T05:58:37Z'
+    categories:
+    - Columbia personnel
+    - Enterprise (NX-01) personnel
+    - Humans
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    redirects_from:
+    - Charles Tucker III (hologram)
+    - Trip
+    - Trip Tucker
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2161'
+        species: Human
+        affiliation: United Earth Starfleet
+        rank: Commander
+        occupation: Chief engineer
+        status: Deceased
+        datestatus: '2161'
+        born: 2121; North America, Earth
+        died: 2154, resurrected by Organians; 2161
+        father: Charles Tucker, Jr.
+        mother: Trip's mother
+        sibling: Elizabeth Tucker (sister); At least one brother
+        relative: Charles Tucker I (paternal grandfather); Cyrus (great-grandfather); Sim (clone); Trip's grandmother;
+          At least one nephew
+        mstatus: Single
+        children: Elizabeth (binary clone with T'Pol/"daughter"); Lorian (son, alternate timeline)
+        actor: Connor Trinneer (primary); Adam Taylor Gordon; Shane Sweet
+        tab2: '2154'
+        tab3: '2151'
+        tab4: '2143'
+    sections:
+    - Childhood
+    - Starfleet Career
+    - Early career
+    - Year one
+    - Year two 2152-2153
+    - 'The third year 2153-2154 : the Xindi mission'
+    - The return home
+    - Year four
+    - Chief engineer of the Columbia NX-02
+    - Return to Enterprise
+    - Later career and 'death'
+    - Tucker's legacy
+    - Personal interests
+    - Personal relationships
+    - Friendships
+    - Jonathan Archer
+    - Malcolm Reed
+    - Hoshi Sato
+    - Family
+    - Elizabeth "Lizzie" Tucker
+    - Elizabeth
+    - Lorian
+    - Romance
+    - Natalie
+    - Ah'len
+    - Liana
+    - Kaitaama
+    - Amanda Cole
+    - T'Pol
+    - Alternate realities and timelines
+    - Memorable quotes
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Charles Tucker III", revision 3526835
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/charles-tucker-iii.wiki

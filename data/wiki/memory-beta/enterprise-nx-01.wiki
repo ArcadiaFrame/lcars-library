@@ -1,0 +1,276 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Enterprise (NX-01)", revision 881720. https://memory-beta.fandom.com/wiki/Enterprise_(NX-01)?oldid=881720
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+: ''For the [[mirror universe]] counterpart, see {{iSS|Enterprise|NX-01}}.''
+{{starship
+| type = ear
+| name = SS ''Enterprise''
+| image = entNX01broken bow.jpg
+| class = {{class|NX}} ([[2151]]–[[2156|56]]); {{class|Columbia}} ([[2156]]–[[2161|61]])
+| registry = NX-01
+| affiliation = [[United Earth]], {{dis|Starfleet|Earth}}
+| commander = [[Jonathan Archer]]
+| launched = [[16 April]] [[2151]]
+| status = decommissioned ([[2161]])
+| altimage = [[file:nX-01 refit quarter.jpg|220px|Ship image.]]
+}}
+The '''SS ''Enterprise''''' ('''NX-01''') was an {{class|NX}} [[starship]] in service to the [[United Earth Starfleet]] in the mid-[[22nd century]]. When the ''Enterprise'' was launched in [[2151]], she was the [[prototype]] of a new class of [[cruiser]]s. The ''Enterprise'' was the first ship equipped with the experimental Warp 5 engine. Under the [[cO|command]] of [[Captain]] [[Jonathan Archer]], the ''Enterprise'' played an instrumental role in promoting [[United Earth]]'s role in interstellar politics, and in laying the groundwork for the creation of the [[United Federation of Planets]]. ({{rpg|Decipher RPG|Starships}})
+
+Originally, the ship was equipped with a grappler system but by the year [[2159]], [[tractor beam]] [[technology]] was outfitted on the ship. ({{g|Star Trek|{{gd|Legacy}}}})
+
+==Service history and disposition==
+===Background===
+[[file:battleOfAndoria.jpg|thumb|''Enterprise'' in battle]]
+''Enterprise''{{'}}s warp-5 engine was designed by Captain Jonathan Archer's father [[Henry Archer]] (who unfortunately was not able to live long enough to see the launch of the ship). The ship design was approved by [[Maxwell Forrest]] on [[June]] 1, [[2140]]. It was the first successful warp-5 Earth vessel, launched 11 years after the tragic [[ion]]-cascading reaction accident that claimed the [[Daedalus (ship)|''Daedalus'']] (which was set to be Earth's first warp-5 ship). The ship first achieved warp 5 while evading Mazarite criminals. ({{e|ENT|Fallen Hero}}, {{r|ST|Federation: The First 150 Years}})
+
+===First mission===
+''Enterprise'' was launched on [[April|April 12]], [[2151]] under the command of [[Captain]] [[Jonathan Archer]]. The launch occurred three weeks ahead of schedule because of the need for Earth to return [[Klaang]], a [[Klingon]], to his [[homeworld]] of [[Qo'noS]]. ''Enterprise'' made first contact with the [[Suliban Cabal]] after the Suliban shut down all power before they were seen and took Klaang. ''Enterprise'' was investigating what places he visited before crashlanding on Earth. They found out that Klaang was making contact with a female Suiliban. [[Jonathan Archer|Captain Archer]] visited the planet with [[T'Pol|Sub-Commander T'Pol]], [[Charles Tucker III|Commander Tucker]], and [[Malcolm Reed|Lt. Reed]]. ({{en|ENT|Broken Bow}})
+
+===Encounter with hostile aliens===
+''Enterprise'' was setting up communication relay posts throughout the course which ''Enterprise'' was pursuing.
+
+===Incident at Denari===
+In early [[2153]], on a routine science mission to observe the planet [[Denari (planet)|Denari]] inhabited by a pre-warp [[humanoid]] species, ''Enterprise'' struck a [[gravitic mine]], accidentally passed through a [[spatial anomaly]] and (unknowingly) into an [[alternate universe]] where [[Denari]] [[General]] [[Sadir]] had conquered his race by using [[Starfleet]] technology stripped from the Earth-ship ''[[Daedalus (ship)|Daedalus]]'' (which hadn't exploded in a [[cascading ion drive]] accident as had the ''Daedalus'' in the other universe). ''Enterprise'' was promptly captured by Sadir's forces and all personnel taken to the [[Rava One]] prison colony while Commander Tucker and Ensign Sato escaped via a [[Suliban cell ship]] that had been stored in the Enterprise's [[cargo bay]]. After allying with the rebel [[Miners Guild]], rescuing an alternate version of the ''Daedalus'' researcher Dr. [[Victor Brodesser]] from one of Sadir's prison colony and a failed attempt at capturing the General at the [[Kresh]] on Denari (Sadir committed suicide before he could be captured), Tucker finally realized ''Enterprise'' had crossed a barrier to an alternate universe, explaining the sickness he and Hoshi had been experiencing from the Denari food (due to [[steroisomers]] in the food dangerous to human anatomy). The realization is made nearly simultaneously as T'Pol comes to the same conclusion at Rava One. ({{n|ENT|{{nd|Daedalus}}}})
+
+Forced to take action now with the impending countdown placed by the stereoisomer sickness from the food, Archer, T'Pol and Phlox lead a rebellion at Rava One and take control of the complex with the help of a [[hypospray]] developed by Phlox. Soon after, however, he is captured by General [[Makandros]] and becomes entwined in alliance talks between Makandros' faction and the Miner's Guild (Lead by [[Guildsman]] [[Lind]]) in which he is re-united with Trip and Hoshi. They eventually find ''Enterprise'' with help of Makandros. Shortly after Archer is shocked by the startling revelation that in this alternate timeline he and an old flame from ''Daedalus'' has given birth to a son, [[Lee Archer|Lee]], who was believed to be Sadir's son and successor, not to mention that both mother and son are residing on ''Enterprise''. After the mother's tragic death, Archer temporarily mentors the boy and tries to convince Lee to do his duty to his people (who are on the brink of a deadly civil war due to lack of government) and step up. Lee is successful in convincing his people that the Miner's Guild and General Makandros were not responsible for the recent genocide attacks on Denari and evades a desperate assassination attempt by the rival [[General Elson]]. With help of data from the [[Suliban]] vessel, ''Enterprise'' said good-bye to the Denari and made its way back through the anomaly. ({{n|ENT|Daedalus's Children}})
+
+===Refit to ''Columbia''-class===
+[[file:Columbia class dorsal.jpg|thumb|The SS ''Enterprise'' refit to {{class|Columbia}} specifications.]]
+The ''Enterprise'' underwent a 180-day [[refit]] in [[spacedock]], during which an [[secondary hull|outboard module]] was fitted to the ship. The module, developed from lessons learned during ''Enterprise''{{'}}s conflict with the [[Xindi]], was constructed to house an improved matter/antimatter reactor core and a larger, more capable [[deflector dish]]. These improvements were intended, respectively, to improve the ship's combat power and ability to deflect dense interstellar particles. The ship became one of the first vessels of the new {{class|Columbia}}, and her name was changed to SS ''Enterprise''. (''[[ST]]'' [[calendar]]: ''[[Ships of the Line 2011|Ships of the Line'' 2011]])
+
+===Decommissioning===
+The ''Enterprise'' was involved in several major battles during the [[Earth-Romulan War]], culminating in leading the climactic [[Battle of Cheron]] in [[2160]], where she was crippled by the [[Romulan]] flagship. Her spaceframe was so badly damaged that she had to be decommissioned. ({{n|ENT|To Brave the Storm|A Choice of Futures}}; {{e|ENT|These Are the Voyages...}})
+
+After the ''Enterprise'' was decommissioned, the [[Smithsonian Institution]] acquired the vessel for its orbital annex. The ''Enterprise'' was meticulously restored and many of the interior surfaces - including the bridge consoles and the original warp core - were encased in plastic to protect them from contact by the tourists who visited the ship. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}})
+
+After encountering a Ware repair station similar to the one ''Enterprise'' first encountered, Trip (disguised as {{USS|Pioneer}}'s temporary Chief Engineer "Philip Collier") joked that, considering the damage to ''Enterprise'''s structural frame during the [[Earth-Romulan War]], that they could recommission her after towing her to one of the stations. ({{n|ENT|sub=Rise of the Federation|Uncertain Logic}})
+
+Some honorium from the ''Enterprise'' was used in the construction of the {{class|Constitution}} {{USS|Enterprise|NCC-1701}}, which was used by the crew of the latter to return [[Beckett Mariner]] and [[Brad Boimler]] to the [[24th century]]. ({{e|SNW|Those Old Scientists}})
+
+The ''Enterprise'' still served as a museum ship in the [[24th century]]. As a child, [[Deanna Troi]] had visited many museum ships, but by [[2370]] could not remember whether or not ''Enterprise'' was one of the vessels that she had visited. ({{e|ENT|These Are the Voyages...}})
+
+==Alternate timeline==
+In an [[alternate timeline]], the [[Xindi]] succeeded in destroying [[Earth]] in [[2154]] after ''Enterprise'' failed to stop the [[Xindi superweapon]]. In [[2165]], ''Enterprise'' was destroyed in battle in the [[Ceti Alpha]] system by [[Xindi]] warships. ({{e|ENT|{{ed|Twilight}}}})
+
+==Personnel==
+:''See [[Enterprise (NX-01) personnel|''Enterprise'' (NX-01) personnel]] for a comprehensive list.''
+* '''[[Commanding Officer]]''': [[Captain]]/[[Commodore]] [[Jonathan Archer]] ([[2151]]-[[2160]])
+* '''[[Executive Officer]]'''/'''[[science officer]]''': [[Subcommander]]/[[Commander]] [[T'Pol]] ([[2151]]-[[2156]], [[2156]]-[[2160]])
+** [[Lieutenant]] [[Donna O'Neill]] ([[2156]], briefly)
+* '''[[MACO]] [[Commanding Officer]]''': [[Major]] [[Joss Hayes]] ([[2153]]-[[2154]])
+** [[Major]] [[Takashi Kimura]] (circa [[2156]]-[[2160]])
+* '''[[Second officer]]''': [[Commander]] [[Charles Tucker III|Charles Tucker]] ([[2151]]-[[2154]], [[2154]]-[[2155]])
+** [[Lieutenant]]/[[Lieutenant Commander]] [[Malcolm Reed]] ([[2155]]-[[2160]])
+* '''[[beta shift]] [[watch officer]]''': [[Lieutenant Commander]] [[Mack McCall]] (circa [[2155]])
+* '''[[gamma shift]] [[watch officer]]''': [[Lieutenant]]/[[Lieutenant Commander]] [[Donna O'Neill]] ([[2152]]-[[2160]])
+* '''[[chief engineer]]''': [[Commander]] [[Charles Tucker III|Charles Tucker]] ([[2151]]-[[2154]], [[2154]]-[[2155]])
+** [[Commander]] [[Kelby]] ([[2154]]; [[2155]])
+** [[Lieutenant]]/[[Lieutenant Commander]] [[Mike Burch]] ([[2155]]-[[2160]])
+* '''[[tactical officer]]'''/'''[[armory officer]]''': [[Lieutenant]]/[[Lieutenant Commander]] [[Malcolm Reed]] ([[2151]]-[[2160]])
+* '''[[communications officer]]''': [[Ensign]]/[[Lieutenant]] [[Hoshi Sato]] ([[2151]]-[[2160]])
+* '''[[helmsman]]''': [[Ensign]]/[[Lieutenant]] [[Travis Mayweather]] ([[2151]]-[[2155]]; [[2160]])
+** [[Ensign]] [[Elrene Leydon]] ([[2155]]-[[2160]])
+* '''[[chief medical officer]]''': [[Doctor]] [[Phlox]] ([[2151]]-[[2160]])
+===Alternate timeline personnel===
+* [[Captain]] [[Jonathan Archer]] ([[2151]]-[[2153]]) 
+* [[Captain]] [[T'Pol]] ([[2153]]-[[2156]]) 
+* [[Captain]] [[Charles Tucker III|Charles Tucker]] ([[2156]]-[[2165]])
+
+===2037 alternate timeline===
+* [[Captain]] [[Jonathan Archer]] ([[2151]]-[[2153]]) 
+* [[Captain]] [[Lorian]] ([[2153]]-[[2154]])
+
+==Appendices==
+===Connections===
+{{NX-01 planets}}
+{{ships named Enterprise}}
+{{nX class}}
+
+===Appearances and references===
+{{scroll box|width=100%|content=
+;[[2151]]:
+* {{r|ST|{{dis1|Ships of the Line|book}}}}
+* {{rpg|Decipher RPG|Starships}}
+* {{en|ENT|Shockwave}} {{small|Chapter 6}}
+* {{en|ENT|Broken Bow}}
+* {{n|ENT|What Price Honor?}} {{small|Prologue, Section 2}}
+* {{ss|ENT|Cabin E-14}} {{small|Sections 8-10}}
+* {{ss|ENT|Hoshi's Gift}}
+* {{e|ENT|Fight or Flight}}
+* {{ss|ENT|Remnant}}
+* {{e|ENT|Strange New World}}
+* {{e|ENT|Unexpected}}
+* {{e|ENT|By the Book}}
+* {{e|ENT|{{ed|Terra Nova}}}}
+* {{e|The Andorian Incident}}
+* {{ss|ENT|Prelude: Discovery}}
+* {{n|TNG|sub=A Time to...|A Time to Sow}} {{small|Chapter 1}}
+* {{e|ENT|Breaking the Ice}}
+* {{n|TNG|sub=A Time to...|A Time to Sow}} {{small|Chapter 2}}
+* {{e|ENT|{{ed|Civilization}}}}
+* {{e|ENT|Fortunate Son}}
+* {{e|ENT|Silent Enemy}}
+* {{e|ENT|Cold Front}}
+* {{en|ENT|Shockwave}} {{small|Chapter 7}}
+* {{e|ENT|Dear Doctor}}
+* {{e|ENT|Sleeping Dogs}}
+* {{e|ENT|Shadows of P'Jem}}
+* {{e|ENT|Shuttlepod One}}
+* {{e|ENT|{{ed|Fusion}}}}
+* {{e|ENT|Rogue Planet}}
+* {{e|ENT|Acquisition}}
+* {{e|ENT|{{ed|Oasis}}}}
+* {{n|ENT|What Price Honor?}} {{small|Chapters 2, 4, 6, 8}}
+;[[2152]]:
+* {{e|ENT|Detained}}
+* {{en|ENT|Shockwave}} {{small|Chapter 16}}
+* {{e|ENT|Vox Sola}}
+* {{e|ENT|Fallen Hero}}
+* {{e|ENT|Desert Crossing}}
+* {{e|ENT|Two Days and Two Nights}}
+* {{n|ENT|What Price Honor?}}
+* {{ss|ENT|Cabin E-14}} {{small|Sections 1-7, 13-14}}
+* {{en|ENT|Shockwave}} {{small|Chapters 1-5, 12-23, Epilogue}}
+* {{e|ENT|{{ed|Carbon Creek}}}} (''ENT'' episode)
+* {{e|ENT|{{ed|Minefield}}}}
+* {{e|ENT|Dead Stop}}
+* {{e|ENT|A Night in Sickbay}}
+* {{ss|ST|sub=Strange New Worlds V|The Shoulders of Giants}} {{small|Prologue}}
+* {{ss|ENT|Rounding a Corner Already Turned}}
+* {{e|ENT|Marauders}}
+* {{e|ENT|The Seventh}}
+* {{e|ENT|The Communicator}}
+* {{n|ENT|Surak's Soul}}
+* {{e|ENT|{{ed|Singularity}}}}
+* {{e|ENT|Vanishing Point}}
+* {{e|ENT|Precious Cargo}}
+* {{e|ENT|The Catwalk}}
+* {{e|ENT|{{ed|Dawn}}}}
+* {{e|ENT|Stigma}}
+* {{ss|ENT|Insanity}}
+* {{e|ENT|Cease Fire}}
+* {{e|ENT|{{ed|Future Tense}}}}
+* {{e|ENT|{{ed|Canamar}}}}
+* {{e|ENT|The Crossing}}
+* {{ss|ENT|Savior}}
+* {{e|ENT|Judgment}}
+* {{ss|ENT|Have Beagle, Will Travel: The Legend of Porthos}}
+;[[2153]]:
+* {{e|ENT|{{ed|Horizon}}}}
+* {{e|ENT|The Breach}}
+* {{e|ENT|{{ed|Cogenitor}}}}
+* {{e|ENT|{{ed|Regeneration}}}}
+* {{e|ENT|First Flight}}
+* {{n|ENT|{{nd|Daedalus}}}}
+* {{n|ENT|Daedalus's Children}}
+* {{e|ENT|{{ed|Bounty}}}}
+* {{e|ENT|E²}} {{small|Past-era sections}}
+* {{en|ENT|The Expanse}}
+* {{n|ENT|Last Full Measure}}
+* {{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+* {{ss|ENT|Earthquake Weather}}
+* {{e|ENT|{{ed|Extinction}}}}
+* {{ss|ENT|Hero}}
+* {{e|ENT|{{ed|Rajiin}}}}
+* {{e|ENT|Impulse}}
+* {{e|ENT|{{ed|Exile}}}}
+* {{e|ENT|The Shipment}}
+* {{e|ENT|{{ed|Twilight}}}}
+* {{e|ENT|{{ed|North Star}}}}
+* {{e|ENT|Similitude}}
+* {{e|ENT|{{ed|Carpenter Street}}}}
+* {{e|ENT|Chosen Realm}}
+* {{e|ENT|Proving Ground}}
+* {{e|ENT|Stratagem}}
+* {{e|ENT|{{ed|Harbinger}}}}
+* {{e|ENT|{{ed|Doctor's Orders}}}}
+;[[2154]]:
+* {{e|ENT|Hatchery}}
+* {{e|ENT|{{ed|Azati Prime}}}}
+* {{e|ENT|Damage}}
+* {{e|ENT|The Forgotten}}
+* {{e|ENT|E²}}
+* {{e|ENT|The Council}}
+* {{e|ENT|{{ed|Countdown}}}}
+* {{e|ENT|Zero Hour}}
+* {{e|ENT|{{ed|Twilight}}}} {{small|Prologue}}
+* {{e|ENT|Storm Front}} {{small|Part II}}
+* {{e|ENT|Home}}
+* {{e|ENT|{{ed|Borderland}}}}
+* {{e|ENT|{{ed|Cold Station 12}}}}
+* {{e|ENT|The Augments}}
+* {{ss|ENT|Mother Nature's Little Reminders}} {{mo}}
+* {{e|ENT|The Forge}}
+* {{e|ENT|Awakening}}
+* {{e|ENT|{{ed|Kir'Shara}}}}
+* {{e|ENT|{{ed|Daedalus}}}}
+* {{e|ENT|Observer Effect}}
+* {{e|ENT|Babel One}}
+* {{e|ENT|United}}
+* {{e|ENT|The Aenar}}
+* {{e|ENT|Affliction}}
+* {{e|ENT|Divergence}}
+* {{e|ENT|Bound}}
+;[[2155]]:
+* {{n|ENT|Rosetta}}
+* {{e|ENT|{{ed|Demons}}}}
+* {{e|ENT|{{ed|Terra Prime}}}}
+* {{ss|ENT|A Less Perfect Union}}
+* {{e|ENT|The Good That Men Do}} {{small|Chapters 1-6; 8-12; 14-44; 46-52}}
+* {{n|ENT|{{nd|Kobayashi Maru}}}} {{small|Chapters 1-49, Epilogue One}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}} {{small|Chapter 3}}
+* {{n|ENT|{{nd|Kobayashi Maru}}}} {{small|Chapters 50-51, Epilogue Two}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}} {{small|Chapters 1-2, 4-9, 20-35}}
+;[[2156]]:
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}} {{small|Chapters 36-73}}
+* {{n|ST|sub={{st|Destiny}}|Gods of Night}} {{small|Chapters 2 & 6 (Mentioned only)}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}} {{small|Chapters 74-85}}
+* {{r|ST|Ships of the Line 2014}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}} {{small|Chapters 1-8}}
+* {{e|ENT|{{ed|Twilight}}}} {{small|Alternate reality}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}} {{small|Chapter 9}}
+;[[2158]]:
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}} {{small|Chapters 16-17}}
+;[[2159]]:
+* {{g|ST|{{st|Legacy}}}} {{small|Missions 1-5}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}} {{small|Chapters 18-19}}
+;[[2161]]:
+* {{e|ENT|These Are the Voyages...}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}} {{small|Chapter 34}}
+* {{n|TNG|Indistinguishable from Magic}} {{small|Referenced only}}
+;[[2162]]:
+* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+;[[2163]]:
+* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+;[[2165]]:
+* {{e|ENT|{{ed|Twilight}}}} {{small|Alternate reality}}
+;[[2267]]:
+* {{n|TOS|The Case of the Colonist's Corpse}} {{mo}}
+;[[2270]]:
+* {{n|TOS|sub={{st|The Eugenics Wars}}|The Rise and Fall of Khan Noonien Singh, Volume 2}} {{mo}}
+;[[2273]]:
+* {{n|TOS|Ex Machina}} {{small|Referenced only}}
+;[[2287]]:
+* {{n|TOS|In the Name of Honor}} {{small|Referenced only}} 
+;[[2336]]:
+* {{n|TLE|Well of Souls}} {{mo}}
+;[[2378]]:
+* {{n|TNG|sub=A Time to...|A Time to Sow}} {{small|Referenced only}}
+;[[2380]]
+* {{n|TNG|Q & A}} {{small|Referenced only}}
+* {{n|TTN|The Red King}} {{mo}}
+;[[2381]]:
+* {{n|ST|sub={{st|Destiny}}|Gods of Night|Mere Mortals}} {{mo}}
+;[[2382]]:
+* {{n|TTN|Synthesis}} {{mo}}
+}}
+<br clear="all">
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Enterprise 000001}}
+[[category:earth Starfleet starships]]
+[[category:nX class starships]]
+[[category:columbia class starships]]
+[[category:22nd century starships]]

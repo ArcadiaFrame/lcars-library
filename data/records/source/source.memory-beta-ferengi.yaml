@@ -1,0 +1,110 @@
+id: source.memory-beta-ferengi
+type: source
+title: 'Memory Beta: Ferengi'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-ferengi
+    revision_id: 967589
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Ferengi
+    url: https://memory-beta.fandom.com/wiki/Ferengi
+    revision_id: 967589
+    retrieved: '2026-12-01'
+    pageid: 360
+    timestamp: '2026-05-19T10:59:58Z'
+    categories:
+    - Alpha Quadrant races and cultures
+    - Articles with spoilers
+    - Ferengi
+    - Humanoid species
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from young reader novels
+    - Memory Beta pages needing citation
+    - Races and cultures
+    redirects_from:
+    - Verengan
+    infobox:
+      template: species
+      fields:
+        type: fer
+        species name: Ferengi
+        planet: Ferenginar, Alpha Quadrant
+        icon1: ''
+        warp capable: after 1947 and 2151
+        borg: Species 180
+        classification: humanoid
+        environmental: class M conditions
+        lifespan: approx. 300 years
+        sexes: female and male
+        racial: various skin tones, pointed ears
+        distinctive features: four-lobed brain, large ears, pointed teeth
+        telepathy: near-impervious to telepathy
+        blood: red
+    sections:
+    - Biology
+    - Medical conditions
+    - Psychology
+    - Greed
+    - Self Preservation
+    - Society
+    - Business and crime
+    - Females
+    - Technology
+    - Ferengi weapons, common
+    - Plasma pistol stats
+    - Plasma rifle stats
+    - Culture
+    - Profit and loss
+    - Beliefs
+    - Rituals
+    - Diplomacy
+    - History
+    - Individuals
+    - Civilians and businesspeople
+    - Military
+    - Government
+    - Law enforcement
+    - Starfleet
+    - Appendices
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Ferengi", revision 967589
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/ferengi.wiki

@@ -1,0 +1,69 @@
+id: source.memory-alpha-romulan-star-empire
+type: source
+title: 'Memory Alpha: Romulan Star Empire'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-romulan-star-empire
+    revision_id: 3405834
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Romulan Star Empire
+    url: https://memory-alpha.fandom.com/wiki/Romulan_Star_Empire
+    revision_id: 3405834
+    retrieved: '2026-12-01'
+    pageid: 3019
+    timestamp: '2026-01-11T14:29:38Z'
+    categories:
+    - Governments
+    - Romulus
+    redirects_from:
+    - Romulan Empire
+    infobox:
+      template: sidebar government
+      fields:
+        name: Romulan Star Empire
+        location: Beta Quadrant; Alpha Quadrant
+        capital: Romulus (until 2387)
+        head of state: Empress
+        head of government: Praetor
+        legislature: Imperial Senate
+        military: Romulan military
+        intelligence: Tal Shiar
+        major species: Romulans; Remans
+        language: Romulan; Reman
+    sections:
+    - History
+    - Territory
+    - Government
+    - Foreign relations
+    - Subject species
+    - Military
+    - Science and technology
+    - Appendices
+    - Background information
+    - Location
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Romulan Star Empire", revision 3405834
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/romulan-star-empire.wiki

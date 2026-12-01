@@ -1,0 +1,78 @@
+id: source.memory-alpha-cardassian
+type: source
+title: 'Memory Alpha: Cardassian'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-cardassian
+    revision_id: 3492844
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Cardassian
+    url: https://memory-alpha.fandom.com/wiki/Cardassian
+    revision_id: 3492844
+    retrieved: '2026-12-01'
+    pageid: 43977
+    timestamp: '2026-07-12T07:44:57Z'
+    categories:
+    - Cardassia
+    - Cardassians
+    - Species
+    redirects_from:
+    - Cardassian philosophy
+    - Species 2000
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Cardassian language
+        planet: Cardassia Prime, Cardassian system
+        quadrant: Alpha Quadrant
+    sections:
+    - Physiology
+    - Society and culture
+    - Education
+    - Religion
+    - Philosophy
+    - Arts
+    - Citizenry and the state
+    - Military
+    - Organization
+    - Tactics
+    - State intelligence
+    - Government
+    - Parallel universes
+    - Technology
+    - History
+    - Appendices
+    - Related topics
+    - Appearances
+    - Background information
+    - Name
+    - Physical appearance
+    - Sociology
+    - Trivia
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Cardassian", revision 3492844
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/cardassian.wiki

@@ -1,0 +1,78 @@
+id: source.memory-beta-ceti-alpha-v
+type: source
+title: 'Memory Beta: Ceti Alpha V'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-ceti-alpha-v
+    revision_id: 968786
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Ceti Alpha V
+    url: https://memory-beta.fandom.com/wiki/Ceti_Alpha_V
+    revision_id: 968786
+    retrieved: '2026-12-01'
+    pageid: 8094
+    timestamp: '2026-06-02T00:26:06Z'
+    categories:
+    - Beta Quadrant planets
+    - Ceti Alpha V
+    - Fifth planets
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Planets
+    redirects_from: []
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        planet name: Ceti Alpha V
+        classification: Class K, previously Class M
+        location: Ceti Alpha system; Alpha Quadrant
+        moons: None
+        species: Augment,Ceti eel, Humans (alternate timeline)
+        population: Several Dozen Augments, 6000 Humans (alternate timeline)
+        gravity: 1.3 G
+    sections:
+    - History
+    - Alternate realities
+    - Geography
+    - Mountains
+    - Points of Interest
+    - Natural History
+    - Alternate timelines
+    - Mirror universe
+    - Appendices
+    - Connections
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Ceti Alpha V", revision 968786
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/ceti-alpha-v.wiki

@@ -1,0 +1,125 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Paul Stamets", revision 983035. https://memory-beta.fandom.com/wiki/Paul_Stamets?oldid=983035
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoilers}}
+{{alternate counterparts|types=m}}
+{{characterbox
+| type = fed
+| Image = stametsANN1.jpg
+| altimage = stamets dscannual.jpg
+| Species = [[Human]]
+| Gender = male
+| Affiliation = [[Federation]], [[Starfleet]]
+| Other Relatives = {{dis|Everett|uncle}} (uncle), {{dis|Sarah|aunt}} (aunt)
+| Occupation = [[astromycologist]], [[Starfleet]] [[officer]]
+| Assign = research [[engineer]], {{uSS|Discovery}}
+| Rank = [[lieutenant commander]]
+| Insignia = {{icon|Tricom Lt cmdr badge.png}}
+| Temporal Displacement = [[2258]]–[[3189]]|Mother=His mother|Father=His father|Sibling(s)=An older sister|Marital Status=Married|Spouse(s)=[[Hugh Culber]]}}
+'''Paul Stamets''' was a [[Human]] man, a [[Starfleet]] [[lieutenant]] and [[science officer]] assigned to the {{uSS|Discovery}} as research engineer in the [[2250s]] [[decade]]. ({{e|DSC|Context Is for Kings}})
+
+==Biography==
+In the [[2250s]] [[decade]], Stamets and his colleague [[Justin Straal]] had a [[terraforming]] lab on [[Deneva]]. Together they studied the [[Prototaxites stellaviatori]] mushroom that the {{USS|Somerville|NCC-1322}} discovered. Stamets was invited to a [[kasseelian]] opera show with Straal and his wife [[Amelia Straal|Amelia]]. However, Stamets discovered that the mushrooms contained star paths. Two years later, Stamets and Straal presented their work at [[Alpha Centauri]] to the Federation Research Council.
+
+Following their presentation, Stamets met a Starfleet medical officer, Dr. [[Hugh Culber]] at a bar where Culber hummed a Kasseelian opera. He met Dr. Culber again before taking a shuttle to Deneva. Upon his return to Deneva, Stamets was against Straal's deal to work with Starfleet. ({{c|DSC|{{a|Discovery Annual 2018|Annual 2018}}}})
+
+In [[3195]], he had been listed as one of the luminaries of [[Starfleet Academy]] on the {{USS|Athena}}'s [[USS Athena commemoration wall|commemoration wall]]. ({{e|SA|Kids These Days}})
+
+==Quotes==
+{{quote|At the quantum level, there is no difference between biology and physics. No difference at all. And you talk about spores. What are they? They are the progenitors of panspermia. They are the building blocks of energy across the universe. Physics and biology? No; physics as biology.|[[Paul Stamets]] to [[Michael Burnham]], [[2256]]|Context Is for Kings}}
+
+==Appendices==
+===Connections===
+{{discovery personnel}}
+{{personal log|{{PAGENAME}}}}
+===Appearances===
+{{scroll box|
+* {{c|DSC|{{A|Discovery Annual 2018|Annual 2018}}}}
+;[[2256]]
+* {{e|DSC|Context Is for Kings}}{{1st}}
+* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}
+* {{e|DSC|Choose Your Pain}}
+* {{e|DSC|{{ed|Lethe}}}}
+* {{e|DSC|Magic to Make the Sanest Man Go Mad}}
+;[[2257]]
+* {{e|DSC|Si Vis Pacem, Para Bellum}}
+* {{e|DSC|Into the Forest I Go}}
+* {{e|DSC|Despite Yourself}}
+* {{e|DSC|The Wolf Inside}}
+* {{e|DSC|Vaulting Ambition}}
+* {{e|DSC|What's Past Is Prologue}}
+* {{e|DSC|The War Without, The War Within}}
+* {{e|DSC|Will You Take My Hand?}}
+* {{e|DSC|Brother}}
+* {{e|DSC|{{ed|New Eden}}}}
+* {{e|DSC|Point of Light}}
+* {{e|DSC|An Obol for Charon}}
+* {{e|DSC|Saints of Imperfection}}
+* {{e|DSC|The Sound of Thunder}}
+* {{e|DSC|Light and Shadows}}
+* {{e|DSC|If Memory Serves}}
+* {{e|DSC|Project Daedalus}}
+* {{e|DSC|The Red Angel}}
+* {{e|DSC|Perpetual Infinity}}
+* {{e|DSC|Through the Valley of Shadows}}
+;[[2258]]:
+* {{e|DSC|Such Sweet Sorrow}}
+;[[3189]]:
+* {{e|DSC|Far From Home}}
+* {{e|DSC|People of Earth}}
+* {{e|DSC|Forget Me Not}}
+* {{e|DSC|Die Trying}}
+* {{e|DSC|{{ed|Scavengers}}}}
+* {{e|DSC|Unification III}}
+* {{e|DSC|The Sanctuary}}
+* {{e|DSC|Terra Firma}}
+* {{e|DSC|{{ed|Su'Kal}}}}
+* {{e|DSC|There Is A Tide...}}
+* {{e|DSC|That Hope Is You, Part 2}}
+;[[3190]]:
+* {{e|DSC|{{ed|Kobayashi Maru}}}}
+* {{e|DSC|{{dis1|Anomaly|DSC episode}}}}
+* {{e|DSC|Choose to Live}}
+* {{e|DSC|All Is Possible}}
+* {{e|DSC|The Examples}}
+* {{e|DSC|Stormy Weather}}
+* {{e|DSC|...But to Connect}}
+* {{e|DSC|All In}}
+* {{e|DSC|{{ed|Rubicon}}}}
+* {{e|DSC|The Galactic Barrier}}
+* {{e|DSC|{{ed|Rosetta}}}}
+* {{e|DSC|Species Ten-C}}
+* {{e|DSC|Coming Home}}
+* {{e|DSC|{{ed|Red Directive}}}}
+* {{e|DSC|Under the Twin Moons}}
+* {{e|DSC|{{ed|Jinaal}}}}
+* {{e|DSC|Face the Strange}}
+* {{e|DSC|Mirrors}}
+* {{e|DSC|Whistlespeak}}
+* {{e|DSC|{{ed|Erigah}}}}
+* {{e|DSC|Labyrinths}}
+* {{e|DSC|Lagrange Point}}
+* {{e|DSC|Life, Itself}}
+}}
+====References====
+*{{r|ST|The Star Trek Book}}
+
+===External link===
+* {{memoryalpha}}
+* {{sttimelineswiki|Stamets}}
+
+{{DEFAULTSORT:Stamets, Paul}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet lieutenants]]
+[[category:starfleet science officers]]
+[[category:starfleet sciences personnel]]
+[[category:uSS Discovery personnel]]
+[[category:starfleet Medal of Honor recipients]]
+[[category:starfleet personnel (32nd century)]]
+
+[[de:Paul Stamets]]
+[[Category:Time travellers]]
+[[Category:Humans (32nd century)]]

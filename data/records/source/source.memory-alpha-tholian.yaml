@@ -1,0 +1,72 @@
+id: source.memory-alpha-tholian
+type: source
+title: 'Memory Alpha: Tholian'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tholian
+    revision_id: 3514823
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Tholian
+    url: https://memory-alpha.fandom.com/wiki/Tholian
+    revision_id: 3514823
+    retrieved: '2026-12-01'
+    pageid: 1236
+    timestamp: '2026-09-26T23:14:53Z'
+    categories:
+    - Mirror universe
+    - Species
+    redirects_from: []
+    infobox:
+      template: sidebar species
+      fields:
+        type: Non-humanoid
+        planet: Tholia, Tholia system
+        quadrant: Alpha Quadrant
+    sections:
+    - Physiology
+    - Society and culture
+    - History and politics
+    - First contact with United Earth
+    - Conflict with the Federation
+    - The Defiant incident
+    - Later conflicts
+    - Republic
+    - Trade and diplomacy
+    - Diplomatic Mission Aboard DS9
+    - People
+    - Technology
+    - Appendices
+    - Appearances
+    - Additional references
+    - Background information
+    - Origins
+    - Initial return
+    - Reappearance
+    - Emblem
+    - Trivia
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Tholian", revision 3514823
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tholian.wiki

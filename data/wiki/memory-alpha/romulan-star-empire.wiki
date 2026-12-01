@@ -1,0 +1,126 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Romulan Star Empire", revision 3405834. https://memory-alpha.fandom.com/wiki/Romulan_Star_Empire?oldid=3405834
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar government
+|name               = Romulan Star Empire
+|image              = Romulan Star Empire logo, 2379.svg
+|caption            = Emblem of the Romulan Star Empire, c.2150s-2380s
+|image2             = Romulan emblem, green blue.svg
+|caption2           = Emblem of the Romulan Star Empire, c.2150s-2380s
+|founded            = 
+|location           = [[Beta Quadrant]]<br>[[Alpha Quadrant]]
+|capital            = [[Romulus]] (until [[2387]])
+|head of state      = [[Empress]]
+|head of government = [[Praetor]]
+|legislature        = [[Imperial Senate]]
+|military           = [[Romulan military]]
+|intelligence       = [[Tal Shiar]]
+|major species      = [[Romulan]]s<br>[[Reman]]s
+|language           = [[Romulan language|Romulan]]<br>[[Reman language|Reman]]
+}}
+The '''Romulan Star Empire''' (or '''Romulan Empire''') was a major interstellar polity founded by the [[Romulan]] people and encompassing numerous member [[planet|worlds]] and client states. For much of its history, the Empire was one of the dominant powers of the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant|Beta]] Quadrants, maintaining a complex political system, advanced technology, and a far-reaching [[intelligence]] and [[diplomacy|diplomatic]] apparatus.
+
+From the mid-[[22nd century|22nd]] through the late [[23rd century]], the Romulan Star Empire remained a peer competitor to the [[United Federation of Planets]], shaping regional stability through diplomacy, deterrence, and strategic restraint as well as military action when necessary. Following the destruction of [[Romulus]], the Empire fractured into successor governments, most prominently the [[Romulan Free State]].
+
+== History ==
+:''Main article: [[Romulan history]]''
+The Romulans originated from dissident [[Vulcan]]s who rejected [[Surak]]'s philosophy of peace, during the [[Time of Awakening]] and emigrated from {{dis|Vulcan|planet|their homeworld}} around the [[4th century]]. They settled on the planets [[Romulus]] and [[Remus]], subjugating the native [[Reman]]s in the process. ({{TNG|Gambit, Part I}}; {{film|10}}) The development of [[warp drive]] enabled the Romulans to expand their state into a Star Empire. ({{film|9}})
+
+In the early 21st century, the Romulans staged several covert attacks on infrastructure such as bridges and laboratories on Earth, intending to slow Human advancement. ({{SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+In [[2152]], the Romulans came into contact with the [[Human]] [[starship]] {{NX|Enterprise}}. ({{ENT|Minefield}}) Relations between the Empire and [[United Earth]] deteriorated as the ''Enterprise'' crew thwarted a Romulan plot to subvert the [[Vulcan High Command]]. ({{ENT|Kir'Shara}}) Recognizing the growing threat posed by [[Earth]], the Romulans attempted to incite war in the region by attacking civilian shipping using disguised [[Romulan drone ship|drone]]s. The effort, however, backfired, as their involvement was exposed by ''Enterprise'' and spurred the formation of an alliance between the Humans, Vulcans, [[Andorian]]s, and [[Tellarite]]s, the nucleus of what would become the [[United Federation of Planets]]. ({{ENT|Babel One|United|The Aenar}})
+
+[[Earth-Romulan War|Open war]] erupted between Earth and the Romulans in [[2156]], ending [[2160|four years later]] with a humiliating Romulan defeat at the [[Battle of Cheron]]. An ensuing peace treaty established the [[Romulan Neutral Zone]], after which the Romulans had no substantial contact with Humans for a century. In [[2266]], [[Neutral Zone Incursion|the Romulans tested Federation resolve]] by sending a [[Romulan Bird-of-Prey|Bird-of-Prey]] to attack Federation [[outpost]]s along the Neutral Zone. The defeat of the Bird-of-Prey by the {{USS|Enterprise|NCC-1701}} averted war. ({{TOS|Balance of Terror}}; {{TNG|The Defector}}) During this period, the Romulans experienced a short-lived break in their enmity with the Klingons, resulting in a technological exchange between the two. ({{TOS|The Enterprise Incident}})
+
+The Romulans viewed the [[2293]] [[Khitomer Accords]] between the Federation and the Klingon Empire unfavorably, as it shifted the balance of power against them. ({{film|6}}) Escalating hostilities between the Star Empire and the Federation culminated in the [[Tomed Incident]] of [[2311]] and the [[Treaty of Algeron]]. The Romulans again ceased meaningful contact with the Federation, though they continued to war intermittently with the Klingons. In [[2364]], the Empire began to engage once more with the Federation, following a series of mysterious attacks on their Neutral Zone outposts. ({{TNG|The Neutral Zone|The Defector|Yesterday's Enterprise|The Pegasus}}) The Star Empire also launched at least one attempt to infiltrate the Federation, creating a [[clone]] of Starfleet Captain [[Jean-Luc Picard]] of the {{USS|Stargazer|NCC-2893}} who came to be known as [[Shinzon]]. This plot was abandoned after a shift in power in the government, leading to Shinzon being condemned to the [[dilithium]] mines of [[Remus]]. ({{film|NEM}})
+
+For the latter part of the [[2360s]], the Romulan Star Empire was locked in a cold war with the Federation, launching repeated probes of Federation space and subversive actions. Most significantly, they attempted to break the [[Treaty of Alliance|Federation-Klingon alliance]], resulting in the [[Klingon Civil War]], and to exploit the [[Vulcan reunification]] movement to invade Vulcan. Both plans were unsuccessful. ({{TNG|The Enemy|Redemption|Redemption II|Unification I|Unification II}}) At some point after resuming contact with the Federation and learning of the existence of [[Soong-type android]]s such as [[Data]] and [[Lore]], a Romulan [[Zhat Vash]] agent began infiltrating Starfleet under the alias [[Oh]]. ({{PIC|Broken Pieces}})
+
+The Star Empire's position shifted when violent contact with the [[Dominion]] in [[2370]] presented a common threat to all [[Alpha Quadrant]] powers. The Romulans collaborated with [[Starfleet]] in a limited fashion to counter the Dominion threat by allowing the installation of a [[cloaking device]] aboard the {{USS|Defiant|2370}}. ({{DS9|The Search, Part I}}) By late [[2373]], however, they opted to sign a [[nonaggression pact]] with the Dominion. ({{DS9|Call to Arms}})
+
+In mid-[[2374]], the Romulan Star Empire was brought into the Dominion War on the [[Federation Alliance|Allied]] side through an act of subterfuge by Starfleet Captain [[Benjamin Sisko]] and former [[Obsidian Order]] agent [[Elim Garak]], in which the Romulans believed that [[Senator]] [[Vreenak]] was assassinated by the Dominion. ({{DS9|In the Pale Moonlight}}) Romulan participation marked a turning point in the war and was critical to the defeat of the Dominion, [[2375|the following year]]. ({{DS9|Tears of the Prophets|What You Leave Behind}})
+
+During the war, Shinzon was among those conscripted from the mines of Remus to serve as shocktroops. He distinguished himself in battle, and became a respected leader among the [[Reman]]s; he and his followers began amassing greater power within the Empire. In [[2379]], Shinzon seized control of the government, assassinating the [[Romulan Senate|Senate]] and declaring himself Praetor. He subsequently attempted to launch a [[genocide|genocidal]] attack on Earth, only to be stopped by the {{USS|Enterprise|NCC-1701-E|-E}}, the Romulan warbird ''{{dis|Valdore|starship}}'', and one other [[Valdore type|''Valdore''-type warbird]]. It was hoped, by members of both sides, that a lasting peace between the Romulans and the Federation would follow. ({{film|10}})
+
+In [[2387]], the Star Empire suffered a mortal blow when the [[supernova]] of the {{dis|Romulus|star}} destroyed Romulus. ({{film|11}}) By [[2399]], it had been replaced by the [[Romulan Free State]]. At least one of its key agencies, the [[Tal Shiar]], remained in existence, transferring its loyalties to the Free State. ({{PIC|Maps and Legends}})
+
+== Territory ==
+{{See-list|Romulan space}}
+
+== Government ==
+[[File:Romulan senate floor, 2379.jpg|thumb|The Romulan Senate (2379)]]
+[[File:Romulan Continuing Committee.jpg|thumb|The [[Continuing Committee]] (2375)]]
+The ruling body of the Romulan Star Empire was the [[Romulan Senate]], with each [[senator]] representing a [[province]]. The Senate was led by the [[Praetor]], followed by the [[Proconsul]] and then the [[Vice-proconsul]]. The Praetor also presided over the [[Continuing Committee]], a powerful body that held authority over Senate members. Changes of government and attendant shifts in policy were not uncommon in the Empire. ({{TNG|Unification I}}; {{DS9|Inter Arma Enim Silent Leges}}; {{film|10}}) In [[2373]], [[Q]] stated that, at one point, he could have produced offspring with the Romulan [[emperor|empress]] if he wished to do so. ({{VOY|The Q and the Grey}})
+
+The Romulan Senate dispatched [[ambassador]]s from time to time, for example [[Caithlin Dar]] to [[Nimbus III]] and [[Nanclus]] to the [[United Federation of Planets]]. ({{film|5}}; {{film|6}})
+
+=== Foreign relations ===
+In external application, Romulan political agendas appeared largely unified over the centuries. Their goals focused on maintaining Imperial security through vigilance, and negating the perceived advantages of their rivals. Both goals were accompanied by a near-paranoid reticence to reveal information, even facts as basic as their racial identity, that might illuminate other Romulan ambitions or motivations. Short of war, the means to those ends have generally varied between favored methods:
+
+[[File:Talok.jpg|thumb|[[Major]] [[Talok]], an instrument of covert foreign-policy, in [[2154]]]]
+* '''Surreptitious political disruption of rivals''' &ndash; as in the secret relationship with [[V'Las]] of the [[Vulcan High Command]] in the [[2150s]], participation in the [[Khitomer conspiracy]] of [[2293]], secret alliances both ''with'' the Klingons, such as in the [[House of Duras]] from the [[2340s]], or ''against'' the Klingons, or the aborted attempt to replace key [[Starfleet]] [[officer]]s with [[clone]]s in the late [[24th century]]. ({{ENT|Kir'Shara}}; {{film|6}}; {{TNG|Sins of The Father|The Mind's Eye}}; {{film|10}})
+
+* '''Limited, surprise or covert military action''' &ndash; as in the use of [[telepresence]]-operated [[Romulan drone ship|drone ships]] to spark the "[[Babel Crisis]]" among neighboring powers in [[2154]], a single [[Romulan Bird-of-Prey|Bird-of-Prey]] used to attack the Federation border and gauge its weaknesses in the [[Neutral Zone Incursion]] of [[2266]], or the [[Battle of Narendra III|attack on the Klingon outpost at Narendra III]] in [[2344]]. ({{ENT|Babel One|United}}; {{TOS|Balance of Terror}}; {{TNG|Yesterday's Enterprise}})
+
+[[File:Romulan Neutral Zone map, 2266.jpg|thumb|Partial map of the Neutral Zone shown in 2266]]
+The Empire did resort to open warfare when it was deemed necessary, but in typical fashion, their reasons for war were less than candidly expressed, as in the [[Earth-Romulan War]] and the enigmatic [[Tomed Incident]] of [[2311]]. Unlike the Klingon objectives of the {{dis|Federation-Klingon War|2267}} of [[2267]], Romulans do not appear to have gone to war with neighboring powers under a flag of "expansion", and no competition existed for the development of [[class M]] worlds along the [[Romulan Neutral Zone]]. Romulans expressed little resentment for the negotiated Zone they zealously guarded, and following their conflicts, the Empire withdrew behind the safety of the buffer for many decades of self-imposed isolation from Federation affairs. ({{TOS|Balance of Terror|Errand of Mercy|The Trouble with Tribbles}}; {{TNG|The Neutral Zone}})
+
+Subsequent to Shinzon's ''coup'', some Romulan officers suggested that an era of warmer relations may be beginning with the Federation after Starfleet and Romulan military personnel cooperated to [[Battle in the Bassen Rift|defeat]] [[Scimitar|Shinzon's forces]] before he could destroy Earth itself. ({{film|10}}) However, during the years leading up to the destruction of Romulus, there was profound skepticism in the Romulan government about the idea of accepting Federation assistance in evacuating the Homeworlds. Picard himself, having been promoted to admiral and assigned to coordinate the Federation rescue fleet, had to testify to the reconstituted Senate in the [[Hall of State]] to persuade them to accept Federation assistance &ndash; creating a bitter sense of betrayal when the Federation withdrew its offer of help subsequent to the [[Attack on Mars]]. ({{PIC|Absolute Candor}})
+
+=== Subject species ===
+* [[Reman]]s
+
+== Military ==
+:''Main article: [[Romulan military]]''
+:''See also: [[Romulan Guard]], [[Romulan uniform]], [[Romulan ranks]], [[Romulan starships]]''
+[[File:Romulan bird-of-prey, ENT-aft, cloaking.jpg|thumb|[[Romulan Bird-of-Prey (22nd century)|Bird-of-Prey]], [[2152]]]]
+The Romulan military was a powerful and [[technologically]] advanced force encompassing both spacefaring and ground forces. ({{TNG|Unification II}}) Despite being defeated by Earth in the Earth-Romulan War of the [[2150s]], the Romulan Star Empire continued to be a powerful presence, not afraid to tempt [[Starfleet]] by entering the Neutral Zone. Romulan forces were a deciding factor in the [[Dominion War]], whose entry in [[2374]] turned the tide of war in favor of the Allies. ({{TOS|Balance of Terror}}; {{DS9|In the Pale Moonlight}})
+
+Romulan military operations were supported by the [[War Plans Council]], a high-level government agency. ({{DS9|In the Pale Moonlight}})
+
+Besides regular forces, the Romulan [[Tal Shiar]] and [[Zhat Vash]] also had its own fleet of starships, and were a ruthless and powerful organization within the Empire and beyond. ({{TNG|Face Of The Enemy}}; {{DS9|The Die is Cast}}; {{PIC|Et in Arcadia Ego, Part 2}})
+
+== Science and technology ==
+:''Main article: [[Romulan technology]]''
+
+== Appendices ==
+=== Background information ===
+The double-headed bird of prey [[Romulan emblem]] of the Romulan Star Empire was first introduced in {{e|The Neutral Zone}}. The symbol was designed by [[Monte Thrasher]]. ({{STNG|12|54}}) A Romulan emblem was seen in {{e|The Enterprise Incident}}, though it was never used again. {{eas|inconsistencies/old_emblems.htm#romulan}}
+
+[[Paul Schneider]], writer of {{e|Balance of Terror}}, based many of the elements of the Romulan Star Empire such as Praetor, Proconsul, and the Romulan Senate on the [[Roman Empire]]. See [[Romulan#Background information|Romulan - Background information]] for more information.
+
+==== Location ====
+In dialogue, the Romulan Star Empire has been exclusively referred to as an [[Alpha Quadrant]] power. It has also been stated that the space of the Romulan Empire was surrounded by the territories of the [[Cardassian]]s, [[Klingon]]s and the Federation.
+
+The first time this fact began to be established occurred in {{s|DS9}}, in the episode {{e|The Search, Part II}}, where the Romulan Star Empire was identified as one of the great powers of the Alpha Quadrant. For the [[Dominion]], there were four great powers in this quadrant: the Federation, the Klingons, the Romulans, and the Cardassians. With the [[Battle of the Omarion Nebula]], two of these threats had been reduced in effectiveness &ndash; the Romulans and the Cardassians. By {{e|Call to Arms}}, the Cardassians were in an alliance with the Dominion and three powers, small and great, had signed non-aggression pacts with the Dominion. These powers were the [[Miradorn]]s, the [[Tholian]]s, and the Romulans. In the opinion of [[Odo]], the Dominion was "making impressive inroads into the Alpha Quadrant."
+
+In {{e|In the Pale Moonlight}}, it was revealed that the Dominion forces were crossing the [[Cardassian-Romulan border]] and were launching attacks against Federation ships from there. When [[Benjamin Sisko]] was attempting to persuade Senator [[Vreenak]] to consider having the Romulans join the offensive against the Dominion, Sisko said, "''I'd pick the side most likely to leave us in peace when the [[dust]] settles. Maybe you're right. Maybe the Dominion will win in the end. Then the Founders will control what we now call Cardassia, the Klingon Empire and the Federation. So, instead of facing three separate opponents with three separate agendas, you'll find yourselves facing the same opponent on every side. There's a word for that. Surrounded.''"
+
+The association of Romulus with the Alpha Quadrant was carried over to {{s|VOY}}. In {{e|Flashback}}, [[Captain]] [[Kathryn Janeway]] reminisced about what it would be like to live in [[James T. Kirk]]'s era, with "the Alpha Quadrant still largely unexplored," and "Romulans hiding behind every nebula." In {{e|Message in a Bottle}}, a section of the Romulan border was identified to be located near the edges of the Alpha Quadrant. In {{e|Bliss}}, when it seemed that the {{USS|Voyager}} would find a way back home, [[Tom Paris]] stated that he looked forward to encountering Cardassians, [[Ferengi]], and Romulans again in the Alpha Quadrant. In {{e|Flesh and Blood}}, [[Chakotay]] identified the Romulan [[disruptor]] as an Alpha Quadrant weapon. In {{e|Q2}}, in a simulation, several Alpha Quadrant species were fighting over mining rights to a [[planetoid]], and [[Q Junior]] had to find a way to settle the dispute. The species listed were the [[Nausicaan]]s, the [[Bolian]]s, the Cardassians, the Romulans, the Ferengi, and the Bajorans.
+
+In virtually all [[reference works]], however, the Romulan Star Empire has been depicted to be located in the [[Beta Quadrant]], with a border only with the Federation and the [[Klingon Empire]]. These books include such works as the {{ste|3|43, 393}}, ''[[Star Trek: Deep Space Nine Technical Manual]]'' (p. 2), ''[[Star Trek: The Next Generation Technical Journal]]'' (p. 9), ''[[Star Trek: The Next Generation Writers' Technical Manual]]'' (p. 20), ''[[Star Trek: Voyager Technical Manual]]'' (p. 27) and ''[[Star Trek: Star Charts]]'' (pp. 45, 55, 56, ''et al.''). Even reference works that date back to a time before the Alpha and Beta Quadrant distinction was invented show the Romulans in the area that was later classified as the Beta Quadrant. These include such works as the ''[[Star Trek Star Fleet Technical Manual]]'' (T0:02:07:00) and ''[[Star Trek Maps]]'' (Chart A). Only one of these graphics was reused on-screen, as a [[Okudagram|display graphic]] on a {{PADD}} in {{film|9}}. {{stala|6746}} {{el|startrekpropcollector.com/trekauctions/images/ae990050495ed308f2dddf80cbe72bdc}} The information on the PADD, though, was completely illegible on screen. {{trekcore|s=movies|/gallery/thumbnails.php?album{{=}}529&page{{=}}3}}
+
+=== Apocrypha ===
+In many novels of the TOS era, such as in [[Diane Duane]]'s ''[[Rihannsu]]'' series, the Romulans are synonymously called "Rihannsu." Their home star is Eisn, known to Humans as 128 Trianguli.
+
+In the video game ''[[Star Trek: Encounters]]'', the Romulans mostly play the villain role in the levels based on {{s|TNG}}. However, in the game's last level, a temporal anomaly near [[Earth]] causes the USS ''Defiant'' to briefly appear in an [[alternate timeline]] where the Romulan Empire has conquered the [[Federation]].
+
+In ''[[Star Trek Online]]'', the Empire is in a state of inner turmoil after the destruction of their homeworld due to a supernova. They are now led by Empress [[Sela]] and blame the Federation for the destruction of their home planet, an event that led to a renewal of hostilities between the Romulan Empire and the Federation. Members of the Reman resistance and the [[Vulcan reunification]] movement have also established a Romulan Republic on "New Romulus" as a democratic state, allied with the Federation and the Klingon Empire in opposition to Sela's dictatorial regime. The new Romulan Republic play a major role in ''STO''{{'}}s first expansion, ''Legacy of Romulus''.
+
+=== External link ===
+* {{mbeta}}
+
+[[Category:Romulus]]
+[[Category:Governments]]
+
+[[bg:Ромуланска звездна империя]]
+[[cs:Romulanské hvězdné impérium]]
+[[de:Romulanisches Sternenimperium]]
+[[es:Imperio Estelar Romulano]]
+[[fr:Empire stellaire romulien]]
+[[it:Impero Stellare Romulano]]
+[[ja:ロミュラン星間帝国]]
+[[nl:Romulan sterrenrijk]]
+[[pl:Romulańskie Imperium Gwiezdne]]
+[[ru:Ромуланская Звездная империя]]
+[[sr:Ромуланско звјездано царство]]

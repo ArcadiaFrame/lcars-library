@@ -1,0 +1,32 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Essof IV", revision 3443648. https://memory-alpha.fandom.com/wiki/Essof_IV?oldid=3443648
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+|  name           = Essof IV
+|  orbital   = Essof IV.jpg
+|  surface   =
+|  class          =
+|  type           = [[Planetoid]]
+|  satellites     = 
+|  species = 
+|  location       = 
+|  affiliation    = [[Section 31]] (formerly)
+|  status         = Habitable
+|  datestatus     = 32nd century
+}}
+{{aquote|So we're going to the [[Dante's Inferno|Ninth Circle of Hell]] to capture a Red Angel. I'd enjoy the irony of that if it weren't so dangerous.|{{mu|Philippa Georgiou}}|2257|The Red Angel}} 
+'''Essof IV''' was a [[planetoid]] and the [[fourth planets|fourth body]] in its [[star system]]. It had wildly fluctuating [[temperature]]s and a [[carbon monoxide]] [[atmosphere]] laced with [[perchlorate]] [[dust]], which was rapidly lethal to [[oxygen]]-breathing [[lifeform]]s; an unprotected [[Human]] would [[suffocate]] painfully in two minutes. The planet was notably rich in [[deuterium]].
+
+One of the testing sites for [[Section 31]]'s [[Daedalus Project]] was a research facility on Essof IV. In [[2257]], {{USS|Discovery}} and [[NCIA-93]] arrived at the planet so as to harness its deuterium for a [[plasma reactor]] that could power the [[phase discriminator]]s necessary to trap the [[Red Angel]]. [[Commander]] [[Michael Burnham]] and [[Lieutenant]] [[Spock]] had also devised a plan to compel the Angel's appearance by exposing Burnham to Essof IV's toxic atmosphere. Their plan succeeded in trapping the Angel within the facility. ({{DIS|The Red Angel}})
+
+[[File:NCIA-93 firing graviton beam.jpg|thumb|NCIA-93 closing the micro-wormhole over Essof IV.]]
+Once the Red Angel suit was trapped, its anchor to the [[32nd century]] began to cause [[gravimetric instability]] on Essof IV. Eventually, the suit and its pilot, [[Gabrielle Burnham]], were pulled back into the future. Immediately afterward, [[Captain]] [[Christopher Pike]] ordered the Section 31 facility destroyed by [[photon torpedo]]es in an attempt to neutralize [[Control]]. ({{DIS|Perpetual Infinity}})
+
+In the [[32nd century]], Gabrielle Burnham landed again on Essof IV, which by that time had been colonized and apparently terraformed. The [[Essof IV colonists 001|colonists]] brought her to the [[Qowat Milat]], who healed her injuries and eventually inducted her into their order. ({{DIS|Unification III}})
+
+{{bginfo|Scenes within the structure on Essof IV were filmed at the [[Hearn Generating Station]] in Toronto.}}
+
+[[fr:Essof IV]]
+
+[[Category:Planetoids]]
+[[Category:Colonies]]

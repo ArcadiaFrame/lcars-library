@@ -1,0 +1,114 @@
+id: source.memory-alpha-tpol
+type: source
+title: 'Memory Alpha: T''Pol'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tpol
+    revision_id: 3527541
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: T'Pol
+    url: https://memory-alpha.fandom.com/wiki/T'Pol
+    revision_id: 3527541
+    retrieved: '2026-12-01'
+    pageid: 172462
+    timestamp: '2026-11-20T16:30:51Z'
+    categories:
+    - Enterprise (NX-01) personnel
+    - Scientists
+    - Starfleet command personnel
+    - Starfleet sciences personnel
+    - Vulcan High Command personnel
+    - Vulcans
+    redirects_from:
+    - T'Pol (hologram)
+    - Tpol
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2161'
+        species: Vulcan
+        affiliation: United Earth Starfleet
+        rank: Commander
+        occupation: Executive officer; Science officer
+        serial number: 2861F0306JB1
+        status: Active
+        datestatus: '2161'
+        born: '2088'
+        father: T'Pol's father
+        mother: T'Les
+        relative: T'Mir, second foremother
+        mstatus: Annulled
+        spouse: Koss (ex-husband)
+        children: Elizabeth (binary clone with Charles Tucker III/"daughter"); Lorian (son, alternate timeline)
+        actor: Jolene Blalock
+        tab2: '2154'
+        tab3: '2151'
+        tab4: '2135'
+    sections:
+    - Early history
+    - Young civilian life
+    - Early career
+    - Enterprise
+    - Year one
+    - P'Jem
+    - Year two
+    - Year three
+    - The Expanse
+    - Conclusion of the Xindi mission 2153-2154
+    - Returning home
+    - Year four
+    - Terra Prime incident
+    - Later career
+    - Medical record
+    - Special immunity
+    - Trellium-D exposure
+    - Pa'nar Syndrome
+    - Personal life
+    - Family
+    - Lorian
+    - T'Les
+    - T'Mir
+    - Elizabeth
+    - Personal relationships
+    - Koss
+    - V'Lar
+    - Jonathan Archer
+    - Romance
+    - Charles "Trip" Tucker III
+    - Sim
+    - Tolaris
+    - Phlox
+    - Alternate realities and timelines
+    - Chronology
+    - Appendices
+    - Appearances
+    - Background information
+    - Hairstyle
+    - Clothing
+    - Reception
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "T'Pol", revision 3527541
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tpol.wiki
