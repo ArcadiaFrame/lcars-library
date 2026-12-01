@@ -46,10 +46,10 @@
 - id: polis-legacy
   name: Polis Legacy (campaign)
   description: >-
-    The multi-generation STA campaign (2254-2420). The roadmap says
-    "Carrington is its own continuity, inspired by the campaign bible and
-    changed as the story needs" (e.g. the Crete serves to 2264 here but is
-    retired in late 2257 in Carrington). [Guess] modelled as its own branch;
-    Arcadia to confirm.
-  diverges_from: omega-001
+    The multi-generation STA campaign (2254-2420). Its own bifurcated
+    timeline (Arcadia, Dec 1, 2026), like Carrington. The roadmap says
+    Carrington is inspired by the campaign bible and changed as the story
+    needs (e.g. the Crete serves to 2264 here but retires in late 2257 in
+    Carrington).
+  diverges_from: prime
   divergence_point: null   # [Open]

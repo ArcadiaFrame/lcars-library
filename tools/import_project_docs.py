@@ -28,6 +28,7 @@ FOLDERS = {
     "polis-legacy": (["polis-legacy"], "carrington", 3),
     "alan-rada": (["kelvin"], "carrington", 3),
     "02-GUIDES": (["omega-001"], "carrington", 3),
+    "extras": (["omega-001"], "carrington", 3),
 }
 # Specific files that rank higher (00-OVERVIEW: tier 2 = threads-and-contacts and craft-notes).
 TIER2 = {"carrington/threads-and-contacts.md", "carrington/craft-notes.md", "carrington/writing-rules.md"}
@@ -65,6 +66,18 @@ def title_of(path: Path, text: str) -> str:
     return path.name
 
 
+def sheet_summary(rel: str) -> str | None:
+    m = re.match(r"extras/game-sheets/(.+)\.pdf$", rel)
+    if not m:
+        return None
+    name = m.group(1)
+    if name.startswith("USS_Crete"):
+        return "USS Crete STA 2e starship sheet (2254)."
+    kind = "STA 2e character sheet" if "STA2e" in name else "Captain's Log sheet"
+    when = name.split("_", 3)[-1].replace("_", " ")
+    return f"Alan Rada, {kind}: {when}."
+
+
 def main():
     desc = index_descriptions()
     written = skipped = 0
@@ -97,7 +110,7 @@ def main():
             "id": rid,
             "type": "source",
             "title": f"Doc: {rel}",
-            "summary": desc.get(rel, "Archived project file."),
+            "summary": desc.get(rel) or sheet_summary(rel) or "Archived project file.",
             "tags": {
                 "status": status,
                 "sources": [{"source": rid}],

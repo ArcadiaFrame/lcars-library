@@ -134,21 +134,20 @@ facts:
     continuity:
     - prime
 - id: born-carrington
-  claim: 'Carrington''s docs disagree: the topic guide and campaign bible say born 2232; the character profile uses
-    canon 2233.'
+  claim: In Carrington, Kirk is born in 2232.
   field: /born
   value:
     year: 2232
+  supersedes: person.james-t-kirk#born-canon
   tags:
-    status: open
+    status: adapted
     sources:
     - source: source.doc-02-guides-carrington-canon
       section: '1'
     - source: source.doc-polis-legacy-campaign-bible
     continuity:
     - omega-001
-    visibility:
-      level: gm
+    ruling: ruling.kirk-born-2232
 - id: tarsus
   claim: 'On Tarsus IV at fourteen: a root cellar, nine kids, seven lived.'
   tags:
