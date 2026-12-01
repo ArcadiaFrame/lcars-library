@@ -214,7 +214,7 @@ def main():
             rec["relations"] = relations
         imps = [i["id"] for i in (g["ma"], g["mb"]) if i]
         rec["notes"] = (f"Created {TODAY} from wiki imports {', '.join(imps)} (Arcadia approved creating the proposals). "
-                        + ("[Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise. "
+                        + ("Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1). "
                            if canon else "No Memory Alpha page: apocrypha only. ")
                         + " ".join(notes)).strip()
         created.append((rid, title, "MA+MB" if g["ma"] and g["mb"] else ("MA" if g["ma"] else "MB")))

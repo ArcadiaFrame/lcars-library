@@ -22,7 +22,8 @@ Stored as lowercase slugs. Labels and rules also live in `data/vocab/statuses.ya
 2. Only a ruling moves a fact to adopted / adapted / not-in-carrington. The fact links the ruling; the ruling lists the fact. The validator checks both directions.
 3. A `canon` fact is never edited to say something else in Carrington. Instead, add a second fact for `omega-001` with its own status (and `supersedes`), so both stay visible.
 4. A Theory record's status is `proposed` while `lifecycle` is proposed/testing, and `theory` once adopted. [Proposed: the validator could enforce this pairing; not yet.]
-5. STA rules content is `apocrypha` by default (licensed, off screen). [Guess: Arcadia may prefer a separate "rules" flag.]
+5. **[Decided, Arcadia, Dec 1]** Canon holds in Carrington by default: canon records list both `prime` and `omega-001`. Where a ruling or a Carrington theory gives a deeper or different account, that account wins, recorded as an `omega-001` fact with its own status (rule 3).
+6. STA rules content is `apocrypha` by default (licensed, off screen). [Guess: Arcadia may prefer a separate "rules" flag.]
 
 ## Continuity branches [Decided list, Proposed shape]
 
