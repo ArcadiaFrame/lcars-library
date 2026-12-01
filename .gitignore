@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+# Built from the files; never committed (spec §8: git is the backup of record)
+build/
+*.sqlite
+*.db
+.cache/

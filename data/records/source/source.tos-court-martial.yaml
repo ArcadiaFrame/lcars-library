@@ -1,0 +1,19 @@
+id: source.tos-court-martial
+type: source
+title: "Court Martial"
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: episode
+  work_title: "Court Martial"
+  series: Star Trek
+  abbrev: TOS
+  season: 1
+  number: 20
+  released: "1967-02-02"
+  handling: citation-only
+  default_status: canon

@@ -1,0 +1,13 @@
+# expect: 'divergence' is a required property
+id: event.divergence-without-detail
+type: event
+title: Divergence with no detail
+tags:
+  status: carrington
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: divergence
+  when: { from: { year: 2265 } }

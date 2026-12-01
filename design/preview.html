@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-era="tng">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCARS token preview</title>
+<!-- Preview only. The real app should self-host these OFL fonts (homelab, no external calls). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--size-body)/var(--size-line-height-body) var(--font-body); }
+  .frame { display: grid; grid-template-columns: var(--shape-sidebar) 1fr; grid-template-rows: auto 1fr; gap: var(--shape-gap); padding: 16px; min-height: 100vh; box-sizing: border-box; }
+  .elbow { background: var(--color-frame-1); border-top-left-radius: var(--shape-elbow-radius); height: 96px; position: relative; }
+  .elbow::after { content: ""; position: absolute; right: 0; bottom: 0; width: calc(100% - var(--shape-frame-bar)); height: calc(100% - var(--shape-frame-bar)); background: var(--color-bg); border-top-left-radius: var(--shape-elbow-inner-radius); }
+  .topbar { display: flex; gap: var(--shape-gap); align-items: start; }
+  .bar { height: var(--shape-frame-bar); flex: 1; background: var(--color-frame-1); }
+  .bar.b2 { flex: 0 0 120px; background: var(--color-frame-2); }
+  .title { font: 700 var(--size-h1)/1 var(--font-display); text-transform: uppercase; letter-spacing: .04em; color: var(--color-frame-1); margin: 0 8px; }
+  nav { display: flex; flex-direction: column; gap: var(--shape-gap); }
+  nav button { all: unset; cursor: pointer; background: var(--color-frame-3); color: var(--color-on-frame); font: 700 var(--size-label) var(--font-display); text-transform: uppercase; letter-spacing: .06em; padding: 22px 12px 4px; text-align: right; border-top-right-radius: 0; }
+  nav button:nth-child(2n) { background: var(--color-frame-2); }
+  nav button:nth-child(3n) { background: var(--color-frame-4); }
+  nav button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+  main { max-width: var(--size-measure); padding: 0 8px; }
+  h2 { font: 700 var(--size-h2) var(--font-display); text-transform: uppercase; color: var(--color-frame-2); margin: 8px 0; }
+  .mono { font-family: var(--font-mono); color: var(--color-accent); }
+  .chip { display: inline-block; color: #000; font: 700 var(--size-label) var(--font-display); text-transform: uppercase; padding: 2px 12px; border-radius: var(--shape-pill-radius); margin: 2px; }
+  .muted { color: var(--color-text-muted); }
+  .era { all: unset; cursor: pointer; background: var(--color-accent); color: var(--color-on-frame); font: 700 var(--size-label) var(--font-display); padding: 6px 16px; border-radius: var(--shape-pill-radius); text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="elbow"></div>
+  <div class="topbar"><div class="bar"></div><span class="title">Library</span><div class="bar b2"></div></div>
+  <nav aria-label="Modules">
+    <button>Library</button><button>Compendium</button><button>Adjudication</button><button>Records</button><button>Chronometrics</button><button>Computer</button>
+  </nav>
+  <main>
+    <h2>Gary Mitchell</h2>
+    <p class="muted">Personnel file <span class="mono">person.gary-mitchell</span> · stardate <span class="mono">1312.4</span></p>
+    <p>Gary Mitchell served as helmsman of the Enterprise. When the ship struck the galactic barrier in 2265 he developed rapidly growing esper abilities.</p>
+    <p>
+      <span class="chip" style="background:var(--status-canon)">Canon</span>
+      <span class="chip" style="background:var(--status-apocrypha)">Apocrypha</span>
+      <span class="chip" style="background:var(--status-adopted)">Adopted</span>
+      <span class="chip" style="background:var(--status-adapted)">Adapted</span>
+      <span class="chip" style="background:var(--status-not-in-carrington)">Not in Carrington</span>
+      <span class="chip" style="background:var(--status-carrington)">Carrington</span>
+      <span class="chip" style="background:var(--status-theory)">Theory</span>
+      <span class="chip" style="background:var(--status-proposed)">Proposed</span>
+      <span class="chip" style="background:var(--status-open)">Open</span>
+    </p>
+    <p><button class="era" onclick="const h=document.documentElement;h.dataset.era=h.dataset.era==='tng'?'tos':'tng'">Toggle era (TNG / TOS)</button></p>
+  </main>
+</div>
+</body>
+</html>

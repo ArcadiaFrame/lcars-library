@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/star-system.schema.json",
+  "title": "Star system",
+  "description": "A star system. Stellar data follows real astronomy where an anchor exists; shared with ASTRA (Astrometrics).",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "star-system"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^system\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "designations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Catalogue names, e.g. 'HD 26965'."
+        },
+        "region": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "quadrant": {
+          "enum": [
+            "alpha",
+            "beta",
+            "gamma",
+            "delta"
+          ]
+        },
+        "sector": {
+          "type": "string"
+        },
+        "coordinates": {
+          "type": "object",
+          "properties": {
+            "frame": {
+              "enum": [
+                "galactic-heliocentric",
+                "astra"
+              ]
+            },
+            "x_ly": {
+              "type": "number"
+            },
+            "y_ly": {
+              "type": "number"
+            },
+            "z_ly": {
+              "type": "number"
+            },
+            "distance_from_sol_ly": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "frame"
+          ]
+        },
+        "real_world_anchor": {
+          "type": "boolean",
+          "description": "true if this matches a real star; stellar data then comes from astronomy."
+        },
+        "stars": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "spectral_class": {
+                "type": "string"
+              },
+              "mass_solar": {
+                "type": "number"
+              },
+              "radius_solar": {
+                "type": "number"
+              },
+              "luminosity_solar": {
+                "type": "number"
+              },
+              "temperature_k": {
+                "type": "number"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          },
+          "minItems": 1
+        },
+        "bodies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "record": {
+                "$ref": "../common/id.schema.json"
+              },
+              "kind": {
+                "enum": [
+                  "planet",
+                  "moon",
+                  "dwarf-planet",
+                  "belt",
+                  "station",
+                  "other"
+                ]
+              },
+              "planet_class": {
+                "type": "string"
+              },
+              "orbit_au": {
+                "type": "number"
+              },
+              "inhabited": {
+                "type": "boolean"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "kind"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "stars"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

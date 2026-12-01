@@ -1,0 +1,22 @@
+id: source.memory-alpha-sol-system
+type: source
+title: "Memory Alpha: Sol system"
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-sol-system }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: "Sol system"
+    url: "https://memory-alpha.fandom.com/wiki/Sol_system"
+    revision_id: null   # filled by the Phase 3 importer
+  licence:
+    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
+    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Sol system\""
+    verified: false
+  handling: attribution-required
+  default_status: canon

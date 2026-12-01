@@ -1,0 +1,18 @@
+id: publication.sample-esp-paper
+type: publication
+title: "Sample paper (shape only)"
+placeholder: true
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-phase-0 }]
+  continuity: [omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  authors: [person.gary-mitchell]
+  kind: paper
+  field: Esper studies
+  published: { year: 2266, approximate: true }
+  abstract: "[Placeholder] Replace with a real entry from carrington/reference/scholarship-and-reputation.md in Phase 1."
+relations:
+  - { type: cites, target: theory.sample-barrier-esper-link }

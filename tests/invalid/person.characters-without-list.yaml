@@ -1,0 +1,11 @@
+# expect: 'characters' is a required property
+id: person.characters-without-list
+type: person
+title: Character visibility with nobody named
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: characters }
+data: { name: { full: X } }

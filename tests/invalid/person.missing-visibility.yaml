@@ -1,0 +1,10 @@
+# expect: 'visibility' is a required property
+id: person.missing-visibility
+type: person
+title: Missing visibility
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+data: { name: { full: X } }

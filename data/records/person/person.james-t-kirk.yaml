@@ -1,0 +1,22 @@
+id: person.james-t-kirk
+type: person
+title: James T. Kirk
+summary: Captain of the USS Enterprise. Minimal sample record.
+placeholder: true
+tags:
+  status: canon
+  sources: [{ source: source.tos-where-no-man-has-gone-before }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  name: { given: James, family: Kirk, full: James Tiberius Kirk }
+  species: [species.human]
+  born: { year: 2233 }
+  birthplace: planet.earth
+  service_record:
+    - rank: Captain
+      post: Commanding officer
+      unit: ship.enterprise-ncc-1701
+      date_range: { from: { year: 2265, approximate: true } }
+notes: Born 2233 per Memory Alpha; source to be added at import. Command start year marked approximate.

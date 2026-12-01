@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/species.schema.json",
+  "title": "Species",
+  "description": "A species, with an optional STA species block.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "species"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^species\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "type": "string"
+        },
+        "homeworld": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "telepathy": {
+          "enum": [
+            "none",
+            "touch",
+            "contact",
+            "full",
+            "variable",
+            "unknown"
+          ]
+        },
+        "lifespan_years": {
+          "type": "object",
+          "properties": {
+            "typical": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "physiology": {
+          "type": "string"
+        },
+        "related_species": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "sta": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "edition": {
+                "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
+              },
+              "attribute_bonuses": {
+                "$ref": "../common/sta-attributes.schema.json#/$defs/attribute_block"
+              },
+              "traits": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "talents": {
+                "type": "array",
+                "items": {
+                  "$ref": "../common/sta-attributes.schema.json#/$defs/named_rule"
+                }
+              },
+              "source": {
+                "$ref": "../common/source-ref.schema.json"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "edition",
+              "source"
+            ]
+          },
+          "description": "One block per STA edition."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

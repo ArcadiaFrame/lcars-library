@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/source.schema.json",
+  "title": "Source",
+  "description": "A work or page that facts cite (tag 2). Holds licence and privacy handling.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    },
+    {
+      "if": {
+        "properties": {
+          "data": {
+            "properties": {
+              "kind": {
+                "const": "wiki-page"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "required": [
+              "wiki",
+              "licence"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "source"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^source\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "episode",
+            "film",
+            "novel",
+            "comic",
+            "game",
+            "sta-book",
+            "rpg-book",
+            "reference-book",
+            "wiki-page",
+            "carrington-chapter",
+            "campaign-session",
+            "project-doc",
+            "chat-session",
+            "other"
+          ]
+        },
+        "work_title": {
+          "type": "string"
+        },
+        "series": {
+          "type": "string"
+        },
+        "abbrev": {
+          "type": "string"
+        },
+        "season": {
+          "type": "integer"
+        },
+        "number": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "production_code": {
+          "type": "string"
+        },
+        "released": {
+          "type": "string",
+          "description": "Real-world date, YYYY or YYYY-MM-DD."
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "edition": {
+          "type": "string"
+        },
+        "isbn": {
+          "type": "string"
+        },
+        "product_code": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string",
+          "description": "Repo path for Carrington chapters and project docs."
+        },
+        "wiki": {
+          "type": "object",
+          "properties": {
+            "site": {
+              "enum": [
+                "memory-alpha",
+                "memory-beta"
+              ]
+            },
+            "page": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "revision_id": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "retrieved": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "site",
+            "page",
+            "url"
+          ]
+        },
+        "licence": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "attribution": {
+              "type": "string"
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "verified"
+          ]
+        },
+        "handling": {
+          "enum": [
+            "group-private",
+            "attribution-required",
+            "citation-only",
+            "own-work"
+          ],
+          "description": "group-private: never leaves the group (STA books). attribution-required: show site + link. citation-only: a published work we cite but copy nothing from (episodes, films). own-work: Arcadia's."
+        },
+        "default_status": {
+          "$ref": "../common/status.schema.json"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "handling"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

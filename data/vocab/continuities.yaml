@@ -1,0 +1,44 @@
+# Continuity branches (spec §4.2). Tag 3 on every fact uses these ids.
+# A fact may be true in several branches. Add new branches here; the validator
+# rejects any continuity id not listed.
+#
+# diverges_from / divergence_event: where a branch splits from its parent.
+# Carrington's divergences from Prime are themselves event records
+# (kind: divergence), so the reasoning has a home.
+
+- id: prime
+  name: Prime
+  description: The main on-screen continuity (TOS, TNG, DS9, VOY, ENT, DIS, SNW, PIC, LD, PRO and films outside the Kelvin series).
+  default_for_sources: [memory-alpha]
+
+- id: kelvin
+  name: Kelvin
+  description: The 2009-2016 film continuity, split from Prime by the Narada's arrival in 2233.
+  diverges_from: prime
+  divergence_point: { year: 2233 }
+
+- id: omega-001
+  name: Omega-001 (Carrington)
+  short: Carrington
+  description: The Carrington reality, also called the Cretean timeline. Arcadia's fic and the Polis Legacy campaign.
+  diverges_from: prime
+  divergence_point: null   # [Open] Arcadia to set the earliest divergence; see event records with kind divergence.
+  is_home: true
+
+- id: prime-02
+  name: Prime-02 (SNW fic)
+  description: Arcadia's Strange New Worlds fic continuity.
+  diverges_from: prime
+  divergence_point: null   # [Open]
+
+- id: mirror
+  name: Mirror
+  description: The Mirror Universe.
+  parallel_to: prime
+
+- id: apocrypha-general
+  name: Licensed apocrypha (unplaced)
+  description: >-
+    Holding branch for Memory Beta facts whose own continuity (novel line,
+    game line) has not been mapped yet. [Guess] Added so imports have
+    somewhere to land; Arcadia may prefer per-line branches instead.

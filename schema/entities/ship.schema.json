@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/ship.schema.json",
+  "title": "Ship",
+  "description": "An individual vessel (its class is a separate record).",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "ship"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ship\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "registry": {
+          "type": "string"
+        },
+        "class": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "operator": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "launched": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "fate": {
+          "type": "object",
+          "properties": {
+            "what": {
+              "type": "string"
+            },
+            "date": {
+              "$ref": "../common/in-universe-date.schema.json"
+            },
+            "tags": {
+              "$ref": "../common/tags.schema.json#/$defs/partial"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "what"
+          ]
+        },
+        "commanding_officers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "person": {
+                "$ref": "../common/id.schema.json"
+              },
+              "date_range": {
+                "$ref": "../common/date-range.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "person"
+            ]
+          }
+        },
+        "refits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "date": {
+                "$ref": "../common/in-universe-date.schema.json"
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "sta": {
+          "type": "object",
+          "properties": {
+            "edition": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
+            },
+            "scale": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8
+            },
+            "service_entry_year": {
+              "type": "integer"
+            },
+            "systems": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/system_block"
+            },
+            "departments": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/department_block"
+            },
+            "traits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "talents": {
+              "type": "array",
+              "items": {
+                "$ref": "../common/sta-attributes.schema.json#/$defs/named_rule"
+              }
+            },
+            "source": {
+              "$ref": "../common/source-ref.schema.json"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "edition"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

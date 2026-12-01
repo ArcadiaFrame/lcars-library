@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/in-universe-date.schema.json",
+  "title": "In-universe date",
+  "description": "A point in in-universe time. Year is the anchor for sorting; stardate is kept as given on screen or page (formats differ by era).",
+  "type": "object",
+  "properties": {
+    "year": { "type": "integer" },
+    "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "day": { "type": "integer", "minimum": 1, "maximum": 31 },
+    "stardate": { "type": "string", "description": "As printed, e.g. '1312.4'." },
+    "approximate": { "type": "boolean", "default": false },
+    "note": { "type": "string" }
+  },
+  "anyOf": [{ "required": ["year"] }, { "required": ["stardate"] }],
+  "additionalProperties": false
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/ref.schema.json",
+  "title": "Tagged reference",
+  "description": "A link to another record, with optional tags of its own.",
+  "oneOf": [
+    { "$ref": "id.schema.json" },
+    {
+      "type": "object",
+      "properties": {
+        "ref": { "$ref": "id.schema.json" },
+        "note": { "type": "string" },
+        "tags": { "$ref": "tags.schema.json#/$defs/partial" }
+      },
+      "required": ["ref"],
+      "additionalProperties": false
+    }
+  ]
+}

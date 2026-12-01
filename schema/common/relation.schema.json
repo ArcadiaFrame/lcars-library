@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/relation.schema.json",
+  "title": "Relation",
+  "description": "A typed, dated link from this record to another (spec §5.2). Carries its own tags.",
+  "type": "object",
+  "properties": {
+    "type": {
+      "enum": [
+        "served-aboard", "commanded", "assigned-to", "member-of", "bonded", "married", "parent-of", "sibling-of",
+        "friend-of", "rival-of", "authored", "awarded", "located-in", "orbits", "homeworld", "native-to",
+        "participant-in", "occurred-at", "instance-of", "part-of", "appears-in", "cites", "related-to"
+      ]
+    },
+    "target": { "$ref": "id.schema.json" },
+    "role": { "type": "string", "description": "Rank, post or role, e.g. 'Lieutenant Commander, helmsman'." },
+    "note": { "type": "string" },
+    "tags": { "$ref": "tags.schema.json#/$defs/partial" }
+  },
+  "required": ["type", "target"],
+  "additionalProperties": false
+}

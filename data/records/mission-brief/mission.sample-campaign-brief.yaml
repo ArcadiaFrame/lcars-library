@@ -1,0 +1,27 @@
+id: mission.sample-campaign-brief
+type: mission-brief
+title: Sample campaign brief
+summary: Shape-only sample. Replace with a real Polis Legacy brief in Phase 1.
+placeholder: true
+tags:
+  status: carrington
+  sources: [{ source: source.chat-2026-12-01-phase-0 }]
+  continuity: [omega-001]
+  date_range: { from: { year: 2265 } }
+  visibility: { level: gm }
+data:
+  edition: 2e
+  origin: campaign
+  era: 2260s
+  setting_date: { year: 2265, approximate: true }
+  location: [region.galactic-barrier]
+  player_count: { min: 3, max: 6 }
+  sessions_estimate: 2
+  synopsis: "[Placeholder] The crew investigates sensor echoes near the galactic barrier."
+  hook: "[Placeholder] A survey buoy reports readings that match the 2265 incident."
+  acts:
+    - { name: Act 1, summary: "[Placeholder] Arrival and survey." }
+    - { name: Act 2, summary: "[Placeholder] The echo answers.", tags: { visibility: { level: gm } } }
+  npcs: [person.gary-mitchell]
+  threat: { starting: 2 }
+  directives: [Prime Directive]

@@ -1,0 +1,48 @@
+# Status values (spec §4.1). The schema enum in schema/common/status.schema.json
+# is the authority; this file adds labels and rules for the UI and validator.
+
+- id: canon
+  label: Canon
+  meaning: On screen.
+  typical_origin: Memory Alpha
+  needs_ruling: false
+- id: apocrypha
+  label: Apocrypha
+  meaning: Licensed, off screen, not ruled on yet.
+  typical_origin: Memory Beta
+  needs_ruling: false
+- id: adopted
+  label: Adopted
+  meaning: Apocrypha accepted into Carrington as-is.
+  typical_origin: Arcadia's ruling
+  needs_ruling: true
+- id: adapted
+  label: Adapted
+  meaning: Accepted with changes.
+  typical_origin: Arcadia's ruling
+  needs_ruling: true
+- id: not-in-carrington
+  label: Not in Carrington
+  meaning: Exists in canon or apocrypha, but not in this reality.
+  typical_origin: Arcadia's ruling
+  needs_ruling: true
+- id: carrington
+  label: Carrington
+  meaning: Original to the fic or campaign.
+  typical_origin: Chapters, campaign bible
+  needs_ruling: false
+- id: theory
+  label: Theory
+  meaning: Arcadia's working theory, tested and adopted.
+  typical_origin: Theory docs
+  needs_ruling: false
+- id: proposed
+  label: Proposed
+  meaning: Suggested, not yet ruled on.
+  typical_origin: Chat sessions
+  needs_ruling: false
+- id: open
+  label: Open
+  meaning: Undecided.
+  typical_origin: Any
+  needs_ruling: false

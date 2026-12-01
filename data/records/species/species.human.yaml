@@ -1,0 +1,13 @@
+id: species.human
+type: species
+title: Human
+placeholder: true
+tags:
+  status: canon
+  sources: [{ source: source.tos-where-no-man-has-gone-before }]
+  continuity: [prime, kelvin, omega-001, prime-02, mirror]
+  date_range: {}
+  visibility: { level: players }
+data:
+  homeworld: planet.earth
+  telepathy: none

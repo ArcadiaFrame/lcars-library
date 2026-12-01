@@ -1,0 +1,14 @@
+# expect: 'licence' is a required property
+id: source.wiki-without-licence
+type: source
+title: Wiki page with no licence
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: wiki-page
+  handling: attribution-required
+  wiki: { site: memory-alpha, page: X, url: 'https://memory-alpha.fandom.com/wiki/X' }

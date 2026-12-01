@@ -1,0 +1,12 @@
+# expect: missing record 'person.nobody'
+id: person.dangling-ref
+type: person
+title: Dangling reference
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }
+relations: [{ type: friend-of, target: person.nobody }]

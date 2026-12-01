@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/event.schema.json",
+  "title": "Event",
+  "description": "Something that happened. Divergences between continuities are events too.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    },
+    {
+      "if": {
+        "properties": {
+          "data": {
+            "properties": {
+              "kind": {
+                "const": "divergence"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "required": [
+              "divergence"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "event"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^event\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "battle",
+            "first-contact",
+            "treaty",
+            "discovery",
+            "death",
+            "birth",
+            "mission",
+            "disaster",
+            "political",
+            "personal",
+            "divergence",
+            "other"
+          ]
+        },
+        "when": {
+          "$ref": "../common/date-range.schema.json"
+        },
+        "where": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "participants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "who": {
+                "$ref": "../common/id.schema.json"
+              },
+              "role": {
+                "type": "string"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "who"
+            ]
+          }
+        },
+        "outcome": {
+          "type": "string"
+        },
+        "divergence": {
+          "type": "object",
+          "properties": {
+            "from_continuity": {
+              "type": "string"
+            },
+            "to_continuity": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "from_continuity",
+            "to_continuity",
+            "description"
+          ],
+          "description": "Required when kind = divergence: where a branch splits from another."
+        },
+        "depicted_in": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "when"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

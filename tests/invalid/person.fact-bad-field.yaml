@@ -1,0 +1,17 @@
+# expect: is not a person data field
+id: person.fact-bad-field
+type: person
+title: Fact points at a field that does not exist
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }
+facts:
+  - id: f1
+    claim: Bad pointer.
+    field: /shoe_size
+    value: 9
+    tags: { status: canon }

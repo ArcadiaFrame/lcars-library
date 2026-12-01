@@ -1,0 +1,21 @@
+id: event.carrington-mitchell-survives
+type: event
+title: "Divergence: Gary Mitchell survives Delta Vega"
+summary: Sample divergence record. Carrington splits from Prime here.
+placeholder: true
+tags:
+  status: adapted
+  ruling: ruling.gary-mitchell-survives
+  sources: [{ source: source.carrington-chapter-sample }]
+  continuity: [omega-001]
+  date_range: { from: { year: 2265 } }
+  visibility: { level: gm }
+data:
+  kind: divergence
+  when: { from: { year: 2265 }, to: { year: 2265 } }
+  where: [planet.delta-vega]
+  participants: [{ who: person.gary-mitchell }]
+  divergence:
+    from_continuity: prime
+    to_continuity: omega-001
+    description: Mitchell is saved rather than killed.

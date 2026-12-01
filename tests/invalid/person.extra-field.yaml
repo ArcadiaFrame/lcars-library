@@ -1,0 +1,12 @@
+# expect: Unevaluated properties are not allowed
+id: person.extra-field
+type: person
+title: Extra field
+colour: red
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }

@@ -1,0 +1,11 @@
+# expect: unknown continuity 'kelvinn'
+id: person.unknown-continuity
+type: person
+title: Typo in continuity
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [kelvinn]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }

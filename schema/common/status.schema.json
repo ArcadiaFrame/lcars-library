@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/status.schema.json",
+  "title": "Status",
+  "description": "Adjudication status of a fact (spec §4.1). See docs/spec/02-status-values.md.",
+  "type": "string",
+  "enum": ["canon", "apocrypha", "adopted", "adapted", "not-in-carrington", "carrington", "theory", "proposed", "open"]
+}

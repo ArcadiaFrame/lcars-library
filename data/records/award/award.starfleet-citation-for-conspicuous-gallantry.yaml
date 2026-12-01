@@ -1,0 +1,15 @@
+id: award.starfleet-citation-for-conspicuous-gallantry
+type: award
+title: Starfleet Citation for Conspicuous Gallantry
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: citation
+  awarded_by: org.starfleet
+  recipients:
+    - person: person.james-t-kirk
+      tags: { sources: [{ source: source.tos-court-martial, note: Listed in Kirk's service record. }] }

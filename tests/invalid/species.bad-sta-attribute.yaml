@@ -1,0 +1,15 @@
+# expect: 'strength' is not one of
+id: species.bad-sta-attribute
+type: species
+title: Bad STA attribute
+tags:
+  status: canon
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  sta:
+    - edition: 1e
+      attribute_bonuses: { strength: 1 }
+      source: { source: source.sta-core-rulebook-1e }

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/person.schema.json",
+  "title": "Person",
+  "description": "A person: canon, apocryphal or Carrington-original.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "person"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^person\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "object",
+          "properties": {
+            "given": {
+              "type": "string"
+            },
+            "family": {
+              "type": "string"
+            },
+            "full": {
+              "type": "string"
+            },
+            "honorific": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "description": "Name parts as used in-universe."
+        },
+        "species": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "minItems": 1
+        },
+        "born": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "died": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "birthplace": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "affiliations": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "service_record": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "rank": {
+                "type": "string"
+              },
+              "post": {
+                "type": "string"
+              },
+              "unit": {
+                "$ref": "../common/ref.schema.json"
+              },
+              "date_range": {
+                "$ref": "../common/date-range.schema.json"
+              },
+              "service_number": {
+                "type": "string"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "date_range"
+            ],
+            "description": "Assignment record (rank, post, dates). Each row is dated so Records can render 'as of stardate X'."
+          }
+        },
+        "abilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "sta": {
+          "type": "object",
+          "properties": {
+            "edition": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
+            },
+            "attributes": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/attribute_block"
+            },
+            "disciplines": {
+              "$ref": "../common/sta-attributes.schema.json#/$defs/department_block"
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "focuses": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "talents": {
+              "type": "array",
+              "items": {
+                "$ref": "../common/sta-attributes.schema.json#/$defs/named_rule"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "edition"
+          ],
+          "description": "STA character/NPC block."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/id.schema.json",
+  "title": "Record ID",
+  "description": "Stable record id: '<type-prefix>.<slug>', lowercase, e.g. person.gary-mitchell. Matches the file name.",
+  "type": "string",
+  "pattern": "^[a-z][a-z-]*\\.[a-z0-9][a-z0-9-]*$"
+}

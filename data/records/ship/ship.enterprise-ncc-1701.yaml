@@ -1,0 +1,24 @@
+id: ship.enterprise-ncc-1701
+type: ship
+title: USS Enterprise (NCC-1701)
+summary: Constitution-class starship.
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-uss-enterprise-ncc-1701 }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  name: Enterprise
+  prefix: USS
+  registry: NCC-1701
+  class: class.constitution
+  operator: org.starfleet
+  launched: { year: 2245 }
+  commanding_officers:
+    - person: person.james-t-kirk
+      date_range: { from: { year: 2265, approximate: true } }
+  sta:
+    edition: 1e
+    scale: 4
+    source: { source: source.sta-core-rulebook-1e, note: "[Guess] scale from memory; systems and departments to fill from the book" }

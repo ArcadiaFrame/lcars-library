@@ -1,0 +1,11 @@
+# expect: is not one of
+id: person.bad-status
+type: person
+title: Bad status
+tags:
+  status: maybe
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }

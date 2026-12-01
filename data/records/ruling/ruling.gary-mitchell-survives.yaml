@@ -1,0 +1,23 @@
+id: ruling.gary-mitchell-survives
+type: ruling
+title: "Ruling: Gary Mitchell survives in Carrington"
+placeholder: true
+tags:
+  status: carrington
+  sources: [{ source: source.chat-2026-12-01-phase-0 }]
+  continuity: [omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  subjects:
+    - person.gary-mitchell#survives-delta-vega
+    - event.carrington-mitchell-survives
+  conflict: Canon kills Mitchell on Delta Vega; Carrington needs him alive.
+  decision: adapt
+  change: Gary is saved instead of killed.
+  reasons:
+    - "[Placeholder] Arcadia's reasoning goes here. The outline names this as the example of an Adapted ruling."
+  ruled_by: Arcadia
+  ruled_on: "2026-12-01"   # [Guess] date of the outline, not of the real ruling
+  watch:
+    - { source: source.memory-alpha-gary-mitchell, revision_id: null }

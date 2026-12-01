@@ -1,0 +1,16 @@
+# expect: 'change' is a required property
+id: ruling.adapt-without-change
+type: ruling
+title: Adapt with no change
+tags:
+  status: carrington
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  subjects: [person.gary-mitchell]
+  decision: adapt
+  reasons: [x]
+  ruled_by: Arcadia
+  ruled_on: '2026-12-01'

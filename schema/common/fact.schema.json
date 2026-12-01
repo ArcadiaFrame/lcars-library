@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/fact.schema.json",
+  "title": "Fact",
+  "description": "One claim with its own tags. Use a fact when a claim differs from the record's default tags, e.g. the same field has different values in different continuities. 'field' is a JSON Pointer into the record's data.",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Unique within the record. Full address: <record-id>#<fact-id>." },
+    "claim": { "type": "string", "minLength": 1, "description": "The fact in one plain sentence." },
+    "field": { "type": "string", "pattern": "^(/[^/]*)+$", "description": "JSON Pointer into data, e.g. /died." },
+    "value": { "description": "The value for 'field' under these tags." },
+    "tags": { "$ref": "tags.schema.json#/$defs/partial" },
+    "supersedes": { "type": "string", "description": "<record-id>#<fact-id> this fact overrides in its continuity." }
+  },
+  "required": ["id", "claim", "tags"],
+  "dependentRequired": { "value": ["field"] },
+  "additionalProperties": false
+}

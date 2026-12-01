@@ -1,0 +1,22 @@
+id: source.memory-alpha-gary-mitchell
+type: source
+title: "Memory Alpha: Gary Mitchell"
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-gary-mitchell }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: "Gary Mitchell"
+    url: "https://memory-alpha.fandom.com/wiki/Gary_Mitchell"
+    revision_id: null   # filled by the Phase 3 importer
+  licence:
+    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
+    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Gary Mitchell\""
+    verified: false
+  handling: attribution-required
+  default_status: canon

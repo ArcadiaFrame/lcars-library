@@ -1,0 +1,18 @@
+id: event.galactic-barrier-crossing-2265
+type: event
+title: Enterprise crosses the galactic barrier (2265)
+tags:
+  status: canon
+  sources: [{ source: source.tos-where-no-man-has-gone-before }]
+  continuity: [prime, omega-001]
+  date_range: { from: { year: 2265 }, to: { year: 2265 } }
+  visibility: { level: players }
+data:
+  kind: mission
+  when: { from: { year: 2265 }, to: { year: 2265 } }
+  where: [region.galactic-barrier]
+  participants:
+    - { who: ship.enterprise-ncc-1701, role: vessel }
+    - { who: person.james-t-kirk, role: commanding officer }
+    - { who: person.gary-mitchell, role: helmsman }
+  depicted_in: [source.tos-where-no-man-has-gone-before]

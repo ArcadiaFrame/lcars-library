@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/publication.schema.json",
+  "title": "Publication",
+  "description": "An in-universe paper, book or report.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "publication"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^publication\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "authors": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "minItems": 1
+        },
+        "kind": {
+          "enum": [
+            "paper",
+            "monograph",
+            "book",
+            "report",
+            "thesis",
+            "lecture",
+            "other"
+          ]
+        },
+        "field": {
+          "type": "string"
+        },
+        "venue": {
+          "type": "string"
+        },
+        "published": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "abstract": {
+          "type": "string"
+        },
+        "cites": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/id.schema.json"
+          }
+        },
+        "reception": {
+          "type": "object",
+          "properties": {
+            "summary": {
+              "type": "string"
+            },
+            "tags": {
+              "$ref": "../common/tags.schema.json#/$defs/partial"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "summary"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "authors",
+        "kind"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

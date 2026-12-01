@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/theory.schema.json",
+  "title": "Theory",
+  "description": "A working theory with its test record (spec \u00a72.3). Moves proposed \u2192 testing \u2192 adopted (or rejected / superseded).",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    },
+    {
+      "if": {
+        "properties": {
+          "data": {
+            "properties": {
+              "lifecycle": {
+                "const": "superseded"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "required": [
+              "superseded_by"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "theory"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^theory\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lifecycle": {
+          "enum": [
+            "proposed",
+            "testing",
+            "adopted",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "superseded_by": {
+          "$ref": "../common/id.schema.json"
+        },
+        "checks": {
+          "type": "object",
+          "properties": {
+            "canon_fit": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            },
+            "time_direction_and_branching": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested",
+                    "n/a"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            },
+            "coupling": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested",
+                    "n/a"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            },
+            "phase_and_cohesion": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested",
+                    "n/a"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            },
+            "physics_anchors": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested",
+                    "n/a"
+                  ]
+                },
+                "anchors": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            },
+            "costs_and_limits": {
+              "type": "object",
+              "properties": {
+                "result": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "partial",
+                    "untested"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                },
+                "tags": {
+                  "$ref": "../common/tags.schema.json#/$defs/partial"
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "result"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "canon_fit",
+            "costs_and_limits"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stance": {
+                "enum": [
+                  "for",
+                  "against",
+                  "context"
+                ]
+              },
+              "summary": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "../common/source-ref.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "stance",
+              "summary"
+            ]
+          }
+        },
+        "implications": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "date_real": {
+                "type": "string",
+                "format": "date"
+              },
+              "lifecycle": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "date_real",
+              "lifecycle"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "statement",
+        "lifecycle",
+        "checks"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

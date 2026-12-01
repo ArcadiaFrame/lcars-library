@@ -1,0 +1,22 @@
+id: source.memory-alpha-where-no-man-has-gone-before
+type: source
+title: "Memory Alpha: Where No Man Has Gone Before"
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-where-no-man-has-gone-before }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: "Where No Man Has Gone Before"
+    url: "https://memory-alpha.fandom.com/wiki/Where_No_Man_Has_Gone_Before"
+    revision_id: null   # filled by the Phase 3 importer
+  licence:
+    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
+    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Where No Man Has Gone Before\""
+    verified: false
+  handling: attribution-required
+  default_status: canon

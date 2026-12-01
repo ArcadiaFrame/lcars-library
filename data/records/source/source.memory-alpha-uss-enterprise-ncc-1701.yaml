@@ -1,0 +1,22 @@
+id: source.memory-alpha-uss-enterprise-ncc-1701
+type: source
+title: "Memory Alpha: USS Enterprise (NCC-1701)"
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-uss-enterprise-ncc-1701 }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: "USS Enterprise (NCC-1701)"
+    url: "https://memory-alpha.fandom.com/wiki/USS_Enterprise_%28NCC-1701%29"
+    revision_id: null   # filled by the Phase 3 importer
+  licence:
+    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
+    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"USS Enterprise (NCC-1701)\""
+    verified: false
+  handling: attribution-required
+  default_status: canon

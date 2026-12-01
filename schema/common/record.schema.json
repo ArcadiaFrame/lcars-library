@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/record.schema.json",
+  "title": "Record (base)",
+  "description": "Fields every record shares. Entity schemas extend this and close it with unevaluatedProperties:false.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "$ref": "id.schema.json"
+    },
+    "type": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "summary": {
+      "type": "string",
+      "description": "One or two sentences for cards and search results."
+    },
+    "article": {
+      "type": "string",
+      "pattern": "^[a-z0-9/._-]+\\.md$",
+      "description": "Path (relative to the record file) of the Memory Alpha-style markdown body."
+    },
+    "tags": {
+      "$ref": "tags.schema.json#/$defs/full"
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "$ref": "fact.schema.json"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "relation.schema.json"
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Editorial notes. Not shown to players."
+    },
+    "placeholder": {
+      "type": "boolean",
+      "description": "true = sample or guessed content that must be checked before use."
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "title",
+    "tags"
+  ]
+}

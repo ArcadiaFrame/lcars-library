@@ -1,0 +1,29 @@
+id: system.sol
+type: star-system
+title: Sol system
+summary: Earth's system. Real-world anchor for stellar data.
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-sol-system }]
+  continuity: [prime, kelvin, omega-001, prime-02, mirror]
+  date_range: {}
+  visibility: { level: players }
+data:
+  designations: [Sol, Sun]
+  quadrant: alpha
+  sector: Sector 001
+  coordinates: { frame: galactic-heliocentric, x_ly: 0, y_ly: 0, z_ly: 0, distance_from_sol_ly: 0 }
+  real_world_anchor: true
+  stars:
+    - name: Sol
+      spectral_class: G2V
+      mass_solar: 1
+      radius_solar: 1
+      luminosity_solar: 1
+      temperature_k: 5772
+      tags: { sources: [{ source: source.iau-2015-nominal-solar-values }] }
+  bodies:
+    - { name: Earth, record: planet.earth, kind: planet, planet_class: M, orbit_au: 1.0, inhabited: true }
+    - { name: Mars, kind: planet, orbit_au: 1.524, inhabited: true }
+    - { name: Jupiter, kind: planet, orbit_au: 5.203 }
+notes: Planet class letters are Trek classifications; orbits are real values.

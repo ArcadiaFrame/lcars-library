@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/mission-brief.schema.json",
+  "title": "Mission brief",
+  "description": "An STA mission, from a book (page references only) or written for the campaign.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "mission-brief"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^mission\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
+        },
+        "origin": {
+          "enum": [
+            "published",
+            "campaign",
+            "one-shot"
+          ]
+        },
+        "era": {
+          "type": "string"
+        },
+        "setting_date": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "location": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "player_count": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "sessions_estimate": {
+          "type": "integer"
+        },
+        "synopsis": {
+          "type": "string"
+        },
+        "hook": {
+          "type": "string"
+        },
+        "acts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "source": {
+                "$ref": "../common/source-ref.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "npcs": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "ship": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "threat": {
+          "type": "object",
+          "properties": {
+            "starting": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "directives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "played": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "session": {
+                "$ref": "../common/id.schema.json"
+              },
+              "date_real": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "session"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "edition",
+        "origin",
+        "synopsis"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

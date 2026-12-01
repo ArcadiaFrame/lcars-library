@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/tags.schema.json",
+  "title": "The five tags",
+  "description": "Status, source, continuity, date range, visibility (spec §2.2). '#/$defs/full' is required on every record as its defaults; '#/$defs/partial' is used on facts, relations and tagged items, which inherit anything they omit from the record.",
+  "$defs": {
+    "properties": {
+      "type": "object",
+      "properties": {
+        "status": { "$ref": "status.schema.json" },
+        "sources": { "type": "array", "items": { "$ref": "source-ref.schema.json" }, "minItems": 1 },
+        "continuity": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Continuity ids from data/vocab/continuities.yaml."
+        },
+        "date_range": { "$ref": "date-range.schema.json" },
+        "visibility": { "$ref": "visibility.schema.json" },
+        "ruling": { "$ref": "id.schema.json", "description": "id of the ruling.* record behind an adopted / adapted / not-in-carrington status." }
+      },
+      "additionalProperties": false
+    },
+    "ruling_rule": {
+      "description": "Adopted, Adapted and Not in Carrington only exist because Arcadia ruled; the ruling must be linked.",
+      "if": { "properties": { "status": { "enum": ["adopted", "adapted", "not-in-carrington"] } }, "required": ["status"] },
+      "then": { "required": ["ruling"] }
+    },
+    "full": {
+      "allOf": [{ "$ref": "#/$defs/properties" }, { "$ref": "#/$defs/ruling_rule" }],
+      "required": ["status", "sources", "continuity", "date_range", "visibility"]
+    },
+    "partial": {
+      "allOf": [{ "$ref": "#/$defs/properties" }, { "$ref": "#/$defs/ruling_rule" }],
+      "minProperties": 1
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/award.schema.json",
+  "title": "Award",
+  "description": "An award or decoration, with its recipients.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "award"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^award\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "medal",
+            "citation",
+            "ribbon",
+            "order",
+            "prize",
+            "other"
+          ]
+        },
+        "awarded_by": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "criteria": {
+          "type": "string"
+        },
+        "recipients": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "person": {
+                "$ref": "../common/id.schema.json"
+              },
+              "date": {
+                "$ref": "../common/in-universe-date.schema.json"
+              },
+              "citation": {
+                "type": "string"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "person"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

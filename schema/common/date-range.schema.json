@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/date-range.schema.json",
+  "title": "Date range (tag 4)",
+  "description": "When a fact is true, in-universe. Missing 'from' = since always / unknown start; missing 'to' = still true / unknown end. {} means 'not time-bound'.",
+  "type": "object",
+  "properties": {
+    "from": { "$ref": "in-universe-date.schema.json" },
+    "to": { "$ref": "in-universe-date.schema.json" }
+  },
+  "additionalProperties": false
+}

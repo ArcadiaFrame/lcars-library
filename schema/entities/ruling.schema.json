@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/ruling.schema.json",
+  "title": "Ruling",
+  "description": "Arcadia's ruling on candidate facts (spec \u00a74.3 step 4-5). Recorded as its own record so the reasoning stays visible.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    },
+    {
+      "if": {
+        "properties": {
+          "data": {
+            "properties": {
+              "decision": {
+                "const": "adapt"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "required": [
+              "change"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "ruling"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ruling\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z-]*\\.[a-z0-9][a-z0-9-]*(#[a-z0-9][a-z0-9-]*)?$",
+            "description": "<record-id> or <record-id>#<fact-id>"
+          },
+          "minItems": 1
+        },
+        "conflict": {
+          "type": "string"
+        },
+        "decision": {
+          "enum": [
+            "adopt",
+            "adapt",
+            "not-in-carrington",
+            "leave-as-apocrypha"
+          ]
+        },
+        "change": {
+          "type": "string",
+          "description": "Required for adapt: what Carrington changes."
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "suggestion": {
+          "type": "object",
+          "properties": {
+            "by": {
+              "enum": [
+                "ai",
+                "chat-claude",
+                "claude-code",
+                "chatgpt",
+                "arcadia",
+                "player"
+              ]
+            },
+            "decision": {
+              "enum": [
+                "adopt",
+                "adapt",
+                "not-in-carrington",
+                "leave-as-apocrypha"
+              ]
+            },
+            "reasons": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "by",
+            "decision"
+          ]
+        },
+        "ruled_by": {
+          "type": "string"
+        },
+        "ruled_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "watch": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "$ref": "../common/id.schema.json"
+              },
+              "revision_id": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "source"
+            ]
+          },
+          "description": "Sources to re-check; when their revision changes, flag this ruling (\u00a74.3 step 6)."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "subjects",
+        "decision",
+        "reasons",
+        "ruled_by",
+        "ruled_on"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

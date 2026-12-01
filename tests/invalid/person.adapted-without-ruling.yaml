@@ -1,0 +1,11 @@
+# expect: 'ruling' is a required property
+id: person.adapted-without-ruling
+type: person
+title: Adapted without a ruling
+tags:
+  status: adapted
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }

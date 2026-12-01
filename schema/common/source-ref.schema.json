@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/source-ref.schema.json",
+  "title": "Source reference (tag 2)",
+  "description": "Points at a Source record plus where in it. Wiki revision ids live here so later updates can be diffed.",
+  "type": "object",
+  "properties": {
+    "source": { "$ref": "id.schema.json", "description": "id of a source.* record" },
+    "page": { "type": ["integer", "string"], "description": "Book page or range, e.g. 112 or '112-114'." },
+    "chapter": { "type": ["integer", "string"] },
+    "scene": { "type": "string" },
+    "timestamp": { "type": "string", "pattern": "^\\d{1,2}:\\d{2}(:\\d{2})?$", "description": "Episode/film timestamp." },
+    "section": { "type": "string", "description": "Wiki section heading." },
+    "revision_id": { "type": ["integer", "null"], "description": "MediaWiki revision id the fact was read from; null until imported." },
+    "quote": { "type": "string", "maxLength": 500, "description": "Short supporting quote. Keep it short; this is a reference, not a copy." },
+    "note": { "type": "string" }
+  },
+  "required": ["source"],
+  "additionalProperties": false
+}

@@ -1,0 +1,56 @@
+id: person.gary-mitchell
+type: person
+title: Gary Mitchell
+summary: Starfleet helmsman and Kirk's friend. Dies on Delta Vega in Prime; survives in Carrington.
+article: person.gary-mitchell.md
+tags:                         # record defaults; facts below override them
+  status: canon
+  sources:
+    - { source: source.tos-where-no-man-has-gone-before }
+    - { source: source.memory-alpha-gary-mitchell }
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  name: { given: Gary, family: Mitchell, full: Gary Mitchell }
+  species: [species.human]
+  died: { year: 2265, note: Prime only; see facts }
+  service_record:
+    - rank: Lieutenant Commander
+      post: Helmsman
+      unit: ship.enterprise-ncc-1701
+      date_range: { from: { year: 2265, approximate: true }, to: { year: 2265 } }
+      tags: { continuity: [prime] }
+  abilities:
+    - name: Esper powers (after barrier exposure)
+      description: Telekinesis, telepathy and rapidly growing power after crossing the galactic barrier.
+facts:
+  - id: dies-delta-vega
+    claim: Mitchell is killed on Delta Vega in 2265 after the barrier crossing.
+    field: /died
+    value: { year: 2265 }
+    tags:
+      status: canon
+      continuity: [prime]
+      sources: [{ source: source.tos-where-no-man-has-gone-before }]
+  - id: survives-delta-vega
+    claim: In Carrington, Mitchell is saved instead of killed.
+    field: /died
+    value: null
+    supersedes: person.gary-mitchell#dies-delta-vega
+    tags:
+      status: adapted
+      ruling: ruling.gary-mitchell-survives
+      continuity: [omega-001]
+      sources: [{ source: source.carrington-chapter-sample }]
+      date_range: { from: { year: 2265 } }
+      visibility: { level: gm, reveal_note: Spoiler until the relevant chapter is out. }
+relations:
+  - type: served-aboard
+    target: ship.enterprise-ncc-1701
+    role: Lieutenant Commander, helmsman
+    tags: { date_range: { to: { year: 2265 } } }
+  - type: friend-of
+    target: person.james-t-kirk
+  - type: participant-in
+    target: event.galactic-barrier-crossing-2265

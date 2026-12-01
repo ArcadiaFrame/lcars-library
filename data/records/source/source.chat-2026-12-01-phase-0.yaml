@@ -1,0 +1,14 @@
+id: source.chat-2026-12-01-phase-0
+type: source
+title: Phase 0 spec session (2026-12-01)
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-phase-0 }]
+  continuity: [omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  kind: chat-session
+  released: "2026-12-01"
+  handling: own-work
+  default_status: proposed

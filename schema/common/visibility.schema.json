@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/visibility.schema.json",
+  "title": "Visibility (tag 5)",
+  "description": "Who may see a fact. gm = GM only; players = every player account; characters = only the players whose characters are listed (plus the GM).",
+  "type": "object",
+  "properties": {
+    "level": { "enum": ["gm", "players", "characters"] },
+    "characters": { "type": "array", "items": { "$ref": "id.schema.json" }, "minItems": 1, "uniqueItems": true },
+    "reveal_note": { "type": "string", "description": "Optional GM note on when this may be revealed." }
+  },
+  "required": ["level"],
+  "if": { "properties": { "level": { "const": "characters" } } },
+  "then": { "required": ["characters"] },
+  "else": { "not": { "required": ["characters"] } },
+  "additionalProperties": false
+}

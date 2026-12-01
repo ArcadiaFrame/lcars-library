@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/common/sta-attributes.schema.json",
+  "title": "STA rules blocks",
+  "$defs": {
+    "edition": { "enum": ["1e", "2e"] },
+    "attribute": { "enum": ["control", "daring", "fitness", "insight", "presence", "reason"] },
+    "department": { "enum": ["command", "conn", "engineering", "security", "medicine", "science"] },
+    "system": { "enum": ["communications", "computers", "engines", "sensors", "structure", "weapons"] },
+    "attribute_block": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/attribute" },
+      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 14 }
+    },
+    "department_block": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/department" },
+      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 6 }
+    },
+    "system_block": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/system" },
+      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 14 }
+    },
+    "named_rule": {
+      "type": "object",
+      "description": "A talent, trait or special rule. Store the name and a page reference; summarise rules text in your own words.",
+      "properties": {
+        "name": { "type": "string" },
+        "summary": { "type": "string" },
+        "source": { "$ref": "source-ref.schema.json" }
+      },
+      "required": ["name"],
+      "additionalProperties": false
+    }
+  }
+}

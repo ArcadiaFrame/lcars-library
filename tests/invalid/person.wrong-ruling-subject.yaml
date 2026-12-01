@@ -1,0 +1,12 @@
+# expect: does not list person.wrong-ruling-subject
+id: person.wrong-ruling-subject
+type: person
+title: Points at a ruling about someone else
+tags:
+  status: adopted
+  ruling: ruling.gary-mitchell-survives
+  sources: [{ source: source.tos-court-martial }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data: { name: { full: X } }

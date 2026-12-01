@@ -1,0 +1,17 @@
+id: source.iau-2015-nominal-solar-values
+type: source
+title: IAU 2015 Resolution B3 (nominal solar values)
+summary: Real-physics anchor for stellar data.
+tags:
+  status: canon
+  sources: [{ source: source.iau-2015-nominal-solar-values }]
+  continuity: [prime, kelvin, omega-001, prime-02, mirror]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: reference-book
+  work_title: "IAU 2015 Resolution B3 on recommended nominal conversion constants for selected solar and planetary properties"
+  publisher: International Astronomical Union
+  released: "2015"
+  handling: citation-only
+notes: Real astronomy, used where a star has a real-world anchor (spec §2.3).

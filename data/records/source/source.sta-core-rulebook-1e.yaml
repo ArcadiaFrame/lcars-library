@@ -1,0 +1,21 @@
+id: source.sta-core-rulebook-1e
+type: source
+title: Star Trek Adventures Core Rulebook (1st edition)
+tags:
+  status: canon
+  sources: [{ source: source.sta-core-rulebook-1e }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: sta-book
+  work_title: Star Trek Adventures Core Rulebook
+  publisher: Modiphius Entertainment
+  edition: 1e
+  released: "2017"
+  handling: group-private
+  default_status: apocrypha
+notes: >-
+  RPG content is licensed, not on-screen, so its default status is apocrypha.
+  Page numbers go on each citing fact. Arcadia's page index lives in
+  reference/sta-library-index.md (Phase 1 migration).
