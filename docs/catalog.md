@@ -203,13 +203,14 @@ Visibility **gm** marks spoilers and plans for unwritten chapters.
 | [Decoration from Starfleet Surgeons](../data/records/award/award.starfleet-surgeons-decoration.yaml) | canon | prime, omega-001 | players |  |
 | [Vulcanian Scientific Legion of Honor](../data/records/award/award.vulcanian-scientific-legion-of-honor.yaml) | canon | prime, omega-001 | players |  |
 
-## Ruling (7)
+## Ruling (8)
 
 | Record | Status | Continuity | Vis. | Summary |
 |---|---|---|---|---|
 | [Ruling: Ensign Connor survives the Binary Stars](../data/records/ruling/ruling.connor-survives.yaml) | carrington | omega-001 | gm |  |
 | [Ruling: the Q built the galactic barrier to keep 0 out](../data/records/ruling/ruling.cox-barrier-origin.yaml) | carrington | omega-001 | gm |  |
 | [Ruling: Gary Mitchell survives in Carrington](../data/records/ruling/ruling.gary-mitchell-survives.yaml) | carrington | omega-001 | gm |  |
+| [Ruling: Kirk is born in 2232](../data/records/ruling/ruling.kirk-born-2232.yaml) | carrington | omega-001 | players |  |
 | [Ruling: McCoy and Rada aboard the Enterprise in 2265](../data/records/ruling/ruling.mccoy-aboard-for-the-barrier.yaml) | carrington | omega-001 | gm |  |
 | [Ruling: the STA Nimitz class is the Polis spaceframe](../data/records/ruling/ruling.nimitz-class-adopted.yaml) | carrington | omega-001 | players |  |
 | [Ruling: Sam Kirk survives](../data/records/ruling/ruling.sam-kirk-lives.yaml) | carrington | omega-001 | gm |  |

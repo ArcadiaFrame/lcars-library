@@ -1,0 +1,24 @@
+id: ruling.kirk-born-2232
+type: ruling
+title: 'Ruling: Kirk is born in 2232'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+    section: '1'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  subjects:
+  - person.james-t-kirk#born-carrington
+  conflict: Canon gives 2233; the Carrington topic guide and the campaign bible say 2232, and the character profile
+    used 2233.
+  decision: adapt
+  reasons:
+  - Arcadia confirmed 2232 on Dec 1, 2026, settling the docs' disagreement.
+  ruled_by: Arcadia
+  ruled_on: '2026-12-01'
+  change: Born 2232 instead of 2233. The character profile's 'canon birth year 2233' line is superseded.

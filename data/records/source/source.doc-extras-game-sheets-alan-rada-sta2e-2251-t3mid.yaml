@@ -1,0 +1,21 @@
+id: source.doc-extras-game-sheets-alan-rada-sta2e-2251-t3mid
+type: source
+title: 'Doc: extras/game-sheets/Alan_Rada_STA2e_2251_T3mid.pdf'
+summary: 'Alan Rada, STA 2e character sheet: 2251 T3mid.'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-extras-game-sheets-alan-rada-sta2e-2251-t3mid
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Alan_Rada_STA2e_2251_T3mid.pdf
+  path: archive/st-fanfiction/extras/game-sheets/Alan_Rada_STA2e_2251_T3mid.pdf
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'
