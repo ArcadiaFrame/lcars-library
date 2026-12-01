@@ -1,0 +1,83 @@
+id: source.memory-alpha-uss-discovery
+type: source
+title: 'Memory Alpha: USS Discovery'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-uss-discovery
+    revision_id: 3514142
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: USS Discovery
+    url: https://memory-alpha.fandom.com/wiki/USS_Discovery
+    revision_id: 3514142
+    retrieved: '2026-12-01'
+    pageid: 226789
+    timestamp: '2026-09-25T17:29:01Z'
+    categories:
+    - Federation starships
+    redirects_from:
+    - NCC-1031
+    - NCC-1031-A
+    - USS Discovery (NCC-1031-A)
+    infobox:
+      template: sidebar starship
+      fields:
+        name: USS Discovery
+        dt: USS Discovery
+        class: Crossfield class (refit)
+        registry: NCC-1031 (original, final mission); NCC-1031-A (post-refit)
+        owner: United Federation of Planets
+        operator: Starfleet
+        status: Reported destroyed (2258); Active (3196); Abandoned in deep space (33rd century)
+        datestatus: 43rd century
+    sections:
+    - Service history
+    - Construction
+    - Gabriel Lorca's command
+    - Federation-Klingon War
+    - The mirror universe
+    - Return to the war
+    - Christopher Pike's command
+    - Investigating the red bursts
+    - Control
+    - Saru's command
+    - Arriving in the 32nd century
+    - Michael Burnham's command
+    - Dark Matter Anomaly crisis
+    - Search for the Progenitors' technology
+    - Further service
+    - Final mission
+    - Merge with Sphere data and sentience
+    - Alternate timelines
+    - Embarked craft
+    - List of First contacts
+    - Command crew
+    - See also
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "USS Discovery", revision 3514142
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/uss-discovery.wiki

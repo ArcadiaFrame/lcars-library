@@ -1,0 +1,73 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Barry Giotto", revision 981041. https://memory-beta.fandom.com/wiki/Barry_Giotto?oldid=981041
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{characterbox
+| type = fed
+| Character Name = Barry Giotto
+| Image = giotto.jpg
+| Caption = '''Barry Giotto''' in [[2267]].
+| Aliases = Salvatore Giotto
+| Species = [[Human]]
+| Gender = male
+| Affiliation = [[Federation]], [[Starfleet]]
+| Occupation = [[security]] [[officer]]
+| Assign = [[security chief]], {{uSS|Enterprise|NCC-1701}}
+| Rank = [[commander]]
+| Hair Color = graying
+| altimage = securityDevilInTheDark.jpg
+| altcaption = Security team ('''''Giotto''' on right'').
+| Icon1 = {{iconUFP|later23rd}} {{icon|starfleet 2280s insignia.jpg|Starfleet}}
+| Born = [[23rd century]]
+| Insignia = [[file:2270s-2350 cmdr sleeve.png|110px|[[Uniform]] sleeve [[rank]] [[insignia]] image.]] [[file:2270s-2350 sec cmdr.png|110px|[[Uniform]] shoulder [[rank]] [[insignia]] image.]]
+}}
+'''Barry Giotto''' (also known as '''Salvatore Giotto''' or '''Antonio Giotto''') was a [[Human]] male who served in [[Starfleet]] in the late [[23rd century]].
+
+==Biography==
+Throughout much of the [[2260s]], [[2270s|70s]] and [[2280s|80s]] [[decade]]s, Giotto served as a [[security officer]] aboard the {{USS|Enterprise|NCC-1701}} under the [[cO|command]] of [[Captain]] [[James T. Kirk]]. By [[2267]], Giotto had earned the [[rank]] of [[lieutenant commander]] and served as [[chief of security]] 
+
+During the mission to [[Janus VI]] in mid-2267, Giotto led a team of eight security officers to assist Captain Kirk and [[Commander]] [[Spock]] locate the [[mother Horta]]. ({{e|TOS|The Devil in the Dark}})
+
+Shortly afterwards, Giotto ordered [[Lieutenant]] [[Dave Galloway]] and [[Paul Bates]] to accompany [[Captain]] [[James T. Kirk]] and [[Commander]] [[Spock]] to the surface of the [[planet]] {{planet|Gateway}} to search for [[Dr.]] [[Leonard McCoy]].({{n|TOS|The Fire and the Rose}})
+
+A few months later, Giotto and his [[security team]]s beamed down to the surface of [[Capella IV]] and aided the native [[Capellan]]s' attempt to resist a [[Klingon]] attack. ({{n|TOS|sub=Invasion!|First Strike}})
+
+In the [[2270s]], he served on the ''Enterprise'' during the [[Belle Terre Colonial Expedition|Belle Terre Expedition]]. Alongside other security personnel, he tried to maintain order on the passenger transport [[Yukon]] while it was under quarantine. ({{n|TOS|sub={{st|New Earth}}|Wagon Train to the Stars}})
+
+==Appendices==
+===Connections===
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) security personnel}}
+
+===Background===
+Giotto was referred to as "lieutenant commander" but wore a full commander's sleeve [[insignia]] on his uniform, apparently a common practice as he did so around the same time period that [[Spock]] and [[Ben Finney]] wore commander [[rank insignia]] during their tenures as lieutenant commanders.
+
+The novels ''[[Wagon Train to the Stars]]'', ''[[From History's Shadow]]'', and ''[[Purgatory's Key]]'' call him Barry Giotto. The novel ''[[A Choice of Catastrophes]]'' calls him Salvatore Giotto. The novel ''{{nov|Past Prologue}}'' calls him Antonio Giotto.
+
+===Appearances===
+* ''[[Star Trek: The Original Series]]'':
+** ''[[Star Trek: The Captain's Table|The Captain's Table]]'': ''[[War Dragons]]''
+** ''[[The Janus Gate]]: [[Present Tense]]''
+** ''[[Errand of Vengeance]]: [[The Edge of the Sword]]''
+** ''[[Star Trek: Invasion!|Invasion!]]'': ''[[First Strike]]''
+** "[[The Devil in the Dark]]"
+** ''[[Crucible]]'': ''[[The Fire and the Rose]]'' {{small|(Chapter 4)}}
+** ''[[Gemini]]''
+** ''[[The Disinherited]]''
+** ''[[Pawns and Symbols]]''
+** ''[[Wagon Train to the Stars]]''
+** ''[[From History's Shadow]]'' {{small|(Chapter 22)}}
+** ''[[Purgatory's Key]]''
+
+===External link===
+* {{memoryalpha|Giotto}}
+
+{{DEFAULTSORT:Giotto, Barry}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet security personnel]]
+[[category:starfleet security officers]]
+[[category:starfleet security chiefs]]
+[[category:starfleet commanders]]
+[[category:uSS Enterprise (NCC-1701) personnel]]

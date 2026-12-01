@@ -1,0 +1,402 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Earth", revision 973240. https://memory-beta.fandom.com/wiki/Earth?oldid=973240
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+{{Mirror counterpart}}
+{{planetInfobox
+| type = fed
+| Alternate name = Terra, Sol III, Gaia, Tellus
+| Image = earth.jpg
+| Caption = Earth from orbit.
+| Classification = [[class M planet]]
+| Affiliation = [[United Earth]]/[[Federation]] ([[federation member|founding member]], [[2161]])
+| Location = [[Sol]] [[star]] [[system]], [[coordinate]]s 1.23N 2.79W, [[sector 001]], [[Alpha Quadrant|Alpha]]/[[Beta Quadrant]]
+| Species = [[Human]]
+| Population = 4.2 billion ([[2370]])<ref name="Star Charts">{{starCharts}}</ref>, 10 billion ([[2374]])<ref name="UFPPlanets">{{rpg|Last Unicorn RPG|Planets of the UFP}}</ref>
+| Moons = [[Luna]]
+| Warp = [[2063]]
+| Capital = [[Paris]]/[[San Francisco]]/[[London]]{{minicite}}
+| Largest City = [[New York City]]{{minicite}}
+| Gravity = 1.0[[G]]
+| Diameter = 12,742 [[kilometer]]s
+| Equatorial circumference = 40,075 [[kilometer]]s
+| Length of day = 24 [[hour]]s (1 Solar Day)
+| land mass = 29%
+| altimage = earth2.JPG}}
+'''Earth''' (also known as '''Tellus''', '''Terra''' or '''Sol III''') is a [[class M planet|class M]] [[planet]], the [[third planet]] in the [[Sol]] [[star]] [[system]] in the [[space]] of [[the galaxy]]'s [[Alpha Quadrant]], at [[coordinate]]s 1.23N 2.79W. It is the [[Federation]] capital, and the primary political subdivision of [[United Earth]], one of five founding [[Federation Members|members]] of the Federation. Its sentient species include [[Human]]s and [[cetacean]]s.
+
+Earth served as the model for the class M classification. ({{web|ST|StarTrek.com}})
+
+It has one [[moon]], [[Luna]]. ({{rpg|FASA RPG|The Federation}})
+
+It is often called '''Terra''', its [[Latin]] name, by many non-Humans throughout the Federation. ({{n2|DS9|Andor: Paradigm}}) The term [[Terran]] can refer to Humanity in general, to things related to Earth, or specifically to its citizens. See also: [[Terran Empire]].
+
+==History==
+See also [[Human]] and [[United Earth]].
+
+===Early history===
+Earth was formed 4.6 billion years ago within a nascent Sol system. Its biosphere began forming 3.5 billion years back as amino acids appeared in the region known as [[France]]. ({{en|TNG|All Good Things...}}) Two billion years ago, single-celled life began evolving. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}})
+
+Life on Earth evolved. For several million years [[dinosaur]]s were ascendant. Their era ended when a large [[asteroid]], or [[comet]], hit Earth during the galactic battle between the [[Q (species)|Q]] and the forces of the [[being]] [[0]]. ({{n|TNG|Q-Strike}}, {{e|ENT|{{ed|Azati Prime}}}}) One dinosaur species survived to become the [[Delta Quadrant]] species [[Voth]]. ({{e|VOY|Distant Origin}}) The {{dis|Preserver|race}}s moved another promising reptilian species off Terra to ensure their development, and they became the [[Clan Ru]]. ({{n|TOS|First Frontier}})
+
+Some four million years ago, the rogue planet of [[Cybertron]] drifted near Earth, the ships of both [[Optimus Prime]] and [[Megatron]] crash landing on Earth in their attempt to clear a path for their homeworld through the [[Sol asteroid belt]]. ({{C|TAS|{{a|Star Trek vs. Transformers, Issue 2|Issue 2}}||||sub = Star Trek vs. Transformers}})
+
+As [[mammal]]s reclaimed a mending planet, [[primate]]s dominated the land while [[cetacean]]s ruled at sea. At one point, a [[cetacean Probe|probe]] from an alien cetacean race made contact with native [[humpback whale]]s. ({{m|TOS|The Voyage Home}}, {{n|TOS|{{nd|Probe}}}}) Several alien races contacted, and were worshiped by, early Terrans. ({{e|TOS|Who Mourns for Adonais?}}; {{e|TAS|How Sharper Than a Serpent's Tooth?}})
+
+Q visited the planet in mankind's prehistory only to wind up trapped by [[Vandar]] who used Q's power to accelerate Earth's development and turn it into the capital of the [[Imperial Planets]]. Via manipulating time however, Q was able to undo these events before Vandar's conquest progressed further than a single tribe. ({{c|TOS|sub=Star Trek—Legion of Super-Heroes|Star Trek—Legion of Super-Heroes, Issue 5|Star Trek—Legion of Super-Heroes, Issue 6}})
+
+=== Humanity ===
+In the last half of the [[20th century]], a subculture developed which believed that the [[planet]] had been visited by extraterrestrials. Between [[1955]] and [[2018]], at least eighteen [[Vulcan probe ship]]s were photographed by Humans, though this evidence was dismissed as being hoaxes by authorities and the public at large. ({{n|TOS|{{nd|Prime Directive}}}}) Other races also visited Earth during this period, though most, like the Vulcans, were subject to a rule of non-interference. An exception to this was the [[Reticulan]]s. ({{n|TOS|{{nd|Preserver}}}})
+
+In the 1980s, the Autobots and Decepticons on Earth awoke and began a secret war for the planet's energon supply, remaining until [[2026]]. ({{C|TAS|{{a|Star Trek vs. Transformers, Issue 2|Issue 2}}||||sub = Star Trek vs. Transformers}})
+
+From [[1992]] to [[1996]], Earth suffered during the [[Eugenics Wars]], a series of conquest brought on by the Augments, genetically superior humans under the leadership of [[Khan Noonien Singh]]. ({{e|TOS|Space Seed}})
+
+Various temporal incursions over time were undertaken to remove Khan from the timeline and prevent the Eugenics Wars. As described by the [[Romulan]] [[Sera]], time was able to "heal" itself and keep reinserting Khan into the timeline, even if his rise to power was delayed by several decades. ({{e|SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+In the [[23rd century]]/[[17th century]], [[James T. Kirk]], possibly to avoid breaching the [[Prime Directive]], stated to the Prosecutor he was from an "island" on [[Sarpeidon]] called Earth. ({{e|TOS|{{ed|All Our Yesterdays}}}})
+
+Earth in the [[24th century]] was a successful world whose peace was won at great cost. Unlike other races, Humanity was split for much of its [[history]] into hundreds of religious, ethnic, cultural and national divisions. Early efforts to unite its peoples -- such as the [[League of Nations]], the [[United Nations]], and the [[New United Nations|New UN]] -- met with limited success. As an odd twist of fate, (328 years after its [[2037]] disappearance), ''Charybdis''{{'}} wreckage was discovered at [[Theta]] 116. Its [[America]]n [[flag]]-a remnant from the period. When the front desk clerk was asked what ''he'' called [[planet]] Theta VIII, he replied "Earth." ({{e|TNG|The Royale}})
+
+Earth was visited by the [[Reticulii]] in the [[20th century]] to conduct genetic profiling of Humans, who were transported to orbiting medical ships. The Reticulii used [[Missing Time Syndrome]] to prevent the abducted Humans remembering their encounters. ({{n|DS9|sub=Millennium|The Fall of Terok Nor}})
+
+The [[Bell Riots]] of [[2024]] were a turning point in Humanity's development. ({{e|DS9|Past Tense, Part I|Past Tense, Part II}})
+
+In the early part of the [[21st century]], Humanity had developed a practical fusion-drive system which in turn allowed for the first manned vessel ''[[UNSS Icarus|Icarus]]'' to be launched to the [[Alpha Centauri]] system. ({{rpg|FASA RPG|The Federation}}) 
+
+In the year [[2026]], Earth began [[World War III]], a catastrophic nuclear conflict that ended in [[2053]] and left the planet a burnt out husk. The slow recoveries were accelerated a decade later in [[2063]] when humanity made [[first contact]] with the [[Vulcan]]s. A watershed in Terran history spurred by [[Zefram Cochrane|Cochrane]]'s first [[warp drive|warp]] flight, the contact eradicated poverty, war and disease within fifty years. A final [[World War III|war]] concluded in [[2079]] and even more reform progressed. ({{m|TNG|Star Trek: First Contact}}, {{e|TNG|Encounter at Farpoint}})
+
+By the early [[22nd century]], organizations moved toward a world government. The first serious attempt was made through the formation of the [[United Earth Republic]] in [[2113]]. Unfortunately the would be global state failed to obtain the admission of several major nationstates and within ten years most nations that had joined left. The UER was defunct by the year [[2123]]- a mere decade after it's founding. ({{n|S31|{{nd|Control}}}})
+
+The attempt that eventually succeeded was made by the [[European Hegemony]] and culminated in a [[United Earth]] that, by [[2150]], had absorbed a final nation state and was fully unified. ({{e|TNG|Up the Long Ladder|Attached}})
+
+In [[2151]], [[United Earth Starfleet|Starfleet]] launched its new warp-five {{class|NX}} [[starship]]s, whose [[flagship]], {{ship||Enterprise|NX-01}}, first made contact with many races including the [[Klingon]]s, [[Andorian]]s, and [[Tellarite]]s. These established United Earth as an interstellar power, and paved the way for the founding of the Federation ({{e|ENT|Broken Bow|The Andorian Incident|Shadows of P'Jem}}, et al)
+
+During the [[Federation-Klingon War of 2256-2257]], Earth was nearly invaded by the Klingon fleet before [[L'Rell]] became the leader of the [[Klingon High Council]] and called off the war. ({{e|DSC|Will You Take My Hand?}})
+
+Following the end of [[James T. Kirk]]'s historic [[five-year mission]] in [[2270]], Earth was conquered by the [[Tholian Assembly]] under the manipulations of [[Aegis]] only for the [[Tholian]] youngling [[Bright Eyes]] to speak to the Tholian Elders and call off the war. ({{c|TOS|Year Five, Issue 22|Year Five, Issue 24}})
+
+In the years following the Tholian invasion, [[V'Ger]] returned to Earth, threatening to destroy the planet if its creator was not brought before it. Upon discovering that V'Ger was the [[NASA]] probe [[Voyager 6]], [[captain]] [[Willard Decker]] willingly merged with V'Ger to save Earth. ({{m|TOS|The Motion Picture}})
+
+In [[2286]], the [[Cetacean Probe]] arrived in Earth orbit, its transmission signals nearly destroying the planet, before a pair of [[humpback whale]]s answered its call and it left the planet. ({{mnc|TOS|The Voyage Home}})
+
+Following the [[Battle of Wolf 359]], Earth was nearly assimilated by the [[Borg Collective]] in [[2386]] only to be saved by the {{USS|Enterprise|NCC-1701-D|-D}}. ({{e|TNG|The Best of Both Worlds}}) The Borg attempted another invasion in [[2373]] but the invading cube was destroyed. ({{m|TNG|Star Trek: First Contact}})
+
+In the aftermath of [[The Burn]] in the [[32nd century]], United Earth withdrew from the Federation. ({{e|DSC|People of Earth}}) In [[3190]], Earth was at risk of being destroyed by debris from the [[Dark matter anomaly]], the Federation aiding in the evacuation efforts before [[Species 10-C]] disabled their device. In gratitude, Earth rejoined the Federation. ({{e|DSC|Coming Home}})
+
+==Alternate timelines==
+In an [[alternate timeline]] created by the [[death]] of [[Gabriel Bell]] prior to the [[Bell Riots]] in [[2024]], Earth remained a [[pre-warp civilization]], which had never expanded beyond the [[Sol system]] by the [[24th century]]. Consequently, neither the [[Federation]] nor [[Starfleet]] ever existed. The {{uSS|Defiant|prototype}}, having been protected from the changes in the timeline by a [[subspace bubble]], detected [[Romulan]] transmissions emanating from [[Alpha Centauri]]. This would indicate that the [[Romulan Star Empire]] was able to expand considerably further in this timeline due to the lack of Federation interference. ({{e|DS9|Past Tense, Part I}})
+[[file:earth's end.jpg|thumb|Earth is destroyed in an [[alternate timeline]].]]
+In another alternate timeline, the [[Xindi]] succeeded in destroying Earth in [[2154]] after {{ship||Enterprise|NX-01}} failed to stop the [[Xindi superweapon]]. ({{e|ENT|{{ed|Twilight}}}})
+
+In the [[Kelvin timeline|alternate reality]] created by [[Nero (Romulan)|Nero]]'s temporal incursion, Nero attempted to use the [[red matter]] device to destroy Earth, but was prevented from doing so by {{kt|James T. Kirk}} and [[Commander]] {{kt|Spock}}. ({{m|TOS|{{a|Star Trek (2009)|Star Trek}}}}) In a splinter of this timeline, Nero destroyed Earth via red matter, crippling the Federation and causing it to rebase itself on Vulcan. What survived of humanity established {{kt|New Earth}}. ({{c|TOS|sub={{cd|IDIC}}|{{a|IDIC, Part 3|Part 3}}}}) In a possible future shown to Kirk by [[Q]], Earth had been conquered by the {{kt|Klingon Empire}} and became home of the [[Tera' Colony]], with its capital in [[San Francisco]]. Worf was eventually slain by [[Changeling]]s who immediately claimed Earth for the [[Dominion]]. ({{c|TOS|sub=The Q Gambit|{{a|The Q Gambit, Part 3|Part 3}}}})
+
+The homeworld of [[Miri]] and her friends, the [[Onlies]], appeared at first to be a simple copy of Earth; however, it was later discovered that Miri's homeworld was actually Earth itself, of an alternate timeline. Miri's Earth had briefly drifted into the main universe due to instability in the local sector of space. It later returned to its original timeline. ({{n|DTI|Forgotten History}})
+
+In another alternate timeline where [[Montgomery Scott]] rescued [[James T. Kirk|Kirk]] before he could be absorbed into the [[Nexus]], Earth was assimilated due to the time-traveling [[Borg sphere]], launched from the attacking [[Borg cube]] at the climax of the [[Battle of Sector 001]] in [[2373]]. The {{USS|Enterprise|NCC-1701-E|-E}} was not present to follow the [[Borg]] back in time, and thus they were free to complete their goal of taking over the seat of the Federation, preventing its initial [[warp drive|warp flight]] and eventual founding of the interstellar confederation. The [[Borg Queen]] utilized the Sol system as a base of operations, mining all of the worlds for raw materials, and eventually erecting a sensor shield, building thousands of cubes behind the curtain of secrecy. ({{n|ST|Engines of Destiny}})
+
+In one timeline, Earth never recovered from World War III and remained a burnt out husk. Rather than humanity rebuilding, the apes of Earth developed sentience and became the dominant races of the planet, organizing themselves into a strict and rigid caste system while humanity regressed into an animalistic state. This Earth would eventually be rendered lifeless following the detonation of a massive cobalt weapon. ({{c|TOS|sub=The Primate Directive|{{a|The Primate Directive, Issue 1|Issue 1}}|{{a|The Primate Directive, Issue 2|Issue 2}}|{{a|The Primate Directive, Issue 5|Issue 5}}}})
+
+When showing off his powers, {{kt|Gary Mitchell}} brought James Kirk to an Earth ruled by the {{kt|Romulan Star Empire|Romulan Empire}}, noting it was a quite a common sight in the multiverse to find the planet either under Klingon or Romulan rule. ({{c|TOS|sub={{cd|IDIC}}|{{a|IDIC, Part 5|Part 5}}}})
+
+In a timeline caused by [[Q]]'s interference, [[Renée Picard]] never undertook her mission to [[Europa]]. Without her discovery to both cure Earth's biosphere and bring out the best of humanity, Earth became the capital of the [[Confederation of Earth]]. ({{e|PIC|Penance}})
+
+==Geography==
+===Bodies of Water===
+* [[Pacific Ocean]]
+* [[Atlantic Ocean]]
+* [[Indian Ocean]]
+* [[Arctic Ocean]]
+* [[Southern Ocean]]
+* [[Caribbean Sea]]
+* [[Mediterranean Sea]]
+* [[Sea of Japan]]
+* [[Great Lakes]]
+* [[Oceanus]]
+* [[Victoria Falls]]
+* [[San Francisco Bay]]
+
+===Continents (and Provinces)===
+* [[North America]]
+* [[Eurasia]]
+* [[Central America]]
+* [[South America]]
+* [[Africa]]
+* [[India]]
+* [[Australia]]
+* [[Antarctica]]
+* [[Atlantis]]
+* [[Pangaea]] (see {{n|TOS|First Frontier}})
+
+===Geographic Features===
+* [[Rocky Mountains]]
+* [[Death Valley]]
+
+===Cities and Settlements===
+* [[Beijing]]
+* [[Berlin]]
+* [[New York]]
+* [[Paris]]
+** [[Palais de la Concorde]]
+** [[Paris Spaceport]]
+* [[San Francisco]]
+** [[Starfleet Academy]]
+* [[Tokyo]]
+* [[Toronto]]
+
+===Points of Interest===
+*[[Yosemite National Park]]
+*[[Golden Gate Park]]
+*[[Golden Gate Bridge]]
+*[[Eiffel Tower]]
+*[[Starfleet Academy]]
+*[[Starfleet Headquarters]]
+*[[Montana]]
+*[[Area 51]]
+*[[Mount Rushmore National Memorial]]
+
+===Moons and Satellites===
+* [[Luna]]
+
+==Notable Locales==
+[[Starfleet Academy]] and [[Starfleet Command]] are located in [[San Francisco]]. ({{m|TOS|The Motion Picture|The Wrath of Khan}})
+
+The Federation's [[seat of government]], the [[Palais de la Concorde]], is located in the Federation capital city of [[Paris]]. ({{m|TOS|The Undiscovered Country}}, {{n|ST|Articles of the Federation}})
+
+There are shipyards located in San Francisco, [[Oakland]] and [[Marin County]] in [[California]], and [[Naples]], [[Italy]]. 
+
+Cities such as [[London]] house state dinners, and the embassies of various foreign states and Federation Member States can be found throughout the globe. The [[Federation News Service]] maintains offices in [[Tokyo]], and Starfleet Command maintains secondary command facilities in [[Mexico City]]. ({{n|ST|Articles of the Federation}})
+
+==Natural History==
+===Flora===
+
+===Fauna===
+
+===Species and cultures originating from Earth===
+* [[Voth]]
+* [[Clan Ru]]
+* [[Alpha Centauran|Centauran]]
+* [[Cetacean]]
+* [[Human]]
+** [[Neanderthal]]
+** [[Augment]]
+** [[Neyel]]
+** [[Heran]]
+** [[Terratin]] (a.k.a. "[[Terra]] 10", from ''[[TAS]]'' [[episode]]: "[[The Terratin Incident]]")
+** [[Skagaran]]
+** [[Novan]]
+** [[Gaian]] (from ''[[DS9]]'' [[episode]]: "[[Children of Time]]")
+** [[Thirty-Sevens]] (from ''[[VOY]]'' [[episode]]: "[[The 37's]]")
+** ''{{dis|Enterprise|NX-01}}'' multigeneration crew (from ''[[ENT]]'' [[episode]]: "[[E²]]")
+* [[Nomad]]
+* [[V'Ger]]
+* [[Soong-type android]]
+* Sentient [[hologram]]
+* Salamander offspring of [[Kathryn Janeway]] and [[Tom Paris]] (in ''[[VOY]]'' [[episode]]: "[[Threshold]]")
+* Proto-[[Borg]] fusion, with [[Caeliar]] (from ''[[ST]]'' [[novel]]s "[[Gods of Night]]"; "[[Mere Mortals]]")
+
+==Earth-related categories==
+* '''[[:Category:Earth settlements|Earth settlements]]'''
+* '''[[Template:Earth nations|Earth nations]]'''
+* '''[[:Category:Earth|Earth articles]]'''
+
+==Appendices==
+===Connections===
+====Event connections====
+{{Defiant planets}}
+{{NX-01 planets}}
+{{nCC-1701 planets (2243-2264)}}
+{{nCC-1701 planets (2265-2270)}}
+{{nCC-1701 planets (2273-2285)}}
+{{nCC-1701 planets (alternate reality)}}
+{{nCC-1701-A planets}}
+{{nCC-1701-D planets}}
+{{nCC-1701-E planets}}
+{{excelsior planets}}
+{{stargazer planets}}
+{{voyager planets}}
+{{uSS Surak planets}}
+
+====Political and geographical connections====
+{{earth nations}}
+{{earth settlements}}
+{{earth landmarks}}
+{{earth bodies of water}}
+
+===Appearances===
+{{Scroll_box|width=100%|content=
+3,500,000,000 BC
+*{{en|TNG|All Good Things}}
+1691
+*{{e|TAS|The Magicks of Megas-Tu}}
+1893
+*{{e|TNG|Time's Arrow}}
+1930
+*{{e|TOS|The City on the Edge of Forever}}
+*{{e|DS9|Past Tense, Part II}}
+1944
+*{{e|ENT|Storm Front}} (Alternate Timeline)
+*{{e|ENT|Storm Front, Part II}} (Alternate Timeline)
+1947
+*{{e|DS9|Little Green Men}}
+1953
+*{{en|DS9|Far Beyond the Stars}}
+1957
+*{{e|ENT|{{ed|Carbon Creek}}}}
+1967
+*{{e|DS9|Past Tense, Part II}}
+*{{e|VOY|Future's End}}
+1968
+*{{e|TOS|{{ed|Assignment: Earth}}}}
+1969
+*{{e|TOS|Tomorrow is Yesterday}} (First Appearance)
+1974
+*{{n|TOS|sub=The Eugenics Wars|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+1986
+*{{mn|TOS|The Voyage Home}}
+1997
+*{{e|VOY|Future's End}}
+2000
+*{{e|VOY|11:59}}
+2004
+*{{e|ENT|Carpenter Street (episode)}}
+2024
+*{{e|DS9|Past Tense}}
+*{{e|DS9|Past Tense, Part II}}
+2025
+*{{e|VOY|11:59}} (Photograph)
+2063
+*{{mn|TNG|{{st|First Contact}}}}
+*{{e|ENT|In a Mirror, Darkly}} (Mirror Universe)
+2143
+*{{e|ENT|First Flight}}
+2151
+*{{en|ENT|Broken Bow}}
+2152
+*{{en|ENT|Shockwave}}
+2153
+*{{e|ENT|{{ed|Regeneration}}}}
+*{{en|ENT|The Expanse}}
+2154
+*{{e|ENT|{{ed|Twilight}}}}
+*{{e|ENT|Zero Hour}}
+*{{e|ENT|Storm Front, Part II}}
+*{{e|ENT|Home}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|Affliction}}
+2155
+*{{e|ENT|{{ed|Demons}}}}
+*{{e|ENT|{{ed|Terra Prime}}}}
+2243
+*{{mn|TOS|{{STXI}}}}
+2255
+*{{mn|TOS|{{STXI}}}}
+2258
+*{{mn|TOS|{{STXI}}}}
+2260s
+* {{fltCmd}} ([[Kelvin timeline]])
+2267
+*{{e|TOS|Tomorrow is Yesterday}}
+2273
+*{{mn|TOS|The Motion Picture}}
+2285
+*{{mn|TOS|The Wrath of Khan}}
+*{{mn|TOS|The Search for Spock}}
+2286
+*{{mn|TOS|The Voyage Home}}
+2287
+*{{mn|TOS|The Final Frontier}}
+2293
+*{{mn|TOS|The Undiscovered Country}}
+2364
+*{{e|TNG|{{ed|Conspiracy}}}}
+2367
+*{{e|TNG|The Best of Both Worlds}}
+*{{e|TNG|Family}}
+2368
+*{{e|TNG|The First Duty}}
+*{{e|TNG|Time's Arrow}}
+2369
+*{{e|TNG|Time's Arrow, Part II}}
+*{{e|DS9|Emissary}} (Hologram)
+2371
+*{{e|DS9|Past Tense}}
+*{{e|DS9|Past Tense, Part II}}
+*{{en|VOY|Caretaker}}
+2372
+*{{e|DS9|Non Sequitur}} (Alternate Timeline)
+*{{e|DS9|Little Green Men}}
+*{{e|DS9|Homefront}}
+*{{e|DS9|{{ed|Paradise Lost}}}}
+2373
+*{{e|VOY|Future's End}}
+*{{mn|TNG|{{st|First Contact}}}}
+*{{mn|TNG|{{st|First Contact}}}} (Alternate Timeline)
+2374
+*{{e|DS9|Tears of the Prophets}}
+2375
+*{{e|DS9|Image in the Sand}}
+*{{e|DS9|Shadows and Symbols}}
+*{{e|DS9|The Changing Face of Evil}}
+2376
+*{{e|VOY|Pathfinder}}
+*{{e|VOY|{{ed|Fair Haven}}}} (Hologram)
+*{{e|VOY|Spirit Folk}} (Hologram)
+2377
+*{{e|VOY|Inside Man}}
+*{{en|VOY|Endgame}}
+2378
+*{{n|VOY|{{nd|Homecoming}}}}
+*{{n|VOY|The Farther Shore}}
+*{{n|TNG|A Time to Be Born}}
+*{{n|TNG|A Time to Die}}
+2379
+*{{mn|TNG|Star Trek Nemesis}}
+2380
+*{{n|TNG|Before Dishonor}}
+*{{n|VOY|{{nd|Full Circle}}}}
+2381
+*{{n|ST|sub={{st|Destiny}}|Gods of Night}}
+*{{n|ST|sub={{st|Destiny}}|Mere Mortals}}
+*{{n|ST|sub={{st|Destiny}}|Lost Souls}}
+*{{n|ST|A Singular Destiny}}
+*{{n|VOY|Unworthy}}
+2389
+*{{e|DS9|The Visitor}} (Alternate Timeline)
+2395
+*{{en|TNG|All Good Things}} (Anti-time Future)
+;[[2400]]/[[2401]]
+* {{e|PIC|The Star Gazer}}
+* {{e|PIC|Farewell}}
+* {{c|PIC|sub={{cd|Stargazer}}|{{a|Stargazer, Issue 1|Issue 1}}}}
+* {{c|PIC|sub={{cd|Stargazer}}|{{a|Stargazer, Issue 2|Issue 2}}}}
+* {{c|PIC|sub={{cd|Stargazer}}|{{a|Stargazer, Issue 3|Issue 3}}}}
+* {{e|PIC|{{ed|The Next Generation}}}}
+2404
+*{{en|VOY|Endgame}} (Alternate Timeline)
+2408
+*{{e|DS9|The Visitor}} (Alternate Timeline)
+2450
+*{{e|DS9|The Visitor}} (Alternate Timeline)
+}}
+
+* {{FltCmd}}
+
+===References===
+<references />
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{g|ST|Klingon Academy}}
+* {{g|ST|Infinite}}
+* {{n|PIC|{{nd|Firewall}}}}
+
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+
+[[category:planets]]
+[[category:federation worlds]]
+[[category:alpha Quadrant planets]]
+[[category:sol system]]
+[[category:third planets]]
+[[category:sector 001 planets]]
+[[category:quadrant 0 planets]]

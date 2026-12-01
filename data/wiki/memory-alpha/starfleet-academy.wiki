@@ -1,0 +1,254 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet Academy", revision 3521940. https://memory-alpha.fandom.com/wiki/Starfleet_Academy?oldid=3521940
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{mirror disambiguation|Imperial Starfleet Academy}}
+{{disambiguation|the main [[campus]]|Starfleet Academy (Earth)}}
+{{disambiguation link|Star Trek: Starfleet Academy}}
+{{sidebar station
+|name              = Starfleet Academy
+|image             = Starfleet Academy Round Insignia.svg
+|caption           = Official emblem, circa 3190s
+|type              = [[Academy]]
+|affiliation       = {{Federation}}
+|location          = [[Earth]]<br>[[Sol system|Sol]] [[star system|system]]<br>[[Sector 001]]<br>[[Alpha Quadrant]]
+|status            = Active
+|datestatus        = 33rd century
+}}
+
+{{article quote|I am a graduate of Starfleet Academy. I know many things.|Worf|2373|The Darkness and the Light}}
+'''Starfleet Academy''' (also referred to as the '''Space Academy''') was a department within [[Starfleet]], the main purpose of which was the education and training of individuals for Starfleet service. ({{TOS|Where No Man Has Gone Before|The Apple}}; {{TNG|Final Mission|The Drumhead|The First Duty}}; {{DS9|Heart of Stone|Little Green Men|Homefront}}; {{VOY|Learning Curve|In the Flesh|Imperfection}}) The movement of personnel in and out of this service was governed by the [[Starfleet Transfer Regulations]]. ({{TNG|The Measure Of A Man}}, ''[[okudagram]]'') The chief administrator of the Academy was the [[superintendent]] or [[commandant]]. ({{TNG|Ménage à Troi|The First Duty}}) The head of the academy was the [[Chancellor of Starfleet Academy]]. ({{PIC|The Star Gazer}})
+
+The motto of the academy was "Duty, Honor, Service". ({{SA|Beta Test}})
+
+During its restablishment in the late [[32nd century]], Starfleet Academy coexisted with [[War College]]. While War College maintained the focus on fighting battles, Chancellor Ake considered Academy's purpose was to teach its cadet ways to end wars, by learning patience to formulate a true strategy and the empathy to understand their opponents so they can disarm their opponents. ({{SA|Vitus Reflux}})
+
+== History ==
+As early as the [[2140s]], [[United Earth]] had established a Space Academy where Starfleet personnel were trained. ({{ENT|Storm Front, Part II}}; {{PIC|The Star Gazer}} ''commemorative plaque'') It was officially incorporated into the [[Federation]] in [[2161]] with the motto ''[[Latin language#Mottos|Ex Astris, Scientia]]'', to serve as a training facility for Federation Starfleet [[officer]]s. (''[[:File:Starfleet Academy logo 2368.png|Starfleet Academy emblem plaque]]''; {{PIC|The Star Gazer}} ''commemorative plaque'')
+
+{{bginfo|See [[#Name and founding date|below]] for notes on the founding date.}}
+
+''In the [[2260s]] of the {{NIR}}, information on Starfleet Academy was located in the [[Federation database]].'' ({{film|13}})
+
+{{bginfo|Starfleet Academy was mentioned in a list of Starfleet agencies, which appeared to the left of the [[personnel file]] for [[Balthazar Edison]]. ''{{el|http://g-creative.com/project/trek}}''}}
+
+[[File:Riker personnel file 2 remastered.jpg|thumb|Riker's false service record]]
+In an [[alien]] [[holodeck simulation]] experienced by [[Commander]] [[William T. Riker]] on [[Alpha Onias III]] in [[2367]], Riker's [[personnel file|service record]] from "[[2383]]" mentioned that Captain [[Jean-Luc Picard]] was promoted to [[superintendent]] of the Academy on [[stardate]] 51253. ({{TNG|Future Imperfect}}, ''[[okudagram]]'')
+
+{{bginfo|For the remastered version of "Future Imperfect", the original text of Riker's service record was replaced.}}
+
+Following the [[attack on Mars]] in [[2385]], the Academy was closed for the foreseeable future. ({{PRO|Ouroboros, Part II}}) It had reopened by [[2401]].
+
+By the early [[25th century]], there were thousands of cadets from the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s attempting to complete the four-year training program. In one graduating class in [[2401]], there were cadets from [[Andoria]], {{dis|Trill|planet}}, [[United Earth]], [[Ni'Var|Vulcan]], [[Ferenginar]], [[Betazed]], [[Klingon Empire]], [[Romulan Free State]], [[Denobula]], and [[Orion]]. ({{PIC|The Star Gazer}} ''commemorative plaque'')
+
+{{bginfo|The flags of these cadets' homeworld or states, save for Orion, can be seen in the Starfleet Academy Hall when [[Admiral]] [[Jean-Luc Picard]] was addressing the graduating class. The identification of these flags was made by {{s|PIC}} production designer [[Dave Blass]] in one of his {{twitter|bl=1|DaveBlass/status/1501411221009956866 tweets}}.}}
+
+[[The Burn]] in [[3069]] left the Federation in a state of near-collapse. Starfleet Academy ceased operations in [[3074]], and its original campus in San Francisco was abandoned when Earth seceded from the Federation. The role of training new Starfleet officers was assumed by the [[War College]], which prioritized defense over exploration.
+
+In [[3190]], Starfleet Academy reopened aboard [[Federation Headquarters]] with a small cohort of [[cadet]]s. In [[3194]], the Academy resumed open recruitment, distributing [[transmitter]]s containing [[advertisement]]s across the [[galaxy]]. The [[3195|following fall]], the San Francisco campus was recommissioned, and the {{USS|Athena}} was launched; both would together serve as the primary base for the Academy and the War College. [[Captain]] [[Nahla Ake]] became the Academy's new [[Chancellor of Starfleet Academy|chancellor]], at the personal request of [[Fleet Admiral]] [[Charles Vance]]. ({{DIS|Kobayashi Maru}}; {{SA|Kids These Days|Beta Test|Vox In Excelso}})
+
+=== Dedication plaques ===
+In the [[24th century]], the Academy was named on the [[dedication plaque]]s of some {{Class|Miranda}} and {{Class|Nebula}} [[starship]]s.
+
+[[Captain]] {{dis|John Nesterowicz|Captain}} was noted for his work with the Academy on the {{USS|Brattain}} on [[Stardate]] 22519.5. ({{TNG|Night Terrors}}, {{plaque|USS Brattain}})
+
+Captain {{dis|Adele Simmons|Captain}} was noted for her work with the Academy on the {{USS|Phoenix}} on Stardate [[2363|40250.5]]. ({{TNG|The Wounded}}, {{plaque|USS Phoenix}}) Later, she was noted for her work with the Academy on the {{USS|Sutherland|NCC-72015}} on Stardate [[2367|44820.5]]. ({{TNG|Redemption II}}, {{plaque|USS Sutherland}})
+
+== Locations ==
+The [[Starfleet Academy (Earth)|headquarters of Starfleet Academy]] were located in the [[Presidio]] in [[San Francisco]], while the Academy training facility itself was located in [[Marin County]] across the [[Golden Gate Bridge]]. The training facility consisted of a [[Starfleet Command School]], a [[Starfleet Flight School]], a [[Starfleet Tactical School]], and the [[Starfleet Medical Academy]]. ({{film|11}}; {{PIC|The Star Gazer}} ''commemorative plaque'')
+
+Staff accommodations for [[flag officer]]s was next to the northern part of the [[Golden Gate Bridge]], also in [[Marin County]]. ({{film|2}}; {{film|3}})
+
+Administration buildings were located in [[San Francisco]]'s downtown financial district. ({{VOY|Non Sequitur}})
+
+By the [[32nd century]], Starfleet Academy had left Earth, along with the rest of Starfleet and the Federation government. However, a massive tree on the former campus under which cadets had studied as far back as the 23rd century remained intact and well-maintained. ({{DIS|People of Earth}}) In [[3190]], Starfleet Academy was re-commissioned at [[Starfleet Headquarters]], with [[Captain]] [[Michael Burnham]] of the {{USS|Discovery}} and [[President of the United Federation of Planets|Federation President]] [[Laira Rillak]] addressing the new class of cadets there. ({{DIS|Kobayashi Maru}}) By 3195, the Academy had reacquired its San Francisco campus. ({{SA|Kids These Days}})
+
+=== Starfleet Academy training bases and campuses ===
+In [[2401]], there were satellite campuses on over 80 Federation worlds. ({{PIC|The Star Gazer}} ''commemorative plaque'')
+
+* [[Academy Flight Range]]
+* [[Marseille Starfleet base]]
+* Starfleet testing area, [[Relva VII]]
+* [[Starfleet Academy (Beta Aquilae II)|Starfleet Academy, Beta Aquilae II]]
+* [[Starfleet Academy (Beta Ursae Minor II)|Starfleet Academy, Beta Ursae Minor II]]
+* [[Starfleet Academy (Earth)|Starfleet Academy, Earth]]
+* [[Starfleet Academy (Psi Epsilon III)|Starfleet Academy, Psi Epsilon III]]
+* [[Starfleet Academy (Psi Upsilon III)|Starfleet Academy, Psi Upsilon III]]
+
+== Logos ==
+<gallery>
+File:Starfleet Academy logo, 2261.svg|[[2261]]
+File:Starfleet Academy logo, 2323.svg|[[2323]]
+File:Starfleet Academy logo, 2357.svg|[[2357]]
+File:Starfleet Academy logo, 2368.svg|[[2368]] 
+File:Starfleet Academy logo variant, 2368.svg|2368 variant
+File:Starfleet Academy logo simple, 2368.svg|2368 simple
+File:Starfleet Academy logo, 2371.svg|[[2371]]
+File:Starfleet Academy logo variant, 2372.svg|[[2372]]
+File:Starfleet Academy alternate timeline variant, 2372.svg|2372 alternate timeline
+File:Starfleet Academy alternate timeline, 2372.svg|2372 color corrected
+File:Starfleet Academy logo, 2401.svg|[[2401]]
+File:Starfleet Academy logo, 2401 variant.svg|2401 variant
+File:Starfleet Academy Round Insignia.svg|[[3195]]
+File:Starfleet Academy flag logo.svg|3195 [[flag]] version
+File:Starfleet Academy 2.svg|3195
+File:Academy Insignia LCS.svg|3195
+File:USS Athena Starfleet Academy jacket insignia.svg|3195 [[Jacket]] variant
+</gallery>
+
+== Preparation for admission ==
+[[File:Academy application.jpg|thumb|left|Application of Admission]]
+Admission into Starfleet Academy began with the acceptance of the candidate's application. Once the application was accepted, the candidate underwent the [[Starfleet Academy entrance exam]], which determined those admitted by the best scores among a group of candidates competing to gain admission. In [[2364]], one such location for these competitions was on [[Relva VII]]. The exam contained sections on hyperspace physics and dynamic relationships, among others. Along with the infamous "psych test", in which the prospective cadet faced their greatest fear, unannounced tests could take place at any time during the exam period. ({{VOY|Imperfection}}; {{TNG|Coming of Age}})
+
+Not all candidates made entry into Starfleet Academy on their first attempt; however, if their scores were high enough in the competition, they could be eligible to reapply the following year. If the results of the reapplication were sufficiently high, they were accepted into the Academy. ({{TNG|Ménage à Troi}})
+
+For non-Federation citizens, a candidate could attend the Academy if they were sponsored and had a letter of reference written on their behalf by a command-level officer. Once this was accomplished, the candidate was eligible for the Academy entrance exam. ({{DS9|Heart of Stone}}; {{VOY|Imperfection}})
+
+{{Bginfo|It is not certain whether a non-Federation citizen that signed up for application at a Starfleet [[recruitment booth]] still required this letter of reference, or if there was an equivalent process for this path of candidacy. ({{LD|Reflections}})}}
+
+In the 24th century, the [[Starfleet Academy Preparatory Program]] was a pre-requisite for Academy admission, which consisted of six weeks of summer classes. By passing the Preparatory Program, a candidate had proven to the admissions committee that they were prepared, or determined, to become a [[cadet]]. Once this had been accomplished, the candidate was then eligible for the Academy entrance exam. ({{DS9|Facets}})
+
+== Attending the Academy ==
+The Academy program typically lasted four years, though certain programs lasted five, six, or eight years. ({{TNG|The First Duty|Conundrum}}; {{TOS|Bread and Circuses}})
+
+Some students, such as [[Nikolai Rozhenko]], were unable to adjust to Academy rules and dropped out (in his case, after a [[year]].) ({{TNG|Homeward}})
+
+In the 32nd century, Academy students had a curfew at 22:00. {{incite}}
+
+=== Academy personnel ===
+* [[Starfleet Academy personnel]]
+
+=== Course work ===
+* [[Starfleet Academy courses]]
+
+=== Majors ===
+* [[Starfleet Academy majors]]
+
+=== Publications ===
+* [[Academy newspaper]]
+* [[Starfleet yearbook]]
+
+=== Extracurricular ===
+The mascot and varsity team for the Academy was the [[Lapling]]s.
+
+* [[Academy wrestling team]]
+* [[Boxing]]
+* [[Calica]]
+* [[Decathlon]]
+* [[Parrises squares]]
+* [[Rigel Cup]] competition
+* [[Starfleet Academy marathon]]
+* {{dis|Velocity|sport}}
+
+{{bginfo|In a [[deleted scene]] from {{TNG|Chain Of Command, Part I}}, Starfleet Academy was referred to as having a rugby team. ([[Chain of Command (Blu-ray)|"Chain of Command" Blu-ray]] special features)|A dossier for {{film|11}} stated that {{NIR|Hikaru Sulu}} founded the Academy's European Swordsmanship club.}}
+
+=== Program for enlisted crewmen ===
+The Academy had a separate program for the training of [[enlisted]] crewpeople, which included receiving basic training and attending the [[Starfleet Technical Services Academy]] on [[Mars]]. ({{TNG|The Drumhead|Eye of the Beholder}}; {{LD|Reflections}})
+
+{{bginfo|In {{e|Trials and Tribble-ations}}, Bashir referred to O'Brien's Academy [[temporal mechanics]] course. [[Ronald D. Moore]] commented, "''This is a mistake, plain and simple. If you want to rationalize it, I suppose we could say that the enlisted training program also takes place at the Academy.''" {{AOLchat|Ronald D. Moore|ron081|1998}} However, in {{e|Starship Down}}, O'Brien specifically mentions to Worf that {{dis|Stevens|Crewman}} and [[Enrique Muniz|Muniz]] didn't attend the Academy, implying that the enlisted crewmen trained at a different campus, that they didn't take the temporal mechanics' course, or even that things had changed since O'Brien's time.}}
+
+=== For the elite cadets ===
+* [[Falcon Squadron]]
+* [[Nova Squadron]]
+* [[Red Squad]]
+* [[Third Academy Training Wing]]
+
+===Training ships===
+[[Training ship]]s included:
+*Starships:
+**{{USS|Athena}}
+**{{USS|Enterprise|NCC-1701| (NCC-1701)}}
+**{{USS|Leondegrance}}
+**''[[Lucas]]''
+**{{USS|Prodigy}}
+**{{USS|Republic}}
+**{{USS|Valiant|NCC-74210}}
+*Auxiliary craft:
+**[[Academy flight trainer]]
+**[[Academy trainer craft]]
+**[[Mark II Nova Flyer]]
+
+=== Notable exams ===
+* [[Kobayashi Maru scenario|''Kobayashi Maru'' test]]
+* Laboratory final for [[Exochemistry]]
+
+=== Graduation ===
+:''See also: [[graduation]], [[diploma]]''
+In [[2368]], Captain [[Jean-Luc Picard]] was asked to deliver the [[commencement address]] for that year's Academy graduates. The occasion was marred by the loss of Cadet [[Joshua Albert]] in an accident shortly before commencement. ({{TNG|The First Duty}})
+
+{{bginfo|''[[The Lost Era]]'' book ''[[Deny Thy Father]]'' noted that the commencement address at [[William T. Riker]]'s graduation from the Academy was given by Dr. [[Leonard McCoy]].}}
+
+== Post-graduate options ==
+* [[Advanced Tactical Training]]
+* [[Bridge Officer's Test]]
+* [[Starfleet Medical Academy]]
+* [[Starfleet Command School]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TNG}}
+** {{e|The First Duty}}
+** {{e|Time's Arrow}}
+* {{DS9|The Muse}} {{small|(photograph)}}
+* {{VOY|In the Flesh}} {{small|(simulation)}}
+* {{PIC|The Star Gazer}}
+* {{PRO}}
+** {{e|Supernova, Part 2}}
+** {{e|Into the Breach, Part I}}
+** {{e|Ouroboros, Part II}}
+* {{SA}} Every episode
+* {{Star Trek films}}:
+** {{Film|2}}
+** {{Film|11}} {{small|({{NIR}})}}
+</div>
+
+=== Background information ===
+Information on this educational institute being a department was derived from the regulations that were seen in "The Measure Of A Man".
+
+Exteriors of Starfleet Academy were filmed at the Japanese Gardens at [[Tillman Water Reclamation Plant]] in Van Nuys, California. The Golden Gate Bridge was inserted into some shots in post-production to make it appear that the Academy was located in San Francisco. This location was also used to depict the planet [[Rubicun III]] in {{TNG|Justice}}.
+
+In the 2009 {{film|11}} film, exteriors of Oviatt Library at California State University, Northridge, were used to depict Starfleet Academy.
+
+An unseen portion of the [[Picard family album]] mentioned the academy having a "[[Onizuka Wing]]".
+
+[[File:Starfleet Academy logo 2368.png|thumb|The original version of the logo]]
+The Academy motto was "''Ex Astris, Scientia''", meaning "from the stars, knowledge" in [[Latin language|Latin]]. The ancient Romans usually did not use verbs in inscriptions, so it would be better translated as "knowledge comes from the stars". According to [[Michael Okuda]], the motto was inspired by a quotation on the ''[[Apollo 13]]'' mission patch, "''Ex luna, scientia''". The ''Apollo 13'' quote was itself a paraphrase of the motto of the United States Naval Academy, "''Ex Scientia Tridens''," which means "from knowledge, seapower." ({{ste|2|487}}; {{tngc|2|197}})
+
+[[File:Starfleet Academy logo, alternate 2372.png|thumb|The second version of the logo]]
+The initially shown version "''Ex Astra, Scientia''" was grammatically wrong, as the preposition "''ex''" requires the ablative case "''Astris''". According to Michael Okuda, six months after "The First Duty" aired he received a letter from a Latin Professor at Brown University pointing this out. This error was corrected for later appearances and also in the remastered Blu-ray edition of TNG. (''Memorable Missions'', [[TNG Season 5 DVD]] special features)
+
+The Academy emblem was based on a design by [[Joe Sena]]. ({{ste|2|487}})
+
+[[File:Starfleet Academy logo variant, 2372.svg|thumb|The third version of the logo]]
+There have been three versions of the Academy logo. The first version being the original logo seen in {{e|The First Duty}}, with the Latin grammar error. The second was seen only briefly behind [[Harry Kim]]'s interrogation in the [[alternate timeline]] in {{e|Non Sequitur}}. This logo had the updated Latin phrase and the rays of light had been inverted when compared to the original, with the outer border changing to a shade of pink rather than a red. The third logo debuted shortly thereafter with an updated [[Starfleet insignia]] and the border returning to a shade of red.
+
+=== Name and founding date ===
+In {{s|TOS}}, the institution was generally referred to as simply "the Academy". The name "Space Academy" appeared in {{e|Bread and Circuses}}, then later "Starfleet Academy" in {{e|The Ultimate Computer}} and {{e|The Way to Eden}}. In {{s|TAS}}, the two names were combined as "Starfleet Space Academy" in {{e|Mudd's Passion}}. All later shows used "Starfleet Academy" consistently.
+
+Several logos of Starfleet Academy say "SAN FRANSCISCO &middot; MMCLXI", implying it was founded in 2161, the same year the Federation was founded.
+
+[[File:Patricia O'Malley's photo and diploma.jpg|thumb|O'Malley's diploma]]
+While characters in {{s|ENT}} (set in the 2150s) mention receiving an education, they do not mention the Academy, with one exception: set dressing in {{e|Storm Front, Part II}} clearly shows [[Patricia F. O'Malley]]'s diploma from Starfleet Academy. According to {{ste|4|2|96}}, this is a mistake and she should have instead attended the [[Starfleet Training Command|STC]].
+
+In {{s|PIC}}, one of the commemorative plaquards in the background of {{e|The Star Gazer}} attempts to rationalize all of this information by stating, "''In 2161, United Earth's Space Academy was officially incorporated into the United Federation of Planets as Starfleet Academy...''" {{TrekCore|picard/gallery/thumbnails.php?album{{=}}89&page{{=}}3}}
+
+=== Apocrypha ===
+According to the {{novel}} ''[[The Kobayashi Maru]]'', Starfleet Academy has a curfew.
+
+In ''[[Star Trek Online]]'', Federation players can visit Starfleet Academy on Earth.
+
+The [[IDW]] comic series ''{{dis|Star Trek: Starfleet Academy|2015 comic}}'' reveals that the Academy was founded by Admiral {{mb|Somers}} in 2161 following the disappearance of the {{mb|''Slayton'' (NX-05)}}, whose crew included his son, {{mb|Jack Somers|Jack}}. Somers felt that if Starfleet officers were properly trained, incidents like this wouldn't happen. This, however, may contradict canon as the Academy was said to be established in some form before the founding of the Federation.
+
+=== External links ===
+* {{mbeta}}
+[[Category:Starfleet Academy| ]]
+[[Category:Deleted and unused material in background]]
+[[de:Akademie der Sternenflotte]]
+[[es:Academia de la Flota Estelar]]
+[[fr:Académie de Starfleet]]
+[[it:Accademia della Flotta Stellare]]
+[[ja:宇宙艦隊アカデミー]]
+[[nl:Starfleet academie]]
+[[pl:Akademia Gwiezdnej Floty]]
+[[sv:Stjärnflottans akademi]]

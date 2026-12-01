@@ -25,7 +25,6 @@ data:
     - Federation starships
     redirects_from:
     - NCC-1701
-    disambiguation: true
     infobox:
       template: sidebar starship
       fields:

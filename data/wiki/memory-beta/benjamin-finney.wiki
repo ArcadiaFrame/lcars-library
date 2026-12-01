@@ -1,0 +1,96 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Benjamin Finney", revision 920317. https://memory-beta.fandom.com/wiki/Benjamin_Finney?oldid=920317
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{characterbox
+| type= fed
+| Image = ben Finney.jpg
+| Caption = Finney in [[2267]].
+| Gender = male
+| Species = [[Human]]
+| Marital Status = widower
+| Spouse(s) = [[Naomi Finney]]
+| Children = [[Jamie Finney]]
+| Height = 5'11"
+| Weight = 150 lbs.
+| Eye Color = blue
+| Hair Color = light brown
+| Affiliation = [[Federation Starfleet]]
+| Occupation=[[Starfleet]] [[officer]]
+| PrevAssign = {{uSS|Republic|NCC-1371}}; [[records officer]], {{uSS|Excalibur|NCC-1664}}
+| FinalAssign = [[records officer]], {{uSS|Enterprise|NCC-1701}}
+| Rank = [[lieutenant commander]]
+| Icon1 = {{iconUFP|2260s}} {{icon|Enterprise cmd insignia.jpg|Starfleet}}
+| Insignia = [[File:Yel Cmdr 2266.png|Uniform sleeve insignia.]]
+| altimage = ben Finney 2250.jpg
+| altcaption = Finney in [[2250]].}}
+'''Benjamin Finney''' was a [[human]] [[Starfleet]] [[officer]] and instructor who served during the [[23rd century]].
+
+==Biography==
+In the late [[2240s]] and early [[2250s]] [[decade]]s, [[Lieutenant]] Finney was serving as an instructor at [[Starfleet Academy]]. At the time he was the youngest officer to ever serve as an instructor and often felt isolated from his colleagues. When [[James T. Kirk]] entered the Academy in the [[year]] [[2250]], Finney and Kirk soon became good friends, and Finney even named his daughter, [[Jamie Finney]], after Kirk.
+
+However, that friendship was severely strained in early [[2251]], when Finney and Kirk were assigned to a training mission aboard the [[starship]] {{USS|Republic|NCC-1371}}. Kirk was taking a practicum course, whereas Finney was on his first assignment after having left his instructor’s post. When Kirk relieved Finney of duty when he was monitoring the ship's [[impulse engine]]s, Kirk discovered that Finney had left a circuit to the [[atomic matter pile]]s open. Kirk closed the circuit and reported the incident to [[Captain]] [[Rollin Bannock]]. Bannock reprimanded Finney and sent him to the bottom of the promotions list. ({{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}}; {{n|TOS|The Case of the Colonist's Corpse}}; {{e|TOS|Court Martial}})
+
+:''The incident was noted as having occurred in [[2250]] in {{n|ST|The Captain's Table Omnibus}} (Biography, James T. Kirk).''
+
+A few years after Kirk graduated, he thought they’d patched up their friendship. Finney was serving as [[records officer]] of the {{USS|Excalibur|NCC-1664}} in [[2265]], and by [[2266]], he had been a records officer for more than ten years. ({{n|TOS|sub=My Brother's Keeper|{{nd|Enterprise}}}}, {{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+Finney became extremely resentful of Kirk when Kirk was given command of the {{USS|Enterprise|NCC-1701}}, a command Finney believed should have gone to him instead. After Kirk took command of the ''Enterprise'', he had Finney assigned to the ship, not realizing how Finney felt about him. [[Gary Mitchell]], however, had overheard Finney complaining about Kirk and alerted him to what Finney had said. Following Mitchell's death, Kirk's personnel officer recommended Finney to replace Mitchell as [[first officer]]. Now knowing how Finney felt about him, Kirk refused to do so and instead named Mr. [[Spock]] as his new first officer. ({{n|TOS|The Autobiography of James T. Kirk}})
+
+On the ''Enterprise'', Finney also served as an orientation instructor for newly-arriving crew, along with [[Barry Giotto]] and [[Sam Fuller]]. The focus in his classes was [[Federation]] history. He served as records officer of the ''Enterprise'' for seven months. ({{n|TOS|sub=Errand of Vengeance|The Edge of the Sword}}, {{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+In mid-[[2267]], as records officer, Finney saw his chance to have his revenge on Kirk. After an [[ion storm]], he went into hiding, leading the crew of the ''Enterprise'' to believe that he was dead. Finney tampered with the [[computer]] records of the ''Enterprise'', and when Kirk gave a sworn statement, the ''Enterprise'' computers contradicted his statement and Kirk was forced to stand in front of a [[court martial]] board. Finney sabotaged the primary energy circuits of the ''Enterprise ''shortly before he was exposed in an attempt to kill a number of high-ranking officers. Kirk repaired the damage, and the [[bridge crew]] was able to save the ''Enterprise''. All the charges against Kirk were then dropped.
+
+Afterwards, Finney was himself charged for his actions following the storm. [[Samuel Cogley]], who had defended Kirk in his court martial, took on Finney as a client, and was confident that he could get Finney acquitted. ({{e|TOS|Court Martial}}) 
+
+Kirk appeared as a character witness. Finney, however, was found guilty of his crimes and was sent to the [[New Zealand Penal Settlement]]. ({{n|TOS|sub=Crucible|The Fire and the Rose}}, {{n|TOS|The Autobiography of James T. Kirk}})
+
+In [[2269]], Kirk believed that Finney had been cured, and had heard that Ben and his daughter were living on [[Rigel II]], operating an import-export business. Finney had been trained not to think of Kirk. ({{n|TOS|Crisis on Centaurus}})
+
+By [[2270]], most of Finney’s hair had gone gray, and he wore a closely-trimmed beard. He was recruited to join a plot to discredit Kirk and the [[Federation]] masterminded by a [[Klingon]] agent on [[Chyrellka]], a rogue Starfleet officer named [[Jason Carmody]]. Finney spent six months writing a complex [[computer virus]] to sabotage the ''Enterprise''<nowiki/>'s computers. He installed it covertly while a [[space shuttle]] from Chyrellka was docked in the [[hangar bay]], and the virus worked successfully, generating false information from the [[sensor]]s of nonexistent planetary [[shield]]s and cloaked vessels. The plot would have Kirk fire on an unarmed ship full of civilians. However, when Finney realized the Klingons would use his virus to cripple Starfleet and conquer the Federation, it was too much, and he fled in a [[shuttlecraft]], crashing on the Chyrellkan [[colony]] world [[Vancadia]]. Finney was rescued by [[Spock]] and [[Leonard McCoy]]. Together they and a group of colonists took off in a large shuttle which the ''Enterprise'' was made to think was an empty terrorist ship. Finney expected his program would work and the ship would be shot down. In a panic, he hallucinated that his daughter was aboard. He finally realized that, while his daughter wasn’t there, everyone there was someone’s child, and that his hatred of Kirk was endangering innocent people. He agreed to a [[mind meld]] with Spock to extract his memories of the code, helping foil the Klingon plot. Afterward, he turned himself over to Federation authorities, ready to give therapy another chance. He also agreed to help any way he could to stop future deployments of the virus. ({{n|TOS|{{nd|Renegade}}}})
+
+When Kirk visited him in the [[2290s]], Finney was incarcerated at the [[New Zealand Penal Settlement]] but was due to be released a short time later. Finney's daughter Jamie and her wife intended to take in Finney once that happened. Even though Finney no longer hated Kirk and had forgiven him for his past actions, he informed Captain Kirk that it was probably best that Kirk make no further attempts to contact him, feeling it would interfere with the progress of his rehabilitation. ({{n|TOS|The Autobiography of James T. Kirk}})
+
+==Appendices==
+===Appearances and references===
+====Appearances====
+* {{n|TOS|sub=Errand of Vengeance|The Edge of the Sword}}
+* {{e|TOS|Court Martial}}
+* {{n|TOS|{{nd|Renegade}}}}
+* {{c|TOS|Starfleet Academy!}}
+* {{n|TOS|The Autobiography of James T. Kirk}}
+
+====References====
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}}
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}}
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Enterprise}}}}
+* {{n|TOS|sub=Crucible|The Fire and the Rose}}
+* {{n|TOS|The Case of the Colonist's Corpse}}
+* {{n|TOS|sub=Errand of Fury|Seeds of Rage}}
+* {{n|TOS|sub=Errand of Fury|Demands of Honor}}
+* {{n|TOS|sub=Errand of Fury|Sacrifices of War}}
+* {{n|TOS|The Vulcan Academy Murders}}
+* {{n|TOS|Crisis on Centaurus}}
+* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+* {{ss|TOS|sub=Strange New Worlds 10|Empty}}
+* {{n|ST|The Captain's Table Omnibus}} (Biography, James T. Kirk)
+
+===Connections===
+{{Starfleet Academy personnel}}{{Republic personnel}}{{USS Enterprise (NCC-1701) administrative personnel}}
+
+===External link===
+*{{memoryalpha|Ben Finney}}
+
+{{DEFAULTSORT:Finney, Benjamin}}
+[[Category:Humans]]
+[[Category:Humans (23rd century)]]
+[[Category:Starfleet personnel]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starfleet command division personnel]]
+[[Category:Starfleet administrative personnel]]
+[[Category:Starfleet ensigns]]
+[[Category:Starfleet lieutenants]]
+[[Category:Starfleet commanders]]
+[[Category:USS Republic (NCC-1371) personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:USS Excalibur (NCC-1664) personnel]]

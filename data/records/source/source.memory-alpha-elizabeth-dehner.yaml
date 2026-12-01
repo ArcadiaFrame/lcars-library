@@ -1,0 +1,67 @@
+id: source.memory-alpha-elizabeth-dehner
+type: source
+title: 'Memory Alpha: Elizabeth Dehner'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-elizabeth-dehner
+    revision_id: 3525927
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Elizabeth Dehner
+    url: https://memory-alpha.fandom.com/wiki/Elizabeth_Dehner
+    revision_id: 3525927
+    retrieved: '2026-12-01'
+    pageid: 7352
+    timestamp: '2026-11-11T04:48:08Z'
+    categories:
+    - Human authors
+    - Medical practitioners
+    - Scientists
+    - Starfleet sciences personnel
+    - Telepaths
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human (Esper)
+        height: 5'2"
+        weight: 116 lb.
+        affiliation: Federation Starfleet
+        occupation: Psychiatrist (life sciences); Author
+        status: Deceased (KIA)
+        datestatus: '2265'
+        born: 1089.5; Delman
+        died: 2265 (Stardate 1313.7); Delta Vega
+        father: Gerald Dehner
+        actor: Sally Kellerman
+    sections:
+    - Early History
+    - Encounter with Galactic Barrier
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Elizabeth Dehner", revision 3525927
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/elizabeth-dehner.wiki

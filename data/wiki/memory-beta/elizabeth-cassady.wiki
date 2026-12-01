@@ -1,0 +1,57 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Elizabeth Cassady", revision 980249. https://memory-beta.fandom.com/wiki/Elizabeth_Cassady?oldid=980249
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Elizabeth}}
+{{characterbox
+| type = fed
+| Character Name = 
+| Image = elizabeth Cassady 2270.jpg
+| Caption = [[Ambassador]] Cassady in [[2270]].
+| Species = [[Human]]
+| Gender = female
+| Eye Color = blue
+| Hair Color = blonde
+| Born = [[23rd century]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Occupation = [[officer]]
+| PrevAssign = [[diplomacy|diplomatic envoy]], [[Archernar IV]]
+| Assign = [[CO]], {{USS|Hawking|NCC-618}}
+| Icon1 = {{icon|archernar cmd patch.jpg|Assignment patch image}}
+| Rank = [[captain]]
+| Insignia = [[file:Blu Capt 2266.png|Uniform sleeve insignia.]]
+| altimage = cassady.jpg
+| altcaption = Cassady in [[2264]].
+}}
+'''Elizabeth Cassady''' was a [[23rd century]] [[Human]] woman who served in [[Starfleet]] as a [[sciences division]] survey [[officer]].
+
+==Biography==
+In [[2264]], Cassady was a [[captain]], serving as [[commanding officer]] of the [[Federation]]'s [[observation post]] mission to the [[world-ship]] [[Archernar IV]], and was in charge of the [[Archernar IV contact station]] and [[Archernar airlock station]]. That [[year]], she and a team led by [[Captain]] [[James T. Kirk]] made [[first contact]] with the [[Archernarian]]s. ({{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 1|Issue 1}}}})
+
+[[file:ECassady.jpg|thumb|left|Cassady aboard {{ship||Columbus|NCC-1701/2}}.]]
+By [[2270]], Cassady was named the Federation [[ambassador]] to that world. Kirk returned to join her for the signing ceremony admitting Archernar IV into the Federation. Unfortunately, [[High Minister]] [[Kel-M]] led a short-lived [[coup]] and used the world-ship's [[Omega-weapon]] to destroy the contact station, killing most of her staff. ({{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 2|Issue 2}}}})
+
+When [[James T. Kirk]] was injured and unconscious, Cassady became ranking officer during the mission, and soon found herself frustrated by the burdens of command. In particular, she disliked having to abandon the [[Archernarian]]s and [[Crawler]]s per [[Starfleet regulations]] when a [[civil war]] erupted. ({{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 4|Issue 4}}}})
+
+After the disappearance of Archernar IV into another [[dimension]], Cassady was assigned to the {{uSS|Hawking|NCC-618}} as its captain. ({{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 5|Issue 5}}}})
+
+==Appendices==
+===Connections===
+{{starfleet captains (2271-2277)}}
+
+====Appearances====
+* {{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 1|Issue 1}}}}
+* {{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 2|Issue 2}}}}
+* {{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 3|Issue 3}}}}
+* {{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 4|Issue 4}}}}
+* {{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 5|Issue 5}}}}
+
+{{DEFAULTSORT:Cassady, Elizabeth}}
+[[category:humans]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[Category:Starfleet sciences personnel]]
+[[category:federation ambassadors]]
+[[category:diplomats]]
+[[Category:Humans (23rd century)]]

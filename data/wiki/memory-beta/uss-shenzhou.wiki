@@ -1,0 +1,86 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "USS Shenzhou", revision 959506. https://memory-beta.fandom.com/wiki/USS_Shenzhou?oldid=959506
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{starship
+| class = {{class|Walker}}
+| registry = NCC-1227
+| affiliation = [[Federation]], [[Starfleet]]
+| launched = [[2199]]<ref name="UPS">{{rpg|{{rpgd|Star Trek Adventures}}|Utopia Planitia Sourcebook}}.</ref>
+| status = wrecked ([[2256]])
+| commander = [[Philippa Georgiou]]
+| name = USS ''Shenzhou''
+| type = fed
+| icon1 = {{iconUFP|2250s}} {{icon|Shenzou discovery CREW insignia.png|Starfleet}}
+| altimage = uSS Shenzou.jpg
+| image = shenzhou LoK1.jpg
+}}
+The '''USS ''Shenzhou''''' ('''[[NCC-1227]]''') was a [[Federation]] [[starship]], a {{class|Walker}} [[light exploration cruiser]] in [[Starfleet]] service from the early [[23rd century]]. ''Shenzhou'' was under the [[cO|command]] of [[Captain]] [[Philippa Georgiou]] from at least [[2249]] until [[2256]]. The ship was heavily damaged in battle against [[Klingon]] forces led by [[T'Kuvma]], an action which saw its final [[first officer]] mutiny, and her veteran captain killed in action on board the Klingon's [[flagship]], the ''{{dis|Sarcophagus|starship}}''. Due to the damage to the ship, the ''Shenzhou'' was abandoned. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars}}, {{n|DSC|Desperate Hours}})
+
+==Service history and disposition==
+The ''Shenzhou'' was launched from the [[San Francisco Fleet Yards]] at [[Earth]] in [[2199]]. The motto of its [[dedication plaque]] read "''All existing things are really one.''" In that [[year]], [[Captain]] [[Philippa Georgiou]] welcomed [[Sarek]]'s foster daughter [[Michael Burnham]] as a member of her [[crew]]. ({{e|DSC|Battle at the Binary Stars}})
+
+Captain Georgiou and Commander Burnham discovered that [[Moser IV]], eighty five percent of which was covered by water, was home to an underwater forest of [[sequoia]] trees. An unknown and possibly extinct race had built an underwater city out of the sequoias. [[Starfleet]] later adapted this city and it was designated [[Starbase 137]]. ({{n|DS9|The Autobiography of Benjamin Sisko}})
+
+In May [[2255]], [[first officer]] [[Commander]] [[Sonnisar ch’Theloh]] received a promotion and his own command, taking [[second officer]] [[Lieutenant Commander]] [[Itzel García]] with him. By that time, the ''Shenzhou'' had been [[decade]]s old. ({{n|DSC|Desperate Hours}})
+
+Soon after, [[Admiral]] {{dis|Brett Anderson|Admiral}} ordered the ''Shenzhou'' to [[Sirsa III]] to deal with an ancient, newly-awakened {{dis|Juggernaut|Turanian}}. Recognising the Juggernaut as a threat to Federation security, Anderson dispatched the {{USS|Enterprise|NCC-1701}}, under the command of the young [[Christopher Pike]], to annihilate the [[planet]]'s surface. Captain Georgiou was unwilling to sacrifice the [[colonist]]s of Sirsa III, leading to an armed standoff between the ''Shenzhou'' and the ''Enterprise''. Meanwhile, acting first officer [[Lieutenant]] Burnham and [[science officer]] Lieutenant [[Spock]] of the ''Enterprise'' cooperated to disabled the Juggernaut. The effort was ultimately successful, with the [[Turanian Empire]] weapon of mass destruction eliminated, and Sirsa ready for evacuation. ({{n|DSC|Desperate Hours}}) 
+
+In May [[2256]], the ''Shenzhou'' conducted a mission to the [[Crepusculan homeworld|homeworld]] of the [[Crepusculan]]s, a [[pre-warp]] [[civilisation]]. The [[landing party]], consisting of Captain Georgiou and [[Commander]] Burnham, revived a dry [[water]] [[well]] to save the local population. ({{e|DSC|The Vulcan Hello}})
+
+Following that mission, Anderson dispatched the ''Shenzhou'' to a [[binary star system]] on the outer edge of Federation space, at the border with the [[Klingon Empire]], to investigate damage to an [[interstellar relay]]. After encountering [[Sarcophagus|a Klingon vessel]], and ultimately a [[fleet]], the ''Shenzhou'' was the first ship to be attacked in the [[Battle of the Binary Stars]]. The ship suffered heavy damage, losing [[shield]]s and [[impulse engine]]s, leaving it drifting into the [[star system|system]]'s [[asteroid belt|debris ring]]. Only the arrival of the {{class|Nimitz}} {{USS|Europa}}, under the leadership of Admiral Anderson, prevented the ''Shenzhou'' from colliding with an [[asteroid]]. Georgiou and Burnham boarded the Klingon [[flagship]] to stop the battle, leading to the death of Klingon leader [[T'Kuvma]] and Captain Georgiou. With the Federation fleet in tatters and the ship's systems failing, the survivors evacuated the ''Shenzhou''. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars}})
+
+The wrecked ''Shenzhou'' remained adrift for six [[month]]s following the battle, at which point T'Kuvma's successors, [[Voq]] and [[L'Rell]], boarded the ship in order to loot its [[dilithium processing unit]] to repair the ''Sarcophagus''. {{dis|Kol|Commander}} used the opportunity to usurp Voq, and marooned him on the ''Shenzhou''. Fortunately, L'Rell rescued Voq, and conceived of a conspiracy using the techniques of the [[House of Mo'Kai]]. ({{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+When ''Shenzhou'' survivor Michael Burnham arrived on the {{USS|Discovery|NCC-1031}} in [[November]] 2256, she saw a rendition of the ''Shenzhou'' among several starship drawings on display in the [[mess hall]]. ({{e|DSC|Context Is for Kings}})
+
+==Personnel==
+:''See also [[uSS Shenzhou personnel|USS ''Shenzhou'' personnel]].''
+
+===Senior staff===
+* [[Commanding officer]]:
+** [[Captain]] [[Philippa Georgiou]] ([[2249]]-[[2256]])
+* [[First officer]]:
+** [[Commander]] [[Sonnisar ch’Theloh]] (until [[2255]])
+** [[Commander]] [[Michael Burnham]] ([[2255]]-[[2256|56]])
+* [[Second officer]]:
+** [[Lieutenant Commander]] [[Itzel García]] (until [[2255]])
+** [[Lieutenant Commander]] [[Saru]] ([[2255]]-[[2256|56]])
+* [[Science officer]]:
+** [[Philippa Georgiou]] ([[2230s]])
+** [[Lieutenant Commander]] [[Saru]]
+* [[Chief engineer]]:
+** [[Lieutenant Commander]] [[Saladin Johar]]
+* [[Chief medical officer]]:
+** [[Doctor]] [[Anton Nambue]]
+* [[Communications officer]]:
+** [[Ensign]] [[Mary Fan]] ([[2255]])
+** [[Lieutenant]] [[Troy Januzzi]] ([[2256]])
+* Senior [[tactical officer]]:
+** [[Lieutenant]] [[Michael Burnham]] (until [[2255]])
+** [[Lieutenant Junior Grade]] [[Kamran Gant]] (from [[2255]]-[[2256|56]])
+* [[Helmsman]]:
+** [[Lieutenant Junior Grade]] [[Keyla Detmer]]
+* [[Operations manager]]:
+** [[Lieutenant]] [[Belin Oliveira]] ([[2255]])
+** [[Ensign]] [[Danby Connor]] ([[2256]])
+
+==Appendices==
+===Connections===
+{{ships named Shenzhou}}
+{{walker class}}
+
+===Appearances and references===
+* {{n|DSC|Desperate Hours}}
+* {{n|DSC|Fear Itself}}
+* {{e|DSC|The Vulcan Hello}} (''first appearance'')
+* {{e|DSC|Battle at the Binary Stars}}
+* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Shenzhou 001227}}
+[[category:federation starships]]
+[[category:23rd century Federation starships]]
+[[category:walker class starships]]
+[[category:2256 spacecraft losses]]

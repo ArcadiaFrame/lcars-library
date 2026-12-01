@@ -1,0 +1,146 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Sylvia Tilly", revision 969090. https://memory-beta.fandom.com/wiki/Sylvia_Tilly?oldid=969090
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}
+{{spoiler}}{{characterbox
+| type = fed
+| Image = science officer Tilly.jpg
+| altimage = tillyANN1.jpg
+| Species = [[Human]]
+| Gender = female
+| Affiliation = [[Federation]], [[Starfleet]]
+| Serial number = SFA034-0647CDT
+| Assign = Instructor, [[Starfleet Academy]]
+| Rank = [[Ensign]]
+| Insignia = {{icon|tricom ensign badge.png}}
+| Mother = [[Siobhan]]
+| Temporal Displacement = [[2258]]<ref name="People of Earth">{{e|DSC|People of Earth}}.</ref>-[[3189]]<ref name="Far From Home">{{e|DSC|Far From Home}}.</ref>
+| Born = [[2233]]
+| Father = [[Iain Tilly]]
+| Marital Status = single
+| Other Relatives = [[Adèle Quinn]] (maternal grandmother); [[Gabriel Xavier Quinn]] (step-grandfather); [[unnamed Humans#Tilly's cousins|unnamed cousins]]
+| Sibling(s) = [[unnamed Humans#Tilly's stepsister|unnamed stepsister]]
+| Occupation = [[Starfleet]] [[officer]]
+| PrevAssign = [[XO]], {{uSS|Discovery}}}}
+'''Sylvia Tilly''' was a [[23rd century]] [[Human]] woman. In the [[2250s]] [[decade]], [[Cadet]] Tilly attended [[Starfleet Academy]] and was assigned to the [[engineering]] team operating the [[spore drive]] aboard the {{uSS|Discovery}}. ({{e|DSC|Context Is for Kings}})
+
+==Biography==
+[[file:tillyANN1a.jpg|thumb|[[Cadet]] Tilly in [[2256]].]]
+===23rd century===
+The Tilly family had [[French]] roots. Under pressure from her success-oriented mother, young Sylvia Tilly stole away from [[school]] on a [[civilian]] [[freighter]]. Discovered by the ship's [[engineer]], Tilly was allowed to remain aboard and work her passage to a non-[[Federation]] [[planet]]. When she was recovered by [[Starfleet]], her parents permitted Tilly to live with her father [[Iain Tilly]] aboard the [[science vessel]] {{uSS|Dorothy Garrod}}. ({{n|DSC|The Way to the Stars}})
+
+In the 2250s, while attending the Academy, she was fascinated by [[Doctor]] [[Paul Stamets]]' and [[Justin Straal]]'s work with the ''[[prototaxites stellaviatori]]'' [[fungus]] [[spore]]s and its scientific application. Despite his general dislike for Starfleet and the [[military]], Stamets began to correspond with Cadet Tilly. ({{c|DSC|Discovery Annual 2018}})
+
+Tilly was in her final [[year]] at the Academy in [[2256]]. ({{sTO|sub={{stod|Age of Discovery}}|Graduation Day}})
+
+Sometime after the onset of the [[Federation-Klingon War of 2256-2257]], she heard of Cadet [[James T. Kirk]] taking the [[Kobayashi Maru scenario]] test a third time. ({{sTO|sub={{stod|Age of Discovery}}|Reporting In}})
+
+Alongside [[Lieutenant]] Paul Stamets, Cadet Tilly served under {{mu|Gabriel Lorca}} aboard the {{class|Crossfield}} science vessel USS ''Discovery''. There, she made friends with "[[mutiny|the mutineer]]" [[Michael Burnham]], who became her mentor, training her for the Command Training Program. ({{e|DSC|Context Is for Kings}})
+
+Following the end of the [[war]] in [[2257]], Tilly was commissioned as [[ensign]] and permanently assigned to the USS ''Discovery''. ({{e|DSC|Brother}})
+
+In [[2258]]<ref name="People of Earth"/>, Ensign Tilly was among the [[crew]]members who elected to remain aboard ''Discovery'' when it needed to be stranded in the [[32nd century|far future]] to keep it out of {{dis|Control|program}}'s reach. ({{e|DSC|Such Sweet Sorrow}})
+
+===32nd century===
+[[time travel|Displaced]] in [[time]] by 930 years, into the year [[3189]], [[acting captain]] [[Saru]] came to rely on Ensign Tilly. ({{e|DSC|Far From Home}})
+
+When Saru's [[first officer]], and Tilly's friend, [[Commander]] Burnham, went on an unauthorised [[mission]] to [[Hunhau]], Saru made made Ensign Tilly [[acting first officer]]. ({{e|DSC|{{ed|Scavengers}}}}) 
+
+Following the defeat of [[Osyraa]], [[minister]] of the [[Emerald Chain]], the ''Discovery'' crew adopted the [[Starfleet 3189]] [[uniform]]. Tilly's uniform switched her from the engineering to the [[sciences division]]. While Saru returned to [[Kaminar]], Michael Burnham became the ship's new captain. ({{e|DSC|That Hope Is You, Part 2}})
+
+Sometime after, Tilly received a [[promotion]] to [[lieutenant junior grade]]. ({{stt}})
+
+==Quotes==
+{{quote|Did you ever think, when you signed up for Starfleet, that you'd be forced to see war and death?"<br>"Death found me when I was a child, so, yeah, I knew what I was getting into."<br>"I don't think I did, not really. Does that make me naïve?"<br>"It makes you optimistic.|[[Sylvia Tilly]] and [[Michael Burnham]], [[2257]]|The War Without, The War Within}}
+
+==Appendices==
+===Connections===
+{{discovery personnel}}
+{{starfleet Academy personnel}}
+
+===Appearances===
+{{scroll box|
+;[[2256]]
+:* {{g|ST|Star Trek Online}} ''[[Age of Discovery (STO)|Age of Discovery]]''
+:* {{e|DSC|Context Is for Kings}}
+:* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}
+:* {{e|DSC|Choose Your Pain}}
+:* {{e|DSC|{{ed|Lethe}}}}
+:* {{e|DSC|Magic to Make the Sanest Man Go Mad}}
+:* {{e|DSC|Si Vis Pacem, Para Bellum}}
+:* {{e|DSC|Into the Forest I Go}}
+:* {{e|DSC|Despite Yourself}}
+:* {{e|DSC|The Wolf Inside}}
+:* {{e|DSC|Vaulting Ambition}}
+;2256-[[2257]]
+:* {{e|DSC|What's Past Is Prologue}}
+;2257
+:* {{e|DSC|The War Without, The War Within}}
+:* {{e|DSC|Will You Take My Hand?}}
+:* {{e|DSC|Brother}}
+:* {{e|DSC|{{ed|New Eden}}}}
+:* {{e|DSC|Point of Light}}
+:* {{e|DSC|An Obol for Charon}}
+:* {{e|DSC|Saints of Imperfection}}
+:* {{e|DSC|The Sounds of Thunder}}
+:* {{e|DSC|Light and Shadows}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|Project Daedalus}}
+:* {{e|DSC|The Red Angel}}
+:* {{e|DSC|Perpetual Infinity}}
+;[[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[3189]]
+:* {{e|DSC|Far From Home}}
+:* {{e|DSC|People of Earth}}
+:* {{e|DSC|Forget Me Not}}
+:* {{e|DSC|Die Trying}}
+:* {{e|DSC|{{ed|Scavengers}}}}
+:* {{e|DSC|Unification III}}
+:* {{e|DSC|The Sanctuary}}
+:* {{e|DSC|Terra Firma}}
+:* {{e|DSC|{{ed|Su'Kal}}}}
+:* {{e|DSC|There Is A Tide...}}
+:* {{e|DSC|That Hope Is You, Part 2}}
+;[[3190]]
+:* {{e|DSC|{{ed|Kobayashi Maru}}}}
+:* {{e|DSC|{{a|Anomaly (DSC episode)|Anomaly}}}}
+:* {{e|DSC|Choose to Live}}
+:* {{e|DSC|All Is Possible}}
+:* {{e|DSC|Coming Home}}
+;[[3191]]
+:* {{e|DSC|{{ed|Red Directive}}}}
+:* {{e|DSC|Under the Twin Moons}}
+:* {{e|DSC|{{ed|Jinaal}}}}
+:* {{e|DSC|Face the Strange}}
+:* {{e|DSC|Mirrors}}
+:* {{e|DSC|Whistlespeak}}
+:* {{e|DSC|{{ed|Erigah}}}}
+:* {{e|DSC|Labyrinths}}
+:* {{e|DSC|Lagrange Point}}
+:* {{e|DSC|Life, Itself}}
+;[[3192]]
+:* {{e|SA|The Life of the Stars}}}}
+
+===References===
+<references />
+
+===External links===
+* {{memoryalpha}}
+* {{sttimelineswiki|Tilly}}
+
+{{DEFAULTSORT:Tilly, Sylvia}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet cadets]]
+[[category:uSS Discovery personnel]]
+[[category:starfleet Medal of Honor recipients]]
+[[category:starfleet ensigns]]
+[[category:starfleet lieutenants]]
+[[category:time travellers]]
+[[category:humans (32nd century)]]
+[[category:starfleet personnel (32nd century)]]
+[[category:starfleet Academy personnel]]
+[[category:starfleet first officers]]

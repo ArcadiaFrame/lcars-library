@@ -1,0 +1,172 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Romulan Neutral Zone", revision 3511680. https://memory-alpha.fandom.com/wiki/Romulan_Neutral_Zone?oldid=3511680
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{multiple}}
+{{sidebar planet
+| name       = Romulan Neutral Zone
+| orbital    = Romulan neutral zone floor chart.jpg
+| caption    = The Romulan Neutral Zone on the floor of the Romulan Senate
+| surface    = Romulan Neutral Zone star chart, 2259.png
+| scaption   = The Romulan Neutral Zone in 2259
+| type       = Demilitarized zone
+| status     = Abolished in the wake of the [[Romulan supernova]]
+| datestatus = 2387
+| location   = [[Beta Quadrant]]
+}}
+The '''Romulan Neutral Zone''' was a demilitarized zone between the [[United Federation of Planets]] and the [[Romulan Star Empire]] that existed from [[2160]] until [[2387]]. The [[neutral zone|Neutral Zone]] was established by [[treaty]] after the end of the [[Earth-Romulan War]]. Entry by either side into the Zone constituted an [[act of war]]. The Romulans incorporated a map of the Neutral Zone into the [[Romulan Senate chamber]]'s floor. The Romulan Neutral Zone was abolished in the wake of the [[Romulan supernova]]. ({{TOS|Balance of Terror}}; {{film|10}}; {{PIC|Stardust City Rag}})
+{{bginfo|The treaty establishing the zone might have been the [[Neutral Zone Treaty]].}}
+
+== History ==
+After the Earth-Romulan War, at least eight [[Earth Outpost Station]]s were built on [[asteroid]]s throughout the Zone. In [[2266]], four of these [[outpost]]s were destroyed by a [[Romulan Bird-of-Prey]]. [[Commander]] [[Hansen Al-Salah|Hansen]] was in command of Earth [[Outpost 4]] until its destruction. ({{TOS|Balance of Terror}}) Under the terms of the treaty, the Romulans had a legal right to seize and [[impound]] any Federation [[starship]] that entered the zone. ({{TAS|The Survivor}})
+
+In [[2311]], the Neutral Zone was reinforced and redefined in the [[Treaty of Algeron]]. [[Deanna Troi]] recalled this fact when she discussed the {{USS|Pegasus}} incident with Commander [[William T. Riker|Riker]]. ({{ENT|These Are The Voyages...}}; {{TNG|The Pegasus}})
+
+In [[2364]], the {{USS|Enterprise|NCC-1701-D|-D}} was ordered to investigate the Neutral Zone to solve a mystery concerning the disappearance of a string of Federation outposts. It was later established that the outposts were destroyed by the [[Borg]] due to a signature technique unique to their technology. A crew member aboard the ship, [[Worf]], described it: "''The outpost was just not destroyed, it's as though ''some great force'' just scooped it off the face of the planet.''" The following year, the ''Enterprise''-D encountered a [[Borg cube]] that had obliterated several other [[population]]s in uncharted [[space]] in the same fashion. ({{TNG|The Neutral Zone|Q Who}})
+
+In [[2365]], the ''Enterprise''-D rendezvoused with her {{class|Galaxy}} [[sister ship]] {{USS|Yamato}} in the Neutral Zone before the ''Yamato'' exploded. After that, the ''Enterprise'' headed to [[Iconia]] to find out what happened to the ''Yamato''. ({{TNG|Contagion}})
+
+In [[2366]], after receiving intelligence from a Romulan [[defector]] about a possible Romulan base at [[Nelvana III]], outposts along the zone received warnings from [[Starfleet Command]]. Several independent vessels in nearby [[sector]]s received the same warning. ({{TNG|The Defector}})
+
+In [[2367]], according to a [[starship mission status]] chart seen on the [[main bridge|bridge]] of the ''Enterprise''-D, the {{USS|Berlin}} and {{USS|Monitor}} were assigned to patrol this zone. ({{TNG|Brothers}} ''display graphic'')
+
+Later that year, in a false [[holographic]] future created for [[Commander]] [[William T. Riker]] on [[Alpha Onias III]], his [[service record]] indicated that on [[stardate]] 49472, {{Captain}} Riker was ordered to patrol the Neutral Zone on the {{USS|Titan|NCC-80102}} and provide tactical support for [[Starbase 384]]. ({{TNG|Future Imperfect}} ''[[okudagram]]'')
+
+{{bginfo|For the remastered episode of "Future Imperfect", new text was created for Riker's service record.}}
+
+In [[2369]], according to a [[starship mission status]] seen in the [[observation lounge]] of the ''Enterprise''-D, the {{USS|Berlin}} and the {{USS|Monitor}} were assigned to patrol this zone. ({{TNG|Chain Of Command, Part II}} ''production art'') By this year, the Federation had installed [[subspace listening post]]s and [[gravitic sensor net]]s along their side of the zone. ({{TNG|Face Of The Enemy}}) For that year, one of the [[mission]]s of [[Starbase 12]] was as a base for ships patrolling the zone. This mission was mentioned in the [[Sector Ipai Relay Log]]. ({{TNG|Aquiel}})
+
+In [[2370]], [[FGMS Gyt'aerat|FGMS ''Gyt'aerat'']] arrived at [[Deep Space 9]] on [[stardate]] 47556.3 from the Neutral Zone. ({{DS9|Whispers}} ''production art'')
+
+In [[2373]], the {{USS|Enterprise|NCC-1701-E|-E}} was ordered to patrol the Neutral Zone in prelude to a second Borg [[Battle of Sector 001|assault on Earth]], as [[Starfleet Command]] felt that [[Jean-Luc Picard]]'s experience with the Borg would make him a risk during the battle to defend [[Earth]], but phrased it so as to indicate that their presence was necessary "''in case the Romulans decide to take advantage of the situation.''" This despite that fact that there had been "''no unusual activity along the Romulan border for nine [[month]]s.''" As further stated by [[Data]], "''It seems highly unlikely they would choose this moment to start a conflict.''" ({{film|8}})
+
+[[File:Navigational log, USS Prometheus.jpg|thumb|Map depicting the RNZ]]
+After the Romulans stole the {{USS|Prometheus|Prometheus class}}, [[The Doctor]] was able to access the ship's [[navigational log]]s and determined that they were "''at [[warp factor|warp 9.9]], heading straight for [[Romulan space]],''" according to the map of the Neutral Zone he was viewing. Once the Romulans who had [[hijack]]ed the ''Prometheus'' were within 40 [[minute]]s of the Romulan border of the Zone, their [[Commander]] [[Rekar]] altered the ship's [[heading]] to 118'26, taking them off course to [[Romulus]] and on course to a rendezvous with the [[Tal'Shiar]] [[fleet]]. Thirty-two minutes later, after the ship's [[EMH]]'s had taken over the [[bridge]], the [[EMH Mark II]] noted that they were now "''only about eight minutes from the Romulan border''" to the Neutral Zone. ({{VOY|Message in a Bottle}})
+
+In late [[2374]], before the Romulans joined the [[Dominion War]], the bulk of their fleet was deployed along the Neutral Zone. ({{DS9|In the Pale Moonlight}}) The {{USS|Cairo}} disappeared and was presumed destroyed by the [[Dominion]] near the Neutral Zone. It was believed that the [[Dominion starship classes|Dominion ships]] had crossed the [[Cardassian-Romulan border]] to strike the ''Cairo'' from the Romulan side of the Zone, a pattern the Dominion employed frequently and which the Romulans ignored due to their [[nonaggression pact]] with the Dominion. ({{DS9|In the Pale Moonlight}})
+
+In [[2379]], [[Praetor]] [[Shinzon]] attempted to fool Picard into believing he wanted the Neutral Zone to be abolished. ({{film|10}})
+
+[[File:Romulan Neutral Zone map, 2380.png|thumb|A portion of the neutral zone in 2380]]
+In [[2380]], a [[rescue team]] from the {{USS|Cerritos}} made an incursion through the Neutral Zone and into [[Romulan space]] so as to rescue [[Imperium Magistrate]] [[Clar]], who was captured by them. ({{LD|Veritas}})
+
+In [[2381]], the ''Cerritos'' was [[Hijacking|hijacked]] by [[Betazed Intelligence]] agents [[Cathiw]], [[Dolorex]], and [[Katrot]] after they were affected by [[Lieutenant jg]] [[T'Lyn]]'s emotional turmoil over her transfer from the {{VCF|Sh'vhal}}, which was being telepathically projected to everyone aboard and causing widespread [[emotional instability]]. The three set course for the Neutral Zone, but after T'Lyn's turmoil was resolved, the now emotionally stable crew retook their ship and averted an incursion at the last minute. ({{LD|Empathological Fallacies}})
+
+In [[2384]], Captain [[Thadiun Okona]] helped the fugitive crew of the {{USS|Protostar}} modulate their shields to enter the Neutral Zone without breaking the Federation's treaty with the [[Romulan Star Empire]]. The {{USS|Dauntless|NCC-80816}} under [[Vice Admiral]] [[Kathryn Janeway]] was prevented from continuing its pursuit of the ''Protostar'' into the zone by Commander [[Kaseth]]'s {{Class|D'deridex}} [[warbird]]. However, when the ''Protostar'' landed at [[Noble Isle]], Kaseth led a [[Tal Shiar]] into the Neutral Zone to try to take the ship, but they were defeated by [[Murf]]. The ''Dauntless'' nearly destroyed the ''Protostar'' as a result before detecting that the Romulan forces had been defeated. ({{PRO|Crossroads|Masquerade}})
+
+After the evacuation of Romulans threatened by the [[Romulan supernova]] ended, the Neutral Zone collapsed. Subsequently, people like [[Seven of Nine]], who worked with the [[Fenris Rangers]], felt called to maintain a semblance of order on the worlds the Federation left behind. ({{PIC|Stardust City Rag}})
+
+''In [[anti-time future|an alternate future]], the Neutral Zone had ceased to exist as a result of the Romulan Empire being taken over by the [[Klingon]]s by [[2395]].'' ({{TNG|All Good Things...}})
+
+== Legacy == 
+The Federation-Romulan border, which was created after the collapse of the Romulan Neutral Zone, followed the line of the former demilitarized zone. Outposts which once monitored the zone were now performing the same function for the newly created border region. ({{PIC|Disengage}})
+
+In the late [[32nd century]], this border region was not depicted on Federation star charts. ({{DIS|Scavengers}})
+
+== Stellar cartography ==
+The Neutral Zone was located in the Beta Quadrant. ({{PIC|The Impossible Box}})
+
+In [[2259]], the location of this region was labeled on a [[stellar cartography]] chart that was seen on the {{USS|Enterprise|NCC-1701}}'s [[ready room]] [[viewscreen]]. ({{SNW|Strange New Worlds|Spock Amok|A Quality of Mercy}})
+
+During the [[Neutral Zone Incursion]] of [[2266]], the location of the Romulan Neutral Zone was labeled on a map of [[Sector Z-6]] that was displayed on the [[bridge]] [[viewscreen]] of the {{USS|Enterprise|NCC-1701}}. ({{TOS|Balance of Terror}}, ''production art'')
+
+In [[2262]], the location of the Romulan Neutral Zone was displayed on a star chart showing the [[trajectory]] of an enemy vessel that had previously attacked the planet [[Vaardan]]. ({{SNW|Orders of Magnitude}})
+
+In [[2293]], the location of the Romulan Neutral Zone in the [[Milky Way Galaxy]] was labeled in a [[star chart]] that was in [[Captain]] [[James T. Kirk]]'s [[quarters]] aboard the {{USS|Enterprise|NCC-1701-A|-A}}. ({{film|6}} ''[[okudagram]]'')
+
+On [[stardate]] 1292.4, the location of this zone was labeled in a chart used during a [[Section 31]] {{dis|Alpha Team|Section 31}} [[briefing]]. ({{film|14}})
+
+In [[2366]], the location of the Romulan Neutral Zone was labeled on a tactical intelligence analysis that was displayed on one of the viewscreens of the {{USS|Enterprise|NCC-1701-D|-D}}. ({{TNG|The Defector}} ''okudagram'')
+
+In [[2369]], the location of the Romulan Neutral Zone was depicted by a thin line on a [[Deep Space 9]] traffic control database map that was displayed on one of the viewscreens of the ''Enterprise''-D. ({{TNG|Birthright, Part II}} ''okudagram'')
+
+<gallery>
+File:Romulan Neutral Zone map, 2266.jpg|A partial [[star chart]] of the Romulan Neutral Zone ([[2266]])
+File:The Explored Galaxy.jpg|The location of the Romulan Neutral Zone on "The Explored Galaxy" chart ([[2293]])
+File:Tactical Intelligence Analysis.jpg|Map showing a region of space between Outposts 3 and 6 ([[2366]])
+File:Neutral Zone map, Birthright II.jpg|Map showing another region ([[2369]])
+</gallery>
+
+== Sectors ==
+* [[Gamma Hydra sector]]
+* [[Kaleb sector]]
+* [[Sector 004|Sector 004/11]] &ndash; [[Sector 010|010/35]]
+* [[Sector 9|Sector 009]]
+* [[Sector 23|Sector 023]]
+* [[Sector 30|Sector 030]]
+* [[Sector 31|Sector 031]]
+* [[Sector 45|Sector 045/34]] &ndash; [[Sector 52|052/32]]
+* [[Sector 130]]
+* [[Sector 134]]
+* [[Sector 142]]
+* [[Sector 1045]]
+* [[Sector Z-6]]
+
+== Astronomical objects in the Romulan Neutral Zone ==
+[[File:Iconia, remastered.jpg|thumb|Iconia]]
+[[File:Nelvana III.jpg|thumb|Nelvana III]]
+* [[Devron system]]
+* [[Epsilon Legato]]
+* [[Iconia]]
+* [[Moore's Star]]
+* [[Nelvana system]]
+** [[Sigma Nelvana]]
+** [[Nelvana III]]
+* [[Noble Isle]]
+* [[Theta Curry]]
+
+== Astronomical objects near the Romulan Neutral Zone ==
+=== Federation side ===
+[[File:Galorndon Core, remastered.jpg|thumb|Galorndon Core]]
+[[File:Kolarus III.jpg|thumb|Kolarus III]]
+* [[Algeron IV]]
+* [[Alpha Onias system]]
+** [[Alpha Onias III]] (uninhabited)
+* [[Angel I]] (independent)
+* [[Arloff IX]]
+* [[Barradas system]]
+** [[Barradas III]] (uninhabited)
+* [[Calder system]]
+** [[Calder II]] (Federation planet)
+* [[Dessica II]] (independent)
+* [[Draken system]]
+** [[Draken IV]] (Federation planet)
+* [[Galorndon Core]] (uninhabited)
+* [[Gamma Hydra]]
+** [[Gamma Hydra II]]
+** [[Gamma Hydra IV]] (Federation planet)
+* [[Kolarin system]]
+** [[Kolarus III]] (independent)
+* [[Vendor]] (independent)
+* [[Yadalla Prime]]
+
+=== Romulan side ===
+[[File:Eden remastered.jpg|thumb|"Eden"]]
+* [[Beta Hutzel]]
+* [[Eden system]]
+* [[Unnamed Alpha and Beta Quadrant planets#Romulan planet|Unnamed Romulan planet]]
+
+== See also == 
+* [[Romulan-Cardassian border]]
+* [[Romulan-Klingon border]]
+
+== Appendices ==
+=== Background information ===
+In the ''[[Star Trek: Star Charts]]'' (p. 66), the first outposts were the Earth Outposts. There were 23 of these outposts, which were established in 2160. The first seven outposts were built in what had been the Romulan War Theater of Operations. (Canon star charts from {{s|SNW}}, {{film|14}} and {{s|PIC}} depicted an alternate history in which eight outposts were operational from 2160 to the early-to-mid-[[24th century]]. They monitored space near the capital [[Romulus system|system]] of the Romulan Star Empire. In the 24th century, 15 more outposts were built.) Additional outposts were built over the centuries. There were four Tango Outposts in the [[Bolian sector|Bolarus sector]], six Sierra Outposts in the [[Kaleb sector]], three Romeo Outposts in the [[Taugan sector]], and six Quebec Outposts in the [[Hyralan sector]].
+
+An [[okudagram]] map seen in [[Starlog Press]] publication {{STNG}} depicted a portion of the Romulan Neutral Zone. On the map, the locations of Outposts 1-7 were depicted in Federation space. Outposts 41 and 42 were depicted in space claimed by the [[Klingon Empire]]. ''{{Spike's|graphics/display_rnz.jpg|||images}}''
+
+=== External links ===
+* {{mbeta}}
+
+[[Category:Regions]]
+[[Category:Romulan Neutral Zone| Romulan Neutral Zone]]
+[[Category:Cartography]]
+
+[[bg:Ромуланска неутрална зона]]
+[[de:Romulanische Neutrale Zone]]
+[[es:Zona Neutral Romulana]]
+[[fr:Zone neutre romulienne]]
+[[ja:ロミュラン中立地帯]]
+[[nl:Romulan neutrale zone]]
+[[pl:Romulańska Strefa Neutralna]]

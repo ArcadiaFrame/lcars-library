@@ -1,0 +1,24 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Vulcanian Scientific Legion of Honor", revision 3468038. https://memory-alpha.fandom.com/wiki/Vulcanian_Scientific_Legion_of_Honor?oldid=3468038
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+[[File:Michael Burnham personnel file.jpg|thumb|The award as noted on Michael Burnham's file]]
+The [[Vulcanian]] '''Scientific [[Legion of Honor]]''', or '''Vulcan Scientific Legion of Honor''', was a [[medals and awards|prestigious medal]] awarded on {{dis|Vulcan|planet}} in recognition of an individual's scientific accomplishments. 
+
+[[Michael Burnham]] had been awarded the medal prior to [[2256]]. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+[[Commander]] [[Spock]] had been awarded the medal sometime in his career prior to [[2267]]. ({{TOS|Court Martial}})
+
+{{bginfo|In the [[personnel file]] for Burnham, this award was identified as the "Vulcan Scientific Legion of Honor".}}
+
+==See also==
+*[[Legion of Honor]]
+*[[Scientific Legion of Honor]]
+
+==External link==
+* {{mbeta}}
+
+[[de:Vulkanische wissenschaftliche Ehrenlegion]]
+[[fr:Légion d'honneur scientifique vulcaine]]
+
+[[Category:Awards]]
+[[Category:Vulcan]]

@@ -1,0 +1,165 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "United Earth", revision 3527784. https://memory-alpha.fandom.com/wiki/United_Earth?oldid=3527784
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+
+{{Sidebar government
+|name               = United Earth
+|image              = United Earth logo, 3190.svg
+|caption            = Seal of United Earth (2154)
+|founded            = Unknown; Final holdouts joined in [[2150]]
+|location           = [[Sol system]], [[Sol Sector]], [[Alpha Quadrant]]
+|affiliation        = [[United Federation of Planets]] {{small|([[2161]]&ndash;[[31st century]], [[3190]]&ndash;)}}
+|capital            = [[Earth]]
+|head of state      = [[President of United Earth]]
+|major species      = [[Human]]s
+|military           = [[United Earth Military]]<br>[[Earth Forces]]<br>[[United Earth Defense Force]] {{small|(3089 &ndash;)}}
+|intelligence       = [[Starfleet Intelligence]]<br>[[Section 31]] {{small|(unofficial)}}
+|language           = [[Human language]]
+|currency           = 
+}}
+{{aquote|We're not the Klingons. We only want to be your partners, to do what the nations of Earth have learned to do: to work together in common cause.|[[Vice Admiral]] [[Maxwell Forrest]]|2154|The Forge}}
+'''United Earth''', also known as the '''World Government''', was the single [[planet]]ary authority for all [[Humanity]] created through the unification of [[Earth]] in the [[22nd century]], following [[First Contact]] with [[Vulcan]]s in [[2063]]. United Earth continued to exist as a member world of the [[United Federation of Planets]] after the Federation's founding in [[2161]].
+
+Following [[the Burn]] in the [[31st century]], United Earth withdrew from the Federation, but rejoined in [[3190]]. ({{film|8}}; {{s|ENT}}; {{TNG|Attached}}; {{DIS|People of Earth|Coming Home}})
+
+== Territory ==
+=== Pre-Federation ===
+[[File:United Earth flag, 2155.svg|160px|right]]
+By the [[2150s]], the United Earth was coterminous with all major settlements made by [[Human]]ity. This included all territory on Earth itself, after all Human nation-states agreed to work together in common cause. United Earth oversaw all of the [[Sol system]], but in the 2150s, the organization had begun to spread to other nearby [[star system]]s.
+
+Planetary bodies that had major Human settlements or military installations on them in the 2150s included:
+
+'''In the Sol system:'''
+* [[Earth]]
+** [[Luna]] &ndash; [[Lunar Colonies]]
+* [[Mars]] &ndash; [[Martian colonies]]
+* Several [[Asteroid colony|asteroid colonies]] ({{ENT|Terra Nova}})
+* [[Jupiter Station]], a [[Starfleet]] support facility in [[orbit]] around a [[gas giant]], [[Jupiter]] ({{ENT|Silent Enemy}})
+* [[Titan]], used for hazardous environment training by Starfleet ({{ENT|Strange New World}})
+
+'''In other solar systems:'''
+* [[Alpha Centauri]] &ndash; [[Proxima colony]]
+* [[Deneva]] &ndash; [[Deneva colony]]
+* [[Terra Nova]] &ndash; [[Terra Nova colony]] (contact lost in [[2083]], reestablished in [[2151]])
+* [[Vega]] &ndash; [[Vega colony]]
+{{bginfo|In {{ENT|Twilight}}, in an [[alternate timeline]] in which [[Jonathan Archer]] lost his long-term memory, Earth was destroyed by the [[Xindi weapon]] in [[2154]]. When describing the [[Xindi]]'s drive to exterminate Humanity, a future [[T'Pol]] explained to Archer that the Xindi had not stopped with the destruction of Earth (and thus, Luna) but went on to destroy every major Human colony which existed in 2154, which she then listed as Mars, Alpha Centauri, and "Vega colony." It is uncertain, from T'Pol's comments, if these four planets were absolutely the only worlds colonized by Humans, or if there may have been smaller colonies/outposts besides them. As for Deneva, {{TOS|Operation -- Annihilate!}} states that the planet was colonized by Humans by the 2150s. Furthermore, in {{ENT|Horizon}}, it is stated that [[Earth Cargo Service]] trading ships were making runs to the colony in [[2153]].}}
+
+In the first half of the 22nd century, the most significant Human presence in space beyond the Sol system itself was in the form of "[[Boomer]]s", independent Human traders that formed a merchant marine using crude, [[generation]]ally-owned [[starship]]s that took [[year]]s to travel between destinations. While nominally under the control of the [[Earth Cargo Service]], by their very nature, the Boomers were frontiersmen without any real oversight from Earth and generally handled their own affairs. In a sense, these small (with approximately two dozen [[crewmen]] on the common {{class|Y}} freighter) and mobile ship-borne communities could be seen as "colonies" of a sort. During the second half of the 22nd century, as faster [[warp drive]]s became more commercially available, travel time between destinations was cut down from years to [[month]]s or [[week]]s, and response by official United Earth Starfleet ships was, for the first time, made a practical reality; the independent frontier lifestyle of the Boomers gradually began to come to an end. ({{ENT|Fortunate Son|Horizon}})
+
+=== Later eras ===
+By the 23rd and 24th centuries, other colonies had been established in the Sol system, including on [[Venus]] and [[Europa]]. {{bginfo|Although numerous Human colonies were shown in other star systems, it is difficult to say definitively whether they fell under United Earth authority or merely Federation authority. For an attempt, see [[Federation colonies#Earth colonies|Federation colonies - Earth]].}}
+
+In the 31st century, after United Earth withdrew from the Federation due to The Burn, United Earth territory contracted dramatically; it did not even firmly enforce control within the Sol system, allowing a research colony on Titan to break away into its own government circa [[3089]]. United Earth became isolationist and defensive of Earth's perimeter. ({{DIS|People of Earth}}) In [[3190]], after efforts by the {{USS|Discovery}}, Titan rejoined Earth territory to form [[United Earth and Titan]]. ({{DIS|...But to Connect}})
+
+== Structure ==
+As a planetary state, United Earth was represented in the [[Coalition of Planets]] and, later, the [[United Federation of Planets]]. Government officials included [[minister]]s. ({{ENT|Demons}})
+
+United Earth's [[head of state]], as of [[3190]], was the [[President of United Earth|President]]. ({{DIS|...But to Connect}})
+
+Even after United Earth was formed, many nation-states and confederations of Earth retained their individual identities. These included the [[African Confederation]], [[Canada]], the [[European Alliance]], [[Russia]], and the [[United States of America]]. ({{TNG|The Naked Now|The Price|Conundrum|Lower Decks}}; {{VOY|Imperfection}})
+
+United Earth had many agencies. These included an early form of Starfleet, the [[United Earth Military]] (which included [[Military Assault Command Operations]], or MACO), the [[United Earth Space Probe Agency]], and the [[United Earth Diplomatic Corps]], the latter of which was responsible, among other things, for running the [[United Earth Embassy]] on {{dis|Vulcan|planet}} during the 22nd century. Earth also participated in the [[Interspecies Medical Exchange]] during the 2150s. ({{ENT|Broken Bow|The Expanse|The Forge}}; {{TOS|Court Martial}})
+
+{{bginfo|As evidenced by the first draft script of the ultimately undeveloped [[Star Trek films|film]] ''[[Star Trek: The Beginning]]'', a United Earth agency called the "United Earth Stellar Navy" (abbreviated as "UESN" and with an academy of its own) was intended to have been established in that film. ''{{el|http://www.aintitcool.com/node/34635}}''}}
+
+== History ==
+The term "United Earth" was used as early as [[2067]], for the [[United Earth Space Probe Agency]]. ({{TOS|Court Martial}}; {{VOY|Friendship One}})
+{{bginfo|The (presumably) UESPA logo also appears on the [[XCV-100]], a ship launched in the aftermath of [[World War III]] but before [[First Contact]], putting it in approximately the [[2050s]]. ({{SNW|The Sehlat Who Ate Its Tail}})}}
+
+The term "Earth citizen" was used in a [[New United Nations]] declaration in [[2036]]. By [[2079]], that declaration no longer had any relevance, as "all United Earth [[nonsense]]" was abolished in the [[post-atomic horror]], at least in some areas of the planet. ({{TNG|Encounter at Farpoint}})
+
+The activities of the [[European Hegemony]], which existed in the [[2120s]], led to the formation of United Earth. ({{TNG|Up The Long Ladder}})
+{{bginfo|According to [[StarTrek.com]], United Earth may have come into being in [[2113]], though this detail has never made it into [[canon]].{{incite|date=February 2023|link?}} The date is cited to {{film|8}} by some sources,{{incite|date=February 2023}} but except for [[Deanna Troi]] speaking of "poverty, disease, [and] war" being gone in fifty years, there is no line in the movie suggesting a unification.}}
+
+By the early [[22nd century]], it was common for starships to bear allegiance to Earth at large &ndash; via UESPA or the [[Earth Cargo Service]] &ndash; rather than any specific nation. United Earth [[Starfleet]] was also chartered in or around the [[2130s]]. ({{ENT|Horizon|Twilight|First Flight}}) However, nations such as [[Old Britain]] still maintained their independence at this time, and operated their own ships separate from any united body. ({{TNG|Up The Long Ladder}}; {{ENT|Silent Enemy}})
+{{bginfo|Specifically, [[Malcolm Reed]]'s career plans in the [[Royal Navy]] imply sovereign British naval ships, and the {{HMS|New Zealand}} launched in [[2135]] implies sovereign British starships, so Britain doesn't seem to have been part of any World Government yet.}}
+
+In [[2150]], the last of Earth's nations joined the "World Government", making United Earth truly global.<!-- This may or may not be Australia, please see following note--> ({{TNG|Attached}})
+{{bginfo|It is a common misbelief that [[Australia]] was the last state to join the "World Government", as [[Beverly Crusher]] called it, in 2150, but Australia holding out was only used by Crusher as a [[hypothetical]] example when discussing the eligibility of the fractured planet [[Kesprytt]] with [[Jean-Luc Picard]] in {{TNG|Attached}}.|It is, however, possible that the World Government was founded prior to 2150 and that this was the year that the last remaining independent nations chose to join. This is supported by various episodes of {{s|ENT}}, such as {{e|First Flight}}, which established that the United Earth [[Starfleet]] existed in the [[2130s]] and [[2140s]].}}
+
+Minister [[Nathan Samuels]] represented United Earth at talks for the Coalition of Planets in [[2155]]. ({{ENT|Demons|Terra Prime}})
+
+In 2161, United Earth became a founding member of the United Federation of Planets. ({{ENT|These Are The Voyages...}}) {{bginfo|In the newspaper clipping ''[[It's Federation Day!]]'' created for the [[Picard family album]] but ultimately unused on-screen, the [[Federation Charter]] was signed by ambassadors from each founding world, with [[Thomas Vanderbilt]] as the representative of United Earth. Vanderbilt then became the first [[Federation President]].|It is consistent with the term "{{dis|federation|government}}" (as in "United Federation of Planets") to presume that the United Earth government remained in place following the founding of the United Federation of Planets. There is no direct political evidence of a continued United Earth government &ndash; in {{DS9|Paradise Lost}}, {{film|4}}, and {{PIC|The Last Generation}}, security decisions involving Earth were made by the Federation President, with no mention of any Earth President, Prime Minister, or other Earth authorities. However, there is some non-political evidence, such as the [[23rd century]] existence of a United Earth Space Probe Agency in [[TOS Season 1]] and other agencies noted above under the jurisdiction of a Terran global government within the UFP.}}
+
+''In an [[alternate timeline]], the [[time travel]]ing [[Romulan]] agent [[Sera]] destroyed [[Toronto]] in [[2022]] and triggered a war between Humans and Romulans that devastated Earth and prevented the formation of the [[Federation]]. By the [[23rd century]], United Earth had colonized Luna, Mars, [[Venus]], and [[Europa]]; instead of [[Starfleet]], its space service was the [[United Earth Fleet]].'' ({{SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+By [[3189]], Earth had left the [[United Federation of Planets]] and had became self-sufficient. United Earth had once again formed a military style organization called the [[United Earth Defense Force]]. ({{DIS|People of Earth}}).
+
+By [[3190]], [[Titan]] had joined United Earth. Later that year, United Earth rejoined the Federation. ({{DIS|...But to Connect|Coming Home}})
+
+== Politicians ==
+* [[Minister]] [[Nathan Samuels]] ([[2155]]; presided over the talks regarding the Coalition of Planets)
+* [[Councilor|Councilman]] [[Jonathan Archer]] ([[2175]]-[[2183]]; represented United Earth to the [[Federation Council]]; previously [[ambassador]] to the [[Andorian Empire]]; later [[Federation President]])
+* An unnamed [[President of United Earth]] ([[3190]])
+{{bginfo|
+[[File:Jonathan Archer personnel file.jpg|thumb|Archer's biography]]Archer's political career is from a [[2268]] biographical screen seen in {{e|In A Mirror, Darkly, Part II}}.}}
+{{clear}}
+
+== Symbols ==
+[[File:Hologram Janeway with Federation logos.jpg|thumb|The emblems of the Federation founding members]]
+[[File:Federation emblems in Paris.png|thumb|Signage outside a building in [[Paris]]]]
+:''See also: [[Flag of United Earth]]''
+The most common symbol of United Earth was a globe of the Earth's [[continent]]s in gold surrounding seas of blue, cradled by a single [[olive branch]] on the left.
+
+Two main variants were used. One showed the full globe, compressed to be seen in a single view. ({{ENT|Home|The Forge|Demons}}; {{LD|An Embarrassment Of Dooplers}}; {{PRO|Starstruck}})
+
+Another version had more realistic proportions, but showed only part of the globe, centred on the [[Atlantic Ocean]]. ({{DIS|Will You Take My Hand?}}; {{PIC|The Star Gazer}}; {{SNW|Ad Astra per Aspera}})
+
+[[File:The Enterprise crew burst into Khitomer.png|thumb|left|The back wall of the Khitomer Conference]]
+A variant used by the Earth delegation to the [[Khitomer Conference]] omitted the olive branch and instead used a sunrise over a globe with different continents. ({{film|6}})
+
+[[File:United Earth president's shuttle.jpg|thumb|Emblem on the President's shuttle, 3190]]
+In the 32nd century, United Earth used a new emblem consisting of an Atlantic-centred globe with two smaller dark circles to its right, all placed on a larger light circle. The [[United Earth and Titan]] emblem was also in use at this time. ({{DIS|Coming Home}})
+{{clear}}
+
+=== Gallery ===
+<gallery>
+File:United Earth seal.svg|All-continents variant
+File:United Earth logo, 2257.svg|Atlantic-centred variant
+File:Earth delegation logo panel.svg|Sunrise variant
+File:United Earth logo, 2401.svg
+</gallery>
+
+== Appendices ==
+=== Background information ===
+United Earth was first referenced in {{TOS|The Corbomite Maneuver}}, when [[Captain]] [[James T. Kirk|Kirk]] refers to the {{USS|Enterprise|NCC-1701}} as a "United Earth ship", upon hailing the ''[[Fesarius]]''.
+
+In TNG: "Attached", when Dr. Crusher implies 2150 as the year that the last holdout(s) finally joined a unified government on Earth, she refers to simply the "World Government". Her comment, however, gave no indication when said unification began.
+
+According to an unseen ''[[It's Federation Day!]]'' article created for the [[Picard family album]] in {{film|7}}, [[Thomas Vanderbilt]] was the United Earth ambassador to the [[Federation Founding Ceremony]].
+
+The seal of United Earth first appears in {{ENT|Home}}, on a podium Captain Archer speaks at, moments after arriving on Earth, when he and his senior officers are welcomed back after having saved the planet from the Xindi. The idea of devising the United Earth seal and introducing it in "Home" was thought up by the episode's writer, [[Michael Sussman]]. He later recalled, "''They pitched to me that there was going to be a big ceremony and that there'd be a podium with a Starfleet logo on it. My immediate thought was, 'I don't know if that's right.' They haven't just saved Starfleet, they've saved the planet, so shouldn't that be the equivalent of the flag of our nation and our nation is Earth.''" (''[[Star Trek: The Official Starships Collection]]'' issue 82, p. 15)
+
+While considering how the symbol should look, Mike Sussman also questioned who the governors of Earth in the 22nd century would be. "''I found myself asking 'what is the government of Earth like?{{'}}''" he remembered. "''We certainly said in {{e|Broken Bow|the [ENT] pilot}} that the nations of Earth were united but what is the name of the government? Was it the new United Nations? Was it the United Earth? We certainly heard both terms thrown about.''" A passionate [[Trekkie|fan]] of {{s|TOS}}, Sussman was meanwhile aware that, in the earliest episodes of ''[[Star Trek]]'', there are several references to the United Earth Space Probe Agency, as the idea of the Federation hadn't yet been established behind-the-scenes. He also knew that, in the TOS second pilot {{e|Where No Man Has Gone Before}}, there is a styrofoam cup adorned with a symbol that looks like it might represent United Earth. (''[[Star Trek: The Official Starships Collection]]'' issue 82, pp. 15-16)
+
+Deciding precisely how the logo in "Home" should look involved much consideration. "''For a long time, I was actually dreading designing the United Earth logo,''" admitted [[Michael Okuda]], "''because it was such an important thing.''" ({{ENT|The Forge}} [[audio commentary]], [[ENT Season 4 Blu-ray]])
+
+[[File:Faucet, 2265.jpg|thumb|The cup that inspired the United Earth seal]]
+Inspiration came from the aforementioned cup which appears in "Where No Man Has Gone Before" and seems to be decorated with the symbol of United Earth. "''It kind of looked like the UN logo, that said USS ''Enterprise'' and had palm leaves on it,''" Mike Sussman remarked. "''We clearly weren't going to do that logo exactly but I wanted to see that design.''" (''[[Star Trek: The Official Starships Collection]]'' issue 82, p. 16)
+
+As it turned out, Mike Okuda needn't have worried about the task of designing the seal of United Earth. "''When it came time to design,''" he said, "''you suddenly realize, 'Well, you want to point toward the Federation [in design lineage] and you want to show Earth,' so it's actually created very quickly.''" ({{ENT|The Forge}} [[audio commentary]], [[ENT Season 4 Blu-ray]])
+
+Mike Sussman was extremely pleased with how the symbol was introduced. "''To me, it was [a] very moving and emotional moment where Archer is addressing the people of Earth and there is the Earth logo: Earth embraced in the palm leaves just as the Federation logo is the universe in that same kind of graphic,''" he observed. "''I think that logo alone speaks volumes to me about ''Star Trek'' and its ideals and about where we will hopefully go as a species and that is something to [hope] for. To me, it is as hopeful as the image of Earth rising over the moon that the Apollo astronauts photographed.''" (''[[Star Trek: The Official Starships Collection]]'' issue 82, p. 16)
+
+=== Apocrypha ===
+In the {{novel}} ''{{dis|Articles of the Federation|novel}}'', it is revealed that United Earth came into existence in [[2130]], with the signing of a document called the {{mb|Traité d'Unification}} at the {{mb|Place de la Concorde}} in [[Paris]], [[France]]; the Place de la Concorde later becomes the site of the {{mb|Palais de la Concorde}}, the Federation's capitol building. The novel ''[[The Good That Men Do]]'' followed the notion that the last nation to become part of United Earth was Australia.
+
+The short story "Eleven Hours Out" in the anthology ''[[Tales of the Dominion War]]'' indicates that United Earth is a parliamentary system, as an unnamed Prime Minister of United Earth is described as touring the devastated city of [[San Francisco]] after the [[Breen]] attack of [[2375]], along with the [[President of the United States]] and [[Federation President]] (established in a subsequent novel, ''[[A Time to Kill]]'', as {{mb|Min Zife}} of [[Bolarus]]). The novel ''[[Starfleet: Year One]]'' features a character named {{mb|Lydia Littlejohn}}, who served as [[President of United Earth]] during the [[Earth-Romulan War]]. If the apocryphal stories are accepted as being in continuity with one another, this may be an indication that United Earth utilizes both presidential and prime ministerial offices, akin to the systems of the present-day State of Israel or Italian Republic. (In such systems, the President is usually the head of state, and the Prime Minister is the head of government.)
+
+The [[Star Trek: Enterprise (Pocket)|''Star Trek: Enterprise'' novel]] ''[[Last Full Measure]]'' reveals that United Earth was involved in a number of very low-level conflicts with factions on alien planets (not full governments) and a rebellion on [[Mars]] in the years prior to the [[Xindi attack]] of [[2153]]; [[MACO]] forces played a decisive role in those conflicts. United Earth's military is also revealed to have inherited the martial funeral ceremony of flag folding.
+[[File:Resolution 0.jpg|thumb|left|160px|Resolution 0 in 3069]]
+In the [[Star Trek: The Last Starship, Issue 3|third issue]] of [[IDW Publishing]]'s ''[[Star Trek: The Last Starship]]'', United Earth declared its independence from the Federation on [[18 May|May 18th]], [[3069]] following [[The Burn]].
+
+=== External link ===
+* {{mbeta}}
+
+[[cs:Spojená Země]]
+[[de:Vereinigte Erde]]
+[[fr:Terre Unifiée]]
+[[it:Terra Unita]]
+[[ja:地球連合]]
+[[nl:Verenigde Aarde]]
+[[sr:Уједињена Земља]]
+[[Category:Governments]]
+[[Category:Earth]]

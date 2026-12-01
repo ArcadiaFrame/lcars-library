@@ -1,0 +1,77 @@
+id: source.memory-alpha-erica-ortegas
+type: source
+title: 'Memory Alpha: Erica Ortegas'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-erica-ortegas
+    revision_id: 3525660
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Erica Ortegas
+    url: https://memory-alpha.fandom.com/wiki/Erica_Ortegas
+    revision_id: 3525660
+    retrieved: '2026-12-01'
+    pageid: 280116
+    timestamp: '2026-11-09T18:12:41Z'
+    categories:
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain
+        occupation: Flight instructor
+        serial number: SC945-0710ROC
+        status: Active
+        datestatus: '2263'
+        born: May 23, 2233; Barranquilla, Colombia, Earth
+        father: Ortegas' father
+        mother: Ortegas' mother
+        sibling: Fabola Ortegas; Beto Ortegas (brother)
+        actor: Melissa Navia
+    sections:
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - Early postings and assignments
+    - Service aboard the USS Enterprise
+    - '2259'
+    - '2261'
+    - '2262'
+    - Later career
+    - Legacy
+    - Relationships
+    - Alternate timelines
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Erica Ortegas", revision 3525660
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/erica-ortegas.wiki

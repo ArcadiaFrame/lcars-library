@@ -1,0 +1,58 @@
+id: source.memory-alpha-areel-shaw
+type: source
+title: 'Memory Alpha: Areel Shaw'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-areel-shaw
+    revision_id: 3441607
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Areel Shaw
+    url: https://memory-alpha.fandom.com/wiki/Areel_Shaw
+    revision_id: 3441607
+    retrieved: '2026-12-01'
+    pageid: 16181
+    timestamp: '2026-02-23T09:03:04Z'
+    categories:
+    - Humans
+    - Starbase 11 personnel
+    - Starfleet operations personnel
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Attorney, JAG, Starbase 11
+        status: Active
+        datestatus: '2267'
+        mstatus: Unmarried
+        actor: Joan Marshall
+    sections:
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Areel Shaw", revision 3441607
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/areel-shaw.wiki

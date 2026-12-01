@@ -1,0 +1,40 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Tycho IV", revision 3450631. https://memory-alpha.fandom.com/wiki/Tycho_IV?oldid=3450631
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Tycho IV
+| orbital         = Tycho IV.jpg
+| ocaption        = Tycho IV
+| surface         = Tycho IV surface.jpg
+| scaption        = Tycho IV
+| type            = [[Planet]]
+| class           = [[Class M|M]]
+| species         = [[Dikironium cloud creature]]
+| location        = [[Tycho system]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]<br>~1,000 [[light year]]s from [[Argus X]]
+| affiliation     = Non-aligned
+| status          = Habitable
+| datestatus      = 2369
+}}
+
+'''Tycho IV''' was the [[inhabited planets|inhabited]] [[fourth planets|fourth]] [[planet]] of the [[Tycho system|Tycho]] [[star system|system]]. This [[Class M]] planet was located somewhere in the [[Alpha Quadrant|Alpha]] or [[Beta Quadrant]] and was a 1,000 [[light year]]s from [[Argus X]]. This was the [[homeworld]] of the sentient [[dikironium cloud creature]].
+
+Tycho IV was initially visited by the [[Federation]] [[starship]] {{USS|Farragut|NCC-1647}} in [[2257]]. During the [[mission]], the ''Farragut'' crew encountered the planet's native dikironium cloud creature, an encounter that ultimately cost the lives of two hundred men, over half the crew, including the ship's [[commanding officer]] [[Captain]] [[Garrovick]]. [[Lieutenant]] [[James T. Kirk]] experienced [[survivor guilt]] at being one of the lucky half of ''Farragut''{{'}}s crew to leave Tycho alive.
+
+[[File:Tycho IV crater.jpg|thumb|left|Tycho IV after the antimatter explosion]]
+While Kirk hunted the [[creature]] [[year]]s later after encountering it again on [[Argus X]] as captain of the {{USS|Enterprise|NCC-1701}}, he followed up on a hunch which led him to Tycho IV. The creature was preparing to reproduce by fission, into thousands, and had to be stopped. Assisted by [[Ensign]] [[David Garrovick]], the [[son]] of his former captain, he [[beam]]ed down to Tycho IV with an [[antimatter]] [[bomb]], which destroyed the creature, [[crater]]ed the planet, and blasted half its [[atmosphere]] into [[space]]. ({{TOS|Obsession}})
+
+In the [[24th century]], [[Lieutenant Commander]] {{dis|Arlene Fukai|Lieutenant Commander}}, a [[crew]]member aboard the {{USS|Enterprise|NCC-1701-D|-D}}, was born on this non-[[Federation]] [[planet]]. In [[2369]], her planet of origin was listed on the chart "USS ''Enterprise'' Personnel Database", which was seen on [[Jean-Luc Picard]]'s {{PADD}}. ({{TNG|The Chase}}, ''[[okudagram]]'')
+
+In [[2328]], this was the home for the [[Tycho IV Spaceport]]. ({{TNG-R|Inheritance}})
+
+{{bginfo|[[StarTrek.com]] classified Tycho IV as an [[class M|M-class]] planet. ''{{st.com|bl=1|archivedate=20230000000000|database_article/tycho-iv}}''}}
+
+== External links ==
+* {{mbeta}}
+* {{eas|inconsistencies/tos_planets2.htm|Planets in TOS and TOS Remastered|external}}
+
+[[de:Tycho IV]]
+[[fr:Tycho IV]]
+
+[[Category:Planets|Tycho 04]]
+[[Category:Homeworlds]]

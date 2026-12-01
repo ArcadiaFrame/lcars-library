@@ -1,0 +1,106 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Vincent DeSalle", revision 861561. https://memory-beta.fandom.com/wiki/Vincent_DeSalle?oldid=861561
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart1|Michael DeSalle}}
+{{characterbox
+| type = fed
+| family = no
+| Character Name = Vincent DeSalle
+| Image = [[File:DeSalle.jpg|220px|Lieutenant DeSalle]]
+| Icon1 = [[file:uFP 2271.jpg|50px|Starfleet emblem.]] [[file:starfleet 2280s insignia.jpg|65px|Starfleet badge image.]]
+| Nickname = "Tony" DeSalle
+| Species = [[Human]]
+| Gender = male
+| Affiliation = [[Federation]], [[Starfleet]]
+| Occupation = [[officer]], [[Federation Starfleet]]
+| PrevAssign = [[commanding officer]], ''[[Timeship One]]''
+| Assign = [[commanding officer]], {{uSS|Republic|cutter}}
+| Rank = [[captain]]
+| Insignia = [[file:2285 Capt Ep Whi.png|110px|Uniform sleeve insignia image.]]
+}}
+'''Vincent M. DeSalle''' (also known as '''Anton "Tony" DeSalle''') was a male [[Human]] in the [[23rd century]], and a career [[Starfleet]] [[officer]]. DeSalle served as [[assistant chief engineer]] and [[navigator]] aboard the [[Federation]] [[starship]] {{uSS|Enterprise|NCC-1701}} during the mid-[[2260s]].
+
+DeSalle eventually rose to the [[title]] of [[captain]] in his own right, as the [[commanding officer]] of the {{uSS|Republic|cutter}}. ({{e|TOS|The Squire of Gothos|This Side of Paradise|Catspaw}}; {{n|TOS|sub={{st|New Earth}}|Wagon Train to the Stars}})
+
+==Biography==
+DeSalle's [[surname]] indicates his family's origination in a [[French language]] region of [[Earth]]. ({{en|TOS|sub=Star Trek 11|The Squire of Gothos}})
+
+DeSalle assumed command of the ''Enterprise'' when both [[Captain]] [[James T. Kirk]] and [[Commander]] [[Spock]] disappeared on planet [[M-155]]. ({{n|TOS|Strangers from the Sky}})
+He also assumed command when Kirk, Spock, and Scott all investigated on Pyris VII.  ({{n|TOS|Catspaw}})
+
+When the ''Enterprise'' explored [[Quadrant 904]] in the [[year]] [[2267]], [[Lieutenant]] DeSalle was serving as navigator when he witnessed [[Lieutenant]] [[Hikaru Sulu]] and [[Captain]] [[James T. Kirk]] vanish from the bridge shortly after the ship first spotted the [[planet]] [[Gothos]]. [[Spock]] chose DeSalle to lead a [[landing party]] in a search for the missing [[uSS Enterprise (NCC-1701) personnel|crew]]. On Gothos, they met [[Trelane]], who presumed DeSalle to be a [[French]]man, and addressed him in that [[language]]. ({{en|TOS|sub=Star Trek 11|The Squire of Gothos}})
+
+DeSalle later transferred to the {{USS|Columbia|NCC-621}}. ({{n|TOS|The Weight of Worlds}})
+
+By [[2270]], DeSalle returned to the ''Enterprise'' and served as [[Security chief]] for a time, and remained on the ship until the end of its first [[five-year mission]]. ({{n|TOS|Crossroad}})
+
+In [[2272]], [[Commander]] Vincent DeSalle was appointed Captain of ''[[Timeship One]]'', a joint [[Federation Starfleet|Starfleet]]/[[Department of Temporal Investigations|DTI]] prototype [[Timeship|timeship]]. The timeship was decommissioned later that year after a duplicate ''Timeship One'' returned from the future, with its dying crew explaining they went too far and succumbed to [[Hawking radiation]]. ({{n|{{st|DTI}}|Forgotten History}})
+
+By [[2279]], DeSalle attained the rank of [[captain]] and served as the [[commanding officer]] of the {{uSS|Republic|cutter}}. In that year, the ''Republic'' participated in the [[Belle Terre Colonial Expedition]] under the command of [[Admiral]] James T. Kirk. ({{n|TOS|sub={{st|New Earth}}|Wagon Train to the Stars}})
+
+:''The ''[[Star Trek Concordance]]'', the {{rpg|FASA RPG|Cadet's Orientation Sourcebook}} and {{n|TOS|A Choice of Catastrophes}} give "Vincent" as DeSalle's first name.  Other sources have used the names "Michael" and "Anton".''
+
+==Starfleet service record==
+{| class=chart
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| rowspan="2" | {{USS|Enterprise|NCC-1701}} || [[navigator]] || c.[[2264]]-[[2267]] || rowspan="4" | [[lieutenant]] || rowspan="4" align="center" | [[File:Enterprise cmd insignia.jpg|40px]] || [[File:Yel Lt 2266.png|110px|Rank insignia.]]
+|-
+| [[assistant chief engineer]] || [[2267]]-[[2268]] || rowspan="3" | [[File:Red Lt 2266.png|110px|Rank insignia.]]
+|-
+| {{USS|Columbia|NCC-621}} || ||
+|-
+| {{USS|Enterprise|NCC-1701}} || [[chief of security]] || [[2270]] 
+|-
+|  ''[[Timeship One]]'' || rowspan="2" | [[commanding officer]] || [[2272]] || [[commander]] || align="center" |  [[File:Enterprise 2270s cmd insignia.jpg|40px]] || [[File:2270s cmd cmdr.png|110px|Rank insignia.]]
+|-
+| {{uSS|Republic|cutter}} || c. [[2279]] || [[captain]] || align="center" | [[file:starfleet 2280s insignia.jpg|65px|Starfleet badge image.]] || [[file:2285 Capt Ep Whi.png|110px|Uniform sleeve insignia image.]]
+|}
+
+==Appendices==
+===Connections===
+{{uSS Enterprise (NCC-1701) engineering personnel}}
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+{{uSS Republic personnel}}
+{{starfleet captains (2278-2299)}}
+
+===Appearances===
+{{Scroll_box|width=100%|content=
+2264
+* {{n|TOS|Strangers from the Sky}}
+2267
+* {{en|TOS|sub=Star Trek 11|The Squire of Gothos}} (First appearance)
+* {{e|TOS|This Side of Paradise}}
+* {{n|TOS|Provenance of Shadows}}
+* {{e|TOS|Catspaw}}
+2268
+* {{n|TOS|A Choice of Catastrophes}}
+* {{n|TOS|{{nd|Legacy}}}} (''mentioned only'')
+2269
+* {{n|TOS|The Weight of Worlds}} (''mentioned only'')
+2270
+* {{n|TOS|Crossroad}}
+* {{n|TOS|Troublesome Minds}}
+* {{n|TOS|Provenance of Shadows}}
+2272
+* {{n|{{st|DTI}}|Forgotten History}}
+2279
+* {{n|TOS|sub={{st|New Earth}}|Wagon Train to the Stars}}
+2369
+* {{n|TNG|Relics}} (''mentioned only'')
+}}
+
+===External links===
+* {{memoryalpha|Vincent DeSalle}}
+
+{{DEFAULTSORT:DeSalle, Vincent}}
+[[category:Humans]]
+[[category:Humans (23rd century)]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (23rd century)]]
+[[category:Starfleet navigators]]
+[[category:Starfleet engineers]]
+[[category:Starfleet lieutenants]]
+[[category:USS Enterprise (NCC-1701) personnel]]
+[[category:USS Republic personnel]]

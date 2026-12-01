@@ -1,0 +1,69 @@
+id: source.memory-alpha-orion
+type: source
+title: 'Memory Alpha: Orion'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-orion
+    revision_id: 3514171
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Orion
+    url: https://memory-alpha.fandom.com/wiki/Orion
+    revision_id: 3514171
+    retrieved: '2026-12-01'
+    pageid: 10771
+    timestamp: '2026-09-25T17:55:02Z'
+    categories:
+    - Orions
+    - Species
+    redirects_from:
+    - Orion (mirror)
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Orion language
+        planet: Pi³ Orionis system
+        quadrant: Beta Quadrant
+    sections:
+    - History
+    - Physiology
+    - Society
+    - Politics and commerce
+    - Trade entities
+    - Trade contacts
+    - Loss of neutrality
+    - Orions in Starfleet
+    - Technology
+    - Other timelines and realities
+    - Mirror universe
+    - Narada incursion reality
+    - People
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Orion", revision 3514171
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/orion.wiki

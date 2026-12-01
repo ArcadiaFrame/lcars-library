@@ -1,0 +1,86 @@
+id: source.memory-beta-trill
+type: source
+title: 'Memory Beta: Trill'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-trill
+    revision_id: 981328
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Trill
+    url: https://memory-beta.fandom.com/wiki/Trill
+    revision_id: 981328
+    retrieved: '2026-12-01'
+    pageid: 416
+    timestamp: '2026-11-02T01:21:05Z'
+    categories:
+    - Alpha Quadrant races and cultures
+    - Federation races and cultures
+    - Humanoid species
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Races and cultures
+    - Trill
+    redirects_from:
+    - Trillian
+    infobox:
+      template: species
+      fields:
+        type: fed
+        species name: Trill
+        planet: ''
+        affiliation: Federation
+        warp capable: 21st century
+        classification: Humanoid/marsupial
+        environmental: class M planet conditions
+        sexes: male/female
+        blood: red
+        distinctive features: joined race, spots
+    sections:
+    - History and specifics
+    - Biology
+    - Culture
+    - Rituals
+    - History
+    - Civilization
+    - Alternate timelines
+    - Known Individuals
+    - Notable Trill
+    - Appendices
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Trill", revision 981328
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/trill.wiki

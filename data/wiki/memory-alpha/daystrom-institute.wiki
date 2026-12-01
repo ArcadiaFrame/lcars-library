@@ -1,0 +1,121 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Daystrom Institute", revision 3522680. https://memory-alpha.fandom.com/wiki/Daystrom_Institute?oldid=3522680
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar station
+|name              = Daystrom Institute
+|image             = Daystrom Institute of Advanced Robotics logo.png
+|imagecap       = Daystrom Institute of Advanced Robotics logo
+|type                = Research organization
+|affiliation       = {{Federation}}
+|location         = [[Earth]]<br/>[[Sol system]]<br/>[[Sector 001]]<br/>[[Alpha Quadrant]]
+|status            = Active
+|datestatus   = 2401
+}}
+
+The '''Daystrom Institute''', also known as the '''Daystrom Institute of Advanced Robotics''', '''Daystrom Research Institute''', '''Daystrom Institute of Technology''', and '''Daystrom Technological Institute''' (デイストローム先端ロボット工学研究所, or ''Deisutorōmu sentan robotto kōgakukenkyūsho'', in the [[Japanese language]]), was a [[Federation]] research organization that existed as early as the [[23rd century]] and was based in [[Okinawa]], [[Japan]]. ({{DIS|Choose Your Pain}}; {{PIC|Remembrance}}) It was considered a department within [[Starfleet]]. The Institute was named after [[Doctor]] [[Richard Daystrom]], who invented the [[duotronic]] [[computer]] and unsuccessfully attempted to create the first [[multitronic]] computer. The institute employed both Starfleet personnel and civilians who were scientific and research specialists in their fields of study. The movement of Starfleet personnel in and out of this organization was governed by the [[Starfleet Transfer Regulations]]. The institute was divided into divisions (for example, the Cybernetics Division). ({{TOS|The Ultimate Computer}}; {{TNG|The Measure Of A Man|Booby Trap|Data's Day}} ''[[okudagram]]s'')
+
+== History ==
+The Daystrom Institute existed in [[2256]]. At this point, it housed a classified [[database]] that potentially contained information on more lifeforms than the [[Federation database]]. ({{DIS|Choose Your Pain}})
+
+The Institute published two periodicals, the ''[[Journal of Daystrom Institute]]'' and the ''[[Daystrom Institute Journal]]''. On [[stardate]] 41039, two [[physicist]]s working at the Institute, [[Payne]] and {{dis|Miller|physicist}}, investigated the spontaneous transformation of [[tachyon]]s. Their findings supported the hypothesis that tachyon propagation can be described by hybrid-classical interpretations of sub-[[quantum mechanics]]. ({{TNG|Redemption II}} display graphic)
+
+In [[2364]], the Institute was developing a [[tomographic imaging scanner]] capable of [[multiphasic resolution]]. By [[2370]], this device was standard equipment aboard the {{USS|Enterprise|NCC-1701-D|-D}}. ({{TNG|All Good Things...}})
+
+The Institute had several colleges including the Daystrom Institute of Technology, which was located on [[Mars]]. It was attended by [[Leah Brahms]], who earned a [[Doctor of Theoretical Physics]] and wrote the [[thesis]] "[[Higher Order Warp Field Propulsion Applications]]". Upon graduation, as a research assistant for the Institute, she developed protocols for measuring higher order [[subspace distortion]]s and wrote articles for ''[[Scientific Tasmanian]]''. After working at the [[Utopia Planitia Fleet Yards]] for several years, she became a [[Professor of Theoretical Physics]] at the Institute of Technology. ({{TNG|Booby Trap}} display graphic)
+
+[[Commander]] [[Bruce Maddox]] held the [[Associate Chair of Robotics]] at the Daystrom Technological Institute in the mid-[[24th century]]. ({{TNG|The Measure Of A Man}})
+
+There was a Daystrom [[annex]] affiliated with [[Starfleet Research]] on [[Galor IV]], to which [[Vice Admiral]] [[Haftel]] was assigned in [[2366]]. ({{TNG|The Offspring}})
+
+The Institute also included the [[Daystrom Institute Archaeological Council]]. [[Vash]] was offered a post at the Institute by [[Professor]] [[Woo]] after she returned from her journeys with [[Q]] in [[2369]]. ({{DS9|Q-Less}})
+
+Seconds before committing [[suicide]] by piloting his [[shuttlecraft]] into [[Epsilon 119]], [[Gideon Seyetik]] asked [[Benjamin Sisko]] to send his [[obituary]] to the Daystrom Institute for publication. ({{DS9|Second Sight}})
+
+In [[2378]], when [[The Doctor]]'s [[holomatrix]] was in danger of decompiling, he requested that [[Captain]] [[Kathryn Janeway]] donate his [[mobile emitter]] to the Institute for study. ({{VOY|Renaissance Man}})
+
+[[File:Daystrom Institute, 2381.jpg|thumb|The Daystrom Institute in Okinawa, 2381]]
+An area of the Daystrom Institute was dedicated to [[Self-Aware Megalomaniacal Computer Storage]], where [[evil computer]]s could be safely contained and studied by [[roboticist]]s. In [[2381]], [[Ensign]]s [[Brad Boimler]] and [[Beckett Mariner]] of the {{USS|Cerritos}} delivered [[AGIMUS]] to this facility. [[Peanut Hamper]] was later delivered there, and formed a [[friendship]] with AGIMUS. They were later visited at the institute by newly-promoted [[Lieutenant jg]]s Boimler and [[D'Vana Tendi]], both of whom were sent to gather new intel regarding an [[Nova One|unknown starship]] that had been attacking the [[vessel]]s of various [[species]]. ({{LD|Where Pleasant Fountains Lie|A Mathematically Perfect Redemption|A Few Badgeys More}})
+
+In [[2384]], [[The Doctor]] offered to contact the Daystrom Institute to build [[Zero]] a new [[containment suit]] with sensory inputs. However, Zero instead opted to have their friend [[Jankom Pog]] do it. ({{PRO|Ascension, Part I}})
+
+''In an [[Anti-time future|alternate future]], Leah Brahms had become the director of the Institute.'' ({{TNG|All Good Things...}})
+
+[[File:Daystrom Institute, 2399.png|thumb|left|The Daystrom Institute in Okinawa, 2399]]
+In the late 24th century, [[synthetic]] [[android]]s that were ultimately responsible for the [[attack on Mars]] were created at the Daystrom Institute's [[Division of Advanced Synthetic Research]]. The [[Ban on synthetics|ban]] on the creation of synthetic lifeforms following this attack resulted in a hollowing out of the Division's staff, who were thereafter limited to theoretical and simulation-based work. Dr. [[Agnes Jurati]] was one of the few researchers remaining in this division. ({{PIC|Remembrance}})
+
+[[File:Daystrom Institute interior.jpg|thumb|Okinawa campus interior, 2399]]
+[[Dahj Asha]] was accepted as a research fellow at the Daystrom Institute in [[artificial intelligence]] and [[quantum consciousness]], an event she celebrated with her boyfriend prior to being attacked by [[Romulan]] [[assassin]]s. ({{PIC|Remembrance}})
+
+In [[2401]], Daystrom Institute developed [[experiment]]al [[quantum tunneling]] [[technology]] at an off-site [[Daystrom Station|station]], although it was [[Theft|stolen]] by [[terrorist]]s and used to destroy the [[Starfleet Recruitment]] [[building]] on [[M'talas Prime]]. ({{PIC|The Next Generation}})
+
+== Personnel ==
+* {{revname|Dahj|Asha}}
+* {{revname|Leah|Brahms}}
+* {{revname|Agnes|Jurati}}
+* {{revname|Bruce|Maddox}}
+* [[Miller]]
+* [[Payne]]
+{{see-list|Daystrom unnamed 000||unnamed Daystrom Institute personnel}}
+
+== Locations ==
+* [[Daystrom Station]]
+* [[Earth]]
+** [[Okinawa]]
+*** Daystrom Institute of Advanced Robotics
+* [[Galor IV]]
+** an [[annex]]
+* [[Mars]]
+** Daystrom Institute of Technology <!-- the [[Leah Brahms]] article claims this; I can't find the proof but it seems likely, considering she lives on Mars and works at Utopia Planitia while being a professor at the DIoT -->
+
+== Divisions ==
+* [[Daystrom Institute Archaeological Council]]
+* [[Division of Advanced Synthetic Research]]
+* [[Self-Aware Megalomaniacal Computer Storage]]
+* [[Theoretical Propulsion Group]]
+
+== Publications ==
+* ''[[Daystrom Institute Journal]]''
+* ''[[Journal of Daystrom Institute]]''
+
+{{bginfo|The ''[[Daystrom Institute Proceedings]]'' were mentioned in {{e|Redemption II}} but removed in the [[remaster]].}}
+
+== Awards ==
+* [[Daystrom Award]]
+* [[Daystrom Prize]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{PIC}}
+** {{e|Remembrance}} ([[PIC Season 1|Season 1]])
+** {{e|The End is the Beginning}}
+** {{e|Nepenthe}}
+* {{LD}}
+** {{e|Where Pleasant Fountains Lie}} ([[LD Season 2|Season 2]])
+** {{e|A Mathematically Perfect Redemption}} ([[LD Season 3|Season 3]])
+** {{e|A Few Badgeys More}} ([[LD Season 4|Season 4]])
+</div>
+
+=== See also ===
+* [[Daystrom Conference Room]]
+
+=== Background information ===
+The identity of this Institute as a department of Starfleet was derived from the regulations that were seen in the extended version of "The Measure Of A Man". Starfleet logos were also occasionally seen on campus, such as on Jurati's cup in "Remembrance". Nevertheless, the Institute's researchers were usually civilians.
+
+Information on Payne-Miller's experiment was mentioned in the new text that replaced the original text in the remastered episode "Redemption II".
+
+It was suggested in "All Good Things..." that the Daystrom Institute might be located on [[Rigel III]] or at least in the [[Rigel system]], as Leah Brahms, the new director in the alternate future, was living on that planet with her family.
+
+Two letters for [[Jean-Luc Picard]] from this institute had letterheads imprinted "Daystrom Institute for Advanced Studies". It was suggested in one of the letters that the Daystrom Institute formed the [[Committee for Quadcentenial]] (sic) for celebrating the ''[[Apollo 11]]'' moon landing in 2369. These letters were prepared for the [[Picard family album]], but did not make it on screen.
+
+=== External link ===
+* {{mbeta}}
+[[de:Daystrom-Institut]]
+[[nl:Daystrom instituut]]
+[[es:Instituto Daystrom]]
+[[Category:Research organizations]]
+[[Category:Starfleet schools]]
+[[Category:Federation Starfleet agencies]]
+[[Category:Deleted and unused material in background]]
+[[Category:Prisons and penal colonies]]

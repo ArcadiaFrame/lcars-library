@@ -1,0 +1,96 @@
+id: source.memory-alpha-california-class
+type: source
+title: 'Memory Alpha: California class'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-california-class
+    revision_id: 3493851
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: California class
+    url: https://memory-alpha.fandom.com/wiki/California_class
+    revision_id: 3493851
+    retrieved: '2026-12-01'
+    pageid: 258058
+    timestamp: '2026-07-16T18:18:00Z'
+    categories:
+    - Federation starship classes
+    redirects_from:
+    - Cali class
+    - USS Saticoy
+    infobox:
+      template: Sidebar starship class
+      fields:
+        name: California class
+        tab1: Prime
+        tab2: Terran
+        t1image: USS Cerritos in space.png
+        t2image: ISS Cerritos.png
+        t1caption: Forward view
+        t1owner: United Federation of Planets
+        t2owner: Terran Empire
+        t1operator: Starfleet
+        t1type: Support ship
+        t1decks: At least 20
+        t1speed: Warp 8
+        t1active: 2380s
+        t2active: 2380s
+        t1armament: Phaser arrays; Photon torpedoes
+        t2armament: Phaser arrays; Photon torpedoes
+        defenses: Deflector shields
+        t2image2: ISS Cerritos MSD.jpg
+        t2caption2: Master systems display
+        t1image2: California class MSD.jpg
+        t1caption2: Master systems display
+        t1image3: California class starship Eureka logo.svg
+    sections:
+    - History
+    - Technical data
+    - Physical arrangement
+    - Propulsion systems
+    - Tactical systems
+    - Interior design
+    - Main bridge
+    - Ready room
+    - Conference rooms
+    - Main engineering
+    - Shuttlebays
+    - Repair bay
+    - Storage bay
+    - Hydroponics bay
+    - Transporter room
+    - Sickbay
+    - Brig
+    - Recreation facilities
+    - Crew quarters
+    - Sonic showers
+    - Alternate reality configurations
+    - Ships in class
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "California class", revision 3493851
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/california-class.wiki

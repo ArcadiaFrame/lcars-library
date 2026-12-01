@@ -1,0 +1,78 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Roger Korby", revision 3515293. https://memory-alpha.fandom.com/wiki/Roger_Korby?oldid=3515293
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler|SNW}}
+{{Sidebar individual
+|image         = Roger Korby file photo.jpg
+|caption       = Dr. Roger Korby ca. 2261
+|image2        = Roger Korby, 2261.png
+|caption2      = Roger Korby on the Enterprise in 2261.
+|species       = [[Human]]
+|occupation    = [[Archaeologist]]
+|status        = [[Deceased]]
+|died          = 2261,<br>[[Exo III]]
+|datestatus    = 2261
+|mstatus       = [[Engagement|Engaged]]
+|partner       = [[Christine Chapel]] ([[fiancée]])
+|actor         = [[Michael Strong]]<br>[[Cillian O'Sullivan]]<br>{{dis|Luna|animal performer}} (as a dog)
+}}
+{{aquote|Roger is a very determined man. He'd find a way to live.|Christine Chapel|2266|What Are Little Girls Made Of?}}
+
+[[Doctor|Dr.]] '''Roger Korby''' was a renowned [[male]] [[Human]] [[scientist]] and [[professor]] who lived during the mid-[[23rd century]]. He was the ex-[[fiancée]] of [[Christine Chapel]].
+
+== Biography ==
+=== Early career ===
+Described by [[Joseph M'Benga]] as the "''[[Louis Pasteur|Pasteur]] of [[archaeological medicine]]''", Korby enumerated three [[principle]]s that were considered foundational to the [[field of study|field]]:
+# "''[[Medicine]] is always ancient and new, as [[culture]]s' understanding of what medicine is changes over [[time]].''"
+# "''The keys to solving our toughest medical problems are often found by looking backward.''"
+# "''As a result, archaeological medicine is as much a study of [[history]] as it is of [[science]].''" ({{TOS|What Are Little Girls Made Of?}}; {{SNW|Charades}})
+
+He was also known to have researched and published papers regarding molecular memory and corporeal transference among forgotten technologies, both of which are seen as aspects toward resurrection and reincarnation through technology means. ({{SNW|Through the Lens of Time}})
+
+Korby's [[translation]]s of [[medical record]]s found in ruins on {{dis|Orion|planet}} revolutionized [[Federation]] [[immunology|immunological]] techniques in the 23rd century. These were required [[reading]] at [[Starfleet Academy]]. He taught that "''freedom of movement and choice produced the [[Human]] [[soul|spirit]]''". ({{TOS|What Are Little Girls Made Of?}})
+
+In [[2260]], Korby sent a message to [[Christine Chapel]] aboard the {{USS|Enterprise|NCC-1701}} informing her of her acceptance into his fellowship. ({{SNW|Subspace Rhapsody}})
+
+[[File:Korby as a dog.png|thumb|Korby turned into a dog]]
+In [[2261]], Korby arrived on the {{USS|Enterprise}} with Chapel for [[Federation Day]] at the end of her fellowship and they surprised the crew with the revelation that they were now dating. When the crew fell under the spell of [[Trelane]], [[Spock]] and Korby managed to break out of it, but were unable to free the rest of the crew. Trelane threatened the crew to get Spock to go through with marrying Chapel, even transforming Korby into a dog, but was forced to relent when [[Q|his father]] showed up. When Spock questioned Trelane's motivations, he explained that he had seen Korby digging in the dirt on [[Vadia IX|''"the old homeworld."'']] Trelane had found Korby annoying for how "handsome, smart and perfect" he was, which Spock admitted made perfect sense. ({{SNW|Wedding Bell Blues}})
+
+A few months later, Korby and Nurse Chapel conducted excavations on Vadia IX and found evidence that the [[M'Kroon]] were the direct descendants of an ancient, highly advanced [[civilization]] capable of traveling across multiple [[Galaxy|galaxies]], and who claimed to have discovered [[immortality]]. The [[M'Kroonian alphabet]] shared similarities with an older [[language]] found on distant worlds such as [[Polaris XII]] and [[Praetorian]]. ({{SNW|Through the Lens of Time}})
+
+Christine Chapel became Korby's [[fiancée]] sometime between [[2262]] and [[2263]]. ({{SNW|Tomorrow's Enterprise}}; {{TOS|What Are Little Girls Made Of?}})
+
+=== Exo III ===
+Later in 2261, Korby led an expedition to [[Exo III]], where he was badly [[injury|injured]] by [[exposure]] to the [[planet]]'s bitterly cold [[temperature]]s. He lived long enough to discover an underground ancient [[android]] [[civilization]] there. Using their techniques, he constructed an android body into which he transferred his consciousness. His ruined corporeal form [[death|expired]] that year, but his consciousness survived for over five more years as {{dis|Roger Korby|android|an android}}. ({{TOS|What Are Little Girls Made Of?}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS|What Are Little Girls Made Of?}} {{small|(file photo)}}
+* {{SNW}}
+** {{e|Wedding Bell Blues}}
+** {{e|Through the Lens of Time}}
+** {{e|Four-and-a-Half Vulcans}}
+** {{e|New Life and New Civilizations}}
+</div>
+
+=== Background information ===
+Roger Korby was played by actor [[Michael Strong]] in {{s|TOS}} and [[Cillian O'Sullivan]] in {{s|SNW}}, as well as {{dis|Luna|animal performer}} during his transformation into a dog in {{SNW|Wedding Bell Blues}}.
+
+When Korby's image was introduced in the script of "What Are Little Girls Made Of?", he was referred to as "an intelligent-looking, but strong-faced man in his late-forties, with a self-assured and commanding presence himself." The cast list called him "Robert Korby", while the rest of the script called him Roger. {{el|leethomson.myzen.co.uk/Star_Trek/1_Original_Series/Star_Trek_1x08_-_What_Are_Little_Girls_Made_Of.pdf}}
+
+On his archival picture, as shown on [[Spock]]'s [[science station]] video screen, Korby was wearing a turtleneck Starfleet uniform shirt left over from the two pilots.
+
+=== Apocrypha ===
+The ''[[Star Trek: New Visions]]'' "[[The Survival Equation]]" comic reveals that [[Andrea]]'s features were patterned after a member of Korby's crew, {{mb|Andrea Milton}}, who had died before the events of "What Are Little Girls Made Of?".
+
+=== External links ===
+* {{Mbeta}}
+
+{{DEFAULTSORT:Korby, Roger}}
+
+[[de:Roger Korby]]
+[[es:Roger Korby]]
+[[fr:Roger Korby]]
+[[it:Roger Korby]]
+[[Category:Humans]]
+[[Category:Scientists]]
+[[Category:Professors]]

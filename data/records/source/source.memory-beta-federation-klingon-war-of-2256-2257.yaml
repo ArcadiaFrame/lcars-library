@@ -1,0 +1,67 @@
+id: source.memory-beta-federation-klingon-war-of-2256-2257
+type: source
+title: 'Memory Beta: Federation-Klingon War of 2256-2257'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-federation-klingon-war-of-2256-2257
+    revision_id: 936067
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Federation-Klingon War of 2256-2257
+    url: https://memory-beta.fandom.com/wiki/Federation-Klingon_War_of_2256-2257
+    revision_id: 936067
+    retrieved: '2026-12-01'
+    pageid: 115382
+    timestamp: '2025-07-05T09:50:09Z'
+    categories:
+    - Conflicts
+    - Federation conflicts
+    - Klingon conflicts
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from websites
+    - Memory Beta stubs (events)
+    redirects_from:
+    - Federation-Klingon War (2256-57)
+    - Federation-Klingon War of 2256
+    - T'Kuvma's War
+    sections:
+    - History
+    - Background
+    - '2256'
+    - Opening battles
+    - '2257'
+    - Aftermath
+    - Appendices
+    - Connections
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Federation-Klingon War of 2256-2257", revision 936067
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/federation-klingon-war-of-2256-2257.wiki

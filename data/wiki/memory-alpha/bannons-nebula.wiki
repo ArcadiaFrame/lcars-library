@@ -1,0 +1,30 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Bannon's Nebula", revision 3524571. https://memory-alpha.fandom.com/wiki/Bannon's_Nebula?oldid=3524571
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Bannon's Nebula
+| image           = Bannon's Nebula.jpg
+| caption         = Bannon's Nebula
+| type            = [[Nebula]]
+| class           = [[Emission nebula]]
+| status          = Intact
+| datestatus      = 3196
+| location        = [[Alpha Quadrant]]
+}}
+
+'''Bannon's Nebula''' was an [[emission nebula]] located at [[coordinates]] 3372/5818 in the [[Alpha Quadrant]]. It had a complex structure with a [[density]] of 7.4{{exp|3}} per [[cubic centimeter]] and a core {{dis|radius|geometry}} of 8.3 [[light year]]s. The nebula was a [[stellar nursery]] and rich in [[deuterium]].
+
+== History ==
+In [[2259]], [[Starfleet]] constructed [[Bavali Station]] inside the nebula, then at the frontier of known space. This [[deuterium]] [[refinery]] was expected to anchor exploration of the regions beyond and counter the [[Gorn]] presence nearby. Due to delays in its completion, the {{USS|Enterprise|NCC-1701}} and {{USS|Farragut|NCC-1647}} were assigned to expedite the process. [[Ensign]] [[Nyota Uhura]] discovered that the nebula was inhabited by [[extradimensional lifeform]]s bonded to deuterium [[atom]]s, who were obstructing the refinery's activation as they were being killed by Starfleet's deuterium extraction operations. At her urging, the ''Enterprise'' and ''Farragut'' released all the deuterium they had collected and destroyed the station. ({{SNW|Lost in Translation}})
+
+== Stellar cartography ==
+{{map|Section 31 map|Bannon's Nebula on a star chart}}
+On [[stardate]] 1292.4, the location of Bannon's Nebula was labeled on a [[star chart]] used during a [[Section 31]] {{dis|Alpha Team|Section 31}} [[briefing]]. ({{film|14}})
+
+In [[3195]], this nebula's position was labeled on a [[Federation]] star chart which was displayed on the [[bridge]] of the {{USS|Athena}}. ({{SA|Come, Let's Away}})
+
+In [[3196]], during the [[Omega-47]] crisis, the location of Bannon's Nebula was depicted on star charts and readouts used across several locations on the {{USS|Athena}} to locate, monitor, and respond to the [[Omega-47 mine]]s laid by the [[Venari Ral]]. This nebula was outside the affected region. ({{SA|300th Night|Rubincon}})
+
+{{bginfo|This nebula was named in honor of [[Melissa Navia]]'s late partner Brian Bannon. ''{{twitter|melissaCnavia/status/1679702118997925893}}''}}
+
+[[Category:Nebulae]]

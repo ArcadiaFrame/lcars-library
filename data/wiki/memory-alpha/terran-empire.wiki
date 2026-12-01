@@ -1,0 +1,177 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Terran Empire", revision 3528775. https://memory-alpha.fandom.com/wiki/Terran_Empire?oldid=3528775
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror}}
+{{sidebar government
+|name               = Terran Empire
+|image              = Terran Empire flag.svg
+|caption            = The Flag of the Terran Empire
+|image2             = Terran Empire insignia, 2260s.svg
+|caption2           = The official emblem of the Terran Empire (2260s)
+|founded            = Prior to [[2063]]
+|dissolved          = between [[2324]] and c.2360 {{small|(restored between [[2375]] and [[2384]])}}
+|location           = [[Mirror universe]]
+|capital            = {{mu|Earth}}
+|head of state      = [[Terran emperor|Emperor]]
+|head of government = {{dis|High Chancellor|Terran}}
+|major species      = {{mu|Terran}}
+|intelligence       = [[Imperial Intelligence]]
+|military           = {{mu|Starfleet}}, {{mu|MACO}}
+|currency           = [[Terran Imperial credit]]
+}}
+{{Prime disambiguation|United Federation of Planets}}
+{{disambiguation|Q's alternate timeline|Confederation of Earth}}
+{{split|Talk:Imperial Starfleet}}
+{{aquote|Terran strength is born out of pure necessity. Because they live in constant fear, always looking for the next knife aimed at their back. Their strength is painted rust. It's a facade.|Michael Burnham|2256|Despite Yourself}}
+
+The '''Terran Empire''' was a repressive, totalitarian interstellar [[government]] dominated by the {{mu|Terran}}s from {{mu|Earth}}, locally named Terra by the 23rd century, in the [[mirror universe]]. The Empire ruled by terror, its {{mu|Starfleet|Imperial Starfleet}} acting as its iron fist. In the Imperial Starfleet, [[officer]]s often [[promote]]d themselves by killing superiors that did not follow the rules of the Empire. [[Torture]] was a common form of [[interrogation]] and discipline. ({{ENT|In A Mirror, Darkly}}; {{TOS|Mirror, Mirror}})
+
+== Culture ==
+{{Aquote|We're mostly untroubled by pesky motivations. Except for [[revenge]]. We do like that one."<br>"It seems you've created an empire based on the maxim 'because we feel like it'.|{{mu|Philippa Georgiou}}''' and '''[[Kovich]]|3189|Die Trying}}
+Going by rebellion sources, the culture of the Empire was [[fascist]]ic, described as oppressive, [[racist]] and [[xenophobic]], predicated on an unconditional hatred and rejection of anything and everything "other". Michael Burnham summarized this information by identifying the Empire as the antithesis of the [[United Federation of Planets]] in every way. ({{DIS|Despite Yourself}})
+
+Humans of the prime universe could be violent, but violence was so ingrained in Terran culture that it self-propagated as an evolutionary survival mechanism, resulting in a strength that Michael Burnham described as "painted rust" &ndash; a facade hiding mutual fear between target and potential killer. From what she had heard of the Terran Empire, [[Katrina Cornwell]] came to the conclusion that, on the basis that prime universe Humans would be unaccustomed to the barbarism commonplace on Terran starships, the prime universe's [[Gabriel Lorca]] could not have survived his trip to the mirror universe. ({{DIS|Despite Yourself|The War Without, The War Within}})
+
+{{mu|Philippa Georgiou}} claimed that the only motivation Terrans had for any given action was [[revenge]]. ({{DIS|Die Trying}})
+
+=== Religion ===
+During a debrief at [[Starfleet Headquarters]] in the [[32nd century]], the former [[Terran emperor]], {{mu|Philippa Georgiou}}, revealed that an alternate [[First Contact Day]] was celebrated in the Terran Empire as a Holy Day, commemorating {{mu|Zefram Cochrane}}'s successful repulse of the first wave of a [[Vulcan]] invasion and the acquisition of Vulcan technology which was used to establish the Empire as a space-faring power. ({{DIS|Die Trying}}) She also claimed that an emperor's victims became their servants in the afterlife. ({{DIS|Terra Firma, Part 1}})
+
+{{bginfo|A deleted scene from {{ENT|In A Mirror, Darkly}} would have depicted [[Commander]] {{mu|Jonathan Archer|Archer}} invoking the blessings of "the gods". Considering the heavy parallels with the [[Roman Empire]], these Gods may be the Greco-Roman Classical Pantheon.}}
+
+== History ==
+=== Early history ===
+In [[2155]], [[Commander]] {{mu|Jonathan Archer}} stated that the Empire had existed for "centuries". ({{ENT|In A Mirror, Darkly}}) One of the Empire's early [[space|outer space]] conquests was a landing on Terra's [[moon]], [[Luna]], where it planted its flag. ({{ENT|In A Mirror, Darkly|In A Mirror, Darkly, Part II}} [[Star Trek: Enterprise opening title sequences|opening credits]])  Millennia ago, Terrans abandoned ideals such as freedom, equality and co-operation as they found them to be, in Georgiou's words, "destructive ideals that fuel rebellions". ({{DIS|Vaulting Ambition}})
+
+{{bginfo|The precise historical origin of the Empire is unclear. If the opening credits of the two {{s|ENT}} mirror universe episodes are any indication, the time of the Empire's formation can be pushed back at least to the age of sail (roughly 1571 &ndash; 1862 in our universe).|A scene cut from {{e|In A Mirror, Darkly}} had Archer invoking the [[blessing]]s of "the [[god]]s", hinting that the Empire may be a continuation of or successor to the [[Roman Empire]]. {{mu|Marlena Moreau}} mentioning [[James T. Kirk|Kirk]] becoming a "Caesar" would add support to this notion, as may the fact that "Terra" is the Latin word for "Earth". Further evidence is 23rd century Emperor {{mu|Philippa Georgiou}} receiving the explicitly Roman-influenced, Latin title "Philippa Georgiou Augustus Iaponius Centarius" and {{mu|Paul Stamets}} describing her as a "daughter of [[Rome]]" in {{e|Terra Firma, Part 1}}.|The salute used by officers (closing the fist over the heart and then extending the arm in front, saying, "''Long live the Empire''") is also reminiscent of the Roman soldiers' and [[gladiator]]s' salute to [[Caesar]].}}
+
+{{bginfo|Indirect support for the idea that the Empire had a relatively "ancient" origin may be found in a statement made by the {{mu|Phlox}} in "In a Mirror, Darkly, Part II". In that episode, he revealed that, although he had found significant differences between the great historical works of literature in the mirror universe and those of the prime universe, he had discovered an exception in Shakespeare, Phlox expressing that the works of Shakespeare were "equally grim in ''both'' universes."|Additionally, {{mu|Philippa Georgiou}} in the {{s|DIS}} episode "Vaulting Ambition" stated that the ideals of equality, freedom, and compassion were "delusions Terrans shed millenia ago."}}
+
+=== 21st century ===
+Humanity's [[first contact]] with an [[alien]] [[species]] in the mirror universe began exactly as it did in the traditional universe. Upon detecting {{mu|Zefram Cochrane}}'s [[warp signature]], the [[Vulcan]] scout ship ''{{mu|T'Plana-Hath}}'' landed in [[Bozeman]], [[Montana]], to make first contact with Humanity. Instead of welcoming the Vulcans in a spirit of friendship and understanding, the mirror Cochrane killed the first Vulcan to set [[foot]] on Terran [[soil]] with a [[shotgun]], as he and his fellow Terrans boarded and ransacked the Vulcan ship after killing the [[first officer]] also. According to mirror Archer, the Vulcan first contact was considered a prelude to invasion.
+
+Instead of the Vulcans gradually releasing technology to Terra over time, the Terran Empire applied the stolen Vulcan technology to a policy of aggressive interstellar expansion. Because of this, the Empire was able to engage in technological research and development considerably earlier than its United Earth counterpart in the prime universe. ({{ENT|In A Mirror, Darkly}})
+
+=== 22nd century ===
+By the [[2150s]], the Terran Empire had already conquered the [[Vulcan]]s, [[Denobulan]]s, [[Andorian]]s, [[Aenar]], [[Orion]]s, and [[Tellarite]]s and had launched attacks against the [[Klingon]]s, [[Rigelian]]s, and [[Xindi]]. The [[flagship]] of the Empire, the {{ISS|Enterprise|NX-01}}, under the command of [[Captain]] [[Maximilian Forrest]], had a much more racially-diverse crew than its prime-universe counterpart, with numerous Vulcans and Tellarites serving as [[crew]] members.
+
+Due to the rapid initial expansion made possible by the captured Vulcan technology, the Empire's hold on its territories was initially weak. By [[2155]], some of the worlds conquered by the Terrans were beginning to rebel against Terran rule, leading to a [[Terran Empire rebellion|long-running conflict]], and after a disastrous defeat at [[Tau Ceti]], the Empire came to the brink of collapse. [[Propaganda]], however, conveyed the message that things were going in the Empire's favor and that the war would be over soon.
+
+In that year, the {{USS|Defiant|NCC-1764}}, a [[Federation]] ship launched in the [[23rd century]] of a [[parallel universe]], was reported in [[Tholian]] space. The first officer of the ISS ''Enterprise'', Commander Archer, reviewed this report and proposed a bold surgical strike at [[Tholian asteroid dock|an asteroid base]] at which the Tholians were keeping the ''Defiant''. Archer's proposal was quickly rejected by Forrest, causing Archer to [[mutiny]] against his captain and take control of ''Enterprise'' to retrieve the ''Defiant'' so its technology could be utilized against the rebellion. ''Enterprise'' traveled to the base and dispatched a [[boarding party]] to gain all information they could about the ship, and destroy it to prevent the Tholians from being able to use it. Unfortunately, during the retrieval operation, the Tholians attacked ''Enterprise'' and destroyed it, stranding the boarding party aboard the ''Defiant''. ({{ENT|In A Mirror, Darkly}})
+
+[[File:Emperors Eyes Only - Background on Mirror Universe PADD.jpg|thumb|The truth about interphasic space and the origin of the ''Defiant'' remained classified for "Emperor's Eyes Only" into the mid-23rd century.]]
+Following the destruction of the ISS ''Enterprise'' and the death of Captain Forrest, Commander Archer and his [[away team]] commandeered the USS ''Defiant''. They proceeded to destroy the Tholian [[hangar]] in which the ship was being held and rescued a number of former [[ISS Enterprise (NX-01) personnel|''Enterprise'' crewmembers]], including {{mu|Hoshi Sato}}, after apparent consideration of leaving their comrades stranded. Archer made a rendezvous with the {{ISS|Avenger}}, the flagship of [[Admiral]] {{dis|Black|Admiral}}. Archer vaporized the admiral and took command of both vessels.
+
+However, this coincided with Commander {{mu|T'Pol}} and Crewman {{mu|Soval}} leading the other non-Human crewmembers on board the ''Avenger'' in a mutiny aboard the ship. They attacked the ''Defiant'' in hopes of destroying it but the mutiny itself was destroyed after Commander {{mu|Charles Tucker III}} reinitialized power systems that Phlox had attempted to disable. Commander Archer, acting as captain, then set a direct [[course]] for Terra, where he intended to declare himself [[Terran emperor|Emperor]] of the Terran Empire. However, Hoshi Sato [[poison]]ed him with the assistance of his [[captain's personal guard|bodyguard]], {{mu|Travis Mayweather}}. The two then took control of the ''Defiant'', and upon arriving at Terra, Sato declared herself [[Terran emperor|Empress]]. ({{ENT|In A Mirror, Darkly, Part II}})
+
+{{bginfo|It remains unclear as to whether Sato actually established herself as Empress, or if the ''Defiant'' played any further role in the mirror universe. However, the novella "[[Age of the Empress]]" follows Sato as she establishes herself using the power of the vessel.|According to ''Star Trek: Discovery'' screenwriter Jordon Nardino, Hoshi Sato became Empress, and "Iaponius is Latin for Japanese. This (in my fever dream) is a title Hoshi Sato adopted when she named herself Empress, to honor her homeland. (''{{'}}After Trek' Gives Details On Georgiou's Meal, Mirror Stamets, Terran Empire History And More''; ''{{TrekMovie.com|2018/01/22/after-trek-gives-details-on-georgious-meal-mirror-stamets-terran-empire-history-and-more/}}'')|On the topic of whether or not future Emperor Philippa Georgiou was decended to Hoshi, Nardino stated in several tweets that "''Hoshi was Empress. 100 years later, Georgiou is Emperor. Georgiou took one of Hoshi's titles as her own to connect them. So Hoshi's legacy as Empress must be good and Georgiou must either be connected to her in a chain of succession or might want to create that connection... But they have different ethnic backgrounds. Hoshi is Japanese, Philipa is Chinese-Malaysian. So I don't think it's likely Philipa is a direct descendant like a great-grandchild. Cousins is possible. More likely though... whoever inherited Hoshi's throne was someone she adopted as a child & heir, the way most Roman emperors did. And that Emperor adopted his/her heir, and so on, until we get to Georgiou. And she is proud of the connection and flaunts it with the title Iaponius. But... it's not canon until it's on screen so that's just one writer's opinion.''" (''{{'}}After Trek Gives Details On Georgiou's Meal, Mirror Stamets, Terran Empire History And More''; ''{{TrekMovie.com|2018/01/22/after-trek-gives-details-on-georgious-meal-mirror-stamets-terran-empire-history-and-more/}}'')}}
+
+At some point between 2155 and the 2250s, the symbol of the Empire appears to have been altered. The earlier symbol closely resembled that of the United Earth government, depicting all of Terra's continents, though replacing a laurel of peace with an aggressive sword. However, by the mid-[[23rd century]], the symbol, while remaining essentially the same, had a mirrored globe and what seemed to be an inverted delta in the background. ({{ENT|In A Mirror, Darkly, Part II}}; {{DIS|Despite Yourself}})
+
+=== 23rd century ===
+[[File:Terran Empire insignia, 2250s.png|thumb|right|100px|Terran emblem in 2256]]
+By the mid-[[23rd century]], the Terran Empire had conquered much of known space. However, it continued to be resisted by an alliance of non-Human species, including [[Vulcan]]s, [[Andorian]]s, and [[Klingon]]s. Furthermore {{mu|Gabriel Lorca}} of the {{ISS|Buran}} attempted a failed ''[[coup]]'' against [[Terran emperor|Emperor]] {{mu|Philippa Georgiou}}. By [[2256]] or [[2257]] Starfleet engaged a rebel fleet at [[Porathia system|Porathia]]. ({{DIS|Despite Yourself}})
+
+The same year, the [[Imperial Intelligence]] located the headquarters of the resistance on [[Harlak]], which was destroyed by the {{ISS|Charon}}. ({{DIS|The Wolf Inside}})
+
+In 2257, Lorca was able to resume his ''coup'' against Georgiou, having escaped the mirror universe and manipulated his way back with a Federation starship, the {{USS|Discovery}}. For a while, the ''coup'' was successful, but ''Discovery'' had been informed that Lorca was Terran by the prime [[Michael Burnham]], who Lorca had become obsessed with due to his relationship with {{mu|Michael Burnham|the mirror Burnham}}, and ''Discovery'' defeated Lorca. However, although Lorca was killed, not only was Georgiou deposed, but the ''Charon'' had been destroyed, and she had been brought to the prime universe, resulting in a power vacuum. ({{DIS|Vaulting Ambition|What's Past Is Prologue|The War Without, The War Within}})
+
+Not long after this, the symbol was changed yet again, returning to its delta-less version and, this time, depicting only the continents of Terra's western hemisphere.
+
+Eventually, the power vacuum was filled. The Empire encountered a [[Gorlan]] uprising, to which the {{ISS|Enterprise|NCC-1701}}, captained by {{mu|James T. Kirk}}, responded with the destruction of the rebels' home planet. Other feats of Captain Kirk by [[2264]] included the execution of five thousand [[colony|colonists]] on [[Vega IX]] and the annihilation of all remaining inhabitants of [[Talos IV]]. In 2267, the Empire coveted the [[dilithium]] reserves of the [[Halkan homeworld]] and Kirk interceded to demand [[mining]] rights on behalf of the Empire.
+
+In that year, crewmembers of the ISS ''Enterprise'', including Captain Kirk, accidentally switched places with their prime universe counterparts of the {{USS|Enterprise|NCC-1701}}, who in the same time were transported aboard the mirror version of the ''Enterprise''. Kirk believed that the mirror {{mu|Spock}} would one day become captain of the ISS ''Enterprise'', and before returning to his own reality, he planted a seed of doubt about the inevitability of the Empire and whether violence was the only logical answer. Spock promised to consider Kirk's words, after realizing the Empire would only last about [[26th century|240 years]] before being overthrown. ({{TOS|Mirror, Mirror}})
+
+=== Fall of the Empire ===
+[[File:Terran Empire insignia, 2370s.svg|thumb|left|100px|Emblem worn by a Terran slave]]
+As Kirk predicted, the mirror Spock later eventually rose to become [[commander in chief|Commander-in-Chief]] and {{dis|High Chancellor|Terran}} of the Empire. He began instituting major [[reform]]s that were very popular, turning the Empire into a more peaceful and less aggressive power.
+
+By the early [[24th century]], the Empire would be running on fumes, having exhausted most of its resources. ({{film|14}})
+
+Spock's reforms, as well as the problem of dwindling resources, left the Empire unprepared to defend itself against the emerging threat of a united [[Klingon-Cardassian Alliance]], which managed to conquer the entire Terran Empire, turning the Terrans themselves into a slave race. The [[Bajoran]]s, a people conquered by the Empire, came to be a powerful voice in this Alliance. ({{DS9|Crossover}}; {{DIS|Mirrors}})
+
+Spock would later be assassinated, causing the crew of the ISS ''Enterprise'' to [[mutiny]], steal the ship with the help of {{mu|Saru}}, and escape to the prime universe with refugees seeking a new life. ({{DIS|Mirrors}})
+
+=== Restoration and Second Fall ===
+Sometime between [[2375]] and [[2384]], following the success of the [[Terran Rebellion]], the Empire would return to power once again. By 2384, [[Imperial Starfleet]] Admiral {{mu|Kathryn Janeway}} had taken command of the {{ISS|Voyager|ISS-74656-A|-A}} as part of the new Terran Armada. The Empire also returned to many of its old ways, including using the [[Agonizer]]. ({{PRO|Cracked Mirror}})
+
+Eventually, at some point over the next eight centuries, the Empire fell once again. ({{DIS|Die Trying}})
+
+== Subjugated races ==
+* [[Andorian]]s
+* [[Betazoid]]s
+* [[Denobulan]]s
+* [[Orion]]s
+* [[Tellarite]]s
+* [[Vulcan]]s
+* [[Bajoran]]s
+* [[Halkan]]s
+* [[Gorlan]]s
+* [[Kelpien]]s
+* [[Klingon]]s
+
+== Appendices ==
+=== Background information ===
+[[Robert Hewitt Wolfe]] decided to give the Terran Empire some formidable enemies. "''Empires aren't usually brutal unless there's a reason. There are usually external or internal pressures that cause them to be that way,''" he commented. "''So I just thought that if the parallel {{mu|Earth}} was that brutal, there had to be a reason. And the reason was that the barbarians (the [[Klingon]]s and the [[Cardassian]]s) were at the gate.''" ({{ds9c|?}})
+
+Wolfe based the Terran Empire's predicament on historical precedents. He further elaborated, "''My analogy was to the Roman Empire. The Roman Empire was as brutal and as nasty as it was because all around it, it had very aggressive barbarians that it was afraid of. The Chinese had the same thing, the Mongols were always there. So if you suddenly make the Romans nice guys, or the Chinese nice guys, well that's great and everything, but then the Mongols come across and it's all over. So that was kind of the idea.''"{{incite|date=October 2017}}
+
+In the first draft script of {{DS9|Through the Looking Glass}}, [[Benjamin Sisko]] described the Terran Empire as "corrupt, brutal, and doomed to collapse in any case." Mirror O'Brien, however, longed for the days when the Empire still existed and, later in the same script, {{mu|Rom}} suggested reestablishing the Empire once the Terran Rebellion succeeded, with Sisko as the head of the Empire. Sisko himself, though, was against that idea, commenting, "''The Terran Empire was every bit as corrupt as the Alliance.''" The Empire wasn't referenced at all in the final draft script of "Through the Looking Glass". (''[[Star Trek: Deep Space Nine Companion - A Series Guide and Script Library]]''; {{Star Trek Minutiae|resources/scripts/466.txt}})
+
+After the premiere of {{DIS|Vaulting Ambition}}, screenwriter Jordon Nardino answered fan's questions through his Twitter feed. On the topic of the Terran Empire's relation to ancient Rome, Nardino stated that, "''Lots of discussion in the room about the origins of the Terran Empire. In terms of canon, as always, it's what's on screen and nothing more. Unanswered questions leave avenues for future seasons / iterations of ''Trek'' to explore. I do not know if MU's "point of departure" is a specific incident, or the entire history of the MU somehow darkly mirrors ours. Canon locks us into an origin no later than the 20th century. Georgiou's "millenia" could be construed as hyperbole. But I firmly do not believe the Terrans are merely a continuation of the Roman Empire. MU earth history should roughly (but darkly) mirror our history as much as possible. I think Rome never falling would diverge too much. Leaders with imperial pretensions have adopted the styles and titles of the Romans since... well... the minute Rome "fell"! Napoleon took the title Augustus. So it's natural the Terrans looked back to Rome too.''" (''{{'}}After Trek' Gives Details On Georgiou's Meal, Mirror Stamets, Terran Empire History And More''; {{TrekMovie.com|2018/01/22/after-trek-gives-details-on-georgious-meal-mirror-stamets-terran-empire-history-and-more/}})
+
+On the topic of Terran history and the meaning behind {{mu|Philippa Georgiou|mirror Philippa Georgiou}}'s elaborate title, Nardino stated:
+
+<blockquote>"''All Hail her most Imperial Majesty, Mother of the Fatherland, Overlord of Vulcan, Dominus of Kronos, Regina Andor, All Hail Philippa Georgiou Augustus Iaponius Centarius.''" But what's it mean??!?
+
+When we began digging into the Terrans last year, I had just read a newer history of Rome and was excited to use it as inspiration. (''SPQR'' by Mary Beard, check it out.) Here's some of the titles Roman Emperors used: {{w|Roman emperor#Titles and positions|[LINK]}}
+
+So into her titles:
+
+&ndash; Father of the Fatherland is easy, we turned that into Mother of the Fatherland (even tho we de-gendered Emperor, it felt right)
+
+&ndash; Overlord of {{dis|Vulcan|planet}}: an early conquest of the Terrans, they see themselves as their protectors. It's paternalistic / delusional.
+
+&ndash; Dominus of [[Qo'noS|Kronos]]: Terrans are very proud of conquering Qo'noS. Dominus is a harsher title the Emperor at the time took as a result (and Georgiou kept for herself). "We OWN them." Qo'noS mispronounced out of cultural chauvinism.
+
+&ndash; [[queen|Regina]] [[Andor]]: [[Andoria]] is a jewel in the Terran crowd. Subjugated warrior race. Early Terran conquest, pre-Sato. The title was created to celebrate this achievement. Now as for Georgiou's many names...
+
+"Philippa Georgiou Augustus Iaponius Centarius" Philipa Georgiou: her given name and her family name, just like Prime. Augustus: the Terrans see themselves as inheritors of the Roman Empire so their Emperors take the title of its first Emperor. (''{{'}}After Trek' Gives Details On Georgiou's Meal, Mirror Stamets, Terran Empire History And More''; {{TrekMovie.com|2018/01/22/after-trek-gives-details-on-georgious-meal-mirror-stamets-terran-empire-history-and-more/}})</blockquote>
+
+Additionally, Nardino considered that [[Alpha Centauri|Centaurius]] was the first system colonized by the Terrans owing to its proximity to Sol, thus resulting in the then-ruling Emperor taking its title in tribute. (''{{'}}After Trek' Gives Details On Georgiou's Meal, Mirror Stamets, Terran Empire History And More''; {{TrekMovie.com|2018/01/22/after-trek-gives-details-on-georgious-meal-mirror-stamets-terran-empire-history-and-more/}})
+
+=== Apocrypha ===
+In the [[video games|game]] ''[[Star Trek: Voyager - Elite Force]]'', part of the story involves going through a scavenger base composed of many species' ships. One of these ships is an Imperial Starfleet vessel, apparently dating back to the 23rd century. It is populated by Humans, who behave typically for the mirror universe. How it came to be in ''Voyager''{{'}}s [[canon]] [[dimension]] is unknown.
+
+The novel ''[[The Sorrows of Empire]]'' depicts Spock becoming Emperor of the Terran Empire in 2277 and reforming the Empire into a democratic society, only to be overthrown and killed by the Klingon-Cardassian Alliance in 2295. At the same time, he engineers events leading to the formation of the Alliance, believing that their conquest of the former Empire will ultimately lead to their downfall and the establishment of a Federation-style republic in the future (which occurs in the follow-up novel ''[[Rise Like Lions]]'').
+
+In the {{s|TNG}} {{novel}} ''[[Dark Mirror]]'' &ndash; written and published before DS9's televised visits to the Mirror Universe &ndash; the Terran Empire (called the United Empire of Planets) is depicted as still existing in the 24th century, with Spock's reforms having been cut short by his [[death]], speculated by Captain [[Jean-Luc Picard]] to be the result of his [[assassination]] after he pushed the Empire too far, too quickly. The crew of the mirror ''Enterprise''-D are assigned a new mission to devise a means of bringing a ship from the prime universe into the mirror universe and then return after replacing its crew, the Empire having run out of territory that it can easily conquer in its own universe, but the ''Enterprise'' crew of the prime universe manage to [[sabotage]] their efforts and devise a method of detecting future incursions.
+
+In the computer game ''[[Star Trek Online]]'', by 2409, the [[Terran Rebellion]] has succeeded in overthrowing the Klingon-Cardassian Alliance and restored the Terran Empire to its former status as a major power in the [[quadrant]]. The Terran Empire of the [[25th century]] has also returned to the old ways, having engaged in a series of hostile incursions into the prime universe. The Empire attempts to invade that universe using a trans-dimensional portal in the [[Badlands]], and later allies with the Temporal Liberation Front. Imperial ships have markings similar to those used in the 22nd century, albeit red instead of yellow. The Emperor in the 25th century is revealed in the episode "The Eye of the Storm" (released in September 2022) to be the mirror counterpart of [[Wesley Crusher]], who seeks to combine his powers from [[the Traveler]] with those of "the Other" (the mirror counterpart of ''[[V'ger]]'') to become a god and destroy all of existence. After he is defeated, he is replaced by {{mu|Leeta}}, who up to that point had commanded the ISS ''Enterprise''-F.
+
+The mirror universe novella ''[[Saturn's Children]]'' identifies Andorians, [[Bolian]]s, Tellarites, and Denobulans as part of the rebellion. Whereas the success of the Terran Rebellion has led to the reinstatement of the Terran Empire in ''Star Trek Online'', in the novels, the democratic Commonwealth is established.
+
+=== See also ===
+* [[Mirror universe people]]
+* [[Mirror universe casualties]]
+* [[Mirror universe history]]
+* {{mu|Starfleet ranks}}
+* [[Terran Rebellion]]
+* {{mu|Starfleet uniform}}
+
+=== External link ===
+* {{mbeta}}
+
+[[Category:Mirror universe]]
+[[Category:Governments]]
+
+[[cs:Terranská říše]]
+[[de:Terranisches Imperium]]
+[[fr:Empire terrien]]
+[[ja:テラン帝国]]
+[[mu:Terran Empire]]
+[[nl:Terran rijk]]
+[[pl:Terran Empire]]
+[[ru:Терранское сопротивление]]
+[[sr:Теранско царство]]
+[[uk:Терранська імперія]]

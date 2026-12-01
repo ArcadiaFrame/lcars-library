@@ -1,0 +1,127 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Federation-Klingon War (2256-57)", revision 3443751. https://memory-alpha.fandom.com/wiki/Federation-Klingon_War_(2256-57)?oldid=3443751
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar military conflict
+|conflict name          = Federation-Klingon War
+|image                  = Battle of the Binary Stars Fleets.jpg
+|caption                = The Federation and Klingon fleets face off before the Battle of the Binary Stars
+|date                   = [[2256]]&ndash;[[2257]]
+|location               = [[Alpha Quadrant]]
+|result                 = [[Cease fire]]<br>
+* Attack on Earth averted<br>
+* [[L'Rell]] becomes leader of the Empire<br>
+|combatant1             = [[File:United Federation of Planets logo 2256.svg|22px]] [[United Federation of Planets]]
+|commander1             = [[Brett Anderson]] &dagger;<br>[[Katrina Cornwell]]<br>[[Terral]]<br>{{mu|Gabriel Lorca}} &dagger;<br>[[Philippa Georgiou]] &dagger;<br>[[Saru]]
+|losses1                = 1/3 Federation fleet <br>100 million killed
+<!-- combatant 2 -->
+|combatant2             = [[File:Klingon logo 2256.svg|22px]] [[Klingon Empire]]
+|commander2             = [[T'Kuvma]] &dagger;<br>{{dis|Kol|Klingon}} &dagger;<br>[[Ujilli]]<br>[[Dennas]]<br>[[Dak'Rah]]
+|losses2                = Unknown
+}}
+{{Aquote|There were triumphs; victories of spirit; courage beyond reason; but make no mistake, these were bleak times. Times we cannot repeat. Times we cannot forget.|[[Michael Burnham]]|2257|Will You Take My Hand?}}
+The '''Federation-Klingon War''', also known as the '''Klingon War''', was a major interstellar conflict fought between the [[United Federation of Planets]] and the [[Klingon Empire]] between [[2256]] and [[2257]].
+
+== History ==
+=== Outbreak and early engagements ===
+The outbreak of the war was marked by the [[Battle of the Binary Stars]] on [[stardate]] 1207.3. This battle was provoked by [[T'Kuvma]], a [[Klingon]] from the [[House of T'Kuvma]], to rally the Empire to a common cause as he had portrayed the Federation as an existential threat, whose space had encroached unacceptably close upon that of the Klingons. ({{DIS|Battle at the Binary Stars}})
+
+In the first six months, the Federation lost 8,186 people. ({{DIS|Context Is for Kings}})
+
+[[Captain]] {{mu|Gabriel Lorca}} of the {{USS|Discovery}} claimed that, sometime after the [[war]] began, he was given the freedom to do whatever it took to win the war, even if it meant breaking the rules of [[Starfleet]]. As part of this effort, Starfleet co-opted research by [[Paul Stamets]] and [[Straal]] into an experimental [[spore drive]]. Six months into the war, the ''Discovery'' managed to practically implement the drive and went on to achieve a string of victories. This was made possible by capturing an [[alien]] called a {{dis|tardigrade|macroscopic}}. ({{DIS|Context Is for Kings|Choose Your Pain}})
+
+In [[November]] 2256, a Klingon force managed to slip past the [[blockade]] defending [[Corvan II]], a major resource hub whose [[mining|mines]] produced forty percent of the [[dilithium]] supplies in the Federation. Without the [[planetoid]], a sizable part of Starfleet would be grounded. By the time the [[colony]] managed to get out a [[distress call]], the [[shields|planetary defense shields]] would only hold another six hours under the continued Klingon bombardment.
+
+With the closest ship much further away, the ''Discovery'' quickly [[spore drive|responded]], outmaneuvered, and destroyed the attacking Klingon {{dis|Klingon Bird-of-Prey|mid 23rd century|vessels}}. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+[[File:Federation-Klingon border, 2256.png|thumb|Federation-Klingon war map in 2256]]
+After their first success with the spore drive, ''Discovery'' quickly became the most important weapon in the Federation arsenal, causing the tide to turn and the Federation to start winning. In the three weeks following the relief of Corvan II, ''Discovery'' further used its drive to break the Klingon supply line at [[Benzar]] and rout an attack through the [[Ophiucus system]]. Starfleet started building spore drive units in a secret facility on [[Earth]], while directing every ship, colony, and [[starbase]] to search for more tardigrades. ({{DIS|Choose Your Pain|Magic to Make the Sanest Man Go Mad}})
+
+Around this time, [[General]] {{dis|Kol|Klingon}} established a new ruling council. Starfleet believed that he had ousted the [[House of D'Ghor]] and the [[House of Mo'Kai]], who secretly approached {{dis|Vulcan|planet}} to discuss a potential [[alliance]]. However, this was, in fact, a ruse by Kol to capture a high-ranking [[Vulcan]]. The plan worked better than expected when, due to unforeseen circumstances, [[Admiral]] [[Katrina Cornwell]] arrived in the place of [[Sarek]]. After Cornwell's capture, Kol welcomed [[Dennas]]' and [[Ujilli]]'s Houses into his Empire and promised them [[cloaking technology]]. ({{DIS|Lethe}})
+
+By stardate 2136.8, approximately ten thousand Starfleet personnel had been killed in the conflict. ({{DIS|Magic to Make the Sanest Man Go Mad}})
+
+As more Houses joined General Kol, the number of ships utilizing cloaking technology increased, and Klingon activity became more aggressive. A group of Klingon vessels utilized the new advantage to destroy a group of Starfleet vessels on patrol simultaneously, including the {{USS|Gagarin|NCC-1309}}. Most disturbing was that this advantage neutralized the tactics of the spore-equipped ''Discovery'', which arrived to assist the ''Gagarin'' but could not save the stricken ship. ({{DIS|Si Vis Pacem, Para Bellum}})
+
+Following the loss of the ''Gagarin'', ''Discovery'' sought to use the natural [[Pahvan transmitter|crystal transmitter]] located on the [[planet]] [[Pahvo]] to locate cloaked Klingon vessels. However, their actions instead led the [[Pahvan]]s to transmit a signal which attracted the attention of the Klingon [[flagship]] ''[[Sarcophagus]]''. The crew of ''Discovery'' managed to board the Klingon ship and recover Admiral Cornwell from captivity, planting beacons to penetrate the cloaking field. Using the spore drive, ''Discovery'' was able to gather enough data to complete an algorithm which would counteract the cloaking technology, and then destroyed the Klingon ship. They intended to transmit this information to Starfleet, but did not get the chance. Attempting to use the spore drive to jump to [[Starbase 46]], the ''Discovery'' instead found itself in [[mirror universe|a parallel universe]]. Unbeknownst to Starfleet or the ''Discovery'' crew, the commanding officer, {{mu|Gabriel Lorca}}, did this intentionally, trapping the ship and its crew. ({{DIS|Into the Forest I Go|Despite Yourself}})
+
+=== Federation retreats and later engagements ===
+[[File:J'Gal forces star chart.png|thumb|A star chart showing force movements around J'Gal]]
+At the same time, the {{ISS|Discovery}} exchanged places with its counterpart, was attacked by Klingon forces, and was destroyed, leading Starfleet to believe that its ''Discovery'' had been lost. Without the cloak-penetrating algorithm or the vital asset that ''Discovery'' had become, the Federation was unable to hold back the Klingon forces. In addition, having lost another unifying leader, the Klingons were no longer acting as a single force &ndash; instead, the twenty-four Houses competed for dominance by seeing which House could destroy the most Federation assets, resulting in incoherent attack patterns the Federation had no hope of countering. The attacks were indiscriminate, targeting [[hospital]]s, civilians, and [[food convoy]]s. ({{DIS|The War Without, The War Within}})
+
+At some point, the {{USS|Hiawatha}}, a [[medical frigate]], was shot down on its way to [[Starbase 36]]. It was believed destroyed, but in fact, had crashed on the surface of an [[interstellar asteroid]] in enemy space. Most of its war-wounded were able to evacuate in [[escape pod]]s, though a few were too injured to be moved. [[Engineer]] [[Jett Reno]] volunteered to stay behind to care for them and did so for ten months and eleven days, until being rescued after the end of the war. ({{DIS|Brother}})
+
+On [[stardate]] 4789.6, [[hypothermic charge]]s were used against [[Kelfour VI]], burning off the planet's [[atmosphere]] and instantly killing eleven thousand Federation civilians. Stardate 4851.5 saw the {{USS|Saratoga|2250s}} tailed by a cloaked [[Klingon raider]] as it arrived at [[Starbase 22]]; the raider then [[self-destruct]]ed, destroying the starbase. Similar attacks against [[Starbase 12]] and [[Starbase 19]] in the following days ultimately resulted in the loss of a third of the Federation fleet. Further assaults on the same stardate wiped out research outposts on [[Nivalla]], [[Septra]], and [[Iridin]]. ({{DIS|The War Without, The War Within}})
+
+One hotly contested war zone was [[J'Gal]] which saw at least two different battles: the [[Battle of ChaKana]] and the [[Battle of J'Gal]] where 208,834 Starfleet personnel and 1,028 civilians were killed. During the conflict, Klingon General [[Dak'Rah]] commanded that everyone on J'Gal, other than Klingon [[warrior]]s, were to be treated as enemies. His [[soldier]]s began [[torture|torturing]] and killing [[civilian]]s, Federation and Klingon alike. Starfleet ordered [[Lieutenant]] [[Va'Al Trask]]'s [[Starfleet special forces|special forces]] team to [[assassinate]] Dak'Rah, while the [[ground unit]]s mounted a massive diversionary assault near Athos. However, their attempt to decapitate the Klingon leadership failed with heavy casualties. This became the last battle on the moon, as soon after the remaining Federation population was evacuated by a Starfleet [[convoy]]. Doctor [[Joseph M'Benga]] undertook Trask's mission personally and without authorization. He managed to kill Dak'Rah's [[warlord]]s [[General]] [[Gra'val]], [[Commander]] [[Kiff]], and [[Captain]] [[Ruh'lis]], but Dak'Rah himself escaped. ({{SNW|The Broken Circle|Under the Cloak of War}})
+
+[[File:Klingons have won the war map 2257.jpg|thumb|''Discovery'' updates its war map to find the Klingons have all but won the war]]
+Nine months after the destruction of the ''Sarcophagus'', nearly twenty percent of former Federation space was occupied by the Klingons. At this point, ''Discovery'' returned to its own universe via the [[mycelial network]], only arriving at that time due to having overshot their intended return trajectory. ({{DIS|What's Past Is Prologue|The War Without, The War Within}})
+
+Although ''Discovery''{{'}}s return allowed the distribution of the algorithm, it was too late to prevent an assault on [[Starbase 1]] by forces of [[House D'Ghor]], who eliminated the eighty thousand people aboard &ndash; including a significant part of Starfleet leadership &ndash; along with the three starships defending it. ''Discovery'' encountered the aftermath of the attack, with a House D'Ghor sigil decorating the fallen base.
+
+With Klingon forces on the verge of striking [[Earth]], and considering standard tactics to have failed, the [[Federation Council]] was forced to adopt a plan suggested by the stranded [[Terran emperor]], {{mu|Philippa Georgiou}}. As a result, it authorized ''Discovery'' to use its spore drive to jump into the subterranean caverns of [[Qo'noS]] in order to map the planet's defenses and infrastructure, ahead of an all-out assault on the planet, with the aim of forcing the Klingons to retreat from Federation space. The mirror Georgiou was disguised as her counterpart and placed in command of ''Discovery'' for the duration of the mission. ({{DIS|The War Without, The War Within}})
+
+In reality, the mission was to detonate a [[hydro bomb]] within a [[volcano]] on Qo'noS. By the time ''Discovery''{{'}}s crew became aware of this, it was too late to prevent the bomb from being planted, but not to talk Cornwell out of the mission. Preventing Georgiou from detonating the device, Burnham gave the detonator to [[L'Rell]], who used the threat of detonating the device to force the leaders of the [[Great House]]s to accept her leadership role in the Empire. She ordered Klingon forces to halt their advance on the Federation, thus ending the war, and then began working to continue T'Kuvma's work of uniting the various Klingon factions. ({{DIS|Will You Take My Hand?}})
+
+=== Aftermath ===
+[[File:D7 schematics.jpg|thumb|right|L'Rell presents the new D7 design to the High Council]]
+The war resulted in a hundred million Federation dead but relatively few territorial changes, described by [[Doctor]] [[Joseph M'Benga]] as "''a [[parsec]] of space or two.''" The Federation and the Klingon Empire signed a [[peace treaty]] that specified the disposition of disputed worlds, such as [[Cajitar IV]]. ({{SNW|The Broken Circle}})
+
+Following the war, [[Chancellor of the Klingon High Council|Chancellor]] [[L'Rell]] ordered the mass production of a new class of warship, the {{class|D7}} [[battle cruiser]], a gesture to strengthen the tenuous union of Great Houses. ({{DIS|Point of Light}})
+
+General [[Dak'Rah]] was condemned by the Klingons for his actions in the war and branded a [[war criminal]]. The [[House of Ra'Ul]] received [[discommendation]] for the general's actions in the [[Battle of J'Gal]]. However, Dak'Rah [[defect]]ed to the Federation, claiming credit for killing his subordinates in a supposed effort to stop their atrocities. This earned him the sobriquet of "[[the Butcher of J'Gal]]" among other Klingons. Dak'Rah would become a Federation [[Ambassador]] and an advocate for peace. ({{SNW|Under the Cloak of War|Shuttle to Kenfori}})
+
+Several months after the war, Starfleet had seven thousand active starships in service. ({{DIS|Perpetual Infinity}})
+
+[[File:New Federation-Klingon border, 2259.png|thumb|The new Federation-Klingon border in 2259]]
+By [[2259]], the [[Federation-Klingon border]] had changed. Repositioning of several [[Federation outposts]] including [[Starbase 234]], were moved closer to the [[Romulan Neutral Zone]]. ({{SNW|Strange New Worlds}})
+
+Despite the peace, relations between the Empire and the Federation remained tense. In 2259, [[Remy]] suggested that the Klingons would be highly interested in buying the captured {{USS|Enterprise|NCC-1701}}, as well as in using the Federation crew as [[slave labor]]. ({{SNW|The Serene Squall}})
+
+In late 2259, the ''Enterprise'' was able to stop the [[Broken Circle]], a cabal of former Federation and Klingon soldiers, from reigniting the war. ({{SNW|The Broken Circle}})
+
+Later that year, Dak'Rah came aboard the ''Enterprise'' after concluding difficult negotiations in the [[Prospero system]]. Unable to move past Dak'Rah's actions, Doctor [[Joseph M'Benga]] killed him in what he claimed to be self-defense during an altercation. In reality, M'Benga had taken the chance to assassinate the mass murderer. ({{SNW|Under the Cloak of War|Shuttle to Kenfori}})
+
+In [[2261]], in an attempt to save Captain [[Marie Batel]], the ''Enterprise'' undertook an unauthorized mission to [[Kenfori]] which had been declared a no-fly zone for both sides after being hotly contested during the war. The ship was tracked to the planet by Dak'Rah's daughter [[Bytha]] who sought to restore her family's lost honor from her father's actions by killing M'Benga in ritual combat. However, this would ultimately fail with Bytha dying on Kenfori and the ''Enterprise'' escaping. ({{SNW|Shuttle to Kenfori}})
+
+In [[2267]], diplomatic relations between the two sides completely collapsed, resulting in {{dis|Federation-Klingon War|2267|a brief conflict}} that included the planet of [[Organia]]; however, the [[Organian]]s intervened and forced both sides to sign the [[Treaty of Organia]], preventing a repeat of the Binaries. Despite the hostile relationship, the Organians predicted that the Federation and Klingon Empire would in time work alongside each other. ({{TOS|Errand of Mercy}})
+
+Relations would not be normalized until [[2293]], when the Klingon moon [[Praxis]] exploded, costing Qo'noS its primary energy facility and forcing the Empire to negotiate with the Federation and ultimately sign the [[Khitomer Accords]]. ({{film|6}}) Even then, it took until [[2344]], when the {{USS|Enterprise|NCC-1701-C|-C}} was lost defending the Klingon colony [[Narendra III]] from [[Romulan]]s, for the Federation and the Empire to become truly friendly. ({{TNG|Yesterday's Enterprise}})
+
+{{Federation-Klingon War (2256-57)}}
+{{Federation wars}}
+{{Klingon wars}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|The Vulcan Hello}}
+** {{e|Battle at the Binary Stars}}
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+** {{e|Choose Your Pain}}
+** {{e|Si Vis Pacem, Para Bellum}}
+** {{e|Into the Forest I Go}}
+** {{e|The War Without, The War Within}}
+** {{e|Will You Take My Hand?}}
+* {{SNW|Under the Cloak of War}}
+</div>
+
+=== Background information ===
+The [[Battle of Caleb IV]], including [[Kor]] commanding a [[D5 class|D5 cruiser]], is mentioned in the {{s|DS9}} episode {{e|Once More Unto the Breach}} and was indirectly implied, by Kor, to have taken place when cloaking technology was a novelty in the Klingon fleet, which could place that engagement as part of this conflict.
+
+A mission to [[Kim-Tara]], for which Starfleet developed [[landing pod]]s, was presumably also planned during the war, as Burnham's involvement as a test pilot puts the program between {{e|Context Is for Kings}} and {{e|Will You Take My Hand?}}.
+
+Recalling how this period of conflict had been depicted prior to being portrayed in [[DIS Season 1]], [[Alex Kurtzman]] remarked, "''The war with the Klingons, or the skirmishes, as they were called, with the Klingons, had been alluded to but never really expanded on. It's a chapter that has a lot of room for interpretation.''" ("Discovering ''Discovery'': The Concepts and Casting of ''Star Trek: Discovery''", [[DIS Season 1 DVD]] and [[DIS Season 1 Blu-ray|Blu-ray]] special features)
+
+=== External link ===
+* {{mbeta}}
+
+[[ca:Guerra entre la Federació i els klingons del 2256]]
+[[de:Föderal-Klingonischer Krieg (2256/57)]]
+[[pl:Wojna federacyjno-klingońska (2256-2257)]]
+[[pt:Guerra entre a Federação e os klingons do 2256]]
+
+[[Category:Federation]]
+[[Category:Qo'noS]]
+[[Category:Conflicts]]

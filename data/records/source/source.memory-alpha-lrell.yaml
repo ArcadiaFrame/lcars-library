@@ -1,0 +1,70 @@
+id: source.memory-alpha-lrell
+type: source
+title: 'Memory Alpha: L''Rell'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-lrell
+    revision_id: 3420466
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: L'Rell
+    url: https://memory-alpha.fandom.com/wiki/L'Rell
+    revision_id: 3420466
+    retrieved: '2026-12-01'
+    pageid: 226573
+    timestamp: '2026-02-13T02:55:46Z'
+    categories:
+    - Klingon government officials
+    - Klingons
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Klingon
+        affiliation: House of T'Kuvma; House of Mo'Kai
+        occupation: Leader of the House of T'Kuvma; Chancellor of the Klingon High Council; Mother of the Klingon
+          Empire; Commander of
+        status: Active
+        datestatus: '2258'
+        father: An unnamed individual
+        mother: An unnamed individual
+        partner: Voq (lover)
+        children: Tenavik (son)
+        relative: T'Kuvma (kinsman); Ujilli (uncle)
+        actor: Mary Chieffo
+    sections:
+    - Early life
+    - Military career
+    - Serving House T'Kuvma
+    - Serving House Kor
+    - Starfleet captivity
+    - Leadership of the Empire
+    - Appendices
+    - Appearances
+    - References
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "L'Rell", revision 3420466
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/lrell.wiki

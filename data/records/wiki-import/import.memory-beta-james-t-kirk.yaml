@@ -108,6 +108,7 @@ data:
     raw: CO, Belle Reve
   links:
     resolved:
+    - award.palm-leaf-of-axanar-peace-mission
     - event.tycho-iv-2257
     - org.starfleet
     - org.starfleet-academy
@@ -119,6 +120,7 @@ data:
     - person.spock
     - person.t-pring
     - ship.enterprise-ncc-1701
+    - ship.farragut
     - species.andorian
     - species.human
     - species.vulcan
@@ -201,7 +203,6 @@ data:
     - Admiral
     - R. Mallory
     - Cadet
-    - Federation Starfleet
     - Thomas Clayton
     - Robert Jordan
     - Ruth Bonne
@@ -223,7 +224,6 @@ data:
     - Axanarri
     - United Federation of Planets
     - Klingon
-    - Palm Leaf of Axanar
     - Lieutenant
     - Federation History
     - Racquetball
@@ -324,6 +324,8 @@ data:
     - Starbase 31
     - M'tachtar
     - Qo'noS
+    - Emperor of the Klingon Empire
+    - Grannoch
   conflicts:
   - field: /born
     ours:

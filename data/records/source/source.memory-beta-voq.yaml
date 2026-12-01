@@ -1,0 +1,66 @@
+id: source.memory-beta-voq
+type: source
+title: 'Memory Beta: Voq'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-voq
+    revision_id: 945616
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Voq
+    url: https://memory-beta.fandom.com/wiki/Voq
+    revision_id: 945616
+    retrieved: '2026-12-01'
+    pageid: 115003
+    timestamp: '2025-10-12T07:02:49Z'
+    categories:
+    - Klingons
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: kling
+        gender: Male
+        species: Klingon (Albino)
+        alias: Ash Tyler
+        affiliation: Klingon Empire, House of T'Kuvma
+        rank: Torchbearer
+        died: '2257'
+        children: Tenavik
+        spouse(s): L'Rell (lover)
+    sections:
+    - Biography
+    - As Ash Tyler
+    - Appendices
+    - Connections
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Voq", revision 945616
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/voq.wiki

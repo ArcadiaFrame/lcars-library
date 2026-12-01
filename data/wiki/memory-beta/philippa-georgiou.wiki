@@ -1,0 +1,75 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Philippa Georgiou", revision 974683. https://memory-beta.fandom.com/wiki/Philippa_Georgiou?oldid=974683
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}{{characterbox
+| type = fed
+| Image = georgiou 2246.jpg
+| Species = [[Human]]
+| Gender = female
+| Born = [[2202]]<br>[[Pulau Langkawi]], [[Malaysia]], [[Earth]]
+| Died = [[2256]]
+| Affiliation = [[Federation]] [[Starfleet]]
+| Serial number = SC0025-0128SHN
+| PrevAssign = [[first officer]], {{uSS|Defiant|NCC-1764}}
+| FinalAssign = [[commanding officer]], {{uSS|Shenzhou}}
+| Rank = [[captain]]
+| Insignia = [[file:shenzou discovery capt insignia.png|110px|Uniform badge insignia image.]]
+| Marital Status = divorced
+| Spouse(s) = [[Nikos Georgiou]] {{Small|(ex-husband)}}}}
+'''Philippa Georgiou''' was a [[23rd century]] [[Malaysia|Malaysian]] [[Human]] woman, a [[Starfleet]] [[captain]] in the [[2250s]] [[decade]]. She was the [[commanding officer]] of the {{uSS|Shenzhou}} until her [[death]] in the [[year]] [[2256]]. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars}})
+
+==Biography==
+Georgiou was born in the [[year]] [[2202]] at [[Pulau Langkawi]], [[Malaysia]]. Around [[2220]] she enrolled at [[Starfleet Academy]], graduating in [[2224]]. ({{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+By [[2239]], [[Lieutenant]] Georgiou was assigned to the [[science vessel]] {{USS|Archimedes|23rd century}}. In that year, she was contacted by [[Saru]] of [[Kaminar]]. Despite Kaminar being a pre-warp world, Geogriou was able to convince Starfleet to allow her to transport Saru despite the [[Prime Directive]]. ({{E|Short Treks|The Brightest Star}}; {{e|DSC|The Sound of Thunder}})
+
+In [[2246]], Commander Georgiou had completed her assignment to the ''Archimedes'' and was on leave at [[Starbase 11]] preparing for her assignment as [[first officer]] of the {{uSS|Defiant|NCC-1764}} when she was chosen to lead an emergency response unit comprised of officers and civilians to respond to the infection and [[Tarsus IV Massacre|crisis]] at [[Tarsus IV]]. Traveling to the planet on the {{USS|Narbonne}}, Georgiou and her team (along with the personnel of Starfleet's [[Outpost Tarsus IV]] including [[Lieutenant commander|Lieutenant Commander]] [[Gabriel Lorca]]) were then able to stop and apprehend or kill several of Governor [[Kodos]]' followers. When the temporary assignment to the ''Narbonne'' was complete, Georgiou resumed her leave and preparation for the ''Defiant''. ({{n|DSC|Drastic Measures}})
+
+Georgiou served in [[Starfleet]] for almost three [[decade]]s, rising to the senior command echelons of her fellow [[captain]]s such as [[Robert April]], [[Matthew Decker]], [[Jonathan Archer]], and [[Christopher Pike]]. ({{n|DSC|Desperate Hours}}; {{E|DSC|Choose Your Pain}})
+
+By the late [[2240s]], Georgiou had been promoted to captain and assigned command of the ''Shenzhou''. In [[2249]], Georgiou agreed to take on as a protege the ward of [[Ambassador]] [[Sarek]], [[Michael Burnham]]. Burnham, who had graduated from the [[Vulcan]] [[Starfleet Academy]], rose in the [[rank]]s from [[ensign]] to senior [[tactical officer]] in [[2255]]. That year, Georgiou's [[first officer]], [[Sonnisar ch'Theloh]], and her [[second officer]], [[Itzel García]], accepted promotions to the {{USS|Tereshkova|23rd century}}. Facing who to promote to first officer, Georgiou had a choice between her protege, Burnham, and her promising [[science officer]], [[Saru]], who had formed a potentially damaging rivalry over the past six years. [[Admiral]] {{dis|Brett Anderson|Admiral}} selected Burnham over Saru, and Georgiou broke the news to both. ({{n|DSC|Desperate Hours}})
+
+==Service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! rank insignia
+|-
+| [[Starfleet Academy]] || student officer || [[2220]]-[[2224]] || cadet ||
+|-
+| {{USS|Archimedes|23rd century}} || science division || [[2230s]]-[[2246]] || [[lieutenant]] || [[file:DIS sci lt insignia.png|75px|Uniform badge insignia image.]]
+|-
+|{{uSS|Narbonne}} || Temporary assignment/<br>Tarsus IV crisis response commander || October [[2246]] || rowspan="2" | [[commander]] || rowspan="2" | [[file:shenzou discovery Cmdr insignia.png|75px|Uniform badge insignia image.]]
+|-
+| {{uSS|Defiant|NCC-1764| (NCC-1764)}} || [[First officer]] || ''circa'' [[2246]]
+|-
+| {{uSS|Shenzhou|NCC-1227}} || [[Commanding officer]] || ''circa'' [[2249]]-[[2256]] || [[captain]] || [[file:shenzou discovery capt insignia.png|75px|Uniform badge insignia image.]]
+|}
+
+==Appendices==
+===Connections===
+{{uSS Narbonne personnel}}
+{{uSS Shenzhou personnel}}
+{{Starfleet captains (2240s-2265)}}
+
+===Appearances and references===
+====Appearances====
+* {{e|Short Treks|The Brightest Star}}
+* {{n|DSC|Desperate Hours}}
+* {{e|DSC|The Vulcan Hello}}
+* {{e|DSC|Battle at the Binary Stars}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Georgiou, Philippa}}
+[[category:Humans]]
+[[category:Humans (23rd century)]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (23rd century)]]
+[[category:Starfleet captains]]
+[[category:USS Narbonne personnel]]
+[[Category:USS Defiant (NCC-1764) personnel]]
+[[category:USS Shenzhou personnel]]
+[[category:Starfleet casualties]]
+[[category:2256 deaths]]
+[[Category:2202 births]]

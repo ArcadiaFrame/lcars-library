@@ -1,0 +1,75 @@
+id: source.memory-alpha-human
+type: source
+title: 'Memory Alpha: Human'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-human
+    revision_id: 3482048
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Human
+    url: https://memory-alpha.fandom.com/wiki/Human
+    revision_id: 3482048
+    retrieved: '2026-12-01'
+    pageid: 26314
+    timestamp: '2026-06-10T04:12:08Z'
+    categories:
+    - Earth
+    - Species
+    redirects_from:
+    - Earthman
+    - Homo sapiens
+    - Human being
+    - Human body
+    - Human organism
+    - Human species
+    - Humanity
+    - Mankind
+    - Species 5618
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Various Human languages
+        planet: Earth, Sol system
+        quadrant: Alpha Quadrant
+    sections:
+    - Overview
+    - Earth colonies
+    - Human settlements unaffiliated with Earth
+    - Biology
+    - Culture
+    - Humanity's children
+    - Alternate timelines
+    - Mirror universe
+    - Aliens becoming Human
+    - Other information
+    - Appendices
+    - See also
+    - Related topics
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Human", revision 3482048
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/human.wiki

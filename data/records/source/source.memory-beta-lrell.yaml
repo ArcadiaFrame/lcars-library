@@ -1,0 +1,75 @@
+id: source.memory-beta-lrell
+type: source
+title: 'Memory Beta: L''Rell'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-lrell
+    revision_id: 982462
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: L'Rell
+    url: https://memory-beta.fandom.com/wiki/L'Rell
+    revision_id: 982462
+    retrieved: '2026-12-01'
+    pageid: 113172
+    timestamp: '2026-11-13T05:23:27Z'
+    categories:
+    - Heads of government
+    - Klingon chancellors
+    - Klingon government officials
+    - Klingon military personnel
+    - Klingons
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Politicians
+    redirects_from:
+    - L’Rell
+    infobox:
+      template: characterbox
+      fields:
+        type: kling
+        species: Klingon
+        gender: female
+        affiliation: Klingon Empire, House of T'Kuvma, House of Mo'Kai, Leghbe'lu'wI'
+        other relatives: T'Kuvma (kinsman) Ujilli (Uncle)
+        prevassign: Battle deck officer
+        office: Chancellor of the High Council of the Klingon Empire/"Mother"
+        inoffice: 2257-
+        children: Tenavik
+    sections:
+    - Biography
+    - Serving House T'Kuvma
+    - Chancellor of the Empire
+    - Mother of the Klingon Empire
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "L'Rell", revision 982462
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/lrell.wiki

@@ -1,0 +1,624 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Hikaru Sulu", revision 976086. https://memory-beta.fandom.com/wiki/Hikaru_Sulu?oldid=976086
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}
+{{family|Sulu}}
+{{characterbox
+| type = fed
+| Image = suluTCD.jpg
+| Caption = [[Captain]] Hikaru Sulu in [[2294]].
+| Name = Hikaru Kato Sulu
+| Gender = male
+| Species = [[Human]]
+| Born = [[2237]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Father = [[Hosato Sulu]] aka Liholiho Sulu
+| Mother = [[Shimizu Hana Sulu]] aka Kalea Graef Hatoyama aka Momiko Sulu
+| Sibling(s) = Kamehameha Fujiwara Sulu, Liliuokalani Dani Sulu
+| Marital Status = single
+| Children = [[Demora Sulu]] (b. [[2271]])
+| Occupation = [[officer]]
+| Serial number = 232-71846
+| PrevAssign = [[executive officer]], [[helmsman]], {{USS|Enterprise|NCC-1701-A|-A}}
+| FinalAssign = [[CO]], {{USS|Excelsior|NCC-2000}}
+| Rank = [[captain]] (retired)
+| Insignia = [[file:starfleet 2280s insignia.jpg|65px|Badge insignia image.]] [[file:2285 Capt Ep Whi.png|Uniform rank insignia image.]]
+| altimage = suluDVDs3.jpg
+| altcaption = [[Lieutenant]] Hikaru Sulu in the [[2260s]] [[decade]].
+| Height = 5'8"<ref name="Hikaru Sulu entry">{{c|TOS|Who's Who in Star Trek 2}}</ref>
+| Weight = 145 lbs.<ref name="Hikaru Sulu entry" />
+| Eye Color = brown<ref name="Hikaru Sulu entry" />
+| Hair Color = black (graying)<ref name="Hikaru Sulu entry" />
+| Icon1 = {{iconUFP}} {{icon|sealoftheFedPresident.jpg|Federation President}}
+}}
+'''Hikaru Kato Sulu''' (also known as '''Hikaru W. Sulu''' or '''Itaka Sulu''') was a human [[Starfleet]] [[officer]], best known for [[CO|command]]ing the {{USS|Excelsior|NCC-2000}}, as well as serving aboard the {{USS|Enterprise|NCC-1701}} and {{USS|Enterprise|NCC-1701-A|-A}}.
+
+==Biography==
+===Early life and career===
+Hikaru Sulu was born in [[San Francisco]], [[Earth]] in [[2237]]. ({{mnc|TOS|The Voyage Home}})
+
+His parents named him after the protagonist of the [[Japan]]ese novel ''[[The Tale of Genji]]''. ({{n|TOS|The Entropy Effect}})
+
+In [[2248]], Sulu and his family moved from Earth to [[Ishikawa]], on the [[planet]] [[Ganjitsu]], located along the [[Federation]]-[[Klingon]] border. An unexpected Klingon force attacked the colony they lived at. This resulted in the death of a girl Sulu was close friends with. Only many years later, did he finally release this consuming guilt he had harbored. ({{mnc|TOS|The Final Frontier}})
+
+By [[2251]], Sulu was living on [[Hafjian]], a high-gravity planet where the inhabitants were forced to wear [[Lieber exoskeleton]]s. Years later, Dr. McCoy was concerned that this might cause problems for Sulu after he turned 70. By [[2252]], Sulu was once again living on Ganjitsu, when he snuck aboard the {{USS|Aerfen}} to meet [[Captain]] {{dis|Hunter|Captain}}. Sulu was discovered and given a guided tour of the starship. ({{n|TOS|Enterprise: The First Adventure}})
+
+Sulu entered [[Starfleet Academy]] in [[2255]], and quickly developed an aptitude for Spatial Navigation, as well as [[fencing]], in which he became champion for three years running. Hikaru also took up an extracurricular in [[botany]], finally graduating in [[2259]]. This aspect of his hobbies earned him the nickname, "[[D'Artagnan]]" six years later. ({{e|TOS|The Man Trap|The Naked Time}}) 
+
+Sulu's first shipboard deep-space assignment as a Starfleet [[ensign]] following his graduation was aboard the {{uSS|Arjuna}}, where the starship encountered the nomadic [[Betelgeusian]] species, whose entire civilization were carried aboard massive fleets of interstellar [[argosy|argosies]] after fleeing the impending [[supernova]] of their home star. On his very first day as an ensign aboard the ship, Sulu accidentally spilled coffee all over the helm controls, a mortifying experience that did not endear him to the ship's captain. ({{n|TOS|The Face of the Unknown}}; {{c|TOS|sub=The Modala Imperative|A Little Seasoning}})
+
+:''A contradictory account of Hikaru Sulu's immediate post-Academy career is presented in the video game ''[[Starship Creator]]'', where, instead of taking a shipboard assignment after graduation, Sulu decided to continue his studies, and as a result of his research and publishing an article about "[[Experimental Subparticle Physics and Their Application to Warp Drive]]", received a promotion to [[lieutenant, junior grade]] in the same year.'' ({{g|ST|Starship Creator}})
+
+In [[2259]], Sulu entered [[Starfleet Command School]] at the Academy. He entered for the fall semester of that year. He had flown a simulation [[helicopter]], much like the ''Huey 204'' series, while training there for his [[pilot certificate]]. ({{n|TOS|The Kobayashi Maru}}, {{mnc|TOS|The Voyage Home}})
+
+===Aboard the ''Enterprise'' (NCC-1701)===
+In [[2264]], Sulu was expecting to be assigned to the {{USS|Aerfen}} when he received orders to board the {{USS|Enterprise|NCC-1701}} as the ship's helmsman. Although he requested a transfer, this was refused by Captain [[James T. Kirk]], and following the voyage around the [[Federation Phalanx]] Sulu decided to remain aboard anyway. ({{n|TOS|Enterprise: The First Adventure}})
+
+:''According to {{c|TOS|All Those Years Ago...}}, Sulu was serving aboard the ''Enterprise'' under the command of [[Christopher Pike]], prior to Kirk assuming command in [[2264]].''
+
+:''According to the elder [[Spock]] in {{n1|TOS|{{dis1|Star Trek|2009}}}}, "In both our histories the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit.''
+
+Later that year Sulu transferred to the Astrophysics department and was replaced at the helm by [[Lieutenant Commander]] [[Gary Mitchell]]. However, Sulu was temporarily thrown back into helm duties by the crisis at [[Mestiko]], as the pulsar ravaging that world threatened to destroy the ''Enterprise.'' Following Mitchell's death in [[2265]], Sulu requested to be transferred to another [[Constitution class|''Constitution''-class]] starship, as he was bored in astrophysics. Rather than losing a much valued officer Captain Kirk offered him the position of helmsman, and Sulu accepted. His mathematics skills carried over into this new field. ({{e|TOS|Where No Man Has Gone Before}};{{eb|TOS|sub=Mere Anarchy|Things Fall Apart}}; {{n|TOS|{{nd|Constitution}}|sub=My Brother's Keeper}}; {{rpg|WizKids|Attack Wing}})
+
+Soon after, Sulu led his first [[landing party]] on an uncharted world that held archaeological ruins. A member of Sulu's team accidentally triggered an ancient security system and geologist [[Vanani Manprasad]] was killed. Sulu confided with friend and shipmate [[Janice Rand]] about his self-doubt as to whether or not he was truly bridge officer material. Sulu got over his doubts after the captain cleared him of all wrongdoing in the matter and assured him that the helm was still his if he wanted it. ({{ss|TOS|The Landing Party}}) 
+
+In [[2266]], Sulu and [[Commander]] [[Spock]] were assigned to escort Prince [[Vikram]] back to his homeworld of [[Angira]], and helped defend the prince from those who tried to overthrow him. ({{n|TOS|Shadow Lord}})
+
+At some point during the ''Enterprise''{{'}}s five-year mission, Sulu was transported via an unknown phenomenon to the {{uSS|Valiant|TRX-1701}} in the [[Trexelian Expanse]]. Sulu temporarily assisted the ''Valiant'' crew. ({{g|TOS|Trexels}})
+
+In [[2269]], Sulu considered applying for a transfer off the ''Enterprise'' because he felt like more of a challenge. Kirk realized this and put through a request that Sulu be promoted to [[Lieutenant Commander]]. This promotion went into effect the same year. ({{n|TOS|The Entropy Effect}}, {{web|ST|StarTrek.com}}, {{mnc|TOS|The Motion Picture}})
+
+In [[2270]], while piloting the ''Enterprise'' as it worked to save the mining colony on [[Klondike VI]] from its decaying rings, Sulu had a unique opportunity to meet and work with old Earth astronaut [[Shaun Geoffrey Christopher]], who had briefly been transferred into Kirk's body via an alien probe. Realizing that he had been 'programmed' with the energy pattern the probe used to stabilize an ancient program to preserve the planet's rings, Christopher was allowed to sit at the helm of the ''Enterprise'' alongside Sulu to fire the ship's phasers to duplicate the effect, saving the colony. Sulu noted to Christopher that it was an honor to fly with him, admitting that he had always been a fan of early cosmonauts. ({{n|TOS|The Rings of Time}})
+
+===Trexelian sector===
+In a region of the [[Trexelian Expanse]], Sulu's shuttle was retrieved by the {{uSS|Trexelprise}} during the course of that area of [[space]] being involved in a weakening of the [[time]] continuum. ({{g|ST|Trexels}})
+
+:''It is not clear when or even if this occurred during Sulu's [[primary universe]] service, due to the conditional nature of Sulu joining the crew in the distortions present in the Trexelian sectors.''
+
+===The ''Courageous''===
+In early [[2270]], Sulu actually did request a transfer off ''Enterprise'' as he blamed Kirk for the fatal wounding of his girlfriend, the ship's [[A-and-A officer]] [[Ensign]] [[Mai Duyen Trinh]], during an away mission. Kirk regretfully approved the request and Sulu was transferred to the {{uSS|Courageous|NCC-1805}} as its [[second officer]]. Despite his promotion, Sulu was not happy and deliberately didn't integrate with the crew of the {{class|Miranda}} vessel.
+
+A few months later, the ''Courageous'' and the ''Enterprise'' defended a [[Bajoran]] [[colony]] from an attack by the [[Ascendant]]s. The ''Courageous'' was badly damaged and Sulu took command after Captain [[Michael Caulder|Caulder]] was killed and [[Commander]] [[Jordan Costley|Costley]] was injured. This command experience caused Sulu to reevaluate his blame towards Kirk and he requested to rejoin the ''Enterprise'' crew. ({{n|TOS|Allegiance in Exile}})
+
+===Return to the ''Enterprise''===
+Sulu returned to the ''Enterprise'' for the end of Kirk's first [[five-year mission]]. ({{n|TOS|Allegiance in Exile}})
+
+During the refit Sulu and [[Pavel Chekov]] took shore leave on Earth, Chekov convincing Sulu to visit the holiday resort of Demora in the middle of the Sahara desert. At first Sulu was against the idea, but once there he met a mysterious woman calling herself [[Susan Ling|Ling Sui]]. Sulu wound up getting sucked into Ling's nefarious activities, resulting in the pair of them getting stranded in the middle of the Sahara desert. They spent the night together in an oasis, but after falling asleep, Sulu woke to find Ling had gone. Chekov was able to rescue Sulu in a shuttle, but they found no sign of Ling. ({{n|TOS|The Captain's Daughter}})
+
+Shortly after the encounter with [[V'Ger]], Kirk decided to name Sulu as his [[second officer]], feeling that it would be good command level experience for Sulu. When Spock took personal leave on [[Vulcan (planet)|Vulcan]], Sulu stood in as [[first officer]]. ({{n|TOS|Ex Machina}}) Sulu took the opportunity to tell the story of his [[Kobayashi Maru scenario|''Kobayashi Maru'' test]] to Kirk, [[Leonard McCoy|McCoy]], [[Montgomery Scott|Scotty]] and Chekov while they were stranded aboard a drifting [[shuttlecraft]] following an accident. ({{n|TOS|The Kobayashi Maru}}) When a child was killed by a [[plasma grenade]] during a fight between Klingons and an ''Enterprise'' [[landing party]] on [[Cragon V]], [[Weyland]], the omnipotent ruler of the planet, punished Kirk by sending Sulu, Scotty and Chekov back in [[time]]. Sulu found himself in Japan in [[1600]], where he swore allegiance to [[Torii Mototada]], the lord of [[Fushimi Castle]], and fell in love with Mototada's concubine, [[Lady]] [[Oneko]]. Oneko pleaded with Sulu to take her into the [[mountain]]s and live there with her as a farmer, but Sulu was unwilling to live in hiding and without honor. He brought her to safety in Edo, Japan and returned to Fushimi Castle, knowing that the forthcoming siege would result in the deaths of every person there. As the inevitable end of the siege approached, Sulu rode out into the enemy but was returned to the 23rd century by Weyland. ({{n|TOS|Home Is the Hunter}})
+
+In [[2278]] the ''Enterprise'' put in for another refit, and during her downtime Sulu was approached by [[Captain]] [[Morgan Bateson]] and offered the posting of [[First Officer]] aboard the {{USS|Bozeman|NCC-1941}}. Sulu accepted the position, but was instead called to [[Starfleet Medical]] by [[Doctor|Dr.]] Leonard McCoy, who informed Sulu that Ling Sui, whose real name was Susan Ling, had died and left him a daughter, [[Demora Sulu|Demora Ling]]. At first Sulu planned to send Demora to a boarding school and take the ''Bozeman'' posting, but as he grew to know her, he decided to take up fatherhood, accepting a posting at Starfleet Academy with Captain Kirk, so he could remain in San Francisco and care for her. ({{n|TOS|The Captain's Daughter}})
+
+When the [[Cetacean Probe]] began damaging Earth's [[atmosphere]] in its search for [[humpback whale]]s, Hikaru Sulu and the senior crew of the late starship ''Enterprise'' traveled back in time from [[2286]] to [[1986]] to retrieve a pair of humpbacks. While in San Francisco of 1986, Sulu met and spoke in [[Japan]]ese with a [[Sulu (20th century)|young child]] - the child believed Sulu to be his uncle. When McCoy asked who the child was, Sulu replied that the child was a distant ancestor of his. Sulu and his colleagues were able to successfully retrieve [[George]] and [[Gracie]], and helped bring them back to the [[23rd century]], saving [[Earth]] in the process. His skills at firing the braking [[impulse engine|thruster]]s (twice) to escape [[Sol]]'s [[gravity]] proved successful. ({{mnc|TOS|The Voyage Home}})
+
+Upon the successful resolution of the Whalesong Crisis, a brand-new starship, the {{USS|Enterprise|NCC-1701-A|-A}}, was launched and placed under the command of the newly-demoted Captain Kirk, in early 2286. Hikaru Sulu was once again assigned to the command staff of the Starship ''Enterprise'', this time in the dual role of [[First Officer]] as well as [[Helmsman]] (Captain Spock remained on-board in his traditional role of [[Science Officer]]). Sulu would serve as executive officer aboard the ''Enterprise''-A for approximately four years, from 2286, until November [[2289]], when he would be reassigned to the USS ''Excelsior''. ({{c|TOS|Choices!}}; {{n|TOS|Excelsior: Forged in Fire}})
+
+During this time Sulu at some point also served as the head of the [[Starfleet Command School]] at the academy, reporting to [[Commandant of Starfleet Academy|Commandant]] [[Aex Rotherot]]. ({{g|SA|{{gd|Starfleet Academy}}}})
+
+===The ''Excelsior''===
+In late [[2289]] Commander Sulu was assigned to the {{USS|Excelsior|NCC-2000}} as [[Executive Officer]] under [[Captain]] [[Lawrence Styles]]. Captain Styles treated Commander Sulu coldly, due to his involvement with stealing the ''USS Enterprise'' from [[Spacedock]] and for the public embarrassment that he and his command crew took. Commander Sulu also was commonly at odds with [[Lieutenant Commander]] [[Meredith Cutler]], the ''Excelsior''{{'}}s [[Chief of security]] who had been tapped to be [[XO]] before Sulu arrived.
+
+In one of his first missions as Captain, he attended a summit held at the [[Korvat colony]] at which [[Ambassador]] [[Curzon Dax]] used the tactic of angering [[Klingon]] delegate [[Kang]] in order to get him to move beyond posturing rhetoric. The tactic was successful, but Sulu considered Dax to be a loose cannon. ({{n|TLE|The Sundered}}) 
+
+This would, however, prove to be futile as the [[United Federation of Planets|Federation]]/[[Klingon Empire|Klingon]] Peace Talks broke down due to a terrorist attack by the [[Klingon]] [[piracy|pirate]], the [[Albino]]. In the attacks, Captain Styles was killed and Commander Sulu was made acting Captain of ''Excelsior'' by Starfleet. ({{n|TOS|Excelsior: Forged in Fire}})
+
+In [[2290]], Sulu and his crew then assisted the ''Enterprise'' as they helped the [[Tabukan]]s disarm their warheads, maintain their peace between their worlds and prevent Romulan interference. ({{c|TOS|sub=Tests of Courage|Divide... and Conquer|Showdown!}})
+
+In [[2293]], Captain Hikaru Sulu expressed his convictions to a young [[Ensign junior grade]] [[Tuvok]] for rushing to aid [[James T. Kirk|Kirk]] and the ''Enterprise'' at [[Rura Penthe]] and [[Camp Khitomer]]. Sulu's life was saved numerous times ({{e|TOS|The Enemy Within|The Naked Time|The Squire of Gothos|The City on the Edge of Forever|The Return of the Archons|Catspaw|That Which Survives}}, {{e|TAS|The Infinite Vulcan}}) by Kirk and [[Leonard McCoy|McCoy]] &mdash; who had just escaped Rura Penthe &mdash; and Sulu felt he owed them, even if it risked his career. ({{e|VOY|Flashback}}) 
+
+In the same year, Sulu was running an exercise drill when [[Pavel Chekov]] called to tell Sulu about the assumed death of Captain [[James T. Kirk]]. ({{n|TNG|Generations}})
+
+Also in the same year, Sulu took the ''Excelsior'' to rescue the {{USS|Ranger|Miranda class}} and ''Enterprise-A'' that had been caught in the [[Janus Vortex]]. During the event, he and his crew were transported into the [[mirror universe]], where they exchanged places with their counterparts in that [[alternate universe|reality]] and found themselves on board their {{ISS|Excelsior|NCC-2000}}. After fighting off an attempt to destroy his vessel by {{mu|Pavel Chekov}}, Sulu took his vessel and crew on a journey to Janus Ultima in order to return to their own [[universe]]. To accomplish this, he had to take the ship through [[Terran Empire]] space. Whilst on the journey, his ship came under attack from Klingon [[fighter]]s and a [[battlecruiser]], but the arrival of the {{ISS|Renegade}} &mdash; under the command of [[Captain]] [[Kael]] &mdash; forced the Klingons to retreat. Kael then escorted ''Excelsior'' to [[Starbase 9]], but was unaware of the fact that the ship has been replaced by counterparts from the primary universe. Arriving at the [[starbase]], Sulu used an aggressive posture to convince the local [[CO]] into repairing his ships until they received a communication revealing Sulu to be an enemy. The starbase launched fighters to attack the ''Excelsior'', but the crew's own complement of fighters managed to repel the attack. After the repairs were complete, the fighters of the ''Excelsior'' disabled the ISS ''Renegade''; allowing Sulu to escape from the Terran base. 
+
+Attempting to reach the Klingon border, Sulu's crew crossed into an old [[weapon]]-testing range, where they encountered the [[M5 Unit]], which had taken over four derelict vessels. The M-5 began attacking the ''Excelsior'' in an attempt to protect itself. Controlling four ''[[Constitution class]]'' starships and a number of [[drone]] fighters, the M5 Unit began its attack, and was suspected to be installed on the ''[[ISS Hood]]''. After the annihilation of the ''Hood'', the fighters self-destructed. Before the weakened ''Excelsior'' could continue its journey, an [[Orion]] ''[[Brigand class (mirror)|scavenger ship]]'' attempted to pick it off, but thanks to its fighter squadron, the Orion ship was destroyed. Sulu then took the ''Excelsior'' to the border of Klingon space and found a Terran starbase, where he attempted to gain [[dilithium]] crystals to power his vessel, only to be ambushed by Chekov with a small fleet of ships. After a pitched battle between the two sides, Sulu managed to defeat Chekov, who was once again forced to flee. Taking the crystals, Sulu managed to re-energize the [[warp drive]] of his ship.
+
+After entering into Klingon space, Sulu began to feel uneasy after traveling into a system that was supposed to be a primary industrial center in the Klingon Empire but only found small [[planetoid]]s and [[asteroid]]s in its place. Once there, they fought several Klingon fighters and were later attacked by Orion raiders, but managed to repel these assaults. Traveling deeper into Klingon space, he encountered more devastation and answered the [[distress call]]s of a nearby Klingon [[outpost]], which was threatened with destruction by two damaged battlecruiers whose [[warp core]]s were about to explode. Despite trying to help, the ''Excelsior'' was attacked by the Klingons; who thought the ship was a Terran Empire vessel that was attacking the outpost. He later assisted the Klingons in destroying the [[Doomsday Machine]] which the Terran Empire had tricked into Klingon space, and which had been ravaging their territory. By saving the Klingon homeworld of {{mu|Qo'noS}}, he earned their gratitude, and they helped escort him to the [[Romulan]] border. Once there, he was ambushed by Chekov's forces, who tried to destroy his Klingon escorts only to be repelled by the ''Excelsior''{{'}}s crew. While continuing his journey, he encountered the Mirror counterparts of [[Balok]] and the [[First Federation]], who attempted to destroy him through the use of radiation emitting [[space buoy]]s. Sulu and the crew managed to defeat Balok, and continue on their journey to Janus Ultima. 
+
+After entering the [[Romulan Neutral Zone]], Sulu had to contend with a remote Romulan patrol, and destroyed them to prevent them from informing their military of the incursion into their space. Entering into Romulan space, he encountered a warning in the form of the dead hulks of numerous starships in their space, but continued his course. He eventually learned that the {{mu|Romulan Republic}} of this reality had its space being ravaged by the [[Space amoeba]] entity, and Sulu helped them destroy the organism. In gratitude, the Romulans escorted him to [[Tholian]] space, where he was once again ambushed by Chekov. Despite the attack, he repelled Chekov's offensive, allowing Sulu to enter Tholian territory. In an attempt to avoid a large fleet from the Imperial Starfleet, Sulu had the ''Excelsior'' engage its warp drives, which had been damaged earlier. This action created a [[wormhole]] and deposited the ship into Tholian space. Before he could go to Janus Ultima, he received a distress call from the ''I.S.S. Enterprise''-A, which had been attacked by Tholian ships, and was doomed without any help. Despite his reservation, Sulu helped Chekov, and in gratitude, the Imperial Starfleet Commander formed an alliance with Sulu, and helped him in fending off attacks from other ships.
+
+Reaching the Vortex, they encountered a large, Terran Imperial fleet that attempted to stop them, but the assistance of the ''I.S.S. Enterprise''-A allowed the ''Excelsior'' to enter the Janus Vortex, where they attempted to recreate the incident that allowed them to cross realities. In-between dimensions, he encountered his Mirror counterparts, and a battle erupted between the two until Sulu deployed the dilithium [[warhead]], which catapulted both crews back to their own realities. Once back to his home universe, Sulu was informed by Chekov that the Klingons and Romulans were eager for him to lead them into a war against the [[Federation]], but he declined the offer, and plotted a course to the nearest starbase. ({{g|TOS|Shattered Universe}})
+
+Sulu, along with his new [[First Officer]], [[Cipriano]], were then sent by Admiral [[Renshaw]] on diplomatic mission to meet with the [[Tholian]]s in the [[Vyell system]], to find about their recent disagreement/offense with the Federation colony on [[Mirabi 5]] near their border. On the way the meeting with the Tholian, Sulu and the crew of the ''Excelsior'' responded to a distress call from the {{uSS|Shepherd|Oberth class}}, which had suffered heavy damage from a supernova. Fortunately they were able to rescue the ''Shepherd'' 's crew, but were 37 minutes late to the meeting with the Tholians. ({{c|TOS|sub={{a|Captain's Log (comic)|Captain's Log}}|{{a|Captain's Log: Sulu|Sulu}}}})
+
+In [[2298]], Sulu made contact with the sundered branch of Earth humanity known as the [[Neyel]] when the ''Excelsior'' followed an [[interspace]] corridor into the [[Lesser Magellanic Cloud]]. Sulu's efforts were crucial in preventing war between the Neyel and the [[Tholian Assembly]]. ({{n|TLE|The Sundered}})
+
+At some point in the early 24th century, Sulu takes [[shore leave]] time from ''Excelsior'' on an unnamed jungle-planet, when he is mistakenly attacked by [[Kang]] (now governor of a Klingon colony world), believing him to be the deceased [[James T. Kirk]]. Kang, investigating the alleged reappearance of Kirk there (following his disappearance in [[2293]]), agrees to team up with Sulu in order to verify the rumor. Along the way, the pair are assaulted by an automated defense system, followed by a battle against [[S'slee|S'alath]], the [[Gorn]] captain defeated by Kirk decades earlier during the [[Arena|Cestus III incident]]. Although stunned by Sulu's [[phaser]] blast, the Gorn captain dies, apparently due to extreme age and physiological infirmity. It is discovered that the rumors surrounding Captain Kirk's "reappearance" were due to a [[holographic projector]] installed by the Gorn captain, causing visitors to see images of Kirk. Sulu and Kang bury the Gorn, shake hands, and part ways amicably, returning to their respective commands. ({{c|TOS|The Veteran}})
+
+In [[2308]], Sulu went missing for eleven years when the ''Excelsior'' was pulled into another universe and subsequently destroyed. He and over five hundred survivors of the ''Excelsior'' crew were eventually rescued by the ''Enterprise''-B. ({{n|ST|sub={{st|The Lost Era}}|One Constant Star}})
+
+Sulu remained [[captain]] of a vessel named ''Excelsior'' until at least the year [[2320]]. Both he and [[Demora Sulu|his daughter]] &mdash; carriers of the prestigious [[rank]] &mdash; sponsored a young [[Chakotay]]'s entrance to [[Starfleet Academy]]. ({{n|TOS|Burning Dreams}}, {{e|VOY|{{ed|Tattoo}}}}, {{n|ST|Tales from the Captain's Table}})
+
+Sulu eventually gained the rank of [[Commodore]]. ({{n|TNG|Q-Squared}})
+
+In [[2372]], the {{USS|Defiant|NX-74205) (I}} was assigned to rescue the shipwrecked crew of the science vessel ''Victoria Adams'' &mdash; in particular, an unidentified [[Federation]] VIP observer who "must not fall into the hands of the [[Klingon High Council]] at any cost." During the mission, [[Julian Bashir]] encountered among the survivors an elderly [[Asia]]n man calling himself "{{dis|George|alias}}," whom the [[doctor]] suspected to be that figure. Their conversations strongly implied that "George" was actually an incognito Hikaru Sulu. ({{n|DS9|Armageddon Sky}}){{incomplete}}
+
+===President Sulu===
+After retiring from [[Starfleet]] in the first half of the [[24th century]], Sulu ran for public office, and eventually was elected as [[President of the United Federation of Planets]], serving three terms. ({{n|ST|The Return}})
+
+===Legacy===
+When {{dis|Nero|Romulan}} and [[Ambassador]] [[Spock]] were sent back to the [[23rd century]], causing what was called the [[Kelvin timeline]] after Nero's assault of the {{uSS|Kelvin|NCC-0514}}, a photo of Sulu and [[uSS Enterprise (NCC-1701-A) personnel|Spock's crewmates]] aboard the {{uSS|Enterprise|NCC-1701-A|-A}} was among the personal effects bequeathed to the alternate {{kt|Spock}} after Ambassador Spock passed away in the [[year]] [[2263]]. ({{m|TOS|Star Trek Beyond}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || rowspan="2" | student [[officer]] || [[2255]]-[[2259]] || [[cadet]] || rowspan="2" align="center" | [[file:starfleet base insignia.jpg|37px|Assignment patch.]] || [[file:2250s cadet sleeve.png|115px|Uniform sleeve.]]
+|-
+| [[Starfleet Command School]] || [[2259]]-[[2264]] || [[lieutenant junior grade]] || rowspan="2" | [[File:2250s conn officer sleeve.png|115px|Sleeve rank]]
+|-
+| rowspan="4" | {{USS|Enterprise|NCC-1701| (NCC-1701)}} || [[helmsman]] || [[2264]] || rowspan="3" | [[lieutenant]] || rowspan="4" align="center" | [[file:Enterprise cmd insignia.jpg|37px|Assignment patch.]]
+|-
+| head of the [[Astrosciences]] Department || [[2264]]-[[2265]] || [[File:2250s sci officer sleeve.png|115px|Sleeve insignia.]]
+|-
+| rowspan="2" | [[helmsman]] || [[2265]]-[[2269]] || [[File:Yel Lt 2266.png|115px|Sleeve insignia.]]
+|-
+| [[2269]]-[[2270]] || rowspan="4" | [[lieutenant commander]] || [[File:Yel Lt Cmdr 2266.png|115px|Sleeve insignia.]]
+|-
+| {{USS|Courageous|NCC-1805| (NCC-1805)}} || [[second officer]] || [[2270]] || rowspan="4" align="center" | [[file:starfleet 2270s cmd insignia.jpg|45px|Assignment badge.]] || rowspan="3" | [[file:2270s helm lcdr.png|115px|shoulder insignia.]]
+|-
+| {{USS|Enterprise|NCC-1701| (NCC-1701)}} || [[second officer]]/[[helmsman]] || [[2270]]-[[2278]]
+|-
+| rowspan="3" | [[Starfleet Academy]] || rowspan="3" | instructor || rowspan="3" | [[2278]]-[[2285]]
+|-
+| rowspan="6" | [[commander]] || [[file:2270s helm cmdr.png|115px|shoulder insignia.]]
+|-
+| rowspan="6" align="center" | [[file:starfleet 2280s insignia.jpg|75px|Assignment badge.]] || rowspan="3" | [[file:2270s-2350 flight cmdr.png|115px|Shoulder insignia]]
+|-
+| {{USS|Enterprise|NCC-1701| (NCC-1701)}} || [[second officer]]/[[helmsman]] || [[2285]]
+|-
+| {{uSS|Enterprise|NCC-1701-A| (NCC-1701-A)}} || [[executive officer]]/[[helmsman]] || [[2286]]-[[2289]]
+|-
+| rowspan="3" | {{uSS|Excelsior|NCC-2000}} || [[executive officer]] || [[2289]] || rowspan="2" | [[file:TWOK commander.png|115px|Shoulder insignia]]
+|-
+| acting [[captain]] || [[2289]]-[[2290]]
+|-
+| [[commanding officer]] || [[2290]]-[[2308]] || [[captain]] || [[file:2285 Capt Ep Whi.png|115px|Shoulder insignia]]
+|-
+|}
+
+==Appendices==
+===Connections===
+{{scroll box|
+{{enterprise first officers}}
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) sciences personnel}}
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+{{USS Courageous personnel}}
+{{hMS Bounty personnel}}
+{{uSS Enterprise (NCC-1701-A) personnel}}
+{{excelsior personnel}}
+{{federation presidents}}
+{{uSS Aerfen personnel}}
+{{starfleet captains (2278-2299)}}}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+:* {{stt}}
+;[[2248]]
+:* {{ss|TOS|Don't Call Me Tiny}}
+;[[2259]]
+:* {{n|TOS|The Kobayashi Maru}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+:* {{c|TOS|The Legacy of Lazarus}}
+:* {{c|TOS|The Brain Shockers}}
+:* {{c|TOS|{{cd|Sceptre of the Sun}}}}
+:* {{n|TOS|Strangers from the Sky}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|Captain's Peril}}
+;[[2265]]
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{eb|TOS|Things Fall Apart}}
+:* {{e|TOS|Where No Man Has Gone Before}}
+:* {{n|TOS|{{nd|Republic}}}}
+:* {{n|TOS|{{nd|Constitution}}}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|War Dragons}}
+:* {{c|TOS|Dark Traveler}}
+2266
+:* {{e|TOS|The Corbomite Maneuver}}
+:* {{ss|TOS|The Landing Party}}
+:* {{e|TOS|Mudd's Women}}
+:* {{e|TOS|The Enemy Within}}
+:* {{e|TOS|The Man Trap}}
+:* {{e|TOS|The Naked Time}}
+:* {{n|TOS|Present Tense}}
+:* {{n|TOS|{{nd|Future Imperfect}}}}
+:* {{n|TOS|{{nd|Past Prologue}}}}
+:* {{n2|TOS|The First Artifact}}
+:* {{c|TOS|{{dis1|The Choice|TOS comic}}}}
+:* {{e|TOS|Balance of Terror}}
+:* {{c|TOS|{{cd|Child's Play}}}}
+:* {{c|TOS|Prophet of Peace}}
+:* {{c|TOS|The Planet of No Return}}
+:* {{n|TOS|Shadow Lord}}
+:* {{c|TOS|The Enterprise Mutiny}}
+:* {{c|TOS|Dwarf Planet}}
+:* {{c|TOS|Furlough to Fury}}
+:* {{c|TOS|The Trial of Captain Kirk}}
+:* {{c|TOS|Prince Traitor}}
+:* {{c|TOS|The Evictors}}
+:* {{c|TOS|One of Our Captains Is Missing!}}
+:* {{c|TOS|Ice Journey}}
+:* {{c|TOS|The Peril of Planet Quick Change}}
+:* {{c|TOS|The Empire Man!}}
+:* {{c|TOS|The Voodoo Planet}}
+:* {{c|TOS|The Haunted Asteroid}}
+:* {{c|TOS|Museum at the End of Time}}
+:* {{c|TOS|Destination... Annihilation!}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{n|TOS|Killing Blow}}
+:* {{n|TOS|{{nd|River of Blood}}}}
+2267
+:* {{e|TOS|The Galileo Seven}}
+:* {{c|TOS|What Fools These Mortals Be..}}
+:* {{c|TOS|Sport of Knaves}}
+:* {{c|TOS|The Perfect Dream}}
+:* {{e|TOS|Shore Leave}}
+:* {{c|TOS|The Mummies of Heitius VII}}
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|The Squire of Gothos}}
+:* {{e|TOS|Arena}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|The Return of the Archons}}
+:* {{n|TOS|The Joy Machine}}
+:* {{e|TOS|This Side of Paradise}}
+:* {{e|TOS|Errand of Mercy}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{e|TOS|Operation -- Annihilate!}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|{{ed|Metamorphosis}}}}
+:* {{c|TOS|A World Gone Mad}}
+:* {{c|TOS|The Hijacked Planet}}
+:* {{c|TOS|{{cd|No Time Like the Past}}}}
+:* {{c|TOS|The Brain-Damaged Planet}}
+:* {{c|TOS|Death of a Star}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{c|TOS|The Mimicking Menace}}
+:* {{e|TOS|The Doomsday Machine}}
+:* {{e|TOS|Wolf in the Fold}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Changeling}}
+:* {{c|TOS|Siege in Superspace}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{c|TOS|A Warp in Space}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{n|TOS|Twilight's End}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+:* {{n|TOS|The IDIC Epidemic}}
+2268
+:* {{n|TOS|Treaty's Law}}
+:* {{n|TOS|The Rings of Tautee}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Return to Tomorrow}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|The Omega Glory}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{e|TOS|The Paradise Syndrome}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{c|TOS|The Flight of the Buccaneer}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There In Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{e|TOS|The Empath}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{n|TOS|First Frontier}}
+:* {{e|TOS|Wink of an Eye}}
+:* {{e|TOS|That Which Survives}}
+:* {{n|TOS|{{nd|One Small Step}}}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|Whom Gods Destroy}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+:* {{e|TOS|The Mark of Gideon}}
+2269
+:* {{e|TOS|The Lights of Zetar}}
+:* {{c|TOS|This Tree Bears Bitter Fruit}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|The Way to Eden}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{n|TOS|Faces of Fire}}
+:* {{e|TOS|Turnabout Intruder}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Survivor}}
+:* {{e|TAS|The Lorelei Signal}}
+2270
+:* {{e|TAS|The Infinite Vulcan}}
+:* {{e|TAS|Once Upon a Planet}}
+:* {{e|TAS|Mudd's Passion}}
+:* {{e|TAS|The Magicks of Megas-tu}}
+:* {{e|TAS|The Terratin Incident}}
+:* {{e|TAS|The Time Trap}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|The Pirates of Orion}}
+:* {{e|TAS|The Jihad}}
+:* {{e|TAS|Albatross}}
+:* {{e|TAS|The Practical Joker}}
+:* {{e|TAS|The Counter-Clock Incident}}
+:* {{e|TAS|The Eye of the Beholder}}
+:* {{e|TAS|Bem}}
+:* {{e|TAS|The Slaver Weapon}}
+:* {{n|TOS|Allegiance in Exile}}
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{c|TOS|A World Against Itself}}
+:* {{c|TOS|To Err Is Vulcan}}
+:* {{n|TOS|The Price of the Phoenix}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+2271
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+2272
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+2273
+:* {{m|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+2274
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+2275
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+2276
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+2278
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+2279
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+2280
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+2281
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+2284
+:* {{n|TOS|Strangers from the Sky}}
+2285
+:* {{n|TOS|Time for Yesterday}}
+:* {{m|TOS|The Wrath of Khan}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Who Is... Enigma?}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{m|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|The Tantalus Trap!}}
+:* {{c|TOS|Masquerade!}}
+:* {{c|TOS|Behind Enemy Lines!}}
+:* {{c|TOS|The Beginning of the End...}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|Giri}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|Around the Clock}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+2286
+:* {{m|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Paradise Lost!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Devil Down Below!}}
+:* {{c|TOS|Getaway}}
+:* {{c|TOS|Idol Threats}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Aspiring to be Angels}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+2287
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{m|TOS|The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Homeworld}}}}
+:* {{c|TOS|The Return!}}
+:* {{c|TOS|The Sentence}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Fast Friends}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|Going, Going...}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|... Let's Kill All the Lawyers!}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+2288
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Great Expectations!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{c|TOS|Raise the Defiant}}
+:* {{n|SA|{{nd|Starfleet Academy}}}}
+2289
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|Debt of Honor}}
+:* {{c|TOS|{{cd|Veritas}}}}
+:* {{c|TOS|Sacrifices and Survivors}}
+:* {{c|TOS|Danger...On Ice}}
+:* {{c|TOS|Cold Comfort}}
+:* {{n|ST|Excelsior: Forged in Fire}}
+;2290s
+::* {{sFCmd}}
+2290
+:* {{c|TOS|Tests of Courage}}
+2293
+:* {{m|TOS|The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+:* {{n|TOS|War Dragons}}
+2295
+:* {{n|ST|Excelsior: Forged in Fire}}
+2298
+:* {{n|TLE|The Sundered}}
+c. 2307
+:* {{c|TOS|The Veteran}}
+2308
+:* {{n|TLE|One Constant Star}}
+2319
+:* {{n|TLE|One Constant Star}}
+}}
+
+====References====
+<references />
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Sulu, Hikaru}}
+[[category:Humans]]
+[[category:Scientists]]
+[[category:Athletes]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (23rd century)]]
+[[category:Starfleet personnel (24th century)]]
+[[category:Starfleet helmsmen and flight controllers]]
+[[category:Starfleet sciences personnel]]
+[[category:Starfleet science officers]]
+[[category:Starfleet weapons personnel]]
+[[category:Starfleet weapons officers]]
+[[Category:Starfleet second officers]]
+[[category:Starfleet cadets]]
+[[category:Starfleet ensigns]]
+[[category:Starfleet lieutenants]]
+[[category:Starfleet commanders]]
+[[category:Starfleet captains]]
+[[category:USS Aerfen personnel]]
+[[category:USS Enterprise (NCC-1701) personnel]]
+[[Category:USS Courageous personnel]]
+[[category:HMS Bounty personnel]]
+[[category:USS Enterprise (NCC-1701-A) personnel]]
+[[category:USS Excelsior personnel]]
+[[category:Federation Presidents]]
+[[category:Political leaders]]
+[[Category:Time travellers]]
+[[category:2237 births]]
+[[Category:Humans (23rd century)]]
+[[Category:Humans (24th century)]]
+[[category:federation Councillors]]
+[[category:politicians]]
+[[category:government officials]]
+[[Category:Starfleet Academy personnel]]

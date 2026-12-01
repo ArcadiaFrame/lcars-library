@@ -1,0 +1,126 @@
+id: source.memory-alpha-nyota-uhura
+type: source
+title: 'Memory Alpha: Nyota Uhura'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-nyota-uhura
+    revision_id: 3520888
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Nyota Uhura
+    url: https://memory-alpha.fandom.com/wiki/Nyota_Uhura
+    revision_id: 3520888
+    retrieved: '2026-12-01'
+    pageid: 68639
+    timestamp: '2026-10-17T01:30:33Z'
+    categories:
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet Headquarters personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - Starfleet personnel (24th century)
+    - USS Enterprise (NCC-1701-A) personnel
+    redirects_from:
+    - Nyota Uhura (hologram)
+    - Nyota Uhuru
+    - Uhura
+    - Uhuru
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2293'
+        tab2: '2270'
+        tab3: '2266'
+        tab4: '2259'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain
+        occupation: Commanding officer, USS Leondegrance
+        status: Retired
+        datestatus: '2333'
+        born: 2237; Kenya, Earth
+        father: Uhura's father
+        mother: Uhura's mother
+        sibling: Uhura's brother
+        relative: Uhura's grandmother
+        pet: Kamili (cat)
+        actor: Nichelle Nichols; Celia Rose Gooding; Unknown actress (photograph)
+    sections:
+    - Childhood
+    - Starfleet career
+    - Starfleet Academy
+    - Early posts and assigments
+    - Service aboard the USS Enterprise
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - '2263'
+    - '2265'
+    - '2266'
+    - '2267'
+    - '2268'
+    - '2269'
+    - '2270'
+    - 2270s
+    - 2280s
+    - Post-Enterprise
+    - Service aboard the USS Enterprise-A
+    - Sybok and Sha Ka Ree
+    - The Khitomer conspiracy
+    - Commanding the USS Leondegrance
+    - Legacy
+    - Personal life
+    - Interests
+    - Talents
+    - Holograms
+    - Dal R'El's Kobayashi Maru
+    - Relationships
+    - Friendships
+    - Hemmer
+    - James T. Kirk
+    - Spock
+    - Montgomery Scott
+    - Alternate timelines
+    - Romulans revealed in 2266
+    - UEF Enterprise
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Identifying appearances
+    - Name and heritage
+    - Establishing the role
+    - Legacy
+    - Apocrypha
+    - very Short Treks
+    - First Contact Day Party
+    - Malfunctioning holoprogram
+    - Jam session on the bridge
+    - Sources
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Nyota Uhura", revision 3520888
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/nyota-uhura.wiki

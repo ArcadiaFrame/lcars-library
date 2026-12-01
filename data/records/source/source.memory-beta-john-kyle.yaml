@@ -1,0 +1,91 @@
+id: source.memory-beta-john-kyle
+type: source
+title: 'Memory Beta: John Kyle'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-john-kyle
+    revision_id: 958339
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: John Kyle
+    url: https://memory-beta.fandom.com/wiki/John_Kyle
+    revision_id: 958339
+    retrieved: '2026-12-01'
+    pageid: 8768
+    timestamp: '2026-02-10T00:44:19Z'
+    categories:
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Starfleet commanders
+    - Starfleet engineers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet transporter chiefs
+    - USS Enterprise (NCC-1701) personnel
+    - USS Hood (NCC-1703) personnel
+    - USS Reliant personnel
+    - USS Shenzhou personnel
+    redirects_from:
+    - Kyle
+    - Winston Kyle
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        family: 'no'
+        character name: John Kyle
+        name: John Kyle
+        gender: Male
+        species: Human
+        marital status: divorced
+        spouse(s): Rebecca Kyle
+        children: Susan Kyle and Dawn Kyle
+        affiliation: Federation Starfleet
+        prevassign: Communications officer, USS Reliant (NCC-1864)
+        assign: First officer, USS Hood (NCC-1703)
+        rank: Commander
+        insignia: File:Rank starfleet 2270s-2350s sciences-operations commander shoulder.png
+    sections:
+    - Biography
+    - Aboard the Enterprise
+    - Later career
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "John Kyle", revision 958339
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/john-kyle.wiki

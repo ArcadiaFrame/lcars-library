@@ -1,0 +1,70 @@
+id: source.memory-alpha-tpring
+type: source
+title: 'Memory Alpha: T''Pring'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tpring
+    revision_id: 3504659
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: T'Pring
+    url: https://memory-alpha.fandom.com/wiki/T'Pring
+    revision_id: 3504659
+    retrieved: '2026-12-01'
+    pageid: 19922
+    timestamp: '2026-08-25T16:18:59Z'
+    categories:
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Vulcan
+        affiliation: El-Keshtanktil
+        status: Active
+        datestatus: '2267'
+        born: '2230'
+        father: Sevet
+        mother: T'Pril
+        mstatus: Married
+        partner: Spock (first husband; later annulled); Stonn (second husband)
+        actor: Mary Rice (photograph); Arlene Martel (primary); Gia Sandhu (primary); Ethan Peck (while in Spock's
+          body)
+        tab: '2267'
+        tab2: '2259'
+    sections:
+    - Biography
+    - Early life
+    - Administrator specialist
+    - Engagement to Spock
+    - Later life
+    - Illusory versions
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - very Short Treks
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "T'Pring", revision 3504659
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tpring.wiki

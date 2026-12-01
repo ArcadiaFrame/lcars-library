@@ -1,0 +1,101 @@
+id: source.memory-beta-christine-chapel
+type: source
+title: 'Memory Beta: Christine Chapel'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-christine-chapel
+    revision_id: 975449
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Christine Chapel
+    url: https://memory-beta.fandom.com/wiki/Christine_Chapel
+    revision_id: 975449
+    retrieved: '2026-12-01'
+    pageid: 3335
+    timestamp: '2026-08-26T01:36:14Z'
+    categories:
+    - 2237 births
+    - Doctors
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Starfleet commanders
+    - Starfleet lieutenants
+    - Starfleet medical personnel
+    - Starfleet nurses
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    - USS Excelsior personnel
+    - USS Yorktown (Constitution class) personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        gender: female
+        species: Human
+        born: '2237'
+        birthplace: Cleveland, Ohio, USA, Earth
+        died: Between 2298 and 2370
+        father: Patterson Chapel
+        mother: Lauren Chapel
+        marital status: single
+        height: 5'8 1/2"
+        weight: 134 lbs.
+        eye color: blue
+        hair color: brunette
+        affiliation: Federation, Starfleet
+        prevassign: staff physician, Starfleet Medical
+        assign: CMO, USS Excelsior (NCC-2000)
+        rank: commander
+        insignia: 110px
+        serial number: NI-596 MT21Z
+        icon1: ''
+        type: fed
+    sections:
+    - Biography
+    - Early life and career
+    - Aboard the Enterprise (NCC-1701)
+    - Doctor Chapel
+    - Later life
+    - Appendices
+    - Connections
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Christine Chapel", revision 975449
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/christine-chapel.wiki

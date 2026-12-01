@@ -1,0 +1,115 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Daystrom Institute", revision 971889. https://memory-beta.fandom.com/wiki/Daystrom_Institute?oldid=971889
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{facility|
+| type = fed
+| name = Daystrom Institute
+| image = Daystrom Institute.png
+| factype = research facility and [[university]]
+| Icon1 = {{iconUFP}} {{quadrantA-icon}}
+| constructed = [[23rd century]]
+| location = [[Okinawa]], [[Japan]], [[Earth]], [[Sector 001]] with annexes at [[Starfleet Academy]], [[Galor IV]], [[Alpha Sigma IX]], [[Noxon Martina IV]], and [[Omicron Theta]]
+| status = active ([[2390s]])
+|}}
+The '''Daystrom Institute''' was a scientific research and teaching organization, one of the most respected institutions in the [[Federation]]. Named for Dr. [[Richard Daystrom]], the Daystrom Institute supported research and development in the fields of warp propulsion, cybernetics, astrophysics, archeology, and many others. The Daystrom Institute had several annexes across [[Federation]] space, including one at [[Galor IV]].
+
+The institute was also called the Daystrom Institute of Technology. The [[Soong Foundation]] was a group within the Institute. ({{web|ST|StarTrek.com|The Path to 2409}})
+
+When it came to artificial lifeform self-awareness and full sentience, even the experts at the Daystrom Institute were unsure where the line was between mimicking self-awareness and actually achieving it. ({{n|DS9|Valhalla}})
+
+==History==
+In [[2294]], the Institute produced a study for consideration by [[Starfleet Command]] about the suitability of [[starship]] [[captain]]s leading [[landing party|landing parties]]. This in part was based on the results produced by the [[M-9 computer]] after it was fed data on hundreds of landing party assignments, and in only 10% of cases did it indicate that it was correct for a [[commanding officer]] to accompany a landing party. ({{n|TOS|The Captain's Daughter}})
+
+By the late [[24th century]], the Institute participated in a "faculty exchange program" with [[Starfleet Academy]]. ({{rpg|Last Unicorn RPG|Starfleet Academy Handbook}})
+
+In [[2368]], thanks to funding bequeathed to the Institute by [[Dr]]. [[Marjorie Devarona]] the Institute funded [[Archaeology|archaeological digs]] across the quadrant. ({{c|TNG|Captain's Pleasure}})
+
+When a team from the {{USS|Enterprise|NCC-1701-D}} came to [[Bajor]] in [[2369]], Doctor [[Beverly Crusher]] told [[Keiko O'Brien]] that in addition to having vacationed in [[Tokyo]] with her husband, she had attended several conferences at the Institute in Okinawa. ({{n|TNG|Pliable Truths}})
+
+In [[2374]], a member of the Daystrom Institute travelled to [[Deep Space 9]] to work on [[Project Blue Sky]]. ({{ss|DS9|The Devil You Know}})
+
+In [[2376]], a fellowship in the Daystrom Institute was available and [[Charivretha zh'Thane]] told [[Thavanichent th'Dani]] he should apply. ({{n|DS9|sub=Mission Gamma|This Gray Spirit}})
+
+By the year [[2387]], the Institute along with famed engineer [[Geordi La Forge]] were responsible for the creation of the {{ship||Jellyfish|ship}}, an experimental craft for exploratory missions that was designed with trans-metaphasic shielding. ({{web|ST|The Path to 2409}})
+
+In the [[2390s]], the Institute (or at least one major Institute facility) was located in [[Okinawa]], [[Japan]], on [[Earth]]. Dr. [[Agnes Jurati]] worked there in the [[Division of Advanced Synthetic Research]]. ({{e|PIC|{{ed|Remembrance}}}})
+
+''In an alternate reality, [[Benjamin Sisko]] was a member of the Daystrom Institute''. ({{n|DS9|Fearful Symmetry}})
+
+:''The {{ss|DS9|sub=The Lives of Dax|{{ssd|Infinity}}}} establishes the Daystrom Institute existed as early as [[2284]]. This is only sixteen years after the events of {{e|TOS|The Ultimate Computer}}.''
+
+==Notable Projects and Accomplishments==
+*The [[Transwarp]] Project
+*[[Daystrom Prize for Holography]]
+
+==Researchers and Instructors==
+===Propulsion===
+*[[Leah Brahms]], Professor of Theoretical Physics <ref name="The Sciences Division">{{rpg|Star Trek Adventures RPG|The Sciences Division}}</ref>; Director ([[alternate reality]]) <ref name="All Good Things">{{en|TNG|All Good Things...}}</ref>
+*[[Lahra]], fellow, transwarp project <ref name="The Lives of Dax">{{ss|DS9|sub=The Lives of Dax|{{ssd|Infinity}}}}</ref>
+*[[Nilani Kahn]], scientist, transwarp project <ref name="The Lives of Dax" />
+*[[Pokano]], professor, transwarp project <ref name="The Lives of Dax" />
+
+===Cybernetics===
+*{{dis|Devereaux|Starbase 27}}, cybertech intern <ref name="Gods Above">{{n|NF|Gods Above}}</ref>
+*[[Elias Frobisher]], Omega 9 project <ref name="Double Helix">{{n|TNG|sub=Double Helix|Double or Nothing}}</ref>
+*[[Ira Graves]], instructor and researcher ([[Galor IV]]) <ref name="Worlds">{{rpg|Decipher RPG|Worlds}}</ref>
+*[[Anthony Haftel]], Chief of Starfleet Cybernetics Research ([[Galor IV]]) <ref name="Worlds" />, <ref name="The Offspring">{{e|TNG|The Offspring}}</ref>
+*[[Agnes Jurati]] <ref name="Remembrance">{{e|PIC|Remembrance}}</ref>
+*[[Astrid Kemal]] <ref name="Infiltrator">{{n|TNG|Infiltrator}}</ref>
+*[[David Kendrow]], Omega 9 project <ref name="Double Helix" />
+*[[Bruce Maddox]], Chairman of Robotics <ref name="The Sciences Division" />, <ref name="Worlds" />, <ref name="Starfleet Academy Handbook">{{rpg|Last Unicorn RPG|Starfleet Academy Handbook}}</ref>, <ref name="Data's Day">{{e|TNG|Data's Day}}</ref>
+*[[Seven of Nine]] <ref name="The Needs of the Many">{{n|STO|The Needs of the Many}}</ref>
+*[[Noonien Soong]] ([[Galor IV]]) <ref name="Worlds" />
+
+===Other===
+*[[Marius Bethom]], genetics ([[Alpha Sigma IX]]) <ref name="Stone and Anvil">{{n|NF|Stone and Anvil}}</ref>
+*{{dis|Christopher|Doctor}}, genetics ([[Alpha Sigma IX]]) <ref name="Stone and Anvil" />
+*[[Glenn Hauman]], protomatter <ref name="The Genesis Wave">{{n|TNG|The Genesis Wave, Book 1}}</ref>
+*[[Kolb (scientist)|Kolb]], Project Nexus <ref name="The Stuff of Dreams">{{n|TNG|The Stuff of Dreams}}</ref>
+*[[Jacqueline LaSalle]] <ref name="The Case of the Colonist's Corpse">{{n|TOS|The Case of the Colonist's Corpse}}</ref>
+*[[Carol Marcus]], fellow <ref name="The Sciences Division" />
+*{{dis|Miller|physicist}}
+*[[Murial Paquinn]], sensor array linguist <ref name="The Oppressor's Wrong">{{n|TNG|sub=Slings and Arrows|The Oppressor's Wrong}}</ref>
+*[[Benjamin Sisko (alternate)|Benjamin Sisko (alternate timeline)]] <ref name="Fearful Symmetry">{{n|DS9|Fearful Symmetry}}</ref>
+*[[Stonn]] <ref name="The Smallest Choices">{{ss|TOS|sub=Strange New Worlds 9|The Smallest Choices}}</ref>
+*[[Vash]], councilor, [[Daystrom Institute Archeological Council]] <ref name="The Sciences Division" />
+*[[J. Whales]], professor <ref name="Legends of the Ferengi">{{r|DS9|Legends of the Ferengi}}</ref>
+
+==Graduates==
+*[[Leah Brahms]] <ref name="Booby Trap">{{e|TNG|Booby Trap}}</ref>, <ref name="Starfleet Academy Handbook addendum">{{rpg|Last Unicorn RPG|Starfleet Academy Handbook}} addendum</ref>, <ref name="The Operations Division">{{rpg|Star Trek Adventures RPG|The Operations Division}}</ref>
+*[[Paul Chapman]], systems engineering <ref name="Starfleet Academy Handbook" />
+*[[Sen Dolla]], advanced engineering <ref name="Starfleet Academy Handbook addendum" />
+*[[Ellen Henricksen]] <ref name="The Genesis Wave" />
+*[[Velissa Kerrigan]], astrophysics <ref name="TNG Players' Guide">{{rpg|Last Unicorn RPG|Star Trek: The Next Generation Players' Guide}}</ref>
+*[[David Marcus]] <ref name="A Little More Action">{{ss|TOS|sub=Strange New Worlds IV|A Little More Action}}</ref>
+
+==Facilities and annexes==
+===Research===
+*[[Advanced Supercomputing Annex]] ([[Starfleet Academy]]) <ref name="Starfleet Academy Handbook" />
+*[[Daystrom Cybernetics Institute]] <ref name="The First Line">{{rpg|Last Unicorn RPG|The First Line: Starfleet Intelligence Handbook}}</ref>
+*[[Daystrom Institute Annex]] ([[Galor IV]]) <ref name="Worlds" />, <ref name="The Offspring" />, <ref name="The Embrace of Cold Architects">{{n|TNG|sub=Shattered Light|The Embrace of Cold Architects}}</ref>, <ref name="Planets of the UFP">{{rpg|Last Unicorn RPG|Planets of the UFP}}</ref>
+*[[Daystrom Institute, Alpha Sigma IX]] ([[Alpha Sigma IX]]) <ref name="Stone and Anvil" />
+*[[Daystrom Institute of Cybertechnology]] ([[Noxon Martina IV]]) <ref name="The Soft Room">{{ss|TNG|sub=Strange New Worlds VI|The Soft Room}}</ref>
+*[[Daystrom Station]] <ref name="Double Helix" />
+*[[Division of Advanced Synthetic Research]] ([[Okinawa]], [[Japan]]) <ref name="Remembrance" />, <ref name="The Last Best Hope">{{n|PIC|The Last Best Hope}}</ref>
+*[[Soong Foundation annex]] ([[Omicron Theta]]) <ref name="Star Trek: The Next Generation Core Game Book">{{rpg|Last Unicorn RPG|Star Trek: The Next Generation Core Game Book}}</ref>, <ref name="The Price of Freedom">{{rpg|Last Unicorn RPG|{{rpgd|The Price of Freedom}}}}</ref>
+
+===Education===
+*[[Daystrom Building and Science Annex]] ([[Starfleet Academy]]) <ref name="Starfleet Academy Handbook" />
+*[[Daystrom Institute, Montana]] ([[Earth]]) <ref name="The Price of Freedom" />
+*[[Daystrom University]] <ref name="The Embrace of Cold Architects" />
+*[[Terran Academy of Sciences]] ({{dis|Titan|mooon}}) <ref name="A Cadet's Guide to Sector 001 Earth">{{rpg|Last Unicorn RPG|A Cadet's Guide to Sector 001 Earth}}</ref>
+
+==Appendices==
+===Connections===
+{{federation schools}}
+
+===References===
+<references />
+
+===External links===
+*{{memoryalpha}}
+*[https://www.startrek.com/database_article/daystrom-institute Daystrom Institute] article at {{web|ST|StarTrek.com}}.
+*[https://sto.gamepedia.com/Daystrom_Institute Daystrom Institute] article at the [https://sto.gamepedia.com/ Star Trek Online wiki].
+
+[[category:Federation Institutes of Higher Learning]]

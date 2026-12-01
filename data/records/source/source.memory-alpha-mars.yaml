@@ -1,0 +1,80 @@
+id: source.memory-alpha-mars
+type: source
+title: 'Memory Alpha: Mars'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-mars
+    revision_id: 3528330
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Mars
+    url: https://memory-alpha.fandom.com/wiki/Mars
+    revision_id: 3528330
+    retrieved: '2026-12-01'
+    pageid: 683
+    timestamp: '2026-11-25T03:52:13Z'
+    categories:
+    - Colonies
+    - Outposts
+    - Planets
+    - Sol system
+    redirects_from:
+    - Sol IV
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Mars
+        aka: Sol IV
+        orbital: Mars.jpg
+        surface: Tri-hy station A19.png
+        class: M (distant past); K (following orbital shift due to destruction of )
+        type: Planet
+        satellites: 2 moons, including Deimos
+        species: Martian insects (both extinct)
+        location: Sol system; Sector 001; Alpha Quadrant
+        affiliation: United Federation of Planets (3196)
+        status: Inhabited
+        datestatus: '3196'
+        diameter: 6,794 kilometers (4,222 miles) (equatorial diameter)
+    sections:
+    - Planetary data
+    - History
+    - Distant past
+    - Early human observations
+    - Human settlement
+    - As a Federation world
+    - Attack on Mars
+    - Later history
+    - People
+    - Locations
+    - Stellar cartography
+    - Other references
+    - Appendices
+    - Related topics
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Mars", revision 3528330
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/mars.wiki

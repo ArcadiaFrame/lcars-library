@@ -1,0 +1,356 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Andorian", revision 3510977. https://memory-alpha.fandom.com/wiki/Andorian?oldid=3510977
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{Spoiler SNW}}
+{{sidebar species
+| image = Shras.jpg
+| caption = [[Shras]], an Andorian [[male]] ([[2268]])
+| alt = Shras in 2268
+| type = [[Humanoid]]
+| language = [[Andorian language]]
+| planet = [[Andoria]], [[Andorian system]]
+| quadrant = [[Beta Quadrant]]
+| image2 = Talas2153.jpg
+| caption2 = [[Talas]], an Andorian [[female]] ([[2153]])
+| alt2 = Talas in 2153}}
+{{disambiguation|the similarly named six fingered species|Andoran}}
+
+{{Aquote|Andorians, yes. I've been reading about them in the Vulcan database. Militaristic, blue-skinned?"<br>"That's them.|[[Malcolm Reed]]''' and '''[[Charles Tucker III|Trip Tucker]]|2151|The Andorian Incident}}
+{{Aquote|The [[Vulcan]]s say that the desert teaches men the meaning of endurance, but it's the ice that forges ''real'' strength.|[[Thy'lek Shran]]|2154|The Aenar}}
+
+The '''Andorians''' were a [[warp-capable]] [[humanoid]] species from the [[moon]] [[Andoria]], capital of the [[Andorian Empire]], in the [[Alpha Quadrant]]. In [[2161]], their [[homeworld]] became a founding [[Federation members|member]] of the [[United Federation of Planets]].
+
+== Biology ==
+[[File:Naked Andorian.png|thumb|A mostly naked Andorian]]
+Andorians had blue [[skin]] and white to gray [[hair]]. Some individuals had fleshy protruding structures above their eyes instead of [[eyebrow]]s. The Aenar subspecies had white skin and, unlike mainstream Andorians, were [[blind]] and [[telepathic]]. [[Hybrid]]s between Andorians and Aenar had pale greenish skin and were not blind. ({{film|01}}; {{ENT|United|These Are The Voyages...}}; {{DIS|Despite Yourself}}; {{LD|Second Contact}})
+
+Andorians had a higher [[metabolic rate]] than [[Human]]s, which could theoretically permit a Human opponent to best an Andorian in [[hand-to-hand combat]] by simply [[exhaustion|exhausting]] them. This also made them especially vulnerable to [[phase-pulse infection]]; even minor [[phase-pistol]] injuries could prove [[death|fatal]]. ({{ENT|United}}) However, they demonstrated resistance to a wide range of environmental conditions. In a [[climate]] where the [[temperature]] was near the [[temperature|boiling point]] of [[water]], an Andorian could still thrive, despite losing ten [[percent]] of their [[body weight]] in two [[day]]s. ({{ENT|The Aenar}})
+
+Since Andorian [[physiology]] made [[intravenous]] [[injection]] impossible, [[physician]]s administered [[medication]] through [[intramuscular]] injection instead. ({{TOS|Whom Gods Destroy}})
+
+Andorians could require a [[tonsillectomy]]. ({{DIS|Choose Your Pain}})
+
+{{bginfo|The ''[[Star Fleet Medical Reference Manual]]'' illustrated and called attention to the species' "limited [[exoskeleton]]."}}
+
+<gallery>
+File:Shran and Talla.jpg|Shran and his Andorian-Aenar hybrid daughter, [[Talla]]
+File:Shukar (mirror).jpg|{{mu|Shukar}}, an Andorian from the [[mirror universe]] in the 2250s
+File:Enterprise Andorian officer 1, 2270s.jpg|An Andorian officer during the 2270s
+File:Lal as Andorian.jpg|A [[holographic]] representation of an Andorian female in [[2366]]
+File:Jennifer Sh'reyan.png|[[Jennifer Sh'reyan]], an Andorian in [[2381]].
+File:Ithyk.png|Ithyk, an Andorian in 3188
+</gallery>
+
+=== Antennae ===
+[[File:Shran missing an antenna.jpg|thumb|Shran with a missing antenna after his ''Ushaan'' against Captain Archer]]
+One of the most distinctive traits of Andorians and Aenar was a pair of {{dis|antenna|anatomy}}e on top of their [[head]]s. The antennae were moved by voluntary muscles and could be controlled separately from one another. ({{ENT|United}}) Their sensitivity was such that at least some Andorians could not wear [[hat]]s. ({{LD|Mining The Mind's Mines}})
+
+Although an antenna cut off or otherwise separated would eventually grow back, it could be humiliating to lose one or both antennae. ({{ENT|United}}) Though it was typically a temporary loss, it was possible to sever them permanently, as happened to [[Ryn]]. ({{DIS|Scavengers}})
+
+=== Blood ===
+[[File:Jennifer gets ripped in half by a werewolf.png|thumb|The blood and [[intestine]]s of an Andorian female]]
+Andorians were true {{dis|blue|color}}-bloods: [[Talas]]' [[blood]] displayed non-viscous, translucent qualities, and was as dark blue as {{Shran}}'s [[abrasion]]s. Andorian [[tongue]]s and gums ranged in color from dark blue to pink. ({{ENT|United}})
+
+Andorians had increased perfusion in colder environments. On [[breathing]] the freezing air of Andoria, Shran remarked how it "''really gets the blood running!''" ({{ENT|The Aenar}})
+
+== History ==
+:''Main articles: [[Andorian history]] and [[Federation history]]''
+
+The Andorians originated from the [[ice|icy]] moon of Andoria. Early in their history, the [[Aenar]] diverged from them as a [[subspecies]], having retreated to the [[Northern Wastes]], thenceforth considered a [[myth]] until the early [[22nd century]]. ({{ENT|The Aenar}})
+
+The Andorians employed [[ice-cutter]]s to navigate their homeworld; the first to circumnavigate the [[moon]] was called ''{{dis|Kumari|ice-cutter}}'', a name that was carried on to future Andorian vessels. ({{ENT|United}})
+
+=== Mirror universe ===
+In the [[mirror universe]], Andorians were among multiple races conquered by the [[Terran Empire]] by [[2155]].
+
+While some Andorians served aboard {{mu|Starfleet}} vessels like the {{ISS|Avenger}} that year, other Andorians took part in [[Terran Empire rebellion|a rebellion]] against the Terran Empire. In one engagement, at least two [[Andorian battle cruiser]]s were present. ({{ENT|In A Mirror, Darkly, Part II}})
+
+Andorian rebels resisted the Empire well into the [[23rd century]]. ({{DIS|Despite Yourself|The Wolf Inside}})
+
+== Society ==
+:''See also: [[Andorian Empire]]''
+[[File:Andorian Empire insignia.svg|thumb|left|150px|Symbol of the Andorian Empire in the 2150s]]
+Andorians were a [[military|militaristic]] [[race]], exemplified in small part by [[weapon]]ry without [[stun setting]]s. They considered it an [[honor]] to serve in their [[Andorian Imperial Guard|Imperial Guard]], and military [[rank]] greatly influenced social reputation. Deploring dishonesty &ndash; and never fighting without reason &ndash; Andorians were capable of duplicity. The Andorians were suspicious and volatile. They considered themselves deeply [[emotion]]al, passionate, even violent; not known for their charity or [[sympathy]], they placed a high value on [[family]]. ({{ENT|The Andorian Incident|Cease Fire|Babel One|United}}; {{TOS|Journey to Babel}}; {{TAS|Yesteryear}})
+
+A [[chirurgeon]] was a type of [[medical practitioner]] on Andoria. ({{DS9|Prophet Motive}})
+{{clear}}
+
+== Culture and tradition ==
+[[File:Shran and Archer fight the Ushaan.jpg|thumb|Shran and [[Jonathan Archer|Archer]] fight the ''Ushaan'']]
+A crucial part of Andorian tradition was the ''[[Ushaan]]'', a code of honor demanding a [[duel]] to the death, with combatants pitted against one another using an ''[[ushaan-tor]]'' ice [[miner]]'s tool. [[Code of the Ushaan|A vast body of regulations]] &ndash; up to twelve thousand [[amendment]]s &ndash; bound this code. Such a fight could be called off if one combatant disabled the other enough to prevent its continuance. Though ''Ushaan'' could be called by someone to avenge a personal loss, there existed a right of substitution wherein each combatant could offer up a replacement, and [[married]] combatants could postpone duels indefinitely if they had no children to continue their clans. ({{ENT|United}})
+
+Members of the Andorian Imperial Guard who died far from home could count on their companions to transport a part of them, for example, some of their blood, back to the Andorian ices. As a special honor, the blood of a dead person could be taken to the [[Wall of Heroes]] on Andoria. ({{ENT|United}})
+
+[[File:Andorian script.jpg|thumb|Example of Andorian script]]
+[[Female]]s enjoyed an equal position in Andorian society, and as [[soldier]]s, were as capable as [[male]]s. Also, they could initiate an intimate relationship by [[assault]]ing a male. Andorian [[wedding]]s required groups of four people, except under certain circumstances. ({{ENT|Cease Fire|Proving Ground|Babel One}}; {{TNG|Data's Day}})
+
+{{bginfo|While it was not specifically stated, this might be an indication of [[polygamy]].}}
+
+Andorians were well known for their determination and endurance in physical combat. On Andoria, they were taught how to fight with an ''ushaan-tor'' when they were children. ({{VOY|One Small Step}}; {{ENT|United}})
+
+Andorians made prodigious [[artist]]s; [[Ezri Dax]]'s mother, [[Yanas Tigan]], bought hand-[[paint]]ed [[Andorian tile]]s for her [[solarium]] in [[2375]], and the [[Andorian Academy]] was widely considered the best [[art]] school in the Federation. ({{DS9|Prodigal Daughter}})
+
+Like most species, Andorian society also harbored the idea of [[Heaven]], a [[dream]] of a place from which creation sprang. According to Sybok, the word for it in the [[Andorian language]] was "unpronounceable." ({{film|5}})
+
+=== Cultural products ===
+* [[Andorian blues]]
+* [[Andorian chest]]
+* [[Andorian jewelry]]
+* [[Andorian silk]]
+
+=== Food and beverages ===
+* [[Andorian ale]]
+* [[Andorian fast food]]
+* [[Andorian tuber root]]
+* [[Andorian redbat]]
+* [[Andorian boiler]]
+* [[Andorian cabbage soup]]
+
+== People ==
+* [[:Category:Andorians|List of Andorians]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|Journey to Babel}} ([[TOS Season 2|Season 2]])
+** {{e|The Gamesters of Triskelion}}
+** {{e|Whom Gods Destroy}} ([[TOS Season 3|Season 3]])
+** {{e|The Lights of Zetar}}
+* {{TAS}}
+** {{e|Yesteryear}} ([[TAS Season 1|Season 1]])
+** {{e|The Time Trap}}
+* {{Star Trek films}}:
+** {{film|1}}
+** {{film|4}}
+** {{film|14}}
+* {{TNG}}
+** {{e|The Offspring}} {{small|([[hologram]] only)}} ([[TNG Season 3|Season 3]])
+** {{e|Captain's Holiday}}
+* {{ENT}}
+** {{e|The Andorian Incident}} ([[ENT Season 1|Season 1]])
+** {{e|Shadows of P'Jem}}
+** {{e|Cease Fire}} ([[ENT Season 2|Season 2]])
+** {{e|Proving Ground}} ([[ENT Season 3|Season 3]])
+** {{e|Zero Hour}}
+** {{e|Kir'Shara}} ([[ENT Season 4|Season 4]])
+** {{e|Babel One}}
+** {{e|United}}
+** {{e|The Aenar}}
+** {{e|In A Mirror, Darkly}}
+** {{e|In A Mirror, Darkly, Part II}}
+** {{e|Demons}}
+** {{e|Terra Prime}}
+** {{e|These Are The Voyages...}} {{small|(hologram only)}}
+* {{DIS}}
+** {{e|Despite Yourself}} ([[DIS Season 1|Season 1]])
+** {{e|The Wolf Inside}}
+** {{e|The War Without, The War Within}}
+** {{e|Will You Take My Hand?}}
+** {{e|If Memory Serves}} {{small|(hologram only)}} ([[DIS Season 2|Season 2]])
+** {{e|Project Daedalus}}
+** {{e|That Hope Is You, Part 1}} ([[DIS Season 3|Season 3]])
+** {{e|People of Earth}}
+** {{e|Scavengers}}
+** {{e|The Sanctuary}}
+** {{e|There Is A Tide...}}
+** {{e|...But to Connect}} ([[DIS Season 4|Season 4]])
+** {{e|All In}}
+** {{e|Rosetta}}
+** {{e|Labyrinths}} ([[DIS Season 5|Season 5]])
+* {{PIC}}
+** {{e|Remembrance}} ([[PIC Season 1|Season 1]])
+** {{e|Maps and Legends}}
+** {{e|The Star Gazer}} ([[PIC Season 2|Season 2]])
+* {{LD}}
+** {{e|Second Contact}} ([[LD Season 1|Season 1]])
+** {{e|Envoys}}
+** {{e|Moist Vessel}}
+** {{e|Cupid's Errant Arrow}}
+** {{e|Terminal Provocations}}
+** {{e|Much Ado About Boimler}}
+** {{e|Veritas}}
+** {{e|No Small Parts}} {{small|(off-screen voice only)}}
+** {{e|Strange Energies}} ([[LD Season 2|Season 2]])
+** {{e|We'll Always Have Tom Paris}}
+** {{e|Mugato, Gumato}}
+** {{e|An Embarrassment Of Dooplers}}
+** {{e|The Spy Humongous}}
+** {{e|Where Pleasant Fountains Lie}}
+** {{e|I, Excretus}}
+** {{e|wej Duj}}
+** {{e|First First Contact}}
+** {{e|Grounded}} ([[LD Season 3|Season 3]])
+** {{e|The Least Dangerous Game}}
+** {{e|Mining The Mind's Mines}} {{small|([[illusion]] only)}}
+** {{e|Room for Growth}}
+** {{e|Reflections}}
+** {{e|Hear All, Trust Nothing}}
+** {{e|A Mathematically Perfect Redemption}}
+** {{e|Trusted Sources}}
+** {{e|The Stars At Night}}
+** {{e|Twovix}} ([[LD Season 4|Season 4]])
+** {{e|I Have No Bones Yet I Must Flee}}
+** {{e|Empathological Fallacies}}
+** {{e|Caves}}
+** {{e|The Inner Fight}}
+** {{e|Old Friends, New Planets}}
+** {{e|Dos Cerritos}} ([[LD Season 5|Season 5]])
+** {{e|The Best Exotic Nanite Hotel}}
+** {{e|Starbase 80?!}}
+** {{e|Upper Decks}}
+** {{e|The New Next Generation}}
+* {{PRO}}
+** {{e|A Moral Star, Part 2}} ([[PRO Season 1|Season 1]])
+** {{e|Asylum}}
+** {{e|All the World's a Stage}}
+** {{e|Crossroads}}
+** {{e|Masquerade}}
+** {{e|Preludes}}
+** {{e|Mindwalk}}
+** {{e|Supernova, Part 1}}
+** {{e|Supernova, Part 2}}
+** {{e|Into the Breach, Part I}} ([[PRO Season 2|Season 2]])
+** {{e|Into the Breach, Part II}}
+** {{e|Who Saves the Saviors}}
+** {{e|Temporal Mechanics 101}}
+** {{e|Observer's Paradox}}
+** {{e|Imposter Syndrome}}
+** {{e|Is There in Beauty No Truth?}}
+** {{e|The Devourer of All Things, Part I}}
+** {{e|The Devourer of All Things, Part II}}
+** {{e|Last Flight of the Protostar, Part I}} {{small|([[photo]] only)}}
+** {{e|Last Flight of the Protostar, Part II}}
+** {{e|Ascension, Part I}}
+** {{e|Ascension, Part II}}
+** {{e|Brink}}
+** {{e|Touch of Grey}}
+** {{e|Ouroboros, Part I}}
+** {{e|Ouroboros, Part II}}
+* {{SNW}}
+** {{e|Spock Amok}} ([[SNW Season 1|Season 1]])
+** {{e|Those Old Scientists}} ([[SNW Season 2|Season 2]])
+** {{e|Under the Cloak of War}}
+** {{e|Wedding Bell Blues}} ([[SNW Season 3|Season 3]])
+** {{e|Valles Marineris}} ([[SNW Season 4|Season 4]])
+** {{e|The Griffin Incident}} {{small|(illusion only)}}
+** {{e|Human Best Friend}}
+** {{e|Orders of Magnitude}}
+</div>
+
+=== Background information ===
+==== Originating the species ====
+Since Andorians first appeared in {{e|Journey to Babel}}, their look has changed considerably, both for budgetary reasons and due to improvements in makeup technique. The script of "Journey to Babel" described Andorians, stating, "''They are humanoids, tall and quite slim. If at all possible, the ears will be played down (taped back?), but there are two delicately tapered antennae curling from the head. Despite their almost fragile bodies, Andorians are a fierce warrior breed. Their dress indicates this to some extent and will include a vicious-looking bladed weapon... which is carried for use and not ceremony. Andorians are pale blue.''" {{OrionPress|articles/journey_to_babel.htm}} The script also stated, "''Habitually, because of the sensitive antennae, Andorians listen with heads down and slightly tilted. Andorian voices are also different... soft, whispering.''"
+
+The Andorians were designed by [[Fred Phillips]]. Given virtually no notice that he would be required to design their make-up, Phillips had to do so overnight. (''[[Cinefantastique]]'', Vol. 17, No. 2, p. 32) His original design typically had antennae at the back of his head to cover where they were connected to his white wig. {{eas|inconsistencies/changing-faces1.htm}} Phillips sculpted the antennae using modeling clay, and according to ''Star Trek'' archivist [[Richard Arnold]], Phillips used the ends of thread spools for the ends of the antennae, The main stems were made of a rigid material and attached to the white wigs. The makeup chosen to color Andorians was Max Factor Aqua Blue cream stick, highlighted with a slightly deeper blue cream liner to shadow the face. (''[[Star Trek: Aliens & Artifacts]]'', p. 49)
+
+"''I was told the makeup would take a little time,''" remembered Thelev actor [[William O'Connell]], "''and they put on, like, a matte finish for an actor, and then the hair, the antennae, and so on and so forth. It took, I think, almost two hours, so it was laborious.''" {{YouTube|type=v|8uXqOLdWtK0}} Due to the amount of makeup time required, Andorians were also very costly to do. (''[[The World of Star Trek]]'', 1994 UK ed., p. 182)
+
+The Andorians were kept conceptually vague in {{s|TOS}}. [[Fred Dekker]] observed, "''As far as I know, on the original series it was an interesting makeup concept and there was barely any back story to the characters at all.''" (''[[Star Trek: The Official Starships Collection]]'', issue 37, p. 11)
+
+The script of {{TAS|Yesteryear}} described the species thus; "''Andorians are slim, almost fragile-looking humanoids with pale blue skin and silver hair. Two slightly curved antennas which end in little flared knobs adorn their heads. These are their listening organs; therefore, no ears are in evidence. When an Andorian listens to anyone speak, he bows his head slightly to get maximum 'receiving'. Andorian speech is accented, softly spoken, and deliberate. By heritage, Andorians are a savage race of warriors, and their agility and strength belie their slender builds.''"
+
+Despite this description, when the Andorian [[Thelin]] appeared in the finished episode, he was depicted with gray skin. This was probably due to director [[Hal Sutherland]]'s [[color blindness]].
+
+[[File:Andorian concept sketch.jpg|thumb|A concept sketch of an Andorian couple for ''The Motion Picture'']]
+[[File:Andorian female, TMP production photo.jpg|thumb|An Andorian make-up test for ''The Motion Picture'']]
+In either the original ''Star Trek'' series or {{film|1}}, makeup artist [[Fred Phillips]] &ndash; who worked on both productions &ndash; tested Andorian antennae and blue facial makeup on his daughter, [[Janna Phillips]]. (''[[The Making of Star Trek: The Motion Picture]]'', p. 140)
+
+The first significant change in the Andorians' appearance came in ''The Motion Picture'', for which Fred Phillips gave the Andorians forehead ridges with thin, spindly antennae coming off the top of the forehead. Both male and female variants of the Andorian appearance were created. (''[[The Art of Star Trek]]'', p. 178) The white wigs for the Andorian females in ''The Motion Picture'' were extremely difficult to design. They involved much backing with starchy material as well as wire and were covered with cotton, together with real hair. (''[[The Making of Star Trek: The Motion Picture]]'', p. 142) In notes that Costume Designer [[Robert Fletcher]] wrote about the aliens in ''The Motion Picture'', the description of the Andorians incorporated some elements of their conceptual design that had previously been invented, while also introducing some new facets, and the statement additionally included some costume notes. After pointing out that the Andorians were "from tv series", the brief continued as follows:
+
+<blockquote>
+"''Blue-skinned, with white hair and small-knobbed antennae (sensors) out of forehead. Can communicate over great distances. Very musical people, fairly combative. By heritage, a race of savage warriors, with strength masked by soft voices and slender builds. Ladies' costume: hand-painted; adorn sleeves with pieces from planet, used sliced geode framed in brass for ornaments and in hair. Men's costume: has belt and carries Flabbjellah, a combination musical instrument and weapon, carried by most males. Costume of old suede which was stored at [[Paramount Pictures|Paramount]] since {{wt|The Ten Commandments (1956 film)|The Ten Commandments}}.''" (''[[The Making of Star Trek: The Motion Picture]]'', p. 133)
+</blockquote>
+
+An Andorian was storyboarded to be featured among [[Merchantman personnel|the crew]] of the ''[[Merchantman]]'' in {{film|3}}, though no Andorians appear in that film. (storyboard sequence "The Klingons Attack", {{DVD|Star Trek III: The Search for Spock|Special Edition|(Special Edition)}} [[DVD]] special features)
+
+In {{film|4}}, makeup evolution allowed an Andorian to be seen as balding, with antennae bases joined seamlessly to the actor's skin.
+
+At the advent of {{s|TNG}}, the Andorians were affected by the fact [[Gene Roddenberry]] was insistent on TNG excluding any species featured on TOS, as he wanted the new series to not be reliant on the past. (''[[Star Trek: The Official Starships Collection]]'', issue 37, p. 10) Nevertheless, they ''were'' mentioned in an internal reference document, listing all the aliens seen in {{s|TNG}}, which was circulated around the time of the production of [[TNG Season 5]], where they were inexplicably called "Androgens" and described as "blue-skinned, antenna-topped race".
+
+[[File:God face, Andorian screen test.jpg|thumb|left|Make-up test for an Andorian god]]
+An Andorian [[god]] in {{film|5}} made it into makeup screen tests. (''[[Star Trek V: The Final Frontier (Special Edition)]]'') This Andorian retained, in the words of Makeup Effects Artist [[Kenny Myers]], "the classic blue look and long, bone white hair" of previous Andorians, as well as the common two antennae, which Myers referred to (in the case of the Andorian Supreme Being) as "little horns." The fact that Andorians were not meant to have ears came as a surprise to Myers. Without knowing whether this was true of the species or not but having been told it was, Myers "played it safe" by covering the ears of the Andorian-playing actor under the wig. (''[[The Making of the Trek Films]]'', UK 3rd ed., p. 90) Like many ideas for the film, the Andorian Supreme Being didn't survive the movie's final cut.
+
+[[TNG Season 3]] offered up two Andorians &ndash; one of which was an appearance for [[Lal]] &ndash; with skin more greenish-blue, larger bulbous heads, and taller spindly antennae attached to the wig. The look of the Andorian Risa tourist was designed by [[Michael Westmore]] who used electronics from a novelty potted plant toy that was built to respond to sounds so the plant danced to music, voices, or noise. However, the idea to make the antennae twist in response to sounds did not work on camera. (''{{e|The Andorian Incident}}, [[text commentary]], [[ENT Season 1 DVD]] special feature'')
+
+Although "[[Andorian fast food]]" was listed in {{s|DS9}} set dressing for a [[Promenade]] directory, there was no support, in DS9's writing staff, for the idea of an Andorian or multiple members of the species appearing on that series. ({{ds9c|13}}; {{AOLchat|Ronald D. Moore|ron016|1997}}) Writing staffer [[Ronald D. Moore]] even doubted that the Andorians would get increased exposure on DS9 and warned viewers not to look for them. {{AOLchat|Ronald D. Moore|ron074|1997}} {{AOLchat|Ronald D. Moore|ron123|1998}}
+
+No Andorian appeared during the run of {{s|VOY}} and the species itself was only mentioned in one episode, {{e|One Small Step}}, with an additional mention of [[Andorian amoeba]] in {{e|Tuvix}}.
+
+Over the years since the start of TNG, Andorians had been shown in a few cameos but had stayed relentlessly absent. One reason the Andorians didn't make any substantial return was that their makeup, with their antennae and blue skin, might inadvertently look silly. They appeared much less often than Andorian ale. (''[[Star Trek: The Official Starships Collection]]'', issue 37, p. 10)
+
+==== Prequel appearances ====
+===== ''Enterprise'' =====
+The decision to feature Andorians in {{s|ENT}} was made immediately after Executive Producers [[Rick Berman]] and [[Brannon Braga]] were considering which villain to incorporate in the story that ultimately became {{e|The Andorian Incident}}. "''We just came up with the Andorians,''" said Braga. "''My feeling on it was: let's take the silliest looking race and make them look cool [....] I wanted to take a fan favorite, and revamp them.''" ({{STC|136|37}}) Braga also wanted to "make them" become a believable culture. ({{STC|139|24}}) In devising the story for "The Andorian Incident", Braga decided the Andorians would make an ideal adversary to the Vulcans. His confidence that the creative team could give the Andorians a "cool" appearance was due to makeup technology having greatly advanced. (''[[Star Trek: The Official Starships Collection]]'', issue 37, pp. 10-11) However, Braga was at first uncertain if he could convince [[Rick Berman]] to okay the return of the species. "''The Andorians were ludicrous!''" exclaimed Braga. "''I never thought in a million years that I would get Rick to agree to have them on the show, because of the way they looked.''" ({{STTM|2|9|20}})
+
+Once it was decided to bring back the Andorians, they were the subject of much debate among the members of ENT's creative personnel. "''There was a lot of discussion,''" remembered [[Michael Sussman]], "''about how to do them, how to bring their makeup up to date.''" ({{e|Shadows of P'Jem}} [[audio commentary]], [[ENT Season 1 Blu-ray]] special features)
+
+The ENT writing staff, in general, were excited about bringing the Andorians back to the screen. Those members of the creative staff who were enthused about the species returning included Fred Dekker, who was given the task of writing "The Andorian Incident" and was entirely unfamiliar with ''Star Trek'' fan fiction, so felt he was starting from scratch. "''The Andorians felt like an untapped mine,''" he noted. (''[[Star Trek: The Official Starships Collection]]'', issue 37, p. 11)
+
+Updating the highly memorable Andorians proved to be a challenge. This process included giving them more conceptual depth. The story that Berman and Braga concocted for "The Andorian Incident" was thus partly written in an attempt to "get into Andorian psychology a little more, and find out they are highly paranoid." ({{STC|136|37}}) The process of working out their psychology for ENT began by contrasting them with the Vulcans. Stated Fred Dekker, "''We wanted the Andorians to be extremely agitated and full of energy [....] What we wanted was the contrast so we made them the opposite of unemotional. They would have a hair-trigger.''" (''[[Star Trek: The Official Starships Collection]]'', issue 37, p. 11)
+
+In the first draft script of "The Andorian Incident" (which had the [[working title]] "Incident at P'Jem"), Andorians were said to be [[evolution|evolved]] from "subterranean [[creature]]s." As a result, their antennae could sense odors and vibrations, helping the Andorians navigate in low-light conditions.
+
+In the final draft script for "The Andorian Incident", the Andorians were initially described with the statement, "''Flush to their skulls are strange, bony <u>antennae</u>.''" They were also referred to as having blue skin and white hair, though there were no lengthy descriptive passages detailing how they looked. However, a later description in the same teleplay read, "''As we'll see, the Andorians are paranoid and easily agitated.''"
+
+Although Shran actor [[Jeffrey Combs]] was at first uncertain about whether he wanted to accept an invitation to appear on ''Enterprise'', suspicions that the Andorians would likely feature in the same episode sparked his interest, initiated by him learning that the episode was called "The Andorian Incident". "''And once I heard about that, ''that'' intrigued me a lot,''" he related, "''because I knew that the Andorians had never really been fully explored but were somewhat devious, their makeup would probably be really cool now, ... and that they were founding members of the Federation.''" Combs also characterized the episode as "kind of a pivotal launching of this species." ({{STC|136|38 & 69}})
+
+The Andorians in ''Star Trek: Enterprise'' were painted differently than the ones in the past. "''We applied the blue in subtle layers to give the skin a translucence instead of just slathering on blue paint,''" explained Brannon Braga. ({{STC|136|37}})
+
+Makeup Supervisor [[Michael Westmore]] was instrumental in redesigning the Andorians for ENT. He came up with the concept of making their antennae movable. ({{e|Shadows of P'Jem}} [[audio commentary]], [[ENT Season 1 Blu-ray]] special features) Those appendages were also attached to the forehead and reverted to the thicker, segmented look of the original series aliens. Jeffrey Combs thought that having the antennae be shown via mechanics was very brave. "''They didn't ''have'' to do that,''" he said, "''they could have brought the Andorians with just a static antennae.''" ({{STC|136|69}})
+
+At first, there were some worries that the servo mechanics used for the Andorian antennae might malfunction or hold up production, concerns felt by delay-conscious producers as well as actors who were each conscious that their individual pair of mechanical antennae &ndash; essentially a wayward item of hardware &ndash; could end up destroying their scene. "''That was my biggest concern &ndash; [that] these antennae would overpower, or be too much, and then they're just silly,''" remarked Jeffrey Combs. "''So we minimized these things &ndash; we let them do their thing, but let them be like kelp in the sea: they're always there, always undulating, and then every once in a while they react. So it's a really delicate balance, which I think we hit.''" ({{STC|136|39 & 40}})
+
+The antennae went on to be used as tools of subtext that had the potential to add to the performances delivered by the actors. Jeffrey Combs recalled, "''I took the tack that they were antennae that depicted deception or perhaps danger &ndash; almost like a sixth sense, being able to tell if someone is not being forthcoming. The puppeteer, me, [Director] [[Roxann Dawson|Roxann [Dawson]]] &ndash; and each of the Andorians had their own puppeteer &ndash; ... we quickly realized there were some basic things they would convey: when anger came up, they were like a [[cat]]'s ears, they would just flare back. And when you were curious about something they would come forward [....] We were trying to find another position for the antennae to show gratitude. We came up with a little heart-shaped position where the tops come in and touch each other &ndash; like the [[Ferengi]] (subservient hand gesture), only on your heads! So it wasn't technical or antiseptic, it was just how do we make the technical emotional and give it life.''" ({{STC|136|40}})
+
+The particulars of the Andorian prosthetics created for ENT had an impact on how the aliens could be used in stunts. "''When we're doing physical stuff with the actors that have the antennae that move, we have to be very careful,''" explained Stunt Coordinator [[Vince Deadrick, Jr.]]. "''If we snap one of those, it requires a big reset and a huge expense. It's a big makeup deal, and they've got to take everything apart and it's a lot of work. So it's 'No pressure, Vince, but don't break them when you fight!{{'}}''" ({{STC|138|43}}) The two stunt Andorians seen in {{e|The Andorian Incident}} were not equipped with these moveable antennae &ndash; tiny electronic servos built into the antennae and radio-controlled by [[puppeteers]] in response to sounds and emotions. (''"The Andorian Incident", [[text commentary]], [[ENT Season 1 DVD]] special feature'')
+
+Ultimately, the physical design of the ENT Andorians was highly popular with the writing staff. Mike Sussman regarded the moving Andorian antennae as "great" and remarked about Michael Westmore's work on the species, "''I thought he did a brilliant job reinventing the look of those aliens and freshening them up.''" ({{e|Shadows of P'Jem}} [[audio commentary]], [[ENT Season 1 Blu-ray]] special features) Brannon Braga was likewise highly pleased with how the species turned out. "''They're still Andorians,''" he commented, "''but we gave them better costumes, we made the makeup cooler [....] They look really cool.''" ({{STTM|2|9|20}}) He additionally enthused, "''They ''look'' just like Andorians, but somehow they just look more believable [....] And their costumes are cool [....] I have to imagine that even (viewers) who haven't yet met the Andorians will really like these guys.''" ({{STC|136|37}})
+
+As a result of the redesigned Andorians being thought of as successful, it wasn't long before they reappeared on ENT. "''So we went ahead and took a gamble and brought them back fairly soon,''" commented Brannon Braga. ({{STC|136|37}}) The species was referenced in a [[working title]] used by the next episode to feature Andorians, {{e|Shadows of P'Jem}}, as it was originally called "Untitled Andorians Return". In a line of dialogue from the first draft script for that installment, Andorians were referred to as "a violent, predatory species." However, that line was ultimately changed to Andorian commandos being described as "a dangerous group." The only general physical description of the Andorians in the episode's final draft script &ndash; in that case, referring to the Andorian blue complexion and antennae &ndash; was specifically about Shran alone.
+
+Following "Shadows of P'Jem", depicting the Andorians again was certainly of interest to the ENT writing staff. "''We were very eager to bring back the Andorians,''" Brannon Braga recalled, at the conclusion of the [[ENT Season 2|second season]]. "''We were just waiting for the right story idea to come along [....] It's still amazing that you can take blue guys with antennae and make them believable. They're turning into a very interesting species.''" ({{STC|145|28}}) The two aforementioned physical attributes had become so clearly the defining characteristics of the Andorians that the final draft script of season two episode {{e|Cease Fire}} introduced the species into that story by stating, "''We recognize their blue skin and antennae instantly.''" However, "Cease Fire" also introduced the first female Andorian to appear in ENT, and the script stated, "''Andorian women have a paler, more subtle hue to their skin.''" {{el|http://leethomson.myzen.co.uk/Star_Trek/5_Enterprise/Enterprise_2x15_-_Cease_Fire.pdf}}
+
+The final draft script of [[ENT Season 3|third season]] offering {{e|Proving Ground}} observed, "''Andorian officers are a bit more outspoken with their superiors.''" Brannon Braga commented approvingly about how the Andorians are portrayed in "Proving Ground", saying, "''I thought it was just great that the Andorians were there to get the weapon to blow up the Vulcans!''" ({{STC|151|31}})
+
+The script of [[ENT Season 4]] installment {{e|United}} explained, "''Andorian antennae work like inner ears, necessary for balance.''"
+
+===== ''Discovery'' =====
+Andorians were referenced in the very first episode of {{s|DIS}}, {{e|The Vulcan Hello}}, and were mentioned or appeared in eight out of the fifteen episodes of [[DIS Season 1|the first season]]. [[Glenn Hetrick]] noted about redesigning the Andorians for ''Discovery'', "''It blew our minds that we were getting to revisit those.''" ("[[Creature Comforts]]", [[DIS Season 1 DVD]] & [[DIS Season 1 Blu-ray|Blu-ray]] special features)
+
+=== Trivia ===
+[[Denise Okuda|Denise]] and [[Michael Okuda]] explained the Andorians' differing appearances; in a [[DVD]] [[text commentary]] for {{TAS|Yesteryear}}, they wrote, "''It may be that Andorians have different ethnic groups, with different skin colors just like Humans; after all, in {{e|The Aenar}} we saw some Andorians have white skin.''" This aligns with both [[Vulcan]]s and [[Bajoran]]s being shown with different pigmentation, making the diversity of skin color more than just a Terran trait.
+
+An Andorian ship was scripted to appear in {{e|The Andorian Incident}} but is not visible in that episode. In the installment's script, the craft was referred to as "a crab-shaped alien ship." Likewise, the species itself was scripted to be referenced in the [[ENT Season 2|second season]] episode {{e|Dawn}} (as evidenced by the episode's final draft script), though they are not mentioned in the final edit of that outing.
+
+=== Apocrypha ===
+In non-[[canon]]ical [[novels]] by [[Pocket Books]], Andorians have {{mb|Andorian sexes|four sexes}}: zhen, shen, chan, and thaan. In function and appearance, zhens and shens are largely female, and chans and thaans approximate males, with shens and chans the more [[androgynous]] of the pairings. In the [[Pocket DS9]] novels set after the end of the television series, this quadrisex paradigm is cited as the reason for Andorian difficulty in maintaining adequate population growth in the face of near extinction. Andorian names in these works consist of two parts in the native tongue, {{mb|Andorian languages#Andorii|Andorii}}: a longish personal name shortened to the size of established series' names, and a clan name with a sex-denoting prefix &ndash; for instance, TharinJar ch'Thas, a chan from Thas clan commonly known as Jar. This information is derived from a comment that [[Data]] makes in {{TNG|Data's Day}} &ndash; that "''Andorian marriages require groups of four, unless....''"
+
+Roleplaying author [[S. John Ross]] wrote a non-canon Andorian sourcebook, entitled ''[[Among the Clans|Among the Clans: The Andorians]]'', for [[Last Unicorn Games]]' ''Star Trek'' [[Star Trek Roleplaying Game (Last Unicorn)|RPG book]]. It expanded the Andorian background, and details like the Andorian ''Ushaan'' duel were adopted from the publication by ''Enterprise'' writers. ''Among the Clans'' defines three sub-races of Andorians: the predominant Thalassan, with high, knobby antennae (as seen in the original ''Trek''); the Talish (of {{film|1}}), who have forward, tendril-like antennae; and the Bish'ee (of TNG), who have diminishing antennae standing straight out from their head.
+
+Several issues of [[DC Comics]]' [[DC TOS volume 1|first ''Star Trek'' comic series]] featured Andorians with feather-like hair, rather than the fine white hair other Andorians have always had. These included Thimon and Melchior.
+
+Andorians are a playable Federation species in ''[[Star Trek Online]]'', and the game includes several Andorian NPCs, most notably the ''Enterprise''-F's captain, Va'Kel Shon. Andorian "duty officers" (or "doffs") come with the trait "Founders of the Federation," as do Humans, Vulcans, and Tellarites.
+
+=== External links ===
+* {{wikipedia}}
+* {{mbeta}}
+* {{el|andorfiles.blogspot.com/2009/10/tos-rogues-gallery.html|A Rogues' Gallery of Andorians}} &ndash; exhaustive list of Andorian appearances compiled by {{el|www.blogger.com/profile/02544949467067318021|Ian McLean}}
+
+{{featured|date=April 2005|id=80648}}
+
+[[ca:Andorians]]
+[[cs:Andorian]]
+[[de:Andorianer]]
+[[es:Andorianos]]
+[[fr:Andorien]]
+[[it:Andoriano]]
+[[ja:アンドリア]]
+[[nl:Andorian]]
+[[pl:Andorianie]]
+[[ro:Andorieni]]
+[[ru:Андорианцы]]
+[[sv:Andorianer]]
+[[Category:Species]]
+[[Category:Andoria]]

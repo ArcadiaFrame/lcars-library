@@ -1,0 +1,59 @@
+id: source.memory-alpha-danby-connor
+type: source
+title: 'Memory Alpha: Danby Connor'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-danby-connor
+    revision_id: 3442921
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Danby Connor
+    url: https://memory-alpha.fandom.com/wiki/Danby_Connor
+    revision_id: 3442921
+    retrieved: '2026-12-01'
+    pageid: 226266
+    timestamp: '2026-02-23T10:57:38Z'
+    categories:
+    - Humans
+    - Starfleet operations personnel
+    - USS Shenzhou personnel
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Ensign
+        occupation: Ops officer, USS Shenzhou
+        status: Deceased (KIA)
+        died: May 11, 2256; USS Shenzhou
+        datestatus: '2256'
+        actor: Sam Vartholomeos
+    sections:
+    - Appendices
+    - Appearances
+    - Background information
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Danby Connor", revision 3442921
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/danby-connor.wiki

@@ -1,0 +1,63 @@
+id: source.memory-alpha-dakrah
+type: source
+title: 'Memory Alpha: Dak''Rah'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-dakrah
+    revision_id: 3442895
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Dak'Rah
+    url: https://memory-alpha.fandom.com/wiki/Dak'Rah
+    revision_id: 3442895
+    retrieved: '2026-12-01'
+    pageid: 292234
+    timestamp: '2026-02-23T10:55:25Z'
+    categories:
+    - Federation government officials
+    - Klingon military personnel
+    - Klingons
+    redirects_from:
+    - Rah
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Klingon
+        affiliation: United Federation of Planets
+        rank: General
+        occupation: Ambassador
+        status: Deceased
+        datestatus: '2259'
+        died: 2259, USS Enterprise (NCC-1701)
+        father: Ra'Ul
+        actor: Robert Wisdom
+        children: Bytha (daughter)
+    sections:
+    - Early life
+    - Military career
+    - Diplomatic career
+    - Legacy
+    - Personal life
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Dak'Rah", revision 3442895
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/dakrah.wiki

@@ -1,0 +1,100 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Milky Way Galaxy", revision 3384782. https://memory-alpha.fandom.com/wiki/Milky_Way_Galaxy?oldid=3384782
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar planet
+| name            = Milky Way Galaxy
+| aka             = The Galaxy
+| image         = Milky Way Galaxy, astrometrics.jpg
+|caption   = A depiction of the Milky Way Galaxy, seen in the astrometrics lab aboard ''Voyager''
+| type            = [[Galaxy]]
+| class           = Spiral galaxy
+| location        = Local Group<br>[[Universe]]
+| satellites      = [[Large Magellanic Cloud]]<br>[[Small Magellanic Cloud]]
+}}
+
+The '''Milky Way Galaxy''', also known as '''The Galaxy''', was one of two trillion [[Galaxy|galaxies]] believed to exist in the known [[Universe]], and one of many more in the greater [[Multiverse]] and [[Omniverse]]. The number of [[star]]s it contained was variously estimated to be over three billion to over four hundred billion [[star]]s. It generated its own [[magnetic field]], which experienced dips and peaks. The galaxy was 100,000 [[light year]]s wide. This galaxy was a member of the '''Local Group''' of galaxies, which included the [[Andromeda Galaxy]] and [[Triangulum Galaxy]]. ({{TNG|Pen Pals}}; {{VOY|Inside Man}}; {{ENT|Azati Prime}}; {{PIC|Absolute Candor}})
+
+== Characteristics ==
+{{quadrants image map}}
+The Milky Way Galaxy was theorized to have been created following a [[Big Bang|great explosion]], and it was further theorized that its center might still be creating new [[matter]]. This theory was proved correct with the finding of the [[creation point]] in [[2269]]. The core was surrounded by the [[Great Barrier]], containing [[Sha Ka Ree (planet)|a planet]] thought to be [[Sha Ka Ree]] by [[Sybok]]. ({{TAS|The Magicks of Megas-Tu}}; {{film|5}})
+
+{{bginfo|In {{e|The Magicks of Megas-Tu}}, the ''Enterprise'' seemed to reach the center without incident, while in {{film|5}} the great barrier was believed to be impenetrable.|In the real world the center of the galaxy is thought to be a supermassive [[black hole]] called {{w|Sagittarius A|Sagittarius A*}}.}}
+
+The [[rim]] of the Milky Way's disc was surrounded by a massive [[energy field]] of [[negative energy]] called the [[galactic barrier]], which makes travel into and out of the galaxy difficult. ({{TOS|Where No Man Has Gone Before|By Any Other Name}}) By [[2369]], the extragalactic space was being charted by [[starship]]s. ({{TNG|Aquiel}})
+
+In the science of [[stellar cartography]], the Milky Way was divided into four major areas called ''[[quadrant]]s'': [[Alpha Quadrant|Alpha]], [[Beta Quadrant|Beta]], [[Gamma Quadrant|Gamma]], and [[Delta Quadrant|Delta]] (the first four letters of the [[Greek alphabet]]), each of which composed one-quarter of the galaxy. Each quadrant was divided into thousands of [[sector]]s. The [[Galactic core]] was the intersection of all four quadrants. ({{TNG|The Price}}; {{film|6}}; {{VOY|Pathfinder}})
+
+In the mid-[[22nd century]], [[scientist]]s estimated that one out of every 43,000 [[planet]]s in the galaxy supported intelligent [[lifeform]]s. ({{ENT|Fight or Flight}}) Thus, in the galaxy there were millions of planets that could support intelligent life. ({{TOS|Metamorphosis}})
+
+According to [[Dr.]] [[Leonard McCoy]], there was a mathematical probability of three million [[Class M|Earth-type]] planets in the galaxy. ({{TOS|Balance of Terror}})
+
+The Milky Way Galaxy of the [[mirror universe]] had the same star readings as its counterpart in the [[prime universe]]. ({{TOS|Mirror, Mirror}})
+
+The Milky Way Galaxy of the [[antimatter universe#reverse universe|reverse universe]] had the same star readings as its counterpart in the prime universe. However, time was reversing itself, with the ending of the galaxy and the universe occurring at the Big Bang. ({{TAS|The Counter-Clock Incident}})
+
+== History ==
+In the [[12th century]], the [[Sphere-Builder]]s built a network of [[Delphic Expanse sphere|spheres]] in the Milky Way, which created [[trans-dimensional disturbance]]s as a prelude to invading the Milky Way. ({{ENT|Chosen Realm}}, {{e|Azati Prime}})
+
+Between [[2064]] and [[2364]], Humans had charted 11% of the galaxy. ({{TNG|Where No One Has Gone Before}}) Within [[2365|a year]], the [[Federation]] had charted an additional 8% of the galaxy. ({{TNG|The Dauphin}})
+
+By [[2267]], there were [[Human]]s on a thousand planets in the galaxy. ({{TOS|Metamorphosis}}) That year, [[James T. Kirk]] cited a [[Klingon]] boast that the [[Klingon Empire]] would take over half the galaxy, which [[Kor]] accepted. Kor had earlier anticipated that an armed confrontation between the Klingons and the [[Federation]] at [[Organia]], which ultimately did not come to pass due to [[Organian]] intervention, would decide the fate of the galaxy for the next ten thousand years. ({{TOS|Errand of Mercy}})
+
+By [[2268]], research expeditions of the Federation had catalogued hundreds of [[uninhabited planets|uninhabited]] planets suitable for [[colony|colonization]]. ({{TOS|By Any Other Name}})
+
+{{bginfo|In a deleted scene from {{film|11}}, a holographic message from [[James T. Kirk]] (presumably recorded in [[2293]]) claimed that ''"by the last tally, only twenty-five percent of the galaxy's been chartered"''{{el|https://www.imsdb.com/scripts/Star-Trek.html}}. This would, however, be inconsistent with the numbers given in {{e|Where No One Has Gone Before}} and {{e|The Dauphin}}.}}
+
+An expedition sent by the [[Kelvan Empire]], from the [[radiation]]-imperiled [[Andromeda Galaxy]], scouted the Milky Way for possible invasion in [[2268]]. ({{TOS|By Any Other Name}})
+
+In [[2367]], [[Centurion]] [[Bochra]] believed that, in a few [[millennia]], the [[Romulan Empire]] would span the galaxy, ({{TNG|The Enemy}}) following the precept of [[unlimited expansion]]. ({{ENT|The Aenar}})
+
+''In a potential [[alternate timeline]], by the [[26th century]] the Sphere-Builders had transformed 50,000 light-years of space in the Milky Way, wiping out thousands of planets, before finally being defeated and expelled from the galaxy by the [[Federation]] at the [[Battle of Procyon V]].'' ({{ENT|Azati Prime}})
+
+''In a possible [[3186]] experienced by [[Gabrielle Burnham]], she found every world in the galaxy rendered lifeless by [[Control]]. She noted that this represented the loss of tens of trillions of lives.'' ({{DIS|Perpetual Infinity}})
+
+{{bginfo|The name of the galaxy was first mentioned in {{e|The Counter-Clock Incident}}. The name was mentioned again in {{e|Course: Oblivion}} and {{e|Tinker Tenor Doctor Spy}}.|In [[2293]], the Milky Way Galaxy was depicted on the [[Federation]] [[star chart]] "The Explored Galaxy". This chart was first seen on aboard the [[starship]] {{USS|Enterprise|NCC-1701-A|-A}}. In the [[2360s]], the chart was seen again at [[Starfleet Headquarters]] on [[Earth]], aboard the {{USS|Enterprise|NCC-1701-D|-D}}, in a [[courtroom]] in the [[Starfleet]] [[outpost]] [[Starbase 173]], and in a [[classroom]] on the [[space station]] [[Deep Space 9]]. ({{film|6}}; {{TNG|Conspiracy|The Measure Of A Man|The Emissary}}; {{DS9|In the Hands of the Prophets}})}}
+
+== Depictions ==
+A map of the Milky Way Galaxy was on display in the security station aboard the {{USS|Enterprise|NCC-1701-D|-D}} in [[2365]]. This map depicted the lines of longitude. ({{TNG|The Emissary}})
+
+A map of the Milky Way Galaxy was on display in [[astrometrics]] aboard the {{USS|Voyager}} from [[2377]] through [[2378]]. ({{VOY|Inside Man}}, et al.)
+
+<gallery>
+File:Milky Way Galaxy Quadrants.jpg|The Milky Way divided into quadrants
+File:The Explored Galaxy.jpg|"The Explored Galaxy" star chart in 2293
+File:USS Voyager flight path, Rhode Island.jpg|A map of the Milky Way Galaxy showing ''Voyager''{{'}}s intended flight plan
+File:Milky way.jpg|The Milky Way with Earth (red dot) and the [[Beta Niobe]] [[supernova]] (bright star in the bottom right) highlighted
+</gallery>
+
+== Appendices ==
+=== Related topics ===
+* [[Species]], listing all inhabitant species
+* [[Alpha Quadrant]]
+* [[Beta Quadrant]]
+* [[Gamma Quadrant]]
+* [[Delta Quadrant]]
+
+=== External links ===
+* {{wikipedia}}
+* {{wikipedia|Spiral galaxy}}
+* {{wikipedia|Local Group}}
+* {{mbeta}}
+
+[[Category:Galaxies]]
+
+[[bg:Млечен път]]
+[[ca:Via Làctia]]
+[[cs:Galaxie Mléčná dráha]]
+[[de:Milchstraße]]
+[[es:Vía Láctea]]
+[[fr:Galaxie de la Voie Lactée]]
+[[it:Via Lattea]]
+[[ja:銀河系]]
+[[nl:Melkweg]]
+[[pt:Via Láctea]]
+[[ro:Calea Lactee]]
+[[ru:Галактика Млечный Путь]]
+[[sr:Галаксија Млијечни пут]]
+[[sv:Vintergatan]]
+[[zh:银河系]]
+[[Category:Mirror universe]]

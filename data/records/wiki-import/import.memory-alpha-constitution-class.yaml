@@ -38,9 +38,11 @@ data:
     - org.starfleet-academy
     - person.christopher-pike
     - person.james-t-kirk
+    - person.nyota-uhura
     - person.richard-daystrom
     - person.spock
     - ship.enterprise-ncc-1701
+    - ship.farragut
     - species.vulcan
     unresolved:
     - Terran Empire

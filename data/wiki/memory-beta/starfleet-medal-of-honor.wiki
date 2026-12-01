@@ -1,0 +1,48 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Starfleet Medal of Honor", revision 761854. https://memory-beta.fandom.com/wiki/Starfleet_Medal_of_Honor?oldid=761854
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+[[File:Kirks medal of honor 2267.jpg|thumb|Captain Kirk's Starfleet Medal of Honor]]
+The '''Starfleet Medal of Honor''' was an [[award]] that was given, by [[Starfleet]], to recognize the valor and bravery in action of those [[officer]]s who went ''"above and beyond the call of duty"''.
+
+==Overview==
+It was first created on [[stardate]] 0/9105 by the [[United Earth]] [[Earth Alliance|Alliance]] [[United Earth Alliance Parliament|Parliament]]. The Medal of Honor was considered the highest decoration that could be bestowed by [[Starfleet Command]] and the [[United Federation of Planets]] and was given to individuals who showed self-sacrifice, heroism and courage despite extreme peril that they faced whilst serving the Federation. As the recipients of these [[decoration]]s were considered the embodiment of the highest ideals of the Federation, their descendants were automatically considered as possible cadets for [[Starfleet Academy]] should they choose to pursue such a career. It was a stylized UFP symbol which was superimposed on a sold gold disk set against a silver, five pointed star. A decoration was attached to a red, white and blue vertical striped ribbon. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+==History==
+[[Captain]] [[Delrin Toval]] of the {{USS|Hindenberg}} was one such officer awarded this medal on Stardate 219005.12 for his heroism in helping to evacuate his crew without the loss of a single life after an unprovoked attack from warships of the [[Klingon Empire]]. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+[[File:Burnham & crew medals.jpg|thumb|left|Burnham and ''Discovery'''s crew with their medals]]
+Following the [[Federation-Klingon War of 2256|Federation-Klingon War of 2256-57]] the medal of honor was awarded to [[Michael Burnham]], [[Saru]], [[Sylvia Tilly]], [[Paul Stamets]], [[Hugh Culber]], [[Airiam]], [[Joann Owosekun]], and [[Keyla Detmer]]. ({{e|DSC|Will You Take My Hand?}})
+
+In his forty-two year career in Starfleet, [[James T. Kirk]] was the recipient of three medals of honor, one of which he gained in [[2255]], for his efforts in fighting against [[pirate]]s while serving aboard the {{USS|Farragut|NCC-1647}}.  The medal of honor was, in fact, his first ever award and he kept the award in a special display box alongside the copy of the deeds to [[Garrovick Valley]] and [[Farragut River]] on {{planet|Centaurus}}, which were owned by Kirk's one-man company, [[Starstruck, Inc.]]  ({{n|TOS|The Fire and the Rose|Crisis on Centaurus}})
+
+While under the influence of alien [[Omicron spore|spores]] from [[Omicron Ceti III]], the sight of his medal of honor seemed to help create the strong emotions that allowed him to overcome the spores.  ({{e|TOS|Court Martial|This Side of Paradise}})
+
+Prior to [[2365]], [[Lieutenant Commander]] [[Data]] was also a recipient of a medal of honor.  ({{e|TNG|The Measure of a Man}})
+
+[[Benjamin Sisko]] intended to recommend [[Elias Vaughn]] for the Medal of Honor, after Vaughn fought and was critically injured at {{dis|Alonis|planet}} during the [[Borg Invasion of 2381]]. ({{n|ST|sub={{st|Typhon Pact}}|Rough Beasts of Empire}})
+==Appendices==
+
+=== Known recipients ===
+*Captain [[Delrin Toval]]<ref name="Officer's Manual">{{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}}</ref>
+*Captain [[James T. Kirk]] (3 time recipient) <ref name="TF&tR">{{n|TOS|The Fire and the Rose|Crisis on Centaurus}}</ref> <ref name="CM,TSoP">{{E|TOS|Court Martial|This Side of Paradise}}</ref>
+*Commander [[Saru]] (the first Kelpien to receive the medal)<ref name="WYTMH">{{E|DSC|Will You Take My Hand?}}</ref>
+*Commander [[Michael Burnham]]<ref name="WYTMH" />
+*Ensign [[Sylvia Tilly]]<ref name="WYTMH" />
+*Lieutenant Commander [[Paul Stamets]]<ref name="WYTMH" />
+*Lieutenant Commander/Doctor [[Hugh Culber]]<ref name="WYTMH" /> (posthumously<ref>{{E|DSC|Despite Yourself}}</ref>)
+*Lieutenant Commander [[Airiam]]<ref name="WYTMH" />
+*Lieutenant junior grade [[Joann Owosekun]]<ref name="WYTMH" />
+*Lieutenant [[Gen Rhys]]<ref name="WYTMH" /> 
+*Lieutenant junior grade [[R.A. Bryce]]<ref name="WYTMH" />
+*Lieutenant [[Keyla Detmer]]<ref name="WYTMH" />
+*Lieutenant Commander [[Data]]<ref>{{e|TNG|The Measure of a Man}}</ref>
+*Rear Admiral [[George Foster]]<ref>{{rpg|Last Unicorn RPG|Starfleet Academy Handbook}}</ref>
+
+===Notes & References===
+<references />
+===External link===
+
+*{{memoryalpha}}
+
+[[Category:Awards]]
+[[Category:Starfleet]]

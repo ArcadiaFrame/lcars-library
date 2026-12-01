@@ -1,0 +1,60 @@
+id: source.memory-alpha-federation-council
+type: source
+title: 'Memory Alpha: Federation Council'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-federation-council
+    revision_id: 3416631
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Federation Council
+    url: https://memory-alpha.fandom.com/wiki/Federation_Council
+    revision_id: 3416631
+    retrieved: '2026-12-01'
+    pageid: 407
+    timestamp: '2026-02-05T13:14:48Z'
+    categories:
+    - Federation agencies
+    redirects_from: []
+    infobox:
+      template: Sidebar organization
+      fields:
+        name: Federation Council
+        founded: '2161'
+        location: San Francisco, Earth
+        affiliation: United Federation of Planets
+        status: Active
+        datestatus: '2380'
+    sections:
+    - History
+    - Council members
+    - Council decisions
+    - Appendices
+    - Appearances
+    - References
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Federation Council", revision 3416631
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/federation-council.wiki

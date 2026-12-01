@@ -1,0 +1,112 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Sol", revision 948476. https://memory-beta.fandom.com/wiki/Sol?oldid=948476
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried|Sol system}}
+{{otheruses}}
+{{star
+| location = [[sector 001]], [[treaty boundary quadrant|treaty boundary]] [[quadrant 0]], {{quadrantA}}
+| affiliation = [[Federation]]
+| class = G
+| classdetail = 2V
+| color = yellow
+| desc = dwarf
+| system = 10 [[planet]]s, numerous [[moon]]s
+| coordinates = 23.9,61.8,0.0
+| type = fed
+| image = sol.jpg
+| altimage = sol system TWotF.jpg
+| icon1 = {{icon|alphaQuadrant.jpg|the galaxy's Alpha Quadrant}} {{iconUFP|32nd}} {{icon|seal of United Earth.jpg|United Earth Sol System}}}}
+'''Sol''' or '''the Sun''' is a [[yellow dwarf]] [[star]] with an associated [[star system]].
+
+==History and specifics==
+Located in the [[Alpha Quadrant]] on the [[Beta Quadrant]] border, Sol is [[orbit]]ed with a system of several [[planet]]s and various [[planetoid]]s, [[asteroid]]s and other celestial bodies. The Sol star was born five billion years ago and is the stellar planetary system that includes the planet [[Earth]], home of the [[Human]] [[civilization]]. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}})
+
+Located in [[sector 001]], the oldest extra-terrestrial human colonies are located within the Sol system, including those on [[Luna]], [[Mars]], and [[Titan (moon)|Titan]]. The Sol system is one of the four core systems of the Federation. ({{n|ST|sub={{st|Destiny}}|Gods of Night}})
+
+Sol's [[coordinates]] are 23.9,61.8,0.0. ({{r|ST|Star Trek Maps|The Worlds of the Federation}})
+
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Sol vicinity.]]
+The {{uSS|Enterprise|NCC-1701}} used the [[slingshot effect]] around Sol to travel back to the 23rd century after she was sent back in time to the [[1960s]] when it was dragged into the gravity well of a [[black star]]. ({{e|TOS|Tomorrow is Yesterday}})
+
+In [[2286]], [[Admiral]] [[James T. Kirk]] and his crew used the [[Klingon]] [[Bird-of-Prey]], {{pre|HMS|Bounty}}, to [[slingshot effect|sling-shot]] around Sol so that they could travel back to [[1986]] and bring two [[humpback whale]]s forward in time to save [[Earth]] from the [[Cetacean Probe]]. ({{mnc|TOS|The Voyage Home}})
+
+===Alternate timelines===
+In an [[alternate timeline]] where [[Montgomery Scott]] rescued [[James T. Kirk]] before he could be absorbed into the [[Nexus]], the [[Borg Collective]] assimilated [[Earth]] in [[2063]] and used the Sol system as a base of operations for the [[Borg Queen]] in the Alpha Quadrant. The [[Borg]] systematically strip mined the planets for raw materials to build fleets of [[Borg cube]]s which in turn methodically assimilated the worlds surrounding, starting with [[Alpha Centauri]]. A sensor barrier was erected around the system, behind which the Borg continued to amass a fleet until they attacked the time traveling {{USS|Enterprise|NCC-1701-D|-D}} which was attempting to return the timeline to its correct flow by returning Kirk to the Nexus. ({{n|Star Trek|Engines of Destiny}})
+
+In a [[Protectorate's timeline|timeline]] where [[Humanity]] become almost extinct in the [[1960s]], a temporal instability stranded the parallel Earth in the [[70 Ophiuchus]] system. The planet was returned to its universe with [[Vedala]] [[confluence drive]]s built into an [[asteroid]], in [[2274]]. Unfortunately, the planet had been gone for so long that gravity had shifted the system's planetary orbits, and as a result, all life on [[Miri]]'s Earth would go extinct. Also in the [[2270s]], the system was within the [[Vulcan Protectorate]]'s sphere of influence but actually uninhabited. ({{n|{{st|DTI}}|Forgotten History}})
+
+==Planets and local bodies==
+* Sol (primary)
+** {{planet|Mercury}}
+** [[Venus]]
+** [[Earth]]
+*** [[Earth Spacedock]]
+*** [[Luna]]
+**** [[Lunar Research Station]]
+** [[Mars]]
+*** [[Utopia Planitia Fleet Yards]]
+*** [[Phobos]]
+*** [[Deimos]]
+**  [[Sol asteroid belt]]
+*** [[Ceres]]
+*** [[Pallas]]
+*** [[Juno]]
+*** [[Vesta]]
+*** [[Wrigley's Pleasure Planet]]
+** [[Jupiter]]
+*** [[Io]]
+*** [[Europa]]
+*** [[Ganymede]]
+*** [[Callisto]]
+*** [[Jupiter Station]]
+*** [[Starbase 1]]
+** [[Saturn]]
+*** [[Enceladus]]
+*** {{dis|Titan|moon}}
+** [[Uranus]]
+*** {{dis|Ariel|moon}}
+** [[Neptune]]
+*** {{dis|Triton|moon}}
+*** {{dis|Nereid|moon}}
+** [[Pluto]]
+*** [[Charon]]
+*** [[Nix]]
+** [[Proserpine]]
+** {{dis|Eris|dwarf planet}}
+*** [[Dysnomia]]
+** [[Makemake]]
+** [[Haumea]]
+** [[Varuna]]
+** [[Kuiper belt]]
+*** Kuiper belt outposts
+*** [[warp-field detection grid]]
+*** [[Prometheus Station]]
+
+{{sol system}}
+
+==Appendices==
+===Connections===
+{{alpha and Beta Quadrant stars and systems (S)}}
+
+===References===
+* {{fltCmd}}
+* {{starCharts}}
+* {{rpg|Last Unicorn RPG|The Way of D'era: The Romulan Star Empire}}
+* {{rpg|Last Unicorn RPG|Planets of the UFP}}
+* {{g|TNG|Birth of the Federation}}
+* {{g|ST|Klingon Academy}}
+* {{g|ST|Infinite}}
+
+===External links===
+* {{memoryalpha}}
+** {{memoryalpha|Sol system|Sol system}}
+* {{wikipedia|Sun}}
+
+[[category:stars]]
+[[category:star systems]]
+[[category:alpha Quadrant stars and systems]]
+[[category:federation stars and systems]]
+[[category:sector 001]]
+[[category:quadrant 0 stars and systems]]
+[[category:g class stars]]
+[[category:yellow dwarf stars]]

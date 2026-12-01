@@ -1,0 +1,113 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Human", revision 970900. https://memory-beta.fandom.com/wiki/Human?oldid=970900
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Mirror counterpart1|Terran}}
+{{species
+| type = fed
+| Species Name = Human
+| Image = [[file:hiram Roth.jpg|220px|[[Hiram Roth]], a Human male.]]
+| Classification = [[mammal]]ian [[Humanoid]]
+| Planet = [[Earth]]
+| Environmental = [[class M planet]] conditions
+| Warp capable = [[2063]]
+| Affiliation = [[Federation]] (founding [[federation members|member]], [[2161]])
+| Lifespan = 120 [[year]]s
+| Sexes = male, female
+| Racial = varied skin, hair and eye coloration
+| Telepathy = Limited empathic abilities
+| Blood = red ([[iron]]-based)
+| Borg = Species 5618
+| altimage = [[file:doctor Elizabeth Lense.jpg|220px|[[Elizabeth Lense]], a Human female.]]
+}}
+'''Humans''' are a species that originates from [[Earth]]. Humans are sometimes referred to as '''Terrans'''. Some people use the term "Terran" to refer to subjects or institutions associated with Humanity (Terran cuisine, Terran literature, Terran art, etc). Other Humanoid lifeforms have been known to refer to Humans as "[[Earth]]ers", while the [[Ferengi language]] accents the [[English]] word to "''HewMon''." [[Saurian]]s have dubbed them in their indigenous [[language]] as "Those Created in the Image of [[God]]". Not long after [[first contact]] was made between Humankind and the [[Andorian]]s, in the [[22nd century]], the race was often called the "Pink Skins," usually referring to Humans of [[Europe|Caucasian]] stock. (''[[Star Trek: Enterprise]]'') 
+
+In some instances, Humans have also been called "Earth creatures" and "Earthlings" and a Human male called "Earthman." ({{e|TAS|Yesteryear}}; ''[[Star Trek: Deep Space Nine]]'', {{n|ST|The Return}}, {{r|ST|The Worlds of the Federation}}; {{g|TNG|The Transinium Challenge}})
+
+==Biology==
+===Physiology===
+While Humans are considered fairly biologically average, they are resilient in some ways. Human skin is regarded as a resilient organ and along with redundant organs such as two lungs and two kidneys instead of one of each makes Humans more resilient to physical trauma. ({{e|ENT|Strange New World}})
+
+Humans are more resistant to heat than [[Andorian]]s and [[Arkonian]]s. ({{e|ENT|{{ed|Dawn}}}})
+
+They are also more resistant to cold temperatures when compared to [[Klingon]]s. This is due to their efficient biological temperature regulation. ({{e|VOY|Displaced}})
+[[File:CulberStametsTilly-crewafterarrival.jpg|thumb|A display of the various skin tones found with members of the human race.]]
+One of the many similarities shared between this race and [[Vulcanoid]]s has to do with their biological sync with seven standard years. For average Humans, every 7 years the [[cell]] count is completely replaced within the body. Except for permanent ones, such as egg, [[brain]] and spinal cells, the tissues are re-generated after this passage of time. ({{n|TOS|Ex Machina}} ch.1 pg.8) 
+
+The bipedal body shape was created/evolved for its simple function, yet diversity. ({{e|TNG|The Chase}}) 
+
+This, in theory, was what made the notion of [[android]] life easier to relate to. ({{e|TNG|Datalore}}) Organic, also known as [[carbon]] based. ({{m|TOS|The Motion Picture}})
+
+Humans do however possess an acute sense of hearing, sight and taste compared to other species; their sense of smell, however, is considered fairly poor. ({{e|DS9|Distant Voices|Treachery, Faith and the Great River}})
+
+[[Terran]]s are the true manifestation of their homeworld, [[Terra]]. Both are made up of 75% [[water]].({{e|TOS|The Omega Glory}}, {{e|TNG|{{ed|Home Soil}}}})
+
+===Medical conditions===
+*[[Alzheimer's disease]]
+*[[Arthritis]]
+*[[Cancer (disease)|Cancer]]
+*[[Darnay's disease]]
+*[[Irumodic Syndrome]]
+*[[Taggart's Syndrome]]
+
+==Human philosophy==
+The philosophy of most Humans revolves around self-enlightenment and the betterment of society as a whole. ({{m|TNG|Star Trek: First Contact}}) 
+
+A Human's moral goal is the achievement of knowledge through peaceful exploration, as recognized in [[Starfleet]]'s [[Prime Directive]] of non-interference with other cultures. ({{e|TNG|Time's Arrow}}) 
+
+Human beings have been observed (both objectively and subjectively) as a "...predator species that preys even upon itself." ({{e|TOS|The Squire of Gothos}})
+
+Humans have found a sense of balance in their lives and attitudes. Compassion, courage and intellect that have been developed into an ideal combination, with ambitions of further self-improvement. Greed and selfishness have faded on a mass scale as technological progress opened Humanity's possibilities. Deviations from these ideals are rare and considered abnormal behaviour for Humans. ({{e|TOS|Dagger of the Mind}}; {{e|DS9|Past Tense, Part I|Past Tense, Part II}})
+
+Many alien cultures have found Humanity confusing, due (in part) to the fact that Humans are mostly very hesitant to engage in conflict, but would fight with lethal force as a last resort. This inherent conflicting nature made Earth an ideal choice in mediating disputes and finding common ground in interstellar affairs, where the more experienced Vulcans had failed. The [[Vulcan Ambassador to United Earth|Vulcan Ambassador]] [[Soval]] himself once acknowledged to [[Admiral]] [[Maxwell Forrest]] that some of his people feared humans because, while both species had faced destructive wars, humans had been able to rebuild their society and look back towards space exploration in less than a century, which had been a feat that Vulcans had been able to achieve earlier, but only after almost fifteen hundred years. In the same conversation, Soval noted that humans bore a number of the qualities which defined other species - the confidence of [[Andorian|Andorians]], pride of [[Tellarite|Tellarites]], [[Emotion|emotional]] drive of [[Klingon|Klingons]] and [[logic]] of Vulcans - but observers from the last of these aforementioned cultures were unable to define mankind with any one quality. ({{e|ENT|The Andorian Incident|The Forge}})
+
+== Human technology ==
+Human technology was fairly advanced, as they are known for for making rapid progress when developing new technologies. They developed a [[warp drive|warp 5 drive]] in less than a century while it took the [[Vulcan]]s centuries to even break the warp 2 barrier. ({{e|ENT|First Flight}})
+
+It was also the basis for most [[Starfleet]] equipment and ships. This is likely due to the fact that Starfleet, the core navy of the [[Federation]], was originally an Earth-based organization and the original Federation seat of government was also based on Earth, until it was moved in the [[3190s]] ({{e|SA|Beta Test}}). For these reasons, Humans had an overwhelming dominance in the [[Federation]] for the first thousand years, so Federation technology can be considered Human technology and vice versa. ({{e|DS9|Homefront}})
+
+==Humans in the galaxy==
+Throughout [[history]], once faster-than-light engines were invented by the species, Humans have spread out into the galaxy. Many Humans have founded [[colony|colonies]] during the early Human expansion from Earth. The many members of the [[Masai]] culture found a new home on the planet [[Eristas]]. ({{c|EV|Flesh of My Flesh}})
+
+The majority of Human colonies and settlements are part of the Federation, but this is not universal.
+
+In [[2254]], renegade Humans in the [[Marrat Nebula]] region joined a [[Marrat brigand|brigand]] to attack [[Starbase 13]], concerned that a Starfleet operation, [[Project Pharos]]; which the Starbase was coordinating, would curtail their illegal activities in the region. ({{c|EV|The Fires of Pharos}})
+
+Many ended up in Cardassian territory due to the terms of the [[Federation-Cardassian Treaty of 2370]] and refused to relocate. ({{e|DS9|The Maquis}}) Others, such as the colony of [[Europa Nova]], maintained independence with their founding. ({{n|DS9|Demons of Air and Darkness}})
+
+==Humans==
+{{categoried|Humans}}
+:''See [[:category:Humans]] for a list of Human individuals.''
+
+:''See also [[unnamed Humans]].''
+
+==Human cultures==
+{{categoried|Human cultures}}
+* [[Augment]]
+* [[Bavaryan]]
+* [[Changed]]
+* [[Children of Khan]]
+* [[Empyrean]]
+
+* [[Heran]]
+* [[Immortal]]
+* [[Magnian]]
+* [[Mythran]]
+* [[Neolithian]]
+* [[New Human]]
+* [[Neyel]]
+* [[Novan]]
+* [[Terratin]]
+
+==Appendices==
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+* {{sfu-wiki|Humans}}
+
+[[category:Humanoid species]]
+[[category:Races and cultures]]
+[[category:Alpha Quadrant races and cultures]]
+[[category:Alpha and Beta Quadrant races and cultures]]
+[[category:Milky Way Galaxy races and cultures]]
+[[Category:Federation races and cultures]]
+[[Category:Mammalian races and cultures]]

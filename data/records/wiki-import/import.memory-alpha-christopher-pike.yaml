@@ -83,6 +83,7 @@ data:
   links:
     resolved:
     - award.legion-of-honor
+    - award.silver-palm-with-cluster
     - event.battle-of-the-binary-stars
     - event.red-angel-2257
     - org.section-31

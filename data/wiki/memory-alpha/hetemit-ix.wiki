@@ -1,0 +1,32 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Hetemit IX", revision 3522781. https://memory-alpha.fandom.com/wiki/Hetemit_IX?oldid=3522781
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+|name           = Hetemit IX
+|orbital        = Hetemit IX.jpg
+|surface        = Hetemit IX surface.jpg
+|class          = [[class M|M]]
+|type           = [[Planet]]
+|status         = Habitable
+|datestatus     = 3196
+|location       = [[Hetemit]] [[star system|system]]<br>[[Alpha Quadrant]]
+}}
+
+'''Hetemit IX''' was the formerly [[Inhabited planets|inhabited]] [[Ninth planets|ninth]] [[planet]] in the [[Hetemit]] [[star system]], [[Alpha Quadrant]]. It was a [[class M]] world, with 47% of its [[surface]] covered by [[water]]. It had a [[mantle]] composed of molten [[iron]]-[[sulfur]] [[alloy]]. The planet was regularly swept by dangerous [[ion storm]]s. ({{SNW|Ghosts of Illyria}})
+
+== Astronomical data ==
+[[File:Hetemit IX planetary data.jpg|thumb|left|Planetary data for Hetemit IX]]
+The planet was located at coordinates 2723.5389. It had a [[rotation period]] of 22.9 [[hour]]s and a [[revolution period]] of 537.2 [[solar day]]s. Its [[mass]] was estimated to be 6.3402{{exp|24}} [[kilogram]]s and its age at 6.1 billion [[solar year]]s. The [[atmosphere]] was composed of 71% molecular [[nitrogen]], 26% molecular [[oxygen]], 1.9% [[argon]], 0.3% [[carbon dioxide]], and 0.2% [[nitrous oxide]], with trace amounts of [[methane]] and [[carbon monoxide]]. The mean [[surface temperature]] was 12.6 [[degree]]s [[Celsius]]. ({{SNW|Ghosts of Illyria}})
+
+==History==
+Hetemit IX was once home to an [[Illyrian]] [[colony]] that sought to join the [[Federation]]. Due to the Federation's prohibition on [[genetic engineering]], the colonists were conducting research into reversing their genetic modifications. The [[population]] eventually succumbed to a [[light virus]] that induced a [[suicide|suicidal]] attraction to [[light]]. However, some of the afflicted colonists ran into ion storms, where charged storm [[particle]]s unexpectedly bonded with their [[electromagnetic]] patterns and transformed them into beings of [[plasma]].
+
+In [[2259]], the {{USS|Enterprise|NCC-1701}} visited Hetemit IX as part of a standing [[Starfleet]] mission to investigate the fate of the colony. Some members of its [[away team]] were infected by the light virus on the planet and caused an epidemic on the ''Enterprise'', which was resolved thanks to [[Lieutenant Commander]] [[Una Chin-Riley]]'s Illyrian genetic modifications. Meanwhile, [[Captain]] [[Christopher Pike]] and [[Lieutenant]] [[Spock]] were temporarily stranded on the surface by an ion storm, during which the surviving colonists in their plasma forms protected them from the storm's effects. The former Illyrians then directed them to a record of what they had been trying to accomplish. ({{SNW|Ghosts of Illyria}})
+
+Pike referred to the fate of the Hetemit IX colonists while attempting to convince [[Neera Ketoul]] to represent Chin-Riley in her [[court martial]]. ({{SNW|Ad Astra per Aspera}})
+
+{{bginfo|Exterior scenes on the planet were filmed at {{w|Ontario Place}}.}}
+
+[[es:Hetemit IX]]
+[[Category:Planets]]
+[[Category:Colonies]]

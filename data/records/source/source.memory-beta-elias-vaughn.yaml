@@ -1,0 +1,116 @@
+id: source.memory-beta-elias-vaughn
+type: source
+title: 'Memory Beta: Elias Vaughn'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-elias-vaughn
+    revision_id: 973398
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Elias Vaughn
+    url: https://memory-beta.fandom.com/wiki/Elias_Vaughn
+    revision_id: 973398
+    retrieved: '2026-12-01'
+    pageid: 914
+    timestamp: '2026-07-28T14:02:09Z'
+    categories:
+    - 2274 births
+    - 2383 deaths
+    - Deep Space 9 personnel
+    - First Splinter timeline characters
+    - First Splinter timeline deaths
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta featured articles
+    - Memory Beta pages needing citation
+    - Starbase 375 personnel
+    - Starfleet Intelligence personnel
+    - Starfleet captains
+    - Starfleet casualties
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - USS Defiant (2375) personnel
+    - USS James T. Kirk personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        gender: male
+        species: Human
+        born: 24 October, 2274
+        died: September 2383 (First Splinter timeline)
+        affiliation: Federation, Starfleet
+        marital status: widowed
+        spouse(s): Ruriko Tenmei
+        children: Prynn Tenmei
+        occupation: officer
+        prevassign: commanding officer, Deep Space 9
+        finalassign: commanding officer, USS James T. Kirk (Akira class)
+        rank: captain
+        icon1: ''
+        insignia: 110px|Uniform sleeve departmental stripe image. 110px|Uniform collar rank insignia image. 110px|Dress
+          uniform sleeve departmental stripe image. 110px|Dress uniform collar rank insignia image.
+        name: Elias A. Vaughn
+        type: fed
+    sections:
+    - Biography
+    - Early life
+    - Starfleet operations
+    - Tomed
+    - The Betreka Nebula Incident
+    - Further operations
+    - Ruriko Tenmei
+    - Bajor, the Gateway and the Borg
+    - First Splinter timeline
+    - The Dominion War
+    - Deep Space 9
+    - Re-discovery of dreams and purpose
+    - New challenges
+    - Gamma Quadrant exploration
+    - Return to the Alpha Quadrant
+    - Taran'atar and the mirror universe
+    - The Borg invasion
+    - Alternate realities
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Background
+    - Appearances and references
+    - Appearances
+    - References
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Elias Vaughn", revision 973398
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/elias-vaughn.wiki

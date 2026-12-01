@@ -1,0 +1,59 @@
+id: source.memory-alpha-doctari-alpha
+type: source
+title: 'Memory Alpha: Doctari Alpha'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-doctari-alpha
+    revision_id: 3526218
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Doctari Alpha
+    url: https://memory-alpha.fandom.com/wiki/Doctari_Alpha
+    revision_id: 3526218
+    retrieved: '2026-12-01'
+    pageid: 226286
+    timestamp: '2026-11-12T21:03:50Z'
+    categories:
+    - Outposts
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Doctari Alpha
+        orbital: Doctari Alpha orbit - Vulcan skill dome.jpg
+        ocaption: Displayed (reversed) on a Vulcan learning sphere
+        surface: Doctari Alpha surface.jpg
+        scaption: Human-Vulcan outpost on Doctari Alpha
+        type: Planet
+        satellites: At least one
+        location: Beta Quadrant
+        status: Habitable
+        datestatus: '3196'
+        affiliation: Vulcan (2236); Independent (3196)
+    sections:
+    - History
+    - Stellar cartography
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Doctari Alpha", revision 3526218
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/doctari-alpha.wiki

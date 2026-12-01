@@ -1,0 +1,309 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "California class", revision 3493851. https://memory-alpha.fandom.com/wiki/California_class?oldid=3493851
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar starship class
+| name      = ''California'' class
+|tab1       = Prime
+|tab2       = Terran
+|t1image    = USS Cerritos in space.png
+|t2image    = ISS Cerritos.png
+|t1caption  = Forward view
+|t2caption  = 
+|t1owner    = {{Federation}}
+|t2owner    = [[Terran Empire]]
+|t1operator = [[Starfleet]]
+|t2operator = 
+|t1type     = [[Support ship]]
+|t1decks     = At least 20
+|t1speed     = [[Warp factor|Warp 8]]
+|t1active   = [[2380s]]
+|t2active   = [[2380s]]
+|t1armament = [[Phaser array]]s<br>[[Photon torpedo]]es
+|t2armament = [[Phaser array]]s<br>[[Photon torpedo]]es
+|defenses   = [[Deflector shield]]s
+|t2image2   = ISS Cerritos MSD.jpg
+|t2caption2 = Master systems display
+|t1image2   = California class MSD.jpg	
+|t1caption2 = Master systems display	
+|t1image3   = California class starship Eureka logo.svg
+|}}
+
+{{aquote|I guess those ''Cali''-class ships can hold their own longer than people think.|[[William T. Riker]]''', to [[Carol Freeman]]'''<nowiki/>|2380|No Small Parts}}
+The '''''California'' class''', nicknamed the '''''Cali'' class''', was a type of [[Federation]] [[starship]] in service during the late [[24th century]]. They were [[support ship]]s designed for [[second contact]] missions. ({{LD|Mining The Mind's Mines|Trusted Sources}})
+
+== History ==
+[[File:Support ships.png|thumb|Two ''California''-class ships in 2381]]
+By the [[2380s]], the ''California'' class had been in service for a long time; as such some Starships of the class were beginning to "fall apart." However, new ships of the class continued to be commissioned. [[Starfleet Command]] was reluctant to change the [[senior staff]] of ''California''-class starships. ({{LD|Cupid's Errant Arrow|No Small Parts|First First Contact}})  At least one ''California''-class ship, the {{USS|Rubidoux}}, carried children aboard. ({{LD|Much Ado About Boimler}})
+
+At least three ships of this class were lost in [[2380]]: the {{USS|Merced}} was critically damaged from exposure to [[terraforming emulsion]] that leaked from an [[ancient generation ship]], the {{USS|Rubidoux}} was subsumed by a [[space vessel lifeform|space-dwelling lifeform]], and the {{USS|Solvang}} was destroyed with all hands by an enhanced [[Pakled]] [[Jackabog's ship|vessel]]. ({{LD|Moist Vessel|Much Ado About Boimler|No Small Parts}}) The ''Merced'' was eventually repaired and returned to service by the end of [[2381]]. ({{LD|The Stars At Night}})
+
+In [[2381]], [[Vice Admiral]] [[Les Buenamigo]] advocated decommissioning the ''California'' class and replacing them with his new {{class|Texas}} [[automated starship]]s. Protesting that the ''Texas''-class had not been tested, [[Captain]] [[Carol Freeman]] of the {{USS|Cerritos}} convinced [[Starfleet Command]] to hold a "second contact race" between her ship and the {{USS|Aledo}}. Though the ''Aledo'' won the race, it was later discovered its [[artificial intelligence]] not only blatantly disregarded the [[Prime Directive]] by planting its deliveries without regard of the possible ecological consequences that the organic competitors accounted for in their mission, but the AI's programming was fatally flawed due to possessing similar code to that used by [[Badgey]], a [[hologram]] created by [[Ensign]] [[Sam Rutherford]] who developed patricidal impulses and had repeatedly attempted to murder Rutherford.
+
+[[File:California class fleet.jpg|thumb|The entire ''California-class'' fleet arrives to defend the ''Cerritos'']]
+Unwilling to countenance a problem that could set his pet project back decades, Buenamigo switched the ''Aledo'' to independent control and ordered it to destroy the ''Cerritos''. Instead, its AI went rogue, killing him and attacking [[Douglas Station]] alongside its sister ships. The ''Cerritos'' crew managed to bait them away and destroyed two of them by detonating its [[warp core]] between them, but this desperation attack left the ''Cerritos'' dead in the water while the ''Aledo'' survived. Meanwhile, [[Beckett Mariner]] had rallied all thirty-two other active ships of the ''California'' class to aid the ''Cerritos'', and together they destroyed the ''Aledo''. Thus with the discrediting and death of both Admiral Buenamigo himself and his project, the ''California'' class resecured its place in Starfleet. ({{LD|The Stars At Night}})
+
+[[File:ISS Cerritos.png|thumb|The Terran ''California-class'']]
+''The ''California''-class was also utilized by the [[Terran Empire]] {{mu|Starfleet}} in the [[mirror universe]], and possessed additional weaponry compared to the prime timeline, among other differences. In [[2382]], while within a [[Schrödinger possibility field]], the {{USS|Cerritos}} was briefly transformed into its Terran counterpart, the {{ISS|Cerritos}}.'' ({{LD|The New Next Generation}})
+
+== Technical data ==
+=== Physical arrangement ===
+[[File:USS Cerritos, ventral fore.jpg|thumb|Ventral forward view showing ''California''-class configuration]]
+The ''California'' class consisted of a [[saucer section]] with a pair of [[warp nacelle]] [[nacelle pylon|pylon]]s attached directly to its ventral surface. The pylons contained [[turbolift]] access in their aft-most section. A small [[secondary hull]], bearing the [[navigational deflector]] dish, was mounted between the [[nacelle]]s via a second pair of pylons. ({{LD|Second Contact}})
+
+=== Propulsion systems ===
+The maximum safe velocity of the ''California'' class was warp 8. It could exceed this speed for short bursts, but at the risk of severe structural damage. The [[warp core]] was located in the secondary hull. The [[warp core ejection system]] required simultaneous authorization from two officers who each used a keycard to unlock it. ({{LD|The Stars At Night}})
+
+Unlike {{class|Galaxy}} starships, the [[warp engine]] of this class incorporated [[inverted plasma distributor]]s. It was believed that these caused the [[sound]] of their warp engines to be a little bit higher {{dis|pitch|sound}}, however, other sources maintained that the unique sound was caused by the vibrations in the [[dilithium dispersement manifold]]. ({{LD|Terminal Provocations}})
+
+=== Tactical systems ===
+The ''California'' class was armed with [[phaser array]]s and [[photon torpedo]]es. The [[shield array]] of this class was capable of [[auto-repair]], which was regulated by an [[isolinear core]]. If the core were removed, the shields would be drained faster than normal when under attack. ({{LD|Terminal Provocations|Strange Energies}})
+
+<gallery>
+File:USS Cerritos firing photon torpedoes.jpg|Firing full torpedo spread from dorsal launchers
+File:USS Cerritos firing aft phasers.jpg|Aft phaser array
+File:USS Cerritos shields.jpg|Shields defending from incoming debris
+</gallery>
+
+== Interior design ==
+The saucer section contained [[California class decks|eleven decks]]. Among the noted shipboard facilities was [[Cetacean Ops]]. The [[corridor]]s used [[graphenated corridor joist]]s, which could be susceptible to [[fire]]. ({{LD|Second Contact|Terminal Provocations|Reflections}})
+
+<gallery>
+File:California class corridor.jpg
+File:California class corridor 2.jpg
+File:California class corridor under red alert.png|Under red alert
+</gallery>
+
+=== Main bridge ===
+The [[bridge]] was located on Deck 2. The basic layout of the bridge was similar to bridges aboard ''Galaxy''-class starships (specifically the bridge of the {{USS|Enterprise|NCC-1701-D|-D}}). The [[captain's chair]] at the center, flanked by chairs for the [[first officer]] to the right, and an additional officer to the left. The first officer chair was equipped with a [[manual steering column]]. Unlike the bridges aboard ''Galaxy''-class starships, the additional seats did not include side consoles. Behind the seats was the security station. ({{LD|First First Contact}})
+
+<gallery>
+File:California class bridge, forward view.jpg|Forward view
+File:Solvang bridge crew.png|Aft view
+File:California class command chair.png|The captain's chair
+</gallery>
+
+=== Ready room ===
+The [[captain's ready room]] was located off the bridge, with a single room-wide window to space. The room featured shelving and framing built into the walls, a desk and chairs, a [[replicator]], and bench-style seating along the wall opposite the desk. ({{LD|Second Contact}})
+<gallery>
+File:Flag of California - Ready room.png|The entrance
+File:Carol Freeman ready room.jpg|The work area
+File:Carol Freeman's ready room exterior.jpg|Wide view, including the replicator by the entrance
+</gallery>
+
+=== Conference rooms ===
+There were several conference rooms, including a senior conference room, an executive conference room, and Conference Room 5. ({{LD|Moist Vessel|Veritas|First First Contact}})
+<gallery>
+File:Conference room california class.jpg|A conference room
+</gallery>
+
+=== Main engineering ===
+[[File:USS Cerritos engine room.png|thumb|Main engineering]]
+{{see-list|Main engineering}}
+{{clear}}
+
+=== Shuttlebays ===
+{{dthumb|California class shuttlebay entrance.png|USS Cerritos shuttlebay.png|''Yosemite'' entering the secondary hull shuttlebay|The shuttlebay interior}}
+The [[main shuttlebay]] was located in the secondary hull and faced aft. Two additional shuttlebays were located on either side of the saucer section rim, spanning Decks 5 and 6, with further room for [[shuttlecraft]] storage deeper into Deck 6.
+
+The ship carried a complement of at least five [[Type 6A shuttlecraft]] and had at least four [[Argo type ground vehicle|''Argo''-type ground vehicles]] stored on Decks 5 and 7 adjacent to the shuttlebay. The MSD also depicted several [[Type 8 shuttlecraft]]. The ship also carried a [[captain's yacht]] in a separate bay. ({{LD|Terminal Provocations}})
+{{clear}}
+
+=== Repair bay ===
+[[File:USS Cerritos repair bay.png|thumb|Repair bay]]
+This class contained a number of [[repair bay]]s. ({{LD|Envoys|Veritas}}) Repair Bay 5 was located on Deck 11, close to the upper hull. ({{LD|Reflections|No Small Parts}})
+{{clear}}
+
+=== Storage bay ===
+[[File:USS Cerritos cargo bay.jpg|thumb|Cargo bay]]
+The class had at least seven [[storage bay]]s. ({{LD|An Embarrassment Of Dooplers}})
+{{clear}}
+
+=== Hydroponics bay ===
+{{dthumb|Hydroponics bay, USS Cerritos.jpg|Hydroponics bay swamp, USS Cerritos.jpg|Hydroponics bay|Below the hydroponics bay}}
+The class was equipped with a hydroponics bay that was said, by [[D'Vana Tendi]], to be "''great for [[biomedical]] [[research]], or just for [[flower]] [[fan]]s.''" Below the hydroponics bay was, in essence, a [[swamp]] that, on the ''Cerritos'', contained dangerously high levels of [[nitrous oxide]] due to a [[Tamarian defrin root]] being cultivated on that vessel, which one of the Doopler emissary's duplicates fell victim to. ({{LD|Room for Growth}})
+{{clear}}
+
+=== Transporter room ===
+[[File:California class transporter room.png|thumb|[[Transporter pad]]s]]
+This class is known to have at least eight [[transporter room]]s. ({{LD|Second Contact}})
+{{clear}}
+
+=== Sickbay ===
+{{see-list|Sickbay}}
+Sickbay was located on Deck 8. The [[chief medical officer]]'s office was room 08.019. ({{LD|Mugato, Gumato}})
+<gallery>
+File:USS Cerritos sickbay 1.jpg
+File:USS Cerritos sickbay 2.jpg
+</gallery>
+
+=== Brig ===
+[[File:USS Cerritos brig.png|thumb|The brig]]
+The [[brig]] contained three [[prisoner]] cells, secured by [[force field]]s that could withstand the blast of a [[type 2 phaser]] set to kill. The brig was also equipped with a [[replicator]]. ({{LD|Temporal Edict}})
+{{clear}}
+
+=== Recreation facilities ===
+Upper decks of the saucer section had a [[bar]] where the crew could socialize. The [[mess hall]] was equipped with several large replicators and was where the crew typically had their meals, [[breakfast]] in particular, but the bar also had two replicators imbedded within the two pillars on either side of the bar that could provide food. ({{LD|Second Contact|Room for Growth}})
+
+Deck 9 had [[squash court]]s near the crew quarters. ({{LD|Second Contact}})
+
+The ship included at least three [[holodeck]]s available for crew use. ({{LD|wej Duj}})
+
+The ship had a [[gym]] with [[treadmill]]s, [[weight training]] equipment, and an [[anbo-jyutsu]] area. There was also a large, padded room for [[martial arts]] practice. ({{LD|Mugato, Gumato}})
+
+There was a [[gift shop]] where one could obtain ship-branded merchandise such as [[T-shirt]]s and [[baseball cap]]s. ({{LD|The Spy Humongous}})
+<gallery>
+File:USS Cerritos bar.png|The bar
+File:USS Cerritos front bar.jpg|The front bar
+File:California class mess hall.png|Mess hall
+File:USS Cerritos holodeck.png|The holodeck
+File:Gymnasium USS Cerritos.jpg|Gymnasium
+</gallery>
+
+=== Crew quarters ===
+[[File:USS Cerritos corridor.png|thumb|Lower Decks sleeping quarters]]
+There were crew quarters on Deck 1 and Deck 4. ({{LD|Room for Growth}})
+
+The lower-ranking members had barracks-style [[LD sleeping quarters|sleeping quarters]], where [[bunk bed]]s lined the walls in a shared living space at the lower aft portion of the saucer section. Each bunk had its own assigned recessed compartment beside it, which was opened to extend out from the wall like a drawer, and the bunk occupant could use it as a [[closet]] to store a few extra uniforms or other items. Also like a drawer, the compartment could be removed entirely from its recessed alcove if needed. ({{LD|Terminal Provocations}}) This area also featured a large aft-facing viewing window overlooking the secondary hull. ({{LD|Second Contact}}) Differing [[duty shift]]s each had their own sleeping quarters to live in. Beta shift's hallway was known to be on Deck 11. ({{LD|Terminal Provocations}}) Higher-ranking crew members were afforded their own quarters. ({{LD|Moist Vessel}})
+{{clear}}
+
+=== Sonic showers ===
+[[File:Sonic showers, USS Cerritos.jpg|thumb|Lower Decks sonic showers]]
+Located off of the LD sleeping quarters were communal [[sonic shower]]s. ({{LD|Second Contact|Kayshon, His Eyes Open}})
+{{clear}}
+
+== Alternate reality configurations ==
+[[File:ISS Cerritos.png|thumb|Mirror Universe Califonia class ''Cerritos'' in 2382]]
+In [[2382]], while within a [[Schrödinger possibility field]], the {{USS|Cerritos}} was briefly transformed into multiple different configurations from multiple different realities.
+One of the different configurations encountered was the [[Terran]] version of Califonia-class. In comparison to the Prime configurations, the [[Terran]] Califonia-class carries more weaponry, including a pair of prominent [[weapons pod]]s on top of the saucer, additional phaser banks, and two mission pods on rollbar structure, one above the main saucer and one above the [[secondary hull]], in addition to two {{class|Sovereign}} style nacelles.
+
+== Ships in class ==
+;Named
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+!Name!! Registry!! Notes!!Status!!Date
+|-
+|{{USS|Alhambra}}||[[NCC]]-75256||||Active||[[2381]]
+|-
+|{{USS|Anaheim}}||NCC-||||Active||2381
+|-
+|{{USS|Burbank}}||NCC-||||Active||2381
+|-
+|{{USS|Carlsbad}}||NCC-73110||||Active||2381
+|-
+|{{USS|Cerritos}}||NCC-75567||||Active||[[2382]]
+|-
+|{{USS|Culver City}}||NCC-||||Active||2381
+|-
+|{{USS|Eureka|California class}}||NCC-74543||||Active||2381
+|-
+|{{USS|Fresno}}||NCC-||||Active||2381
+|-
+|{{USS|Inglewood}}||NCC-||||Active||2381
+|-
+|{{USS|Merced}}||NCC-87075||||Active||2381
+|-
+|{{USS|Mount Shasta}}||NCC-||||Active||2381
+|-
+|{{USS|Oakland}}||NCC-75012||||Active||2381
+|-
+|{{USS|Pacific Palisades}}||NCC-||||Active||2381
+|-
+|{{USS|Redding}}||NCC-||||Active||2381
+|-
+|{{USS|Riverside}}||NCC-||||Active||2381
+|-
+|{{USS|Rubidoux}}||NCC-12109||Consumed by a [[space vessel lifeform]]||Destroyed||[[2380]]
+|-
+|{{USS|Sacramento}}||NCC-||||Active||2381
+|-
+|{{USS|San Clemente}}||NCC-||||Active||2381
+|-
+|{{USS|San Diego}}||NCC-||||Active||2381
+|-
+|{{USS|San Jose}}||NCC-||||Active||2381
+|-
+|{{USS|Santa Monica}}||NCC-||||Active||2381
+|-
+|{{USS|Sherman Oaks}}||NCC-||||Active||2381
+|-
+|{{USS|Solvang}}||NCC-12101||Attacked and integrated into a [[Pakled]] [[Jackabog's ship|Clumpship]]||Destroyed||2380
+|-
+|{{USS|Vacaville}}||NCC-72707||||Active||2381
+|-
+|{{USS|Vallejo}}||NCC-||||Active||2381
+|-
+|{{USS|West Covina}}||NCC-||||Active||2381
+|-
+|}
+
+;Mirror universe
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+!Name!! Registry!! Notes!!Status!!Date
+|-
+|{{ISS|Cerritos}}||[[NCC]]-75567||||Active|| [[2382]]
+|}
+
+;Uncertain
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+!Name!!Registry!!Notes!!Status!!Date
+|-
+|{{USS|Bakersfield}}||NCC-||||Active||2381
+|-
+|{{USS|Northridge}}||NCC-||||Active||[[2360s]]
+|-
+|{{USS|Ventura}}||NCC-||||Active||2381
+|}
+
+;Unnamed
+* [[California unnamed 000|Unnamed ''California''-class starships]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{LD}} {{small|(excluding regular appearances of the USS ''Cerritos'')}}
+** {{e|Moist Vessel}} ([[LD Season 1|Season 1]])
+** {{e|Much Ado About Boimler}}
+** {{e|Veritas}}
+** {{e|No Small Parts}}
+** {{e|Grounded}} ([[LD Season 3|Season 3]])
+** {{e|Mining The Mind's Mines}}
+** {{e|The Stars At Night}}
+** {{e|Dos Cerritos}} ([[LD Season 5|Season 5]])
+** {{e|The New Next Generation}}
+* {{SNW|Those Old Scientists}} ([[SNW Season 2|Season 2]])
+</div>
+
+=== Background information ===
+[[File: USS Cerritos and USS Merced.png|thumb|Two ''California''-class starships with yellow and blue striping]]
+The ''California''-class is named for the U.S. state of [[California]]. Ships of the class are named after cities located in California, and their shuttles are named after national parks.
+{{bginfo|Mike McMahan stated that the shuttles are all named after {{w|California State Parks}}, but apparently, he misspoke. ''{{YouTube|type=v|S_EOXmo5m3E|time=5m20s}}''}}
+
+Per series creator/showrunner [[Mike McMahan]]:
+<blockquote>
+The ship is in great condition. It's a ''California''-class ship, which has always existed in Starfleet &ndash; [this is] what we're saying &ndash; that they're the utility support ships. In the ''California''-class [line], there are three types of hull painting: there's blue, red, and yellow.<br>
+
+We've extended the visual metaphor of the [[Starfleet uniform|uniforms]] to the ships, and the ''Cerritos'' has yellow on the hull because it's primarily a [[second contact]] engineering ship. They show up to planets that need engineering stuff done on them in order to be able to communicate with the Federation.<br>
+
+There's also, you'll see in the show, blue-hulled ''California''-class ships, which are usually deployed to places where there has to be more medical expertise, and red-hulled ships that are like for moving around [[ambassador]]s and doing more command-level stuff. {{trekcore|s=blog|2020/08/star-trek-lower-decks-roundup-cerritos-design-new-posters-ready-room}}
+</blockquote>
+
+McMahan also stated that he was always a fan of the ({{Class|Miranda}}) {{USS|Reliant|NCC-1864}}, and used that design mixed with the stylization of the ({{class|Galaxy}}) {{USS|Enterprise|NCC-1701-D|-D}} as the visual inspiration for this class. ({{TRR|LD Season 1 Premiere Special}})
+
+Unlike most Federation starships, the ship's [[registry]] and nameplate of the ''California''-class were located ''aft'' of the bridge on the primary hull's dorsal surface.
+
+According to [[Brad Winters]], this class is 535.2 meters long and 121.3 meters high. {{twitter|BradinLA/status/1425271561821429760}}
+
+=== Apocrypha ===
+The ''[[Star Trek: Coda]]'' novel ''[[The Ashes of Tomorrow]]'' features a ''California''-class ship from an [[alternate timeline]] called the USS ''Saticoy'' (NCC-75404).
+
+The ''California''-class is a {{STO|California Miracle Worker Utility Cruiser|playable starship}} in ''[[Star Trek Online]]''.
+
+=== External links ===
+* {{mbeta||''California''-class}}
+* {{STOwiki|California Miracle Worker Utility Cruiser|''Califonia'' Miracle Worker Utility Cruiser}}
+
+[[de:California-Klasse]]
+[[ja:カリフォルニア級]]
+[[Category:Federation starship classes]]

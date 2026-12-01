@@ -1,0 +1,56 @@
+id: source.memory-alpha-valeo-beta-v
+type: source
+title: 'Memory Alpha: Valeo Beta V'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-valeo-beta-v
+    revision_id: 3170056
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Valeo Beta V
+    url: https://memory-alpha.fandom.com/wiki/Valeo_Beta_V
+    revision_id: 3170056
+    retrieved: '2026-12-01'
+    pageid: 281709
+    timestamp: '2024-05-31T21:38:14Z'
+    categories:
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Valeo Beta V
+        orbital: USS Enterprise and Peregrine over Valeo Beta V.jpg
+        type: Planet
+        class: L
+        location: Coordinates 2755.9753; Alpha or Beta Quadrant
+        status: Intact
+        datestatus: '2259'
+        surface: Shuttles on Valeo Beta V.jpg
+    sections:
+    - Astronomical data
+    - History
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Valeo Beta V", revision 3170056
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/valeo-beta-v.wiki

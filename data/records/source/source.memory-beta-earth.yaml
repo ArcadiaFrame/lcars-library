@@ -1,0 +1,112 @@
+id: source.memory-beta-earth
+type: source
+title: 'Memory Beta: Earth'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-earth
+    revision_id: 973240
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Earth
+    url: https://memory-beta.fandom.com/wiki/Earth
+    revision_id: 973240
+    retrieved: '2026-12-01'
+    pageid: 469
+    timestamp: '2026-07-26T22:34:41Z'
+    categories:
+    - Alpha Quadrant planets
+    - Earth
+    - Federation worlds
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Charts
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Memory Beta pages needing citation
+    - Planets
+    - Quadrant 0 planets
+    - Sector 001 planets
+    - Sol system
+    - Third planets
+    redirects_from:
+    - Sol III
+    - Terra
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        alternate name: Terra, Sol III, Gaia, Tellus
+        classification: class M planet
+        affiliation: United Earth/Federation (founding member, 2161)
+        location: Sol star system, coordinates 1.23N 2.79W, sector 001, Alpha/Beta Quadrant
+        species: Human
+        population: 4.2 billion (2370), 10 billion (2374)
+        moons: Luna
+        warp: '2063'
+        capital: Paris/San Francisco/London
+        largest city: New York City
+        gravity: 1.0G
+        diameter: 12,742 kilometers
+        equatorial circumference: 40,075 kilometers
+        length of day: 24 hours (1 Solar Day)
+        land mass: 29%
+    sections:
+    - History
+    - Early history
+    - Humanity
+    - Alternate timelines
+    - Geography
+    - Bodies of Water
+    - Continents (and Provinces)
+    - Geographic Features
+    - Cities and Settlements
+    - Points of Interest
+    - Moons and Satellites
+    - Notable Locales
+    - Natural History
+    - Flora
+    - Fauna
+    - Species and cultures originating from Earth
+    - Earth-related categories
+    - Appendices
+    - Connections
+    - Event connections
+    - Political and geographical connections
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Earth", revision 973240
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/earth.wiki

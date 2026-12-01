@@ -1,0 +1,85 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Ni'Var Science Institute", revision 3481963. https://memory-alpha.fandom.com/wiki/Ni'Var_Science_Institute?oldid=3481963
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar station
+|name         = Ni'Var Science Institute
+|image        = Vulcan Science Academy.jpg
+|imagecap     = The Science Academy grounds, in the late 2240s
+|type         = [[University]]
+|affiliation  = [[Ni'Var]]
+|location     = [[Ni'Var]]<br>[[Vulcan system|Vulcan]] [[star system|system]]<br>[[Beta Quadrant]]
+|status       = Active
+|datestatus   = 3190
+}}
+
+The '''Ni'Var Science Institute''', also historically known as the '''Vulcan Science Academy''', was an advanced [[University|educational and research institute]] located on [[Ni'Var]]. The name change came as a result of the [[Vulcan]] [[Vulcan reunification|reunification]] with the [[Romulan]]s. ({{DIS|Unification III}})
+
+Graduates of the Vulcan Science Academy could apply for the [[Vulcan Expeditionary Group]]. ({{DIS|Lethe}})
+
+== Admission ==
+[[File:Michael Burnhams Vulcan personal effects.jpg|thumb|Michael Burnham's diploma from the Vulcan Science Academy]]
+[[Michael Burnham]] was the first [[Human]] to attend the Vulcan Science Academy, from [[2245]] to [[2249]], where she studied [[quantum mechanics]]. ({{DIS|The Vulcan Hello|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+[[File:Spock faces Vulcan Science Academy council.jpg|thumb|Spock refuses admission before a Vulcan Science Academy council in the alternate reality]]
+''As late as 2249 of the {{NIR}}, no Vulcan in the Academy's entire history had ever declined admission. But, as in the prime universe, {{NIR|Spock}} declined acceptance in protest to the admission council's labeling [[Amanda Grayson (alternate reality)|his Human mother]] a "disadvantage". The Academy would be [[Destruction of Vulcan|destroyed, along with all of Vulcan]], in [[2258]].'' ({{film|11}})
+{{bginfo|The script of the [[Star Trek films|film]] ''Star Trek'' made it clear that, prior to Spock's rejection of admittance into the Vulcan Science Academy, they had never had a half-Human pupil. The script also suggested that at the end of the film, Spock Prime planned to "assist in the foundation of a new science academy." ''{{el|imsdb.com/scripts/Star-Trek.html}}''}}
+
+In [[2250]], [[Spock]] decided to join [[Starfleet]] rather than attend the Vulcan Science Academy, against the wishes of his father, [[Sarek]]. Spock's decision was motivated by the realization that he would never be seen as an equal by the staff, only as someone who had "overcome the handicap" of half-[[Human]] parentage. ({{TOS|Journey to Babel}})
+
+== Instructors and personnel ==
+T'Pol's mother, [[T'Les]], was an instructor at the Vulcan Science Academy until [[2154]], when she was asked to resign. ({{ENT|Home}})
+
+{{bginfo|In the writers' second draft script of {{ENT|Breaking the Ice}}, T'Pol admitted that, prior to the launch of {{EnterpriseNX}}, she had been planning to take a [[director]]'s position at the Vulcan Science Academy.}}
+
+Following the {{dis|Federation-Klingon War|2256-57}} peace accord in [[2257]], the Vulcan Science Academy offered [[Paul Stamets]] a permanent teaching position, which Stamets accepted. ({{DIS|Brother}}) Stamets, however, ultimately passed up the position. ({{DIS|Such Sweet Sorrow}})
+
+In [[2259]], [[Nurse]] [[Christine Chapel]] interviewed with [[Durik]] for a [[fellowship]] with the Science Academy. ({{SNW|Charades}})
+
+From [[2354]] to [[2369]], [[Dr.]] [[T'Pan]] served as director of the Vulcan Science Academy. ({{TNG|Suspicions}})
+
+In [[3190]], the [[provost]] of the Ni'Var Science Institute was [[Sta'Kiar]]. ({{DIS|Choose to Live}})
+
+{{See-list|Ni'Var Science Institute personnel}}
+
+== History and research ==
+By the mid-[[22nd century]], the Vulcan Science Academy had spent a deal of time studying [[sub-quantum transporter|sub-quantum transporting]] but had little success. [[Earth]]'s expert on [[transporter]]s, [[Emory Erickson]], had been trying to get his hands on some of the Science Academy's research for years to no avail. Erickson later claimed that it was probably just as well, as it might have sent him down the wrong path. ({{ENT|Daedalus}})
+
+In the mid-[[2150s]], the Vulcan Science Academy was skeptical on the issue of [[time travel]]. ({{ENT|Awakening}})
+
+{{bginfo|In an ultimately unused line of dialogue from the first draft script of {{ENT|Strange New World}}, [[T'Pol]] made it clear that the reason she wanted to stay overnight to study [[marsupial|wildlife]] on [[Archer IV|a particular unnamed planet]] was that "''the Vulcan Science Academy may find the data useful.''"}}
+
+Prior to the sealing of the ruins in the mid-[[23rd century]], the VSA excavated [[archeological]] sites on [[Tagus III]]. The [[Jacobson Excavation]] recovered artifacts from the [[Post-Ramirez Era]] and [[Sepulveda Period]]. ({{TNG|Qpid}})
+
+{{bginfo|Information on the VSA's activities on Tagus III is from an okudagram titled, "Tagus III Archaeological Notes", which was perused by [[Captain]] [[Jean-Luc Picard]] in [[2367]].}}
+
+In the late [[2360s]], the {{USS|Merrimac|NCC-61827}} was on special assignment for the academy. ({{TNG|Brothers|Chain Of Command, Part I}})
+
+In [[2387]], the Vulcan Science Academy commissioned the ''{{dis|Jellyfish|ship}}''. ({{film|11}})
+
+Following [[The Burn]] in the [[31st century|3060s]], the Academy believed that the [[SB-19]] project was responsible for the disaster and refused to share it's finding with Federation. In [[3189]], the {{USS|Discovery|NCC-1031-A}}'s Chief Science Officer, Commander [[Michael Burnham]] was able to convince President [[T'Rina]] and the Academy to release the SB-19's findings in order to find the true source of the Burn. ({{DIS|Unification III}})
+
+[[File:Ni'Var Science Institute platform.jpg|thumb|Ni'Var Science Institute meeting platforms]]
+In [[3190]], President T'Rina offered the Ni'Var Science Institute's resources and personnel to help assess the threat posed by the [[DMA]]. ({{DIS|Choose to Live}})
+
+== Appendices ==
+=== See also ===
+* [[Vulcan Science Council]]
+* [[Vulcan Science Directorate]]
+
+=== Apocrypha ===
+''[[The Way of Kolinahr]]'' noted that the Vulcan Science Academy was founded in [[4th century|399]] in the city of [[ShiKahr]], made up of a combination of modern and ancient [[building]]s.
+
+The {{novel}}ization of ''{{dis|Star Trek|novel}}'' suggested that, after declining acceptance, Spock saluted the council with a "distinctly Human digital gesture" unfamiliar to them &ndash; a [[The finger|raised middle finger]] &ndash; before walking out.
+
+=== External links ===
+* {{mbeta}}
+
+[[de:Vulkanische Akademie der Wissenschaften]]
+[[ja:ヴァルカン科学アカデミー]]
+[[nl:Vulcan wetenschappelijke academie]]
+[[Category:Vulcan]]
+[[Category:Schools]]
+[[Category:Research organizations]]
+[[Category:Deleted and unused material in background]]
+[[Category:Alternate reality]]

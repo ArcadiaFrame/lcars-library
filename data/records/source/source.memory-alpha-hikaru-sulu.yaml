@@ -1,0 +1,104 @@
+id: source.memory-alpha-hikaru-sulu
+type: source
+title: 'Memory Alpha: Hikaru Sulu'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-hikaru-sulu
+    revision_id: 3528453
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Hikaru Sulu
+    url: https://memory-alpha.fandom.com/wiki/Hikaru_Sulu
+    revision_id: 3528453
+    retrieved: '2026-12-01'
+    pageid: 111295
+    timestamp: '2026-11-25T22:41:25Z'
+    categories:
+    - Humans
+    - Scientists
+    - Starfleet Academy personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet sciences personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    redirects_from:
+    - Hikaru Sulu (hologram)
+    - Sula
+    - Tiny
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2293'
+        tab2: 2270s
+        tab3: '2269'
+        tab4: '2266'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain
+        occupation: Commanding officer, USS Excelsior (NCC-2000)
+        status: Active
+        datestatus: '2320'
+        born: San Francisco, California, Earth
+        children: Demora Sulu (daughter)
+        actor: George Takei
+    sections:
+    - Early history
+    - Starfleet career
+    - Service aboard the Enterprise
+    - '2265'
+    - '2266'
+    - '2267'
+    - '2268'
+    - '2269'
+    - 2270s
+    - Serving at Starfleet Training Command
+    - Stealing the Enterprise
+    - Traveling back to 1986
+    - Service aboard the Enterprise-A
+    - Commanding the USS Excelsior
+    - Three-Year mission to Beta Quadrant
+    - The Khitomer conspiracy
+    - Legacy
+    - Personal interests
+    - Skills and hobbies
+    - Relationships
+    - Friendships
+    - Pavel Chekov
+    - Nyota Uhura
+    - Love interests
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Casting
+    - Name origins
+    - Heritage
+    - Cuts
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Hikaru Sulu", revision 3528453
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/hikaru-sulu.wiki

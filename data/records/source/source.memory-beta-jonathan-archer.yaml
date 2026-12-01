@@ -1,0 +1,124 @@
+id: source.memory-beta-jonathan-archer
+type: source
+title: 'Memory Beta: Jonathan Archer'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-jonathan-archer
+    revision_id: 971858
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Jonathan Archer
+    url: https://memory-beta.fandom.com/wiki/Jonathan_Archer
+    revision_id: 971858
+    retrieved: '2026-12-01'
+    pageid: 146
+    timestamp: '2026-07-12T00:56:13Z'
+    categories:
+    - 2112 births
+    - 2245 deaths
+    - Andorian Imperial Guard personnel
+    - Diplomats
+    - Earth Starfleet personnel
+    - Enterprise (NX-01) personnel
+    - Federation Councillors
+    - Federation Presidents
+    - Federation ambassadors
+    - Government officials
+    - Humans
+    - Humans (22nd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Political leaders
+    - Politicians
+    - Rura Penthe prisoners
+    - Starfleet admirals
+    - Starfleet captains
+    - Starfleet chiefs of staff
+    - Starfleet commanders
+    - Starfleet personnel
+    - Starfleet personnel (22nd century)
+    - Time travellers
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Jonathan Archer
+        name: Jonathan BeckettArcher's middle name of Beckett was established in the , it is presumably a reference
+          to Samuel Beckett, the protagonist in the series Quantum Leap, who was also played by Scott Bakula. Archer
+        office: President of the United Federation of Planets
+        inoffice: 2185–2193
+        homememberstate: United Earth
+        precededby: Avaranthi sh'Rothress
+        succeededby: Gralless
+        species: Human
+        birthplace: New York, United States of America, Earth
+        gender: male
+        height: 1.84 meters
+        weight: 81.7 kilograms
+        born: October 9, 2112
+        father: Henry Archer
+        mother: Sally Archer
+        previousoffices: Federation Councillor for United Earth; Federation Ambassador to Andoria
+        prevassign: Starfleet Chief of Staff
+        rank: admiral
+        insignia: file:cmd amd 2160s.png
+        serial number: SA-022-9237-CY
+        icon1: ''
+        affiliation: United Earth Starfleet; Coalition of Planets; Federation Starfleet; Andorian Imperial Guard
+    sections:
+    - Biography
+    - Early life
+    - Earth Starfleet
+    - Early career
+    - Captain of Enterprise
+    - The Xindi
+    - The Romulan War
+    - Federation Starfleet
+    - Admiral at large
+    - Chief of Staff
+    - After Starfleet
+    - Legacy
+    - Personal timeline
+    - Alternate timelines
+    - Quotes
+    - Appendices
+    - Notes and References
+    - Connections
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Jonathan Archer", revision 971858
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/jonathan-archer.wiki

@@ -1,0 +1,74 @@
+id: source.memory-beta-vger
+type: source
+title: 'Memory Beta: V''Ger'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-vger
+    revision_id: 942413
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: V'Ger
+    url: https://memory-beta.fandom.com/wiki/V'Ger
+    revision_id: 942413
+    retrieved: '2026-12-01'
+    pageid: 14513
+    timestamp: '2025-09-14T03:36:24Z'
+    categories:
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from magazines
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Non-humanoids
+    redirects_from:
+    - V'ger
+    - Vejur
+    infobox:
+      template: starship
+      fields:
+        type: ear
+        name: V'GerVejur
+        class: living machine., evolved probe.
+        launched: 1999 ().
+        status: active (2411).
+    sections:
+    - History
+    - Legacy
+    - Aftermath
+    - Alternate reality
+    - Appendices
+    - Connections
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "V'Ger", revision 942413
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/vger.wiki

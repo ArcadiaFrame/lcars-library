@@ -34,10 +34,12 @@ data:
     raw: heavy cruiser., light cruiser., Explorer.
   links:
     resolved:
+    - event.klingon-war
     - org.starfleet
     - person.james-t-kirk
     - person.richard-daystrom
     - ship.enterprise-ncc-1701
+    - ship.farragut
     - system.sol
     unresolved:
     - Five-year mission
@@ -79,7 +81,6 @@ data:
     - Duotronic
     - Romulan
     - Romulan Neutral Zone
-    - Federation-Klingon War of 2256-2257
     - Sector 006
     - Starbase 11
     - Federation-Klingon War of 2267
@@ -161,7 +162,6 @@ data:
     - USS Endeavor (NCC-1001)
     - USS Constellation (NCC-1017)
     - USS Republic (NCC-1371)
-    - USS Farragut (NCC-1647)
     - USS Exeter (NCC-1672)
     - USS Potemkin (NCC-1657)
     - USS Hood (NCC-1703)
@@ -240,3 +240,5 @@ data:
     - USS Galina
     - USS Samaara
     - USS Rivoli
+    - USS Kestral
+    - USS Kep Salu

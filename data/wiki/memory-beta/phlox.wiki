@@ -1,0 +1,219 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Phlox", revision 951686. https://memory-beta.fandom.com/wiki/Phlox?oldid=951686
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Phlox}}
+{{mirror counterpart}}
+{{characterbox
+| type = fed
+| Image = phlox2154.jpg
+| Caption = Dr. Phlox in [[2154]].
+| Name = Phloxx-tunnai-oortann
+| Species = [[Denobulan]]
+| Gender = male
+| Birthplace = [[Denobula]]
+| Born = [[2080s]]
+| Affiliation = [[Interspecies Medical Exchange]], [[United Earth]] [[United Earth Starfleet|Starfleet]], [[United Federation of Planets]]
+| Marital Status = married
+| Spouse(s) = [[Vesena]], [[Feezal]], [[Nullim]]
+| Children = [[Mettus]], [[Tullis]], {{dis|Vleb|22nd century}}, [[Vaneel]], and one other daughter
+| Other Relatives = [[Palbak]] (great-grandmother)
+| Occupation = [[physician]]
+| PrevAssign = [[chief medical officer]], {{ship||Enterprise|NX-01| (NX-01)}}/{{USS|Endeavour|NCC-06}}
+| FinalAssign = [[Director]], [[Stanford Morehouse Epigenetic Project]]
+| altimage = phlox.jpg
+}}
+'''Phloxx-tunnai-oortann''' was a male [[Denobulan]] physician who served as [[chief medical officer]] during the historic voyages of the {{ship||Enterprise|NX-01| (NX-01)}} under [[Captain]] [[Jonathan Archer]] from the years [[2151]] to [[2161]].
+
+==Biography==
+===Family===
+Like most Denobulan males, Phlox had three wives, who in turn each had three husbands. His first wife was [[Vesena]] who bore his eldest son, {{dis|Vleb|22nd century}}. His second wife was [[Feezal]], with whom he had a daughter, [[Vaneel]], and who once visited him aboard ''Enterprise''. His third wife was [[Nullim]], who bore his youngest son, [[Mettus]]. Phlox had two other children, another son, [[Tullis]], and another daughter. ({{e|ENT|Dear Doctor|Stigma|Zero Hour}}, {{n|ENT|sub=Rise of the Federation|Live by the Code}})
+
+===Early life and career===
+Phlox was born in the first half of the [[2080s]]. ({{n|ENT|sub=Rise of the Federation|Live by the Code}})
+
+Phlox began his career as a doctor in [[2114]]. ({{e|ENT|Damage}}) 
+
+He also served as chairman of immunology at his alma mater. Phlox was considered honorable. ({{ccg|ST|Phlox}})
+
+:''Phlox' alma mater's name was not mentioned.''
+===''Enterprise''===
+In [[February]] of [[2152]] Phlox was assigned to decontaminate the [[quarters]] of Crewman {{dis|Daniels|Crewman}}, who had been revealed to be a time-traveler from the [[31st century]]. While in Daniels' quarters, Phlox discovered a device that allowed him to travel through time at will. He decided to use the device to [[time travel]] to [[2124]] and rescue [[Xesophia]], then the love of his life, before the accident in which she drowned. He speculated that if she had lived he would have married her. 
+
+The device didn't work as Phlox hoped, and he was only able to travel back ten months, shortly after ''Enterprise''{{'}}s launch. With Daniels' assistance, Phlox was able to use the device to return to the proper time, but not before glimpsing a possible future in which ''Enterprise'' was under attack by [[Nausicaan]] [[piracy|pirate]]s. ({{ss|ENT|Cabin E-14}})
+
+===''Endeavour''===
+Following the end of the [[Earth-Romulan War]] and the founding of the [[United Federation of Planets]] Phlox was assigned to the Federation starship {{USS|Endeavour|NCC-06}} under the command of Captain [[T'Pol]].  He was one of several ''Enterprise'' officers and crew to be assigned to ''Endeavour''. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}})
+
+By [[2165]] his daughter Vaneel had fallen in love with the [[Antaran]] [[Pehle Retab]], and the couple married in mid 2165. The wedding was marred when Pehle's father [[Sohon Retab]] was murdered by Phlox' son Mettus. The murder of the elder Retab - a popular figure among the Antaran people - caused considerable tension between the Denobulan and Antaran people. The Denobulan government was considering extraditing Mettus when he was kidnapped by the [[True Sons of Antar]], an extremist group that wanted to conduct a show trial followed by an execution.
+
+Phlox traveled to Antar where he convinced their [[Central Investigation Bureau]] to mount a raid to stop the True Sons. Phlox saved the life of Mettus by taking a shot from the True Sons leader that was meant for him. Phlox soon recovered from his injuries and visited his son in the Antaran prison where he was being held. In that clean and relatively comfortable facility, Mettus had a great deal of time to think about what he had done. The two men finally came to terms with Mettus' crime, and with each other. ({{n|ENT|sub=Rise of the Federation|Live by the Code}})
+
+===Post-''Endeavour''===
+By the [[2250s]], Phlox was a teacher at [[Starfleet Academy]] and [[Christine Chapel]] took one of his classes. ({{c|ST|Flesh and Stone}})
+
+By [[2255]] Phlox was director of the [[Stanford Morehouse Epigenetic Project]], Christine Chapel was one of the doctors working under him. ({{c|SNW|sub=Celebrations|Facemaker}})
+
+In the [[2260s]], Phlox had left his position to do exploring, at which point he found himself filling in temporarily as doctor on [[Epsilon Zeta VII]]. He helped {{USS|Enterprise|NCC-1701}} [[CMO]] [[Leonard McCoy]], Dr. [[Jabilo M'Benga]], and Nurse [[Christine Chapel]] find a cure to a virus at the [[Epsilon Zeta 7 Outpost]]. ({{c|ST|Flesh and Stone}})
+
+===Continuing influence===
+By the mid-[[23rd century]], the [[Phlox Prize for Medicine]] had been named in his honor. Dr. [[Othello Beck]] received it in [[2241]]. ({{c|TOS|Year Four, Issue 1}})
+
+After the [[Albino]] had bombed the peace conference on [[Korvat]] in [[2291]], [[Doctor]] [[Christine Chapel]] studied material written by Phlox to better understand the Albino and his condition. ({{n|TLE|Excelsior: Forged in Fire}})
+
+In the year [[2375]], Phlox' notes on a malady known as ''[[Vulcans scourge]]'' were crucial to Doctors [[Julian Bashir]] and [[Beverly Crusher]] on [[Federation]] [[starbase]] [[Deep Space 9]] in their efforts in finding a cure for a virus created by the [[Dominion]] that targeted [[Vulcan]]s. ({{ss|ST|Mirror Eyes}})
+
+By the year [[2376]], a medical research facility named the [[Phlox Institute]] had been named in his honor. [[Katherine Pulaski]] served at the Phlox Institute until at least [[2379]]. ({{eb|SCE|{{ebd|Progress}}}}; {{n|TNG|A Time for War, A Time for Peace}})
+
+Phlox's influence was felt in the [[2380s]] when a virus similar to the Epsilon Zeta VII one affected the [[Space Station Diamandis 1]]. A Starfleet team's consultations with [[Admiral]] Leonard McCoy revealed the story behind the Epsilon Zeta infection and Phlox's assistance in resolving that situation, leading to the resolution of the Diamandis situation. ({{c|ST|Flesh and Stone}})
+
+==Alternate timeline==
+In an [[alternate reality|alternate timeline]] in which [[John Frederick Paxton]] destroyed [[Starfleet Command]] and ended the talks for the [[Coalition of Planets]] in [[2155]], Phlox left the ''Enterprise'' in [[2161]], following the [[Isolationist Party]]'s takeover of the [[Parliament of United Earth]]. He returned to his family on Denobula. He had died prior to [[2264]].
+
+By [[2264]], his great-grandson [[Vleb]] was the Denobulan [[ambassador]] to the [[Interstellar Coalition]] and attended the conference on [[Babel]] that year to consider [[United Earth]]'s petition for membership. During the conference, he related one of Phlox's less-than-complimentary stories about [[Captain]] [[Jonathan Archer]] to Ambassador [[Nancy Hedford]]. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+==Appendices==
+===Connections===
+{{enterprise (NX-01) personnel}}
+{{enterprise CMOs}}
+{{endeavour personnel}}
+===Background information===
+[[file:phlox flashback.jpg|thumb|Phlox's comic book debut]]
+*Phlox was the first ''Enterprise'' character to have appeared in a [[comic]] when he was featured in a brief flashback to the events of the {{e|ENT|Divergence}} in the {{c|ST|sub={{st|Klingons}}|sub2=Blood Will Tell|Against Their Nature}}.
+*Phlox made his second appearance in the {{c|ST|Flesh and Stone}}.
+*The ''[[Star Trek: The Fall]]'' novel ''[[Revelation and Dust]]'' mentions a character named [[Delinia Phlox]], although no connection to Doctor Phlox was specified.
+*Phlox's full name of Phlox-tunnai-oortann was established in the writer's bible for  ''Enterprise'', however it was never used on screen. 
+===Appearances===
+{{Scroll box|width=100%|content=
+
+2151
+*{{en|ENT|Broken Bow}}
+*{{e|ENT|Fight or Flight}}
+*{{e|ENT|Strange New World}}
+*{{e|ENT|Unexpected}}
+*{{n|ENT|By the Book}}
+*{{e|ENT|{{ed|Terra Nova}}}}
+*{{e|ENT|The Andorian Incident}}
+*{{e|ENT|Breaking the Ice}}
+*{{e|ENT|{{ed|Civilization}}}}
+*{{e|ENT|Fortunate Son}}
+*{{e|ENT|Cold Front}}
+*{{e|ENT|Silent Enemy}}
+*{{e|ENT|Dear Doctor}}
+*{{e|ENT|Sleeping Dogs}}
+*{{e|ENT|Shadows of P'Jem}}
+*{{e|ENT|Shuttlepod One}}
+*{{e|ENT|{{ed|Fusion}}}}
+*{{e|ENT|Rogue Planet}}
+*{{e|ENT|Acquisition}}
+*{{e|ENT|{{ed|Oasis}}}}
+2152
+*{{e|ENT|Detained}}
+*{{e|ENT|Vox Sola}}
+*{{e|ENT|Fallen Hero}}
+*{{e|ENT|Desert Crossing}}
+*{{e|ENT|Two Days and Two Nights}}
+*{{en|ENT|Shockwave}}
+*{{e|ENT|{{ed|Minefield}}}}
+*{{e|ENT|Dead Stop}}
+*{{e|ENT|A Night in Sickbay}}
+*{{e|ENT|Marauders}}
+*{{e|ENT|The Seventh}}
+*{{e|ENT|The Communicator}}
+*{{n|ENT|Surak's Soul}}
+*{{e|ENT|{{ed|Singularity}}}}
+*{{e|ENT|Vanishing Point}}
+*{{e|ENT|The Catwalk}}
+*{{e|ENT|{{ed|Dawn}}}}
+*{{e|ENT|Stigma}}
+*{{e|ENT|Cease Fire}}
+*{{e|ENT|{{ed|Future Tense}}}}
+*{{e|ENT|{{ed|Canamar}}}}
+*{{e|ENT|The Crossing}}
+*{{e|ENT|Judgment}}
+2153
+*{{e|ENT|{{ed|Horizon}}}}
+*{{e|ENT|The Breach}}
+*{{e|ENT|{{ed|Cogenitor}}}}
+*{{e|ENT|{{ed|Regeneration}}}}
+*{{n|ENT|{{nd|Daedalus}}}}
+*{{n|ENT|Daedalus's Children}}
+*{{e|ENT|{{ed|Bounty}}}}
+*{{en|ENT|The Expanse}}
+*{{e|ENT|The Xindi}}
+*{{n|ENT|Last Full Measure}}
+*{{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+*{{e|ENT|{{ed|Extinction}}}}
+*{{e|ENT|{{ed|Rajiin}}}}
+*{{e|ENT|Impulse}}
+*{{e|ENT|{{ed|Exile}}}}
+*{{e|ENT|The Shipment}}
+*{{e|ENT|{{ed|Twilight}}}}
+*{{e|ENT|{{ed|North Star}}}}
+*{{e|ENT|Similitude}}
+*{{e|ENT|Chosen Realm}}
+*{{e|ENT|Stratagem}}
+*{{e|ENT|{{ed|Harbinger}}}}
+*{{e|ENT|{{ed|Doctor's Orders}}}}
+2154
+*{{e|ENT|Hatchery}}
+*{{e|ENT|{{ed|Azati Prime}}}}
+*{{e|ENT|Damage}}
+*{{e|ENT|The Forgotten}}
+*{{e|ENT|E²}}
+*{{e|ENT|The Council}}
+*{{e|ENT|{{ed|Countdown}}}}
+*{{e|ENT|Zero Hour}}
+*{{e|ENT|Storm Front}}
+*{{e|ENT|Home}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|{{ed|Cold Station 12}}}}
+*{{e|ENT|The Augments}}
+*{{e|ENT|The Forge}}
+*{{e|ENT|{{ed|Kir'Shara}}}}
+*{{e|ENT|{{ed|Daedalus}}}}
+*{{e|ENT|Observer Effect}}
+*{{e|ENT|Babel One}}
+*{{e|ENT|United}}
+*{{e|ENT|The Aenar}}
+*{{e|ENT|Affliction}}
+*{{e|ENT|Divergence}}
+*{{e|ENT|Bound}}
+2155
+*{{n|ENT|Rosetta}}
+*{{e|ENT|{{ed|Demons}}}}
+*{{e|ENT|{{ed|Terra Prime}}}}
+*{{n|ENT|The Good That Men Do}}
+*{{n|ENT|{{nd|Kobayashi Maru}}}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2156
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2157
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2158
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2159
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2160
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2162
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2163
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2164
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2165
+*{{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+*{{n|ENT|sub=Rise of the Federation|Live by the Code}}
+2255
+*{{C|SNW|Facemaker|sub={{dis1|Celebrations|comic}}}}
+}}
+
+===External link===
+* {{memoryalpha}}
+[[Category:Denobulans]]
+[[Category:doctors]]
+[[Category:Chief medical officers]]
+[[Category:Enterprise (NX-01) personnel]]
+[[Category:Time travellers]]
+[[Category:USS Endeavour (NCC-06) personnel]]

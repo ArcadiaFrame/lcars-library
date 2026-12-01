@@ -57,6 +57,7 @@ data:
   links:
     resolved:
     - class.constitution
+    - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
     - org.starfleet-intelligence
@@ -68,6 +69,7 @@ data:
     - person.lee-kelso
     - person.richard-daystrom
     - person.spock
+    - ship.farragut
     - species.andorian
     - species.human
     - species.tellarite
@@ -194,7 +196,6 @@ data:
     - Federation-Klingon War of 2256
     - Pergamum Nebula
     - Klingon Empire
-    - Federation-Klingon War of 2256-2257
     - Deathstrike (ship)
     - Susquatane
     - Boundless
@@ -274,3 +275,4 @@ data:
     - Cold start
     - Warp engine
     - Matter-antimatter reaction
+    - Gravity well

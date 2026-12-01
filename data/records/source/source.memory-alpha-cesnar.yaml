@@ -1,0 +1,56 @@
+id: source.memory-alpha-cesnar
+type: source
+title: 'Memory Alpha: Cesnar'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-cesnar
+    revision_id: 3517583
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Cesnar
+    url: https://memory-alpha.fandom.com/wiki/Cesnar
+    revision_id: 3517583
+    retrieved: '2026-12-01'
+    pageid: 322929
+    timestamp: '2026-10-07T22:56:27Z'
+    categories:
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Cesnar
+        orbital: Cesnar animation.jpg
+        ocaption: Animation of Cesnar from space
+        type: Planet
+        species: Cesnar natives
+        status: Habitable
+        datestatus: '2262'
+        location: Alpha or Beta Quadrant
+        surface: Cesnar Grand.jpg
+        scaption: Landscape of Cesnar
+    sections: []
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Cesnar", revision 3517583
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/cesnar.wiki

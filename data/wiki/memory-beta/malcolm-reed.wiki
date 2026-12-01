@@ -1,0 +1,288 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Malcolm Reed", revision 920577. https://memory-beta.fandom.com/wiki/Malcolm_Reed?oldid=920577
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Reed}}
+{{mirror counterpart}}
+{{characterbox
+|type=fed
+| Image = malcolmReed.jpg
+|Caption=Malcolm Reed in [[2151]].
+|Nickname=Fish-boy
+|Species=[[Human]]
+|Gender=male
+|Birthplace=[[England]], [[Earth]]
+|Born=[[2 September]] [[2117]]
+|Icon1 = {{iconUFP|22nd}} {{icon|enterprise cmd insignia.jpg|UESPA}}
+|Affiliation=[[United Federation of Planets]]
+|Mother=[[Mary Reed]]
+|Father=[[Stuart Reed]]
+|Sibling(s)=[[Madeline Reed]] (sister)
+|Marital Status=single
+|Occupation=[[Starfleet]] [[officer]]
+|PrevAssign=[[commanding officer|CO]], {{uSS|Pioneer}}
+|Assign=[[aide-de-camp]] to [[Admiral]] [[Jonathan Archer]]
+|Rank=[[captain]]
+|Insignia=[[file:cmd capt 2160s.png|110px|Uniform insignia image.]]
+|Serial number = 4767M6701DK1
+}}
+{{Quote|Malcolm can be a tough man to get to know, I'll grant you that.|[[Charles Tucker III]], [[2153]]|Harbinger (episode)}}
+'''Malcolm Reed''' was a male [[human]] [[Starfleet]] officer, who served on the {{ship||Enterprise|NX-01}} under [[Captain]] [[Jonathan Archer]], during the vessel's entire service, becoming one of the most trusted officers in Archer's circle. He eventually gained his own command, the {{USS|Pioneer}}, before slected to be [[aide-de-camp]] to Archer during his tenure as the [[UESPA]] [[Chief of Staff for the Federation Starfleet]]. He was born on the [[planet]] [[Earth]] in the country of [[England]].
+
+==Biography==
+===Early life===
+Malcolm was attending the [[Evington Academy]] as a boy in [[2136]], when he heard the sounds of a fight.  Malcolm investigated and discovered several older students delivering a horrendous beating to a defenseless student named [[Victor Renslow]]. 
+
+Malcolm, swinging a rake, came to Victor's defense and got the older boys to retreat.  The older students, led by a boy named [[Leslie Morris]], retaliated immediately after, savagely beating Malcolm and attempting to drown him in a school fountain.
+
+Malcolm was saved by the fortuitous arrival on the scene of a member of the school's faculty.  Despite the timely rescue, the incident scarred Malcolm with a pathological fear of drowning and large bodies of water.  This phobia would remain with him well into his adult life.
+
+In the two years that followed, Malcolm planned his revenge by befriending and tutoring several larger students and gaining their loyalty.  Two years to the day after his savage beating, Malcolm and his cohorts ambushed Morris and beat him to a pulp.  When Malcolm saw the fear in Morris' eyes, he realized that he had sunk to Morris' level, and was no better than he.
+
+After this incident, Malcolm decided that if he couldn't serve on the sea, a family tradition, then he'd serve in the stars, where he hoped to find redemption. ({{n|ENT|Last Full Measure}})
+
+===Starfleet===
+====Early career====
+As a [[cadet]], Reed, along with first-year cadet [[John Mayhill]], was on a tour of the [[Cochrane Research Facility]] on [[Sirius IV]] when the reactor exploded. Twenty people, including Mayhill, were trapped in the radioactive core, and Reed watched them die of [[radiation poisoning]] from the shielded observation room.  Even years afterwards, Reed would occasionally have nightmares about that day. ({{n|ENT|What Price Honor?}})
+
+Reed started his career as an [[ensign]] at [[Starfleet Security]], where he served under [[Captain]] [[Matthew Harris]]. Harris was the liaison officer to the newly created [[Starfleet Intelligence]] and sent Reed on several covert operations on behalf of both divisions. At first, Reed found this sort of life exiting, however he eventually realized that some of the missions Harris sent him on weren't authorized by Starfleet. When Harris came under scrutiny by his superiors he resigned from Starfleet, leaving Reed with the impression that their affiliation was over. ({{e|ENT|Affliction}}; {{n|ENT|Patterns of Interference}})
+
+===''Enterprise''===
+Reed was assigned as [[armory officer]] aboard the ''Enterprise'' (NX-01) in April of [[2151]], under Captain [[Jonathan Archer]].
+
+In the second year of the ''Enterprise''{{'}}s historic exploratory mission, Reed was forced to kill Ensign [[Alana Hart]], with whom he had a brief romantic relationship, when an alien took over her mind and body and attempted to sabotage ''Enterprise''. ({{n|ENT|What Price Honor?}})
+
+During ''Enterprise''{{'}}s mission in the [[Delphic Expanse]] to find the [[Xindi]], in [[2153]], Reed was disturbed by the methods that Captain Archer used (torture and threat of death) to get information out of prisoners who might have crucial information about the Xindi.  Remembering the lesson he learned in his youth, he felt that they couldn't save humanity from the Xindi by sinking to their level. ({{n|ENT|Last Full Measure}}; {{e|ENT|Anomaly}})
+
+In [[2155]], Reed came into contact with Harris once again, this time representing a [[Section 31|new organization]]. First when Doctor [[Phlox]] was abducted by the [[Klingon]] [[augment]]s and again during the [[Terra Prime]] incident. Reed was uncomfortable with the arrangement, but gained invaluable information from the rogue agent. ({{e|ENT|Divergence|Affliction|{{ed|Demons}}|{{ed|Terra Prime}}}})
+
+With the increasing threat of the [[Romulan Star Empire]], Reed contacted Harris for his section's help again. Together, they arranged the seeming death of ''Enterprise''{{'}}s [[chief engineer]] and Reed's close friend, [[Commander]] [[Charles Tucker III]], so that he could gather intelligance on the Romulan warp seven program for them. ({{n|ENT|The Good That Men Do}})
+
+With Tucker's departure from ''Enterprise'', Reed became second officer and in late [[2156]], he had been promoted to [[lieutenant commander]]. ({{n|ENT|To Brave the Storm}})
+
+Reed served on the ''Enterprise'' throughout the [[Earth-Romulan War|war]] with the Romulan Star Empire, until the vessel's decommissioning in the year [[2160]], shortly before the formation of the [[United Federation of Planets]]. ({{e|ENT|These Are the Voyages...}})
+
+===''Pioneer''===
+In September [[2162]], Reed served as [[Captain]] [[T'Pol]]'s first officer aboard the {{USS|Endeavour|NCC-06}}, when he received a promotion to [[captain]] and was given command of the {{class|Intrepid|Earth}} starship {{USS|Pioneer}}. Before leaving the ''Endeavour'', Doctor Phlox gave Reed a thorough physical examination, which revealed that the [[transporter]] had caused severe damage to Reed's reproductive system, making it ill-advised for him to have children.
+
+Knowing that he was a reclusive person who formed new relationships slowly, Reed chose his long time friend, Travis Mayweather, as his first officer. He hoped that he could be a bridge between him and his new crew.
+
+In Febuary [[2163]], ''Pioneer'' was ordered to investigate [[Hansen's Planet]] and its native primitive lifeforms the [[Homo Hansonii]]. When Lieutenant Commander Mayweather's away team was backed into a corner by the natives, Reed refused to carry out an emergency transport, instead he detonated a low-yield [[photonic torpedo]] in the planet's atmosphere to scare off the locals. While the team got back to their shuttlepod reasonably unharmed, [[CMO]] Doctor [[Therese Liao]] confronted Reed about his actions.
+
+In March and April of 2163, Reed oversaw efforts by [[Doctor]] [[Tobin Dax]]'s team to integrate various Federation technologies aboard the ship. During one of the engine trials, the ''Pioneer'' accidentally created an unstable [[wormhole]] with its [[warp drive]] and became trapped in the atmosphere of a [[Class J gas giant|super-Jovian planet]] with a strong radiation belt.  In response, Reed ordered his crew onto the ship's starboard [[catwalk]] for protection, while engineers tried to repair the ship's propulsion systems. When it seemed the engineers would not be able to fix the ship before it was destroyed, Reed held a very earnest talk with his crew, realizing that he used Mayweather as a shield rather then a bridge to deal with his own problems. Reed informed the crew that he was proud of every one of them and that he would try to be a more approachable captain. Eventually, Reed approved [[science officer]] [[Reynaldo Sangupta]]'s plan to contact the [[cloud whale]]s and ask them for help.  The creatures did help, using their bodies to prevent ''Pioneer'' from sinking deeper into the planet's atmosphere, until they could finish engine repairs and escape intact.  After that incident when the ship returned to Earth, Reed had dinner with T'Pol and [[Admiral]] Archer in the ''Pioneer''{{'}}s [[captain's mess]], discussing their adventures in the past months. ({{n|ENT|A Choice of Futures}})
+
+In October [[2163]], ''Pioneer'' recived a distress call from a [[Lorillian freighter]]. When they arrived on the scene, they were able to rescue four survivors and learned that they were attacked by Klingon privateers. Despite Lieutenant [[Valeria Williams]]' insistence, Reed decided not to pursue the Klingons, feeling that the [[Lorillian]]s needed their help, and that they were in [[Rigelian]] space, who were far more tolerant of piracy.
+
+In May of [[2164]], Admiral Archer rerouted ''Pioneer'' to the [[Rigel]] [[star system|system]] for a cultural exchange following their formal request for Federation membership. On top of that, Archer charged Reed with discreetly uncovering some secrets the Rigelians were reluctent to talk about, such as their [[Rigelian Trade Commission|Trade Commission]]'s security policies, the criminal organization known as [[First Families of Rigel]] on [[Rigel IV]], and the native speicies [[Kaylar|Kalar]] on [[Rigel VII]].
+
+When two of Reed's officers, [[Lieutenant]] [[Samuel Abraham Kirk|Samuel Kirk]] and [[Ensign]] [[Bodor chim Grev]] were abducted during the theft of vital RTC secrets on [[Rigel V]], Reed immediately ordered a full investigation and contacted Admiral Archer, who dispatched ''Endeavour'' to help. Soon after, they found a suspicious abundance of leads, but had no choice other than to follow them. When ''Endeavour'' arrived, Reed felt that Archer sent T'Pol out of concern for his command abilities, but the Vulcan captain soon reassured him that he has nothing to worry about and he should trust his officers.
+
+After nine days of intense searching, following on multiple leads, Lieutenant Williams finally provided the key to solve the mystery. The armory officer was rescued by captivity by [[Dular Garos]] after he was betrayed by the First Families, and provided her with vital information on how to rescue their crew mates. While Archer and T'Pol had reservations about trusting information obtained from Garos, Reed heeded his former captain's advice and trusted Williams' judgment. After some preparation, they conducted a successful raid on the asteroid mining complex where Kirk and Grev were being held, and recovered the officers and the stolen files. ({{n|ENT|Tower of Babel}})
+
+In [[2165]], while looking for the Ware main hub with a Starfleet task force, Trip Tucker (disguised as temporary Chief Engineer [[Philip Collier]]) argued with Malcolm that the Ware medical technology could repair the damage the transporter had done to his reproductive system. Malcolm refused, stating that he would not take advantage of a system for his own benefit which had cost too many lives of so many species throughout the quadrant. ({{n|ENT|Uncertain Logic}})
+
+Following the conclusion of the mission into Ware space, the ''Pioneer'' returned to Earth for repair and refit. During his shore leave, Reed met a fellow Starfleet officer named [[Caroline Paris]] and the two soon became very close.
+
+===Adjutant to Admiral Archer===
+In the following weeks, Reed worked closely with his old friend Charles Tucker to expose Section 31, and in early [[2166]], they had a breakthrough when Admiral Archer's executive assistant Captain [[Marcus Williams]] came forward with an official testimony about working for the clandestine organization. 
+
+With Williams resigning his commission, Admiral Archer ressigned Reed to be his new adjutant. He was succeeded as commander of the ''Pioneer'' by the freshly promoted Captain Caroline Paris, with whom he had recently begun a romantic relationship. ({{n|ENT|Patterns of Interference}})
+
+===Legacy===
+Reed was the subject of a jigsaw puzzle as of [[2381]]. ({{e|LD|Empathological Fallacies}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Security]] ||  || [[2140s]] || [[ensign]] ||  || [[File:Earth ops ens.png|110px]]
+|-
+| rowspan="2" | [[Enterprise (NX-01)|''Enterprise'' (NX-01)]] || [[armory officer]] || [[2151]]-[[2156]] || [[lieutenant]] || rowspan="2" style="background:white" align="center" | [[File:NX01patch.jpg|45px]] ||  [[File:Earth ops lt.png|110px]]
+|-
+| [[armory officer]] / [[second officer]] || [[2156]]-[[2160]] || [[lieutenant commander]] ||  [[File:Earth ops ltcmdr.png|110px]]
+|-
+| {{USS|Endeavour|NCC-06}} || [[first officer]] || c.[[2162]] || [[commander]] || rowspan="3" style="background:white" align="center" |[[file:Enterprise cmd insignia.jpg|35px|UEPA emblem.]] || [[File:Cmd cmr 2160s.png|110px]]
+|-
+| {{USS|Pioneer}} || [[commanding officer]] ||  [[2162]]-[[2166]] || rowspan="2" style="background:white" |  [[captain]] || rowspan="2" style="background:white" align="center" | [[File:Cmd capt 2160s.png|110px]]
+|-
+|[[Starfleet Headquarters]]
+|[[Aide-de-camp]] to [[Admiral]] [[Jonathan Archer]]
+|[[2166]]-
+|-
+|}
+
+==Alternate versions==
+===Mirror universe===
+:''For Reed's mirror universe counterpart, see [[Malcolm Reed (mirror)]].''
+
+In the mirror universe, Major Malcolm Reed was the Terran commander of the MACO detachment on the ISS Enterprise, as well as armory officer.
+
+==Appendices==
+===Connections===
+{{starfleet Command personnel}}
+{{start box}}
+{{succession box|title=[[Executive officer]] of the {{USS|Endeavour|NCC-06| (NCC-06)}}
+|before=''Unspecified, eventually [[Stephen Reynard]]'' | after=''[[Aranthanien ch'Revash]]'' | years=[[2162]]}}
+{{end box}}
+{{start box}}
+{{succession box|title=[[Commanding officer]] of the {{USS|Pioneer|NCC-63| (NCC-63)}}
+|before=''Unspecified'' | after=''[[Caroline Paris]]'' | years=[[2162]]-[[2166]]}}
+{{end box}}
+{{section 31 members}}
+{{enterprise (NX-01) personnel}}
+{{endeavour personnel}}
+{{USS Pioneer (NCC-63) personnel}}
+{{intrepid personnel}}
+
+===Appearances===
+{{scroll box|width=100%|content=
+;[[2151]]
+* {{en|ENT|Broken Bow}} (First appearance)
+* {{n|ENT|What Price Honor?}} (Prologue, section 2)
+* {{e|ENT|Fight or Flight}}
+* {{e|ENT|Strange New World}}
+* {{e|ENT|Unexpected}}
+* {{n|ENT|By the Book}}
+* {{e|ENT|{{ed|Terra Nova}}}}
+* {{e|ENT|The Andorian Incident}}
+* {{e|ENT|Breaking the Ice}}
+* {{e|ENT|{{ed|Civilization}}}}
+* {{e|ENT|Fortunate Son}}
+* {{e|ENT|Cold Front}}
+* {{e|ENT|Silent Enemy}}
+* {{e|ENT|Dear Doctor}}
+* {{e|ENT|Sleeping Dogs}}
+* {{e|ENT|Shadows of P'Jem}}
+* {{e|ENT|Shuttlepod One}}
+* {{e|ENT|{{ed|Fusion}}}}
+* {{e|ENT|Rogue Planet}}
+* {{e|ENT|Acquisition}}
+* {{e|ENT|{{ed|Oasis}}}}
+;[[2152]]
+* {{e|ENT|Detained}}
+* {{e|ENT|Vox Sola}}
+* {{e|ENT|Fallen Hero}}
+* {{e|ENT|Desert Crossing}}
+* {{e|ENT|Two Days and Two Nights}}
+* {{n|ENT|What Price Honor?}}
+* {{en|ENT|Shockwave}}
+* {{e|ENT|{{ed|Minefield}}}}
+* {{e|ENT|Dead Stop}}
+* {{e|ENT|A Night in Sickbay}}
+* {{e|ENT|Marauders}}
+* {{e|ENT|The Seventh}}
+* {{e|ENT|The Communicator}}
+* {{n|ENT|Surak's Soul}}
+* {{e|ENT|{{ed|Singularity}}}}
+* {{e|ENT|Vanishing Point}}
+* {{e|ENT|Precious Cargo}}
+* {{e|ENT|The Catwalk}}
+* {{e|ENT|{{ed|Dawn}}}}
+* {{e|ENT|Stigma}}
+* {{e|ENT|Cease Fire}}
+* {{e|ENT|{{ed|Future Tense}}}}
+* {{e|ENT|{{ed|Canamar}}}}
+* {{e|ENT|The Crossing}}
+* {{e|ENT|Judgment}}
+;[[2153]]
+* {{e|ENT|{{ed|Horizon}}}}
+* {{e|ENT|The Breach}}
+* {{e|ENT|{{ed|Cogenitor}}}}
+* {{e|ENT|{{ed|Regeneration}}}}
+* {{n|ENT|{{nd|Daedalus}}}}
+* {{n|ENT|Daedalus's Children}}
+* {{e|ENT|{{ed|Bounty}}}}
+* {{en|ENT|The Expanse}}
+* {{e|ENT|The Xindi}}
+* {{n|ENT|Last Full Measure}}
+* {{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+* {{e|ENT|{{ed|Extinction}}}}
+* {{e|ENT|{{ed|Rajiin}}}}
+* {{e|ENT|Impulse}}
+* {{e|ENT|{{ed|Exile}}}}
+* {{e|ENT|The Shipment}}
+* {{e|ENT|{{ed|Twilight}}}}
+* {{e|ENT|{{ed|North Star}}}}
+* {{e|ENT|Similitude}}
+* {{e|ENT|Chosen Realm}}
+* {{e|ENT|Proving Ground}}
+* {{e|ENT|Stratagem}}
+* {{e|ENT|{{ed|Harbinger}}}}
+* {{e|ENT|{{ed|Doctor's Orders}}}}
+;[[2154]]
+* {{e|ENT|Hatchery}}
+* {{e|ENT|{{ed|Azati Prime}}}}
+* {{e|ENT|Damage}}
+* {{e|ENT|The Forgotten}}
+* {{e|ENT|E²}}
+* {{e|ENT|The Council}}
+* {{e|ENT|{{ed|Countdown}}}}
+* {{e|ENT|Zero Hour}}
+* {{e|ENT|Storm Front}}
+* {{e|ENT|Home}}
+* {{e|ENT|{{ed|Borderland}}}}
+* {{e|ENT|{{ed|Cold Station 12}}}}
+* {{e|ENT|The Augments}}
+* {{e|ENT|The Forge}}
+* {{e|ENT|Awakening}}
+* {{e|ENT|{{ed|Kir'Shara}}}}
+* {{e|ENT|{{ed|Daedalus}}}}
+* {{e|ENT|Observer Effect}}
+* {{e|ENT|Babel One}}
+* {{e|ENT|United}}
+* {{e|ENT|The Aenar}}
+* {{e|ENT|Affliction}}
+* {{e|ENT|Divergence}}
+* {{e|ENT|Bound}}
+;[[2155]]
+* {{n|ENT|Rosetta}}
+* {{e|ENT|{{ed|Demons}}}}
+* {{e|ENT|{{ed|Terra Prime}}}}
+* {{n|ENT|The Good That Men Do}}
+* {{n|ENT|{{nd|Kobayashi Maru}}}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+;[[2156]]
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+;[[2157]]-[[2160]]
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+;[[2162]]
+* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+;[[2163]]
+* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+* {{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+;[[2164]]
+* {{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+;[[2165]]
+* {{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+* {{n|ENT|sub=Rise of the Federation|Live by the Code}}
+* {{n|ENT|sub=Rise of the Federation|Patterns of Interference}}
+;[[2166]]
+* {{n|ENT|sub=Rise of the Federation|Patterns of Interference}}
+}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Reed, Malcolm}}
+[[category:Humans]]
+[[category:Humans (22nd century)]]
+[[category:2122 births]]
+[[category:Earth Starfleet personnel]]
+[[category:Starfleet personnel (22nd century)]]
+[[category:Starfleet officers]]
+[[category:Section 31 associates]]
+[[category:Starfleet security personnel]]
+[[category:Starfleet weapons personnel]]
+[[category:Starfleet security chiefs]]
+[[Category:Starfleet armory officers]]
+[[category:Starfleet lieutenants]]
+[[category:Starfleet commanders]]
+[[category:Enterprise (NX-01) personnel]]
+[[category:Time travellers]]
+[[category:Starfleet personnel]]
+[[category:Starfleet first officers]]
+[[category:USS Endeavour (NCC-06) personnel]]
+[[category:Starfleet captains]]
+[[category:USS Pioneer (NCC-63) personnel]]
+[[Category:Starfleet Command personnel]]

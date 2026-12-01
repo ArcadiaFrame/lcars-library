@@ -1,0 +1,91 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Delta Vega", revision 3364109. https://memory-alpha.fandom.com/wiki/Delta_Vega?oldid=3364109
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar planet
+| name           = Delta Vega
+| orbital        = Delta Vega remastered.jpg
+| surface        = Delta-Vega Station, remastered.jpg
+| scaption       = Lithium cracking station located on Delta Vega
+| type           = [[Planet]]
+| class          = [[Class M|M]]
+| location       = Near the [[Galactic barrier]]<br>[[Delta Vega sector]]<br>[[Alpha Quadrant]]
+| affiliation    = {{Federation}}
+| status         = Habitable
+| datestatus     = 2265
+}}
+
+{{disambiguation|the unrelated planet in the [[Vulcan system]]|Delta Vega (Vulcan system)}}
+{{aquote|There's not a soul on this planet but us?"<br>"Nobody but us chickens, doctor.|Elizabeth Dehner''' and '''James T. Kirk|2265|Where No Man Has Gone Before}}
+
+'''Delta Vega''' was an [[uninhabited planets|uninhabited]] [[Class M]] [[planet]], a desolate world, slightly smaller than [[Earth]]. The planet was rich in [[crystal]]s and [[mineral]]s. ({{TOS|Where No Man Has Gone Before}})
+
+Delta Vega was located inside the [[Delta Vega sector|Delta Vega]] [[sector]], [[Alpha Quadrant]]. This planet was located a few [[light day]]s away from the [[galactic barrier]] at [[impulse speed]] for a {{class|Constitution}} [[heavy cruiser]]. ({{TOS|Where No Man Has Gone Before}}; {{TNG|Aquiel}}, ''[[okudagram]]'')
+
+== History ==
+[[File:Delta Vega landscape.png|thumb|The bleak landscape of Delta Vega]]
+Prior to [[stardate]] [[2265|1312]], the [[Galactic Mining Company]], working with the [[Federation]], established the [[Delta-Vega Station]] on this planet. An automated [[lithium cracking station]] was established in a [[valley]]. This station was, at most, visited by [[ore ship]]s every twenty [[year]]s. Another valley was, from the station's perspective, to the left of some [[mountain]]s with pointed peaks, beyond which flatlands were situated. In the same general direction was a small clearing, amid a [[rock]]-strewn area. Delta Vega's terrain was generally very rocky and the planet's [[weather]] was known to include [[wind]]s, such as a [[dust]]y breeze during one [[day]].
+
+After the {{USS|Enterprise|NCC-1701}} suffered [[warp drive]] damage when crossing the galactic barrier in 2265, Delta Vega was visited by the crippled [[starship]] so that [[helmsman]] [[Lee Kelso]] and [[engineering]] [[crewman|crewmen]] could make repairs to the vessel. By the time of their arrival, the danger posed by the [[mutation]] of [[Gary Mitchell]], via the barrier, into a continually strengthening [[psionic]] being was undeniable, and [[Captain]] [[James T. Kirk|Kirk]] planned to maroon his old [[friend]] on the planet. Mitchell objected, escaped, and fled into the [[hill]]s of Delta Vega, taking [[Doctor|Dr.]] [[Elizabeth Dehner]] with him.
+
+Although Dehner thereafter opined that surviving on the planet would take "almost a miracle," the landscape was then miraculously seeded with vegetation, a result of Mitchell using some of his powers. For example, the small clearing became a [[garden]] ripe with [[plant]]s (plentiful in [[flower]]s) around a little [[pool]] of [[water]] and a spring, due to Mitchell's intervention. Moments later, he also made a [[Kaferian apple]] [[tree]] appear in the same area.
+
+The presence of both Kirk, who had meanwhile been tracking the [[pair]], and Mitchell caused considerable disturbance in the area and a battle between them culminated in a load of [[rock]]s burying Mitchell alive in a [[grave]] he had conjured up for Kirk. After Dehner died as a result of having fought against Mitchell herself, she was presumably laid to rest on Delta Vega and &ndash; in an entry of the [[Captain's log, USS Enterprise (NCC-1701), 2265|captain's log of the ''Enterprise'']], made while the [[ship]] left the planet &ndash; both she and Mitchell were noted for having given their lives in the line of [[duty]]. ({{TOS|Where No Man Has Gone Before}})
+
+== Stellar cartography ==
+In [[2293]], the [[location]] of Delta Vega in the [[Milky Way Galaxy]] was labeled in the [[star chart]] "The Explored Galaxy", which was on display in [[Captain]] [[James T. Kirk]]'s [[quarters]] aboard the {{USS|Enterprise|NCC-1701-A|-A}}. ({{film|6}}, ''[[okudagram]]'')
+
+Later that year, the planet's location was labeled in a [[star chart]] found on the [[navigation console]] of the {{USS|Enterprise|NCC-1701-B|-B}} in [[2293]]. ({{film|7}})
+
+In [[2365]], the location of Delta Vega was labeled in a Subspace Comm Net Ops star chart, which was seen in the [[courtroom]] on [[Starbase 173]]. This planet was connected by a subspace line to an unnamed location. ({{TNG|The Measure Of A Man}})
+
+{{bginfo|In August 2024, an annotated computer paste-up of this star chart was put up for auction in the Entertainment Memorabilia Live Auction: Los Angeles Summer 2024 by Propstore Auction. ''{{el|propstoreauction.com/lot-details/index/catalog/397/lot/139465?url{{=}}%2Fauctions%2Fcatalog%2Fid%2F397%3Fpage%3D5%26view%3Dgrid%26catm%3Dany%26order%3Dorder_num%26xclosed%3Dyes%26featured%3Dno%26key%3Dthe%2Bnext%2Bgeneration}}''}}
+
+''In [[2366]], in an [[alternate timeline]], during the {{dis|Federation-Klingon War|alternate timeline}}, Delta Vega's position was labeled on a tactical situation monitor on the [[bridge]] and in the [[ready room]] of the {{USS|Enterprise|NCC-1701-D|-D}}.'' ({{TNG|Yesterday's Enterprise}}, ''[[okudagram]]'')
+
+In [[2367]], the location of Delta Vega was labeled on a [[tactical situation monitor]] in Captain [[Benjamin Maxwell]]'s [[ready room]] on the {{USS|Phoenix}}. ({{TNG|The Wounded}}, ''[[:de:Bild:Taktisches statusdisplay.svg|okudagram]]'')
+
+<gallery>
+File:The Explored Galaxy.jpg|The location of Delta Vega on "The Explored Galaxy" star chart
+File:Benjamin Maxwells tactical monitor.jpg|The location of Delta Vega on a tactical situation monitor
+</gallery>
+
+== Appendices ==
+=== Background information ===
+The classification for this planet came from the {{STE|4|1|201}}.
+
+[[File:USS Voyager flight path, Rhode Island.jpg|thumb|A map of the Milky Way Galaxy]]
+The quadrant of origin for this planet was inferred from the extent of explored space by the {{Federation}} in the [[star chart]] "{{USS|Voyager}} Flight Path". The Federation had, by 2378, explored a large area of the Alpha Quadrant, from the galactic core to the galactic rim.
+
+==== Behind the scenes ====
+In the script of "Where No Man Has Gone Before" (''[[Star Trek]]''{{'}}s second pilot episode), this planet was commonly written with a hyphen between the words "Delta" and "Vega" (i.e. being notated as "Delta-Vega"), which corresponds with the sign at the cracking station indicating "Delta-Vega Station". The episode's first view of the planet's surface, showing its lithium cracking station, was described thus; "''At the building, a suggestion of alien planet strangeness in the coloration of the [[soil]], the weird vegetation in the planting beds next to the [...] building. Beyond that, the eerie surface of Delta-Vega.''" The script also specified that a "distant stretch of planet Delta-Vega" outside the station's main window was to be created on stage. The script characterized the aforementioned rock-strewn area, which Elizabeth Dehner and Gary Mitchell walk through prior to the latter creating the garden site, as "a weird, pitched and jumbled naked rock terrain, stretching off into the distance" and stated that it had "odd-shaped rock formations." The garden area was referred to as "a pool of water surrounded by thick, thick, fruit-bearing vegetation."
+
+The interiors of the Delta Vega cracking station were built on [[Desilu Culver Stage 17]], while [[Desilu Culver Stage 16|Stage 16]] housed the surface exteriors. Scenes on Delta Vega were filmed between Friday {{d|23|July|1965}} and Wednesday [[28 July]] 1965, with extra pick-up shots filmed on Thursday {{d|29|July|1965}}. (''[[These Are the Voyages: TOS Season One]]'')
+
+The set that was used to depict the surface of Delta Vega had previously been used for planet [[Talos IV]] in ''Star Trek''{{'}}s first pilot, {{e|The Cage}}, including the same backdrop and even some of the same rocks. (''[[Starfleet Access]]'' for "Where No Man Has Gone Before", [[TOS Season 1 Blu-ray]] special features; "Where No Man Has Gone Before" [[text commentary]], [[TOS Season 1 DVD]] special features) So that the pond could be set into the ground, the garden area was constructed on a slight platform. ("Where No Man Has Gone Before" [[text commentary]], [[TOS Season 1 DVD]] special features)
+
+As used for Delta Vega, the set was prepared for filming by 28 July 1965, the last day on which principal photography for "Where No Man Has Gone Before" was shot and a day on which the climactic battle scene between Kirk and Mitchell was filmed. However, there was a problem with the planet set; each take caused loose sand from the set to scatter across the camera dolly tracks, causing even more delays than there already had been. (''[[Inside Star Trek: The Real Story]]'', p. 85) Director [[James Goldstone]] offered, "''The set was made largely of styrofoam. When the actors moved around the styrofoam it chipped and flaked, and it would get all over the dolly tracks. The sound man would say, 'You can't use that take,' because you could hear, 'Crunch, crunch, crunch.{{'}}''" (''[[The Star Trek Interview Book]]'', pp. 110-111) The stage was cleaned up by [[Robert H. Justman]] and [[Herbert F. Solow]] after each take and, at one point, [[Desilu]] [[president]] and owner [[Lucille Ball]] also helped with the sweeping of the sand. (''[[Inside Star Trek: The Real Story]]'', p. 85)
+
+The dossier for the official {{film|11}} [[Star Trek films|movie]] website stated that, before the destruction of [[Romulus]] in [[2387|the late 24th century]], [[Nero]] and his [[mining]] operation discovered [[lithium]] deposits on a "Delta Vega". Since it was unlikely they would have been allowed to mine in the [[Vulcan system]], it was possible that Nero was mining ''this'' Delta Vega, as it may have been abandoned by the Federation by that time.
+
+For the pre-remastered version of "Where No Man Has Gone Before", Delta Vega was the first use of the brown/red model of planet. This model was used later for [[M-113]] in ({{e|The Man Trap}}), [[Tantalus V]] ({{e|Dagger of the Mind}}), [[Planet Q]] ({{e|The Conscience of the King}}), [[Benecia]] ({{e|The Conscience of the King}}), [[Gothos]] ({{e|The Squire of Gothos}}), [[Unnamed Alpha and Beta Quadrant planets#Iron-silica planet|Lazarus' planet]] ({{e|The Alternative Factor}}), [[Beta III]] ({{e|The Return of the Archons}}), [[Janus VI]] ({{e|The Devil in the Dark}}), [[Organia]] ({{e|Errand of Mercy}}), [[Mudd]] ({{e|I, Mudd}}), [[Argus X]] ({{e|Obsession}}), and [[Ardana]] ({{e|The Cloud Minders}}). For the [[TOS-R|remastered]] version of "Where No Man Has Gone Before", a new planet model was created by [[CGI]] artist [[Max Gabl]].
+
+==== Reference works ====
+The ''[[Star Trek Maps]]'' (p. 25) identified Delta Vega as the only planet [[orbit]]ing a [[white dwarf]] [[star]] at the [[north]]ern fringe of the [[galaxy]]. It was a [[Star Trek: Star Charts#Planetary classification|class F planet]] with primitive life only and a primordial [[atmosphere]].
+
+The [[RPG]] sourcebook ''[[The Federation]]'' identified Delta Vega as the [[tenth planets|tenth planet]] in the Trimordidion [[star system|system]].
+
+Further information on Delta Vega and its star system could be had from the ''[[Star Trek: Star Charts]]'' (pp. 10, 24) and ''[[Stellar Cartography: The Starfleet Reference Library]]'' ("Federation Historical Highlights, 2161-2385"). Delta Vega was located in the Delta Vega system, which was located "above" the Federation. The [[star|primary]] of the system was classified as an [[Star Trek: Star Charts#Spectral class|A-class star]]. As for the planet, it was classified as a [[Star Trek: Star Charts#Planetary classification|G-class planet]].
+
+=== External links ===
+* {{mbeta|Delta Vega I}}
+* {{mbeta|Delta Vega system}}
+* {{Roddenberry Archive|a|categories/planets?item{{=}}TOS-Planets-S1-01-Delta-Vega|Delta Vega|external}}
+* {{eas|inconsistencies/tos_planets1.htm|Planets in TOS and TOS Remastered|external}}
+	
+[[de:Delta Vega]]
+[[es:Delta Vega]]
+[[fr:Delta Vega]]
+[[it:Delta Vega]]
+[[nl:Delta Vega]]
+[[Category:Planets|Delta Vega]]

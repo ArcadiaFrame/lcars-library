@@ -1,0 +1,36 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Kiley 279", revision 3524044. https://memory-alpha.fandom.com/wiki/Kiley_279?oldid=3524044
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+|name           = Kiley 279
+|orbital        = USS Enterprise at Kiley 279.jpg
+|class          = [[class M|M]]
+|type           = [[Planet]]
+|affiliation    = [[United Federation of Planets]]
+|status         = Habitable
+|datestatus     = 3196
+|satellites     = At least 5 [[moon]]s
+|species        = [[Kiley]]
+|location       = [[Kiley system]]<br>[[Kiley Local]] [[sector]]<br>[[Alpha Quadrant]]
+|surface        = Kiley 279 city.jpg
+}}
+
+'''Kiley 279''' was the [[Inhabited planets|inhabited]] [[Second planets|second]] [[planet]] in the [[Kiley system]]. An [[Class M|M-class]] world, it had at least five [[moon]]s and was [[homeworld|home]] to the [[Kiley]], a [[pre-warp]] [[humanoid]] [[species]]. A type of flocking [[bird]] was also native to the planet. ({{SNW|Strange New Worlds}})
+
+== Astronomical data ==
+[[File:Kiley 279 planetary data.jpg|thumb|left|Planetary data for Kiley 279]]
+Kiley 279 was located at coordinates 2348.8711, in the [[Alpha Quadrant]]. Its [[rotation period]] was 27.1 hours and its [[revolution period]] was 404.6 solar days. The planet had an estimated [[mass]] of 5.86335 x 10<sup>24</sup> [[kilogram]]s and an estimated age of 5.5 billion solar years. Its [[atmosphere]] was composed of 76% molecular [[nitrogen]], 22% molecular [[oxygen]], 0.8% [[argon]], 0.6% [[carbon dioxide]], and 0.5% [[nitrous oxide]], with trace amounts of [[methane]] and [[glycine]]. It had a mean surface temperature of 15.4 degrees [[Celsius]]. ({{SNW|Strange New Worlds}})
+
+== History ==
+Kiley 279 had long been divided into two [[faction]]s, whose mutual animosity had nearly escalated to the point of global [[civil war]] by the mid-[[23rd century]]. In [[2259]], [[Starfleet]] detected a [[warp signature]] from the planet and sent the {{USS|Archer|NCC-627}} to investigate. Its crew of three, led by [[Commander]] [[Una Chin-Riley]], [[beam]]ed down to make [[first contact]] but were imprisoned by the Kiley.
+
+The {{USS|Enterprise|NCC-1701}} subsequently arrived at Kiley 259 to find the ''Archer'' abandoned in [[orbit]] and no evidence of [[warp-capable civilization]] on the surface. A disguised [[landing party]], led by [[Captain]] [[Christopher Pike]], rescued the ''Archer''{{'}}s crew and learned that the warp signature had in fact originated from a [[warp bomb]], constructed by the Kiley after they observed the [[battle near Xahea|battle against Control]] [[2258|a year earlier]].
+
+Given the Federation's inadvertent contribution to the looming crisis on the planet, Pike elected to disregard [[General Order 1]] and reveal themselves so as to broker peace between the factions. He showed the Kiley leaders and population visual records of the devastation suffered by [[Earth]] during [[World War III]], and urged them to avoid a similar fate and join the Federation instead. The Kiley thus decided to put aside their differences and pursue space travel as a united people. ({{SNW|Strange New Worlds}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], Kiley 279 was within the enclosed region. ({{SA|300th Night|Rubincon}})
+
+[[es:Kiley 279]]
+
+[[Category:Planets]]
+[[Category:Homeworlds]]

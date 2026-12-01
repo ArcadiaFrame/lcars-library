@@ -1,0 +1,65 @@
+id: source.memory-alpha-hemmer
+type: source
+title: 'Memory Alpha: Hemmer'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-hemmer
+    revision_id: 3510080
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Hemmer
+    url: https://memory-alpha.fandom.com/wiki/Hemmer
+    revision_id: 3510080
+    retrieved: '2026-12-01'
+    pageid: 280118
+    timestamp: '2026-09-10T20:01:53Z'
+    categories:
+    - Aenar
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Hemmer (hologram)
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Aenar
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Chief engineer, USS Enterprise (NCC-1701)
+        status: Deceased
+        datestatus: '2259'
+        died: 2259; Valeo Beta V
+        actor: Bruce Horak
+    sections:
+    - Early life
+    - Starfleet career
+    - USS Enterprise
+    - Legacy
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Hemmer", revision 3510080
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/hemmer.wiki

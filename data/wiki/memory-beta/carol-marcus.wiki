@@ -1,0 +1,130 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Carol Marcus", revision 800241. https://memory-beta.fandom.com/wiki/Carol_Marcus?oldid=800241
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=mn}}
+{{family|Kirk}}
+
+{{Quote|Can I cook or can't I?|Carol Marcus boasting about her scientific achievements to James T. Kirk, [[2285]]|Star Trek II: The Wrath of Khan}}{{Characterbox|
+type = fed|
+family = |
+career = |
+Character Name        = Carol Marcus|
+Image                 = [[File:Carol Marcus, 2285.jpg|220px|]]|
+Caption               = Doctor Carol Marcus in [[2285]]|
+Name                  = |
+Alias                 = |
+Species               = [[Human]]|
+Gender                = female|
+Height = 5'5"|
+Weight = 117 lbs.|
+Hair Color = Blonde|
+Eye Color = Blue|
+Birthplace            = |
+Born                  = [[2230s]]|
+Temporal Displacement = |
+Died                  = [[2376]]|
+Affiliation           = [[United Federation of Planets]], <br>formerly [[Starfleet]]|
+Father                = [[Alexander Marcus]]|
+Mother                = [[June Marcus]]|
+Sibling(s)            = |
+Marital Status        = Single|
+Spouse(s)             = |
+Children              = [[David Marcus]] (son)|
+Occupation            = [[scientist|molecular biologist]]/geneticist|
+PrevAssign            = [[science officer]], {{USS|Eagle|NCC-956}} |
+Assign                = |
+FinalAssign           = |
+Rank                  = [[Lieutenant]]|
+Insignia              = [[File:2250s sci officer sleeve.png]]|
+altimage              = [[File:Lt Carol Marcus.jpg|220px]]|
+altcaption            = Lieutenant Carol Marcus in [[2260]]|
+}}
+[[Doctor|Dr.]] '''Carol Marcus''' was a female [[Human]] who was one of the [[United Federation of Planets|Federation]]'s leading [[molecular biologist]]s of the [[23rd century]]. 
+==Starfleet career==
+In the early [[2250s]], Marcus attended [[Starfleet Academy]] alongside [[James T. Kirk]] and [[Gary Mitchell]]. During their time at the Academy, Marcus became romantically involved with Kirk, but their relationship came to an end in [[2254]], when he cheated in the [[Kobayashi Maru scenario]] and abused her trust.
+
+By [[2260]], Marcus had graduated from the Academy and achieved the rank of [[lieutenant]]. Despite commendations for her superb work as a [[scientist]], Marcus also earned several reprimands for minor insubordination and an unwillingness to follow orders.
+
+In 2260, Lt. Marcus was assigned to the {{USS|Eagle|NCC-956}}, under the [[CO|command]] of [[Captain]] [[Botwin]]. Also serving aboard at this time was [[Commander]] Kirk, who was serving as Botwin's [[first officer]]. For the first few months they managed to avoid contact with each other, but Botwin ordered Kirk to try and set Marcus straight and make sure she became an excellent Starfleet officer. Over the next few months, the pair got reacquainted and once again became romantically involved.
+
+The relationship came to an end following the ''Eagle''{{'}}s mission to [[Caperna IV]], where Marcus' ignorance of an order from Commander Kirk led to a [[landing party]] becoming endangered. Thankfully, all members of the party returned safely to the ''Eagle'' and Marcus was placed on report by Kirk. Shortly after, Marcus resigned from Starfleet after discovering that she was pregnant with Kirk's child. ({{c|TOS|Star-Crossed}})
+
+In [[2261]], Marcus was working for [[Kraden Interplanetary Research]]. ({{n|TOS|Inception}})
+
+That year, Marcus gave birth to a son, [[David Marcus|David]]. ({{r|ST|{{a|Star Trek Chronology|Chronology}}}})
+
+==Scientist==
+Considered an expert in [[molecular biology]], bio-[[protein]] development, [[cell]] [[mutation]] and [[radiation]], she was offered many posts in the [[Federation]], but kept being refusing to get involved in projects with potential [[military]] applications. ({{g|TOS|25th Anniversary}})
+
+In [[2266]], she was assigned by the [[Federation Council]] to the ''[[meta-genome]]'' project at [[Vanguard (station)|Starbase 47]] as a civilian overseer. It was here, realizing the potential of the ''meta-genome'', that Marcus first envisioned developing a technology that could create entire star-systems from scratch. ({{n|VAN|Reap the Whirlwind}})
+
+[[File:Y4E3-Sam-funeral2.jpg|thumb|left|David and Carol in 2267.]] In [[2267]], Carol and her son David then attended [[George Samuel Kirk, Jr.|Sam Kirk]]'s funeral, though she did not want her son to meet his father. ({{c|TOS|sub=Year Four: The Enterprise Experiment|{{a|The Enterprise Experiment, Part 3|Part 3}}}})
+
+In the year [[2268]], approximately halfway through the USS ''Enterprise''<nowiki/>'s five-year mission (on [[stardate]] 3998.6), Carol Marcus and her seven-year-old son David were involved in a [[Klingon]] attack upon the Federation colony world of [[Beta Canzandia]], where a [[terraforming]] research project was underway, supervised by Dr. Marcus. Carol and her son barely managed to escape alive, thanks to the intervention of the USS ''Enterprise'' and its [[first officer]], [[Commander]] [[Spock]]. ({{n|TOS|Faces of Fire}})
+
+By another account, in 2268 she had transferred to the [[ARK-7]] [[space station]] to continue work with Dr. [[Anthony Cheever]], eventually developing a device called the [[Cradle]], which contained scores of microscopic life forms. Her team also accidentally created [[Oroborus virus|a virus]] during the course of their research which was deadly to [[Vulcanoid]] life forms. Thinking that the station was creating a weapon to be used by the [[Federation]] to commit [[genocide]] against the Romulan people, a Romulan force led by [[Centurion]] [[Ardea Preax|Preax]] boarded the station and took Doctor Marcus and Cheever prisoners. The crew of the {{USS|Enterprise|NCC-1701}} arrived to investigate the situation. Upon boarding the station Spock was infected with the virus, which made him seriously ill. Dr. [[Leonard McCoy]] worked rapidly to find a cure for the virus, curing Spock and the Romulans on board the station, and freeing the captives. Satisfied that the creation of the virus was an accident, the Romulans left Federation space peacefully. ({{g|TOS|25th Anniversary}})
+
+Apparently using the knowledge gained from the ''meta-genome'' project, Dr. Marcus invented the [[Genesis device]] and in [[2284]], received Federation support for the project. [[Project Genesis]] was classified as top-secret and housed at the [[Regula I]] [[space station]] located near the [[Mutara Nebula]]. ({{mnc|TOS|Star Trek II: The Wrath of Khan}})
+
+===The Genesis disaster===
+In [[2285]], the ''Reliant'' discovered the planet [[Ceti Alpha V]] whereupon the ship was commandeered by the infamous [[Augment]] [[Khan Noonien Singh]] who learned of the vessels mission. He attempted to get more information on Project Genesis from his nemesis, [[Admiral]] [[James T. Kirk]] but was thwarted in his plan. He later traveled to the Regula facility where he was looking for the Genesis device and killed many of the station's personnel. Using a mind controlled [[Pavel Chekov]], he learned of the prototype being located in a bunker on Regula and used the [[transporter]] to beam the device onto the ''Reliant''. However, Admiral Kirk attempted to stop him and during the skirmish between the two, the Genesis device was detonated which killed Khan in the [[Mutara Nebula]]. The resulting explosion resulted in the formation of the [[Genesis Planet]] due to the energy matrix within the Genesis device. ({{mnc|TOS|The Wrath of Khan}})
+
+==Later life==
+Following the ''Project Genesis'' disaster in [[2285]], Marcus was forced to live the rest of her life under tight security, lest her top-secret knowledge of ''Genesis'' fall into unfriendly hands.
+
+She lived a secluded life on the world of [[Pacifica]], under the constant watch of Starfleet security officers. She was allowed to leave her exile whenever she wanted, but seldom did as she was required to bring along an entourage of [[bodyguard]]s to protect her from any enemy who might desire the ''Genesis'' information. ({{n|TNG|The Genesis Wave, Book One}})
+
+In [[2293]], early in the year, Marcus was critically wounded during a [[Klingon]] attack upon the [[United Federation of Planets|Federation]] [[colony]] world of [[Themis]]; a weapons-test for General [[Chang]]'s prototype [[Klingon bird-of-prey|Bird-of-Prey]] capable of firing while [[Cloaking device|cloaked]]. Near the end of the year, she attended Kirk's memorial service that was held on the grounds of [[Starfleet Academy]]. Also in attendance were former crewmembers of the {{USS|Enterprise|NCC-1701}}, and some of his other old "acquaintances." ({{n1|TOS|Star Trek VI: The Undiscovered Country}}; {{n|TOS|The Fire and the Rose}})
+
+In [[2310]], Marcus, along with Dr. [[Gillian Taylor]] and Captain [[Nyota Uhura|Uhura]] of the {{USS|Hermes|NCC-10376}}, planned to test an experimental Genesis Device on Pacifica. However, Marcus and Taylor encountered intelligent life in Pacifica's ocean, and the plan was abandoned. ({{ss|TOS|The Hero of My Own Life}})
+
+In [[2375]], she was kidnapped by a race of shape-shifting [[Moss Creatures]], who tricked her into revealing the secrets of the [[Genesis Device]]. The moss-creatures used the Genesis technology to reform entire sections of space for resettlement. Marcus was killed in the explosion of the moss-creatures headquarters. She willingly stayed behind so that no other race could gain the knowledge of Genesis from her. ({{n|TNG|The Genesis Wave, Book One|The Genesis Wave, Book Two}})
+
+==Alternate timeline==
+In an [[alternate reality|alternate timeline]] in which [[John Frederick Paxton]] destroyed [[Starfleet Command]] and ended the talks for the [[Coalition of Planets]] in [[2155]], Carol Kirk married [[Commander]] [[James T. Kirk]], the [[first officer]] of the {{pre|UESS|Enterprise}}, in [[2255]]. They had a son named [[David Kirk|David Samuel Kirk]], who was born in [[2261]]. 
+
+In [[2264]], she and David were killed when their transport vessel, the ''[[Galileo (transport)|Galileo]]'', was travelling to an interstellar symposium on molecular biology proposed by the [[Vulcan]] government. Upon the sight of a human vessel crossing the border of the [[Interstellar Coalition]], the ship was destroyed by the Coalition vessel {{pre|ICV|Vanik}} when its Vulcan captain [[T'Prynn]] claimed that the human transport was not responding to hails. This led to her husband developing a deep resentment towards Vulcans. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+==Appendices==
+===Connections===
+{{uSS Eagle personnel}}
+{{vault personnel}}
+
+===Appearances===
+{{scroll box|width=100%|content=
+2250s-60s
+*{{c|TOS|Star-Crossed}}
+*{{c|TOS|Loved Not Wisely...}}
+2261
+*{{n|TOS|Inception}}
+2266
+*{{n|VAN|Reap the Whirlwind}}
+2268
+*{{g|TOS|25th Anniversary}}
+2270
+*{{c|TOS|A Bright Particular Star}}
+2284
+*{{mnc|TOS|Star Trek II: The Wrath of Khan}}
+2293
+*{{n|TOS|sub=Crucible|The Fire and the Rose}}
+2310
+*{{ss|TOS|The Hero of My Own Life}}
+2375-76
+*{{n|TNG|The Genesis Wave, Book One|The Genesis Wave, Book Two}}}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Marcus, Carol}}
+[[Category:Humans]]
+[[Category:Scientists]]
+[[Category:Starfleet cadets]]
+[[Category:Starfleet lieutenants]]
+[[Category:Starfleet personnel]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starbase 47 personnel]]
+[[Category:Vanguard residents]]
+[[Category:2230s births]]
+[[Category:Humans (23rd century)]]
+[[Category:Humans (24th century)]]
+[[category:vault personnel]]

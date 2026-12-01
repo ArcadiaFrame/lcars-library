@@ -48,6 +48,7 @@ data:
     target: org.starfleet
   links:
     resolved:
+    - event.klingon-war
     - event.red-angel-2257
     - org.starfleet
     - org.starfleet-intelligence
@@ -72,7 +73,6 @@ data:
     - Federation
     - Intelligence
     - Federation Security Service
-    - United Earth Starfleet
     - United Earth
     - Starfleet Command
     - Galaxy
@@ -81,7 +81,6 @@ data:
     - World
     - Xenophobia
     - Terra Prime
-    - Federation Starfleet
     - Xindi
     - Earth
     - Computer
@@ -183,7 +182,6 @@ data:
     - Mike Burnham
     - Gabrielle Burnham
     - Cease fire
-    - Federation-Klingon War of 2256-2257
     - Cabaret
     - L'Rell
     - Klingon High Council
@@ -263,3 +261,6 @@ data:
     - Ambassador
     - Aubin Tabor
     - Cortin Zweller
+    - Chiaros
+    - Geminus Gulf
+    - Tal Shiar

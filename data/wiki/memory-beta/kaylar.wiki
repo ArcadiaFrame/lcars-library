@@ -1,0 +1,81 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Kaylar", revision 972405. https://memory-beta.fandom.com/wiki/Kaylar?oldid=972405
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Mirror counterpart}}
+{{categoried}}
+{{species
+| Species Name = Kaylar
+| Image = [[file:kaylar.jpg|220px|A ''Kaylar'' warrior confronts Captain Pike in 2254.]]
+| Planet = 
+| Warp capable = 
+| Classification = [[humanoid]]
+| Environmental = 
+| Affiliation = 
+| Sexes = 
+| Distinctive Features = large size, aggression
+| Blood =
+| altimage =
+}}
+The '''Kaylar''', also called '''Kalar''' or '''Kalarans''', were a pre-warp species inhabiting [[Rigel VII]]. 
+
+==Biology==
+They were a large and physically powerful people with an average height of over 2.5 meters and weighed over 150 kilograms. ({{c|TNG|sub=Intelligence Gathering|A Matter of Dates}}; {{rpg|FASA RPG|The Orions: Book of Common Knowledge}})
+
+The Kaylar were noted for their aggression and were capable of a battle-frenzy that made them hard to stop with non-lethal weapons. ({{c|TNG|sub=Intelligence Gathering|A Matter of Dates}}; {{rpg|FASA RPG|The Orions: Book of Common Knowledge}})
+
+There were thought to be only around 100,000 Kaylar across Rigel VII in the late [[23rd century]]. ({{rpg|FASA RPG|The Orions: Book of Common Knowledge}})
+
+==Culture==
+The Kaylar of Rigel VII were rated D-plus on the [[Richter Scale of Culture]] ({{r|ST|Star Trek Maps|The Worlds of the Federation}}), known as primitive and savage, while their civilization was limited to towns, some agriculture. ({{rpg|FASA RPG|The Orions: Book of Common Knowledge}})
+
+The Kaylar preferred to be nomadic and unsettled however, and slaves and mercenaries soon fell back to this state when their owners' empires collapsed. ({{rpg|Decipher RPG|Worlds}})
+
+They were strongly territorial and xenophobic, and by the late [[23rd century]] there had never been a successful contact that didn't end in bloodshed. The Kaylar preferred their solitude. ({{rpg|FASA RPG|The Orions: Book of Common Knowledge}}; {{r|ST|The Worlds of the Federation}})
+
+[[File:Aton.jpg|thumb|left|[[Aton]], a 24th century Kaylar.]]Their most advanced weapons were catapults, swords, spears ({{rpg|FASA RPG|The Orions: Book of Common Knowledge}}) and other primitive hand weapons ({{rpg|Decipher RPG|Worlds}}). Kaylar warriors and construction workers mid-[[24th century]] wielded large swords and axes in addition to [[energy weapon]]s. ({{c|TNG|sub=Intelligence Gathering|A Matter of Dates}})
+
+They were expert in the ways of Rigel VII's powerful and erratic tides, however, and many were skilled mariners. They could sail across the dangerous oceans on ships that were huge in size but quite light, long, narrow, and shallow-bottomed. They were also known for skills in construction. ({{rpg|FASA RPG|The Orions: Book of Common Knowledge}}; {{c|TNG|sub=Intelligence Gathering|A Matter of Dates}})
+
+The Kaylar also typically had heavily decorated left arms. ({{c|TNG|sub=Intelligence Gathering|A Matter of Dates}})
+
+==History==
+The Kaylar were suspected to be originally native to [[Rigel V]], but were taken as mercenaries and slaves and settled on [[Rigel II]], [[Rigel IV|IV]], and [[Rigel VII|VII]], where they quickly returned to nomadic life-styles once their masters' empires collapsed. ({{rpg|Decipher RPG|Worlds}})
+
+In [[2254]], a {{USS|Enterprise|NCC-1701}} landing party under the command of [[Captain]] [[Christopher Pike]] was attacked by the Kalar on Rigel VII. Two crewmen were killed in the attack, while one, [[Yeoman]] [[Zac Nguyen]], was presumed dead but was in fact left behind on the planet. ({{e|TOS|The Cage}}; {{e|SNW|Among the Lotus Eaters}})
+
+The memory of the Kaylar attack was used by the [[Talosian]]s when they held Captain Pike of the ''Enterprise'' captive. To help draw Pike into the illusion his fellow captive, [[Vina]], purposefully overplayed her role as damsel-in-distress to keep Pike from rationalizing the experience, too distracted defending her from the attacking Kaylar. ({{e|TOS|The Cage}}; {{n|TOS|Burning Dreams}})
+
+:Star Charts'' describes Pike's encounter as the [[first contact]] with the species and the world being quarantined pending development of [[warp drive]].''
+
+In [[2259]], the ''Enterprise'' revisited Rigel VII, where Pike found out that Nguyen survived and became a leader of the Kalar as "High Lord Zacarias". ({{e|SNW|Among the Lotus Eaters}})
+
+[[File:Areen and Worf.jpg|thumb|right|Administrator Areen battling Lieutenant Worf.]]In the [[2360s]], a group of over two hundred Kaylar, led by Administrator [[Areen]], were involved in a joint venture with a group of unrelated [[Rigelian (beaded)|Rigelian]]s to establish a new [[Federation]] colony on the planet [[Votar VII]]. The Kaylar were contracted to provide construction and repair services for suitable compensation. In [[2368]], the Rigelians attempted to renegotiate their [[contract]] with the Kaylar laborers and tried to force a lower rate of compensation upon them. The Kaylar refused the terms of the new contract and in response launched an attack on a [[dam]] and a power planet, "repossessing" the facility, and cutting the power it provided, plunging the colony into darkness.
+
+The Rigelians believed that the Kaylar would destroy the dam if their demands weren't met, and prepared to abandon the colony. As Votar was a strategically important location to the Federation, [[Starfleet]] sent the {{USS|Enterprise|NCC-1701-D|-D}} to mediate the dispute. Early attempts at diplomacy and a non-lethal assault led by [[Worf]] were met with resistance from the Kaylar as the Rigelians had convinced them the Federation would side with them and force the Kaylar out. Meanwhile, the Kaylar had no intention of destroying that which they'd built. Once these facts came to light, Worf was able to clear the waters and bring both sides to the negotiation table to find an amicable resolution to their dispute. ({{c|TNG|A Matter of Dates}})
+
+==''Early Voyages'' continuity==
+{{retro}} After centuries of specialized breeding, the Kaylar developed to be quite different from the average [[Rigellian (humanoid)|Rigellian]], being a good deal taller and stronger. ({{c|EV|Our Dearest Blood}})
+
+Historically, the Kaylar played a major part in Rigel's warlike society. ({{c|EV|Our Dearest Blood}}) In the [[2250s]], when Rigel VII sought to join the [[United Federation of Planets]], the [[Kaylar legions]] faced being disbanded as Rigel attempted to move its society forward from its warlike routes. The [[Zemtar fortress]], a traditional Kaylar barracks, was to be the site of Rigel VII's admission ceremony. ({{c|EV|Our Dearest Blood}}) 
+
+However, Rigel VII did not join the Federation due to a Kaylar [[coup]] on the eve of the planet's admission. The Kaylar attacks lead to the deaths of three crewpersons from the {{USS|Enterprise|NCC-1701}} and injuries to seven others. The incident shocked much of Rigellian society, spurring them to continue their reformations, to remove the more barbaric elements of their society with the aim of eventually reclaiming its place in the Federation. ({{c|EV|Our Dearest Blood|Nor Iron Bars a Cage}})
+
+:''This version of the Kaylar and Rigel VII is incompatible with the canon depiction in {{e|SNW|Among the Lotus Eaters}}.''
+
+
+==Appendices==
+===Background===
+There have been differing depictions of Kalar or Kaylar over a number of sources. The {{r|ST|Star Trek Maps|The Worlds of the Federation|Star Charts}} describe the "Kalar" or "Kaylar" as the dominant species of their homeworld, but describe them as primitive and pre-industrial, and have Rigel VII be an avoided and quarantined world (likely by the [[Prime Directive]]) after failed first contacts. The {{rpg|Decipher RPG|Worlds}} follows suit, but places on several worlds of the [[Rigel system]], having them be the descendants of slaves and mercenaries deposited there by ancient masters (by context, these are likely to be of the [[Orion]] [[Thakolarivaj|Empires]]).
+
+{{c|TNG|A Matter of Dates}}, set in the 24th century, has them as a somewhat civilized warrior people in their own right, employed in Federation colony construction, indicating a century of advancement. It also depicts Kaylar of much more typically [[humanoid]] sizes than in other appearances before [[SNW]], which also has depicts them as identical to Humans.
+
+On the other hand, the {{c|EV|Our Dearest Blood}} makes the Kaylar merely a sub-culture of the more advanced Rigelians, prospective Federation members at the time others place first contact. 
+
+===External link===
+* {{memoryalpha}}
+[[category:humanoid species]]
+[[category:races and cultures]]
+[[category:alpha and Beta Quadrant races and cultures]]
+[[category:beta Quadrant races and cultures]]
+[[category:rigel system races and cultures]]
+[[Category:Vulcanoid species]]

@@ -1,0 +1,133 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Delta Vega I", revision 852805. https://memory-beta.fandom.com/wiki/Delta_Vega_I?oldid=852805
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{good}}
+{{otheruses|Delta Vega}}
+{{planetInfobox|
+| type = fed
+| Bodytype = planet
+| Planet Name = Delta Vega I
+| Image = [[file:enterprise orbits Delta Vega.jpg|220px|Planet image.]]
+| Caption = The {{uSS|Enterprise|NCC-1701}} orbits Delta Vega.
+| Full name = Delta Vega I
+| Classification = [[class M planet|class M]] or [[class G geocrystalline planet|class G geocrystalline]]/[[class F geocrystalline planet|class F]]<ref name="planet class">Delta Vega is described as a [[class M planet]] in ''[[The Star Trek Encyclopedia]]'', ''[[Star Trek Fact Files]]'' and ''[[Captain's Glory]]''. The {{r|ST|Star Trek Maps}} and ''[[The Worlds of the Federation]]'', however, describe it as a [[class F geocrystalline planet|class F planet]]. The more recent ''[[Star Charts]]'' make it a [[class G geocrystalline planet]], similar to the class F description; a younger classification of planet, with the surface still crystallizing, only primitive life, and a mostly [[carbon dioxide]] atmosphere, with some toxic gases. ''Star Charts''{{'}} class G is described as cooling towards becoming a class M planet, or a [[class K planet|class K]], [[class L planet|L]], [[class N pelagic planet|N]],[[class O planet|O]], or [[class P planet|P]].</ref>
+| Affiliation = [[United Federation of Planets]]
+| Location = [[Delta Vega system]], [[Delta Vega sector]], [[the galaxy]]'s [[Alpha Quadrant]]
+| Moons =
+| Population = uninhabited until colonization in the late-[[24th century]]
+| Capital = {{dis|Central City|Delta Vega I}}
+| Gravity =
+| Diameter =
+| Equatorial circumference =
+| Length of day =
+| land mass =
+| altimage = [[file:delta Vega.jpg|220px|The surface of Delta Vega.]]{{bsmall|The surface of Delta vega in 2265.}}
+}}
+'''Delta Vega I''' was a [[class M planet|class M]] or [[class G geocrystalline planet|class G geocrystalline]]/[[class F geocrystalline planet|class F]]<ref name="planet class" /> [[planet]] located in the [[Delta Vega system]] of the [[Delta Vega sector]]<ref name="sector">The reference to the Delta Vega sector in the {{e|TNG|Aquiel}} never actually specifies it as the location of Delta Vega, however at that point in ''Star Trek'' production history there was only one known Delta Vega, so the locational reference is implied.</ref> at an edge of the [[galaxy]], near the [[galactic barrier]], in the [[Alpha Quadrant]]. By the mid-[[23rd century]] the planet was home to the [[Federation]]'s [[Mineral Processing Facility DSE-Grissom]]<ref name="IDW2">{{c|TOS|sub={{a|Star Trek (IDW)|(IDW)}}|{{a|IDW Star Trek, Issue 2|Issue 2}}}} shows the [[Kelvin timeline]] version of this planet, and provides the name of the station. As an older station, it follows that the alternate version does not diverge significantly in either parallel version.</ref>, an unmanned lithium cracking station. The planet remained an uninhabited industrial site until at least [[2376]], but by [[2381]] was the home to a colony. ({{e|TOS|Where No Man Has Gone Before}}; {{r|ST|Star Trek Maps|The Worlds of the Federation|Star Charts}}; {{e|TNG|Aquiel}}; {{mag|Star Trek Fact Files|3-3J|Alpha Quadrant}}; {{n|TNG|Doors into Chaos}}; {{n|TOS|Captain's Glory}}; {{c|TOS|sub={{a|Star Trek (IDW)|(IDW)}}|{{a|IDW Star Trek, Issue 2|Issue 2}}}})
+
+==Overview==
+===Location===
+[[file:delta Vega position.jpg|thumb|Delta Vega's position in the galaxy]]
+Delta Vega was the first and only planet in the [[Delta Vega system]], located, in comparison to the core worlds of the [[Federation]], closer to the [[galactic core]], and some distance above the [[galactic plane]]; a few [[light day]]s from a portion of the [[galactic barrier]] at the edge of the galaxy. It was also situated near to [[Starbase 20]] at the planet [[Vellurius]], [[Vanguard (station)|Starbase 47]] in the [[Taurus Reach]], and [[Starbase 33]]<ref name="starbases">''[[The Fire and the Rose]]'', ''{{nov|Republic}}'', and ''{{nov|Harbinger}}'' each provide different accounts of which starbase the ''Enterprise'' visited after Delta Vega to make make repairs. Each source describes the starbase referenced as the nearest, so the different starbases known to be near Delta Vega may not all exist at that location within the same continuity.</ref>. ({{r|ST|Star Trek Maps|Star Charts}}; {{n|TOS|The Fire and the Rose|{{nd|Republic}}}}; {{n|VAN|{{nd|Harbinger}}}})
+
+===Makeup===
+Somewhat smaller than [[Earth]], Delta Vega possessed a [[lifeform]]-supporting planetary [[atmosphere]] and featured some sparse vegetation, but it had not evolved any sentient civilization. The planet was, however, rich in [[crystal]]s and [[mineral]]s. ({{r|ST|Star Charts}}; {{e|TOS|Where No Man Has Gone Before}})
+
+The planet had a rugged, rocky and mountainous terrain. From orbit, the world appeared a ruddy brown with wind-streaked strips of clouds, and the surface was shot through with dark, metallic blue, black and brown rocks and sand. In the opinion of [[Starfleet]]'s [[Doctor]] [[Mark Piper]], no [[Human]] could survive a life on the surface. ({{e|TOS|Where No Man Has Gone Before}})
+
+The planet also had subterranean bodies of [[water]], discovered in a survey by the {{USS|Farragut|NCC-1647}} in the mid-[[23rd century]]. ({{r|ST|{{dis1|Ships of the Line|book}}}})
+
+By [[2381]], the world was considered suitable for [[colony|colonization]] and the [[Federation]] had a number of residents on the world, which had planted [[forest]]s. ({{n|TOS|Captain's Glory}})
+
+==History==
+
+By [[2264]] the [[Delta Vega Mining Consortium]] had established an automated deep-space mining outpost to supply future expeditions into the region. ({{n|TOS|The Captain's Oath}})
+
+By the mid-[[23rd century]], the planet was home to an automated [[Federation]] [[lithium cracking station]], and was only ever visited by ore ships that collected the [[lithium]] every twenty years or so. ({{e|TOS|Where No Man Has Gone Before}})
+
+A shipment of [[dilithium]] from Delta Vega was due at [[Earth]] in [[2249]] to supply the {{USS|Enterprise|NCC-1701}} when she was undergoing a [[refit]]. However, as the refit was nearing completion ahead of schedule, a supply of dilithium held at the [[Sloane Complex]] was used for the ''Enterprise'' instead. ({{n|TOS|Academy: Collision Course}})
+
+[[file:mcAuliffe on Delta Vega.jpg|thumb|The ''McAuliffe'' over a body of water on Delta Vega]]
+At some point in the mid-[[23rd century]] the planet was visited by the {{USS|Farragut|NCC-1647}}. While there, the ''Farragut'' deployed the shuttlecraft {{ship||McAuliffe|NCC-1647/11}} to search for evidence of surface water on the planet. [[Science officer]] {{dis|Perez|23rd century}} spent hours searching, until finally stumbling across a lake at the bottom of a canyon, two kilometers below the surface. ({{r|ST|{{dis1|Ships of the Line|book}}}})
+
+===Galactic barrier incident===
+[[file:mitchell confined.jpg|thumb|left|Mitchell held in a cell on Delta Vega]]
+In [[2265]], the [[starship]] {{USS|Enterprise|NCC-1701}} was a few [[Light-year|light-day]]s away from this world when they tried to travel beyond the [[galactic barrier]]; they visited Delta Vega to repair their damaged [[warp drive]] following their encounter with the [[energy]] effect. While [[Lieutenant]] [[Lee Kelso]] set about the task of cannibalizing the station's control mechanisms for usable parts, the decision was made by ''Enterprise'' [[senior staff]] to maroon [[Lieutenant Commander]] [[Gary Mitchell]] on the planet, after Mitchell was transformed by the barrier's [[psionic energy]]. [[Captain]] [[James T. Kirk]] had Kelso initiate a backup plan whereby the station's fuel bins would be detonated by an emergency switch if Mitchell resisted being stranded. After Mitchell managed to escape captivity and killed Kelso, Kirk set out across Delta Vega's rocky surface, chasing after Mitchell with a [[phaser rifle]]. Kirk ordered the planet lethally bombarded with [[neutron]] [[radiation]] if Mitchell was not stopped. 
+
+[[file:a garden on Delta Vega.jpg|thumb|Mitchell and Dehner in their lush garden on Delta Vega]]
+Mitchell was accompanied by [[Doctor]] [[Elizabeth Dehner]], who had also been transformed, into the Delta Vega expanses. Mitchell used his power to create a relaxing grove of [[Kaferian apple tree]]s and a water source, and soon Kirk found himself battling the powers of Mitchell and Dehner. Mitchell even created a gravestone for Kirk at the base of a rock outcropping. Fortunately, Mitchell was mortally wounded by Dehner before he could kill Kirk, but at the cost of her own life. ({{en|TOS|Where No Man Has Gone Before}})
+
+During the encounter between Mitchell and Kirk a large plume of plasma, an atmospheric disturbance, and a hole in the planet's [[ozone layer]] were created over the area, preventing the ''Enterprise'' from communicating with Kirk. Concerned for the captain, Spock had the shuttlecraft ''[[Darwin]]'' prepped to launch a rescue party down to the planet. However, before it was necessary the confrontation had come to an end and the atmosphere normalized. Spock requested Kirk remain on the planet for a short while longer, to verify the abrupt peace was not another ploy of Mitchell using his powers. ({{n|TOS|The Fire and the Rose}})
+
+====Legacy====
+The ''Enterprise'' departed Delta Vega with partially restored systems, necessitating a stopover at the nearest starbase for full repairs<ref name="starbases" />. ({{n|TOS|The Fire and the Rose|{{nd|Republic}}}}; {{n|VAN|{{nd|Harbinger}}}})
+
+While the ''Enterprise'' was at [[Starbase Vanguard]], [[Federation News Service]] reporter [[Tim Pennington]] pursued the Delta Vega story, when eyewitness accounts he obtained from ''Enterprise'' crew-members did not appear to line up with Captain Kirk's official report that Mitchell and Dehner had been causalities during the ''Enterprise''{{'}}s attempt to breach the Galactic Barrier. Pennington's published story was the top news item on the FNS when it was published, and aside from a few minor inaccuracies was very close to the true story. Pennington correctly postulated that a cover-up had occurred, and suggested Kirk himself may have killed Mitchell and Dehner, but left the article open as to whether that had been justified or not. ({{n|VAN|{{nd|Harbinger}}}})
+
+The logs for this mission were classified, but had been declassified by [[2333]], when [[Captain]] [[Jean-Luc Picard]] of the {{uSS|Stargazer|NCC-2893}} consulted them while considering a comparable situation with the [[Nuyyad]]. ({{n|STA|Maker}})
+
+[[file:delta Vega village.jpg|thumb|upright|Proteus's village.]]
+The ''Enterprise'' returned to Delta Vega in [[2268]] to find that the [[psionics|psionic]] energy imbued in Mitchell's mortal remains had attracted a being from another [[universe]] who referred to himself as {{dis|Proteus|Human}}. Proteus had inhabited and reanimated Mitchell's corpse, and, remembering a past life as [[Kevin MacTaggart]] on the [[alternate universe]] Earth where he originated, remade an area of Delta Vega's surface as a [[Scotland|Scottish]] village. After a brief battle with the [[USS Enterprise (NCC-1701) personnel|''Enterprise'' crew]] and the [[X-Men]], [[Jean Grey]] reached out the dormant essence of Gary Mitchell, convincing him to betray Proteus's team of combatants that was being led by [[Deathbird]]. The [[phaser]]s of the ''Enterprise'' used in concert with the energy powers of [[Cyclops]], [[Storm]] and [[Gambit]] destroyed Mitchell's body and drove Proteus back into the psionic rift. The energy-channeling powers of [[Lucas Bishop]] were used to focus absorbed psionic energy back into the rift, closing it just as the X-Men's stolen ship passed back through, returning the space around Delta Vega to normalcy. ({{c|TOS|Star TreX}})
+
+===24th century===
+During the [[Gateways Crisis]] of [[2376]] a [[Romulan]] vessel was transported through an [[Iconian gateway]] and found itself above the planet, at the terminus of the gateway it had travelled through. Noting the planet was uninhabited but industrialised by the Federation the Romulan Commander decided to investigate the world; should it provide some sort of advantage to the [[Romulan Star Empire]], before making the return journey through the gateway. ({{n|TNG|Doors into Chaos}})
+
+By [[2381]] the planet had become home to a [[colony]] of Federation citizens, who had built a settlement, {{dis|Central City|Delta Vega I}}, and planted [[forest]]s and [[field]]s. In that year the colony had a surprise one morning when a thousand new individuals appeared around the colony. The newcomers were abductees, returned to Federation space after rejecting the {{dis|Totality|Andromeda}}. Starfleet Command concluded they had been sent to Delta Vega as it was the closest class M planet to the galactic barrier. ({{n|TOS|Captain's Glory}})
+
+At some point in the [[24th century]], prior to [[2387]], the Romulan [[miner]] {{dis|Nero|Romulan}} discovered and staked a claim to [[lithium]] deposits on the planet, which helped end [[Romulus]]' long-standing energy crisis<ref name="Nero">The reference to Nero discovering lithium on Delta Vega is somewhat ambiguous, the film {{sTXI}} established a second Delta Vega in the [[Vulcan system]]; both Delta Vegas are in Federation space, but it would seem more likely that the Romulans would be allowed to mine in distant Federation territory than in the core of Federation space, let alone in the Vulcans' home system. This also complements the Romulan interest in the world in ''[[Doors into Chaos]]'', though this would seem less likely given the colony described in ''[[Captain's Glory]]''</ref>. ({{web|TOS|Dossiers}})
+
+==Alternate realities== <!--
+[[file:mitchell confined (alternate).jpg|thumb|Mitchell held in a [[force field]] in living [[quarters]] on Delta Vega.]] -->
+In the [[Kelvin timeline]] of the [[year]] [[2258]] the [[starship]] {{uSS|Enterprise|Kelvin timeline NCC-1701}} was similarly to a parallel event in the [[primary universe]], a few [[light-year|light-day]]s away from this world when they tried to travel beyond the [[galactic barrier]]; they visited Delta Vega to repair their damaged [[warp drive]] following their encounter with the [[energy]] effect. While [[Ensign]] {{kt|Lee Kelso}} set about the task of cannibalizing the station's control mechanisms for usable parts, the decision was made by ''Enterprise'' [[senior staff]] to maroon [[Lieutenant]] {{kt|Gary Mitchell}} on the planet, after Mitchell was transformed by the barrier's [[psionic energy]]. After Mitchell managed to escape captivity and killed Kelso, [[Captain]] {{kt|James T. Kirk}} set out across Delta Vega's rocky surface, chasing after Mitchell with a {{kt|phaser rifle}}.
+
+<!-- [[file:a garden on Delta Vega (alternate).jpg|thumb|Mitchell and Kirk in the lush garden on Delta Vega.]]
+ -->Mitchell had set off the Delta Vega expanses. Mitchell used his power to create a relaxing grove of [[Kaferian apple tree]]s, and soon Kirk arrived to find himself battling Mitchell's powers. Mitchell made Kirk crouch and beg with [[telekinesis]], but was then [[vulcan nerve pinch|nerve pinch]]ed by {{kt|Spock}}, who had disobeyed orders and followed Kirk. Mitchell's power was momentarily broken, and Kirk finished him with a rifle blast to the chest. ({{c|TOS|sub={{a|IDW Star Trek|(IDW)}}|{{a|IDW Star Trek, Issue 1|Issue 1}}|{{a|IDW Star Trek, Issue 2|Issue 2}}}})
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2265-2270)}}
+{{nCC-1701 planets (alternate reality)}}
+{{federation associate members}}
+
+===Background===
+<references/>
+
+===Appearances and references===
+{|
+|- valign="top"
+|
+====Appearances====
+* {{e|TOS|Where No Man Has Gone Before}}
+* {{c|TOS|Star TreX}} 
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}} 
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}} 
+* {{n|TNG|sub=Gateways|Doors into Chaos}}
+* {{n|TOS|Captain's Glory}} 
+* {{r|ST|{{dis1|Ships of the Line|book}}}} 
+* {{n|TOS|sub=Crucible|The Fire and the Rose}}
+* {{c|TOS|sub={{a|IDW Star Trek|(IDW)}}|{{a|IDW Star Trek, Issue 2|Issue 2}}}}
+| 
+====References====
+* {{r|TOS|Star Trek Maps}}
+* {{r|ST|The Worlds of the Federation}} 
+* {{r|ST|The Star Trek Encyclopedia}}
+* {{mag|Star Trek Fact Files|3-3J|Alpha Quadrant}}
+* {{r|ST|Star Trek Cookbook}} 
+* {{n|STA|Maker}}
+* {{n|VAN|{{nd|Harbinger}}}}
+* {{n|TOS|Academy: Collision Course}}
+* {{web|TOS|Dossiers}}
+* {{c|TOS|sub={{a|IDW Star Trek|(IDW)}}|{{a|IDW Star Trek, Issue 1|Issue 1}}}}
+* {{rpg|FASA RPG|The Federation}}
+|}
+
+===External link===
+* {{memoryalpha|Delta Vega}}
+
+{{DEFAULTSORT:Delta Vega 01}}
+[[category:planets]]
+[[category:alpha Quadrant planets]]
+[[category:federation worlds]]
+[[category:first planets]]
+[[category:quadrant 1 planets]]
+[[category:federation colonies]]

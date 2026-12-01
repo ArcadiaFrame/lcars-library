@@ -1,0 +1,90 @@
+id: source.memory-alpha-united-federation-of-planets
+type: source
+title: 'Memory Alpha: United Federation of Planets'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-united-federation-of-planets
+    revision_id: 3524016
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: United Federation of Planets
+    url: https://memory-alpha.fandom.com/wiki/United_Federation_of_Planets
+    revision_id: 3524016
+    retrieved: '2026-12-01'
+    pageid: 102839
+    timestamp: '2026-10-31T22:24:54Z'
+    categories:
+    - Federation
+    - Governments
+    redirects_from:
+    - Earth Federation
+    - FPU
+    - Federation
+    - Federation government
+    - Federation of Planets
+    - Fédération des planètes unies
+    - UFP
+    - United Fleet of Planets
+    infobox:
+      template: Sidebar government
+      fields:
+        name: United Federation of Planets
+        founded: 2161 (United Earth, , Andorian Empire, Tellar)
+        location: Alpha and Beta Quadrant; Orion Arm of the Milky Way Galaxy
+        capital: Paris, Earth (executive) (2293-2372); San Francisco, Earth (legislative) (2286); Federation Headquarters
+          (3089-3191); Betazed (3193-)
+        head of state: President of the United Federation of Planets
+        head of government: President of the United Federation of Planets
+        legislature: Federation Council
+        judiciary: Federation Supreme Court
+        major species: See Federation members
+        military: Starfleet Tactical; Strategic Operations; Terrestrial Defense Division
+        intelligence: Starfleet Intelligence; Section 31 (unofficial)
+        language: Federation Standard
+        currency: Federation credit (used mostly in requisitioning)
+    sections:
+    - History
+    - Federation territory
+    - Government
+    - The executive branch
+    - Executive agencies
+    - The legislature
+    - The judiciary
+    - Federation law
+    - Membership
+    - Exploration and defense
+    - Economy
+    - Reputation
+    - Among Klingons
+    - Among the Dominion
+    - Among others
+    - Great Seal
+    - Appendices
+    - See also
+    - Related topics
+    - Background information
+    - Insignia
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "United Federation of Planets", revision 3524016
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/united-federation-of-planets.wiki

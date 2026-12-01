@@ -1,0 +1,86 @@
+id: source.memory-alpha-laan-noonien-singh
+type: source
+title: 'Memory Alpha: La''An Noonien-Singh'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-laan-noonien-singh
+    revision_id: 3516239
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: La'An Noonien-Singh
+    url: https://memory-alpha.fandom.com/wiki/La'An_Noonien-Singh
+    revision_id: 3516239
+    retrieved: '2026-12-01'
+    pageid: 280114
+    timestamp: '2026-10-03T06:54:29Z'
+    categories:
+    - Humans
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Farragut (NCC-1647) personnel
+    - USS Martin Luther King Jr. personnel
+    redirects_from:
+    - La'an Noonien-Singh
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Chief of security, USS Enterprise (NCC-1701)
+        status: Active
+        datestatus: '2262'
+        born: December 8, 2228, Alpha I
+        father: Ronu Noonien-Singh
+        mother: Sa'An Noonien-Singh
+        sibling: Manu Noonien-Singh (brother)
+        relative: Khan Noonien Singh (ancestor)
+        actor: Christina Chong (primary) Ava Cheung
+    sections:
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - USS Enterprise
+    - Finding Oriana's parents and stopping the Broken Circle
+    - Return to Enterprise
+    - Time-travel to Toronto
+    - Return of the Gorn
+    - Experiences as a Vulcan
+    - Later missions
+    - Later career
+    - Legacy
+    - Alternate timelines
+    - Personality and abilities
+    - Relationships
+    - Una Chin-Riley
+    - James T. Kirk
+    - Joseph M'Benga
+    - Spock
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "La'An Noonien-Singh", revision 3516239
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/laan-noonien-singh.wiki

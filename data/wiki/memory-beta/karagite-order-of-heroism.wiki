@@ -1,0 +1,41 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Karagite Order of Heroism", revision 957778. https://memory-beta.fandom.com/wiki/Karagite_Order_of_Heroism?oldid=957778
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Karagite Order of Heroism''' was a [[decoration]] that was awarded to members of the [[United Federation of Planets]]
+
+==History and specifics==
+It was created on [[reference stardate]] [[2196 SFC|1/9603]] by the [[Federation]]'s [[Executive Council]] and was awarded to individuals who showed conspicuous heroism in the defense of the Federation worlds and people during times of conflict. The award appeared as a stylized [[humanoid]] female with outstretched arms which were grasping of an upraised sword that was attached to scarlet and white horizontal stripes. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+The awardee had to overcome exceptional odds while in a notable crisis or combat situation. ({{rpg|Adventures RPG|The Command Division}})
+
+It was named in honor of the successful [[Starfleet Marines]] defense of the planet [[Karag]] against [[Klingon]] attackers during the [[Four Years War]]. Its first recipient was [[Colonel]] [[Anchar Ahab]] for his actions at the [[Battle of Karag]] in the [[2250s]] [[decade]]. ({{rpg|FASA RPG|The Four Years War|Star Trek: The Next Generation Officer's Manual}})
+
+[[Fleet Captain]] [[Garth of Izar]] was awarded the Karagite Order of Heroism. ({{rpg|FASA RPG|The Federation}})
+
+[[Captain]] [[James T. Kirk]] also accepted this chivalric honor from [[Starfleet]] in the [[2267|mid]] [[23rd century]] prior to his court martial. ({{e|TOS|Court Martial}}, {{n|ST|sub={{st|The Lost Era}}|Serpents Among the Ruins}})
+
+[[Lieutenant]] [[Asham Razi]] of the {{USS|Hood|NCC-1703}} received the medal in [[2361]] on stardate 3/0003.17 for the successful capture of a previously unknown [[piracy|pirate]] base on the planet {{planet|Gibraltar}}. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+==Notable recipients==
+* [[Anchar Ahab]]
+* [[Garth of Izar]]
+* [[James T. Kirk]]
+* [[Asham Razi]]
+
+==Appendices==
+===References===
+* {{e|TOS|Court Martial}}
+* {{c|TOS|sub=The Enterprise Logs, Volume 1|Captain James T. Kirk: Psycho-File}}
+* {{rpg|FASA RPG|Cadet's Orientation Sourcebook}}
+* {{rpg|FASA RPG|The Federation}}
+* {{rpg|FASA RPG|Star Trek III Sourcebook Update}}
+* {{rpg|FASA RPG|The Four Years War}}
+* {{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}}
+* {{n|ST|sub={{st|The Lost Era}}|Serpents Among the Ruins}}
+* {{rpg|Adventures RPG|The Command Division}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:starfleet]]
+[[category:awards]]

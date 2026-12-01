@@ -1,0 +1,72 @@
+id: source.memory-alpha-andorian
+type: source
+title: 'Memory Alpha: Andorian'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-andorian
+    revision_id: 3510977
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Andorian
+    url: https://memory-alpha.fandom.com/wiki/Andorian
+    revision_id: 3510977
+    retrieved: '2026-12-01'
+    pageid: 131
+    timestamp: '2026-09-13T10:38:24Z'
+    categories:
+    - Andoria
+    - Species
+    redirects_from: []
+    infobox:
+      template: sidebar species
+      fields:
+        alt: Shras in 2268
+        type: Humanoid
+        language: Andorian language
+        planet: Andoria, Andorian system
+        quadrant: Beta Quadrant
+        alt2: Talas in 2153
+    sections:
+    - Biology
+    - Antennae
+    - Blood
+    - History
+    - Mirror universe
+    - Society
+    - Culture and tradition
+    - Cultural products
+    - Food and beverages
+    - People
+    - Appendices
+    - Appearances
+    - Background information
+    - Originating the species
+    - Prequel appearances
+    - Enterprise
+    - Discovery
+    - Trivia
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Andorian", revision 3510977
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/andorian.wiki

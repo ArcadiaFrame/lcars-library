@@ -1,0 +1,72 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Leland", revision 3494148. https://memory-alpha.fandom.com/wiki/Leland?oldid=3494148
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Leland.jpg
+|caption       = Leland
+|species       = [[Human]]
+|affiliation   = [[Starfleet Intelligence]]<br>[[Section 31]]
+|rank          = [[Captain]]
+|occupation    = Covert [[operative]]<br>Member of Section 31
+|status        = [[Deceased]] (body taken over by [[Control]])
+|datestatus    = 2257
+|died          = [[2257]]
+|actor         = [[Alan van Sprang]]
+}}
+{{aquote|There are always lives at stake. That's what keep us employed. See, we do what we do so you can do what you do.|Leland''' to Christopher Pike'''<nowiki />|2257|Saints of Imperfection}}
+'''Leland''' was a [[23rd century]] [[Human]], who was a high-ranking member of [[Section 31]] in [[2257]]. ({{DIS|Saints of Imperfection}})
+
+[[Christopher Pike]] knew Leland pretty well, although when they met during the [[red burst]] investigation, he had not seen Pike since before his [[hair]] went grey. ({{DIS|Saints of Imperfection}}) One of his operatives, {{mu|Philippa Georgiou}}, claimed that Leland was just a [[puppet]] following orders. ({{DIS|Light and Shadows}}) Georgiou's remark proved unintentionally prophetic when [[Control]] abducted and [[murder]]ed Leland in order to use his corpse as a vessel. ({{DIS|Perpetual Infinity}})
+
+== Biography ==
+=== Early career ===
+At one point, Leland was involved in an incident where he was "up to his ass" in [[alligator]]s on [[Cestus III]]. He claimed this to be the reason he transferred to [[Starfleet Intelligence]]. ({{DIS|Saints of Imperfection}})
+
+=== Project Daedalus ===
+In the mid-[[2230s]], as a young operative, Leland was involved with the [[time travel]] research called the [[Daedalus Project]]. In [[2236]], he worked with [[Michael Burnham]]'s parents in the project on [[Doctari Alpha]], and blamed himself for their deaths when the [[Klingon]]s attacked the colony, which claimed their lives. {{mu|Philippa Georgiou}} knew that he was responsible for the Burnhams' deaths. ({{DIS|Light and Shadows|The Red Angel}})
+
+=== Deneva mission ===
+In [[2251]], Leland conducted a mission to [[Deneva]] that unfortunately involved the wrong [[ambassador]]. This incident was kept classified in his secure personnel file, but Georgiou was able to breach the [[firewall]] protecting his file to learn this information to later [[blackmail]] him to assist the {{USS|Discovery}}. ({{DIS|Saints of Imperfection}})
+
+=== Qo'noS ===
+Later on Leland supervised Philippa Georgiou's mission to Qo'noS to shore up [[L'Rell]]'s regime, and later ferried {{dis|Ash Tyler|Klingon}} and [[Tenavik]] to [[Boreth]]. [[Control]] advised Leland that Tyler would be a strong asset to the organization. Part of Leland's intention had been to recruit Tyler for Section 31, but he left much of that task to Georgiou as well. He told her that she needed to work on her recruitment speech, but she fired back that her speech was just fine and that Tyler was in. ({{DIS|Point of Light}})
+
+=== The Search for (fugitive) Spock === 
+After [[Spock]] fled [[Starbase 5]], Captain Leland devoted significant Section 31 resources to find him. ({{DIS|The Sound of Thunder}}) He would eventually capture what would later turn out to be illusory versions of [[Spock]] and [[Michael Burnham]] created by the [[Talosian]]s. ({{DIS|If Memory Serves}})
+
+Following the destruction of [[Section 31]]'s [[Section 31 Headquarters|Headquarters]], Leland and the [[NCIA-93]] rendezvoused with the ''Discovery''. Leland briefed the crew on the [[Daedalus Project]] and its connection to the [[Red Angel]]. After formulating a plan to capture the Red Angel, Leland went to [[Essof IV]] along with ''Discovery.'' ({{DIS|The Red Angel}})
+
+=== Puppet for Control ===
+While orbiting Essof IV, Control captured Leland, later killing and reanimating his corpse using [[nanite]]s, taking his identity. Posing as Leland, Control tried to lure Tyler and Georgiou into transferring the [[Sphere (lifeform)|Sphere data]] to the NCIA-93. Georgiou discovered the deception and prevented Control from succeeding. Control then escaped using a shuttlepod. ({{DIS|Perpetual Infinity}})
+
+Control led a Section 31 fleet to destroy ''Discovery'' and the {{USS|Enterprise|NCC-1701}}, but was ultimately killed when Georgiou trapped the rogue AI in the magnetized [[Reaction cube|spore cube]], destroying Leland's body. His remains were then cleaned up by Ensign {{dis|Gene|Ensign}} following ''Discovery''{{'}}s [[crash landing]] on [[The Colony]]. ({{DIS|Such Sweet Sorrow|Such Sweet Sorrow, Part 2|Far From Home}})
+{{clear}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|Point of Light}}
+** {{e|Saints of Imperfection}}
+** {{e|Light and Shadows}}
+** {{e|If Memory Serves}}
+** {{e|The Red Angel}}
+** {{e|Perpetual Infinity}} {{small|(Also as a [[holographic duplicate]], and reanimated by Control)}}
+** {{e|Such Sweet Sorrow}} {{small|(Reanimated by Control, vision)}}
+** {{e|Such Sweet Sorrow, Part 2}} {{small|(Reanimated by Control)}}
+** {{e|Far From Home}} {{small|(Bodily remains)}}
+</div>
+
+=== Background information ===
+[[File:Leland disguised as Trill.jpg|thumb|Leland disguised as a Trill in the "bonus scene"]]
+Leland was played by actor [[Alan van Sprang]]. 
+
+The character first appeared in the "[[bonus scene]]" [[Deleted scene|deleted]] from the [[DIS Season 1|season 1]] finale {{e|Will You Take My Hand?}}. In that scene, he was disguised as a [[Trill]] and Georgiou was able to deduce that he wasn't. He subsequently dropped his holographic disguise and was responsible for recruiting Emperor {{mu|Philippa Georgiou|Georgiou}} into the organization. {{TrekMovie.com|2018/03/24/watch-star-trek-discovery-bonus-scene-reveals-a-familiar-storyline-for-season-two/}}
+
+=== External link ===
+* {{mbeta}}
+
+[[fr:Leland]]
+
+[[Category:Humans]]
+[[Category:Section 31 personnel]]

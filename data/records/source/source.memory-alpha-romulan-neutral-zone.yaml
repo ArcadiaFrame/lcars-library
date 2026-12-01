@@ -1,0 +1,68 @@
+id: source.memory-alpha-romulan-neutral-zone
+type: source
+title: 'Memory Alpha: Romulan Neutral Zone'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-romulan-neutral-zone
+    revision_id: 3511680
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Romulan Neutral Zone
+    url: https://memory-alpha.fandom.com/wiki/Romulan_Neutral_Zone
+    revision_id: 3511680
+    retrieved: '2026-12-01'
+    pageid: 6083
+    timestamp: '2026-09-16T12:51:47Z'
+    categories:
+    - Cartography
+    - Regions
+    - Romulan Neutral Zone
+    redirects_from:
+    - Federation-Romulan border
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Romulan Neutral Zone
+        orbital: Romulan neutral zone floor chart.jpg
+        surface: Romulan Neutral Zone star chart, 2259.png
+        scaption: The Romulan Neutral Zone in 2259
+        type: Demilitarized zone
+        status: Abolished in the wake of the Romulan supernova
+        datestatus: '2387'
+        location: Beta Quadrant
+    sections:
+    - History
+    - Legacy
+    - Stellar cartography
+    - Sectors
+    - Astronomical objects in the Romulan Neutral Zone
+    - Astronomical objects near the Romulan Neutral Zone
+    - Federation side
+    - Romulan side
+    - See also
+    - Appendices
+    - Background information
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Romulan Neutral Zone", revision 3511680
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/romulan-neutral-zone.wiki

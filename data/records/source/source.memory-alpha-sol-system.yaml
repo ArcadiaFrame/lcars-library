@@ -5,6 +5,7 @@ tags:
   status: canon
   sources:
   - source: source.memory-alpha-sol-system
+    revision_id: 3519723
   continuity:
   - prime
   date_range: {}
@@ -16,7 +17,46 @@ data:
     site: memory-alpha
     page: Sol system
     url: https://memory-alpha.fandom.com/wiki/Sol_system
-    revision_id: null
+    revision_id: 3519723
+    retrieved: '2026-12-01'
+    pageid: 243
+    timestamp: '2026-10-13T00:48:02Z'
+    categories:
+    - Sol system
+    - Star systems
+    redirects_from:
+    - Earth system
+    - Earth's system
+    - Terran solar system
+    - Terran system
+    infobox:
+      template: Sidebar star system
+      fields:
+        name: Sol system
+        aka: Terran system
+        type: Single star system
+        species: Human Martian (prehistoric)(extinct) Dol'drm (extinct) Voth Neanderthal (extinct) Beluga whale
+          Humpback whale Bottlenose dolphins
+        location: Sector 001; Alpha Quadrant
+        star: Sol
+        satellites: Venus Earth Mars (destroyed) Jupiter Saturn Uranus Neptune Pluto
+        affiliation: United Earth; Coalition of Planets; United Federation of Planets; United Earth and Titan
+        status: Inhabited
+        datestatus: '3196'
+    sections:
+    - Components
+    - Overview
+    - System outline
+    - History
+    - Stellar cartography
+    - Location
+    - Maps of the Solar System
+    - Star charts
+    - Artistic depictions
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
   licence:
     name: CC BY-NC 4.0
     url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
@@ -28,6 +68,7 @@ data:
     verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
       and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
       (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
-    attribution: Memory Alpha (memory-alpha.fandom.com), page "Sol system"
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Sol system", revision 3519723
   handling: attribution-required
   default_status: canon
+  path: data/wiki/memory-alpha/sol-system.wiki

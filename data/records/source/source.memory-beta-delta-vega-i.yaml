@@ -1,0 +1,93 @@
+id: source.memory-beta-delta-vega-i
+type: source
+title: 'Memory Beta: Delta Vega I'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-delta-vega-i
+    revision_id: 852805
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Delta Vega I
+    url: https://memory-beta.fandom.com/wiki/Delta_Vega_I
+    revision_id: 852805
+    retrieved: '2026-12-01'
+    pageid: 8599
+    timestamp: '2023-04-16T14:15:24Z'
+    categories:
+    - Alpha Quadrant planets
+    - Federation colonies
+    - Federation worlds
+    - First planets
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from magazines
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from websites
+    - Memory Beta good articles
+    - Planets
+    - Quadrant 1 planets
+    redirects_from:
+    - Delta Vega (Delta Vega sector)
+    - Delta Vega X
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        bodytype: planet
+        planet name: Delta Vega I
+        full name: Delta Vega I
+        classification: class M or class G geocrystalline/class FDelta Vega is described as a class M planet in
+          The Star Trek Encyclopedia, Star Trek Fact Files and Captain's Glory. The and The Worlds of the Federation,
+          however, describe it as a class F planet. The more recent Star Charts make it a class G geocrystalline
+          p
+        affiliation: United Federation of Planets
+        location: Delta Vega system, Delta Vega sector, the galaxy's Alpha Quadrant
+        population: uninhabited until colonization in the late-24th century
+        capital: ''
+    sections:
+    - Overview
+    - Location
+    - Makeup
+    - History
+    - Galactic barrier incident
+    - Legacy
+    - 24th century
+    - Alternate realities
+    - Appendices
+    - Connections
+    - Background
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Delta Vega I", revision 852805
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/delta-vega-i.wiki

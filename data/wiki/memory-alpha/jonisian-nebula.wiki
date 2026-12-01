@@ -1,0 +1,19 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Jonisian Nebula", revision 3463511. https://memory-alpha.fandom.com/wiki/Jonisian_Nebula?oldid=3463511
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Jonisian Nebula
+| type            = [[Planetary nebula]]
+| status          = Intact
+| datestatus      = 2259
+| location        = [[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]
+| species         = {{dis|Debra|entity}}
+| image           = USS Enterprise at Jonisian Nebula.jpg
+}}
+The '''Jonisian Nebula''' was a [[planetary nebula]] located at coordinates 2912.7736. It had a complex structure with a core {{dis|radius|geometry}} of 0.28 [[light year]]s and a [[density]] of 1.8{{exp|3}} [[cubic centimeter]]s.
+
+In [[2259]], the {{USS|Enterprise|NCC-1701}} conducted a routine [[survey]] of the Jonisian Nebula. While there, it encountered a [[sentient]] [[non-corporeal lifeform]] speculated to be a [[Boltzmann brain]], later named {{dis|Debra|entity}} by [[Rukiya]]. ({{SNW|The Elysian Kingdom}})
+
+{{bginfo|This nebula was named after the daughter of scriptwriter [[Onitra Johnson]]. {{twitter|OnitraJ/status/1541881157666476032}}}}
+
+[[Category:Nebulae]]

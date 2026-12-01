@@ -1,0 +1,54 @@
+id: source.memory-alpha-federation-klingon-war-2256-57
+type: source
+title: 'Memory Alpha: Federation-Klingon War (2256-57)'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-federation-klingon-war-2256-57
+    revision_id: 3443751
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Federation-Klingon War (2256-57)
+    url: https://memory-alpha.fandom.com/wiki/Federation-Klingon_War_(2256-57)
+    revision_id: 3443751
+    retrieved: '2026-12-01'
+    pageid: 226350
+    timestamp: '2026-02-23T12:11:41Z'
+    categories:
+    - Conflicts
+    - Federation
+    - Qo'noS
+    redirects_from:
+    - Klingon War
+    - Klingon-Federation War (2256-57)
+    sections:
+    - History
+    - Outbreak and early engagements
+    - Federation retreats and later engagements
+    - Aftermath
+    - Appendices
+    - Appearances
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Federation-Klingon War (2256-57)", revision 3443751
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/federation-klingon-war-2256-57.wiki

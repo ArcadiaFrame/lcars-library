@@ -1,0 +1,72 @@
+id: source.memory-alpha-terran-empire
+type: source
+title: 'Memory Alpha: Terran Empire'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-terran-empire
+    revision_id: 3528775
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Terran Empire
+    url: https://memory-alpha.fandom.com/wiki/Terran_Empire
+    revision_id: 3528775
+    retrieved: '2026-12-01'
+    pageid: 7515
+    timestamp: '2026-11-28T21:39:30Z'
+    categories:
+    - Governments
+    - Mirror universe
+    redirects_from: []
+    infobox:
+      template: sidebar government
+      fields:
+        name: Terran Empire
+        founded: Prior to 2063
+        dissolved: between 2324 and c.2360 (restored between 2375 and 2384)
+        location: Mirror universe
+        capital: ''
+        head of state: Emperor
+        head of government: ''
+        major species: ''
+        intelligence: Imperial Intelligence
+        military: ''
+        currency: Terran Imperial credit
+    sections:
+    - Culture
+    - Religion
+    - History
+    - Early history
+    - 21st century
+    - 22nd century
+    - 23rd century
+    - Fall of the Empire
+    - Restoration and Second Fall
+    - Subjugated races
+    - Appendices
+    - Background information
+    - Apocrypha
+    - See also
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Terran Empire", revision 3528775
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/terran-empire.wiki

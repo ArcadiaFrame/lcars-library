@@ -1,0 +1,129 @@
+id: source.memory-beta-nyota-uhura
+type: source
+title: 'Memory Beta: Nyota Uhura'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-nyota-uhura
+    revision_id: 976570
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Nyota Uhura
+    url: https://memory-beta.fandom.com/wiki/Nyota_Uhura
+    revision_id: 976570
+    retrieved: '2026-12-01'
+    pageid: 2604
+    timestamp: '2026-09-08T22:33:24Z'
+    categories:
+    - 2239 births
+    - Articles with spoilers
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Memory Beta pages needing citation
+    - Musicians
+    - Singers
+    - Starfleet Intelligence personnel
+    - Starfleet admirals
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet command division personnel
+    - Starfleet commanders
+    - Starfleet communications personnel
+    - Starfleet ensigns
+    - Starfleet lieutenants
+    - Starfleet operations division personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Time travellers
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    - USS Intrepid II (Oberth class) personnel
+    - USS Lexington (NCC-1709) personnel
+    - USS Potemkin personnel
+    redirects_from:
+    - Nyota Uhuru
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        gender: female
+        species: Human
+        born: '2239'
+        father: Alhamisi Uhura
+        mother: M'Umbha Uhura
+        sibling(s): Malcolm Uhura, Uaekundu Uhura aka Samara Uhura
+        marital status: single
+        affiliation: Federation, Starfleet
+        prevassign: CO, USS Hermes (NCC-10376)
+        assign: Starfleet Intelligence
+        rank: admiral
+        insignia: 110px|Uniform sleeve image.
+    sections:
+    - Biography
+    - Early life
+    - Starfleet Academy
+    - Starfleet career
+    - First post
+    - Aboard the Ahriman and Potemkin
+    - Aboard the Enterprise (NCC-1701)
+    - Return to Earth and the second five year mission
+    - Assignment to the Excelsior
+    - Assignment to the Enterprise (NCC-1701-A)
+    - Mission to the Quatrin system
+    - After the Enterprise
+    - Starfleet Intelligence
+    - Personal life
+    - Friendships and relationships
+    - Kimara Cretak
+    - Scott Heisenberg
+    - Curzon Dax
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Nyota Uhura", revision 976570
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/nyota-uhura.wiki

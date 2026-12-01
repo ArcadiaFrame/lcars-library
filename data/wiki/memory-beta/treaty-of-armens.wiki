@@ -1,0 +1,10 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Treaty of Armens", revision 562502. https://memory-beta.fandom.com/wiki/Treaty_of_Armens?oldid=562502
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Treaty of Armens''' was a diplomatic agreement between the [[Sheliak Corporate]] and the [[United Federation of Planets]] which set the border, along with a buffer zone, between the two powers. ({{n|TNG|The Buried Age}})
+
+It was drafted in the year [[2255]] and contained 500,000 words which took 372 Federation legal experts to draft. As part of the dictates of the treaty, several [[Class H]] worlds were ceded from the Federation to the [[Sheliak]]. The establishment of a Federation colony on [[Tau Cygna V]] in [[2270]] was a clear violation of the treaty and allowed the Sheliak to exercise their right to remove it in [[2366]]. ({{e|TNG|The Ensigns of Command}})
+
+{{stub}}
+[[Category:Treaties]]
+[[Category:Federation treaties]]

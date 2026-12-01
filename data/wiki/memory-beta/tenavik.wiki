@@ -1,0 +1,53 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Tenavik", revision 975984. https://memory-beta.fandom.com/wiki/Tenavik?oldid=975984
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{characterbox
+| type = kling
+| Image = tenavik 2411.jpg
+| Caption = Tenavik in [[2411]].
+| Name = Tenavik, Son of None
+| Species = [[Klingon]]
+| Gender = male
+| Hair Color = white 
+| Homeworld = [[Boreth]]
+| Born = [[2257]]
+| Temporal Displacement = accelerated aging
+| Affiliation = [[Clerics of Boreth]]
+| Mother = [[L'Rell]]
+| Father = [[Voq]]
+| Other Relatives = [[Ujilli]] (great uncle), [[T'Kuvma]] (kinsman), [[J'Ula]] (kinswoman), [[T'Klor]] (kinsman)
+| Occupation = [[monk]]
+| altimage = tenavik.png
+| altcaption = An adult Tenavik in late 2257.}}
+'''Tenavik, son of None''' was a [[Klingon]] man of the [[23rd century]]. He was the son of [[Voq]] and [[L'Rell]].
+
+==Biography==
+[[file:Tenavik & Pike.jpg|thumb|Tenavik showing {{USS|Discovery|NCC-1031}}'s Captain, [[Christopher Pike]] the [[time crystal]]s of [[Boreth]].]]
+Tenavik was conceived in [[2256]], shortly before his father underwent the ''[[ChoH'a']]'' to turn him into a sleeper agent with the identity of {{dis|Ash Tyler|Klingon}}. Upon learning of her pregnancy L'Rell had Tenavik gestated ''ex utero'', and the process was completed in [[2257]].
+
+After barely surviving a challenge to her authority by [[Kol-Sha]], L'Rell realized that her son would never be safe due to the Klingons seeking her position. L'Rell sent Tyler and their son away. Tyler took their as yet unnamed son to [[Boreth]], to be left in the care of the [[Clerics of Boreth|clerics]] running the [[Boreth Monastery|monastery]] located on that world. ({{e|DSC|Point of Light}}) 
+
+Due to the presence of time crystals at the monastery, time flowed differently for the child, who was named Tenavik. When [[Captain]] [[Christopher Pike]] went to the monastery a few weeks later, Tenavik appeared to him as an older Klingon priest. Tenavik guided Pike on his quest to obtain a time crystal, warning him that if he took a time crystal it would seal his fate. 
+
+Despite learning of [[the Menagerie|what awaited him]], Pike accepted the sacrifice he would someday make, and took the crystal. Before leaving Boreth, Tenavik gave Pike the badge of the Torchbearer which Tyler had given his son before beaming him down to Boreth, asking Pike to return it to his parents.
+
+Upon returning to the {{uSS|Discovery|NCC-1031}}, Pike informed L'Rell and Tyler that he had seen their son, and gave them the badge Tenavik had given him. The couple agreed that Tenavik was a good name for their child, and were happy to know that their son was where he belonged. ({{e|DSC|Through the Valley of Shadows}})
+
+When meeting [[Matriarch]] [[J'Ula]] in the [[year]] [[2411]], Tenavik identified himself as Tenavik, son of Voq, formerly a [[son of none]], and related to [[House Mo'Kai]]. ({{sTO|sub=House Reborn|Knowledge is Power}})
+
+==Appendices==
+===Appearances and references===
+====Appearances====
+* {{e|DSC|Point of Light}}
+* {{e|DSC|Through the Valley of Shadows}}
+* {{stt}}
+* {{sTO|sub=House Reborn|Knowledge is Power}}
+
+===External links===
+* {{memoryalpha}}
+* {{stowiki}}
+* {{sttimelineswiki}}
+
+[[category:klingons]]
+[[category:religious leaders‎]]
+[[category:time travellers]]

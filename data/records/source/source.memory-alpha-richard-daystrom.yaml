@@ -1,0 +1,61 @@
+id: source.memory-alpha-richard-daystrom
+type: source
+title: 'Memory Alpha: Richard Daystrom'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-richard-daystrom
+    revision_id: 3522314
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Richard Daystrom
+    url: https://memory-alpha.fandom.com/wiki/Richard_Daystrom
+    revision_id: 3522314
+    retrieved: '2026-12-01'
+    pageid: 5597
+    timestamp: '2026-10-22T00:26:27Z'
+    categories:
+    - Humans
+    - Scientists
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: United Federation of Planets
+        occupation: Doctor of Computer Science; Inventor
+        status: Committed to a rehabilitation facility
+        datestatus: '2268'
+        born: '2219'
+        actor: William Marshall
+    sections:
+    - A storied career
+    - Breakdown
+    - Legacy
+    - See also
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Richard Daystrom", revision 3522314
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/richard-daystrom.wiki

@@ -1,0 +1,77 @@
+id: source.memory-beta-talos-iv
+type: source
+title: 'Memory Beta: Talos IV'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-talos-iv
+    revision_id: 951719
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Talos IV
+    url: https://memory-beta.fandom.com/wiki/Talos_IV
+    revision_id: 951719
+    retrieved: '2026-12-01'
+    pageid: 8672
+    timestamp: '2025-12-02T21:54:45Z'
+    categories:
+    - Alpha Quadrant planets
+    - Fourth planets
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Planets
+    - Talos IV
+    redirects_from:
+    - Clesik
+    infobox:
+      template: planetInfobox
+      fields:
+        bodytype: planet
+        planet name: Talos IV
+        alternate name: Clesik
+        classification: class M planet
+        affiliation: nonaligned, and quarantined
+        location: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant
+        moons: Mone, Toh
+        gravity: 0.71 G
+        species: Talosian
+        warp: c. 500,000 years ago
+        population: 10 million (2280s)
+    sections:
+    - History
+    - Locations
+    - Appendices
+    - Connections
+    - Background
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Talos IV", revision 951719
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/talos-iv.wiki

@@ -1,0 +1,75 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Babel", revision 929181. https://memory-beta.fandom.com/wiki/Babel?oldid=929181
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+:{{Youmay|planet Babel|[[Babel (episode)]]}}
+{{planetInfobox
+| type = fed
+| Bodytype = planetoid
+| Planet Name = Babel
+| Image = babel and moons.jpg
+| Caption = Babel and its largest [[moon]]s.
+| Alternate name = Wolf 424 XII
+| Classification = [[class D planet]]
+| Affiliation = [[Federation]]
+| Location = [[Wolf 424]], [[Beta Quadrant]]
+| Icon1 = {{iconUFP|later23rd}} {{icon|betaQuadrant.jpg|Beta Quadrant}}
+| Moons = 8, including [[Ba]], [[Ruim]], {{dis|Zion|moon}}
+| Gravity = 0.77 [[G]]
+| Diameter = 8700 [[kilometer]]s
+| Equatorial circumference = 12,500 [[kilometer]]s
+| Length of day = 18 [[hour]]s
+| land mass = 90% 
+| altimage = Babel surface cities.jpg
+| altcaption = Babel in [[2263]] of the [[Kelvin timeline]].
+}}
+'''Babel''' was a [[planetoid]] in the [[Wolf 424]] [[star]] [[system]] which served as a neutral site for many [[diplomacy|diplomatic]] talks and other events between powers of the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s. ({{rpg|FASA RPG|The Federation}})
+
+==Specifics==
+[[file:Babel surface.jpg|thumb|Surface features.]]
+It was unnamed until [[2154]], when a conference between the [[United Earth]], [[Confederacy of Vulcan]], [[Andorian Empire]], and [[United Planets of Tellar]] was held there, under the code name "Babel", a name derived from the [[Bible|biblical]] story. ({{n|ST|sub=Myriad Universes|A Less Perfect Union}})
+
+Babel served as the home of a part of the [[Federation Council]], as well as being the location of the [[Babel Station]]. ({{n|TOS|Vulcan!}})
+
+Outside Babel Station was an esplanade where a variety of commerce was conducted. Weapons were not allowed to be carried by visitors and delegates to Babel and Babel Station. ({{c|ST|Alien Spotlight: Orions}})
+
+Babel's three largest [[moon]]s were named [[Ba]], [[Ruim]], and {{dis|Zion|moon}}. ({{r|ST|Star Trek Maps}})
+
+==History==
+In the [[18th century]], Babel was host to the [[Ramatis Choral Debates]]. ({{n|ST|sub=Myriad Universes|A Less Perfect Union}})
+
+The first [[Babel Interplanetary Conference]] was held in the year [[2087]]. ({{r|ST|Spaceflight Chronology}}, {{n|TOS|Strangers from the Sky}})
+
+''Circa'' [[2264]], a conference and diplomatic function was held there, and attended by the newly promoted [[Fleet Captain]] [[Christopher Pike]], [[Tellarite]] [[Administrator]] [[Muso]], [[Vulcan]] [[Undersecretary for Agricultural Affairs]] [[Sorak (Undersecretary)|Sorak]], and [[Spence]], among others. Pike saved Muso from being killed by the [[Orion]] assassin [[Leata]], only to later learn of Muso's criminal activities. After a battle within the station, Muso was eventually arrested by Babel Station security after ordering Pike's death and attempting to kidnap Leata. ({{c|ST|Alien Spotlight: Orions}})
+
+A major conference was held on Babel in [[2267]] to consider the question of [[Coridan III]]'s admission into the [[United Federation of Planets]]. [[Ambassador]] [[Sarek]] played a key role in overseeing this process. ({{e|TOS|Journey to Babel}}; {{e|TNG|{{ed|Sarek}}}})
+
+In [[2268]], the {{USS|Enterprise|NCC-1701}} sent a message for the [[Federation Council]] to Babel. ({{n|TOS|Vulcan!}}) 
+
+By the [[2280s]], the planetoid was used as a site for peace negotiations between the Federation and the [[Klingon Empire]]. [[Ambassador]] [[Robert Fox]] was dispatched to the world in order to meet his [[Klingon]] counterpart {{dis|Kalor|Ambassador}} so that a peace could be formed between the two powers. ({{c|TOS|Who Is... Enigma?}})
+
+===Kelvin timeline===
+In [[2263]], a {{kt|Babel Conference|conference}} was held between numerous representatives of the Federation and the [[Romulan]] [[Romulan Star Empire|Empire]]. ({{c|TOS|sub=Boldly Go|{{a|Boldly Go, Issue 7|Issue 7}}}})
+
+At some point a new cultural heritage center on Babel exhibited on the history of the [[Vulcan-Andorian conflict]].  ({{fltCmd}}: ''Against Adversity'')
+
+===Other alternate realities===
+In one [[alternate timeline]] where [[Terra Prime]] halted the creation of the [[Coalition of Planets]], Babel became the site of the creation of the [[Interstellar Coalition]] in [[2161]]. Later, in [[2264]], it was the site for talks to consider Earth's admission into the Coalition. ({{n|ST|sub=Myriad Universes|A Less Perfect Union}})
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2265-2270)}}
+{{nCC-1701 planets (2273-2285)}}
+{{federation associate members}}
+{{endeavour planets}}
+
+===References===
+* {{rpg|FASA RPG|The Federation}}
+* {{g|ST|Klingon Academy}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:planets]]
+[[category:twelfth planets]]
+[[category:beta Quadrant planets]]
+[[category:federation worlds]]

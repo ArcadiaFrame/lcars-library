@@ -58,15 +58,18 @@ data:
   links:
     resolved:
     - class.constitution
+    - event.klingon-war
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
     - person.christine-chapel
     - person.christopher-pike
+    - person.eddie-leslie
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.giotto
     - person.james-t-kirk
+    - person.john-kyle
     - person.joseph-m-benga
     - person.lee-kelso
     - person.leonard-mccoy
@@ -75,6 +78,8 @@ data:
     - person.richard-daystrom
     - person.spock
     - person.t-pring
+    - person.vinci-desalle
+    - ship.farragut
     - species.human
     - species.vulcan
     - system.sol
@@ -207,7 +212,6 @@ data:
     - Distress call
     - La'An Noonien-Singh
     - Cajitar IV
-    - Federation-Klingon War (2256-57)
     - Warp core breach
     - Cajitar system
     - False flag
@@ -279,4 +283,4 @@ data:
     - Neural dampener
     - Euthanasia
     - Star
-  review_notes: 'Wiki disambiguation page: make a disambig.* record rather than merging.'
+    - Documentary

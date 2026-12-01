@@ -1,0 +1,108 @@
+id: source.memory-beta-saru
+type: source
+title: 'Memory Beta: Saru'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-saru
+    revision_id: 980877
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Saru
+    url: https://memory-beta.fandom.com/wiki/Saru
+    revision_id: 980877
+    retrieved: '2026-12-01'
+    pageid: 112980
+    timestamp: '2026-10-27T00:33:40Z'
+    categories:
+    - Federation ambassadors
+    - Kelpiens
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Starfleet Medal of Honor recipients
+    - Starfleet admirals
+    - Starfleet chief science officers
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet flag officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (32nd century)
+    - Starfleet science officers
+    - Starfleet sciences personnel
+    - Time travellers
+    - USS Discovery personnel
+    - USS Shenzhou personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Kelpien
+        gender: male
+        affiliation: Federation, Starfleet; Kelpien-Ba'ul Alliance, Kaminar High Council
+        occupation: Starfleet officer/Ambassador
+        prevassign: CO, USS Discovery
+        assign: XO, USS Discovery
+        rank: captain
+        insignia: ''
+        father: Aradar
+        sibling(s): Siranna
+        homeworld: Kaminar
+        temporal displacement: 2258-3189
+        office: Village/Kaminar High Council Member
+        inoffice: '3190'
+        spouse(s): T'Rina
+        other relatives: Su'Kal (legal ward)
+    sections:
+    - Biography
+    - USS Shenzhou
+    - USS Discovery
+    - Under Pike
+    - Captain of the Discovery
+    - Search for and return to the Federation
+    - Alternate realities
+    - Service record
+    - Appendices
+    - Connections
+    - Appearances
+    - '2239'
+    - '2255'
+    - '2256'
+    - '2257'
+    - '2258'
+    - '3189'
+    - '3190'
+    - '3191'
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Saru", revision 980877
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/saru.wiki

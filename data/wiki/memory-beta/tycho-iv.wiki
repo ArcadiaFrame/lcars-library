@@ -1,0 +1,54 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Tycho IV", revision 863083. https://memory-beta.fandom.com/wiki/Tycho_IV?oldid=863083
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+{{planetInfobox
+| Planet Name = Tycho IV{{bsmall|Tychos IV}}
+| Bodytype = [[planet]]
+| Icon1 = {{icon|alphabetasym.jpg|the galaxy's Alpha and Beta Quadrants}}
+| Location = [[Tycho]] [[star]] [[system]], [[treaty boundary quadrant|treaty boundary]] [[quadrant 1]], {{quadrantAB}}
+| Alternate name = Tychos IV
+| Image = tycho IV crater.jpg
+| Caption = Tycho IV crater.
+| altimage = tycho IV map.jpg
+| altcaption = Tycho IV map.
+}}
+'''Tycho IV''' (or '''Tychos IV''') was a [[planet]] located somewhere in the [[space]] of {{quadrantAB}}s, the [[fourth planet]] in [[orbit]] of the [[Tycho]] [[star]] [[system]].
+
+==History and specifics==
+Amongst the many [[element]]s or [[matter]] that have been detected on the planet include [[dikironium]], [[dilithium]], and [[dioramium]]. ({{c|TOS|The Ashes of Eden}})
+
+In the [[year]] [[2257]], the planet was visited by the {{class|Constitution}} [[Federation]] [[starship]], {{uSS|Farragut|NCC-1647}}. While [[landing party|landing parties]] were surveying the planet, they were attacked by a [[dikironium cloud creature]]. Following this attack the creature proceeded into space and entered the ''Farragut'', where it killed 200 crewmembers, including [[Captain]] [[stephen Garrovick (I)|Garrovick]].
+
+For many years, [[James T. Kirk]] believed that, had he not hesitated in firing [[phaser]]s at the creature before it entered the ship, that all their lives could be saved. However, it was revealed in [[2268]] during an encounter between the creature and the [[Starfleet]] ship {{uSS|Enterprise|NCC-1701}}, that the creature was impervious to [[phaser]] fire. ({{e|TOS|Obsession}}, {{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}})
+
+It was a case of {{dis|poet|profession}}ic justice when the creature was destroyed by Kirk on the planet in [[2268]] with a large [[antimatter|antimatter device]] which was detonated when the creature tried to attack it. ({{e|TOS|Obsession}})
+
+:''The {{nc|TOS|The Ashes of Eden}} presents a simulation of an alternate mission to Tycho IV in a different manner than what was described in ''My Brother's Keeper'': ''Constitution''. In this version, Kirk and [[Androvar Drake]] beamed down to the planet to locate the creature, and after hesitating to fire, the creature proceeded to destroy the ''Farragut''. {{ss|TOS|sub=The New Voyages|Ni Var}} called the world "Tychos IV".''
+
+==Locations==
+:[[Brugann Seeding Project]] • [[The Crater]] • [[Kirk's Range]] • [[Polar Sea]] • [[Sirel Terraforming]] • [[Torshunn Sea]] • [[Volcanic Hills]] • [[Vronlarr Sea]] • [[Xomlat Terraforming]]
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2265-2270)}}
+{{farragut planets}}
+
+===References===
+* {{en|TOS|sub=Star Trek 9|Obsession}}
+* {{ss|TOS|sub=The New Voyages|Ni Var}}
+* {{n|TOS|Crisis on Centaurus}}
+* {{c|TOS|... The Only Good Klingon...}}
+* {{c|TOS|The Ashes of Eden}}
+* {{n|TOS|The Ashes of Eden}}
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}}
+* {{rpg|Decipher RPG|Worlds}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Tycho 04}}
+[[category:planets]]
+[[category:alpha and Beta Quadrant planets]]
+[[category:fourth planets]]
+[[category:quadrant 1 planets]]

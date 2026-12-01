@@ -1,0 +1,446 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Christine Chapel", revision 3515291. https://memory-alpha.fandom.com/wiki/Christine_Chapel?oldid=3515291
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+{{Spoiler SNW}}
+{{sidebar individual
+|tab           = 2286
+|image         = Christine Chapel, 2286.jpg
+|caption       = Commander Chapel in 2286
+|tab2          = 2270s
+|image2        = Christine Chapel 2271.jpg
+|caption2      = Commander Chapel in the 2270s
+|tab3          = 2266
+|image3        = Christine Chapel, 2266.jpg
+|caption3      = Nurse Chapel in 2266
+|tab4          = 2259
+|image4        = Christine Chapel, 2259.jpg
+|caption4      = Nurse Chapel in 2259
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Commander]]
+|occupation    = [[Doctor]]<br>[[Officer]]
+|serial number = [[Serial number|NI-596 MT21Z]]
+|status        = Active
+|datestatus    = 2286
+|mother        = [[Unnamed individuals (23rd century)#Christine Chapel's mother|Chapel's mother]]
+|pet           = {{dis|Milo|dog}} ([[dog]])
+|actor         = [[Majel Barrett]]<br>[[Jess Bush]]
+}}
+{{alt disambiguation}}
+{{aquote|I am a nurse first, Doctor McCoy, and a member of the crew of the ''Enterprise'' second.|Christine Chapel|2268|For the World is Hollow and I Have Touched the Sky}}
+'''Christine Chapel''' was a [[female]] [[Human]] [[Starfleet]] [[officer]] who lived during the [[23rd century]]. She served in the [[medical department]], a subsection of the [[sciences division]], aboard the {{USS|Enterprise|NCC-1701}} from the late [[2250s]] to the [[2270s]], before later serving at [[Starfleet Headquarters]] during the [[2280s]].
+
+== Early life and career ==
+As a child, Chapel owned a [[Malamute]] [[dog]] named {{dis|Milo|dog}}, who "may or may not have" bitten a [[Chapel's tormentor 001|girl]] who once called her stupid. ({{SNW|Spock Amok}})
+
+Her [[Unnamed Humans (23rd century)#Chapel's mother|mother]] called her "Chrissy". ({{SNW|Wedding Bell Blues}})
+
+Chapel once served on the {{USS|Farragut|NCC-1647}}, a ship that her future commanding officer [[James T. Kirk]] was also posted to at one time. ({{SNW|Memento Mori|A Quality of Mercy}}; {{TOS|Obsession}})
+{{bginfo|It is unclear if this was before, during, or after the Klingon War.}}
+
+=== Klingon War ===
+[[File:Christine Chapel, 2250s.png|thumb|left|Nurse Chapel during the Klingon War]]
+Chapel participated in the [[Klingon War]], as a combat nurse. ({{SNW|The Broken Circle}})
+
+At one point during the war, Chapel traveled to [[J'Gal]] aboard [[shuttlecraft 12648]], where she was assigned as [[head nurse]] in the [[Mobile Combat Surgical Unit]]. While there, she worked alongside future ''Enterprise'' crewmate Dr. [[Joseph M'Benga]]. ({{SNW|Under the Cloak of War}})
+
+At another point during the war, Chapel was briefly stationed at the [[hospital]] on [[Yrti]]. When [[Starfleet]] launched an offensive on the planet and suffered heavy casualties, the hospital [[operating room]] was destroyed and the staff were forced to conduct [[triage]] and [[surgery|surgeries]] in the [[mess hall]]. Thereafter, Chapel hated eating in mess halls. ({{SNW|The Griffin Incident}})
+
+=== Nurse aboard the USS ''Enterprise'' ===
+[[File:Christine Chapel, 2259.png|thumb|Nurse Christine Chapel in early 2259]]
+In [[2259]], Chapel was working with the [[Stanford Morehouse Epigenetic Project]]. She took part in a civilian exchange program, which saw her assigned to the {{USS|Enterprise|NCC-1701}}, where she served as a [[nurse]] under [[CMO]] [[Joseph M'Benga]]. In the early days of her assignment, she met many of her future shipmates and friends for the first time, including Captain [[Christopher Pike]], [[Nyota Uhura]] and [[Spock]].
+
+On the ''Enterprise'''s first mission with Chapel onboard, Chapel used her expertise from the Stanford Morehouse Epigenetic Project to craft an experimental serum that would temporarily alter parts of the away team's genome, resulting in the outward physiological appearance of the local [[Kiley]] species. Later, during the same mission, she hunted down a Kiley who had been beamed aboard, but managed to escape sickbay. ({{SNW|Strange New Worlds}})
+
+During the ''Enterprise''{{'}}s mission to the [[Persephone system]], Chapel attended a dinner in Captain Pike's [[cabin]]. Soon after, Chapel medically prepared an away team consisting of [[Lieutenant Junior Grade]] [[George Samuel Kirk]], [[Lieutenant]]s Spock and [[La'An Noonien-Singh]], and [[Cadet]] Uhura, by inoculating them with a [[hypospray]] to prevent them from being exposed to [[cosmic ray]]s. Chapel warned that her actions would only be able to protect them for two hours. After the away team beamed back to the ''Enterprise'', she entered the [[transporter room]] to help the injured Lieutenant Kirk. ({{SNW|Children of the Comet}})
+
+[[File:Christine Chapel attending light virus victim.jpg|thumb|Chapel treating the light virus]]
+When the ''Enterprise'' investigated [[Hetemit IX]], the away team inadvertently brought a [[light virus]] back with them to the ship. Chapel took part in the medical response to the outbreak, including caring for the incapacitated, and [[contact tracing]]. Chapel was eventually able to synthesize a cure using chimeric [[antibody|antibodies]] that had been generated in La'An. ({{SNW|Ghosts of Illyria}})
+
+For 2259's [[Starfleet Remembrance Day]], Chapel wore a pin commemorating her fallen shipmates from a pervious posting, the {{USS|Farragut|NCC-1647}}. Not long after the holiday, the ''Enterprise'' was damaged in an attack from a [[Gorn]] vessel, rendering many sickbay systems offline. Dr. M'Benga recalled Chapel had expressed interest in "archeological medicine", and asked if she can perform an ancient technique - medical stitches - which she and M'Benga used to stabilize the critically wounded Una Chin-Riley. ({{SNW|Memento Mori}})
+
+During shore leave on [[Starbase 1]], Chapel broke up with Lieutenant [[Dever]], who she had been in a relationship with. She supported Spock during his relationship problems with his fiancé [[T'Pring]], and after Spock and T'Pring switch minds during a botched Vulcan soul-sharing ritual, assisted both of them in maneuvering though obligations they both had to fulfill. ({{SNW|Spock Amok}})
+
+During a mission to the [[Majalan system]], Chapel gave medical care to the [[First Servant]] of [[Majalis]]. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+
+When the USS ''Enterprise'' was hosting "Dr. [[Aspen]]", Chapel was one of the senior staff invited to dinner with Captain Pike and "Aspen".  Shortly after, the ''Enterprise'' was boarded by pirates. Chapel hid in the [[Jefferies tube]]s, evaded capture and managed to overpower some of the pirates when she was discovered. However, together with Spock, she was ultimately captured by the pirate Captain {{dis|Angel|Captain}}, who sought the release of their lover [[Sybok]] from the [[Ankeshtan K'til|Ankeshtan K'til Retreat]] by using Spock as leverage. He and Chapel foiled Angel's plans by pretending to be in love with each other, and Spock temporarily ending his betrothal to T'Pring. ({{SNW|The Serene Squall}})
+
+When an {{dis|Debra|entity| alien consciousness}} from the [[Jonisian Nebula]] brought the [[fairy tale]] ''[[The Kingdom of Elysian]]'' to life on the ''Enterprise'', Chapel was used for the character of Lady Audrey, a healer. She didn't remember the events after the ship was returned to normal. ({{SNW|The Elysian Kingdom}})
+
+When the ''Enterprise'' responded to the {{USS|Peregrine}} [[distress call]], Chapel was part of the away team to the downed starship. Chapel detected Gorn eggs inside one of the survivors, [[Buckley]], and witnessed the infection kill him. After [[Hemmer]] was infected as well, Chapel suggested various experimental treatments to possibly save him, but instead, Hemmer opted for suicide. ({{SNW|All Those Who Wander}}) 
+
+Later that year, Chapel was thinking about applying to the [[Fellowship of Archaeological Medicine]]. If selected, she would be stationed on [[Vulcan]] for three [[month]]s. She was initially denied the fellowship, but kept applying until she was eventually accepted. ({{SNW|The Broken Circle|Charades|Subspace Rhapsody}})
+
+When a distress call from La'An Noonien-Singh was received, but a follow-up mission was rejected by Starfleet, Chapel assisted Acting Captain Spock in stealing the ''Enterprise''. After arriving at [[Cajitar IV]], Chapel joined the away team, and began providing medical assistance to some of the residents. While working, Chapel and M'Benga were captured, and taken to the reconstructed [[NCC-1279]]. To escape, Chapel and M'Benga ingested [[Protocol 12]], and fought their way out, as the ship launched. Above Cajitar IV, the pair managed to send a message to ''Enterprise'' telling them to destroy the commandeered ship, and to avoid being destroyed with it, vented themselves out into space. They were beamed aboard the ''Enterprise'' almost immediately, and Chapel received medial attention. ({{SNW|The Broken Circle}})
+
+On a mission to [[Rigel VII]], the crew began losing their memories. Chapel detected the causal neural blockages in Uhura, and came up with the idea that it may have been cause by exotic radiation, which proved accurate. Though Chapel lost her memories due to the effects, they returned when Spock developed a specialized shield harmonic to protect the ship. ({{SNW|Among the Lotus Eaters}})
+
+When Spock was rendered fully human by the [[Kerkhovian]]s, Chapel put in substantial amounts of work trying to come up with a treatment that would restore Spock to his former self. After running out of time and ideas, Chapel convinced Erica Ortegas to take a her in a shuttle to try to make contact with the Kerkhovians again, which proved successful. Chapel was then able to prepare a hypospray wiht a serum that would revert Spock back to his original form. After Spock ended his relationship with T'Pring, Chapel and Spock confessed their feelings for one another. ({{SNW|Charades}})
+
+[[File:Christine Chapel, two-dimensional.jpg|thumb|Under the influence of an Orion hurricane at Pike's birthday]]
+When the Enterprise picked up a wayward time-traveling Starfleet officer - [[Brad Boimler]] - from [[Krulmuth-B]], Chapel teased Boimler, and she and Ortegas took his idea to throw Captain Pike a birthday party. Shortly after, questions from Boimler indicated to her that her new relationship with Spock would not last. At Pike's birthday party, Chapel enjoyed an authentic [[Orion hurricane]], which caused the sensation of feeling two-dimensional. ({{SNW|Those Old Scientists}})
+
+When the ''Enterprise'' hosted Ambassador [[Dak'Rah]], Chapel was deeply unnerved by his presence, as she recalled the atrocities commited under his command on J'Gal, one of the locations she served during the [[Federation-Klingon War (2256-57)|Klingon War]]. Chapel and Dr. M'Benga, who had also been stationed at J'Gal, reassured and supported each other during Dak'Rah's stay. After M'Benga killed Dak'Rah, supposedly in self-defense, Chapel backed up his story to Pike and [[Lieutenant]] [[La'An Noonien-Singh]], despite not having seen the whole altercation. ({{SNW|Under the Cloak of War}})
+
+[[File:Enterprise crew musical finish.jpg|thumb|Chapel sings with the crew]]
+Chapel was accepted to the Fellowship of Archaeological Medicine while the ''Enterprise'' was experiencing the effects of a [[quantum uncertainty field]], leading to her [[I'm Ready|singing a song about it]]. Chapel later took part in the final group number, which brought an end to the phenomenon. ({{SNW|Subspace Rhapsody}})
+
+=== Training with Roger Korby ===
+[[File:Chapel on the Cayuga.png|thumb|Chapel aboard the USS ''Cayuga'' during the Parnassus Beta incident]]
+Chapel applied to study under [[Roger Korby]] in late 2259. Her application was accepted, and she subsequently left the ''Enterprise'', briefly traveling aboard the {{USS|Cayuga}}. However, the ''Cayuga'' was destroyed by the [[Gorn]] at [[Parnassus Beta]]. Chapel managed to survive the ship's destruction and aided Spock in killing a Gorn and crashing the wrecked ''Cayuga'' saucer section into a Gorn tower on the planet. After returning to the ''Enterprise'', Chapel attempted to treat Captain [[Marie Batel]] who had been infected with Gorn eggs, and she and Spock managed to come up with a treatment that saved her life, though it was not a complete cure. ({{SNW|Subspace Rhapsody|Hegemony|Hegemony, Part II}})
+
+Soon after, Chapel began the fellowship with Korby. Chapel and Korby rapidly fell for each other, and after a romantic night on [[Mount Caleb]] on [[Vadia IX]], they began dating. During this time, she also became well acquainted with Dr. {{dis|Brown|23rd century}}, Dr. Korby's [[assistant]], whom she [[nickname|affectionately called]] "[[Brownie]]". ({{SNW|Wedding Bell Blues}}; {{TOS|What Are Little Girls Made Of?}})
+
+Chapel and Korby together went to the [[Federation Day]] Centennial celebrations at Starbase 1, where the ''Enterprise'' was also berthed. She was greeted at the transporter by Spock, who was not fully aware their relationship had ended. Chapel and Korby later joined her ''Enterprise'' friends for drinks, where she introduced them to her new partner.
+[[File:Spock-Chapel wedding.png|thumb|Spock and Chapel exchange vows]]
+Overnight, [[Trelane]] altered reality. The next morning, Chapel woke up in bed with Spock, both believing to be in love with, and engaged to, the other. Their wedding rehearsal was later that day, with the wedding set for the day after. Chapel's mind was only returned to reality during the actual wedding vows, when Spock referenced an emotional moment between her and Korby. After Trelane stopped interfering and departed, she took part in the subsequent Centennial festivities. ({{SNW|Wedding Bell Blues}})
+
+=== Further service under Pike ===
+Once again serving aboard the ''Enterprise'', Chapel assisted Dr. M'Benga in researching the [[chimera blossom]]s of [[Kenfori]], as a possible cure for Captain Batel's Gorn egg infection. She continued caring for Batel while Dr. M'Benga went on an away mission to retrieve the flowers, including prescribing a Vulcan [[mind meld]] to help Batel manage her pain. ({{SNW|Shuttle to Kenfori}})
+
+The ''Enterprise'' hosted Dr Korby, with the goal of using the ship's resources to assist him in an archeological dig on [[Vadia IX]]. Chapel used this as an opportunity to spend more time with Korby, and joined his archeological team down on the planet. During hte expedition, Chapel placed her hand into an receptacle in an ancient temple, where it took her blood to allow her - and the dig team with her - to enter the temple. After the team realized Chapel's biosignature was tied to temple access, Chapel took point on the expedition, navigating several challenges, and leading the team to escape. ({{SNW|Through the Lens of Time}})
+
+The ''Enterprise'' came to the rescue of the {{USS|Farragut|NCC-1647}}, which had been heavily damaged by a planet mysteriously exploding. Upon arriving on the ''Farragut'', Chapel took charge as acting chief medical officer. Chapel later assisted Spock and Kirk in brainstorming ideas for how to reach the ''Enterprise'' to give assistance. ({{SNW|The Sehlat Who Ate Its Tail}})
+
+Later that year, Chapel, along with Pike, Uhura, and La'An all took part in a mission to [[Tezaar]] to repair a reactor that the Vulcans had left there several hundred years ago. This was at the request of the Vulcan government, who had aided the [[Tezaarian]]s back during a time when they were more willing to make contact with pre-warp civilizations. For the mission, Chapel and the other human members of the team were temporarily transformed into Vulcans with Kerkhovian serum so they could beam down to fix the reactor without being detected by the Tezaarians. They were able to quickly repair the reactor after arrival but the cure was ineffective. Chapel soon realized that the Kerkhovian cure's formulation was incorrect and used her enhanced Vulcan abilities to create a corrected cure. But by then Chapel and the others decided they wanted to remain Vulcans because it was "logical."  Working with [[Doug]] &ndash; a Vulcan expert on katras Spock was able to get through to Chapel and the others and convince them to take the cure to become human again. ({{SNW|Four-and-a-Half Vulcans}})
+
+In [[2262]], the ''Enterprise'' was observing an [[interstellar squall]], during which the ship and its crew - including Chapel - were transported [[65 million years ago|65 million years into the past]], where she learned the true history of [[Mars]], the [[Dol'drm]], and the [[Chicxulub asteroid]]. While there, Chapel defended the Federation and its ideals to {{dis|Martian|prehistoric}} Commander [[Cassell]]. After returning back to her home time, Chapel, along with the rest of the crew, were instructed to keep the knowledge they had learned about the past a secret. ({{SNW|Valles Marineris}})
+
+After Spock was rescued from the {{USS|Griffin}}, Chapel provided him [[house call]]s in his quarters to repair his injuries. During the last of these house calls, Chapel commiserated with Spock about traumatizing events, sharing her experiences on Yrti during the war. ({{SNW|The Griffin Incident}})
+
+The ''Enterprise'' was assigned to host and mediate peace talks regarding the [[Rodaxian]] [[civil war]]. Recent events had left the crew - including Chapel - highly stressed, and the decision was made that shore leave was required. On the ''Enterprise''s path was the resort world [[Cesnar]], known for its intoxicating atmosphere, which Chapel highly recommended. While at the resort, Chapel became obsessed with [[bingo]], and became disruptive enough that the proprietor, [[Dendru]], had to ask some of her shipmates for assistance managing her. Montgomery Scott and Erica Ortegas wound up dragging her out of the bingo hall by force. Upon returning to the ''Enterprise'', Chapel attended the peace talks. ({{SNW|Human Best Friend}})
+
+At some point, Chapel was contacted by someone she knew who was serving aboard the {{USS|Yang|23rd century}}. Chapel learned the ''Yang'' had made an unsanctioned crossing into [[Klingon space]] to answer a [[distress call]], which was detected and recorded by the [[Angelo-1]] [[probe]]. Chapel was asked to destroy the evidence, to protect the careers of those involved, which Chapel agreed to. When the ''Enterprise'' was sent to retrieve the probe, Chapel tampered with the transporter, resulting in the relevant data chip being wiped. After La'An Noonien-Singh discovered Chapel's actions, Chapel asked La'An not report her, and La'An agreed to withhold her findings. ({{SNW|A Case of Chiaroscuro}})
+
+Chapel learned that M'Benga was considering leaving the ''Enterprise'' and considered following suit. M'Benga chastised Chapel for always having one foot out the door, having never requested anything more than a temporary duty assignment. When the ship fell into a [[slipstream wormhole]], M'Benga was nearly bisected by a lab table and Chapel refused to abandon him. Chapel figured out a way to save her friend and the ship with [[strong force neutrino]]s, rewriting the laws of physics in the process. Afterwards, Chapel requested a permanent duty assignment on the ''Enterprise''. ({{SNW|Off-Hour}})
+
+Chapel became [[engagement|engaged]] to Roger Korby by [[2263]]. ({{SNW|Tomorrow's Enterprise}})
+
+== Starfleet career ==
+[[File:Identification card, Christine Chapel.jpg|thumb|left|Chapel's Starfleet [[identification card]] in 2269]]
+Following her [[fiancé]]'s disappearance on the [[planet]] [[Exo III]] around [[2261]], she abandoned a [[career]] in [[bio-research]] for a position in [[Starfleet]] in the hopes that a [[deep space assignment]] would one day reunite her with Korby. ({{TOS|What Are Little Girls Made Of?}})
+
+By [[2266]], Chapel had officially joined [[Starfleet]]. Her [[serial number]] was NI-596 MT21Z. ({{TAS|Mudd's Passion}}; {{TOS|What Are Little Girls Made Of?}})
+
+=== Kirk's Captaincy ===
+[[File:Christine Chapel, 2266.jpg|thumb|Christine Chapel in 2266]]
+Chapel was once again assigned to the ''Enterprise'', when it was under Captain James T. Kirk from 2263 to [[2270]], where she served directly under chief medical officer [[Phil_Boyce]] and then [[Leonard McCoy]]. ({{e|Tomorrow's Enterprise}}, {{TOS|What Are Little Girls Made Of?}})
+{{pna-incomplete}}
+
+==== 2266 ====
+[[File:Chapel assisting McCoy.jpg|thumb|left|Chapel assisting McCoy]]
+During her first year, she assisted McCoy with [[Joe Tormolen]]'s ultimately unsuccessful [[surgery]] to repair a damaged [[intestine]], pronouncing him dead. ({{TOS|The Naked Time}})
+
+On [[stardate]] 2712.4, the ''Enterprise'' reached Exo III. Korby was found, exploring and exploiting a sophisticated [[android]] manufacturing technology, the legacy of a long-dead civilization. Korby had replaced his own damaged body, transplanting his personality into an android replica, and had built himself a beautiful companion, [[Andrea]]. After exhibiting his madness, the {{dis|Roger Korby|android|android Korby}} was destroyed. Initially, Chapel doubted if she should stay aboard, but she elected to remain with the ''Enterprise'' throughout the five-year mission. ({{TOS|What Are Little Girls Made Of?}})
+
+==== 2267 ====
+<!--missing "Operation -- Annihilate!" -->
+On stardate 3541.9, Chapel helped re-educate Lieutenant Uhura after the [[probe]] ''[[Nomad]]'' wiped the [[communications officer]]'s memories. ({{TOS|The Changeling}})
+
+By [[2267]], Chapel was sometimes called upon to help other doctors than McCoy, sometimes with him as the [[patient]]. She also often was supportive of Dr. McCoy, even when others questioned whether he could be entirely reliable.
+
+On stardate 3478.2, when Kirk, [[Spock]], McCoy, [[Montgomery Scott]], and Lieutenant [[Arlene Galway]] contracted a mysterious rapid-aging syndrome on the planet [[Gamma Hydra IV]] due to [[radiation]] left by a passing [[comet]], Chapel was called upon to help the visiting Dr. [[Janet Wallace]] in an effort to help comfort, if not cure, Kirk, Spock, McCoy, Scott, and Galway.
+
+Later, when Dr. McCoy, with Spock's help, figured out that it was increased [[adrenaline]] levels that had kept Ensign [[Pavel Chekov]] from developing the syndrome, Chapel instinctively knew that McCoy would be able to figure out an [[antidote]] for the rapid-aging syndrome in time to cure himself, Kirk, Spock, and Scott (Galway had already died). She stood up for McCoy even while that wisdom was questioned by Dr. Wallace and visiting [[Commodore]] [[Stocker]], but let it be known that Dr. Wallace could be of great assistance to her and McCoy. Sure enough, Chapel was proven correct out when McCoy did find the antidote in time to save himself, Kirk, Spock, and Scott.
+
+In a half-hearted attempt to mollify Pavel Chekov's disdain at having to submit to yet another round of medical tests, she assured him, "''This won't hurt. Much''." ({{TOS|The Deadly Years}})
+
+==== 2268 ====
+<!--missing "Journey to Babel"-->
+[[File:Chapel applying psychology.jpg|thumb|Applied psychology in action]]
+She cleverly made use of [[psychology]] (and [[deception]]) in a [[house call]] to [[Ensign]] [[David Garrovick|Garrovick]]'s [[quarters]] in [[2268]], attempting to encourage him to eat some dinner. Brandishing a [[record tape]], she claimed it contained McCoy's [[prescription]] to "eat", and assured him the doctor would feed him [[intravenous]]ly if he did not comply. In reality, the tape actually contained "[[A Survey on Cygnian Respiratory Diseases]]". When she returned it to a box on McCoy's desk, she did not go into details about her reasons for borrowing the tape. ({{TOS|Obsession}})
+
+<!--missing "The Immunity Syndrome"-->
+In 2268, though, there were times both when Dr. McCoy greatly confused Chapel, as well as when she was put into danger. On stardate 4657.5, Chapel was in the ''Enterprise'' [[sickbay]] when McCoy and the [[Kelvan]] [[Tomar]] brought in Spock from the surface of a [[class M]] planet where a [[landing party]] had met the Kelvans. McCoy told Chapel that Spock was close to dying, though she could tell that wasn't true. This was a ruse by both McCoy and Spock on Kirk's orders, because Kirk wanted them on the ship to help stop the Kelvans from taking the ship to the [[Andromeda Galaxy]], and Spock had put himself into a [[Vulcan]] trance to trick the Kelvans into thinking he was truly gravely ill. McCoy had to hint to Chapel to keep quiet. She did take the hint but remained confused. On stardate 4658.9, with the Kelvans still controlling the ''Enterprise'' to return to the Andromeda Galaxy, Dr. McCoy complained to Kirk that he had watched four of his best doctors and nurses, including Chapel, be neutralized and reduced into dehydrated [[Kelvan#Field projection|porous cuboctahedron solid]]s, the size of a Human fist, composed of their base minerals, which represented the "distilled" essences of their beings. The Kelvans considered them non-essential personnel. Chapel and the other doctors and nurses were reconstituted, after Kirk, Spock, McCoy and Scott, the only four not neutralized, regained control of the ''Enterprise''. ({{TOS|By Any Other Name}})
+
+<!--missing "Return to Tomorrow", "Elaan of Troyius", "The Paradise Syndrome", "The Enterprise Incident"-->
+On stardate 5029.5, when children from the [[Starnes Exploration Party]] were on board the ''Enterprise'', she cared for and entertained them, showing them how they could use [[card]]s to order any [[ice cream]] they wished from the ''Enterprise''{{'}}s [[food synthesizer]]s. She also was the first to notice how the children didn't cry for their recently deceased parents, and reported this observation to Dr. McCoy. ({{TOS|And the Children Shall Lead}})
+
+<!--missing "Spock's Brain"-->
+[[File:Mccoy and Chapel tend Kirk.jpg|thumb|Chapel and McCoy administer the tri-ox compound to Kirk, in the [[transporter room]] after Kirk was rescued from the ''Defiant''.]]
+On two separate occasions, Chapel displayed excellent skills as a lab assistant. On stardate 5693.2, she assisted Dr. McCoy in developing a diluted [[theragen]] derivative to cure mental degradation effects caused by an [[interphase]] as the ''Enterprise'' was passing through [[Tholian]] space. She also assisted McCoy by administering the cure throughout the ship and helping him, in the [[transporter room]], in administering the [[tri-ox compound]] to Kirk after he was beamed aboard from the {{USS|Defiant|NCC-1764}}. ({{TOS|The Tholian Web}})
+
+While serving as a nurse, Chapel considered her responsibilities as a member of the medical profession to supersede her role as a subordinate crew member on the ''Enterprise'', even to the point of disobeying an order from her superior, McCoy, whose welfare she was concerned about. ({{TOS|For the World is Hollow and I Have Touched the Sky}})
+
+On stardate 5710.5, Chapel assisted Spock and McCoy in synthesizing an agent to counteract hyper-acceleration effects of [[Scalosian]] water. ({{TOS|Wink of an Eye}})
+<!--missing "Let That Be Your Last Battlefield"-->
+
+==== 2269 ====
+<!--missing "The Lights of Zetar", "The Way to Eden", "Beyond the Farthest Star" -->
+By [[2269]] Chapel was [[promote]]d to the rank of [[lieutenant]], and held the position of [[head nurse]]. ({{TAS|Mudd's Passion}})
+{{Bginfo|In spite of being identified as a "lieutenant" in ''[[The Making of Star Trek]]'' (p. 254), which was released during the [[TOS Season 3|third season]], that rank was not stated nor depicted on-screen until several years later on ''The Animated Series'', by virtue of the lieutenant [[stripe]]s that were included on her uniform. This was later confirmed by her [[identification card]].}}
+
+On stardate 5483.7, when under the influence of the women of [[Planet Two]] of the [[Taurean system]], the male crew members of the ''Enterprise'' were incapacitated by the siren's song. Lieutenant Uhura took command of the vessel, and assigned Chapel as [[acting]] [[chief medical officer]]. They led an all-female landing party down to the planet's surface to rescue Captain Kirk, Spock, and Dr. McCoy. ({{TAS|The Lorelei Signal}})
+
+On stardate 5143.3, she informed McCoy that Captain Kirk wanted to know whether his examination of "{{dis|Carter Winston|impostor}}" was finished, adding that his fiancee [[Anne Nored]] was waiting to see him. ({{TAS|The Survivor}})
+
+<!-- missing "The Magicks of Megas-Tu" and "Mudd's Passion" -->
+On stardate 5577.5, after the ''Enterprise'' was struck by a flash of light coming from a planet in the [[Cepheus]] star system and the flash temporarily paralyzed the crew, the whole crew started shrinking to fingernail length, at 1/16th of an [[inch]] in height. On stardate 5577.6, Spock observed that Chapel's titanium bracelet was staying the same [[mass]], though their uniforms were shrinking at a proportional rate as their bodies. Spock hypothesized (correctly) that their {{dis|Starfleet uniform|mid 2260s-early 2270s|Starfleet uniforms}} were shrinking because they were made of an [[algae]]-based material known as [[xenylon]], and that biological and naturally made material objects were also shrinking, but not the ship itself or other totally man-made material objects.
+
+[[File:Chapel drowning.jpg|thumb|A shrunken Chapel drowning]]
+A short time later, after Lieutenant [[Hikaru Sulu|Sulu]] broke his right leg in a fall from the [[helm station]] on the [[bridge]] and was taken to sickbay by Kirk and Lieutenant [[Arex]], Chapel fretted that they couldn't use their [[bone-knitting laser]], as it was now too large. Chapel then had an idea that McCoy thought was a great idea: they could use a [[microscope laser]], which they used to heal the inner [[ear]], to do the surgery to reset and heal Sulu's leg. Chapel was proved correct about that, but &ndash; due to her shrinking size, while trying to bring the microscope laser from the medical cabinet &ndash; she tripped on a knitting needle that had also stayed the same size, fell into the sickbay's [[aquarium]], and nearly [[drown]]ed. Fortunately, Kirk was able to save her.
+
+Later, Chapel helped rescue mutant descendants of the [[Terra 10]] [[colony]] from the unstable planet they were located on and relocate them to a more stable planet. Along with the rest of the crew, she was returned to her normal height by use of the [[transporter]], which had saved the original [[molecule|molecular]] structure of each crew member in the [[pattern buffer]]s. ({{TAS|The Terratin Incident}})
+
+On stardate 5499.9, when Kirk and Spock mutated into water-breathers, Chapel assisted Dr. McCoy in reversing their mutations. ({{TAS|The Ambergris Element}})
+<!--missing ==== 2270 ====, "The Pirates of Orion", "Albatross" -->
+
+=== Chief medical officer of the USS ''Enterprise'' ===
+[[File:Christine Chapel 2271.jpg|thumb|Doctor Chapel in the 2270s]]
+During the early [[2270s]], Chapel earned her [[MD]] after completing a medical program, and was assigned to the [[refit]]ted ''Enterprise''.
+
+Upon the return of Dr. McCoy during the ''[[V'ger]]'' crisis, he explained to Kirk that he was "going to need a [[top nurse]], not a doctor who will argue every little diagnosis with me." Chapel later provided care to [[Pavel Chekov]], whose hands were burnt from a malfunctioning [[bridge]] [[console]]. She also performed medical scans on the [[Ilia probe]], and assisted in reacquainting the probe with [[Ilia]]'s former life. She also provided medical care to Spock after his traumatizing [[mind meld]] with ''V'ger''. ({{film|1}})
+
+{{bginfo|According to the {{novel}}ization of ''{{dis|Star Trek: The Motion Picture|novel}}'', Chapel was supposed to be the ''Enterprise''{{'}}s chief medical officer, but the arrival of McCoy changed that. Chapel was very pleased that he was CMO and she wasn't.}}
+
+=== Post ''Enterprise'' ===
+In [[2286]], [[Commander]] Chapel was stationed at [[Starfleet Headquarters]], where she coordinated relief efforts while [[Earth]] was experiencing a severe ecological disaster from an orbiting [[Whale Probe|space probe]]. Later, Chapel attended the trial of Kirk and his senior officers at the [[Federation Council]] Chambers and excitedly congratulated her old crewmates when the council dismissed all charges facing them. ({{film|4}})
+
+== Legacy ==
+In [[3195]], she was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Alternate timeline ==
+[[File:Christine Chapel, alt 2266.jpg|thumb|Christine Chapel in an alternate 2266]]
+
+=== Alternate Neutral Zone Incursion ===
+In an [[alternate timeline]] where Captain Pike prevented his exposure to [[delta radiation]] and was still in command of the ''Enterprise'' in [[2266]], Nurse Chapel was still serving aboard the ''Enterprise'' during the [[Romulan]] [[Neutral Zone Incursion|incursion]] into [[Federation space]]. She was on duty when an injured Spock was brought to sick bay with severe injuries. ({{SNW|A Quality of Mercy}})
+
+== Personal life ==
+Throughout her life, Chapel changed her [[hair]] [[color]] back and forth between blonde and brunette. ({{TOS|The Man Trap|Operation -- Annihilate!|Turnabout Intruder}}, {{film|1}})
+
+At some point prior to stardate 5577.5, Chapel acquired a [[titanium]] [[bracelet]] made by the [[titanium smith]]s of [[Libra]], which she occasionally wore while on duty. ({{TAS|The Terratin Incident}})
+
+=== Romances ===
+==== Roger Korby ====
+[[File:Korby and Chapel reunited.jpg|thumb|Chapel kissed by her "fiancé"]]
+Chapel became engaged to Korby after having been a student of his. Despite his disappearance and the subsequent failure of two previous expeditions to locate him, she maintained hope of his return nonetheless. When asked by Spock if she recognized his [[voice]], she remembered it clearly enough to confirm that it was, in fact, "Roger" who was contacting the ''Enterprise''.
+
+Upon arriving on Exo III, she embraced him tenderly, only to become jealous of Andrea's familiarity with him, as the android also called Korby by his [[first name]]. Learning that Andrea was an android, she naturally assumed Korby had created a companion to replace her, or, as she put it, a "mechanical [[geisha]]". Korby assured her that Andrea only obeyed orders and that he did not consider her a woman, merely a tool.
+
+Having learned of Korby's ability to manufacture android duplicates of living people, and seeing what became of the other members of the landing party, Chapel was disillusioned. She recalled that the Korby she knew wouldn't harm a living creature, as he believed their lives to be sacred. She was still conflicted about his mental state, and hoped she would not be given orders to betray him, preferring instead to have {{dis|James T. Kirk|android|"Kirk"}} "''push me off the same {{dis|precipice|cliff}} where [[Mathews]] died.''"
+
+Though Korby tried to convince her that he was still the same man he had always been inside, she refused to believe him. Upon the destruction of his android body and subsequent death, she returned to the ''Enterprise''. ({{TOS|What Are Little Girls Made Of?}})
+
+==== Spock ====
+[[File:Spock and Chapel kiss.jpg|thumb|Christine and Spock in 2259]]
+When they first served together in [[2259]], Chapel was immediately attracted to ''Enterprise''{{'}}s half-Vulcan [[science officer]], Lieutenant Spock, and would occasionally [[flirt]] with him. ({{SNW|Children of the Comet}})
+
+They developed a friendship and Chapel would even support Spock when he had relationship trouble with his fiancée [[T'Pring]]. ({{SNW|Spock Amok}})
+
+When Spock and Chapel foiled Captain Angel's plans to free Spock's half-brother [[Sybok]] by pretending to be in love with each other they shared a [[kiss]] to convince Angel of their affair. ({{SNW|The Serene Squall}})
+
+After the mission to [[Valeo Beta V]], Chapel comforted Spock by giving him a hug. ({{SNW|All Those Who Wander}})
+
+After Spock broke off his engagement to T'Pring for him failing to confide in her that he had been stripped of his Vulcan genes and made fully Human by the [[Kerkhovian]]s, Chapel and Spock finally decided to enter into a relationship. ({{SNW|Charades}})
+
+Shortly after, their relationship came to a rocky end when Chapel was accepted for Dr. Roger Korby's fellowship and would be leaving the ''Enterprise''. This was unwittingly due to a [[time travel]]ing [[Ensign]] [[Brad Boimler]], who blurted out that Spock wouldn't be showing emotions in the future, letting her believe that their relationship would not survive.({{SNW|Those Old Scientists|Subspace Rhapsody|Hegemony}})
+
+[[File:Chapel loves Spock.jpg|thumb|left|Chapel confessing her love for Spock]]
+Even a decade later, her attraction to him was an ongoing source of tension and bemusement throughout Kirk's five-year mission as well. Even while she still sought to locate Korby, Chapel was deeply infatuated with Spock. Initially Chapel kept these feelings to herself. However, when the [[Psi 2000 intoxication]] afflicted the crew of the ''Enterprise'', Chapel admitted her love for Spock, who was shocked:
+
+:"''I'm in love with you, Mr. Spock. You, the Human Mr. Spock... the Vulcan Mr. Spock... I see things... how honest you are. I know how you feel. You hide it, but you do have feelings. Oh, how we must hurt you... torture you.''"
+
+Chapel insisted that Spock address her by her [[first name]], as opposed to her title, which he resisted. Chapel was unaware that Spock's inability to react to her emotionally was further complicated by his betrothal to [[T'Pring]]. Leading him to the [[koon-ut-kal-if-fee|ceremony]] in which his fiancée rejected him in favor of a different suitor, Spock underwent a period of intense emotional outbursts: a blood fever known as ''pon farr''. Chapel characteristically doted after the Vulcan, preparing ''plomeek soup'', a traditional Vulcan broth. The experience allowed them to discuss, even if briefly, Chapel's confession of love. Despite his acknowledged inability to return her affections, he did refer to her as Christine for the first time. ({{TOS|The Naked Time|Amok Time}})
+
+Chapel's longing for Spock was well-known among crew members, and noted openly by Captain Kirk and Dr. McCoy on a number of occasions. During Spock's recovery after a near-death experience on [[Neural]], fellow medical officer Dr. M'Benga caught Chapel tenderly holding Spock's hand while watching his recovery on the medical panel atop his bed. M'Benga was sympathetic, despite Chapel's attempt to hide her feelings. Chapel later proactively aided Spock by secretly holding his consciousness to keep him from being destroyed by [[Henoch]]. ({{TOS|A Private Little War|Return to Tomorrow}})
+
+Her feelings for the Vulcan briefly interfered with her ability to assist McCoy in treating him for the [[puncture]] wound left behind by the [[flying parasite]], prompting the doctor to order her either to put aside her feelings or call another nurse to help him. ({{TOS|Operation -- Annihilate!}})
+
+Three years after confessing her love to Spock, Chapel finally shared a kiss with him. Unfortunately, the situation was forced by the [[Platonian]]s, against their will. Having sensed their close bond, they adorned her in [[make-up]] that gave her the appearance of a Vulcan. Chapel admitted that, despite her long-standing desire to be close to Spock, all she wanted to do, given the humiliation of the situation, was "crawl away and die." ({{TOS|Plato's Stepchildren}})
+
+In [[2269]], while weakened by the [[polarized conductor]], he referred to her as Christine when calling [[telepathic]]ally for help, after initially calling her "[[Miss]] Chapel". ({{TAS|The Lorelei Signal}})
+
+[[File:Chapel on Spock's lap.jpg|thumb|Chapel attempting to interest Spock]]
+Later that year, {{Harry Mudd}} provided Lieutenant Chapel with [[love potion crystal]]s that she used on Spock, much to her embarrassment when they didn't take effect immediately. Though the crystals eventually worked, it wasn't long before Spock realized he was reacting to them and not experiencing genuine feelings of love. Later, when he offered to help her record Mudd's [[confession]], she rebuffed him. ({{TAS|Mudd's Passion}})
+
+Upon Spock's resumption of his science officer duties on the ''Enterprise'' in the 2270s, she was pleased to see him again. ({{film|1}})
+
+==== "Argelius II gal" ====
+During Chapel's time on [[Argelius II]], she had a fling with a woman that she told [[Erica Ortegas]] about. It was considered a misunderstanding that Chapel ended up being chased by [[phaser]] fire. Chapel claimed it was the only time she had a misunderstanding regarding a relationship. ({{SNW|Spock Amok}})
+
+==== Dever ====
+Chapel had a casual sexual relationship with Lieutenant [[Dever]] of the {{USS|Skylark}}. When Dever tried to figure out where their relationship was heading, Chapel left him without giving him an answer. She later told him that she considered him boring and ended the relationship. ({{SNW|Spock Amok}})
+
+=== Friendships ===
+==== Leonard McCoy ====
+[[File:Chapel standing up to McCoy.jpg|thumb|Chapel refusing to leave]]
+Though McCoy occasionally referred to ''her'' by [[first name]] only, she was never observed calling him "Leonard". ({{TOS|The Naked Time|Elaan of Troyius|For the World is Hollow and I Have Touched the Sky}}; {{TAS|The Pirates of Orion}})
+
+Chapel was comfortable with standing up to McCoy's orders if she believed them to be incorrect or odd; for instance, she made sure the doctor informed Captain Kirk of his (McCoy's) [[xenopolycythemia]] diagnosis, remaining in [[sickbay]] until the captain arrived, instead of leaving as per the doctor's instructions. ({{TOS|For the World is Hollow and I Have Touched the Sky}}) She also questioned his request for two [[cc]]s of [[stokaline]] to treat a "dying" Spock in 2268. ({{TOS|By Any Other Name}})
+
+Just prior to a dying McCoy [[beam]]ing down to the surface of [[Yonada]] in 2268, she admonished him to make the most of his remaining time, as "A lot can happen in a [[year]]." ({{TOS|For the World is Hollow and I Have Touched the Sky}})
+
+In an effort to protect her from being penalized for following his orders instead of [[Arthur Coleman]]'s, McCoy told her to administer a [[sedative]] to [[James T. Kirk|"Janice Lester"]], despite the action being against his better judgement. ({{TOS|Turnabout Intruder}})
+
+Upon hearing that she'd become a doctor during his brief hiatus from Starfleet, McCoy was reluctant to work with her, as he was of the opinion that she, like other doctors, would argue about every diagnosis he made, rather than take the orders he gave. ({{film|1}})
+{{bginfo|Given McCoy's feelings about being "[[drafting|drafted]]", it's possible he was venting, not criticizing her personally.}}
+
+==== Nyota Uhura ====
+[[File:Hugging.jpg|thumb|Chapel and Uhura hugging]]
+In addition to a professional friendship with Dr. McCoy, Chapel was particularly close to [[Nyota Uhura|Uhura]]. ({{TOS|What Are Little Girls Made Of?|The Changeling|Plato's Stepchildren|The Tholian Web}}) The two first met when they were both assigned to the ''Enterprise'' in [[2259]]. ({{SNW|Strange New Worlds}})
+
+As Chapel departed the bridge to see Roger Korby for the first time in years, Uhura wished her all the best with a sisterly kiss on the cheek. ({{TOS|What Are Little Girls Made Of?}})
+
+Chapel closely aided the [[communications officer]] in relearning the knowledge ''[[Nomad]]'' had stolen from her. Upon Uhura successfully reading (in [[English language|English]] rather than [[Swahili language|Swahili]]) the sentence "''The [[dog]] has a [[ball]]''", Chapel hugged Uhura. ({{TOS|The Changeling}})
+
+==== Erica Ortegas ====
+During her time serving under Christopher Pike, Chapel was close friends with [[Erica Ortegas]], the ship's navigator, to the extend of the two hanging out during some of their shore leave together and Ortegas even providing "moral support" to Chapel's dating life. ({{SNW|Spock Amok}})
+
+{{bginfo|In "Spock Amok", Ortegas mentions having witnessed an "entertaining" incident when Chapel dated an unidentified woman on Argelius II, an event that apparently concluded with Chapel having to escape phaser fire. As {{SNW|Strange New World}} establishes Chapel as being a new crewmember of the ''Enterprise'', unless the events discussed take place in an unchronicled period during the Season 1 timeframe, it suggests Ortegas and Chapel were friends before Chapel joined the ''Enterprise.''}}
+
+==== Joseph M'Benga ====
+Chapel met [[Doctor]] [[Joseph M'Benga]] prior to their posting aboard the ''Enterprise'', on the moon of [[J'Gal]], where they were both stationed during the [[Klingon War]], M'Benga as one of the doctors and Chapel as Head Nurse. The two grew close over the time they spent there, as they tried (and sometimes failed) to rescue war victims and even children, as the Klingon War grew more bloody and desperate. Near the end, Chapel encouraged him to "stop them", to find the person who's in charge and "make them pay". ({{SNW|Strange New Worlds}}). When escaping the starship part of the [[false flag operation]] started by the Klingons on [[Cajitar IV]], right before they jumped into space without a suit, M'Benga hinted that they'd "gotten out of worse", to which Chapel disagreed. ({{SNW|The Broken Circle}}).
+
+Later, when Klingon Ambassador [[Dak'Rah]] arrived on the Enterprise, they recalled their posting on J'Gal. When M'Benga killed Ambassador Rah during a physical altercation in Sickbay, Chapel witnessed the entire exchange and reported what she saw for Noonien-Singh's report. ({{SNW|Under the Cloak of War}}).
+
+== Key dates ==
+* ca. [[2256]]-[[2257|57]], assigned as [[head nurse]] at the [[Mobile Combat Surgical Unit]] on [[J'Gal]]
+* [[2259]]:
+** Assigned to the {{USS|Enterprise|NCC-1701}}
+** Accepted into [[Roger Korby]]'s fellowship
+* [[2270s]]: obtains her [[medical degree]] and becomes chief medical officer of the USS ''Enterprise''
+* Between the 2270s and [[2286]]: Leaves the USS ''Enterprise'' and is assigned to [[Starfleet Headquarters]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|The Naked Time}}
+** {{e|What Are Little Girls Made Of?}}
+** {{e|Operation -- Annihilate!}}
+** {{e|Amok Time}}
+** {{e|The Changeling}}
+** {{e|The Deadly Years}}
+** {{e|Journey to Babel}}
+** {{e|A Private Little War}}
+** {{e|Obsession}}
+** {{e|The Immunity Syndrome}}
+** {{e|By Any Other Name}}
+** {{e|Return to Tomorrow}}
+** {{e|Elaan of Troyius}}
+** {{e|The Paradise Syndrome}}
+** {{e|The Enterprise Incident}}
+** {{e|And the Children Shall Lead}}
+** {{e|Spock's Brain}}
+** {{e|The Tholian Web}}
+** {{e|For the World is Hollow and I Have Touched the Sky}}
+** {{e|Plato's Stepchildren}}
+** {{e|Wink of an Eye}}
+** {{e|Let That Be Your Last Battlefield}}
+** {{e|The Lights of Zetar}}
+** {{e|The Way to Eden}}
+** {{e|Turnabout Intruder}}
+* {{TAS}}
+** {{e|Beyond the Farthest Star}}
+** {{e|The Lorelei Signal}}
+** {{e|The Survivor}}
+** {{e|The Magicks of Megas-Tu}}
+** {{e|Mudd's Passion}}
+** {{e|The Terratin Incident}}
+** {{e|The Ambergris Element}}
+** {{e|The Pirates of Orion}}
+** {{e|Albatross}}
+* {{Star Trek films}}:
+** {{film|1}}
+** {{film|4}}
+* {{SNW}}
+** {{e|Strange New Worlds}}
+** {{e|Children of the Comet}}
+** {{e|Ghosts of Illyria}}
+** {{e|Memento Mori}}
+** {{e|Spock Amok}}
+** {{e|Lift Us Where Suffering Cannot Reach}}
+** {{e|The Serene Squall}}
+** {{e|The Elysian Kingdom}}
+** {{e|All Those Who Wander}}
+** {{e|A Quality of Mercy}}
+** {{e|The Broken Circle}}
+** {{e|Ad Astra per Aspera}}
+** {{e|Among the Lotus Eaters}}
+** {{e|Charades}}
+** {{e|Lost in Translation}}
+** {{e|Those Old Scientists}}
+** {{e|Under the Cloak of War}}
+** {{e|Subspace Rhapsody}}
+** {{e|Hegemony}}
+** {{e|Valles Marineris}}
+** {{e|The Griffin Incident}}
+** {{e|Human Best Friend}}
+** {{e|A Case of Chiaroscuro}}
+* {{VST}}
+** {{e|Holiday Party}}
+** {{e|Walk, Don't Run}}
+</div>
+
+=== Background information ===
+==== Conception ====
+Christine Chapel was played by [[Majel Barrett-Roddenberry]] in all of the character's appearances prior to {{s|SNW}}. The role was created by [[Gene Roddenberry]], intending the part to be played by Barrett, with whom the married Roddenberry was having an affair. The creation of the recurring role was Roddenberry's solution to pressure that Barrett frequently put on him, as she was insistent that she play a regular character on ''[[Star Trek]]'', even though executives at the television network [[NBC]] had fired her as [[Number One]] in the unaired original pilot {{e|The Cage}}. As an executive producer on {{s|TOS}} of ''Star Trek'', Roddenberry planned to ensure that the resultant character of Chapel would definitely recur. (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 224) Roddenberry additionally installed Barrett as the primary voice of the ship's computer, a role she would continue to play for the rest of her life.
+
+In his [[reference works|reference book]] ''[[The World of Star Trek]]'' (3rd ed., p. 28), writer [[David Gerrold]] reckoned that Chapel "was obviously created specifically" to love Spock and went on to say, "''The need to dramatize Spock's Vulcan aloofness requires that a woman fall in love with him and be continually rebuffed. Hence, Nurse Chapel.''"
+
+In scripts of {{e|The Naked Time}}, this character was known as Christine Baker and, later, Christine Ducheau or Christine Ducheaux. She was even referred to with the latter name in the final draft shooting script (dated {{d|28|June|1966}}), which went on to describe her as "dark-haired... more starkly attractive than beautiful... a woman capable of startling vitality... superb efficiency..." {{OrionPress|articles/nakedtime.htm}} In a revised draft of the script, this passage of text was minutely changed, with the only alteration being that the words "a woman capable of startling vitality" were moved to the start of the description. Gene Roddenberry renamed the character to Christine Chapel as a pun on "{{w|Sistine Chapel}}". (''[[These Are the Voyages: TOS Season One]]''{{page cite}}, ''[[Inside Star Trek: The Real Story]]''{{page cite}}) In actual dialogue in "The Naked Time", however, she is never referred to as anything other than "Nurse" or "Christine".
+
+==== Original appearances ====
+Majel Barrett saw her opportunity to appear further in ''Star Trek'' by auditioning for the role of Chapel. "''I wanted to be a part of it so badly, and I kept watching the scripts that came in, and when this episode ['The Naked Time'] came in, my mind started to go in different directions,''" Barrett recollected. "''So I bleached my hair and waited for Gene [Roddenberry] to come in and take notice of it.''" ({{STM|27|44}}) Barrett, whose hair was now bleached blond, awaited Roddenberry in his office. "''I sat there talking to his secretary, Penny, and Gene walked in. He looked at me and at Penny, said, 'Good morning,' and walked in the door... I kept on talking to Penny, and pretty soon Gene came out again, put some papers on Penny's desk, sort of smiled at me, turned around, and walked back in his office. Then the double take happened. He opened the door and said, 'Majel?!' And I said, 'By God, if I could fool you, I can fool NBC.{{'}}''" (''[[Star Trek - Where No One Has Gone Before]]'', p. 21) Roddenberry agreed. Concluded Barrett, "''He said, 'Yes, you can' [...] You just don't come back again when they fire you once, but I so much wanted to be a part of this show.''" ({{STM|27|44}}) Barrett was thereafter cast as Christine Chapel.
+
+An issue that frustrated the show's producers, notably Robert Justman, as well as Majel Barrett herself, was that the character of Chapel was not fleshed out. ({{STM|144|!4}}) For instance, little [[canon]]ical information existed about Chapel's life outside of her career in Starfleet. Just after seeing the first footage of Barrett in the role, Justman realized that he didn't much like the performance. He addressed this problem with Gene Roddenberry in the latter's office, saying that Barrett "seemed awkward" in the part. "''Gene just smiled,''" Justman remembered, "''as he always did when I told him something he didn't particularly want to hear [...] 'I thought she was fine,' he responded. 'Maybe a little nervous this time, but she'll work out great. It's a new character for her, and she'll get even better as she goes along. I like her a lot in this role.' Pushing him further wouldn't work. But I continued to needle him about it from time to time. His response was always the same: a smile, a short remonstration that she was 'fine' in the role, and then a change of subject. I stopped needling him about it after finally becoming aware of their relationship. Years later, I realized it wasn't the actress I disliked, it was the role. Nurse Chapel was a wimpy, badly written, and ill-conceived character.''" He particularly found fault with Chapel repeatedly pining for another character &ndash; whether it be Spock, as is the case in "The Naked Time", or Roger Korby in {{e|What Are Little Girls Made Of?}} (''[[Inside Star Trek: The Real Story]]'', pp. 224-225) Expressing similar sentiments, Barrett confessed, "''I didn't care that much for Nurse Chapel, to tell you the truth. She really wasn't that exciting a person or that exciting a character for an actress to play.''" ({{STM|38|39}}) Clarified Barrett, "''I was happy with what I did, except there wasn't that much to do. It wasn't that satisfying, but in those days, I couldn't talk Gene into doing any more; again, I was a woman, and they had already fired me once, so I wasn't given too much to do.''" ({{STM|27|44}})
+
+The first draft of the script of "What Are Little Girls Made Of?" (dated {{d|26|April|1966}}) Chapel was originally envisioned as "Margo Korby", the wife of Roger Korby. By later drafts, Margo was changed to Christine and in later revised scripts, the following was included as the description of her character: "''She's a strong, calm woman, very much in control of herself which emphasizes only more for us the flickers of emotions that do occasionally show through.''" Also, as scripted for that episode, Chapel's abandonment of a career in bioresearch was stated to have been specifically for a position aboard the ''Enterprise'', though this ultimately changed to being an assignment aboard a generic vessel. {{el|leethomson.myzen.co.uk/Star_Trek/1_Original_Series/Star_Trek_1x08_-_What_Are_Little_Girls_Made_Of.pdf}} Regarding Majel Barrett's appearance as Chapel in "What Are Little Girls Made Of?", Robert Justman critiqued, "''The close-up shots of her eyes misting over and lower lip quivering were beautifully photographed by cameraman [[Jerry Finnerman]], who used special lighting and diffusion lenses. But this only served to emphasize the lack of character written into the character.''" (''[[Inside Star Trek: The Real Story]]'', 1997, p. 225)
+
+According to [[Herb Solow]], NBC ''did'' notice the same actress whom they had already fired portrayed Chapel. Solow related that &ndash; while he was screening a rough edit of "The Naked Time" for a group of NBC execs, well before the series was broadcast &ndash; NBC Vice President Herb Schlosser asked him who the performer was, a question Solow agreed to answer later. When they were alone after the screening, Schlosser repeated the inquiry and, upon Solow revealing the name of the actress, the NBC executive realized it was the same controversial performer. Schlosser was therefore initially puzzled about why the ''Star Trek'' producers hadn't cast a different actress for the part. "''This was one of those times when the truth would be painful for all concerned,''" stated Solow. "''I answered quickly, 'Putting together a cast is like forming an orchestra. Individual actors are unimportant; it's an ensemble thing.{{'}}''" Schlosser then correctly assumed that Barrett's casting as Chapel was due to her having an affair with someone who had a lot of influence in the ''Star Trek'' production team, a suspicion that Solow didn't confirm until after the series had been airing for a while. Also according to him, the news within NBC that the portrayal of Chapel involved Barrett returning to ''Star Trek'' led Jerry Stanley &ndash; another executive at the television network &ndash; to yodel, "''Well, well &ndash; look who's back.''" (''[[Inside Star Trek: The Real Story]]'', 1997, pp. 224 & 233) Barrett herself claimed, "''For three years, NBC never knew it was the same person.''" ({{STM|27|44}})
+
+Regardless of whether or nor Barrett actually believed her own claim, it were not only Schlosser and Stanley who found out early, but [[Desilu Studios]] Head [[Lucille Ball]] as well, and, according to Solow, when she did, she was not amused, not in the slightest; Lucille Ball had by then become well known for her character trait of valuing moral propriety after her failed marriage with [[Desi Arnaz]], which had fallen apart partly due to Arnaz' philandering, and this she expected of her staff and employees as well. When she found out that the married Roddenberry had an illicit affair with Barrett, ironically hired, under her own name Majel Leigh Hudec, by Ball herself for Desilu as a contracted actress, and having personally instructed her in one of her own comedy seminars in 1957. {{el|http://www.efc.com/features/prod_mroddenberry.html}} {{st.com|bl=1|startrek/view/news/article/112056.html}}, she could not abide with this kind of behavior anywhere near her property, and was dead-set on firing the pair of them on the spot. Incidentally, Ball had already wanted to do something similar, albeit at the opposite end of the spectrum, with ''[[Mission: Impossible]]'' co-stars Barbara Bain and [[Martin Landau]], when she found out that the two were actually a married couple, and wanted to fire them as she suspected a severe case of nepotism, which she could not abide with either. And indeed, this had been the additional reason for Ball for wanting to fire the future Roddenberry couple as well, as she concurrently became aware that he had surreptitiously sneaked an as a blonde disguised Barrett, her new alias (which Ball took as evidence of deliberate deception, not entirely unjustified), back into the ''Star Trek'' production as Christine Chapel against the express wishes of NBC. Through an intermediary, her personal publicist Howard McClay, Solow had in both cases &ndash; as ''Mission'' was also produced under his auspices &ndash; the toughest of times to convince the headstrong Ball otherwise. (''[[Inside Star Trek: The Real Story]]'', 1997, p. 223; ''[[These Are the Voyages: TOS Season One]]'', 1st ed, pp. 25-27)
+
+Christine Chapel turned out to be highly unpopular among some [[Trekkie|fans]] of ''Star Trek''{{'}}s original series. "''It was because of her love for Spock and his occasional moments of gentleness toward her that Christine Chapel was largely disliked among the Trekkies who adored Spock,''" explained David Gerrold. "''Female fans saw her as a threat to their own fantasies and male fans saw her as a threat to Spock's Vulcan stoicism.''" However, the fans who met Majel Barrett were often surprised by how beautiful she was. Gerrold concluded, "''They just couldn't see it in her as Chapel because of the relationship between her and Spock.''" (''[[The World of Star Trek]]'', 3rd ed., p. 28)
+
+==== Later appearances ====
+In {{s|TAS}}, the voice for the character of Chapel was provided by Majel Barrett, reprising the role from TOS.
+
+Christine Chapel was intended to be included in the [[Undeveloped Star Trek projects|ultimately aborted]] television series ''[[Star Trek: Phase II]]'', in which her promotion to doctor was planned to be established. The ''Writers'/Directors' Guide'' for that series said of the character, "''Introduced in ''Star Trek I'' as Nurse Chapel, her medical degrees have been accepted by Starfleet, and she has returned to the U.S.S. ''Enterprise'' to serve as McCoy's associate. She is second in command of the ship's medical section, and McCoy seems to enjoy passing on to her every duty he finds too boring, irritating or annoying to himself. Yet outside of Captain Kirk, she is probably McCoy's closest confidante. An expert in psychotherapy, she has unusual ability to teach patients how to use the healing powers of their own bodies.''" (''[[The Making of Star Trek: The Motion Picture]]'', p. 119)
+
+In character notes that Gene Roddenberry wrote for {{film|1}}, Chapel was mentioned in the note about Dr. McCoy and was described as being influenced by the fact that McCoy was dealing with a great deal of pressure at the time of the film, even to the point of almost causing him to suffer a [[nervous breakdown]]. The section regarding Chapel stated, "''[She] must take on an overly large portion of the load of treating the sick, and is likewise subject to breakage.''" (''The Making of Star Trek: The Motion Picture'', p. 102) Majel Barrett was delighted that, in ''The Motion Picture'', Chapel was promoted to doctor status and that she herself was not required to ruin her hair by dying it blond to match her TOS appearances as Chapel. In the film, Barrett's portrayal of Chapel was partly based on the description of the character from the ''Writers'/Directors' Guide'' for ''Phase II''. (''The Making of Star Trek: The Motion Picture'', p. 119) Her appearance in ''The Motion Picture'' was in keeping with the fact that long hairstyles were disallowed in that film. (''The Making of Star Trek'', p. 142) However, Majel Barrett had qualms about her appearance as Chapel in ''The Motion Picture'', confessing, "''I really didn't consider my work in the first one to be that great an experience.''" (''{{dis|Starlog|magazine}}'' #116)
+
+When asked why she herself was absent in {{film|2}} and {{film|3}}, Majel Barrett stated, "''The fact that Gene really didn't have ''that'' kind of involvement in the second and third movies was probably the reason. There was a new producer on the pictures and I just don't think they, or anybody, wanted ''Mrs.'' Roddenberry running around. I'm sure it was politics. Since then, many things have been ironed out and I certainly have greater hopes for ''[[Star Trek IV: The Voyage Home|Star Trek IV]]''.''" (''{{dis|Starlog|magazine}}'' #108, {{m|July|1986}}, p. 56)
+
+In the script for ''Star Trek IV: The Voyage Home'', Chapel was described as a "Starfleet Medical Officer whose history in ''Star Trek'' is known to all." The same script featured her in a short, ultimately excised scene. Set in the Federation Council Chamber, the scene detailed Commander Chapel meeting with [[Sarek]] upon his arrival there. She thanked him for coming but admitted to being unsure whether he was too late to testify at the then-ongoing trial of Admiral Kirk and the senior crew of the ''Enterprise''. {{st-minutiae|resources/scripts/tvh.txt}} Noted Majel Barrett, "''I just had a couple of lines with Sarek, so it was really nothing of consequence.''" However, Barrett also considered that this scene would have been her "only real scene" in the movie. Chapel's role in ''Star Trek IV'' is so minimal that Barrett hypothesized, "''If no one had called me Commander Chapel, the audience wouldn't really know that I was there.''" Longing to have more involvement in ''Star Trek'', she proclaimed, "''Somewhere Chapel got lost.''" On the other hand, Barrett also related about her brief inclusion in ''Star Trek IV'', "''I am grateful for having been in it after not being in ''Star Trek II'' or ''III'' [...] I loved it, I had such a great time.''" (''{{dis|Starlog|magazine}}'' #116)
+
+[[Simon and Schuster]]'s officially licensed ''[[Star Trek: Starship Creator]]'' [[games|interactive software]], written by production staffer [[Michael Okuda]], listed some supplemental biographical details on Chapel. It mentioned she was the child of Lauren Chapel and Patterson Chapel of [[New Orleans]], [[Louisiana]], Earth, and had an interest in [[ballet]]. Other information included a birth date in [[2237]], [[Starfleet Medical Academy]] Nursing Degree in 2266, and doctorate by the 2270s. She graduated in the 98th percentile of her class, with degrees in bioresearch, [[medical]] [[archaeology]], and [[endocrinology]]. It assigned her original rank as a "brevet," or [[provisional officer|provisional]], [[ensign]], and stated that she rose to become the director of Starfleet Emergency Operations by the time of her ''Star Trek IV'' appearance.
+
+=== Apocrypha ===
+[[DC Comics]]' ''[[Who's Who in Star Trek 1]]'' comic reveals that she had [[Swedish]] and Cherokee roots.
+
+Chapel appeared in [[Vonda N. McIntyre]]'s novelization of ''[[Star Trek: The Wrath of Khan]]''. She was still serving on the ''Enterprise'' in [[2285]], and was present during [[Saavik]]'s ''[[Kobayashi Maru]]'' [[Kobayashi Maru scenario|scenario]].
+
+In [[Peter David]]'s ''[[New Frontier]]'' novel ''{{dis|Renaissance|novel}}'', Scotty mistakes one of the characters, [[Morgan Primus]], the mother of [[Robin Lefler]], as "Christine". It was also suggested in that series that Primus was actually [[Christopher Pike]]'s "Number One". This mistaken identification was a joke referring to the fact that both roles were played by the same actress.
+
+Dr. Chapel was also seen as the chief medical officer aboard the {{USS|Excelsior|NCC-2000}} in the novel ''[[The Sundered]]''.
+
+According to an account that was anything but canon, Chapel once attended a [[First Contact Day]] [[party]] onboard the ''Enterprise,'' hosted by [[Hemmer]] and [[Spock]]''.'' She was disturbed and at one point moved to [[tear]]s as a result of Spock's [[blooper reel]] presentation, in which he showed a series of [[tragedy|tragic]] events the [[crew]] had experienced in an attempt at being [[funny]]. ({{VST|Holiday Party}})
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+
+{{DEFAULTSORT:Chapel, Christine}}
+[[Category:Humans]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:USS Farragut (NCC-1647) personnel]]
+[[Category:Starfleet Headquarters personnel]]
+[[Category:Starfleet sciences personnel]]
+[[Category:Nurses]]
+[[Category:Scientists]]
+[[Category:Medical practitioners]]
+
+[[bg:Кристин Чапъл]]
+[[ca:Christine Chapel]]
+[[de:Christine Chapel]]
+[[eo:Christine Chapel]]
+[[es:Christine Chapel]]
+[[fr:Christine Chapel]]
+[[it:Christine Chapel]]
+[[nl:Christine Chapel]]
+[[pl:Christine Chapel]]
+[[pt:Christine Chapel]]
+[[ro:Christine Chapel]]
+[[sr:Кристин Чапел]]

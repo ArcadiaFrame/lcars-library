@@ -1,0 +1,69 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Richard Daystrom", revision 3522314. https://memory-alpha.fandom.com/wiki/Richard_Daystrom?oldid=3522314
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Richard Daystrom.jpg
+|caption       = Dr. Richard Daystrom (2268)
+|species       = [[Human]]
+|affiliation   = [[United Federation of Planets]]
+|occupation    = [[Doctorate|Doctor]] of [[computer science|Computer Science]]<br>[[Inventor]]
+|status        = Committed to a [[rehabilitation facility]]
+|datestatus    = 2268
+|born          = [[2219]]
+|actor         = [[William Marshall]]
+}}__NOTOC__
+[[Doctor]] '''Richard Daystrom''' was one of the most influential [[Human]] [[scientist]]s of the [[23rd century]]. Born in [[2219]], Daystrom was considered a [[genius]] in his day, and was compared to [[Albert Einstein]], [[Kazanga]], and [[Sitar]] of {{dis|Vulcan|planet}}. He was the [[inventor]] of the [[comptronic]] and [[duotronic]] [[computer]] systems.
+
+== A storied career ==
+In [[2243]], at the age of twenty-four, Daystrom became known as a "[[boy wonder]]" after he made the duotronic breakthrough, which won him the [[Nobel Prize|Nobel]] and [[Zee-Magnees Prize]]s. However, he felt under-appreciated by [[Daystrom's colleagues 001|his peers and successors]], and resented them for developing improvements based on his work, while he was, in essence, left behind.
+
+In response, he devoted his full vigor to the development of the [[multitronic]] computer system to create a successful [[artificial intelligence]]. This culminated in the [[M-5 computer|M-5]], a computer system sophisticated enough to smoothly control a [[starship]] by itself, possibly precluding the need for [[organic]] [[crew]]s.
+
+== Breakdown ==
+In [[2268]], he came aboard the {{USS|Enterprise|NCC-1701}} to perform a field test of the M-5. During the test run, the M-5 started displaying erratic and violent behavior. This included seizing control of nonessential systems, attacking a [[freighter]], the ''[[Woden]]'', without provocation, reacting to [[war games problem]]s with other starships with full strength attacks, jeopardizing 1,600 lives, and resisting efforts to be disconnected.
+
+It was revealed that Daystrom's programming of the system incorporated his own personality [[engram]]s as a model for the computer's personality, which included his psychological status. Unfortunately, Daystrom was mentally unstable and had a [[nervous breakdown]] aboard the ''Enterprise'' that required him to be subdued, while the M-5 was convinced that the [[death]]s it caused required it to commit [[suicide]]. After the incident, Dr. Daystrom was committed to a mental [[rehabilitation facility]] in 2268. ({{TOS|The Ultimate Computer}})
+
+== Legacy ==
+[[File:Daystrom, library computer.jpg|thumb|left|Image of Daystrom in ''Enterprise''-D computer]]
+Daystrom's fallacy did not appear to have much impact on the esteem granted to him and his work. The [[Daystrom Institute]], one of the most prominent [[Federation]] research centers, was named after him, as was the [[Daystrom Award]]. ({{TNG|The Measure Of A Man|Eye of the Beholder}}) and [[Daystrom Station]]. ({{s|PIC}})
+
+A [[biography]] of Daystrom was present in the {{USS|Enterprise|NCC-1701-D|-D}}'s [[USS Enterprise (NCC-1701-D) library computer|library computer]], as was a [[photo]] of him. They were visible when [[Data]] was assimilating [[Dixon Hill series|Dixon Hill novels]] in [[2364]]. ({{TNG|The Big Goodbye}})
+{{clear}}
+{{bginfo|The illustration used as Daystrom's photo was from a [[FASA]] [[Games|RPG]] module, ''[[The Federation]]''.}}
+
+== See also ==
+* [[Daystrom Conference Room]]
+
+== Appendices ==
+=== Background information ===
+Richard Daystrom was played by [[William Marshall]]. He filmed his scenes between Thursday {{d|7|December|1967}} and Monday [[11 December]] 1967, and on Wednesday [[13 December]] 1967 and Thursday [[14 December]] 1967 on [[Desilu Stage 9]].
+
+In the first draft script for ''The Ultimate Computer,'' he was called '''''John''''' Daystrom.
+
+In an early draft of {{TNG|Booby Trap}}, the character who became [[Leah Brahms]] was instead to have the surname "Daystrom," and she was intended to be Dr. Daystrom's great-great-granddaughter. But the TNG casting department failed to realize this would call for a black actress to play the role until after [[Susan Gibney]] had been cast for the part. Although the character was thereafter renamed, at the suggestion of Script Coordinator [[Eric A. Stillwell]], the Daystrom link was retained by referring to her as having graduated from the Daystrom Institute. ({{ste}}; {{el|stng.36el.com/st-tng/trivia/convention_notes.html}})
+
+Daystrom's {{NIR}} [[Richard Daystrom (alternate reality)|counterpart]] was slated to appear in {{film|11}} as part of the [[Starfleet Academy Board]], but this was scrapped when his name was mistakenly spelled as "Day''stream''" and he was given two ranks.''{{bl|twitter|nsbulk/status/973633159689416705}}''
+
+=== Apocrypha ===
+Richard Daystrom appears in the {{novel}} ''[[The Rift]]'' by [[Peter David]], as one of several Federation scientists who accompany Kirk on an embassy to a reclusive and advanced race, the Caligar. Daystrom confides that, although many consider his intellect to be undiminished, his confidence has deserted him, making him incapable of any new ideas. In an epilogue to the novel, however, Daystrom combines observations of the Caligar's technology with his previously discarded M-5 research, to produce the forerunner of the [[24th century]] [[holodeck]].
+
+An entry about Richard Daystrom was included in ''[[Who's Who in Star Trek 1]]'' from [[DC Comics]], which cites his birthplace as Göteborg (also known as Gothenburg), [[Sweden]] and his education occurred in [[Stockholm]] where he became known as "The Boy Wonder" due to taking only six years to finish his primary and secondary levels of education.
+
+[[FASA]]'s RPG sourcebook ''[[The Federation]]'' claims he was born in [[New Orleans]] and that he has a son named Richard Daystrom II.
+
+In the [[Last Unicorn Games]] RPG ''{{dis|Starfleet Academy|Last Unicorn}}'', Daystrom wrote a text titled ''Principles of Robotics''. By the late 24th century, it became required reading for [[cadet]]s taking [[Starfleet Academy]]'s Introduction to Artificial Intelligence course.
+
+According to the ''[[Ship Construction Manual]]'', Daystrom's father was named Randall L. Daystrom.
+
+=== External link ===
+* {{mbeta}}
+
+{{DEFAULTSORT:Daystrom, Richard}}
+
+[[de:Richard Daystrom]]
+[[es:Richard Daystrom]]
+[[fr:Richard Daystrom]]
+
+[[Category:Humans]]
+[[Category:Scientists]]

@@ -124,6 +124,7 @@ data:
   links:
     resolved:
     - class.constitution
+    - event.klingon-war
     - event.red-angel-2257
     - org.starfleet
     - org.starfleet-academy
@@ -286,7 +287,6 @@ data:
     - Mind meld
     - Turanian
     - Turanian Empire
-    - Federation-Klingon War of 2256-2257
     - Red burst
     - Starbase 5
     - Katra stone
@@ -343,6 +343,7 @@ data:
     - Dilithium
     - Vulcan nerve pinch
     - Jonathan Archer
+    - Montgomery Scott
   conflicts:
   - field: /affiliations
     ours:

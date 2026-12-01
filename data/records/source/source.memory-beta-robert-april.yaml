@@ -1,0 +1,102 @@
+id: source.memory-beta-robert-april
+type: source
+title: 'Memory Beta: Robert April'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-robert-april
+    revision_id: 974680
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Robert April
+    url: https://memory-beta.fandom.com/wiki/Robert_April
+    revision_id: 974680
+    retrieved: '2026-12-01'
+    pageid: 865
+    timestamp: '2026-08-17T09:22:26Z'
+    categories:
+    - 2194 births
+    - Articles with spoilers
+    - Federation ambassadors
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Starfleet Command personnel
+    - Starfleet admirals
+    - Starfleet captains
+    - Starfleet commodores
+    - Starfleet flag officers
+    - Starfleet fleet admirals
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Bob April
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Robert T. April
+        name: Robert Timothy April
+        species: Human
+        gender: male
+        birthplace: Coventry, England, Earth
+        born: 14 October 2194
+        affiliation: Federation Starfleet
+        marital status: married
+        spouse(s): Sarah Poole-April
+        prevassign: CO, USS Enterprise (NCC-1701)
+        finalassign: ambassador-at-large
+        rank: commodore
+        insignia: 40px|Starfleet patch image. Uniform sleeve.
+        height: 5'11.5"
+        weight: 177 lbs.
+        eye color: brown
+        hair color: gray
+    sections:
+    - History
+    - Early life and career
+    - Captain of the Enterprise
+    - Later Starfleet career
+    - Admiralty overseeing Enterprise missions to strange new worlds
+    - Ambassador at large
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Robert April", revision 974680
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/robert-april.wiki

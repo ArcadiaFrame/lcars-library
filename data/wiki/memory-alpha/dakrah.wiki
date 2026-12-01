@@ -1,0 +1,52 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Dak'Rah", revision 3442895. https://memory-alpha.fandom.com/wiki/Dak'Rah?oldid=3442895
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Dak'Rah.png
+|caption       = Dak'rah in 2259
+|species       = [[Klingon]]
+|affiliation   = [[United Federation of Planets]]
+|rank          = [[General]]
+|occupation    = [[Ambassador]]
+|status        = [[Deceased]]
+|datestatus    = 2259
+|died          = 2259, {{USS|Enterprise|NCC-1701}}
+|father        = [[Ra'Ul]]
+|actor         = [[Robert Wisdom]]
+|children      = [[Bytha]] ([[daughter]])}}
+{{aquote|There's a reason other Klingons call him the Butcher of J'Gal.|[[Erica Ortegas]]''' to '''[[Nyota Uhura]]<nowiki/>|2259|Under the Cloak of War}}
+'''Dak'Rah''', [[son]] of [[Ra'Ul]], later known simply as '''Rah''', was a [[male]] [[Klingon]] who lived during the [[23rd century]]. He was notable for his deeds as a [[general]] during the {{dis|Federation-Klingon War|2256-57}}, and his later [[defection]] to the [[Federation]] to become an [[ambassador]].
+
+== Early life ==
+According to Dak'Rah, his father taught him about [[war]] and [[blood]]shed, while his [[mother]] taught him how to see and feel. As typical for a Klingon [[child]], he was introduced to the strategy [[text]] ''[[mL'parmaq Qoj]]'' at the age of seven. ({{SNW|Under the Cloak of War}})
+
+== Military career ==
+During the war with the Federation in [[2256]]&ndash;[[2257|57]], Dak'Rah served as a [[general]] in the [[Klingon Imperial Fleet]]. He was responsible for a "slaughter" at [[Lembatta V]] and the [[siege]] of [[Starbase Zetta]].
+
+Dak'Rah's most notorious actions came when he was placed in command of Klingon forces on the heavily contested [[moon]] of [[J'Gal]]. He had three [[warlord]]s subordinate to him: General [[Gra'val]], [[Commander]] [[Kiff]], and [[Captain]] [[Ruh'lis]]. Dak'Rah gave the order for his troops to kill on sight all those on J'Gal other than Klingon [[warrior]]s, which resulted in the mass [[torture]] and [[murder]] of over a thousand [[civilian]]s at the {{dis|Athos|colony}} [[colony]]. [[Starfleet special forces]] attempted to [[assassinate]] him, but the [[mission]] failed with heavy casualties.
+
+As the Federation began evacuating from J'Gal, [[Doctor]] [[Joseph M'Benga]] decided to eliminate Dak'Rah himself to end the massacre. While he was dispatching Gra'val, Kiff, and Ruh'lis in hand-to-hand combat, Dak'Rah managed to flee.
+
+Dak'Rah subsequently [[defect]]ed to the Federation; he claimed that the atrocities committed on J'Gal had originated from his three senior [[officer]]s, and that he had actually been the one to kill them in disgust. For his actions, Dak'Rah was condemned as a [[war criminal]] by other Klingons, who gave him the sobriquet of "the [[Butcher of J'Gal]]". The rest of the [[House of Ra'Ul]] suffered [[discommendation]]. ({{SNW|Under the Cloak of War|Shuttle to Kenfori}})
+
+== Diplomatic career ==
+Professing to have realized the pointlessness of war, and a desire to make restitution for his past, Dak'Rah became a celebrated ambassador for the Federation. His accomplishments included the [[Summit of Scorpi X]], the [[Klingon Free-Trade Agreement]], and the [[Perez Accords]]. However, he faced lingering enmity from veterans of the Klingon War, which on one occasion caused a minor [[protest]].
+
+[[File:M'Benga and Dak'Rah fight.jpg|thumb|M'Benga and Dak'Rah grapple in sickbay, just before Dak'Rah's death]]
+In [[2259]], Dak'Rah concluded difficult negotiations for an [[armistice]] between the three [[inhabited planets]] of the [[Prospero system]]. Afterwards, the {{USS|Enterprise|NCC-1701}} was tasked with transporting him to [[Starbase 12]]. Among the ''Enterprise'' crew was M'Benga, who still possessed the ''[[d'k tahg]]'' that he used to kill Dak'Rah's men. After several fraught interactions between the two, Dak'Rah pressed M'Benga in [[sickbay]] about what had truly happened on J'Gal, insisting that he was ashamed of his past cowardice and needed to help M'Benga heal. In the ensuing confrontation, M'Benga fatally stabbed Dak'Rah with the [[knife]].
+
+M'Benga and [[Nurse]] [[Christine Chapel]], who had also been stationed on J'Gal and witnessed part of the altercation, reported that Dak'Rah had attacked M'Benga, who killed him in self-defense. [[Lieutenant]] [[La'An Noonien-Singh]] confirmed that their testimony was consistent with their logged movements, and the [[fingerprint]]s and residual [[DNA]] on the ''d'k tahg''. Despite his personal reservations, [[Captain]] [[Christopher Pike]] elected not to pursue the matter further officially. ({{SNW|Under the Cloak of War}})
+
+== Legacy ==
+Dak'Rah's [[daughter]] Bytha sought to slay her [[father]] to restore her family's [[honor]], but after Dak'Rah's death, her only recourse became to kill M'Benga instead. In [[2261]], she tracked M'Benga to [[Kenfori]] and challenged him to single combat. By threatening Pike's life, she forced M'Benga to admit that he had assassinated Dak'Rah. Later on the ''Enterprise'', M'Benga was prepared to confess to [[murder]], but Pike told him that he would not file a report based on a confession made under duress, on an off-the-books [[mission]]. ({{SNW|Shuttle to Kenfori}})
+
+== Personal life ==
+Dak'Rah was a skilled practitioner of full-contact ''[[Mok'bara]]''. After his defection, he rejected many aspects of Klingon [[culture]], denouncing them as "''a warmongering race limited by ideology.''" [[Nyota Uhura]] observed that his stated [[philosophy]], of rejecting [[grudge]]s and encouraging others to find their own ways to [[peace]], was similar to [[Aenar]] [[existentialism]]. ({{SNW|Under the Cloak of War}})
+
+{{bginfo|Dak'Rah was played by [[Robert Wisdom]].}}
+
+[[fr:Dak'Rah]]
+
+[[Category:Klingons]]
+[[Category:Klingon military personnel]]
+[[Category:Federation government officials]]

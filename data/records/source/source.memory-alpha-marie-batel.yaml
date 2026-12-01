@@ -1,0 +1,67 @@
+id: source.memory-alpha-marie-batel
+type: source
+title: 'Memory Alpha: Marie Batel'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-marie-batel
+    revision_id: 3511960
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Marie Batel
+    url: https://memory-alpha.fandom.com/wiki/Marie_Batel
+    revision_id: 3511960
+    retrieved: '2026-12-01'
+    pageid: 280131
+    timestamp: '2026-09-17T21:28:45Z'
+    categories:
+    - Gorn
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - USS Cayuga personnel
+    redirects_from:
+    - Batel
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human (later hybridized with Gorn)
+        affiliation: Federation Starfleet; Judge Advocate General's Office
+        rank: Captain
+        occupation: Commanding officer, USS Cayuga (formerly)
+        status: Eternally guarding the Vezda prison as the Beholder
+        datestatus: '2261'
+        actor: Melanie Scrofano
+        partner: Christopher Pike
+    sections:
+    - History
+    - Captain of the Cayuga
+    - Gorn infection
+    - The Beholder
+    - Legacy
+    - Appendices
+    - Appearances
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Marie Batel", revision 3511960
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/marie-batel.wiki

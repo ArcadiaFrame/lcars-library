@@ -1,0 +1,112 @@
+id: source.memory-beta-qonos
+type: source
+title: 'Memory Beta: Qo''noS'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-qonos
+    revision_id: 971067
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Qo'noS
+    url: https://memory-beta.fandom.com/wiki/Qo'noS
+    revision_id: 971067
+    retrieved: '2026-12-01'
+    pageid: 4033
+    timestamp: '2026-07-03T01:49:53Z'
+    categories:
+    - Articles with spoilers
+    - Beta Quadrant planets
+    - Federation worlds
+    - Klingon worlds
+    - Klinzhai system
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Omega Leonis sector block
+    - Planets
+    - Planets attacked by the Borg (2381)
+    - Qo'noS
+    - Qo'noS sector
+    - Quadrant 2 planets
+    - Second planets
+    redirects_from:
+    - Kling (planet)
+    - Klingon homeworld
+    - Klinzhai
+    - Kronos
+    - Qo'Nos
+    - Qo'nos
+    infobox:
+      template: planetInfobox
+      fields:
+        type: kling
+        bodytype: planet
+        planet name: Qo'noS
+        alternate name: Kling
+        classification: class M planet
+        affiliation: Klingon Empire (capital)
+        location: Klinzhai star system, Qo'noS sector, Omega Leonis sector block, subquadrant 2, the galaxy's Beta
+          Quadrant
+        moons: Corvix, Praxis (destroyed 2293)
+        species: Klingons
+        warp: 930 AD
+        population: 11 billion (late 24th century)
+        capital: First City
+        gravity: '1.23'
+        diameter: 19,500 km
+        equatorial circumference: 60,000 km
+        length of day: 28 hours
+        land mass: 30%
+        icon1: ''
+    sections:
+    - History and specifics
+    - History
+    - First splinter timeline
+    - Defenses
+    - Lifeforms
+    - Flora
+    - Fauna
+    - Alternate realities
+    - Myriad universe
+    - Alternate reality (Nero, 2233)
+    - Gallery
+    - Geography
+    - Appendices
+    - Appearances
+    - Connections
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Qo'noS", revision 971067
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/qonos.wiki

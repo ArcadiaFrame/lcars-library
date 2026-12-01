@@ -1,0 +1,47 @@
+id: source.memory-alpha-starfleet-medal-of-honor
+type: source
+title: 'Memory Alpha: Starfleet Medal of Honor'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-starfleet-medal-of-honor
+    revision_id: 3237468
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Starfleet Medal of Honor
+    url: https://memory-alpha.fandom.com/wiki/Starfleet_Medal_of_Honor
+    revision_id: 3237468
+    retrieved: '2026-12-01'
+    pageid: 23903
+    timestamp: '2024-08-29T14:30:53Z'
+    categories:
+    - Awards
+    redirects_from:
+    - Medal of Honor
+    sections:
+    - Holodeck simulation – Captain Riker
+    - Recipients
+    - See also
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Starfleet Medal of Honor", revision 3237468
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/starfleet-medal-of-honor.wiki

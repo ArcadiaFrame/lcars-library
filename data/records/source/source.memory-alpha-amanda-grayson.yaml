@@ -1,0 +1,83 @@
+id: source.memory-alpha-amanda-grayson
+type: source
+title: 'Memory Alpha: Amanda Grayson'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-amanda-grayson
+    revision_id: 3482302
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Amanda Grayson
+    url: https://memory-alpha.fandom.com/wiki/Amanda_Grayson
+    revision_id: 3482302
+    retrieved: '2026-12-01'
+    pageid: 108903
+    timestamp: '2026-06-10T04:22:14Z'
+    categories:
+    - Educators
+    - Humans
+    redirects_from:
+    - Amanda
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2286'
+        species: Human
+        occupation: Teacher
+        status: Unknown
+        datestatus: '2367'
+        mstatus: Married
+        mother: Amanda's mother
+        spouse: Sarek (husband)
+        children: Spock (son); Sybok (stepson); Michael Burnham (adopted daughter)
+        relative: Sir Arthur Conan Doyle (ancestor); Skon (father-in-law); Michael Burnham (ward); (adoptive grandson)
+        actor: Jane Wyatt (primary); Majel Barrett (voice); Cynthia Blaise; Mia Kirshner (primary)
+        tab2: '2268'
+        tab3: '2259'
+        tab4: '2237'
+    sections:
+    - Biography
+    - Origins
+    - Marriage and family
+    - Family visits
+    - '2257'
+    - '2258'
+    - '2259'
+    - '2268'
+    - Later life
+    - Relationships
+    - Family
+    - Michael Burnham
+    - Spock
+    - Friendships
+    - Pelia
+    - Romantic
+    - Sarek
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Amanda Grayson", revision 3482302
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/amanda-grayson.wiki

@@ -104,6 +104,7 @@ data:
     - award.grankite-order-of-tactics
     - award.karagite-order-of-heroism
     - award.palm-leaf-of-axanar-peace-mission
+    - award.prantares-ribbon-of-commendation
     - award.silver-palm-with-cluster
     - award.starfleet-citation-for-conspicuous-gallantry
     - class.constitution
@@ -114,6 +115,7 @@ data:
     - person.areel-shaw
     - person.christine-chapel
     - person.christopher-pike
+    - person.eddie-leslie
     - person.elizabeth-dehner
     - person.garrovick
     - person.gary-mitchell
@@ -126,6 +128,7 @@ data:
     - person.spock
     - person.t-pring
     - ship.enterprise-ncc-1701
+    - ship.farragut
     - species.andorian
     - species.human
     - species.vulcan

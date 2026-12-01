@@ -1,0 +1,60 @@
+id: source.memory-alpha-galactic-barrier
+type: source
+title: 'Memory Alpha: Galactic barrier'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-galactic-barrier
+    revision_id: 3514156
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Galactic barrier
+    url: https://memory-alpha.fandom.com/wiki/Galactic_barrier
+    revision_id: 3514156
+    retrieved: '2026-12-01'
+    pageid: 7355
+    timestamp: '2026-09-25T17:43:32Z'
+    categories:
+    - Regions
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Galactic barrier
+        orbital: Galactic barrier, remastered.jpg
+        type: Negative energy field
+        location: Outer rim of the Milky Way Galaxy
+    sections:
+    - History
+    - 21st century
+    - 23rd century
+    - 24th century
+    - 32nd century
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - Related topics
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Galactic barrier", revision 3514156
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/galactic-barrier.wiki

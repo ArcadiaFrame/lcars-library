@@ -1,0 +1,104 @@
+id: source.memory-beta-tpol
+type: source
+title: 'Memory Beta: T''Pol'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-tpol
+    revision_id: 981056
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: T'Pol
+    url: https://memory-beta.fandom.com/wiki/T'Pol
+    revision_id: 981056
+    retrieved: '2026-12-01'
+    pageid: 3023
+    timestamp: '2026-10-29T10:55:00Z'
+    categories:
+    - 2088 births
+    - Articles with spoilers
+    - Diplomats
+    - Earth Starfleet personnel
+    - Enterprise (NX-01) personnel
+    - Federation ambassadors
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from websites
+    - Starfleet captains
+    - Starfleet chief science officers
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet personnel
+    - Starfleet personnel (22nd century)
+    - Starfleet sciences personnel
+    - Time travellers
+    - USS Endeavour (NCC-06) personnel
+    - V'Shar personnel
+    - Vulcan commanders
+    - Vulcan military personnel
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: T'Pol
+        species: Vulcan
+        gender: Female
+        birthplace: Vulcan
+        born: '2088'
+        icon1: ''
+        affiliation: Confederacy of Vulcan, Vulcan Ministry of Security; United Earth; Starfleet; United Federation
+          of Planets, Starfleet
+        parents: T'Les
+        marital status: Married
+        spouse(s): Koss (dissolved), Charles Tucker III
+        children: Elizabeth T'Les Tucker (deceased), , Lorian
+        prevassign: first officer and science officer, Enterprise (NX-01)
+        assign: CO, USS Endeavour (NCC-06)
+        rank: captain
+        insignia: 110px|Uniform sleeve insignia.
+        serial number: 2861F0306JB1
+    sections:
+    - Biography
+    - Early life
+    - On Enterprise
+    - Endeavour
+    - After Starfleet
+    - Career
+    - Alternate Versions
+    - Mirror Universe
+    - Other universes
+    - Appendices
+    - Images
+    - Connections
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "T'Pol", revision 981056
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/tpol.wiki

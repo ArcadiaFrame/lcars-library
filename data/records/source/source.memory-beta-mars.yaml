@@ -1,0 +1,103 @@
+id: source.memory-beta-mars
+type: source
+title: 'Memory Beta: Mars'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-mars
+    revision_id: 978566
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Mars
+    url: https://memory-beta.fandom.com/wiki/Mars
+    revision_id: 978566
+    retrieved: '2026-12-01'
+    pageid: 5366
+    timestamp: '2026-10-01T14:47:58Z'
+    categories:
+    - Alpha Quadrant planets
+    - Articles with spoilers
+    - Earth colonies
+    - Federation colonies
+    - Federation worlds
+    - Fourth planets
+    - Homeworlds
+    - Mars
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Planets
+    - Quadrant 0 planets
+    - Sector 001 planets
+    - Sol system
+    redirects_from:
+    - Red Planet
+    - Sol IV
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        planet name: Mars(Sol IV)
+        classification: Class M (Terraformed), previously Class K
+        affiliation: Confederated Martian Colonies (2105), United Federation of Planets (2161)
+        location: Sol system
+        moons: Two; Phobos & Deimos
+        species: Human & various; s (formerly; extinct)
+        population: 133.8 million (2378); hundreds of thousands (2380s); 0 (2385-at least 2399)
+        capital: Ares City
+        gravity: 0.38 standard
+        diameter: 6,790 km
+        length of day: 24 hours 37 minutes
+    sections:
+    - Overview
+    - History
+    - Alternate timeline
+    - Mirror Universe
+    - Geography
+    - Bodies of Water
+    - Settlements
+    - Points of Interest
+    - People
+    - Notable Martians
+    - Other Martian Residents
+    - In fiction
+    - Appendices
+    - Apocrypha
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Mars", revision 978566
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/mars.wiki

@@ -1,0 +1,61 @@
+id: source.memory-alpha-talosian
+type: source
+title: 'Memory Alpha: Talosian'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-talosian
+    revision_id: 3500904
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Talosian
+    url: https://memory-alpha.fandom.com/wiki/Talosian
+    revision_id: 3500904
+    retrieved: '2026-12-01'
+    pageid: 3420
+    timestamp: '2026-08-10T16:55:06Z'
+    categories:
+    - Species
+    - Telepathic species
+    redirects_from:
+    - Talosian (mirror)
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        planet: Talos IV, Talos system
+        quadrant: Alpha Quadrant
+    sections:
+    - History
+    - Mirror universe
+    - People
+    - Appendices
+    - Appearances
+    - Background information
+    - Origins
+    - First appearances
+    - Reappearances
+    - Reception and likenesses
+    - Apocrypha
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Talosian", revision 3500904
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/talosian.wiki

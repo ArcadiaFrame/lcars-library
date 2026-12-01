@@ -1,0 +1,89 @@
+id: source.memory-beta-tellarite
+type: source
+title: 'Memory Beta: Tellarite'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-tellarite
+    revision_id: 896482
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Tellarite
+    url: https://memory-beta.fandom.com/wiki/Tellarite
+    revision_id: 896482
+    retrieved: '2026-12-01'
+    pageid: 3327
+    timestamp: '2024-03-09T14:09:13Z'
+    categories:
+    - Alpha Quadrant races and cultures
+    - Federation races and cultures
+    - Humanoid species
+    - Mammalian races and cultures
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Races and cultures
+    - Tellarites
+    redirects_from:
+    - Tallerine
+    - Tellerite
+    infobox:
+      template: species
+      fields:
+        type: fed
+        species name: Tellarite
+        planet: Tellar
+        affiliation: United Planets of Tellar; United Federation of Planets
+        warp capable: 'Yes'
+        classification: porcine humanoid
+        environmental: class M planet conditions
+        lifespan: Approximately 90 years
+        sexes: Male; Female
+        distinctive features: porcine features
+        icon1: ''
+    sections:
+    - Biology
+    - Culture
+    - Food and drink
+    - History
+    - Technology
+    - Insignia
+    - Tellarites
+    - Notes
+    - See also
+    - Appendices
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Tellarite", revision 896482
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/tellarite.wiki

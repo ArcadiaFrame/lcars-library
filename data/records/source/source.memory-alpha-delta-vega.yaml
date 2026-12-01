@@ -1,0 +1,62 @@
+id: source.memory-alpha-delta-vega
+type: source
+title: 'Memory Alpha: Delta Vega'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-delta-vega
+    revision_id: 3364109
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Delta Vega
+    url: https://memory-alpha.fandom.com/wiki/Delta_Vega
+    revision_id: 3364109
+    retrieved: '2026-12-01'
+    pageid: 166868
+    timestamp: '2025-08-08T00:18:38Z'
+    categories:
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Delta Vega
+        orbital: Delta Vega remastered.jpg
+        surface: Delta-Vega Station, remastered.jpg
+        scaption: Lithium cracking station located on Delta Vega
+        type: Planet
+        class: M
+        location: Near the Galactic barrier; Delta Vega sector; Alpha Quadrant
+        affiliation: United Federation of Planets
+        status: Habitable
+        datestatus: '2265'
+    sections:
+    - History
+    - Stellar cartography
+    - Appendices
+    - Background information
+    - Behind the scenes
+    - Reference works
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Delta Vega", revision 3364109
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/delta-vega.wiki

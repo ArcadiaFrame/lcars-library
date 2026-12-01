@@ -1,0 +1,414 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Trill", revision 981328. https://memory-beta.fandom.com/wiki/Trill?oldid=981328
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{species
+| type = fed
+| Species Name = Trill
+| Image = jadzia.jpg
+| Planet = {{planet|Trill}}
+| Affiliation = [[Federation]]
+| Warp capable = 21st century
+| Classification = [[Humanoid]]/[[marsupial]]
+| Environmental = [[class M planet]] conditions
+| Sexes = male/female
+| Blood = red
+| Distinctive Features = joined race, spots
+| altimage = trillEmblem.jpg}}
+The '''Trill''' referred to two species from the [[planet]] [[Trill (planet)|Trill]]; one was [[humanoid]] and distinguished by a pattern of spots from the top of their head to their toes, and the other was a symbiotic slug-like organism called a [[symbiont]]. The symbionts would often "join" with a humanoid host so they could experience the [[universe]] at large. The symbionts distinguished humanoid Trills as '''walkers'''. ({{e|DS9|Emissary|{{ed|Dax}}|Equilibrium|Facets}})
+
+==History and specifics==
+===Biology===
+[[file:trill Internal Anatomy.jpg|thumb|left|Trill Internal Anatomy]]
+Trill were [[marsupial]]s, and as such, had abdominal pouches with which to provide incubation for their newborns. Both males and females had pouches, and both sexes were capable of incubation. The pouch was also used as a conduit for [[medicine|medications]] to quickly enter the body, as well as the joining point between host and [[Trill symbiont]]. 
+
+Tens of [[thousands of years ago]], the bipedal Trill humanoid was covered in sleek fur and had a steeply ridged brow. It was at this stage of their [[evolution]] that the first joining occurred. ({{n|DS9|sub=Worlds of DS9|sub2={{a|Worlds of Star Trek: Deep Space Nine, Volume Two|Volume Two}}|Trill: Unjoined}})
+
+An important neurotransmitter in the Trill [[brain]] is [[isoboramine]]. ({{e|DS9|Equilibrium}}, {{e|DSC|Forget Me Not}})
+
+===Culture===
+The Trill mathematical system is noted for containing ethical modes. ({{n|TNG|{{nd|Intellivore}}}})
+
+The Trill ruling council was divided into junior and senior members. Senior members, whose symbionts had lived more than one lifetime, were allowed to call general meetings. Junior members, whose symbionts had lived only one, were not. Membership was restricted to joined men until the 21st century. ({{ss|DS9|First Steps}})
+
+While Trill society was sharply gendered for generations, the custom of symbionts swapping between successive male and female hosts made for an androgynous subculture. ({{ss|DS9|First Steps}})
+
+====Rituals====
+* ''[[zhian'tara]]''
+* [[rite of emergence]]
+
+===History===
+Around [[thousands of years ago|23,000 BC]], a [[Trill symbiont]] named [[Sef]] enticed a walker to the [[Pool]] in which it lived and entered its pouch becoming the first joined Trill. ({{n|DS9|sub=Worlds of DS9|sub2={{a|Worlds of Star Trek: Deep Space Nine, Volume Two|Volume Two}}|Trill: Unjoined}})
+
+Two major factors contributed to the rise of Trill technology: the memories of symbionts, and easy access to ores and heavy metals. The symbionts could communicate with the humanoid Trills through joining, although the ways and means of the first joining remain shrouded in secrecy by the [[Trill Symbiosis Commission]]. Symbionts passed from host to host but retained their memories and friendships, and kept Trill society centered on a long-term view. Geologically, the planet {{dis|Trill|planet}}'s heavy tectonic activity led to the formation of quakecaverns and eroded tunnels, through which the Trill could easily gain access to deposits of iron, aluminum, and other useful metals. The combination of the two factors led to the rapid rise of technology. ({{rpg|Decipher RPG|Worlds}})
+
+As Trill society grew, their governments adopted a system influenced by the symbionts. The symbiont populations grew much more slowly than the humanoid Trill populations, so many Trills competed to have the right qualifications to be selected as a host. This general competitiveness showed through academic achievement and philosophical development—the symbionts made it clear that they would reject violent individuals who tried to become hosts by force. As a result, all Trill civilization stressed a high level of education and ethical personal responsibility. By the time they had covered all of their planet's landmasses, the Trill already had a unified world government, a [[meritocracy]] run through systems of examinations and scientific appointments. This system was well in place by the time the Trill met the [[United Federation of Planets|Federation]], but matters were still cool between the two powers. Trills valued their independence and their position as a neutral party. Over the exchange of several decades, it became clear that the Federation stood for the same high values that Trill society encouraged—and that the members of the Federation had embraced those values, due to long years of struggle and learning, having worked hard to establish what came naturally to Trill culture. Eventually, the Trill applied for and received Federation membership in one of the fastest turnaround times from application to completion. ({{rpg|Decipher RPG|Worlds}})
+
+====Civilization====
+Trills have a civilization marked by a decided lack of conflict. The combination of environment taking off population pressures, crossed with the stabilizing influence of the peaceful symbionts, helped to make the Trill into intellectuals instead of warriors. Their war was not to subdue other cultures for resources, but rather to tame the environment. ({{rpg|Decipher RPG|Worlds}})
+
+[[File:United Federation of Planets 2161-2264 Alpha Quadrant.jpg|thumb|Trade routes between [[2161]]-[[2264]]]]
+Already between [[2161]]-[[2264]], a [[trade route]] existed between [[Sol]] and [[Trill (planet)|Trill]]. (''Star Trek: The Experience'')
+
+The [[Vulcan]]s made first contact with Trill circa 2055, during the youth of [[Lela Dax]]. The highly divisive first contact "crisis" engendered many policy changes regarding the symbionts, including putting the symbiont pools under guard. The Trill government adopted a xenophobic stance, repulsing any contact with other alien species. Messages were sent to alien ships asking them to bypass the Trill system. This policy continued until the [[L'Dira]] incident in 2075. ({{ss|DS9|First Steps}})
+
+By the [[22nd century]], Trills had largely tamed their world, and engaged in rudimentary space travel and contacts with other cultures through [[subspace]] [[radio]]. The close of the 22nd century saw the Trill invention of [[warp drive]]. By the [[23rd century]], Trill warp engines were on par with most [[Starfleet]] designs; Trill travelers became a common sight throughout the [[Alpha Quadrant]], although their symbionts remained secret and the Trill had little desire to colonize or conquer other worlds. ({{rpg|Decipher RPG|Worlds}})
+:''The Trill already had warp drive by the 21st century in "First Steps".''
+
+[[The Burn]], an apocalyptic event which took place in the [[31st century]], greatly affected Trill. The population was decimated, and the survivors withdrew from the Federation. ({{e|DSC|Forget Me Not}})
+
+====Alternate timelines====
+In the [[kelvin timeline|''Kelvin'' timeline]], [[Doctor]] {{kt|Leonard McCoy}} had a nightmare in [[2255]] where he had to treat streams of patients, including Trill, all by himself. ({{n|TOS|sub={{dis1|Starfleet Academy|2010s book series}}|The Assassination Game}})
+
+In another [[alternate timeline]], the Trill scientist [[Jadzia Dax]] subscribed to the [[Bajoran religion]]. ({{eb|SCE|Lost Time}})
+
+In one permutation of the [[mirror universe]], the [[Terran Empire]] made contact with the Trill homeworld in the [[23rd century]]. {{mu|Spock}}, [[Emperor of the Terran Empire]], had all Trill symbionts in the [[Caves of Mak'ala]] killed by [[Captain]] {{mu|Saavik}} of the {{iSS|Enterprise|NCC-1701}}, and organised the assassination of every joined Trill except for {{mu|Curzon Dax}}. ({{n|ST|sub={{st|Mirror Universe}}|The Sorrows of Empire}})
+
+==Known Individuals==
+{{categoried}}
+:''For a list of Trill, see: [[:Category:Trill|Trill]].''
+===Notable Trill===
+:Starfleet officers
+*[[Ezri Dax]]
+*[[Jadzia Dax]]
+*[[Ranul Keru]]
+*[[Anjad Kodell]]
+*[[Kell Perim]]
+:Scientists
+*[[Enrak Grof]]
+*[[Lenara Kahn]]
+*[[Bejal Otner]]
+==Appendices==
+====Appearances====
+{{scroll box|
+:*{{e|TNG|The Host}}
+:*{{n|TNG|{{nd|Intellivore}}}}
+:* {{n|TNG|The Best and the Brightest}}
+:* {{n|TNG|I, Q}}
+:*{{n|TNG|sub=The Q Continuum|Q-Space}}
+:*{{n|TNG|sub=The Q Continuum|Q-Zone}}
+:*{{n|TNG|sub=The Q Continuum|Q-Strike}}
+:*{{n|TNG|sub=The Dominion War|Behind Enemy Lines}}
+:*{{n|TNG|sub=The Dominion War|Tunnel Through the Stars}}
+:* {{n|TNG|sub=S31|Rogue}}
+:* {{n|TNG|Immortal Coil}}
+:* {{n|TNG|Takedown}}
+:* {{en|DS9|Emissary}}
+:* {{e|DS9|{{ed|Past Prologue}}}}
+:* {{e|DS9|A Man Alone}}
+:* {{e|DS9|{{ed|Babel}}}}
+:* {{e|DS9|Captive Pursuit}}
+:* {{e|DS9|Q-Less}}
+:* {{e|DS9|{{ed|Dax}}}}
+:* {{e|DS9|The Passenger}}
+:* {{e|DS9|Move Along Home}}
+:* {{e|DS9|The Nagus}}
+:* {{e|DS9|{{ed|Vortex}}}}
+:* {{e|DS9|{{ed|Battle Lines}}}}
+:* {{e|DS9|The Storyteller}}
+:* {{e|DS9|{{ed|Progress}}}}
+:* {{e|DS9|If Wishes Were Horses}}
+:* {{e|DS9|The Forsaken}}
+:* {{e|DS9|Dramatis Personae}}
+:* {{e|DS9|Duet}}
+:* {{e|DS9|In the Hands of the Prophets}}
+:* {{e|DS9|The Homecoming}}
+:* {{e|DS9|The Circle}}
+:* {{e|DS9|{{ed|The Siege}}}}
+:* {{e|DS9|Invasive Procedures}}
+:* {{e|DS9|Cardassians}}
+:* {{e|DS9|Melora}}
+:* {{e|DS9|{{ed|Rules of Acquisition}}}}
+:* {{e|DS9|{{ed|Necessary Evil}}}}
+:* {{e|DS9|Second Sight}}
+:* {{e|DS9|{{ed|Sanctuary}}}}
+:* {{e|DS9|{{ed|Rivals}}}}
+:* {{e|DS9|The Alternate}}
+:* {{e|DS9|Armageddon Game}}
+:* {{e|DS9|Whispers}}
+:* {{e|DS9|{{ed|Paradise}}}}
+:* {{e|DS9|Shadowplay}}
+:* {{e|DS9|Playing God}}
+:* {{e|DS9|Profit and Loss}}
+:* {{e|DS9|Blood Oath}}
+:* {{e|DS9|The Maquis, Part I}}
+:* {{e|DS9|The Maquis, Part II}}
+:* {{e|DS9|The Wire}}
+:* {{e|DS9|{{ed|Crossover}}}}
+:* {{e|DS9|The Collaborator}}
+:* {{e|DS9|Tribunal}}
+:* {{e|DS9|The Jem'Hadar}}
+:* {{en|DS9|The Search}}
+:* {{e|DS9|The House of Quark}}
+:* {{e|DS9|Equilibrium}}
+:* {{e|DS9|Second Skin}}
+:* {{e|DS9|{{ed|The Abandoned}}}}
+:* {{e|DS9|Civil Defense}}
+:* {{e|DS9|{{ed|Meridian}}}}
+:* {{e|DS9|{{ed|Defiant}}}}
+:* {{e|DS9|Fascination}}
+:* {{e|DS9|Past Tense, Part I}}
+:* {{e|DS9|Past Tense, Part II}}
+:* {{e|DS9|Life Support}}
+:* {{e|DS9|Heart of Stone}}
+:* {{e|DS9|{{ed|Destiny}}}}
+:* {{e|DS9|Prophet Motive}}
+:* {{e|DS9|Visionary}}
+:* {{e|DS9|Distant Voices}}
+:* {{e|DS9|Improbable Cause}}
+:* {{e|DS9|The Die is Cast}}
+:* {{e|DS9|Explorers}}
+:* {{e|DS9|Family Business}}
+:* {{e|DS9|Shakaar}}
+:* {{e|DS9|Facets}}
+:* {{e|DS9|The Adversary}}
+:* {{en|DS9|The Way of the Warrior}}
+:* {{e|DS9|The Visitor}}
+:* {{e|DS9|{{ed|Hippocratic Oath}}}}
+:* {{e|DS9|Indiscretion}}
+:* {{e|DS9|Rejoined}}
+:* {{e|DS9|Starship Down}}
+:* {{e|DS9|Little Green Men}}
+:* {{e|DS9|The Sword of Kahless}}
+:* {{e|DS9|Our Man Bashir}}
+:* {{e|DS9|Homefront}}
+:* {{e|DS9|{{ed|Paradise Lost}}}}
+:* {{e|DS9|Crossfire}}
+:* {{e|DS9|Return to Grace}}
+:* {{e|DS9|Sons of Mogh}}
+:* {{e|DS9|Bar Association}}
+:* {{e|DS9|Accession}}
+:* {{e|DS9|{{ed|Rules of Engagement}}}}
+:* {{e|DS9|Hard Time}}
+:* {{e|DS9|Shattered Mirror}}
+:* {{e|DS9|The Muse}}
+:* {{e|DS9|For the Cause}}
+:* {{e|DS9|To the Death}}
+:* {{e|DS9|The Quickening}}
+:* {{e|DS9|Body Parts}}
+:* {{e|DS9|Broken Link}}
+:* {{e|DS9|Body Parts}}
+:* {{e|DS9|Broken Link}}
+:* {{e|DS9|Apocalypse Rising}}
+:* {{e|DS9|The Ship}}
+:* {{e|DS9|Looking for par'Mach in All the Wrong Places}}
+:* {{e|DS9|Nor the Battle to the Strong}}
+:* {{en|DS9|Trials and Tribble-ations}}
+:* {{e|DS9|Things Past}}
+:* {{e|DS9|The Ascent}}
+:* {{e|DS9|Rapture}}
+:* {{e|DS9|The Darkness and the Light}}
+:* {{e|DS9|For the Uniform}}
+:* {{e|DS9|In Purgatory's Shadow}}
+:* {{e|DS9|By Inferno's Light}}
+:* {{e|DS9|Doctor Bashir, I Presume}}
+:* {{e|DS9|A Simple Investigation}}
+:* {{e|DS9|Business as Usual}}
+:* {{e|DS9|Ties of Blood and Water}}
+:* {{e|DS9|Ferengi Love Songs}}
+:* {{e|DS9|Soldiers of the Empire}}
+:* {{e|DS9|Children of Time}}
+:* {{e|DS9|{{ed|Blaze of Glory}}}}
+:* {{e|DS9|{{ed|Empok Nor}}}}
+:* {{e|DS9|{{ed|Call to Arms}}}}
+:* {{n|DS9|Call to Arms...}}
+:* {{e|DS9|A Time to Stand}}
+:* {{e|DS9|Rocks and Shoals}}
+:* {{e|DS9|Sons and Daughters}}
+:* {{e|DS9|Behind the Lines}}
+:* {{e|DS9|Favor the Bold}}
+:* {{e|DS9|{{ed|Sacrifice of Angels}}}}
+:* {{n|DS9|...Sacrifice of Angels}}
+:* {{e|DS9|You Are Cordially Invited}}
+:* {{e|DS9|Resurrection}}
+:* {{e|DS9|Statistical Probabilities}}
+:* {{e|DS9|The Magnificent Ferengi}}
+:* {{e|DS9|Waltz}}
+:* {{e|DS9|Who Mourns for Morn?}}
+:* {{en|DS9|Far Beyond the Stars}}
+:* {{e|DS9|One Little Ship}}
+:* {{e|DS9|Honor Among Thieves}}
+:* {{e|DS9|{{ed|Change of Heart}}}}
+:* {{e|DS9|Wrongs Darker Than Death or Night}}
+:* {{e|DS9|In the Pale Moonlight}}
+:* {{n|DS9|Hollow Men}}
+:* {{e|DS9|His Way}}
+:* {{e|DS9|The Reckoning}}
+:* {{e|DS9|Valiant}}
+:* {{e|DS9|Profit and Lace}}
+:* {{e|DS9|Time's Orphan}}
+:* {{e|DS9|The Sound of Her Voice}}
+:* {{e|DS9|Tears of the Prophets}}
+:* {{e|DS9|Image in the Sand}}
+:* {{e|DS9|Shadows and Symbols}}
+:* {{e|DS9|Afterimage}}
+:* {{e|DS9|Take Me Out to the Holosuite}}
+:* {{e|DS9|{{ed|Chrysalis}}}}
+:* {{e|DS9|Treachery, Faith, and the Great River}}
+:* {{e|DS9|Once More Unto the Breach}}
+:* {{e|DS9|The Siege of AR-558}}
+:* {{e|DS9|Covenant}}
+:* {{e|DS9|It's Only a Paper Moon}}
+:* {{e|DS9|Prodigal Daughter}}
+:* {{e|DS9|The Emperor's New Cloak}}
+:* {{e|DS9|Field of Fire}}
+:* {{e|DS9|Chimera}}
+:* {{e|DS9|Badda-Bing, Badda-Bang}}
+:* {{e|DS9|Inter Arma Enim Silent Leges}}
+:* {{e|DS9|Penumbra}}
+:* {{e|DS9|'Til Death Do Us Part}}
+:* {{e|DS9|{{ed|Strange Bedfellows}}}}
+:* {{e|DS9|The Changing Face of Evil}}
+:* {{e|DS9|When It Rains...}}
+:* {{e|DS9|Tacking Into the Wind}}
+:* {{e|DS9|Extreme Measures}}
+:* {{e|DS9|{{ed|The Dogs of War}}}}
+;* {{en|DS9|What You Leave Behind}}
+:* {{n|DS9|{{nd|The Siege}}}}
+:* {{n|DS9|Bloodletter}}
+:* {{n|DS9|Warped}}
+:* {{n|DS9|Warchild}}
+:* {{n|DS9|Valhalla}}
+:* {{n|DS9|Betrayal}}
+:* {{n|DS9|The Big Game}}
+:* {{n|DS9|Fallen Heroes}}
+:* {{n|DS9|Devil in the Sky}}
+:* {{n|DS9|{{nd|Antimatter}}}}
+:* {{n|DS9|Proud Helios}}
+:* {{n|DS9|The Laertian Gamble}}
+:* {{n|DS9|Space Camp}}
+:* {{n|DS9|The Long Night}}
+:* {{n|DS9|Station Rage}}
+:* {{n|DS9|The Heart of the Warrior}}
+:* {{n|DS9|sub=Invasion!|Time's Enemy}}
+:* {{n|DS9|sub=Day of Honor|Armageddon Sky}}
+:* {{n|DS9|{{nd|Saratoga}}}}
+:* {{n|DS9|Wrath of the Prophets}}
+:* {{n|DS9|The Tempest}}
+:* {{n|DS9|The 34th Rule}}
+:* {{n|DS9|Trial by Error}}
+:* {{n|DS9|Vengeance}}
+:* {{n|DS9|The Mist}}
+:* {{n|DS9|The Conquered}}
+:* {{n|DS9|The Courageous}}
+:* {{n|DS9|The Liberated}}
+:* {{n|DS9|The Fall of Terok Nor}}
+:* {{n|DS9|The War of the Prophets}}
+:* {{n|DS9|Inferno}}
+:* {{n|DS9|Hollow Men}}
+:* {{n|DS9|Revenant}}
+:* {{n|DS9|sub=Avatar|Avatar, Book One}}
+:* {{n|DS9|sub=Avatar|Avatar, Book Two}}
+:* {{n|DS9|sub=S31|Abyss}}
+:* {{n|DS9|sub={{st|Gateways}}|Demons of Air and Darkness}}
+:* {{n|DS9|sub={{st|Gateways}}|Horn and Ivory}}
+:* {{n|DS9|{{nd|Unity}}}}
+:* {{n2|DS9|sub=Worlds of DS9|sub2={{a|Worlds of Star Trek: Deep Space Nine, Volume Two|Volume Two}}|Trill: Unjoined}}
+:* {{n|DS9|sub=Worlds of Star Trek: Deep Space Nine|Ferenginar: Satisfaction is Not Guaranteed}}
+:* {{n|DS9|Warpath}}
+:* {{n|DS9|Fearful Symmetry}}
+:* {{n|DS9|The Soul Key}}
+:* {{n|DS9|Sacraments of Fire}}
+:* {{n|DS9|Ascendance}}
+:* {{ss|DS9|The Orb of Opportunity}}
+:* {{ss|DS9|Broken Oaths}}
+:* {{ss|DS9|sub=Strange New Worlds V|Fear, Itself}}
+:* {{ss|DS9|Second Star to the Right...}}
+:* {{n2|DS9|... And Straight on 'til Morning}}
+:* {{ss|DS9|Chiaroscuro}}
+:* {{ss|DS9|Gumbo}}
+:* {{ss|DS9|Urgent Matter}}
+:* {{ss|DS9|The Façade of Fate}}
+:* {{ss|DS9|Ninety-three Hours}}
+:* {{ss|DS9|The Dreamer and the Dream}}
+:* {{c|DS9|sub=N-Vector|N-Vector, Chapter 1}}
+:* {{c|DS9|sub=N-Vector|N-Vector, Chapter 2}}
+:* {{c|DS9|sub=N-Vector|N-Vector, Chapter 3}}
+:* {{c|DS9|sub=N-Vector|N-Vector, Chapter 4}}
+:* {{c|DS9|sub=Divided We Fall|{{cd|Crossfire}}}}
+:* {{c|DS9|sub=Divided We Fall|No Quarter}}
+:* {{c|DS9|sub=Divided We Fall|{{cd|All Fall Down}}}}
+:* {{c|DS9|sub=Divided We Fall|United We Stand}}
+:* {{c|DS9|The Looking Glass War}}
+:* {{c|DS9|{{cd|Requiem}}}}
+:* {{c|DS9|Requiem II}}
+:* {{c|DS9|The First Year}}
+:* {{c|DS9|Only You Can Save Yourself}}
+:* {{g|DS9|Crossroads of Time}}
+:* {{g|DS9|{{gd|Harbinger}}}}
+:* {{g|DS9|{{gd|The Fallen}}}}
+:* {{n|VOY|{{nd|Homecoming}}}}
+:* {{n|VOY|The Farther Shore}}
+:* {{n|VOY|{{nd|Old Wounds}}}}
+:* {{n|VOY|Enemy of My Enemy}}
+:* {{n|VOY|{{nd|Full Circle}}}}
+:* {{n|S31|{{nd|Control}}}}
+:* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+:* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+:* {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+:* {{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+:* {{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+:* {{n2|VAN|The Stars Look Down}}
+:* {{n|VAN|Storming Heaven}}
+:* {{n|Seeker|Second Nature}}
+:* {{n|Seeker|Point of Divergence}}
+:* {{n|Seeker|Long Shot}}
+:* {{n|TTN|Taking Wing}}
+:* {{n|TTN|The Red King}}
+:* {{n|TTN|Orion's Hounds}}
+:* {{n|TTN|Sword of Damocles}}
+:* {{n|TTN|Over a Torrent Sea}}
+:* {{n|TTN|Synthesis}}
+:* {{n|TTN|Fallen Gods}}
+:* {{n|TTN|Sight Unseen}}
+:* {{n|TTN|Absent Enemies}}
+:* {{e|DIS|Will You Take My Hand?}}
+:** {{e|DIS|Forget Me Not}}
+:** {{e|DIS|Scavengers}}
+:** {{e|DIS|Su'Kal}}
+:** {{e|DIS|That Hope Is You, Part 2}}
+:** {{e|DIS|Kobayashi Maru}}
+:* {{e|DIS|Anomaly}}
+:* {{e|DIS|Choose to Live}}
+:* {{e|DIS|All Is Possible}}
+:* {{e|DIS|Stormy Weather}}
+:* {{e|DIS|...But to Connect}}
+:* {{e|PIC|Remembrance}}
+:* {{e|PIC|Maps and Legends}}
+:* {{e|PIC|The Star Gazer}}
+:* {{e|PIC|Farewell}}
+:* {{e|PIC|The Next Generation}}
+:* {{e|PIC|Disengage}}
+:* {{e|PIC|Seventeen Seconds}}
+:* {{e|PIC|No Win Scenario}}
+:* {{e|PIC|Imposters}}
+:* {{e|PIC|The Last Generation}}
+:* {{n|PIC|The Last Best Hope}}
+:* {{n|PIC|The Dark Veil}}
+:* {{n|PIC|Rogue Elements}}
+:* {{n|PIC|Second Self}}
+:* {{n|PIC|{{nd|Firewall}}}}
+:* ''[[Star Trek: Insurrection]]''
+:* {{n|ST|sub={{st|Destiny}}|Gods of Night}}
+:* {{n|ST|sub={{st|Destiny}}|Mere Mortals}}
+:* {{n|ST|sub={{st|Destiny}}|Lost Souls}}
+:* {{n|ST|A Singular Destiny}}
+:* {{n|ST|sub=Klingon Empire|A Burning House}}
+:* {{n|ST|sub={{st|Typhon Pact}}|Zero Sum Game}}
+:* {{n|ST|sub={{st|Typhon Pact}}|Brinkmanship}}
+:* {{n|ST|sub={{st|The Fall}}|Revelation and Dust}}
+:* {{n|ST|sub={{st|The Fall}}|A Ceremony of Losses}}
+:* {{n|ST|sub={{st|The Fall}}|The Poisoned Chalice}}
+:* {{n|ST|sub={{st|Prey}}|The Jackal's Trick}}
+:* {{n|ST|sub={{st|Prey}}|The Hall of Heroes}}
+:* {{n|ST|sub={{st|Coda}}|Moments Asunder}}
+:*{{n|ST|sub={{st|The Lost Era}}|Well of Souls}}
+:*{{n|ST|sub={{st|The Lost Era}}|The Art of the Impossible}}
+}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:Races and cultures]]
+[[category:Alpha Quadrant races and cultures]]
+[[Category:Federation races and cultures]]
+[[Category:Humanoid species]]

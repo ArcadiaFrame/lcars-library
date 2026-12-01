@@ -1,0 +1,141 @@
+id: source.memory-beta-montgomery-scott
+type: source
+title: 'Memory Beta: Montgomery Scott'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-montgomery-scott
+    revision_id: 976568
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Montgomery Scott
+    url: https://memory-beta.fandom.com/wiki/Montgomery_Scott
+    revision_id: 976568
+    retrieved: '2026-12-01'
+    pageid: 180
+    timestamp: '2026-09-08T22:30:36Z'
+    categories:
+    - 2222 births
+    - Articles with spoilers
+    - Grand Eternal Matrix of Lore personnel
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Memory Beta pages needing citation
+    - SCE personnel
+    - Scientists
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet chief engineers
+    - Starfleet commanders
+    - Starfleet engineers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Starfleet second officers
+    - Time travellers
+    - USS Challenger personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Enterprise (NCC-1701-E) personnel
+    - USS Excelsior personnel
+    - USS Lovell personnel
+    - USS Sovereign personnel
+    - USS Theseus personnel
+    redirects_from:
+    - Scotty
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: Montgomery Christopher Jorgensen Scott
+        occupation: Starfleet officer, engineer
+        serial number: SE 19754 T
+        alias: '"Scotty"'
+        gender: male
+        species: Human
+        homeworld: Earth
+        birthplace: Scotland, Earth
+        born: '2222'
+        temporal displacement: 2294 to 2369, using a transporter pattern buffer as an emergency stasis chamber
+        died: MIA 2383, presumed deceased
+        father: Vaughn Scott (aka Robert Burns Scott)
+        mother: Arlyne Jorgensen Scott (aka Mary Darnley)
+        sibling(s): Robert Scott (aka James McNeil Scott); Clara Preston (aka Fran Preston/Kristen Scott/Linda Preston/Mary
+          Darnley Scott); five other brothers (two biological; four adopted)
+        grandfather: Clifford
+        other relatives: Katarina Scott (great granddaughter), Peter Preston (nephew), (nephew)
+        marital status: divorced
+        spouse(s): Glynnis Campbell (divorced, 2285)
+        affiliation: Federation, Starfleet
+        prevassign: chief engineer, USS Theseus / Starfleet Corps of Engineers
+        finalassign: Starfleet Corps of Engineers mission specialist, USS Challenger (NCC-71099)
+        rank: captain (retired)
+        insignia: 110px|Collar rank insignia.
+    sections:
+    - Biography
+    - Early life and career
+    - Early Starfleet career
+    - Aboard the Enterprise
+    - Junior engineer
+    - Chief engineer
+    - The Enterprise refit
+    - Genesis crisis
+    - Kirk's death and retirement
+    - The 24th century
+    - Return to the Fleet
+    - Corps of Engineers (First Splinter timeline)
+    - Risa
+    - Post-war challenges
+    - Challenger
+    - 25th century
+    - Legacy
+    - Relatives
+    - Alternate timelines
+    - Starfleet service record
+    - See also
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Montgomery Scott", revision 976568
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/montgomery-scott.wiki

@@ -1,0 +1,48 @@
+id: source.memory-alpha-grankite-order-of-tactics
+type: source
+title: 'Memory Alpha: Grankite Order of Tactics'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-grankite-order-of-tactics
+    revision_id: 3235379
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Grankite Order of Tactics
+    url: https://memory-alpha.fandom.com/wiki/Grankite_Order_of_Tactics
+    revision_id: 3235379
+    retrieved: '2026-12-01'
+    pageid: 33728
+    timestamp: '2024-08-16T20:06:43Z'
+    categories:
+    - Awards
+    redirects_from: []
+    sections:
+    - Recipients
+    - Simulated
+    - See also
+    - Appendices
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Grankite Order of Tactics", revision 3235379
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/grankite-order-of-tactics.wiki

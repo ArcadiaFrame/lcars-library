@@ -1,0 +1,779 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Leonard McCoy", revision 980917. https://memory-beta.fandom.com/wiki/Leonard_McCoy?oldid=980917
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}{{otheruses|Leonard}}{{surname|McCoy}}{{family|McCoy}}{{characterbox
+| type = fed
+| Image = mccoyRoterSektor.jpg
+| Caption = Leonard McCoy in [[2369]].
+| Name = Leonard Horatio McCoy
+| Alias = Leonard Edward McCoy
+| Species = [[Human]]
+| Gender = male
+| Homeworld = [[Earth]]
+| Birthplace = [[Georgia]], [[Earth]]
+| Born = [[2227]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Father = [[David Andrew McCoy]] aka Robert Edward Lee McCoy
+| Mother = [[Eleanora McCoy]] aka Louise McCoy aka Maureen Abney
+| Sibling(s) = [[Donna Withers]], Henry Clay McCoy, Landor Abney McCoy, Melissa Jane McCoy, Elizabeth Ashley McCoy
+| Marital Status = divorced (twice)
+| Spouse(s) = [[Jocelyn Treadway]], [[Natira]]
+| Children = [[Barbara McCoy]], [[Joanna McCoy]] (b. [[2249]])
+| Other Relatives = grandchildren and great-grandchildren; [[thomas Jackson McCoy|T.J. McCoy]] (paternal grandfather)
+| Occupation = [[Starfleet]] officer, [[doctor]]
+|Serial number =
+| PrevAssign = [[CMO]], {{uSS|Enterprise|NCC-1701-A|-A}}
+| FinalAssign = [[Starfleet Medical]]
+| Rank = [[admiral]] (retired)
+| Insignia = [[file:2350s branch adm medical.png|110px|Uniform epaulet image.]] [[file:2370s flag sci sleeve.png|110px|Uniform sleeve image]] [[file:2373 sci flag dress sleeve.png|110px|Dress uniform sleeve image.]]
+| Height = 6[[foot|']]<ref name="WhosWho1">{{c|ST|sub=Who's Who in Star Trek|{{a|Who's Who in Star Trek, Issue 1|Issue 1}}}}</ref>
+| Weight = 158 [[pound|lbs]].<ref name="WhosWho1" />
+| Eye Color = blue
+| Hair Color= brown (grayed)
+| altimage = mccoy, cadet.jpg
+| altcaption = [[Cadet]] McCoy in [[2251]].
+}}
+'''Leonard Horatio McCoy''' (also known as '''Leonard Edward McCoy''') was a [[human]] [[Starfleet]] [[officer]], best known for serving aboard the {{USS|Enterprise|NCC-1701| (NCC-1701)}} and {{USS|Enterprise|NCC-1701-A|-A}} as [[chief medical officer]]. He was given the nickname '''Sawbones McCoy''', later shortend to '''Bones''' by [[James T. Kirk]] during their service together. ({{n|TOS|The Captain's Oath}})
+
+: ''The ''[[Crucible]]'' novel ''[[Provenance of Shadows]]'' established his middle name "Horatio." [[The Romulan Way]] and [[Spock's World]] referred to McCoy as "Leonard Edward McCoy", even after ''[[The Search for Spock]]'' established McCoy's middle initial as "H", while the novel {{nov|Crossover}} erroneously names him "Leonard James McCoy".''
+
+==Biography==
+===Family===
+Leonard H. McCoy, the son of [[David Andrew McCoy]] and [[Eleanora McCoy]], was born in [[Atlanta]], [[Georgia]], [[United States of America]], [[Earth]] in [[2227]]. His grandfather, [[Thomas Jackson McCoy|Thomas Jackson "T.J." McCoy]], M.D., was the Chief of Medicine at Emory University Medical Center in Atlanta in the [[2220s]]. ({{n1|TOS|The Final Frontier}}; {{ss|TOS|sub=Strange New Worlds VI|Bum Radish: Five Spins on a Turquoise Reindeer}}; {{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+One of his great-uncles was a proprietor to one of the top productive plantations in the South during the 19th century. His ancestor's advantage was a self-mixed form of herbicide. McCoy still had the recipe on ''Enterprise'', and synthesized the concoction in his lab. He later used the "[[weed spray]]" to immobilize the [[swooper]]s of [[Phylos]]. ({{n|TOS|The Final Reflection}}; {{e|TAS|The Infinite Vulcan}})
+
+One of McCoy's grandmothers lived in [[Tennessee]], where she taught [[Sunday school]]. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+===Early years===
+In [[2231]], at the age of four, Leonard accompanied his father on a trip to [[Aberdeen]], where he briefly met young [[Montgomery Scott]], thus giving birth to not only their shared tastes (such as alcohol), but their smooth delivery in performing as scientist and assistant on 20th century [[Earth]]. The two also had done a convincing act while on the android world of {{planet|Mudd}}, and when on jury duty during the [[James T. Kirk|Kirk]]/[[Janice Lester|Lester]] trial. ({{ss|TOS|sub=Strange New Worlds VI|Bum Radish: Five Spins on a Turquoise Reindeer}}, {{n1|TOS|The Voyage Home}}, {{e|TOS|I, Mudd}}, {{e|TOS|Turnabout Intruder}})
+
+Disaster struck McCoy at the age of seven on August 17, [[2234]], when Leonard and his cousins built a raft and sailed down the [[Chattahoochee River]]. Leonard's cousin, [[David McCoy]] drowned when the raft broke apart. ({{n|TOS|Ice Trap}})
+
+In September [[2236]], Leonard, aged nine, and his family moved into another southern town on Earth. Leonard met [[Mark Rousseau]] at school, and the two became best friends. The two parted in [[2243]] when Rousseau entered [[Starfleet Academy]]. At the time McCoy was determined to enter medical school. ({{n|TOS|The Better Man}})
+
+In [[2238]], at age eleven, Leonard ate something that was still alive on a dare. ({{n|TOS|In the Name of Honor}})
+
+While in [[Texas]] in 2243, McCoy was thrown from the [[horse]] that he had been riding. McCoy suffered a concussion and bruised ribs, and was treated at a hospital in [[Waco]], Texas. After suffering another head injury in [[2268]], McCoy briefly forgot everything that had occurred from the time of the first accident until the time of the second accident. ({{n|TOS|Dreams of the Raven}})
+
+At sometime during his childhood, McCoy attended a religious "revival" meeting held on Earth, led by a preacher who railed against non-human races. This man later made an attempt on the life of the [[Andorian]] [[ambassador]]. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+McCoy first became attracted to his future wife, [[Jocelyn Darnell]], at a high school social in early [[2244]], when Jocelyn forced McCoy to dance with her to counter the jealousy of her over-possessive boyfriend, [[Clay Treadway]]. Treadway brawled with McCoy there on the dance floor, but McCoy knocked him down and left with Darnell. This began their relationship. ({{n|TOS|Shadows on the Sun}})
+
+In late 2244/early [[2245]], McCoy, aged 17, entered college at the [[University of Mississippi]] ("Ole Miss"). During his time there, his roommate was a [[Tessma]], [[Sinnit Arvid]]. In [[2245]], McCoy met the [[Trill]], [[Emony Dax]] at a gymnastic tournament in the [[Menlo T. Hodgkiss Memorial Gymnasium]], and the two had a brief relationship. Undecided at the time on his choice of career, Dax suggested he should be a doctor, because he had "the hands of a surgeon." ({{ss|DS9|sub=The Lives of Dax|Old Souls}}; {{en|DS9|Trials and Tribble-ations}})
+
+:''[http://www.startrek.com/database_article/mccoy-leonard Startrek.com] places the year as 2245 for McCoy starting at the University of Mississippi.''
+
+Later that year, McCoy served as an observer aboard the {{USS|Hood|NCC-1703}} ({{n|TOS|Crisis on Centaurus}}) before officially enrolling in medical school, though he studied at his home in Georgia. ({{n|TOS|Shadows on the Sun}})
+
+While he was a medical student, McCoy often took [[skiing]] trips to the [[Alps]] in [[Europe]]. ({{c|TOS|{{cd|No Time Like the Past}}}})
+
+:''Startrek.com states that McCoy's med school time was from [[2249]] to [[2253]].''
+
+Shortly after receiving his doctorate, McCoy married Jocelyn, and around [[2249]], their daughter, [[Joanna McCoy]] was born. ({{n|TOS|Shadows on the Sun}}; {{e|TAS|The Survivor}})
+
+In 2249, McCoy commanded an inoculation program to combat a virus on planet [[Dramia II]]. However, when the team left, a plague broke out, wiping out half the population. ({{e|TAS|Albatross}}) It was his second extrasolar assignment and his first medical command. ({{n1|TOS|sub=Log Six|Albatross}})
+
+Later in the [[2250s]] McCoy met Lieutenant [[Clark Terrell]]. The two were friends until the latter's death in 2285. ({{n1|TOS|The Wrath of Khan}})
+
+===Early Starfleet Career===
+====Aboard the ''Republic''====
+In 2253, after Jocelyn left with Joanna (presumably before becoming involved with Clay Treadway once more), McCoy grew extremely depressed, and by chance saw an advert for ''Medicine on the cutting edge - Practicing in space''. He immediately signed up at the [[Jackson Mall]], entered [[Starfleet]] and underwent the course, which was taught by [[Angelina Mola]], before he was assigned as a junior medical officer aboard the {{USS|Republic|NCC-1371}} under the command of [[Captain]] [[Hillios]]. McCoy worked in sickbay under [[chief medical officer]], [[Vincent Bando]]. While aboard the ''Republic'', McCoy saved the life of a ruthless assassin on the [[planet]] [[Ssan]]. ({{n|TOS|Planet of Judgment|Shadows on the Sun|Recovery|The Better Man}})
+
+====Aboard the ''Richard Feynman''====
+In [[2254]], thanks to McCoy's excellent work on the ''Republic'', he was made chief medical officer aboard the {{USS|Richard Feynman}}, under the command of his old friend, Mark Rousseau. However, following a fall-out with Rousseau, McCoy accepted a demotion as a junior [[medical officer]] aboard the {{USS|Koop}}. ({{n|TOS|The Better Man}})
+
+====Aboard ''Starbase 7''====
+By [[2255]], McCoy transferred to [[Starbase 7]] as chief medical officer. A few months later, [[Lieutenant]] James T. Kirk, of the {{USS|Farragut|NCC-1647}}, was sent to the base for rehabilitation after Kirk was badly injured battling [[piracy|pirate]]s from [[Epsilon Canaris III]]. In Kirk's many months at the base, McCoy and he became good friends, and Kirk visited McCoy's home on {{planet|Centaurus}} many times. ({{n|TOS|Crisis on Centaurus}})
+
+While on Starbase 7, McCoy also had a brief relationship with a woman named [[Nancy Pagano]], who later married [[Professor]] [[Robert Crater]]. ({{en|TOS|The Man Trap}})
+
+====Aboard the ''Constitution''====
+In [[2257]], McCoy transferred aboard the {{USS|Constitution|NCC-1700| (NCC-1700)}} to work under chief medical officer [[Christina Velasquez]]. Also serving aboard the ''Constitution'' at that time was McCoy's old friend, [[Lieutenant Commander]] Kirk. ({{n|TOS|{{nd|Enterprise}}|sub=My Brother's Keeper}})
+
+====Starfleet Teaching Hospital====
+McCoy returned to Earth in [[2262]], and took up a position at [[Starfleet Teaching Hospital]] working with Dr. [[Carol Marcus]] and [[Christine Chapel]]. In late [[2263]], Captain Kirk and Lieutenant Commander [[Gary Mitchell]] were placed under McCoy's care after the destruction of the {{USS|Lydia Sutherland}} at the Battle of [[Ghioghe]]. ({{n|TOS|Enterprise: The First Adventure}})
+
+===The ''Enterprise'' (NCC-1701) Years===
+====The Three-Month Voyage====
+In [[2264]], McCoy accepted Captain Kirk's offer to become Chief Medical Officer aboard the {{USS|Enterprise|NCC-1701| (NCC-1701)}}. ({{n|TOS|Enterprise: The First Adventure}})
+
+''According to the elder [[Spock]] in {{n1|TOS|{{a|Star Trek (2009)|Star Trek}}}}, "In both our histories the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit.''
+
+McCoy's first stint aboard the ''Enterprise'' was cut short when he learned that his father was dying of [[pyrrhoneuritis]]. McCoy took an extended leave of absence to look after his father, and was replaced by Dr. [[Mark Piper]]. ({{n|TOS|Strangers from the Sky}}; {{e|TOS|Where No Man Has Gone Before}})
+
+A memory that would haunt McCoy for years was when, at the request of his father, he turned off all his life support, allowing his father to die with dignity. However, a few weeks later, a cure for pyrrhoneuritis was developed. ({{mnc|TOS|The Final Frontier}})
+
+====Mission to [[Capella IV]]====
+Following the death of his father, McCoy was asked by [[Starfleet Medical]] to take part in a medical relief mission to [[Capella IV]]. He gratefully accepted, to get as far away from Earth as possible and to help others. However, by [[2265]], he was tired of locking horns with the [[Capellan]]s, who refused any modern medical technology. ({{e|TOS|Friday's Child}})
+
+====Return to the ''Enterprise''====
+[[File:McCoy 2267.jpg|thumb|McCoy in 2267.]]
+Luckily for McCoy, the ''Enterprise'' had returned to Earth for the funeral of Gary Mitchell, so when Kirk offered McCoy his old position as CMO back, McCoy jumped at the chance. ({{n|TOS|{{nd|Enterprise}}|sub=My Brother's Keeper}})
+
+[[Jocelyn Darnell]] sent McCoy their divorce papers in [[2266]], and McCoy signed them without a fight. Although he would go on to refer to Darnell as "whatsername" and worse, he wore his wedding ring for the rest of his life. ({{n|TOS|Shadows on the Sun}})
+
+While in a [[Cordrazine]]-induced frenzy in [[2267]], McCoy jumped through the [[Guardian of Forever]] and was transported to [[Earth]] in the year [[1930]]. While there, the shape of time itself hinged on his actions, resulting in a drastically altered timeline when he saved [[Edith Keeler]] from a fatal traffic accident. Although time later resumed its normal course, the [[phaser]] McCoy had brought with him was stolen by "[[Rodent]]," a [[Twenty-First Street Mission]] resident, who was vaporized along with the weapon when he inadvertently triggered it. ({{e|TOS|The City on the Edge of Forever}}) Later the same year, while serving aboard the ''Enterprise'', McCoy was accidentally transported into the [[mirror universe]]. McCoy risked being left behind in the parallel reality to save the mirror version of {{mu|Spock}} from a fatal [[subcranial hemorrhage]]. Spock then mind-melded with McCoy, and learned about the [[United Federation of Planets|Federation]] of the regular universe. McCoy returned successfully to his own universe, but Spock's visions of a better reality would be passed on to multiple {{mu|Vulcan}}s in the mirror universe, and lead to a secretive resistance group against the [[Klingon-Cardassian Alliance]]. ({{n|TOS|sub={{st|Mirror Universe}}|The Sorrows of Empire}})
+
+The following year Doctor McCoy suffered a severe head injury after a gravity adjustment on the ''Enterprise'' caused him to fall and hit his head on a bulkhead. Even though Dr. [[Eduardo Cortejo Alvarez]] was able to operate almost immediately, McCoy was still left with severe amnesia for a period of about two weeks. During this time he had lost all memory of the past twenty five years, including his prior service on the ''Enterprise'' and his relationships with colleagues such as Captain Kirk and Mr. Spock. After Spock was seriously injured and required surgery, the impact of watching Spock dying on an operating table was enough to bring Dr. McCoy out of his amnesiac state, and McCoy was able to save Spock's life. ({{n|TOS|Dreams of the Raven}})
+
+In 2269, McCoy accompanied Captain Kirk, Spock, and [[Crewman]] [[Alonzo]] to one of the planets in [[The Strand]] where they met Dr. [[Othello Beck]]. A few minutes after he arrived, McCoy examined Alonzo's corpse after he was killed by a [[B'Nai]]. McCoy then examined Beck's discovery. Unfortunately, he and Kirk were captured and put into cell when they found out about Beck's wife's [[Logan's disease]]. They were however able to escape and return to the ''Enterprise''. ({{c|TOS|Year Four, Issue 1}}) McCoy then went to a reception on [[Aarak III]] after trading technology for mining [[dilithium]]. McCoy was able to throw a bomb away from them and King [[Marat]]. McCoy then agreed that they could interfere with Aarak's situation between Marat's government and the traditionalists, despite the chance of losing of the dilithium. McCoy then accompanied Spock in his search for Kirk on Aarak III, to which they were successful. ({{c|TOS|Year Four, Issue 2}})
+
+McCoy and the ''Enterprise'' were then sent to investigate [[Phi-11]]. There he found all the colonists were dead. McCoy and the rest of the ship was affected by a viral lifeform. McCoy, Spock and most of the crew mutinied against Kirk. They were then able to take the ''Enterprise'' and return the life form home. ({{c|TOS|Year Four, Issue 3}}) McCoy then went with the away team to the surface of [[Gobi III]] to find survivors of the {{USS|Pasteur|science vessel}}. He and the away team were then captured by {{dis|Avatar|robot}} and place in holding cells. McCoy then examined [[Mallard]] and saw that avatar had strip-mined his DNA. McCoy was shocked that Avatar was treating babies as "merchandise" and that there was Human DNA. McCoy helped then Kirk hold off Avatar while Lt. [[O'Hara]] escaped with one of the babies. McCoy and the others were then able to return to the ''Enterprise''. ({{c|TOS|Year Four, Issue 6}})
+
+After McCoy and Scotty attended a [[biotechnology]] conference on [[Starbase 10]], the {{USS|Lexington|NCC-1709}} dropped them off on [[Denebia]] for the ''Enterprise'' to pick up. They got drunk on {{dis|Denebian slime devil|drink}}s and engaged in a barroom brawl with some locals and a [[Klingon]] named [[Krong]], but afterwards convinced Kirk to ferry Krong to another neutral planet aboard the ''Enterprise''. On this occasion McCoy considered the possibility of leaving the ''Enterprise'' at the end of its five-year mission. He had learned the [[Vulcan nerve pinch]], but kept this a secret from Spock. ({{ss|TOS|Where Everybody Knows Your Name}})
+
+As of [[2270]], McCoy had not seen his daughter Joanna in person for 3 years. In the same year, he met a Dr. [[Emma Saenz]] who had attended the same medical school but 2 years ahead of Joanna. McCoy and Saenz began a romantic relationship and he proposed marriage to her, but she rejected the idea citing her upcoming reassignment as a reason. ({{n|TOS|Mindshadow}})
+
+In [[2270]], McCoy went with Kirk and Ambassador [[Elizabeth Cassady|Cassady]] to oversee the ceremony accepting [[Archenar IV]] into the Federation. McCoy then went to the surface to look for a leaf that could cure [[Blake's disease]]. McCoy and [[Pavel Chekov]] were captured by [[Crawlers]]. McCoy was then forced to treat the wounded crawlers. Afterward, McCoy resigned and retired from Starfleet. ({{c|TOS|Mission's End}})
+
+In [[2271]], McCoy's [[Earth]] [[medical]] license number was 4138884. ({{n|TOS|Traitor Winds}})
+
+McCoy then joined the Federation's [[Frontier Medic Program]] using an [[Joanna (CRN-1841)|antiquated starship]] that he named after his daughter, [[Joanna McCoy|Joanna]]. Alongside fellow doctor, [[Jon Mikael Duncan|Jon Duncan]], and [[Theela]] went to worlds such as [[Omicron Testus IV]], [[Ophiucus III]], and [[Gamma Tarses VII]] where met up with Chief Engineer [[Montgomery Scott]]. McCoy, Duncan, and Theela, after the ''Joanna'' was destroyed, met up with [[Gary Seven]] and [[Roberta Lincoln]] at a planet inhabited by clones from the [[US Army]] in the [[1960s]]. There they stopped [[Klingon]] commander [[Kloor]] from exploiting the human clones for war games. He was then rescued by the {{USS|Yorktown|NCC-1717}} under Captain [[Christopher Pike|Pike]]'s former [[Number One|first officer]] who was now an [[Admiral]] and its [[CMO]], [[Christine Chapel]]. ({{c|TOS|sub=Leonard McCoy, Frontier Doctor|Weeds|Error|Medics|Hosts}}) At least two and a half years later, he was "drafted" (as McCoy himself once put it) back into service for the [[V'Ger]] mission. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}}; {{mnc|TOS|The Motion Picture}})
+
+In [[2273]], after the ''<nowiki>Enterprise'</nowiki>''s shakedown cruise, McCoy helped escort ambassador [[R'Kgg]] and then recapture prisoner [[Raytag M'Gora]]. McCoy then went to Captain Kirk and Spock to investigate a "[[Haunted house]] adrift in space. After beaming in, they then heard a woman. McCoy then saw [[Frankenstein]]'s monster strangling her. McCoy and the others tried to stun it to no avail. At first McCoy wanted to study it, but was forced to kill it. After the creature was pushed out a window. McCoy then saw the girl run towards them. It then dissipated and Klingons came and captured them. ({{c|TOS|The Haunting of Thallus!}}) Kirk, McCoy, the girl and the rest team were able to escape despite Spock being captured by the Klingons. After the Klingons left, McCoy questioned the girl with little success. Back onboard the ''Enterprise'', his analyzed his tricorder readings and realized that she was not Human. He informed Kirk of this. ({{c|TOS|The Haunting of the Enterprise!}})
+
+In [[2276]], McCoy was placed in temporary command of the ''Enterprise'' by Captain Kirk after complaining too much about how the ship should be run. Captain Kirk beamed down to a planet known as [[Flyspeck]] to engage in a routine diplomatic mission. Intending to leave McCoy in command only for one afternoon, Kirk did not realize that he had been transported ahead in time one week. Unable to locate Captain Kirk, McCoy was forced to remain in command of the ''Enterprise'' for the week. Complicating the search for Kirk was the arrival of Klingons who had their own designs on Flyspeck, plus having to deal with an Admiral who had a reputation for being difficult. When Kirk realized that he had been transported ahead in time, he asked to be returned to the ''Enterprise'' so that McCoy could return command to him. ({{n|TOS|{{nd|Doctor's Orders}}}})
+
+===2285===
+[[File:Fal-tor-pan.jpg|thumb|right|200px|Spock's [[Fal-tor-pan]] in 2285.]]
+In [[2285]], [[Khan Noonien Singh]] escaped from the surface of [[Ceti Alpha V]] on board the {{USS|Reliant|NCC-1864}}. Khan went to find [[James T. Kirk]] and take revenge against him for leaving him on Ceti Alpha V and not bothering to check on Khan's progress. Khan managed to seriously damage the ''Enterprise''. Khan then took the [[Genesis Device]] from the underground laboratory on Regula. In a deadly game of cat and mouse, Kirk finally defeated Khan in the Mutara Nebula, however in a last ditch effort to destroy Kirk, Khan set the [[Genesis Device]] to explode. The ''Enterprise'' was only able to escape when Captain Spock sacrificed himself to bring the warp drive back on line just before the Genesis Device exploded. ({{mnc|TOS|The Wrath of Khan}})
+
+Just before Spock had entered the radiation-soaked dilithium chamber, he entered into a [[mind meld]] with Dr. McCoy, and transferred his [[katra]] into McCoy's mind. Spock's body died shortly after the ''Enterprise'' escaped the detonation of the Genesis device, however Spock's consciousness was still alive in the mind of Leonard McCoy.
+
+McCoy stayed on the ''Enterprise'' as its [[Chief medical officer]] despite the loss of Spock. McCoy then treated the wounded after the Klingons' attacked near the [[Federation-Klingon Neutral Zone|Neutral Zone]]. He also gave the current science officer, Lieutenant [[Saavik]], some advice on how to meet Kirk's needs. He then told Kirk not to push Saavik too hard. ({{c|TOS|The Wormhole Connection}}) When Kirk, Saavik and the away team returned with Klingon defector [[Konom]], McCoy, despite never operating on one, did so none the less. ({{c|TOS|... The Only Good Klingon...}}) McCoy was surprised to hear that the [[Federation]] and the [[Klingon Empire]] had entered into a state of [[Federation-Klingon War of 2285|war]] against each other. ({{c|TOS|Errand of War}})
+
+In the weeks after Spock's apparent death, McCoy began behaving strangely. As the ''Enterprise'' docked in [[spacedock]], McCoy broke into Spock's quarters. This tripped a security alarm on the bridge, and Admiral Kirk went to confront the intruder. Kirk was shocked to find McCoy in the quarters, who asked Kirk why he had been left behind on Genesis, and requested that Kirk climb the steps of [[Mount Seleya]] on {{dis|Vulcan|planet}}. A horrified Kirk called for medics to be brought to Spock's quarters when McCoy collapsed in his arms. McCoy was examined and it was believed that he was suffering from exhaustion. McCoy promised Kirk that he would stay at his home on [[Earth]] for the time.
+
+[[Sarek]] soon arrived on Earth and revealed the possibility that Spock's katra might have survived. Sarek did not find the katra in Kirk's mind. The two searched through engine room recordings, and discovered that McCoy was carrying Spock's katra. Sarek asked Kirk to retrieve Spock's body and bring the body and Dr. McCoy to [[Mount Seleya]], claiming that it was the only way both could find peace. Learning that he was suffering from the effects of a Vulcan mind meld, McCoy stated that it was the "green blooded son of a bitch" getting revenge for all the arguments he had lost over the years.
+
+When [[Starfleet Command]] refused to allow McCoy, Kirk, and the remaining senior staff of the ''Enterprise'' to return to the [[Genesis Planet]], Kirk and his senior officers stole the ''Enterprise''. En route to Genesis, McCoy took the science station, and using Spock's skills was able to use the scanners to determine that there were no vessels pursuing the ''Enterprise.'' After arriving at Genesis, they learned that Spock's body had been regenerated by Genesis. Kirk and his crew managed to defeat Commander [[Kruge]]. However, they lost the ''Enterprise'' in the process. Spock's body had reached the same age as it was just prior to his entering the dilithium chamber of the ''Enterprise'' at this point.
+
+After being beamed on board Kruge's [[HMS Bounty|Bird-of-Prey]], the crew of the late ''Enterprise'' proceeded at best speed to [[Vulcan]]. Arriving at Vulcan, the crew climbed the steps of Mount Seleya, where Sarek requested that the [[Fal-tor-pan]] be performed on Spock. Agreeing to this request, the High Priestess [[T'Lar]] performed the Fal-tor-pan, removing the katra of Spock from McCoy's mind and refusing it into Spock's body. ({{mnc|TOS|The Search for Spock}})
+
+===2286===
+Over the next three months, [[Captain]] [[Spock]] recovered his memories. Spock and McCoy underwent a number of mind melds to ensure that any remaining vestiges of Spock were transferred from McCoy back to Spock. Despite losing memories of his past life, Spock remembered Kirk's first name as "Jim", to his own fascination. Which McCoy warmly smiled, pointing to his head, for his [[Vulcan]] friend.
+
+McCoy named the captured Klingon bird-of-prey {{pre|HMS|Bounty}} in reference to the mutiny on board the British naval vessel nearly 500 years earlier. McCoy and the senior staff of the ''Enterprise'' all voted to return to Earth to face the consequences of traveling to the Genesis Planet to rescue Spock. Spock joined them, even though McCoy was concerned that Spock's recent experiences meant that he was not yet ready to resume his post. McCoy asked Spock what being dead had felt like, saying that Spock really had gone where no one had gone before. Spock for his part said it would be impossible to discuss what he had experienced without a common frame of reference.
+
+On their way back to Earth, the [[Cetacean Probe]] arrived, searching for the [[humpback whale]]s that it had lost contact with. The probe began reconditioning Earth, which endangered the population of Earth. To get the probe to stop damaging Earth, McCoy and the crew of the ''Bounty'' traveled back to [[1986]]. While in the past, McCoy worked with [[Montgomery Scott]] and [[Hikaru Sulu]] went to find materials to enclose a tank on board the ''Bounty'' to hold humpback whales. The ''Bounty'' took the whales [[George]] and [[Gracie]] in to the [[23rd century]], where they managed to convince the probe to stop its assault on Earth.
+
+After arriving back in the 23rd century, McCoy was concerned that he and Spock were not fully separated from each other, and that depending on his punishment he might not be able to participate in further mind melds with Spock. Spock reassured McCoy that the two men had been completely separated from each other. Though now the [[doctor]] had a better perspective in Spock's field of expertise. Understanding his problems with raw data inherent with [[time travel]] computation, he told him to make an educated guess. And that even though it wasn't in his nature to do so; no one is perfect. In a session of the [[Federation Council]], McCoy learned that any charges against him had been dropped. The only punishment was directed at Kirk, who was reduced in rank from Admiral to Captain.
+
+Following the council session McCoy joined his friends on the new {{USS|Enterprise|NCC-1701-A}} as chief medical officer, and stood next to his friends Kirk and Spock on the bridge as Captain Kirk said, "''Let's see what she's got."'' ({{mnc|TOS|The Voyage Home}})
+
+===2287===
+After launch the ''Enterprise'' returned to [[Earth Spacedock]], whereupon most of the crew went on shore leave and Scott set about fixing the large number of technical problems the ship was experiencing. During this time a new bridge module was installed on the ship. Meanwhile McCoy went on a camping trip to [[Yosemite National Park]] in [[California]] with Kirk and Spock. The trip was nerve wracking for McCoy as Kirk had insisted on climbing [[El Capitan]] without any sort of protective equipment. His worst fears were nearly realized when Kirk slipped and fell off the mountain, only to be rescued by Spock at the last possible moment.
+
+{{quote|What did you do? You really piss me off, Jim. Human life's far too precious to waste on stupid stunts. Maybe it didn't cross that macho mind of yours, but you should've been killed when you fell off that mountain!|McCoy, chastising Kirk for his recklessness}}
+
+At dinner that night McCoy informed Kirk that he and Spock could drive a man to drink, angrily chastising Kirk for his recklessness. After trying to sing ''Row, Row, Row Your Boat'' with Spock and Kirk the three called it a night, only to be woken up a few minutes later by Uhura, informing them that they were being recalled to duty by Starfleet.
+
+McCoy once again told Spock no one is perfect after missing their target deck, in the escape from ''Enterprise''{{'}}s [[brig]]. He came to Spock's defense, reminding their [[captain]] that Spock could no more kill his brother [[Sybok]] than Spock could kill him, and that Spock is both Vulcan and [[human]]. McCoy stated that Spock never ceases to amaze him. Spock replied the same for himself. ({{mnc|TOS|The Final Frontier}})
+
+===Later years===
+In [[2293]], the ''Enterprise''-A was sent to escort a Klingon diplomatic party, led by [[Chancellor of the Klingon Empire|Chancellor]] [[Gorkon]], to Earth. During the encounter, it appeared the ''Enterprise'' fired [[photon torpedo]]s at Gorkon's ship, damaging it. McCoy and Kirk then beamed over to the ship to see if the crew needed assistance. They discovered that Gorkon was dying and McCoy attempted to save the Chancellor, but was unsuccessful due to his lack of knowledge about Klingon physiology. McCoy and Kirk were then arrested and sentenced to serve a life term on [[Rura Penthe]]. With Spock's help, the two were able to escape the prison planet. Afterwards, McCoy helped Spock modify a photon torpedo to destroy [[General]] [[Chang]]'s cloaked starship. ({{mnc|TOS|The Undiscovered Country}})
+
+In [[2294]], McCoy became seriously ill, necessitating the replacement of several organs by ones that had been [[clone]]d earlier and held in storage for such an eventuality. ({{n|TOS|The Captain's Daughter}})
+
+Likewise in 2294, McCoy served aboard the {{USS|Enterprise|NCC-1701-B|-B}} in a temporary capacity as chief Starfleet medical advisor under the command of [[Captain]] [[John Harriman]], during a crisis involving the release of [[Terrellian plague]] by renegade Klingon forces in the [[Antares]] star system. ({{c|{{st|Captain's Log}}|Captain's Log: Harriman}}, {{en|TNG|Encounter at Farpoint}})
+
+Also during this same year, McCoy tracked down his former crewmate, Montgomery Scott, and gave him a stern lecture about his solitary drinking, after Scott slipped into a depressed state following the loss of Captain Kirk. ({{n|Star Trek|Engines of Destiny}})
+
+McCoy successfully recovered, and in [[2296]], was serving under [[Captain]] [[Spock]] on board the starship {{USS|Intrepid II|Oberth class}}. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+Around the turn of the [[24th century]], McCoy joined the teaching staff at [[Starfleet Medical Academy]]. One of his students was [[Jo Stern]], with who he would form a lasting friendship. Stern would call him "Mac," the only person he allowed to do so. ({{n|ST|sub={{st|The Lost Era}}|Well of Souls}})
+
+At some point during the {{USS|Enterprise|NCC-1701-B|-B}}'s time in service, McCoy served as her [[chief medical officer]]. ({{en|TNG|Encounter at Farpoint}})
+
+In [[2327]], McCoy attended Sarek and [[Perrin]]'s wedding on Vulcan. ({{c|TOS|Enter the Wolves}})
+
+By [[2336]], he was working at [[Starfleet Medical]]. ({{n|ST|sub={{st|The Lost Era}}|Well of Souls}})
+
+In [[2344]], McCoy escorted [[Spock]] and [[Saavik]] to their wedding ceremony. ({{n|TOS|Vulcan's Heart}})
+
+In the [[2350s]], he accompanied Spock to the [[Romulan Empire]], where he met [[Eric John Stiles]]. ({{n|TNG|sub={{st|Double Helix}}|Red Sector}})
+
+McCoy retired from Starfleet in [[2353]].
+
+In [[2363]], McCoy suffered an injury after tripping over one of his great-great-grandchildrens' toys which necessitated a stay at [[Bethesda Starfleet Hospital]], preventing him from attending the launch of the {{USS|Enterprise|NCC-1701-D|-D}}. In "revenge", McCoy connived the {{USS|Hood|NCC-42296}} to take him to [[Farpoint Station]], where they would be transferring crew to the new ''Enterprise''. McCoy inspected the ship's medical facilities, and was escorted back to the ''Hood'', via shuttlecraft, by [[Lieutenant Commander]] [[Data]]. McCoy told the young android the ship was new but had the right name, and that if she was treated well she'd always bring the crew home. ({{en|TNG|Encounter at Farpoint}})
+
+:''The novel ''[[Provenance of Shadows]]'' has McCoy's death shortly after this tour, despite the contradiction of other stories.''
+
+By [[2364]], McCoy was 137 years old while his daughter Joanna was 115. ({{en|TNG|Encounter at Farpoint}})
+
+McCoy revisited the ''Enterprise''-D in [[2367]], and again in [[2371]]. ({{c|TNG|In Memory Yet Green...}})
+
+During this second visit, when assigned to assist the ''Enterprise'' in rescuing Spock from Romulus after a meeting of the Unification movement was captured with Spock among them, McCoy attempted to take command when he felt that Picard was taking too long to negotiate for Spock's release, approaching the governor of the colony that had captured Spock directly rather than negotiating through the Romulan High Council. However, his actions actually made matters worse as the governor realized McCoy's identity and thus guessed that he had Spock prisoner rather than just another group of Unificationists, leaving McCoy feeling ashamed at the revelation that he had acted like the kind of arrogant admiral he had always hated in his own time on the ship, assuming that they knew better than the captain while ending up making matters worse. However, a conversation with [[Guinan]] helped him move past this mistake, and he was later able to use his own knowledge to convince the Romulans to stand down after the unexpected intervention of the returned Scotty, drawing the Romulans' attention to the imminent reunion of another species on the border of the Neutral Zone whose presence would force the Romulants to face a threat on multiple fronts if they pressed the Federation into a fight. ({{n|TNG|{{nd|Crossover}}}})
+
+Spanning these four years, his lifelong friend and colleague [[Spock]] asked him a personal question. Comparing the [[captain]]s of ''Enterprise'' (1701,1701-A and 1701-D), which would McCoy summon in a time of need. He answered, in honesty, Spock himself. ({{c|TNG|In Memory Yet Green...}})
+
+This, in fact, came true aboard the [[bridge]] of a {{class|Defiant}} [[starship]]. ({{n|TOS|The Return}})
+
+Spock swore to secrecy his choice of command; not even to share with [[Saavik]], lest McCoy totally deny it. ({{c|TNG|In Memory Yet Green...}})
+
+During this period, McCoy was also an occasional guest lecturer at [[Starfleet Medical Academy]]. ({{eb|SCE|Wounds, Book 2}})
+
+By the late [[24th century]], McCoy was forced to have to wear an exoskeleton, including leg braces, although he later was given implants which allowed him to discard the exoskeleton. ({{ss|TOS|sub=Strange New Worlds II|Doctors Three}}; {{n|TOS|The Return}}, {{n|TOS|Spectre}}) At the age of 144, he assisted [[Julian Bashir]] during his operation to remove Borg implants from Kirk's body following his resurrection. The procedure was a success, and McCoy spent some time with Kirk, informing him on what his former crewmates had done with their lives. ({{n|TOS|The Return}})
+
+In [[2375]], he assisted Kirk, Spock and [[Montgomery Scott]] in fighting the denizens of the [[mirror Universe]] before attending the wedding of Kirk and [[Teilani]] and setting out to find a cure when Teilani was poisoned by [[eugenic]] child 7. ({{n|TOS|Spectre}}, {{n|TOS|Dark Victory}}, {{n|TOS|{{nd|Preserver}}}})
+
+In [[2376]], McCoy joined in the celebrations surrounding [[Starbase 11]]. ({{ss|ST|sub=New Worlds, New Civilizations|225 Years of Service}})
+
+In [[2378]], he and Spock, both wearing the current [[Starfleet]] uniform, retrieved an unconscious [[James T. Kirk]] from his battle with the [[Bajoran]] called [[Corrin Tal]]. ({{n|TOS|Captain's Peril}})
+
+While the {{uSS|Enterprise|NCC-1701-E|-E}} underwent repairs in [[Earth]]'s [[orbit]] in late [[2379]], Captain [[Jean-Luc Picard]] visited the retired admiral. Picard consulted McCoy about the ''[[fal-tor-pan]]'' ritual, to determine whether to stay hopeful about a return of his recently deceased fellow officer and friend, Lieutenant Commander [[Data]]. ({{ss|TNG|sub=Strange New Worlds 8|Final Flight}})
+===First Splinter timeline===
+In [[2381]], McCoy assisted in the [[Médecins Sans Fronti&egrave;res]] relief operation on [[P'Jem]] following the [[Borg]] invasion. As of 2381, Admiral McCoy was 154 years old. ({{n|ST|A Singular Destiny}})
+
+==Legacy==
+When {{dis|Nero|Romulan}} and [[Ambassador]] [[Spock]] were sent back to the [[23rd century]], causing what was called the [[Kelvin timeline]] after Nero's assault of the {{uSS|Kelvin|NCC-0514}}, a photo of McCoy and [[uSS Enterprise (NCC-1701-A) personnel|Spock's crewmates]] aboard the {{uSS|Enterprise|NCC-1701-A|-A}} was among the personal effects bequeathed to the alternate {{kt|Spock}} after Ambassador Spock passed away in the [[year]] [[2263]]. ({{m|TOS|Beyond}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || [[2250s]] || [[cadet]] || align="center" | [[File:Starfleet base insignia.jpg|45px|Assignment patch.]] || [[File:2250s cadet sleeve.png|105px|Uniform sleeve.]]
+|-
+| {{USS|Republic|NCC-1371}} || [[doctor|medical intern]] || [[2250s]] || rowspan="3" | [[officer]] || align="center" | [[File:USS Republic sci insignia.jpg|45px|Assignment patch.]] || rowspan="4" | [[File:2250s sci officer sleeve.png|105px|Uniform sleeve.]]
+|-
+| [[Starbase 7]] || medical officer || late [[2250s]] || [[file:Starbase 7 insignia.jpg|45px|Assignment insignia.]]
+|-
+| [[Capella IV]] || medical observer || early [[2260s]] || align="center" | [[File:Starfleet base insignia.jpg|45px|Assignment patch.]]
+|-
+| rowspan="5" | {{USS|Enterprise|NCC-1701| (NCC-1701)}} || rowspan="7" | [[chief medical officer]] || rowspan="3" | [[2265]]-[[2270]] || rowspan="2" | [[lieutenant commander]] || rowspan="3" align="center" | [[File:Enterprise sci insignia.jpg|45px|Assignment patch.]]
+|-
+| [[File:Blu Lt Cmdr 2266.png|105px|Uniform sleeve.]]
+|-
+| rowspan="5" | [[commander]] || [[File:Blu Cmdr 2266.png|105px|Uniform sleeve.]]
+|-
+| rowspan="2" | [[2273]]-[[2285]] || align="center" | [[File:Enterprise 2270s med insignia.jpg|45px|Assignment insignia.]] || [[File:2270s med cmdr.png|105px|Uniform epaulet.]] [[File:2270s cmdr sleeve.png|105px|Uniform sleeve.]]
+|-
+| rowspan="3" align="center" | [[file:Starfleet 2280s insignia.jpg|75px|Badge insignia.]]
+|-
+| {{USS|Excelsior|NCC-2000}} || [[2285]] || rowspan="2" | [[file:2285 Cmdr Med.png|105px|Epaulet insignia.]] [[file:2270s-2350 cmdr sleeve.png|105px|Uniform sleeve image.]]
+|-
+| {{USS|Enterprise|NCC-1701-A| (NCC-1701-A)}} || [[2286]]-[[2293]]
+|-
+|
+| medical officer || [[2293]]-early [[24th century]]
+|-
+| rowspan="4" | [[Starfleet Command]] || rowspan="4" | retired/reserve activation || rowspan="4" | late 24th century || rowspan="4" | [[admiral]] || rowspan="2" align="center" | [[file:Starfleet 2360s insignia.jpg|45px|Badge insignia.]] || [[file:2350s branch adm medical.png|105px|Epaulet insignia.]]
+|-
+| rowspan="2" | [[file:2360s flag sci sleeve.png|105px|Uniform sleeve image.]]
+|-
+| rowspan="2" align="center" | [[file:Starfleet 2370s insignia.jpg|45px|Badge insignia.]]
+|-
+| [[file:2370s flag sci sleeve.png|105px|Uniform sleeve image.]]
+|}
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{Enterprise CMOs}}
+{{USS Constitution personnel}}
+{{uSS Richard Feynman personnel}}
+{{starbase 7 personnel}}
+{{USS Enterprise (NCC-1701) senior staff}}
+{{USS Enterprise (NCC-1701) medical personnel}}
+{{hMS Bounty personnel}}
+{{excelsior personnel}}
+{{USS Enterprise (NCC-1701-A) personnel}}
+{{USS Enterprise (NCC-1701-B) personnel}}
+{{Intrepid personnel}}
+{{UESS Enterprise personnel}}}}
+
+===Appearances===
+{{scroll box|
+* {{stt}}
+;[[2231]]
+:* {{ss|TOS|Bum Radish: Five Spins on a Turquoise Reindeer}}
+;[[2236]]
+:* {{n|TOS|The Better Man}} {{small|(Chapter 1, section 4)}}
+;[[2244]]
+:* {{n|TOS|The Better Man}} {{small|(Chapter 1, section 6)}}
+;[[2245]]
+:* {{ss|DS9|Old Souls}}
+;[[2250]]
+:* {{n|SA|{{nd|Aftershock}}}}
+;[[2251]]
+:* {{n|SA|Cadet Kirk}}
+;[[2253]]
+:* {{n|TOS|Shadows on the Sun}} {{small|(Book Two)}}
+;[[2254]]
+:* {{n|TOS|The Better Man}} {{small|(flashbacks in Chapters 3, 4, 5, 7, 13 and 15)}}
+;[[2256]]
+:* {{n|TOS|Crisis on Centaurus}} {{small|(flashback in Chapter 3)}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+:* {{c|TOS|All Those Years Ago...}} {{small|(flashback)}}
+:* {{eb|TOS|Seasons of Light and Darkness}} {{small|(Chapter 13)}}
+:* {{c|TOS|Uhura's Story}} {{small|(flashback)}}
+:* {{c|TOS|The Legacy of Lazarus}}
+:* {{c|TOS|The Brain Shockers}}
+:* {{c|TOS|{{cd|Sceptre of the Sun}}}}
+:* {{n|TOS|Strangers from the Sky}} {{mo}}
+:* {{mnc|The Final Frontier}} {{small|(flashback)}}
+;[[2265]]
+:* {{n|TOS|{{nd|Constitution}}}}
+:* {{n|VAN|{{nd|Harbinger}}}} {{mo}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|War Dragons}} {{small|(flashback)}}
+:* {{n|TOS|The Better Man}} {{small|(Chapter 7, section 2)}}
+:* {{c|TOS|Spock: Reflections, Issue 3}} {{small|(flashback)}}
+:* {{c|TOS|Dark Traveler}}
+;[[2266]]
+:* {{c|TOS|Target: Zargot}}
+:* {{c|TOS|The Crucial Element}}
+:* {{c|TOS|The Third Party}}
+:* {{c|TOS|Skin Deep}}
+:* {{e|TOS|The Corbomite Maneuver}}
+:* {{ss|TOS|The Landing Party}}
+:* {{e|TOS|Mudd's Women}}
+:* {{e|TOS|The Enemy Within}}
+:* {{e|TOS|The Man Trap}}
+:* {{e|TOS|The Naked Time}}
+:* {{n|TOS|sub=The Janus Gate|Present Tense}}
+:* {{n|TOS|sub=The Janus Gate|{{nd|Future Imperfect}}}}
+:* {{n|TOS|sub=The Janus Gate|{{nd|Past Prologue}}}}
+:* {{e|TOS|Charlie X}}
+:* {{n2|TOS|The First Artifact}}
+:* {{c|TOS|{{dis1|The Choice|TOS comic}}}}
+:* {{e|TOS|Balance of Terror}}
+:* {{c|TOS|{{cd|Child's Play}}}}
+:* {{c|TOS|Prophet of Peace}}
+:* {{c|TOS|The Planet of No Return}}
+:* {{n|TOS|Shadow Lord}}
+:* {{c|TOS|The Enterprise Mutiny}}
+:* {{c|TOS|The Devil's Isle of Space}}
+:* {{c|TOS|The Cosmic Cavemen}}
+:* {{c|TOS|Dwarf Planet}}
+:* {{c|TOS|Furlough to Fury}}
+:* {{c|TOS|The World Beneath the Waves}}
+:* {{c|TOS|The Animal People}}
+:* {{c|TOS|The Trial of Captain Kirk}}
+:* {{c|TOS|The PsychoCrystals}}
+:* {{c|TOS|World Against Time}}
+:* {{c|TOS|One of Our Captains Is Missing!}}
+:* {{c|TOS|The Final Truth}}
+:* {{c|TOS|The Peril of Planet Quick Change}}
+:* {{c|TOS|When Planets Collide}}
+:* {{c|TOS|The Empire Man!}}
+:* {{c|TOS|Mr. Oracle}}
+:* {{c|TOS|The Voodoo Planet}}
+:* {{c|TOS|The Haunted Asteroid}}
+:* {{c|TOS|Museum at the End of Time}}
+:* {{c|TOS|Destination... Annihilation!}}
+:* {{c|TOS|The Ghost Planet}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{e|TOS|What Are Little Girls Made Of?}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{n|TOS|Killing Blow}}
+:* {{n|TOS|{{nd|River of Blood}}}}
+:* {{e|TOS|Dagger of the Mind}}
+:* {{e|TOS|Miri}}
+:* {{c|TOS|And a Child Shall Lead Them}}
+:* {{e|TOS|The Conscience of the King}}
+;[[2267]]
+:* {{e|TOS|The Galileo Seven}}
+:* {{c|TOS|What Fools These Mortals Be..}}
+:* {{e|TOS|Court Martial}}
+:* {{e|TOS|The Menagerie, Part I}}
+:* {{e|TOS|The Menagerie, Part II}}
+:* {{e|TOS|Shore Leave}}
+:* {{c|TOS|The Mummies of Heitius VII}}
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|The Squire of Gothos}}
+:* {{e|TOS|Arena}}
+:* {{e|TOS|The Alternative Factor}}
+:* {{c|TOS|The Youth Trap}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|The Return of the Archons}}
+:* {{e|TOS|A Taste of Armageddon}}
+:* {{e|TOS|Space Seed}}
+:* {{n|TOS|The Joy Machine}}
+:* {{e|TOS|This Side of Paradise}}
+:* {{e|TOS|The Devil in the Dark}}
+:* {{e|TOS|Errand of Mercy}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{e|TOS|Operation -- Annihilate!}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|{{ed|Metamorphosis}}}}
+:* {{c|TOS|A World Gone Mad}}
+:* {{c|TOS|The Hijacked Planet}}
+:* {{c|TOS|{{cd|No Time Like the Past}}}}
+:* {{c|TOS|The Brain-Damaged Planet}}
+:* {{c|TOS|Death of a Star}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{c|TOS|The Mimicking Menace}}
+:* {{e|TOS|The Doomsday Machine}}
+:* {{e|TOS|Wolf in the Fold}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Changeling}}
+:* {{c|TOS|Operation Con Game}}
+:* {{c|TOS|Siege in Superspace}}
+:* {{e|TOS|The Apple}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{n|TOS|sub=Legacies|Captain to Captain}}
+:* {{c|TOS|A Warp in Space}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{e|TOS|The Trouble with Tribbles}}
+:* {{e|DS9|Trials and Tribble-ations}}
+:* {{e|TOS|Bread and Circuses}}
+:* {{n|TOS|Twilight's End}}
+:* {{e|TOS|Journey to Babel}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+:* {{n|TOS|The IDIC Epidemic}}
+;[[2268]]
+:* {{e|TOS|A Private Little War}}
+:* {{e|TOS|The Gamesters of Triskelion}}
+:* {{e|TOS|Obsession}}
+:* {{n|TOS|sub=Legacies|Best Defense}}
+:* {{n|TOS|sub=Legacies|Purgatory's Key}}
+:* {{n|TOS|Treaty's Law}}
+:* {{n|TOS|The Rings of Tautee}}
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{e|TOS|A Piece of the Action}}
+:* {{c|TOS|Day of the Inquisitors}}
+:* {{e|TOS|By Any Other Name}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Return to Tomorrow}}
+:* {{e|TOS|Patterns of Force}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|The Omega Glory}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Spectre of the Gun}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{e|TOS|The Paradise Syndrome}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{c|TOS|The Flight of the Buccaneer}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There In Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{e|TOS|The Empath}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{e|TOS|Plato's Stepchildren}}
+:* {{n|TOS|First Frontier}}
+:* {{e|TOS|Wink of an Eye}}
+:* {{c|TOS|Murder on the Enterprise}}
+:* {{c|TOS|Planet of No Life}}
+:* {{e|TOS|That Which Survives}}
+:* {{n|TOS|{{nd|One Small Step}}}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|Whom Gods Destroy}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+:* {{e|TOS|The Mark of Gideon}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{e|TOS|The Cloud Minders}}
+:* {{c|TOS|This Tree Bears Bitter Fruit}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|The Way to Eden}}
+:* {{e|TOS|Requiem for Methuselah}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{e|TOS|{{ed|All Our Yesterdays}}}}
+:* {{n|TOS|Faces of Fire}}
+:* {{e|TOS|Turnabout Intruder}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|Yesteryear}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Survivor}}
+:* {{e|TAS|The Lorelei Signal}}
+;[[2270]]
+:* {{e|TAS|The Infinite Vulcan}}
+:* {{e|TAS|Once Upon a Planet}}
+:* {{e|TAS|Mudd's Passion}}
+:* {{e|TAS|The Magicks of Megas-tu}}
+:* {{e|TAS|The Terratin Incident}}
+:* {{e|TAS|The Time Trap}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|The Ambergris Element}}
+:* {{e|TAS|The Pirates of Orion}}
+:* {{e|TAS|The Jihad}}
+:* {{e|TAS|Albatross}}
+:* {{e|TAS|The Practical Joker}}
+:* {{e|TAS|How Sharper Than a Serpent's Tooth?}}
+:* {{e|TAS|The Counter-Clock Incident}}
+:* {{e|TAS|The Eye of the Beholder}}
+:* {{e|TAS|Bem}}
+:* {{e|TAS|The Slaver Weapon}}
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{c|TOS|A World Against Itself}}
+:* {{c|TOS|To Err Is Vulcan}}
+:* {{n|TOS|The Price of the Phoenix}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+:* {{c|TOS|Mission's End, Issue 5}}
+;[[2271]]
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+;[[2272]]
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+;[[2273]]
+:* {{mnc|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+;[[2274]]
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+;[[2275]]
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+;[[2276]]
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+;[[2278]]
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+;[[2279]]
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+;[[2280]]
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+;[[2281]]
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+;[[2284]]
+:* {{n|TOS|Strangers from the Sky}}
+;[[2285]]
+:* {{n|TOS|Time for Yesterday}}
+:* {{mnc|TOS|The Wrath of Khan}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Who Is... Enigma?}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{mnc|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|Masquerade!}}
+:* {{c|TOS|Behind Enemy Lines!}}
+:* {{c|TOS|The Beginning of the End...}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|All Those Years Ago...}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|Around the Clock}}
+:* {{c|TOS|The Last Word}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+;[[2286]]
+:* {{mnc|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Paradise Lost!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Devil Down Below!}}
+:* {{c|TOS|Getaway}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Aspiring to be Angels}}
+:* {{c|TOS|Marriage of Inconvenience}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|Hell in a Handbasket}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+;[[2287]]
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{mnc|TOS|The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Homeworld}}}}
+:* {{c|TOS|The Return!}}
+:* {{c|TOS|The Sentence}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Fast Friends}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|... Let's Kill All the Lawyers!}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+;[[2288]]
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Great Expectations!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|God's Gauntlet}}
+:* {{c|TOS|{{cd|The Last Stand}}}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{c|TOS|Raise the Defiant}}
+:* {{n|TOS|{{nd|Starfleet Academy}}}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|The Price of Admission!}}
+:* {{c|TOS|The Tree of Life, the Branches of Heaven}}
+:* {{c|TOS|Echoes of Yesterday}}
+:* {{c|TOS|Debt of Honor}}
+:* {{c|TOS|{{cd|Veritas}}}}
+:* {{c|TOS|Sacrifices and Survivors}}
+;[[2293]]
+:* {{mnc|TOS|The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Sarek}}}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+;[[2336]]
+:* {{n|ST|sub={{st|The Lost Era}}|Well of Souls}}
+;[[2344]]
+:* {{n|TOS|Vulcan's Heart}}
+;[[2364]]
+:* {{en|TNG|Encounter at Farpoint}}
+;[[2369]]
+:* {{n|TNG|Red Sector}}
+;[[2371]]
+:* {{ss|TOS|Doctors Three}}
+:* {{n|TOS|The Return}}
+;[[2373]]
+:* {{n|TOS|Avenger}}
+;[[2374]]
+:* {{n|TOS|Spectre}}
+:* {{n|TOS|Dark Victory}}
+;[[2375]]
+:* {{n|TOS|{{nd|Preserver}}}}}}
+
+===References===
+<references />
+
+===External link===
+* {{memoryalpha}}
+* {{Sttimelineswiki|McCoy|{{PAGENAME}}}}
+
+{{DEFAULTSORT:McCoy, Leonard Horatio}}
+[[category:humans]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet chief medical officers]]
+[[category:starfleet commanders]]
+[[category:starfleet admirals]]
+[[category:starbase 7 personnel]]
+[[category:uSS Constitution (NCC-1700) personnel]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Excelsior personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:uSS Richard Feynman personnel]]
+[[category:uSS Intrepid II (Oberth class) personnel]]
+[[category:medical practitioners]]
+[[category:scientists]]
+[[category:time travellers]]
+[[category:doctors]]
+[[category:2227 births]]
+[[category:humans (23rd century)]]
+[[category:humans (24th century)]]
+[[Category:Starfleet Award of Valor recipients]]
+[[Category:USS Sacagawea personnel]]
+[[category:rura Penthe prisoners]]

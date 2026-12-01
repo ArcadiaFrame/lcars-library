@@ -1,0 +1,96 @@
+id: source.memory-beta-sylvia-tilly
+type: source
+title: 'Memory Beta: Sylvia Tilly'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-sylvia-tilly
+    revision_id: 969090
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Sylvia Tilly
+    url: https://memory-beta.fandom.com/wiki/Sylvia_Tilly
+    revision_id: 969090
+    retrieved: '2026-12-01'
+    pageid: 113144
+    timestamp: '2026-06-06T17:50:04Z'
+    categories:
+    - Articles with spoilers
+    - Humans
+    - Humans (23rd century)
+    - Humans (32nd century)
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Starfleet Academy personnel
+    - Starfleet Medal of Honor recipients
+    - Starfleet cadets
+    - Starfleet ensigns
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (32nd century)
+    - Time travellers
+    - USS Discovery personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: female
+        affiliation: Federation, Starfleet
+        serial number: SFA034-0647CDT
+        assign: Instructor, Starfleet Academy
+        rank: Ensign
+        insignia: ''
+        mother: Siobhan
+        temporal displacement: 2258.-3189.
+        born: '2233'
+        father: Iain Tilly
+        marital status: single
+        other relatives: Adèle Quinn (maternal grandmother); Gabriel Xavier Quinn (step-grandfather); unnamed cousins
+        sibling(s): unnamed stepsister
+        occupation: Starfleet officer
+        prevassign: XO, USS Discovery
+    sections:
+    - Biography
+    - 23rd century
+    - 32nd century
+    - Quotes
+    - Appendices
+    - Connections
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Sylvia Tilly", revision 969090
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/sylvia-tilly.wiki

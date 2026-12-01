@@ -1,0 +1,94 @@
+id: source.memory-beta-lee-kelso
+type: source
+title: 'Memory Beta: Lee Kelso'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-lee-kelso
+    revision_id: 906946
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Lee Kelso
+    url: https://memory-beta.fandom.com/wiki/Lee_Kelso
+    revision_id: 906946
+    retrieved: '2026-12-01'
+    pageid: 3491
+    timestamp: '2024-06-21T12:39:48Z'
+    categories:
+    - 2265 deaths
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Starfleet casualties
+    - Starfleet ensigns
+    - Starfleet helmsmen and flight controllers
+    - Starfleet lieutenants
+    - Starfleet navigators
+    - Starfleet operations division personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    - USS Lexington (NCC-1709) personnel
+    - USS Potemkin personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        family: 'no'
+        character name: Lee Kelso
+        species: Human
+        gender: male
+        height: 5'9"
+        weight: '162'
+        eye color: blue
+        hair color: blonde
+        affiliation: Federation, Starfleet
+        occupation: officer
+        homeworld: Earth
+        birthplace: San Francisco, California
+        born: '2232'
+        died: 2265, Delta Vega
+        insignia: 50px|Starfleet insignia patch image. Uniform sleeve insignia image.
+        prevassign: helmsman, USS Potemkin (NCC-1657)
+        finalassign: navigator, USS Enterprise (NCC-1701)
+        rank: lieutenant
+    sections:
+    - Early life and career
+    - Aboard the Enterprise
+    - Alternate timeline
+    - Appendices
+    - Connections
+    - Images
+    - Background
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Lee Kelso", revision 906946
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/lee-kelso.wiki

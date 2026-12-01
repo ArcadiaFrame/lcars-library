@@ -1,0 +1,52 @@
+id: source.memory-alpha-kerkhovian
+type: source
+title: 'Memory Alpha: Kerkhovian'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-kerkhovian
+    revision_id: 3513887
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Kerkhovian
+    url: https://memory-alpha.fandom.com/wiki/Kerkhovian
+    revision_id: 3513887
+    retrieved: '2026-12-01'
+    pageid: 291829
+    timestamp: '2026-09-25T06:42:59Z'
+    categories:
+    - Non-corporeal species
+    - Species
+    redirects_from: []
+    infobox:
+      template: sidebar species
+      fields:
+        type: Non-corporeal lifeform
+        planet: Kerkhovian moon, Vulcan system
+        quadrant: Beta Quadrant
+    sections:
+    - History
+    - Society and culture
+    - Individuals
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Kerkhovian", revision 3513887
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/kerkhovian.wiki

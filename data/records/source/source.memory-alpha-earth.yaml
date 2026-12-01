@@ -1,0 +1,96 @@
+id: source.memory-alpha-earth
+type: source
+title: 'Memory Alpha: Earth'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-earth
+    revision_id: 3528292
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Earth
+    url: https://memory-alpha.fandom.com/wiki/Earth
+    revision_id: 3528292
+    retrieved: '2026-12-01'
+    pageid: 20577
+    timestamp: '2026-11-24T22:19:44Z'
+    categories:
+    - Earth
+    - Homeworlds
+    - Mirror universe
+    - Planets
+    - Sol system
+    - The Adventures of Captain Proton
+    redirects_from:
+    - Earf
+    - Earth (mirror)
+    - First Earth
+    - Sol III
+    - Terra
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Earth
+        aka: Sol III, Terra
+        orbital: Earth, 3190.jpg
+        surface: San Francisco, 3189.jpg
+        class: M
+        type: Planet
+        satellites: Luna
+        species: Humans Neanderthals (extinct) Voth Beluga and Humpback whales Bottlenose dolphins
+        location: Sol system; Sector 001; Alpha Quadrant
+        affiliation: United Earth; Coalition of Planets; United Federation of Planets; United Earth and Titan
+        status: Habitable
+        datestatus: 33rd century
+        diameter: 12,756 kilometers (7,928 miles) (equatorial diameter)
+    sections:
+    - Astronomical Data
+    - Climate and geography
+    - History
+    - Attacks on Earth
+    - In art
+    - Alternate timelines and universes
+    - Dystopian Earths
+    - Devastated Earths
+    - Mirror universe
+    - Appendices
+    - Background information
+    - Apocrypha
+    - Alternate reality
+    - Reverse universe
+    - Stellar cartography
+    - Appendices
+    - Appearances
+    - Related topics
+    - Background information
+    - Origins
+    - First serialized depictions
+    - First film appearance
+    - Later portrayals
+    - Earth of the alternate reality
+    - Trivia
+    - Borg-Earth info
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Earth", revision 3528292
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/earth.wiki

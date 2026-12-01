@@ -1,0 +1,105 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "USS Republic (NCC-1371)", revision 977135. https://memory-beta.fandom.com/wiki/USS_Republic_(NCC-1371)?oldid=977135
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Republic}}{{starship
+| type = fed
+| image = constitution class side.jpg
+| name = USS ''Republic''
+| class = {{class|Constitution}}
+| registry = NCC-1371
+| affiliation = [[Federation Starfleet]]
+| status = decommission ([[2268]])
+| altimage = republicST3Srcbk.jpg
+| commander = [[H. Zimmerman]]}}
+The '''USS ''Republic''''' ('''NCC-1371''') was a [[Federation]] {{class|Constitution}} [[heavy cruiser]] in service to [[Starfleet]] in the [[23rd century]]. By [[2251]], the ''Republic'' was serving as a [[Starfleet Academy]] training vessel and was commanded by [[Captain]] [[Rollin Bannock]]. ({{e|TOS|Court Martial}}, {{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}})
+
+:''In the comic ''[[The Enterprise Murder Case!|The ''Enterprise'' Murder Case!]]'', the USS ''Republic'' was depicted as a {{class|Baton Rouge}} vessel with the registry NCC-1378. It is possible that the ship was upgraded from Baton Rogue to Constitution class.''
+
+==Service history and disposition==
+===Training vessel===
+In early 2251, [[James T. Kirk]] and [[Benjamin Finney]] were assigned to a training mission on the ''Republic''. During this tour, Kirk reported a circuit to the [[atomic matter pile]]s accidentally left open by Finney, an act which severely strained their friendship. ({{e|TOS|Court Martial}})
+[[file:Baton Rogue USS Republic Marvel Comics.jpg|thumb|left|The USS ''Republic'' as a {{class|Baton Rouge}} (as remembered by [[James T. Kirk]]).]]
+
+In late 2251, the ''Republic'' was assigned a two week patrol of the [[Klingon]] [[Neutral Zone]], as well as being assigned a top-secret mission to deliver forcefield barriers and surveillance equipment to a [[planet]] containing the [[Klingon]] rebels, the [[M'tachtar]]. After delivering the equipment, the ''Republic'' was redirected to the [[Beta Bora system]] so they could represent the Federation at the signing of the peace treaty between the two warring factions on [[Heir'tzan]]. An assassination attempt foiled by [[Cadet]]s [[James T. Kirk]], [[Gary Mitchell]], and [[Phelana Yudrin]] ensured that the peace initiative was successful. ({{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}})
+
+The ''Republic'' was notable at one point for having a crew consisting mainly of [[Kzinti]], [[Orion]]s and [[Trisk]], with only six [[Human]]s. One of those humans was [[Maria Kellogg]], who served as [[chief engineering officer]]. ({{n|TOS|Ishmael}})
+
+In the early [[2260s]], [[Cadet]] [[V'Shall]] took his [[cadet cruise]] aboard the ''Republic''. After graduating from [[Starfleet Academy]], he served his next five years aboard the ship before transferring to the {{uSS|Warspite}}. ({{rpg|FASA RPG|The Strider Incident}})
+
+In [[2265]], the ''Republic'' visited [[Theta Aurigne III]]. [[Ensign]] [[Carolyn Palamas]] led expeditions that explored underwater ruins of the world's lost [[civilization]]s, retrieving thousands of [[history|historical]] artifacts. ({{g|ST|Starship Creator}})
+
+In [[2268]], the ''Republic'', under the command of [[Captain]] [[Manchu]], along with the {{USS|Excelsior|NCC-1718}} was dispatched to [[Altair VII]] in response to an unknown entity had been attacking several targets in the [[Beta Quadrant]]. Captain Kirk and the crew of the {{USS|Enterprise|NCC-1701}} discovered that a vast machine planet intelligence from a parallel universe called [[Nagha]] was behind the attacks. ({{ss|TOS|sub={{st|The New Voyages 2}}|The Sleeping God}})
+
+[[file:Republic at Vardaine.jpg|thumb|The ''Republic'' at [[Vardaine]].]]
+In the 2260s, the ''Republic'' was under the command of Captain [[Richard Cornelius Patterson]]. Her non-classified assignments during this period where the transport of an investigating committee to [[Vardaine]] and sensor scans of the remains of the [[Gadani II]] [[supernova]]. She also recovered a [[message buoy]] which was launched from the {{USS|Calypso|Hermes class}}, which detailed that vessel's destruction by [[parasite|parasitic creatures]]. In [[2269]], the ''Republic'' was attacked by a [[Vardaine]] [[USS Enterprise (Vardaine copy)|duplicate]] of the {{USS|Enterprise|NCC-1701}}. Captain Patterson and nearly his entire crew were killed in the battle, and the ''Republic'' was left a derelict in the attack. The original ''Enterprise'' later engaged and destroyed the Vardaine duplicate, with ''Republic'' suffering minor damage from an ion storm from having passed over ''Calypso'''s position twenty-two-and-a-half hours later. ({{g|TOS|25th Anniversary}} mission: Vengeance; {{n|TOS|Vulcan!}})
+
+===Missing in action===
+The ''Republic'' (registry number NCC-1373) was listed as "Missing" on [[reference stardate]] 2/0808.26 ([[2200-2249 SFC#2208|26 August 2208]], equivalent to the late [[2260s]] in the standard timeline) while under the command of Captain [[Richard V. Masterson]], seven months after its last known contact. Many years later (reference stardate [[2223 SFC|2/2304]], six months after the [[Cetacean Probe]] crisis, equivalent to standard year [[2286]]), the {{USS|Excalibur|NCC-1788}} under [[Captain]] [[Preye]] discovered the ''Republic'' on the fringes of [[Federation]] space in the [[Styx Rift]] region where it had disappeared. The ''Republic''{{'}}s crew appeared to be somewhat disoriented and did not appear to have aged since the ship's disappearance. According to the crew, the ship's [[Edoan]] science officer had become unstable or insane, wiped the ship's astrographic databases and destroyed hardcopy maps before committing suicide, leaving the ''Republic'' to slowly wander in the Rift until they could re-establish their bearings enough to return to the Federation. Before this data could be obtained from the ''Excalibur'', events exposed that the ''Republic''{{'}}s crew was under the influence of [[neural parasite]]s (of the type that once infested [[Deneva]]), encountered at the site of a [[17th century|600-year-old]] wreck site the ship had investigated. As an Edoan, the science officer was immune to the effects of the parasites, and destroyed the navigational data to prevent the infected crew from returning to Federation space and unleashing the parasites on potentially dozens of worlds. ({{rpg|FASA RPG|Lost and Presumed Dead|Star Trek III Sourcebook Update}})
+
+:''As an RPG scenario, no "official" outcome of the incident was given. The source was unclear as to whether the lack of aging of the ''Republic''{{'}}s crew was connected to the parasite's influence or was only due to relativistic effects of sublight travel.''
+
+Having been recorded as being destroyed on reference [[stardate]] [[2208 SFC|2/0801]], ''Republic'' was replaced with a namesake, the {{subclass|Enterprise|23rd century}} [[cruiser]], the {{USS|Republic|NCC-1753}}. ({{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+:''By the time the predecessor ''Republic'' was recovered, there were two ships named ''Republic'' in existence, and both in service.''
+
+===Refit service===
+By the [[2280s]], this vessel had been outfitted as an {{subclass|Enterprise|23rd century}} [[heavy cruiser]] (CA). ({{g|TOS|{{gd|Starfleet Command}}}})
+
+At some point, the ''Republic'' ended [[Orion piracy]] in the [[Volus Corridor]]. In [[2287]], the ship prevented Klingon incursions across the [[Klingon Neutral Zone]]. ({{rpg|Decipher RPG|Starships}})
+
+==Personnel==
+{{categoried|USS Republic (NCC-1371) personnel}}
+* [[Commanding Officer]]
+** Captain [[Rollin Bannock]] ([[2251]]-[[2253]])
+** Captain [[Hillios]] (2253-)
+** Captain {{dis|Stephen Garrovick|I}} (2250s)
+** Captain [[Ronald Tracey]] ([[2255]])
+** Captain [[Richard Cornelius Patterson]] ([[2260]]-[[2268]])
+** Captain [[Manchu]] (2268-[[2269]])
+** Captain [[Richard V. Masterson]] (2268-)
+* [[First Officer]]
+** Commander [[Ellen Mangione]] (2251-)
+** Commander [[Andrade]] (2268)
+* [[Chief Science Officer]]
+** [[Jord Gorfinkel]] (2251-)
+* [[Chief Medical Officer]]
+** [[Miyko Tarsch]] (2251-)
+* [[Chief Engineer]]
+** Lieutenant [[Hogan Brown]] (2251-)
+** [[Maria Kellogg]]
+* [[Chief Security Officer]]
+** Lieutenant Commander [[Rodianos]] (2251-)
+* [[Chief Psychiatrist]]
+** [[Brittany Marata]] ([[2268]])
+* [[Chief Navigation Officer]]
+** [[K'ras Thonen]] ([[2262]]-[[2267]])
+* [[Starfleet Academy Instructor]]
+** Lieutenant [[Benjamin Finney]]
+* [[Science officer]]s
+** [[Ensign]]/Lieutenant [[Carolyn Palamas]] ([[2264]] - [[2266]])
+* [[Starfleet Academy]] [[Cadet]]s
+** [[Cadet]] [[James T. Kirk]]
+** Cadet [[Gary Mitchell]] 
+** Cadet [[Phelana Yudrin]]
+** Cadet [[V'Shall]]
+
+==Appendices==
+===Connections===
+{{ships named Republic}}
+{{baton Rouge class}}
+{{constitution class}}
+{{achernar class}}
+{{enterprise class}}
+{{operation Retrieve}}
+
+===External link===
+* {{memoryalpha|USS Republic}}
+
+{{DEFAULTSORT:Republic 001371}}
+[[category:federation starships]]
+[[category:baton Rouge class starships]]
+[[category:constitution class starships]]
+[[category:achernar class starships]]
+[[category:enterprise class starships]]
+[[Category:23rd century Federation starships]]
+[[category:federation advanced cruisers]]

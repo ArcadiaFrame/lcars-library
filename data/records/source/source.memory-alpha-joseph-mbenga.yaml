@@ -1,0 +1,93 @@
+id: source.memory-alpha-joseph-mbenga
+type: source
+title: 'Memory Alpha: Joseph M''Benga'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-joseph-mbenga
+    revision_id: 3525532
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Joseph M'Benga
+    url: https://memory-alpha.fandom.com/wiki/Joseph_M'Benga
+    revision_id: 3525532
+    retrieved: '2026-12-01'
+    pageid: 9511
+    timestamp: '2026-11-09T06:52:37Z'
+    categories:
+    - Humans
+    - Medical practitioners
+    - Starfleet sciences personnel
+    - USS Constitution (NCC-1700) personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Jabilo M'Benga
+    - M'Benga
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2268'
+        tab2: '2259'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Commander
+        occupation: Physician, USS Enterprise (NCC-1701)
+        serial number: 09876-908634
+        status: Active
+        datestatus: '2268'
+        born: December 29, 2223; Nakuru, Kenya, Earth
+        father: Gichinga M'Benga
+        mother: Wangera M'Benga
+        sibling: Nicolas M'Benga (brother); Nyawira Ochambo (sister); Sikudhani M'Benga (sister)
+        partner: Debra (wife or ex-wife); Three or four other ex-wives
+        children: Rukiya (daughter)
+        actor: Booker Bradshaw; Babs Olusanmokun
+    sections:
+    - Early life
+    - Starfleet career
+    - Early career
+    - Klingon War of 2256-2257
+    - Service aboard the USS Enterprise
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - '2263'
+    - '2265'
+    - '2268'
+    - Legacy
+    - Relationships
+    - Family
+    - Rukiya
+    - Friendships
+    - Christopher Pike
+    - Christine Chapel
+    - Alternate timeline
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Joseph M'Benga", revision 3525532
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/joseph-mbenga.wiki

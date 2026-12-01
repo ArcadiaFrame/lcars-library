@@ -1,0 +1,43 @@
+id: source.memory-alpha-starfleet-surgeons
+type: source
+title: 'Memory Alpha: Starfleet Surgeons'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-starfleet-surgeons
+    revision_id: 2881649
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Starfleet Surgeons
+    url: https://memory-alpha.fandom.com/wiki/Starfleet_Surgeons
+    revision_id: 2881649
+    retrieved: '2026-12-01'
+    pageid: 73390
+    timestamp: '2022-03-27T07:36:06Z'
+    categories:
+    - Medical organizations
+    redirects_from: []
+    sections:
+    - See also
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Starfleet Surgeons", revision 2881649
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/starfleet-surgeons.wiki

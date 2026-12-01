@@ -1,0 +1,81 @@
+id: source.memory-beta-philippa-georgiou
+type: source
+title: 'Memory Beta: Philippa Georgiou'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-philippa-georgiou
+    revision_id: 974683
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Philippa Georgiou
+    url: https://memory-beta.fandom.com/wiki/Philippa_Georgiou
+    revision_id: 974683
+    retrieved: '2026-12-01'
+    pageid: 112997
+    timestamp: '2026-08-17T09:24:38Z'
+    categories:
+    - 2202 births
+    - 2256 deaths
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Starfleet captains
+    - Starfleet casualties
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Defiant (NCC-1764) personnel
+    - USS Narbonne personnel
+    - USS Shenzhou personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: female
+        born: 2202; Pulau Langkawi, Malaysia, Earth
+        died: '2256'
+        affiliation: Federation Starfleet
+        serial number: SC0025-0128SHN
+        prevassign: first officer, USS Defiant (NCC-1764)
+        finalassign: commanding officer, USS Shenzhou
+        rank: captain
+        insignia: 110px|Uniform badge insignia image.
+        marital status: divorced
+        spouse(s): Nikos Georgiou (ex-husband)
+    sections:
+    - Biography
+    - Service record
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Philippa Georgiou", revision 974683
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/philippa-georgiou.wiki

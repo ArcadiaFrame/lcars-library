@@ -1,0 +1,105 @@
+id: source.memory-alpha-christine-chapel
+type: source
+title: 'Memory Alpha: Christine Chapel'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-christine-chapel
+    revision_id: 3515291
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Christine Chapel
+    url: https://memory-alpha.fandom.com/wiki/Christine_Chapel
+    revision_id: 3515291
+    retrieved: '2026-12-01'
+    pageid: 6230
+    timestamp: '2026-09-28T17:48:29Z'
+    categories:
+    - Humans
+    - Medical practitioners
+    - Nurses
+    - Scientists
+    - Starfleet Headquarters personnel
+    - Starfleet sciences personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Farragut (NCC-1647) personnel
+    redirects_from:
+    - Chrissy
+    - Christian Ducheau
+    - Christine Ducheaux
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2286'
+        tab2: 2270s
+        tab3: '2266'
+        tab4: '2259'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Commander
+        occupation: Doctor; Officer
+        serial number: NI-596 MT21Z
+        status: Active
+        datestatus: '2286'
+        mother: Chapel's mother
+        pet: (dog)
+        actor: Majel Barrett; Jess Bush
+    sections:
+    - Early life and career
+    - Klingon War
+    - Nurse aboard the USS Enterprise
+    - Training with Roger Korby
+    - Further service under Pike
+    - Starfleet career
+    - Kirk's Captaincy
+    - '2266'
+    - '2267'
+    - '2268'
+    - '2269'
+    - Chief medical officer of the USS Enterprise
+    - Post Enterprise
+    - Legacy
+    - Alternate timeline
+    - Alternate Neutral Zone Incursion
+    - Personal life
+    - Romances
+    - Roger Korby
+    - Spock
+    - '"Argelius II gal"'
+    - Dever
+    - Friendships
+    - Leonard McCoy
+    - Nyota Uhura
+    - Erica Ortegas
+    - Joseph M'Benga
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Conception
+    - Original appearances
+    - Later appearances
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Christine Chapel", revision 3515291
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/christine-chapel.wiki

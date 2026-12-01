@@ -1,0 +1,59 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Stephen Garrovick (I)", revision 974733. https://memory-beta.fandom.com/wiki/Stephen_Garrovick_(I)?oldid=974733
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Garrovick}}
+{{mirror counterpart1|Stephen Garrovick}}
+{{Characterbox
+| type                  = fed
+| Character Name        = Stephen Garrovick
+| Image                 = [[File:Garrovick (Captain).jpg|220px|Captain Garrovick.]]
+| Caption               = [[Captain]] '''Garrovick''' in the [[2250s]].
+| Name                  = Stephen Garrovick
+| Species               = [[Human]]
+| Gender                = male
+| Died                  = [[2257]]
+| Affiliation           = [[Federation]] [[Starfleet]]
+| Marital Status        = married
+| Spouse(s)             = [[Anne Garrovick]]
+| Children              = [[Stephen Garrovick (II)]]
+| Occupation            = [[officer]]
+| PrevAssign            = [[CO]], {{uSS|Republic|NCC-1371}}
+| FinalAssign           = [[CO]], {{USS|Farragut|NCC-1647}}
+| Rank                  = [[captain]]
+| Insignia              = [[File:Farragut cmd insignia.jpg|50px|Assignment patch insignia.]]<br>[[File:2250s conn captain sleeve.png|Sleeve insignia.]]
+}}
+'''Stephen Garrovick''' (also known as '''Joseph Garrovick''' or '''Thomas Garrovick''') was a male [[Human]], serving in the [[Federation]] [[Starfleet]] as an [[officer]] in the [[23rd century|23rd]] [[century]].
+
+==Biography==
+By the mid [[2250s]] [[decade]], he had reached the [[rank]] of [[captain]] and been placed in [[CO|command]] of the {{class|Constitution}} [[starship]] {{USS|Republic|NCC-1371}}. ({{n|TOS|The Autobiography of James T. Kirk}}) 
+
+In [[2255]], he transferred command of the ''Republic'' to [[Ronald Tracey]] before relieving Captain [[L.T. Stone]] as commander of the {{USS|Farragut|NCC-1647}}. In the [[year]] [[2257]], during a mission to [[Tycho IV]], Garrovick and two hundred of his crew were killed by a [[dikironium cloud creature]]. [[James T. Kirk]], serving under Garrovick on his first deep-space assignment, felt terrible guilt over his captain's death for years to follow despite the fact that the ship's executive officer had given him a commendation for bravery in the incident. However, a later encounter with the creature revealed that conventional weapons were useless against it, so Kirk accepted that he was not at fault. ({{e|TOS|Obsession}}; {{c|TOS|Gary}}; {{n|TOS|The Autobiography of James T. Kirk}})
+
+Garrovick was the husband of [[Anne Garrovick]], with whom he had a son, also named [[Stephen Garrovick (II)|Stephen]]. ({{n|TOS|In the Name of Honor}})
+
+==Appendices==
+===Background===
+Captain Garrovick was given the first name Stephen in the comic [[Who's Who in Star Trek, Issue 2]], under the entry for [[Starship]]s. This was confirmed in [[Federation: The First 150 Years]].
+
+The [[Star Trek: The Original Series Core Game Book]] calls him Thomas Garrovick.
+
+The comic [[Debt of Honor]] consistently misspells his name as '''Garrovik'''.
+
+===Connections===
+{{Republic personnel}}
+{{USS Farragut personnel}}
+{{Starfleet captains (2240s-2265)}}
+
+===External link===
+*{{Memoryalpha|Garrovick}}
+
+{{DEFAULTSORT:Garrovick, Stephen 1}}
+[[Category:Humans]]
+[[Category:Humans (23rd century)]]
+[[Category:Starfleet personnel]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet casualties]]
+[[Category:USS Farragut personnel]]
+[[Category:2257 deaths]]
+[[Category:USS Republic (NCC-1371) personnel]]

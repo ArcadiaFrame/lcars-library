@@ -1,0 +1,93 @@
+id: source.memory-beta-robert-wesley
+type: source
+title: 'Memory Beta: Robert Wesley'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-robert-wesley
+    revision_id: 974409
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Robert Wesley
+    url: https://memory-beta.fandom.com/wiki/Robert_Wesley
+    revision_id: 974409
+    retrieved: '2026-12-01'
+    pageid: 8744
+    timestamp: '2026-08-13T11:08:35Z'
+    categories:
+    - Governors
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet commodores
+    - Starfleet helmsmen and flight controllers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet tactical officers
+    - Starfleet tactical personnel
+    - USS Aldrin (23rd century) personnel
+    - USS Constitution (NCC-1700) personnel
+    - USS Lexington (NCC-1709) personnel
+    redirects_from:
+    - Bob Wesley
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        name: Robert Wesley
+        species: Human
+        gender: Male
+        birthplace: Limerick, Ireland, Earth
+        born: '2216'
+        affiliation: United Federation of Planets
+        marital status: married
+        spouse(s): Fiona Wesley
+        children: Katie Wesley; Robert Wesley Jr.; Bruce Wesley; Roger Wesley
+        occupation: Federation Starfleet officer
+        prevassign: commanding officer, USS Lexington (NCC-1709)
+        assign: Governor of Mantilles
+        rank: commodore
+        insignia: File:Yel Comm 2266.png
+        office: Governor of Mantilles
+        inoffice: from 2269
+        homememberstate: Mantilles
+    sections:
+    - Biography
+    - Partial Starfleet service record
+    - Appendices
+    - Connections
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Robert Wesley", revision 974409
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/robert-wesley.wiki

@@ -1,0 +1,294 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Mars", revision 3528330. https://memory-alpha.fandom.com/wiki/Mars?oldid=3528330
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{Spoiler SNW}}
+{{sidebar planet
+|name        = Mars
+|aka         = Sol IV
+|orbital     = Mars.jpg
+|surface     = Tri-hy station A19.png
+|class       = [[Class M|M]] {{small|([[distant past]])}}<br>[[Class K planet|K]] {{small|(following orbital shift due to destruction of {{dis|Dol'drm|planet}})}}
+|type        = [[Planet]]
+|satellites  = 2 [[moon]]s, including [[Deimos]]
+|species     = {{dis|Martian|prehistoric}}, [[Martian insect]]s (both [[extinct]])
+|location    = [[Sol system]]<br>[[Sector 001]]<br>[[Alpha Quadrant]]
+|affiliation = {{Federation}} {{small|([[3196]])}}
+|status      = Inhabited
+|datestatus  = 3196
+|diameter    = 6,794 [[kilometer]]s (4,222 [[mile]]s) {{small|([[equator]]ial [[diameter]])}}
+}}
+
+{{disambiguation|the Roman god|Mars (mythology)}}
+{{aquote|Next stop, Mars.|[[Shannon O'Donnel]]'''{{'}}s class at [[NASA]]'''|2000|11:59}}
+
+'''Mars''', also known as '''Sol IV''', was the [[inhabited planets|inhabited]] [[fourth planets|fourth]] [[planet]] of the [[Sol system]]. It was the outermost planet in the inner system and was near to the {{dis|asteroid belt|Sol system}} which acted as a natural barrier between the inner and outer system. The planet was located within [[Sector 001]] of the [[Alpha Quadrant]].
+
+The planet was originally home to the {{dis|Martian|prehistoric}} [[species]], but the destruction of the neighboring [[Dol'drm (planet)|Dol'drm homeworld]] by [[Cassell|a Martian military officer]] caused the planet's orbit to stray out of the [[habitable zone]], causing cooling and ecological degradation that destroyed nearly all life on the planet, and forced the surviving Martians to flee off-world. The planet would be uninhabited for millions of years until [[Human]]s, who evolved as a result of [[Earth]] experiencing similar but less catastrophic orbital drift and environmental changes, established colonies on the planet. ({{TOS|The Cage|The Changeling}}; {{SNW|Valles Marineris}}; {{VOY|One Small Step}})
+
+Mars was one of Humanity's oldest [[colony]] worlds and the location of [[Utopia Planitia Fleet Yards]], a massive [[Starfleet]] shipbuilding facility. Many of the [[Federation]]'s most famous [[starship]]s were built here, including the {{USS|Enterprise|NCC-1701-D|-D}}, the {{USS|Defiant|2370}}, and {{USS|Voyager}}. ({{ENT|Terra Nova}}; {{TNG|Booby Trap}}; {{DS9|The Search, Part I}}; {{VOY|Relativity}})
+
+On April 5, [[2385]], the planet was [[Attack on Mars|attacked]] by rogue [[synth]]s, who destroyed the Utopia Planitia shipyards and bombarded Mars so heavily that they ignited flammable vapors in its [[stratosphere]]. The planet continued to burn well into [[2399]]. Sometime after this year, the fires cooled down to where Mars could be colonized again and, by the 32nd century, it was an inhabited planet again. ({{ST|Children of Mars}}; {{PIC|Remembrance}}; {{SA|Kids These Days}})
+
+== Planetary data ==
+Mars was a [[Class K planet|Class K]] terrestrial planet with a  {{dis|radius|geometry}} about half of that of Earth's. ({{VOY|Lifesigns}})
+[[File:Mars, 65 million years ago.png|alt=A digital screen, displaying a blue and green planet representing the ancient Mars, with informative text displayed on the left side. A large craterous scar appears on the southern landmass.|thumb|left|Mars, as scanned by the USS Enterprise, 65 million years ago.]]
+65 million years ago, Mars was an [[M-class]] planet, a vibrant blue-green world similar to Earth. However, the destruction of the Dol'drm homeworld changed the planet's orbit, causing it to become a barren wasteland. ({{SNW|Valles Marineris}})
+
+After it achieved its new stable orbit, Mars had only a very thin [[atmosphere]]. Its [[surface]] became a [[red]]dish-[[orange]] [[color]], known as [[Martian red]], which was due to the presence of [[iron]] [[oxygen|oxide]], also known as [[hematite]]. ({{VOY|Lifesigns}})
+
+The planet had a [[rotation period]] of 24.4 [[day]]s, a [[revolution period]] of 687 [[day]]s, an estimated [[mass]] of 6.4171 x 10<sup>23</sup> [[kilogram]]s, and an estimated age of 4.5 billion years. The atmosphere was composed of [[carbon dioxide]], [[argon]], [[nitrogen]], [[oxygen]], [[carbon monoxide]], and [[water vapor]]. ({{SNW|Valles Marineris}})
+
+[[File:Martian North Pole.jpg|thumb|A [[Burke (comet)|comet]] approaching the Martian [[North Pole]] as part of terraforming efforts]]
+Mars was the first planet to be [[terraformed]] by Humans, further drastically altering its surface conditions. Colonists originally dwelt within domed cities while a [[verteron array]] was used to redirect [[comet]]s and [[asteroid]]s towards the planet, to impact at the polar caps. This freed [[carbon dioxide]] and released it into the atmosphere, increasing the planet's [[temperature]] and [[water]] volume. Eventually, the atmosphere was favorable enough settlements no longer needed to be encased in domes. ({{ENT|Terra Prime}}; {{ST|Children of Mars}})
+
+{{bginfo|The final draft script of "Terra Prime" explained, "''Conditions on partially terraformed Mars are the equivalent of being half a mile higher than [[Mount Everest]].''"|Based on the planet's appearance in {{e|The Best of Both Worlds, Part II}}, {{e|Relativity}}, and {{e|Children of Mars}}, the terraforming of Mars appears to remain incomplete as of [[2385]].}}
+
+== History ==
+=== Distant past ===
+65 million years ago, Mars was home to the [[humanoid]] {{dis|Martian|prehistoric}} species, who had achieved spaceflight, as well as many other technological advancements. The population of mars came into conflict with the [[Dol'drm]], an [[arachnid]] race from, what was at the time, the fifth planet in the Sol system. At one point, a Dol'drm ship crash-landed on Mars, bringing large amounts of Dol'drm. The invasion of Mars was halted when the Martians destroying the entire region the Dol'drm had landed on, leaving a massive scar on the planet's surface, which would eventually come to be known as [[Valles Marineris]]. 
+
+After meeting the crew of the time-displaced {{USS|Enterprise|NCC-1701}}, Commander [[Cassell]] learned from the ship's historical databanks that Mars would become a barren wasteland. In an attempt to avoid this fate and save her people, Cassell sacrificed her ship and crew to destroy the Dol'drm planet with [[antimatter]] taken from the ''Enterprise''. Captain [[Christopher Pike]] ultimately chose not to intervene, realizing that this was why the Sol system had no planet that matched the description of the Dol'drm homeworld in Humanity's recorded history.
+
+The absence of the Dol'drm homeworld caused a gravimetric shift through the entire Sol system, moving Mars further from [[Sol|the sun]], causing its atmosphere to cool and eventually turning the planet into a barren wasteland. Earth also cooled, starting the Cenozoic Era and eventually leading to the evolution of the [[human]] race. At least some of the Martians escaped from their dying planet, and by the 23rd century, elements of Martian [[DNA]] were present in innumerable species throughout the galaxy. ({{SNW|Valles Marineris}})
+
+=== Early human observations ===
+Before the invention of the [[telescope]], Humans discovered Mars in Earth's [[night sky]]. ({{TNG|Loud As A Whisper}} ''[[okudagram]]'')
+
+On Earth, Mars became a common topic of fantastic [[literature]] - typically [[science fiction]] stories - and scientific speculation. In the early [[20th century]], the fictional [[novel]] [[A Princess of Mars]] was published, by chance getting many details of Mars's past correct. In [[1947]], several members of the [[United States of America|United States]] military thought [[Quark]], [[Rom]], and [[Nog]] were from Mars. [[Jeff]] and [[Garland]] wondered if they might be able to have their [[honeymoon]] there. In the [[1950s]], the science fiction [[magazine]] ''[[Incredible Tales of Scientific Wonder]]'' featured several stories referencing Mars, such as "[[This Island Mars]]" and "[[Strange Martian]]". In [[1953]], [[Benny Russell]] met a [[Human 20th century news vendor|vendor]] in [[Harlem]] who found "men from Mars" to be unrealistic. After [[Douglas Pabst]] told Russell an [[Africa]]n-[[American]] in charge of a [[space station]] was "not believable," [[Herbert Rossoff]] angrily retorted "''And men from Mars are?''"  ({{DS9|Little Green Men|Far Beyond the Stars}}; {{SNW|Valles Marineris}})
+
+[[File:Life on Mars.jpg|thumb|left|Life on Mars?]]
+[[File:Beetles on viewscreen.jpg|thumb|Fossil remains of Martian insects]]
+''In an [[alternate timeline|alternate]] [[1996]], [[Rain Robinson]] had a [[newspaper]] [[article]] on display in her [[office]] showing a [[picture]] of a [[meteorite]] and asking if there was [[life]] on Mars.'' ({{VOY|Future's End}}) Eventually, [[fossil]]s of [[Martian insect|insect]]s were found. ({{TNG|The Last Outpost|Datalore}} ''production art'') In the early [[21st century]], a small group of Human [[scientist]]s had formed a school of thought that believed Earth's lifeforms originated from Mars. They believed that life was carried from one world to another on [[rock]]s blasted off into [[space]] by comet or asteroid impacts. This [[idea]] was known as [[lithopanspermia]]. ({{PIC|Two of One}})
+
+{{bginfo|For more information on the newspaper article and how it came to be in the episode, see this page's background section.|The two insects were seen on library computer viewscreens in [[TNG Season 1]]. The [[okudagram]] images were taken from the ''[[Spaceflight Chronology]]''. In the book, the insect remains were described as [[silicon-based lifeform]]s about three [[centimeter]]s long. Their age was silicon isotope dated to be several million years. The fossils were discovered in the year [[2021]]. This date would contradict the fact that silicon-based life was considered only a theoretical possibility until [[2267]], as established in {{e|The Devil in the Dark}}.}}
+
+This planet was explored by unmanned [[NASA]] [[spacecraft]] in the twenty-two [[year]]s that followed the launch of ''[[Sputnik]]'' in [[1957]]. ({{TNG|Loud As A Whisper}} ''okudagram''; {{VOY|11:59}})
+
+In [[1997]], the NASA rover ''[[Sojourner]]'' became the first vehicle of its type to explore Mars; the location later became a [[Mars Heritage Site]]. ({{ENT|Demons}})
+
+Completed in [[2012]], the [[Millennium Gate]] would go on to serve as a model for the first [[colony]] on the red planet. It pioneered many new technologies and [[scientific]] principles like a coverage by highly reflective [[solar panel]]s and being constructed as a [[self-contained biosphere]]. ({{VOY|Lifesigns|The 37's|11:59}})
+
+During the [[Europa Mission]] of the late [[2020s]], the ''[[Shango X-1]]'' got a [[gravity assist]] from Mars on its way toward [[Jupiter]]{{'}}s [[moon]] [[Europa]]. ({{PIC|Two of One}})
+
+=== Human settlement ===
+[[File:Kumagawa and Novakovich.jpg|thumb|left|Kumagawa and Novakovich on the surface of Mars]]
+By [[2032]], a manned [[Mars program]] existed. That year, the ''[[Ares IV]]'' [[mission]] took place under the command of [[Lieutenant]] [[John Kelly]]. [[Rose Kumagawa]] and [[Andrei Novakovich]] went down to the surface to study various aspects, such as an underground [[lava]] flow. Kelly however along with the [[command module]] in which he was orbiting the planet, was engulfed by a [[graviton ellipse]] while the other two crewmembers were stranded on the planet's surface. A rescue ship arrived two [[week]]s later. ({{VOY|One Small Step}}; {{ENT|Demons}})
+
+Prior to [[2069]], the region of [[Utopia Planitia]] on Mars had an established human presence. ({{ENT|Terra Nova}})
+
+The first official Human colony on Mars was formally established in [[2103]]. This led to the [[Fundamental Declarations of the Martian colonies]], which were an important step in the pursuit of individual rights. Among the first colonists were relatives of. ({{VOY|The 37's}}; {{TOS|Court Martial}}) 
+
+Early colonists of Mars included one of [[Tom Paris]]' [[Paris' ancestors 001|ancestors]], who piloted the first [[orbital glider]] over the [[lower Martian plateau]], as well as an ancestor of [[Jean-Luc Picard]]. ({{VOY|11:59}} ; {{film|7}}
+
+[[2105|Two years later]], Mars was visited by the [[Redjac]] [[entity]] who killed eight women from the Martian colonies. These colonies quickly evolved into domed [[city|cities]]. ({{TOS|Wolf in the Fold}}; {{ENT|Terra Prime}})
+
+In [[2121]], {{dis|Mesrop Abrahamian|Raymond}}, the [[son]] of [[Sean Sweeney Raymond]] and [[Kelly Kroells Raymond]], was born in a settlement on Mars. ({{TNG-R|The Neutral Zone}})
+
+As of [[2147]], Humans had installed a [[verteron array]] to redirect comets, such as {{dis|Burke|comet}}, toward the [[polar cap]]s for the purpose of [[terraform]]ing. ({{ENT|Terra Prime}})
+
+On two occasions in [[2152]], [[Captain]] [[Jonathan Archer]] scrolled past an image of Mars in [[Daniels' database]] from the [[31st century]]. ({{ENT|Shockwave|Future Tense}})
+
+''In an [[alternate timeline]] created by Jonathan Archer being infected by [[interspatial parasite]]s, the Xindi destroyed Earth in [[2154]] and then all other Human settlements, including Mars, [[Alpha Centauri]], and [[Vega colony]].'' ({{ENT|Twilight}})
+[[File:Verteron array.jpg|thumb|The verteron array on Mars in 2155]]
+In [[2155]], [[Terra Prime]] &ndash; under the command of [[John Frederick Paxton]] &ndash; moved the [[Orpheus Mining Complex]] from [[Luna]] to Mars and [[hijacking|hijacked]] the [[device]] in order to attack [[Starfleet Headquarters]]. Thanks to the efforts of [[Commander]] [[Charles Tucker III]], the array fired harmlessly into the [[San Francisco Bay]]. ({{ENT|Terra Prime}})
+
+By 2155, conditions in the [[lowland]]s of the Martian surface were sufficiently altered to allow Humans to roam freely without heavy [[environmental suit]]s, though one would still have to dress warmly for the near-arctic surface temperatures. ({{ENT|Demons|Terra Prime}})
+
+=== As a Federation world ===
+In [[2236]], Mars was the intended destination of a [[vacation]] being planned by [[Michael Burnham]] and her family. The vacation was delayed because of a pending [[supernova]]. ({{DIS|Lethe|Perpetual Infinity}})
+
+In [[2262]], the USS ''Enterprise'' was transported 65 million years backwards in time, where the crew learned of the true history of Mars and the Sol system, and became involved in a predestination paradox, ensuring that events at that time took place as they always had. When the ship returned, Captain [[Christopher Pike]] briefed [[Admiral]] [[Robert April]] on the information they had learned. That information was quickly classified, and the crew was instructed to keep knowledge of the Martians and Dol'drm secret. ({{SNW|Valles Marineris}})
+
+In [[2263]], [[Montgomery Scott]] jokingly mimicked a commercial [[pilot]] making a passenger announcement for a trip to Mars to [[Nyota Uhura]] and [[Erica Ortegas]]. ({{SNW|Tomorrow's Enterprise}})
+
+In [[2268]], [[James T. Kirk]] argued in favor of having [[Sargon]] and his companions take over the [[body|bodies]] of the crew, and emphasized the benefits that it might possibly have on mankind, he explained, "''they used to say if man could fly, he'd have [[wing]]s. But he did fly. He discovered he had to. Do you wish that the first [[Apollo 11|Apollo mission]] hadn't reached [[Luna|the moon]] or that we hadn't gone on to Mars or the [[Alpha Centauri|nearest star]]?''" ({{TOS|Return to Tomorrow}})
+
+In [[2274]], Mars served as the launch point for the [[colony ship]] {{SS|Artemis}}. ({{TNG|The Ensigns of Command}}, ''okudagram'')
+
+In [[2328]], this was the destination of several individuals via commercial [[transport]]s. [[Jeffrey Hanley]] traveled from the [[Hubble Deep Space Station]] on the {{SS|Kogin}} and [[Brian Muirhead]] from [[Cape Canaveral]], [[Earth]] on the ''Kogin''. ({{TNG-R|Inheritance}}, ''[[Commercial transport database|okudagram]]'')
+[[File:Utopia Planitia Fleet Yards.jpg|thumb|The orbital facilities of Utopia Planitia Fleet Yards in orbit above Mars]]
+By the mid-[[24th century]] at the latest, the [[Utopia Planitia Fleet Yards]] had become the most significant ship-building asset of the {{Federation}}. It consisted of both ground based facilities, and facilities in areosynchronous [[orbit]] above. Many famous [[starship|vessels]] would be constructed and launched from these facilities. ({{TNG|Encounter at Farpoint}} {{plaque|USS Enterprise (NCC-1701-D)}}; ''[[Star Trek: The Next Generation Technical Manual]]'')
+[[File:Utopia Planitia surface shipyards from space, 2385.png|thumb|left|Utopia Planitia Fleet Yards surface facilities]]
+In [[2363]], on [[stardate]] 40759.5, the {{USS|Enterprise|NCC-1701-D|-D}} was commissioned at the Utopia Planitia Fleet Yards, from where she was also launched [[2364|the following year]], on stardate 41025.5. ({{TNG|Encounter at Farpoint}} {{plaque|USS Enterprise (NCC-1701-D)}}; {{TNG|Silicon Avatar}} ''set artwork'')
+
+In that year, a painting of Mars and its moon, [[Deimos]], was seen in guest quarters on the ''Enterprise''-D. ({{TNG|Heart of Glory}})
+
+{{bginfo|This painting was by [[Rick Sternbach]]. This painting was later seen in {{e|Coming of Age}}, {{e|Symbiosis}}, {{e|Conspiracy}}, {{e|The Bonding}}, and {{e|Booby Trap}}.}}
+
+Sometime prior to [[2366]], the [[Daystrom Institute|Daystrom Institute of Technology]] established a branch on this planet. In that year, [[Doctor]] [[Leah Brahms]] was a [[Professor of Theoretical Physics]] at the institute. She resided, with her husband, at the [[Quayle Canals Northeast]], [[Utopia Planitia Gardens]]. ({{TNG|Booby Trap}} ''[[okudagram]]'')
+[[File:MarsDefensePerimeter.jpg|thumb|Ships of the Mars Defense Perimeter fly past Mars]]
+By 2366, Mars was also considered to be a crucial part of the defense of the [[Sol system]], by virtue of it hosting the [[Mars Defense Perimeter]]. ({{TNG|The Best of Both Worlds, Part II}})
+
+''In an another alternate timeline, Mars of [[2371]] was affected by the death of [[Gabriel Bell]] in [[2024]].'' ({{DS9|Past Tense, Part I}})
+
+In [[2372]], [[Captain]] [[Benjamin Sisko]] and [[Constable]] [[Odo]] planned for [[Joseph Sisko]] and [[Jake Sisko]] to take a transport to Mars to avoid being caught in Admiral [[Leyton]]'s ''[[coup d'état]]''. ({{DS9|Paradise Lost}})
+{{clear}}
+
+=== Attack on Mars ===
+:''Main article: [[Attack on Mars]]''
+[[File:Mars attack.png|thumb|Mars under orbital bombardment]]
+In [[2385]], Mars was the staging ground for a rescue armada assembled by [[Admiral]] Jean-Luc Picard to assist in the evacuation of the [[Romulus system]] due to an impending [[supernova]]. However, the planet was attacked by [[rogue]] [[synth]]s who hacked into the [[planetary defense system]], ignited the planet's [[stratosphere]], and destroyed the armada and Utopia Planitia Ship Yards.
+
+As of [[2399]], the planet's atmosphere was still burning, rendering the planet uninhabitable. This later led to some individuals, such as [[Agnes Jurati]], to refer to that as having been "destroyed" in the attack. ({{ST|Children of Mars}}; {{PIC|Remembrance|The End is the Beginning}})
+
+In [[2401]], Mars was listed as one of the results in [[Raffaela Musiker]]'s search for the "red lady". ({{PIC|The Next Generation}})
+
+=== Later history ===
+The [[Kyrian]]s in [[3074]] believed that Mars was the home of the {{USS|Voyager}}, and not Earth as was the truth. A backup version of [[The Doctor]] corrected this error. ({{VOY|Living Witness}})
+
+In [[3191]], [[Ensign]] [[Adira Tal]] mentioned that the [[United Earth Defense Force]] used [[transport lock]]s during their time in the E.D.F.'s service because Mars had a lot of interference. ({{DIS|Lagrange Point}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this planet was within the enclosed region. ({{SA|300th Night}})
+
+In the [[32nd century]], Mars was a [[Federation]] [[Federation members|member]] planet. It was listed with other members on a video wall in the {{USS|Athena}}. ({{SA|Kids These Days|The Life of the Stars}})
+
+== People ==
+{{See-list|Mars inhabitants}}
+
+== Locations ==
+[[File:Detailed surface of Mars, 2384.png|thumb|Details of the surface]]
+* [[Carl Sagan Memorial Station]]
+** [[Yogi]]
+* [[Daystrom Institute]] annex
+* [[Hellas Planitia]]
+* [[Lower Martian plateau]]
+* [[Mars City Station]]
+* [[Mars Orbital Facility]]
+* [[Mars Station]]
+* [[Marsport]]
+* [[Martian colonies]]
+** [[Martian Colony 3]]
+* [[Mons Olympus Station]]
+* [[Paul Institute of Mars]]
+* [[Starfleet Technical Services Academy]]
+* [[Utopia Colony]]
+* [[Utopia Planitia]]
+** [[Utopia Planitia Fleet Yards]]
+** [[Utopia Planitia Gardens]]
+*** [[Quayle Canals Northeast]]
+* [[Valles Marineris]]
+
+== Stellar cartography ==
+In the late [[19th century]], the [[orbit]] of Mars was depicted on a [[German]] map of the inner system. ({{s|ENT}} ''opening credits'')
+
+In [[2024]], the position and orbital path of Mars were depicted on a map of the Solar System, which was seen at the [[gala]] held for the [[Europa Mission]] [[astronaut]]s. ({{PIC|Two of One}})
+
+In [[2254]], the orbit of Mars was depicted on a map of the inner system, that was stored in the {{USS|Enterprise|NCC-1701}} [[USS Enterprise (NCC-1701) library computer|library computer]]. It was one of the records scanned by the [[Talosian]]s. ({{TOS|The Cage}} ''production art'')
+
+In 2262, the ''Enterprise'' was transported to the [[Cretaceous]] Era, where it scanned the locations and orbits of the planets of the Sol system, including Mars, and used to identify its location. The orbital charts generated were displayed frequently until the ''Enterprise'' returned its home time. ({{SNW|Valles Marineris}})
+
+In [[2267]], the orbit of Mars was depicted on "Chart 14A: The Sol System" that was stored in the ''Enterprise'' library computer. The planet was identified by its name and its [[astronomical symbol]]. The chart was scanned by the [[probe]] ''[[Nomad]]'' in [[auxiliary control]]. ({{TOS|The Changeling}} ''production art'')
+
+<gallery>
+File:Sol system chart.png|A [[Cretaceous]] Era star chart showing Mars as one of ten planets
+File:Ancient star chart.jpg|The orbit of Mars
+File:Sol system, The Cage.jpg|The orbital path of Mars
+File:Sol system map.jpg|The orbital path of Mars on "Chart 14A: The Solar System"
+</gallery>
+
+{{Sol system}}
+
+== Other references ==
+A product known as [[Mars Toothpaste]], based on the name of the Roman god, was manufactured on the [[892-IV|fourth planet]] of [[System 892]] in [[2268]]. ({{TOS|Bread and Circuses}})
+
+== Appendices ==
+=== Related topics ===
+* ''[[Ares IV]]''
+* [[Fundamental Declarations of the Martian colonies]]
+* [[Mars Defense Perimeter]]
+* [[Orbital glider]]
+* [[Starfleet Technical Services Academy]]
+* [[Verteron array]]
+
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}}
+** {{e|Court Martial}}
+** {{e|Wolf in the Fold}}
+** {{e|The Changeling}}
+** {{e|Return to Tomorrow}}
+** {{e|The Lights of Zetar}}
+* {{TNG}}
+** {{e|Encounter at Farpoint}}
+** {{e|The Ensigns of Command}}
+** {{e|Booby Trap}}
+** {{e|The Best of Both Worlds, Part II}}
+** {{e|Galaxy's Child}}
+** {{e|The Drumhead}}
+** {{e|Eye of the Beholder}}
+* [[Star Trek films|TNG films]]:
+** {{film|7}}
+* {{DS9}}
+** {{e|Cardassians}}
+** {{e|Far Beyond the Stars}}
+* {{VOY}}
+** {{e|The 37's}}
+** {{e|Future's End}}
+** {{e|Lifesigns}}
+** {{e|11:59}}
+** {{e|Relativity}}
+** {{e|One Small Step}}
+** {{e|The Voyager Conspiracy}} {{small|on [[astrometrics]] screen}}
+* {{ENT}}
+** {{e|Terra Nova}}
+** {{e|Shockwave}} {{small|(computer display)}}
+** {{e|Future Tense}} {{small|(computer display)}}
+** {{e|Carbon Creek}}
+** {{e|Twilight}}
+** {{e|Demons}}
+** {{e|Terra Prime}}
+* {{ST|Children of Mars}}
+* {{PRO|Into the Breach, Part I}}
+* {{SNW|The Broken Circle}}
+</div>
+
+=== Background information ===
+An illusory version of Mars was originally to have featured in the first ''[[Star Trek]]'' pilot, {{e|The Cage}}, with "an almost fairybook vine-covered cottage on one of the rural can-farms of Mars." The first draft story outline for "The Cage" included not only that description but also made mention of frequent Martian "hay rides," such as Barth races that the "Colonists Grange Society" was planning, as well as "a fifty-mile sled ride down the Great Slopes" on the evening after the Barth races. (''[[The Making of Star Trek]]'', pp. 57-58)
+
+In a filmed but [[deleted scene|deleted]] [[James T. Kirk|Kirk]] voice-over which originally introduced the second pilot {{e|Where No Man Has Gone Before}}, Mars was mentioned by Kirk as one of multiple "specks of dust" while the ''Enterprise'' was on a heading out of the [[Milky Way Galaxy]]. ("Where No Man Has Gone Before" (Rare and Unaired Alternate Version), [[TOS Season 3 Blu-ray]] special features)
+
+During the early days of ''Star Trek'', new writers repeatedly pitched story ideas that sent the ''Enterprise'' to Mars. In {{y|1966}}, [[Gene Roddenberry]] stated, "''We have instructed all of our writers that Mars must be avoided. It's not far-out enough for us. Our time period is 200 years from now. By that time, Mars will already have parking lot problems from Human colonists.''" ({{STM|171|40}})
+
+[[File:MarsTOSremastered-Intro.jpg|thumb|The ''Enterprise'' traveling by a planet which bears striking resemblance to Mars during the TOS opening credits of the remastered versions]]
+The remastered versions of {{s|TOS}} show the prominent red planet familiar from the original opening sequence to bear striking resemblance to Mars. Indeed, the producers used real photographs of Mars as textures for this computer-generated shot, showing a large canyon, which was in fact one of the most famous landmarks on Mars: {{w|Valles Marineris}}, the deepest and longest canyon in the entire [[Sol system]]. Furthermore, the large cloud formation lies directly over the {{w|Tharsis|Tharsis plateau}}, which is a region of increased cloud formation on Mars, too. Whether or not the producers really intended the planet to be Mars remains unknown. However, the color of its atmosphere glows pink near the day-night boundary, which would contradict this theory, as the Martian atmosphere appears blue during sunrise and sunset. On the other hand, this change of color could be a byproduct of terraforming.
+
+In {{TNG|The Best of Both Worlds, Part II}}, Mars was shown without any visible surface features besides the poles. Whether intentional or not, this is very similar to the planet's appearance during a global dust storm.
+
+In the first draft script of {{VOY|Caretaker}}, [[Harry Kim]] mentioned that his parents had bid him farewell at the Mars colony, but the planet wasn't referenced in the episode's final draft script. {{el|leethomson.myzen.co.uk/Star_Trek/4_Voyager/Star_Trek_Voyager_1x01_-_Caretaker.pdf}}
+
+The surface of Mars and Mars lander seen on an Ares IV monitor in "One Small Step" was actually a stock element from an old TV show in the Paramount library depicting the Moon, recolored and composited by [[Mitch Suskin]]'s team. Mars seen from orbit was a model by [[Rob Bonchune]]. ({{STTM|1|18|29}})
+
+In the first draft script of {{ENT|Strange New World}}, Mars was referred to as having particularly rough sandstorms, and [[Travis Mayweather]] was established as never having visited the planet. This was changed, during the episode's development, to Mayweather instead mentioning the rough conditions sure to be encountered while "flying through an ion storm at warp two."
+
+A scene description in the final draft script of {{ENT|Terra Prime}} referred to "the red majesty of Mars." In another description from the same script, the planet's north polar cap was described as a "serene arctic vista".
+
+The ''[[Star Trek: Star Charts]]'', (p. 32 and "United Federation of Planets I") classified Mars (or Sol IV) as a [[Class K planet|K-class planet]]. In [[2030]], ''{{mb|Ares I}}'', the first manned Earth ship, landed on the planet. In [[2103]], the United Martian Colonies, the planetary government of Mars, was founded. Utopia Planitia was the seat of government. The first flag of the UMC was based on a painting of a bullfighter on velvet. In [[2161]], Mars was a charter member of the [[United Federation of Planets]]. In [[2378]], Humans were the dominant species on the planet and there were 133.8 million inhabitants living on Mars. Points of interest were {{w|Olympus Mons}}, {{w|Valles Marineris}}, and the Utopia Planitia Fleet Yards.
+
+The {{ste|4|2|22}} stated that Mars orbited Sol with a mean distance of 228 million kilometers. Furthermore, it was said, "''Earth scientists first discovered microscopic evidence of ancient life on Mars in [[1996]].''" On this last point, the authors wrote, <blockquote>"''{{e|Future's End}} and {{e|Future's End, Part II}} ([[Star Trek: Voyager|VOY]]) were filmed in August 1996, just a few days after [[NASA]]'s historic press conference announcing the discovery of possible microfossils in a Martian meteorite. Since that episode was set in late 1996, the ''Voyager'' art department put a large photo of the microfossil (with the caption "take me to your leader") as well as a newspaper clipping describing the finding into [[Rain Robinson]]'s laboratory. {{s|DS9}} scenic artist [[Anthony Fredrickson]] also commemorated the discovery by putting the code number ALH84001 on the [[Self-replicating mine|mines]] laid by the {{USS|Defiant|2370}} in {{e|Call to Arms}} (DS9). ALH84001 was the code number of the meteorite in which the possible microfossil were found.''"</blockquote>
+
+{{w|Roddenberry (crater)|Roddenberry Crater}} on Mars was named in honor of [[Gene Roddenberry]].
+
+=== Apocrypha ===
+In the ''[[Star Trek: Starfleet Corps of Engineers|Star Trek: SCE]]'' {{novel}} ''{{dis|Aftermath|eBook}}'', [[Boothby]] was identified as a Mars native, an homage to [[Ray Walston]]'s role as the title character in {{wt|My Favorite Martian}}.
+
+=== External links ===
+* {{mbeta}}
+* {{wikipedia}}
+
+[[Category:Planets]]
+[[Category:Sol system]]
+[[Category:Colonies]]
+[[Category:Outposts]]
+
+[[ca:Mart]]
+[[cs:Mars]]
+[[de:Mars]]
+[[es:Marte]]
+[[fr:Mars]]
+[[it:Marte]]
+[[ja:火星]]
+[[nl:Mars]]
+[[pl:Mars]]
+[[pt:Marte]]

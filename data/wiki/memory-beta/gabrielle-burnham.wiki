@@ -1,0 +1,67 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Gabrielle Burnham", revision 971066. https://memory-beta.fandom.com/wiki/Gabrielle_Burnham?oldid=971066
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{characterbox
+| type = fed
+| Alias = [[Red Angel]]
+| Species = [[Human]]
+| Gender = female
+| Affiliation = [[Federation]], [[Section 31]]; [[Qowat Milat]]
+| Icon1 = {{icon|UFP seal.jpg}} {{icon|starfleet Ranks 2250s Section 31.png|Starfleet Section 31}}
+| Marital Status = widowed
+| Spouse(s) = [[Mike Burnham]]
+| Children = [[Michael Burnham]]
+| Occupation = [[astrophysicist]]; operative
+| Temporal Displacement = [[2236]]-[[3186]]<ref name="Perpetual Infinity"/>
+[[2257]]<ref name="Perpetual Infinity">{{e|DSC|Perpetual Infinity}}</ref>-[[3189]]<ref name="Unification 3">{{e|DSC|Unification III}}</ref>
+|Image=GabrielleBurnham-QowatMilat.jpg|Other Relatives=[[Cleveland Booker]] {{small|(son-in-law)}}; [[Leto Booker]] {{small|(grandson)}}}}
+'''Gabrielle Burnham''' was a [[human]] woman, a [[scientist]] and former [[agent]] of [[Section 31]] in the [[23rd century]]. She was also the mother of [[Michael Burnham]]. ({{e|DSC|Battle at the Binary Stars|The Red Angel|Perpetual Infinity}})
+
+==Biography==
+In the [[2230s]] [[decade]], Burnham, her husband Mike and young daughter Michael were on a station. Sometime after, Dr. Burnham and her husband were recruited into Section 31 to help with their [[Daedalus Project]]. They kept their involvement with Section 31 a secret from their daughter. They were sent to [[Doctari Alpha]], worked on the project and Gabrielle posed as a [[astrophysicist]]. ({{e|Short Treks|The Girl Who Made the Stars}}; {{e|DSC|Perpetual Infinity}})
+
+In [[2236]], Burnham was given a [[Time crystal]] from Section 31 agent [[Leland]]. With the crystal, she planned to use Alpha lupi's star's supernova to charge the crystal and power up her [[Red Angel|suit]]. As the the star went supernova, the Klingons were able to track the crystal and attacked the colony. Gabrielle hid her daughter in the closet and told her to be quite. Mike drew a phaser and was killed. As the klingons got closer, Gabrielle put the suit and set the time to 1 hour before the attack. Her daughter believed that Klingons took their time with Dr. Burnham and that the suit was destroyed. ({{e|DSC|The Vulcan Hello|Will You Take My Hand?|The Red Angel|Perpetual Infinity}})
+
+In reality, Dr. Burnham went 950 years and saw that there was no life at all. She discovered that {{dis|Control|program}}, due to it's evolution, had terminated all life in the galaxy. Dr. Burnham made it her mission to stop control's evolution and to return to her family. To carry out her mission, Dr. Burnham, posing as a "red angel" was able to save a group of people from a bomb attack during World War III and transported them to [[Terralysium]] in the Beta quadrant. She was able to prevent Control from gaining acess to a {{Dis|Sphere|lifeform}} by having the {{USS|Discovery|NCC-1031}} find it first. Burnham was able to make contact with Spock as child due his [[L'tak Terai]] in order to warn him about her daughter's death in Vulcan's [[Forge]] and how to find her. Later, she allowed Spock to mind meld with her prior to the appearance of seven [[red burst]]s warning of the end of all life in the universe. ({{e|DSC|Perpetual Infinity}})
+
+In 2257, Burnham was lured to [[Essof IV]] where she saved her daughter from [[asphyxiation]]. She was then captured by ''Discovery''{{'}}s crew and questioned by Captain [[Christopher Pike]] and her daughter. However, she denied being the cause of the red bursts and asked Pike and her daughter to release before Control could sieze the sphere's data. Burnham approved of her daughter's idea to transmit the data to her suit. Unfortunately, Control using Captain Leland's body, stopped Commander Burnham from transmitting the data or rescuing her mother. Gabrielle told her daught to let her go back to the future and was allowed to do so. ({{e|DSC|The Red Angel|Perpetual Infinity}})
+
+Despite her return to the future, ''Discovery'' was able to prevent control from evolving. Burnham, instead of landing of Terralysium, landed on Essof IV where there was life. There, the colonists took Burnham to the [[Qowat Milat]] sister [[J'Vini]] who healed her. Eventually, Burnham would join the Qowat Milat and reside on {{Dis|Vulcan|planet|Ni'Var}}. ({{e|DSC|Unification III|Choose to Live}})
+
+==Appendices==
+===Connections===
+{{section 31 members}}
+
+===Appearances and references===
+====Appearances====
+;[[2257]]
+:* {{e|DSC|{{ed|New Eden}}}} {{1st}}
+:* {{e|DSC|Point of Light}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|The Red Angel}}
+:* {{e|DSC|Perpetual Infinity}}
+:* {{e|DSC|Through the Valley of Shadows}}
+;[[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[3189]]
+:* {{e|DSC|Unification III}}
+;[[3190]]
+:* {{e|DSC|Choose to Live}}
+
+====References====
+<references />
+
+===External link===
+* {{memoryalpha}}
+* {{sttimelineswiki|Gabrielle_Burnham|Gabrielle Burnham}}
+
+{{DEFAULTSORT:Burnham, Gabrielle}}
+[[category:section 31 associates]]
+[[category:scientists]]
+[[category:humans (23rd century)]]
+[[category:humans]]
+[[category:qowat Milat members]]
+[[category:time travellers]]
+[[category:humans (32nd century)]]
+[[category:federation citizens]]
+[[Category:Religious leaders]]

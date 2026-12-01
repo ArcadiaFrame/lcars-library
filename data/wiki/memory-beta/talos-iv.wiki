@@ -1,0 +1,77 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Talos IV", revision 951719. https://memory-beta.fandom.com/wiki/Talos_IV?oldid=951719
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{categoried}}
+{{planetInfobox
+| Bodytype = planet
+| Planet Name = Talos IV
+| Image = [[file:talos IV.jpg|220px|Planet image.]]
+| Caption =
+| Alternate name = Clesik
+| Classification = [[class M planet]]
+| Affiliation = nonaligned, and quarantined
+| Location = [[Talos star group]], [[coordinate]]s 7.49S 1.48E, [[Alpha Quadrant]]
+| Moons = [[Mone]], [[Toh]]
+| Gravity = 0.71 G
+| Species = [[Talosian]]
+| Warp = c. 500,000 years ago
+| Population = 10 million ([[2280s]])
+| altimage = [[file:talos.JPG|220px|Planet image.]]
+}}
+'''Talos IV''', known as '''Clesik''' to its native [[Talosian]] [[civilization]], was a [[planet]] located in the [[space]] of [[the galaxy]]'s [[Alpha Quadrant]], in [[orbit]] of the [[Talos star group]], at [[coordinate]]s 7.49S 1.48E. ({{e|TOS|The Cage}}, {{rpg|FASA RPG|The Federation}}; {{r|ST|The Worlds of the Federation|Star Charts}}; {{e|DSC|Light and Shadows}})
+
+==History==
+The Talosian [[civilization]] once flourished on the surface and were [[warp drive]] capable [[thousands of years ago|half a million years prior]] to the [[23rd century]]. Unfortunately, over 200,000 years before the [[Federation]] era, around 400,000 years earlier, the Talosians became combatants in a [[psionic combat]]. This cataclysmic war decimated them, and this plus a concurrent usage of nuclear weapons, made much of the planet's surface uninhabitable. They moved underground, and developed their mental skills even as their technological knowledge atrophied. ({{r|ST|Star Charts}}; {{e|TOS|The Cage}}; {{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}}; {{n|{{st|DTI}}|Watching the Clock}})
+
+:''The {{e|DSC|If Memory Serves}} establishes a slightly narrower timeframe for the Talos IV cataclysm, with a [[shuttlecraft]] computer in the episode mentioning that the event occurred "several thousand years [ago]," as opposed to 200,000 years, but perhaps this can simply be reconciled as Federation conjecture based upon incomplete knowledge gathered during the ''Enterprise''{{'}}s prior 2254 mission to the planet, and is also very inconsistent with [[Vina]]'s own dialogue in "The Cage" describing the war as having taken place "thousands [of] centuries ago."''
+
+In [[2236]], the {{pre|SS|Columbia}}, a scientific survey ship from [[Earth]], crashed on the planet. The sole survivor was a human woman named [[Vina]]. She was retrieved by the Talosians and her injuries attended to, although the Talosians' lack of knowledge of human anatomy hindered their efforts.
+
+[[file:talos surface.jpg|thumb|left|The surface of Talos IV in 2254.]]
+In [[2254]], the {{USS|Enterprise|NCC-1701}} visited Talos IV, lured there by a false distress signal. Captain [[Christopher Pike]] was kidnapped in an effort to provide Vina with a mate. Pike and the ''Enterprise'' were eventually allowed to leave. ({{e|TOS|The Cage|The Menagerie}}) 
+
+In his command report Pike later concluded {{Quote|…and in conclusion, this Command Report will state that Talos contains absolutely no benefits to humanity. It is my recommendation that any and all Federation vessels be restricted from the region, and that no Starfleet vessel shall hereafter visit Talos IV…|Captain Christoper Pike's command report}}
+As a result [[Starfleet Command]] enacted [[General Order 7]], forbidding any Federation citizen from visiting Talos IV, under the penalty of death. ({{n|ST|Burning Dreams}})
+
+Following the [[Federation-Klingon War of 2256-2257]], [[Spock]] [[Mind meld]]ed with the [[Red Angel]], causing him to experience time non-linearly due to the Angel being a time traveller. When he was found by [[Michael Burnham]], she realized that the string of numbers Spock he was repeating were coordinates for Talos IV. The Talosians were able to repair Spock's mind, allowing Spock and Burnham to retreat to the {{uSS|Discovery}} while fooling [[Section 31]]. ({{e|DSC|Light and Shadows|If Memory Serves}})
+
+In [[2267]], [[Lieutenant Commander]] [[Spock]] kidnapped then-[[Fleet Captain]] Pike and hijacked the ''Enterprise'' to Talos IV. Given the specific circumstances, General Order 7 was rescinded, and Pike allowed to live the remainder of his life in an illusory existence on Talos IV. ({{en|TOS|sub=Star Trek 4|The Menagerie}})
+
+In the later [[23rd century]], Talos remained under [[Federation]] quarantine. By [[reference stardate]] [[2223 SFC|2/2306.01]], the world had a population of less than 10 million. ({{rpg|FASA RPG|The Federation}})
+
+In [[2290]], then-Captain Spock returned to Talos IV at the behest of Starfleet, in order to offer Captain Pike a new medical treatment that would allow him to return to the Federation and retain his mobility but Pike refused, electing to remain on Talos IV. It was during this visit that Spock met [[Phillip Pike]], the child of Christopher and Vina. ({{c|TOS|Door in the Cage}})
+
+In [[2320]], then-[[Ambassador]] Spock was summoned again to Talos IV, where he witnessed a revitalized planet and Talosian culture, thanks to the efforts of the late Christopher Pike. ({{n|TOS|Burning Dreams}})
+
+In [[2372]], members of [[Starfleet Academy]]'s [[Omega Squad]] traveled to Talos IV when [[Betazoid]] [[Cadet]] [[Edam Astrun]] received a compulsive telepathic distress call from the Talosians, under siege by the [[Jem'Hadar]]. With the assistance of a telepathic image of Pike, the squad was able to defeat the Jem'Hadar. ({{c|SA|Return to the Forbidden Planet|A Prelude to War}}) 
+
+In [[2376]], [[Nog]] recalled Omega Squad's mission to Talos IV, when thinking of his experiences before his graduation. ({{n|DS9|sub=Mission Gamma|Cathedral}})
+
+Sometime prior to the year [[2378]], the classified nature of the Talosian species and the [[death penalty]] for visiting Talos IV were lifted by Starfleet. By this time, Starfleet had apparently developed scanning instruments that could detect the difference between reality and Talosian illusions. Nonetheless, travel to the planet was strictly prohibited without authorization and the details of both Pike and Kirk's visits to the planet remained classified. Off the record, the Federation also placed a quarantine on Talos IV, preventing the Talosians from leaving the planet. ({{n|TNG|Q & A}} & {{c|DFT|sub={{dis1|Another Piece of the Action|DFT}}|{{a|Another Piece of the Action, Part 3|Part 3}}}})
+
+In [[2378]], [[Berlinghoff Rasmussen]] escaped Federation custody and made for Talos IV. ({{c|DFT|sub={{dis1|Another Piece of the Action|DFT}}|{{a|Another Piece of the Action, Part 1|Part 1}}}})
+
+[[Starfleet Command]] sent the {{USS|Defiant|NX-74205) (II}} under the command of [[Worf]] to recapture Rasmussen. When the ''Defiant'' arrived at Talos IV, they managed to capture Rasmussen but, having already found a way to control the Talosians, Rasmussen turned the tables and tried for two days to get the ''Defiant''{{'}}s command codes. After Rasmussen left, Spock realized that [[The Magistrate|the Keeper]] had led Rasmussen to believe he had power, convincing the Talosian to drop the illusion and turn over the prisoner. The Keeper did so but asked to depart aboard the ''Defiant'', a request that Worf was forced to deny but he consciously chose to repair and leave behind the {{uSS|Bonavista}} so that the Talosians could leave their world. ({{c|DFT|sub={{dis1|Another Piece of the Action|DFT}}|{{a|Another Piece of the Action, Part 3|Part 3}}}})
+
+==Locations==
+:[[Polar Mountains]] • [[Talosian Menagerie Complex]] • [[North Salt Flat]] • [[Tyler's Mountains]] • [[Northern Mountains]] • [[Pike's Gap]] • [[Barrier Montains]] • [[Western Salt Flat]] • [[Western Sea]] • [[Stark Mountains]] • [[Southern Mountains]] • [[Polar Ruins]] • [[Central Salt Flat]] • [[Northern Equatorial Mountains]] • [[Eastern Salt Flat]] • [[Eastern Sea]] • [[Southern Equatorial Mountains]] • [[Drake Mountains]]
+
+==Appendices==
+===Connections===
+{{talos IV}}
+{{talos system}}
+{{nCC-1701 planets (2243-2264)}}
+{{nCC-1701 planets (2265-2270)}}
+
+===Background===
+* Talos IV also appeared in the {{c|EV|Nor Iron Bars a Cage}}, which retold the events of the {{e|TOS|The Cage}} from the point of view of [[Mia Colt]].
+
+===External links===
+* {{memoryalpha}}
+* [http://transformers.wikia.com/wiki/Talos_Four {{PAGENAME}}] article at '''''[http://transformers.wikia.com/ Teletraan I]''''', the ''Transformers'' wiki on Wikia.
+
+{{DEFAULTSORT:Talos 04}}
+[[category:planets]]
+[[category:alpha Quadrant planets]]
+[[category:fourth planets]]

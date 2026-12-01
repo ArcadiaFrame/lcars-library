@@ -1,0 +1,134 @@
+id: source.memory-beta-hikaru-sulu
+type: source
+title: 'Memory Beta: Hikaru Sulu'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-hikaru-sulu
+    revision_id: 976086
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Hikaru Sulu
+    url: https://memory-beta.fandom.com/wiki/Hikaru_Sulu
+    revision_id: 976086
+    retrieved: '2026-12-01'
+    pageid: 2603
+    timestamp: '2026-09-01T05:49:12Z'
+    categories:
+    - 2237 births
+    - Athletes
+    - Federation Councillors
+    - Federation Presidents
+    - Government officials
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Starfleet Command
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Memory Beta incomplete articles
+    - Political leaders
+    - Politicians
+    - Scientists
+    - Starfleet Academy personnel
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet ensigns
+    - Starfleet helmsmen and flight controllers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Starfleet science officers
+    - Starfleet sciences personnel
+    - Starfleet second officers
+    - Starfleet weapons officers
+    - Starfleet weapons personnel
+    - Time travellers
+    - USS Aerfen personnel
+    - USS Courageous personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: Hikaru Kato Sulu
+        gender: male
+        species: Human
+        born: '2237'
+        affiliation: Federation, Starfleet
+        father: Hosato Sulu aka Liholiho Sulu
+        mother: Shimizu Hana Sulu aka Kalea Graef Hatoyama aka Momiko Sulu
+        sibling(s): Kamehameha Fujiwara Sulu, Liliuokalani Dani Sulu
+        marital status: single
+        children: Demora Sulu (b. 2271)
+        occupation: officer
+        serial number: 232-71846
+        prevassign: executive officer, helmsman, USS Enterprise (NCC-1701-A)
+        finalassign: CO, USS Excelsior (NCC-2000)
+        rank: captain (retired)
+        insignia: 65px|Badge insignia image. Uniform rank insignia image.
+        height: 5'8"
+        weight: 145 lbs.
+        eye color: brown
+        hair color: black (graying)
+        icon1: ''
+    sections:
+    - Biography
+    - Early life and career
+    - Aboard the Enterprise (NCC-1701)
+    - Trexelian sector
+    - The Courageous
+    - Return to the Enterprise
+    - The Excelsior
+    - President Sulu
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Hikaru Sulu", revision 976086
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/hikaru-sulu.wiki

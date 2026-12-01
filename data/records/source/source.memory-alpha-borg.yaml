@@ -1,0 +1,76 @@
+id: source.memory-alpha-borg
+type: source
+title: 'Memory Alpha: Borg'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-borg
+    revision_id: 3506712
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Borg
+    url: https://memory-alpha.fandom.com/wiki/Borg
+    revision_id: 3506712
+    retrieved: '2026-12-01'
+    pageid: 261569
+    timestamp: '2026-08-31T00:45:18Z'
+    categories:
+    - Borg
+    - Species
+    redirects_from: []
+    infobox:
+      template: sidebar species
+      fields:
+        type: Cyborg
+        language: Borg language
+        planet: Unicomplex
+        quadrant: Delta Quadrant
+        pop: Decimated, presumed extinct (Primary Collective)
+        date: '2401'
+    sections:
+    - Physiology
+    - History
+    - Fall
+    - Aftermath
+    - Alternate timelines
+    - Confederation of Earth
+    - Parallel universes
+    - Picard's death
+    - Victory over the Federation
+    - Borg-Earth
+    - Stuck in the Delta Quadrant
+    - Culture
+    - Tactics
+    - Technology
+    - Spacecraft
+    - Infrastructure
+    - Appendices
+    - See also
+    - Appearances
+    - Background information
+    - Concept and development
+    - Impact and legacy
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Borg", revision 3506712
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/borg.wiki

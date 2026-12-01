@@ -1,0 +1,286 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "T'Pol", revision 981056. https://memory-beta.fandom.com/wiki/T'Pol?oldid=981056
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoilers}}{{otheruses}}{{family|Tucker}}{{mirror counterpart}}{{characterbox
+|type = fed
+|Character Name = T'Pol
+|Image = tpol.jpg
+|Caption = T'Pol in [[2156]].
+|Species               = [[Vulcan]]
+|Gender                = Female
+|Birthplace            = [[Ni'Var|Vulcan]]
+|Born                  = [[2088]]
+|Temporal Displacement = 
+|Died                  = 
+| Icon1 = {{icon|vulcanIDIC.jpg|Vulcan}} {{iconUFP|22nd}} {{icon|enterprise cmd insignia.jpg|UESPA}} |
+Affiliation           = [[Confederacy of Vulcan]], [[Vulcan Ministry of Security]]<br /> [[United Earth]]<br />[[United Earth Starfleet|Starfleet]],<br>[[United Federation of Planets]], [[Starfleet]]
+|Parents               = [[T'Les]]
+|Sibling(s)            = 
+|Marital Status        = Married
+|Spouse(s)             = [[Koss]] (dissolved), [[Charles Tucker III]]
+|Children              = [[Elizabeth T'Les Tucker]] (deceased), {{dis|T'Mir|22nd century}}, [[Lorian]]|
+|Occupation            = 
+|PrevAssign            = [[first officer]] and [[science officer]], [[Enterprise (NX-01)|''Enterprise'' (NX-01)]] 
+|Assign                = [[CO]], {{USS|Endeavour|NCC-06}} 
+|FinalAssign           = 
+|Rank                  = [[captain]]
+|Insignia              = [[File:Cmd capt 2160s.png|110px|Uniform sleeve insignia.]]
+|Serial number = 2861F0306JB1}}
+[[Captain]] '''T'Pol''' was a noted [[Federation Starfleet|Starfleet]] [[officer]] in the [[22nd century]]; the first [[Vulcan]] to serve aboard an [[United Earth|Earth]] [[starship]] for any substantial amount of [[time]], and was a member of [[Jonathan Archer]]'s senior crew on the [[Enterprise (NX-01)|''Enterprise'' (NX-01)]].  By [[2162]] she had been promoted to the rank of [[captain]] and was serving as [[commanding officer]] of the {{USS|Endeavour|NCC-06}}. 
+
+==Biography==
+===Early life===
+T'Pol was born on [[Ni'Var|Vulcan]] in [[2088]]. ({{e|ENT|Zero Hour}})
+
+When T'Pol was five years old, a ''[[ch'kariya]]'' killed her father's prized ''[[kal'ta]]'' plant. She trapped the animal, intending to release it the next day, but did not give it enough food and it died that night. The incident served as a reminder to T'Pol to avoid causing harm to other living things. ({{n|ENT|Surak's Soul}})
+
+When T'Pol was ten years old, she and her fellow students attended a lecture given by [[Vulcan master]] [[Sklar]], during which he questioned her if it was right for one to use violent means to defend one's self from violence. ({{n|ENT|Surak's Soul}})
+
+In the [[2130s]], T'Pol was undergoing secret security training and graduated in [[2135]]. One of her first missions was to retrieve seven [[Agaron]] agents; after successfully retrieving six of the agents, one of the men named [[Menos]] managed to escape. On [[Risa]], T'Pol killed a man named [[Jossen]]. As a result of thinking she had murdered an innocent man, T'Pol returned to Vulcan and resigned her position, and eventually went to [[P'Jem]] to seek guidance. On P'Jem, T'Pol underwent the obsolete ''[[Fullara]]'' ritual which suppressed the memory and emotions of the event. ({{e|ENT|The Seventh}})
+
+Another mission T'Pol undertook as a [[V'Shar]] agent was also in [[2135]], to the Vulcan outpost settlement on [[Trilan]]. There, she and a team of five others pursued a group of [[Fri'slen]], cannibalistic humanoids carrying a blood-borne mutagen who were terrorizing the outpost. The squad was led by {{dis|Denak|22nd century}}, and also included [[Eskren]], [[Vekk'r]], [[Ych'a]] and [[Yekda]]. Only T'Pol, Denak and Ych'a survived this mission. ({{n|ENT|{{nd|Kobayashi Maru}}}})
+
+T'Pol joined the [[Vulcan Science Directorate]] circa [[2136]]. ({{web|ST|StarTrek.com}})
+
+She was assigned to the Vulcan science ship {{pre|DFC|Seleya}} where she served as the deputy science officer under [[Captain]] {{dis|Voris|Vulcan}} in [[2148]]. After a year of serving aboard the ship, she was transferred to the diplomatic branch. ({{e|ENT|Impulse}}) 
+
+By [[2149]], T'Pol had risen to be assigned to the [[Vulcan Consulate]] on [[Earth]] as [[Ambassador]] [[Soval]]'s aide. ({{n1|ENT|Broken Bow}}, {{e|ENT|{{ed|Fusion}}}}, {{web|ST|StarTrek.com}})
+
+===On ''Enterprise''===
+{{quote|She does kind of grow on you.|[[Charles Tucker III]], [[2153]]|The Expanse}}
+In April [[2151]], when [[Captain]] [[Jonathan Archer]] and the ''Enterprise'' (NX-01) set out to return [[Klaang]] to [[Qo'noS]], T'Pol was assigned to the ''Enterprise'' as an observer. T'Pol proved essential in the mission, as her knowledge and Vulcan star charts allowed the ''Enterprise'' to complete her mission. Captain Archer requested she remain aboard as [[science officer]] and [[first officer]]. ({{n1|ENT|Broken Bow}})
+
+When P'Jem was destroyed by the [[Andorian]]s later in 2151, T'Pol was recalled from the ''Enterprise'' by the [[Vulcan High Command]]; she went on a last mission to [[Coridan III]] with Captain Archer in a [[shuttlepod]]. The shuttlepod was shot down and captured by a rebel faction, but they were rescued by the Andorians. Following this event, T'Pol's transfer was revoked. ({{e|ENT|Shadows of P'Jem}})
+
+A few weeks later, while the ''Enterprise'' was exploring the [[Arachnid Nebula]], the starship encountered the Vulcan ship ''[[Vahklas]]''. On board was a group of ''[[V'tosh ka'tur]]'' (Vulcans without [[logic]]), led by Captain [[Tavin]]. Although initially wary, Subcommander T'Pol eventually showed some curiosity about their unorthodox philosophy and agreed to a [[mind meld]] with Tavin's first officer, [[Tolaris]]. However, when she asked him to stop the meld, he refused and she had to use force to escape. It was later revealed that T'Pol contracted [[Pa'nar Syndrome]] during the meld. ({{e|ENT|{{ed|Fusion}}|Stigma}})
+
+In [[2152]], T'Pol's memories of her mission to apprehend the [[Agaron]] fugitives were reawakened, and she set out to capture [[Menos]]. With Captain Archer's help, she succeeded in doing so. ({{e|ENT|The Seventh}})
+
+Later the same year, her time aboard an [[Earth]] ship left her with a "[[Human]] accent," according to [[Ambassador]] [[Soval]]. ({{e|ENT|Cease Fire}})
+
+When the [[Xindi]] attacked [[Earth]] in [[2153]], ''Enterprise'' was recalled to Earth by [[Admiral]] [[Maxwell Forrest]]. Captain Archer persuaded Forrest to go after the Xindi, but the Vulcans did not want T'Pol to go on the mission. T'Pol resigned her commission and boarded the ''Enterprise'' as it headed to the [[Delphic Expanse]]. ({{n1|ENT|The Expanse}})
+
+While in the Expanse, ''Enterprise'' received a [[distress call]] from the Vulcan ship {{pre|DFC|Seleya}}. On boarding the ''Selaya'', they found that the crew of 140 had been driven insane as a result of poisoning with [[Trellium-D]], which was a neural toxin for Vulcans. T'Pol was also affected by the poisoning, but was treated and recovered. ({{e|ENT|Impulse}})
+
+After becoming addicted to Trellium-D, T'Pol and [[Commander]] [[Charles Tucker III]] had a sexual encounter in late 2153. ({{e|ENT|{{ed|Harbinger}}}})
+
+The year [[2154]] saw T'Pol accept a Starfleet commission at the rank of [[Commander]], after ''Enterprise'' returned from her mission into the Delphic Expanse. ({{web|ST|StarTrek.com}})
+
+In [[2155]], during the [[Earth-Romulan War]], Captain Archer sent T'Pol home to Vulcan, in order to convince [[T'Pau]] to bring Vulcan fully into the war. T'Pol was unsuccessful in convincing T'Pau, but she did begin an investigation into [[Kuvak]]'s secretive arms shipments. T'Pol returned to the ''Enterprise'' before she could finish the investigation, so she left it in the hands of Charles Tucker III, Ych'a, Denak, and [[Terix]]. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+===''Endeavour''===
+Just after the formation of the [[United Federation of Planets]] in [[2161]], T'Pol was promoted to the rank of captain and was placed in command of the {{USS|Endeavour|NCC-06}}. In the following years she worked closely with Admiral Archer, who selected ''Endeavour'' as his personal flagship. For instance, in September of [[2162]], they traveled togeaher to [[Kemsar Colony]], a [[Tandaran]] colony world that was raided by members of the [[Raldul alignment]] posing as [[Suliban]]s. After a brief fight, the Starfleet crew was able deal with the [[Malurian]] attackers, and recover the abducted Tandaran children.
+
+In April [[2163]], she played a crucial role in the [[Elachi|"Mute"]] [[Vertian crisis|crisis]]. She insisted on coming up with a peaceful solution, rather than starting another war. Finally, she convinced [[Admiral]] [[Shran]], who approved her plan. T'Pol and [[Lieutenant Commander]] Sato surrendered themselves to the "Mutes," in order to communicate with them and convince them to stop their attacks. With the help of mind melds, she completed the task and forged a cease-fire with the Vertians. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}}) 
+
+===After Starfleet===
+By [[2186]], aged 98, she left Starfleet service and became an [[ambassador]] for the Federation. She lived in her family's house on Vulcan with Tucker and their two children {{dis|T'Mir|22nd century}} and [[Lorian]]. ({{n|ENT|To Brave the Storm}})
+
+==Career==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Vulcan Ministry of Security]] || agent || [[2135]] || || rowspan="3" style="background:white" align="center" | [[File:VulcanIDIC.jpg|45px]] ||
+|-
+| {{pre|DFC|Seleya}}|| deputy science officer || [[2148]]-[[2149]] || rowspan="3" | [[sub-commander]] || rowspan="3" |
+|-
+|  [[Earth]] || aid to [[Ambassador]] [[Soval]] || [[2149]]-[[2151]]
+|-
+| rowspan="2" | [[Enterprise (NX-01)|''Enterprise'' (NX-01)]] || rowspan="2" | [[science officer]] / [[first officer]] || [[2151]]-[[2154]] || rowspan="2" style="background:white" align="center" | [[File:NX01patch.jpg|45px]]
+|-
+|  [[2154]]-[[2160]] || [[commander]] ||  [[File:Earth sci cmdr.png|110px]]
+|-
+| {{USS|Endeavour|NCC-06}} || [[commanding officer]] || [[2162]] onward || [[captain]] || align="center" |[[file:enterprise cmd insignia.jpg|35px|UESPA emblem.]] || [[File:Cmd capt 2160s.png|110px]]
+|-
+|}
+
+==Alternate Versions==
+===Mirror Universe===
+For T'Pol's Mirror Universe counterpart see [[T'Pol (mirror)]]
+
+=== Other universes ===
+[[File:T'Pol-Anaximandercrewwoman.jpg|thumb|A version of [[T'Pol]] from another universe as a crewwoman on the [[USS Anaximander (Defiant class)|USS ''Anaximander'']].]]
+In an [[alternate universe]], T'Pol joined the version of [[Section 31]] from the prime universe as a member of the crew of the ''[[Anaximander]]'', captained by [[William Boimler]]. She was the [[first officer]] and said to be an expert on Human emotions after being married to [[Charles Tucker III#Alternate realities and timelines|Trip Tucker]] for 63 years. Though the two antagonised one another, she was friends with the [[Trill]] [[Curzon Dax]] who suffered a major injury. With no other Trill on board to save the {{dis|Dax|symbiont}} symbiont, T'Pol took on its ''[[katra]]'' in order to protect and pass on the memories of the [[Trill symbiont]]. When [[Beckett Mariner]] described the [[Brad Boimler]] from her universe as a "''big Starfleet nerd''" that she compared to Jonathan Archer, T'Pol agreed this was an accurate description. ({{e|LD|Fissure Quest}}) Later, when the interdimensional fissures were stabilised, T'Pol and her crewmates continued their mission on [[Starbase 80]] after it was moved to monitor a wormhole connecting the mainstream timeline with various parallel dimensions. ({{E|LD|The New Next Generation}})
+==Appendices==
+===Images===
+<center>
+<gallery>
+File:Strange new world.jpg|''T'Pol'' on a [[Strange New World]], the future [[Archer IV]].
+File:Captain T'Pol.jpg|''T'Pol'', the Captain of the Enterprise in an alternate timeline.
+</gallery>
+</center>
+
+===Connections===
+{{start box}}
+{{succession box|title=[[Commanding officer]] of the {{USS|Endeavour|NCC-06| (NCC-06)}}
+|before=''unknown, eventually [[Stephen Reynard]]'' | after=''Unknown'' | years=c.[[2162]]&ndash;''Unknown''}}
+{{end box}}
+{{Scroll box|
+{{Starfleet captains (2161-2199)}}
+{{Enterprise first officers}}
+{{Enterprise (NX-01) personnel}}
+{{Endeavour personnel}}
+{{Enterprise commanding officers}}
+}}
+
+===Appearances===
+{{Scroll_box|width=100%|content=
+
+2093
+*{{n|ENT|Surak's Soul}}
+2098
+*{{n|ENT|Surak's Soul}}
+2151
+*{{en|ENT|Broken Bow}}
+*{{e|ENT|Fight or Flight}}
+*{{e|ENT|Strange New World}}
+*{{e|ENT|Unexpected}}
+*{{n|ENT|By the Book}}
+*{{e|ENT|{{ed|Terra Nova}}}}
+*{{e|ENT|The Andorian Incident}}
+*{{ss|ENT|Prelude: Discovery}}
+*{{e|ENT|Breaking the Ice}}
+*{{e|ENT|{{ed|Civilization}}}}
+*{{e|ENT|Fortunate Son}}
+*{{e|ENT|Cold Front}}
+*{{e|ENT|Silent Enemy}}
+*{{e|ENT|Dear Doctor}}
+*{{e|ENT|Sleeping Dogs}}
+*{{e|ENT|Shadows of P'Jem}}
+*{{e|ENT|Shuttlepod One}}
+*{{e|ENT|{{ed|Fusion}}}}
+*{{e|ENT|Rogue Planet}}
+*{{e|ENT|Acquisition}}
+*{{e|ENT|{{ed|Oasis}}}}
+2152
+*{{e|ENT|Detained}}
+*{{e|ENT|Vox Sola}}
+*{{e|ENT|Fallen Hero}}
+*{{e|ENT|Desert Crossing}}
+*{{e|ENT|Two Days and Two Nights}}
+*{{en|ENT|Shockwave}}
+*{{e|ENT|{{ed|Carbon Creek}}}}
+*{{e|ENT|{{ed|Minefield}}}}
+*{{e|ENT|Dead Stop}}
+*{{e|ENT|A Night in Sickbay}}
+*{{e|ENT|Marauders}}
+*{{e|ENT|The Seventh}}
+*{{e|ENT|The Communicator}}
+*{{n|ENT|Surak's Soul}}
+*{{e|ENT|{{ed|Singularity}}}}
+*{{e|ENT|Vanishing Point}}
+*{{e|ENT|Precious Cargo}}
+*{{e|ENT|The Catwalk}}
+*{{e|ENT|{{ed|Dawn}}}}
+*{{e|ENT|Stigma}}
+*{{e|ENT|Cease Fire}}
+*{{e|ENT|{{ed|Future Tense}}}}
+*{{e|ENT|{{ed|Canamar}}}}
+*{{e|ENT|The Crossing}}
+*{{e|ENT|Judgment}}
+2153
+*{{e|ENT|{{ed|Horizon}}}}
+*{{e|ENT|The Breach}}
+*{{e|ENT|{{ed|Cogenitor}}}}
+*{{e|ENT|{{ed|Regeneration}}}}
+*{{e|ENT|First Flight}}
+*{{n|ENT|{{nd|Daedalus}}}}
+*{{n|ENT|Daedalus's Children}}
+*{{e|ENT|{{ed|Bounty}}}}
+*{{en|ENT|The Expanse}}
+*{{e|ENT|The Xindi}}
+*{{n|ENT|Last Full Measure}}
+*{{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+*{{e|ENT|{{ed|Extinction}}}}
+*{{e|ENT|{{ed|Rajiin}}}}
+*{{e|ENT|Impulse}}
+*{{e|ENT|{{ed|Exile}}}}
+*{{e|ENT|The Shipment}}
+*{{e|ENT|{{ed|Twilight}}}}
+*{{e|ENT|{{ed|North Star}}}}
+*{{e|ENT|Similitude}}
+*{{e|ENT|{{ed|Carpenter Street}}}}
+*{{e|ENT|Chosen Realm}}
+*{{e|ENT|Proving Ground}}
+*{{e|ENT|Stratagem}}
+*{{e|ENT|{{ed|Harbinger}}}}
+*{{e|ENT|{{ed|Doctor's Orders}}}}
+2154
+*{{e|ENT|Hatchery}}
+*{{e|ENT|{{ed|Azati Prime}}}}
+*{{e|ENT|Damage}}
+*{{e|ENT|The Forgotten}}
+*{{e|ENT|E²}}
+*{{e|ENT|The Council}}
+*{{e|ENT|{{ed|Countdown}}}}
+*{{e|ENT|Zero Hour}}
+*{{e|ENT|Storm Front}}
+*{{e|ENT|Home}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|{{ed|Cold Station 12}}}}
+*{{e|ENT|The Augments}}
+*{{e|ENT|The Forge}}
+*{{e|ENT|Awakening}}
+*{{e|ENT|{{ed|Kir'Shara}}}}
+*{{e|ENT|{{ed|Daedalus}}}}
+*{{e|ENT|Observer Effect}}
+*{{e|ENT|Babel One}}
+*{{e|ENT|United}}
+*{{e|ENT|The Aenar}}
+*{{e|ENT|Affliction}}
+*{{e|ENT|Divergence}}
+*{{e|ENT|Bound}}
+2155
+*{{n|ENT|Rosetta}}
+*{{e|ENT|{{ed|Demons}}}}
+*{{e|ENT|{{ed|Terra Prime}}}}
+*{{n|ENT|The Good That Men Do}}
+*{{n|ENT|{{nd|Kobayashi Maru}}}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2156
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2157
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2158
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2159
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2160
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2162
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2163
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2164
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2165
+*{{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+*{{n|ENT|sub=Rise of the Federation|Live by the Code}}
+2186
+*{{n|ENT|To Brave the Storm}}
+}}
+
+===External link===
+* {{memoryalpha}}
+{{DEFAULTSORT:Tpol}}
+[[Category:Vulcans]]
+[[Category:2088 births]]
+[[Category:V'Shar personnel]]
+[[Category:Vulcan military personnel]]
+[[Category:Vulcan commanders]]
+[[Category:Time travellers]]
+[[Category:Earth Starfleet personnel]]
+[[Category:Starfleet personnel]]
+[[Category:Starfleet personnel (22nd century)]]
+[[Category:Starfleet sciences personnel]]
+[[Category:Starfleet chief science officers]]
+[[Category:Starfleet commanders]]
+[[Category:Starfleet first officers]]
+[[Category:Enterprise (NX-01) personnel]]
+[[Category:Starfleet captains]]
+[[Category:USS Endeavour (NCC-06) personnel]]
+[[Category:Diplomats]]
+[[Category:Federation ambassadors]]

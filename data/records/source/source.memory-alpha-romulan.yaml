@@ -1,0 +1,81 @@
+id: source.memory-alpha-romulan
+type: source
+title: 'Memory Alpha: Romulan'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-romulan
+    revision_id: 3522815
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Romulan
+    url: https://memory-alpha.fandom.com/wiki/Romulan
+    revision_id: 3522815
+    retrieved: '2026-12-01'
+    pageid: 1953
+    timestamp: '2026-10-24T09:06:20Z'
+    categories:
+    - Romulus
+    - Species
+    redirects_from:
+    - Romulan society
+    - Romulan tradition
+    - Species 3783
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Romulan language
+        planet: Romulus, Romulus system
+        quadrant: Beta Quadrant
+    sections:
+    - History
+    - Origins
+    - Relationship with Humans and the Federation
+    - Relationships with other species
+    - Catastrophe and betrayal
+    - Reunification
+    - Mirror universe
+    - Physiology
+    - Society
+    - See also
+    - Culture
+    - Foods and beverages
+    - People
+    - Technology
+    - Appendices
+    - Appearances
+    - Background information
+    - First television appearances
+    - Possibility of Star Trek III inclusion
+    - Next Generation reappearances
+    - Return to films
+    - Further television appearances
+    - Depiction in 2009 film
+    - Discovery and Picard
+    - Reception and trivia
+    - Further reading
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Romulan", revision 3522815
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/romulan.wiki

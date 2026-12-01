@@ -1,0 +1,56 @@
+id: source.memory-alpha-hetemit-ix
+type: source
+title: 'Memory Alpha: Hetemit IX'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-hetemit-ix
+    revision_id: 3522781
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Hetemit IX
+    url: https://memory-alpha.fandom.com/wiki/Hetemit_IX
+    revision_id: 3522781
+    retrieved: '2026-12-01'
+    pageid: 280694
+    timestamp: '2026-10-24T06:13:33Z'
+    categories:
+    - Colonies
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Hetemit IX
+        orbital: Hetemit IX.jpg
+        surface: Hetemit IX surface.jpg
+        class: M
+        type: Planet
+        status: Habitable
+        datestatus: '3196'
+        location: Hetemit system; Alpha Quadrant
+    sections:
+    - Astronomical data
+    - History
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Hetemit IX", revision 3522781
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/hetemit-ix.wiki

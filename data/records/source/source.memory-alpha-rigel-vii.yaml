@@ -1,0 +1,63 @@
+id: source.memory-alpha-rigel-vii
+type: source
+title: 'Memory Alpha: Rigel VII'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-rigel-vii
+    revision_id: 3527093
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Rigel VII
+    url: https://memory-alpha.fandom.com/wiki/Rigel_VII
+    revision_id: 3527093
+    retrieved: '2026-12-01'
+    pageid: 4031
+    timestamp: '2026-11-17T04:56:38Z'
+    categories:
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Rigel VII
+        orbital: Rigel VII graphic.jpg
+        surface: Rigel VII palace.jpg
+        scaption: Kalar palace on Rigel VII
+        type: Planet
+        class: M
+        satellites: One moon; Stecora debris field
+        species: Kalar
+        location: Beta Quadrant
+        status: Habitable
+        datestatus: '3196'
+    sections:
+    - Astronomical data
+    - History
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Rigel VII", revision 3527093
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/rigel-vii.wiki

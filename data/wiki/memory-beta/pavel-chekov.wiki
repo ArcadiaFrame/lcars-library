@@ -1,0 +1,575 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Pavel Chekov", revision 967708. https://memory-beta.fandom.com/wiki/Pavel_Chekov?oldid=967708
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}{{categoried}}{{characterbox
+| Name = Pavel Andreievich Chekov
+| Alias = Pavel Alexandrovitch Chuikov
+| Serial number = 656-5827D
+| Gender = male
+| Species = [[Human]]
+| Born = [[6 March]] [[2245]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Father = [[andrei Chekov|Andrei Dimitrievich Chekov]]
+| Mother = [[larisa Chekov|Larisa Irinova Chekov]]
+| Sibling(s) = none
+| Other Relatives = [[Nina Popov]] {{small|(cousin)}}
+| Marital Status = single
+| Children = [[Kim Chekov]], [[Anton Chekov]]
+| Height = 167.64cm
+| Weight = 70 kg.
+| Eye Color = brown
+| Hair Color = brown
+| Occupation = [[officer]], [[Federation Starfleet]] (retired)
+| PrevAssign = instructor, [[Starfleet Academy]]
+| FinalAssign = [[Starfleet Command]]
+| Rank = [[grand admiral]] (retired)
+| Insignia = [[file:red Flt Adm 2373.png|110px|Uniform collar rank insignia image.]]
+| Caption = [[Commander]] Pavel Chekov in [[2293]].
+| altcaption = [[Ensign]] Pavel Chekov in [[2265]].
+| Image = chekovDC50.jpg
+| altimage = chekov ENT1STADV.jpg
+| Icon1 = {{iconUFP|24th}} {{icon|starfleet 2370s insignia.jpg|Starfleet}}
+| type = fed}}
+'''Pavel Andreievich Chekov''' (Russian: '''Павел Андреевич Чехов''') was a human [[Starfleet]] officer, best known for serving aboard the {{USS|Enterprise|NCC-1701| (NCC-1701)}} and {{USS|Enterprise|NCC-1701-A|-A}} as [[navigator]], [[tactical officer|weapons officer]], and [[chief of security]].
+
+Later in his career, he served as [[first officer]] aboard the {{USS|Excelsior|NCC-2000}} under [[Captain]] [[Hikaru Sulu]], as captain of the {{USS|Potemkin|NCC-1657}}, {{USS|Cydonia}} and {{USS|Undaunted}}, and as [[Commander-in-Chief of the Federation Starfleet]].
+
+==Biography==
+===Early life===
+Pavel Chekov, son of [[Andrei Chekov|Andrei Dimitrievich Chekov]] and [[Larisa Chekov|Larisa Irinova Chekov]], was born in [[Saint Petersburg]], [[Russia]], [[Earth]], on [[6 March]] <ref name="The Kobayashi Alternative">{{g|TOS|The Kobayashi Alternative}}</ref><ref name="Biographies">{{r|TOS|Star Trek II Biographies}}</ref> [[2245]] <ref name="Starship Creator">{{g|ST|Starship Creator}}</ref><ref name="Adonais">{{e|TOS|Who Mourns for Adonais?}}</ref>. He was his parents' first and only child. ({{g|ST|Starship Creator}}; {{n|TOS|{{nd|Future Imperfect}}|sub=The Janus Gate}}; {{e|TOS|Day of the Dove}}) 
+
+Prior to being able to read, Chekov and his family lived on [[Luna]]. ({{n|TOS|The Wounded Sky}})
+
+Pavel's interest in space and alien life-forms began at the age of 6 when he was given his first telescope. ({{n|TOS|Pawns and Symbols}})
+
+Sometime during his childhood, his mother died and he grew up somewhat distant from his father. ({{n|TOS|The Captain's Daughter}})
+
+Chekov played competitive [[hockey]] in high school, making it to the playoffs his junior and senior years, [[2259]] and [[2260]]. He sprained his knee during the '59 game in [[Minsk]], and when sent to the showers early, he accidentally walked into the women's locker room. In the '60 game he competed against a team from [[Kola Peninsula]]. ({{n|TOS|sub=The Janus Gate|Future Imperfect}})
+
+===Starfleet Academy===
+While at the Academy, Chekov entered into a relationship with fellow Russian [[Irina Galliulin]], who was also attending the Academy. Unable to adapt to the rigid structure of the Academy, she dropped out and broke off her relationship with Chekov. ({{e|TOS|The Way to Eden}}) Having moved on to [[Martha Landon|other promising women]], Chekov had once even fallen in love with a [[Melkot]]ian, telepathically-induced [[Sylvia (Tombstone)|illusion]]. "She" left such an impression on him, all his other memories were nearly gone from the experience on Theta Kiokis II. ({{e|TOS|Spectre of the Gun}}) Although Pavel never made it widely known, he admired [[Klingon]] women and found them very attractive. ({{e|TOS|Day of the Dove}}, {{m|TOS|The Final Frontier}})
+
+In [[2264]], Cadet Chekov was assigned to the {{USS|Enterprise|NCC-1701| (NCC-1701)}} to undergo navigation training, while the ''Enterprise'' conducted a three-month voyage around the [[Federation Phalanx]], its first voyage under [[James T. Kirk]]. ({{n|TOS|Enterprise: The First Adventure}})
+
+:''According to the elder [[Spock]] in {{n1|TOS|{{a|Star Trek (2009)|Star Trek}}}}, "In both our histories, the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit. [http://www.startrek.com/database_article/chekov StarTrek.com] states that Chekov was assigned to the Enterprise as [[navigator]] in [[2263]], his first posting.''
+
+When Chekov graduated in [[2266]], he was re-assigned to the ''Enterprise'' as an [[ensign]]. ({{n|TOS|Present Tense|sub=The Janus Gate}})
+
+Chekov's Starfleet serial number was 656-5827D. ({{m|TOS|The Voyage Home}})
+:''According to the [[novel]] ''[[Uhura's Song]]'', Chekov's serial number was SD710-820.''
+
+===USS ''Enterprise'' (NCC-1701)===
+[[file:chekov02.jpg|thumb|[[Ensign]] Chekov in [[2267]].]]
+When Chekov was first assigned to the ''Enterprise'', he was assigned to study in as many areas of starship operations as possible, as is normal with a command track ensign. Chekov spent several months in engineering, as well as the science departments. During [[Khan Noonien Singh]]'s and his crew's takeover of the ''Enterprise'', Chekov led an organized resistance against him. Even as gas filled the engine room, Chekov remained calm and got the others to safety without thinking of himself. Chekov received recommendations from other members of the crew for his actions, even respect from Khan himself. When the [[Augment]]s were exiled to [[Ceti Alpha V]], Chekov led the team that provided the Augments with basic infrastructure. Before he left, Chekov tried to convince [[Marla McGivers]] to reconsider her decision to no avail. Instead he gave her a silver Starfleet pendant from himself and her other friends among the crew. ({{n|TOS|Present Tense|sub=The Janus Gate}}, {{n1|TOS|The Wrath of Khan}}; {{c|TOS|Who's Who in Star Trek, Issue 1}}, {{n|TOS|sub=The Eugenics Wars|To Reign in Hell: The Exile of Khan Noonien Singh}})
+
+Ensign Chekov finally earned the respect and trust of [[Captain]] [[James T. Kirk|Kirk]] in [[2267]], when Chekov was on assignment in the [[auxiliary control room]]. The ''Enterprise'' had become trapped in the gravity well of a [[black hole]], while traveling at warp. While the [[bridge]] crew are disabled, Chekov managed to plot a spiral course out of the gravity well, saving the ''Enterprise''. Captain Kirk temporarily assigned Chekov to the navigator's position. ({{ss|TOS|Indomitable}})
+
+====Mission to Modala====
+Ensign Chekov's first days of bridge duty did not go well as he was rebuked by [[Lieutenant Commander]] [[Montgomery Scott]] for daydreaming while on duty during his first bridge shift. However, [[Lieutenant]] [[Hikaru Sulu]] introduced himself, after his shift was over, for encouragement. This was the beginning of their long-time friendship. ({{c|TOS|sub=The Modala Imperative|A Little Seasoning}})
+
+When the ''Enterprise'' was assigned to perform a follow-up survey to the [[planet]] [[Modala]], and Captain Kirk announced that he wanted Chekov to accompany him. Both [[Commander]] [[Spock]] and [[Doctor]] [[Leonard McCoy]] had concerns about Kirk beaming down with such an inexperienced officer, but Kirk and Chekov beamed down to Modala anyway. Kirk later observed the [[ensign]]'s "hero worship" of him.
+
+On the world's surface, Kirk and Chekov help restore the [[planet]] legitimate government from an usurping force using alien (later revealed to be [[Ferengi]]) weapons. ({{c|TOS|The Modala Imperative}})
+
+Following this mission, Ensign Chekov was permanently assigned to the bridge crew as [[navigator]] and junior [[science officer]] under Commander Spock's tutelage. ({{n|TOS|The Disinherited}})
+
+====Julia Crandall====
+On Chekov's first assignment as permanent navigator, the ''Enterprise'' was charting the unexplored [[Mariotian sector]], when they received a distress call from a unexplored planet. On arrival at the planet, they discovered a large vessel bombarding the [[Harahni]] colony with [[radiation]].
+
+Chekov and Lt. [[Julia Crandall]] transported down to the [[colony]] and learned that the colonists had never tried to adapt local plant life for their needs, and instead tried to recreate their [[homeworld]].
+
+After managing to break through the radiation ship's shields, Kirk and Chekov beamed aboard and found a malfunctioning ark, with dead creatures and plants in its cargo hold, and managed to shut down the ship.
+
+When Crandall decided to remain behind and study the ship, Chekov proposed to Crandall, and they vowed to find each other again. Unfortunately, this never occurred; she died in late [[2290]]. ({{c|TOS|No Compromise}})
+
+====Respected officer====
+[[file:chekovVodka.jpg|thumb|[[Ensign]] Chekov at [[Deep Space Station K-7]].]]
+After being assigned to the bridge, Chekov became a valued member of the crew and built friendships with [[Hikaru Sulu]] and [[Nyota Uhura]], as well as earned the respect of Captain Kirk, Commander Spock and Lt. [[DeSalle]] who were all very pleased with his progress. His reputation grew also with his brand of connecting various items/events with [[Russia|his country]] and referring to those he disliked as "''Cossack.''"
+
+In an attempt to give Chekov all the experience he needed as an officer, Captain Kirk had Chekov assigned to numerous [[landing party|landing parties]] with him, including missions to [[Pollux II]], [[Gamma Hydra IV]], [[Mudd (planet)|Mudd]], [[Triskelion]], and [[Theta Kiokis II]]. ({{e|TOS|Who Mourns for Adonais?|The Deadly Years|I, Mudd|The Gamesters of Triskelion|Catspaw|Spectre of the Gun}})
+
+[[file:chekov-red.jpg|thumb|Chekov, [[Security]] [[Lieutenant]].]]
+By [[2269]], Chekov had progressed so well that he took an interest in security, and began training aboard the ''Enterprise''. After being temporarily re-assigned, his old navigation instructor, Lt. Arex, took his place on the bridge, while Chekov received training at Starfleet Academy's [[Reed Annex]]. When Chekov returned a few months later, he was made temporary [[chief of security]]. (''[[Star Trek: The Animated Series]]''; {{c|TOS|The Mummies of Heitius VII|What Fools These Mortals Be..}}; {{c|TOS|sub={{st|Unlimited}}|Action of the Tiger}}), ({{n|TOS|The Latter Fire}})
+
+:''StarTrek.com gives Chekov's promotion to lieutenant and becoming the refit Enterprise's security chief under [[Will Decker]] as occurring in 2269.''
+
+====Security career====
+When the ''Enterprise'' returned to [[Earth]] at the end of its [[five-year mission]] in [[2270]], Ensign Chekov entered [[Starfleet Security Academy]] in [[Annapolis]] to continue his security training. While there, Pavel studied many subjects, including [[Klingon]] weaponry, such as [[disruptor]]s. Chekov's experience was unique in this regard, as he was the only student on Earth who had ever seen a [[Klingon disruptor]] in operation, during his ''Enterprise'' service. ({{n|TOS|The Lost Years}})
+
+In December [[2271]], Chekov was enjoying dinner with [[Nyota Uhura]], [[Hikaru Sulu]], and Dr. McCoy at [[New Harborplace Restaurant]] in [[Baltimore]], when he was approached by former ''Enterprise'' [[chief medical officer|CMO]], Dr. [[Mark Piper]]. Piper enlisted Chekov to help in a research project at [[Johns Hopkins University]] involving the mitigating effects of a Klingon [[sonic disruptor]] blast.
+
+A few days later, Piper was found murdered by a Klingon disruptor, and Chekov was implicated for the crime. Realizing that he had been framed for the crime and that he had assassins following him, Chekov fled Earth to board the abandoned secondary hull of the ''Enterprise'' along with Sulu and Uhura, who were also being framed for the alleged theft of a [[Romulan]] [[cloaking device]].
+
+It was later revealed by Commander [[Kang]] of the [[Klingon Defense Force]] that Chekov, Sulu, and Uhura had been framed as part of a conspiracy between the Klingons and the Romulans to start a war with the Federation. The real perpetrators, [[Commodore]] [[Adam Willis]] and [[Jackson Kahle]], were arrested and charged with murder, attempted murder, theft of restricted technology, and high treason.
+
+Following this incident Chekov was promoted to full [[Lieutenant]] and was offered the position of Chief of Security aboard the ''Enterprise'', once the [[refit]] was completed. ({{n|TOS|Traitor Winds}})
+
+===Second five-year mission===
+In [[2273]], shortly after the launch of the [[refit]]ted ''Enterprise'', Chekov took the opportunity to tell the story of his [[Kobayashi Maru scenario|''Kobayashi Maru'' test]] to Kirk, McCoy, Scotty and Sulu while they were stranded aboard a drifting [[shuttlecraft]] following an accident. ({{n|TOS|The Kobayashi Maru}}) When a child was killed by a [[plasma grenade]] during a fight between Klingons and an ''Enterprise'' [[landing party]] on [[Cragon V]], [[Weyland]], the omnipotent ruler of the [[planet]], punished Kirk by sending Chekov, Scotty and Sulu back in [[time]]. Chekov found himself in [[Stalingrad]] in [[1942]] during the great [[Battle of Stalingrad|battle]] in the [[city]]. He was incarcerated in a [[Germany|German]] [[prison]] camp, where his cellmate was [[John Kirk]], an ancestor of James T. Kirk. Chekov and Kirk escaped together and made their way to [[Moscow]], where Chekov was inducted into the Russian Army and joined a [[Red Guard]] pilot squadron. While protecting a [[transport]] piloted by Kirk from German planes, Chekov lost a wing and bailed out into the [[Baltic Sea]], but was returned to the 23rd century by Weyland. ({{n|TOS|Home Is the Hunter}})
+[[file:chekovDD33.jpg|thumb|Chekov in 2278.]]
+
+Following the end of the second five-year mission in [[2278]], Chekov was promoted to full [[Commander]] and accepted a position as [[first officer]] aboard the {{USS|Reliant|NCC-1864}}, but the offer evidently fell through. ({{n|TOS|Deep Domain|{{nd|Rules of Engagement}}}}, {{c|Star Trek: Untold Voyages|{{cd|Odyssey's End}}}})
+
+====Belle Terre====
+When Admiral Kirk volunteered the ''Enterprise'' to lead the colonization mission to [[Belle Terre]] in [[2279]], Chekov readily accepted his old post as Chief of Security for the mission. ({{n|TOS|Wagon Train to the Stars|sub={{st|New Earth}}}})
+
+During the expedition, the post of first officer of the ''Reliant'' opened up once more, and this time, Chekov received the position. ({{n|TOS|The Flaming Arrow|sub={{st|New Earth}}}})
+
+===Aboard the USS ''Reliant''===
+Commander Chekov signed aboard the ''Reliant'' as [[first officer]] in [[2280]], and developed a good working relationship with his new captain, [[Clark Terrell]].
+
+:''StarTrek.com gives the date of Chekov's Reliant assignment as [[2277]].''
+
+A few months later, the ''Reliant'' proceeded to the planet [[Halka]] after learning that they had been attacked by the [[Orion]]s. Chekov led a landing party to the surface and learned that a local boy named [[Lojur]] took up arms against the Orions, and was subsequently banned from his village by the Elders. Chekov took pity on the boy and beamed him aboard the ''Reliant''. ({{n|TLE|The Sundered}})
+
+In [[2282]], Chekov and the ''Reliant'' were assigned to the planet [[Mestiko]] to help monitor elections. ({{Eb|TOS|The Darkness Drops Again}})
+
+Later in 2282, Chekov, Captain Terrell and several ''Reliant'' crewmembers crashed the [[shuttlecraft]] {{ship||Kepler|NCC-1864/05| (NCC-1864/05)}} on a [[Gorn]] [[planetoid]]. After some misunderstandings, the crew of the ''Kepler'' was able to get rescued by the local Gorn garrison. ({{c|ST|sub=Alien Spotlight|{{a|Alien Spotlight: The Gorn|The Gorn}}}})
+
+In [[2284]], the ''Reliant'' was detached from active service and assigned to assist Dr. [[Carol Marcus]] and her [[Project Genesis]] team find a suitable uninhabited planet for testing. In [[2285]], Terrell and Chekov beamed down to a planet they believed to be [[Ceti Alpha VI]]. When they discovered [[Khan Noonien Singh]] and his followers, they discovered that they were, in fact, on [[Ceti Alpha V]], and that Ceti Alpha VI had been destroyed.
+
+Using Terrell and Chekov, Khan took control of the ''Reliant'', marooned it's crew and stole the [[Genesis Device]]. Although Terrell was later killed, Chekov was rescued by his old comrades from the ''Enterprise'', and returned to duty aboard his old ship. Chekov manned the weapons console and fired the torpedo that destroyed his old ship, defeating Khan. ({{mnc|TOS|The Wrath of Khan}}; {{rpg|WizKids|{{st|Attack Wing}}}})
+
+In [[2286]], Chekov and his ''Enterprise'' crewmates were charged and cleared of the theft of the ''Enterprise'' (events that had occurred in [[2285]]). ({{mnc|TOS|The Voyage Home}}; {{web|ST|StarTrek.com}})
+
+===Aboard the USS ''Enterprise'' (NCC-1701-A)===
+[[File:power pack ejected.jpg|thumb|Commander Chekov joined the ''Enterprise''-A crew in [[2286]].]]
+
+When the ''Enterprise''-A was launched in 2286, Commander Chekov resumed his old duty-post as Chief of Security. ({{n1|TOS|The Voyage Home}})
+
+Later that year, Chekov attended Ensign [[Konom]]'s bachelor party, where he spiked the fruit punch with some [[vodka]]. He then attended Konom's and Ensign [[Nancy Bryce]]'s wedding. When Sulu caught the wedding bouquet, Chekov told [[M'Ress]] about the "Russian" tradition that, when someone catches the bouquet, they might get married. When Sulu left, Chekov told M'Ress that Sulu was inscrutable. Chekov was on the bridge when the crew started to experience hallucinations being created by Lt. [[Castille]], receiving reports about a three-headed dog, etc. ({{c|TOS|sub=Who Killed Captain Kirk?|Aspiring to be Angels|Haunted Honeymoon}})
+
+During the priority situation on [[Nimbus III]] in [[2287]], Chekov had a first-hand taste in the responsibility of being a [[commanding officer]]. Even though his ruse to distract [[Sybok]] from Kirk's [[landing party]] failed, Pavel benefited from the experience. ({{m|TOS|The Final Frontier}}) 
+
+====Peacekeeper====
+In [[2290]], Commander Chekov and Captain [[Montgomery Scott]] were assigned to the {{class|Miranda}} {{USS|Pacific}} to prepare to test a new [[protomatter]] weapon, which was to be tested on an asteroid, while the ''Enterprise'' observed.
+
+When the ''Pacific'' fired the protomatter device at the asteroid, the ''Pacific'' was transported over 30,000 light years away. Scott and Chekov discovered that the weapon and the ''Pacific'' were tampered with by group that called themselves the [[Aegis]], who were rebel supervisors, like [[Gary Seven]]. They demanded that Chekov and Scott conduct repairs on the ship.
+
+The ''Enterprise'' managed to track down the ''Pacific'' with [[Gary Seven]]'s assistance. The ''Pacific'' was then destroyed in battle, but Scotty saved the crew by jury-rigging the vessel's [[transporter]]. ({{c|TOS|The Peacekeeper}})
+
+===Temporary assignment to ''Excelsior''===
+When Commander Sulu was promoted to Captain and given command of the {{USS|Excelsior|NCC-2000}} in early [[2290]], he requested that Chekov come aboard as first officer, but Chekov did not accept this position until near the end of the year.
+
+Before leaving [[Deep Space 3]], both the ''Excelsior'' and the base were attacked by the [[Anjiri-Nykuss]], who captured six crewmembers, including Chekov. The ''Excelsior'' set off in pursuit, and discovered that the Anjiri-Nykuss's recent hostile actions were due to incubation problems and internal conflict. Chekov was eventually rescued, but decided to decline Sulu's offer to continue serving as first officer. Chekov returned to the ''Enterprise''-A as second officer and Chief of Security. ({{n|sub={{st|The Captain's Table}}|War Dragons}})
+
+===Mission to Sanctuary===
+When the ''Enterprise'' finally returned to Earth in [[2293]] for decommissioning, Chekov started teaching at Starfleet Academy. However, this post was short-lived when, a few months later, he joined Captains Kirk and Scott on a colonization mission to the planet [[Sanctuary (colony)|Sanctuary]] in the [[Besar system]] along with Kirk's nephews, [[Alexander Kirk|Alexander]] and [[Julius Kirk|Julius]].
+
+On the planet, Chekov helped Kirk uncover a secret [[Falorian]] base on the planet, which was part of a plan to retake their homeworld [[Huan]]. While exploring the Falorian base, Chekov discovered a nano-virus that would render all dilithium inert, and would have created [[warp core]] breaches in all infected vessels. With the help of their former colleagues Spock, McCoy, and Uhura, as well as with Klingon aid, they managed to destroy the virus and stop the invasion of Huan. ({{n|TOS|The Last Roundup}})
+
+===Sidetracked: Those Believed Lost===
+At the end of the Sanctuary affair, Sulu offered Chekov the chance to replace the ''Excelsior''{{'}}s soon-to-be-departing first officer, but Chekov refused, feeling he was in line for a command of his own. In the meantime, he returned to teaching at the Academy, and other shore duties in Starfleet's [[San Francisco]] complex. He joined Kirk and Scott for the launch ceremony of the {{USS|Enterprise|NCC-1701-B|-B}} from the [[San Francisco Fleet Yards]], which some in Starfleet Command had played up for its symbolism in "passing the torch" to a new generation of men and ships. 
+
+Unfortunately, the fitting-out of the ''Enterprise''-B was behind schedule, with key systems still offline and key personnel not yet aboard. However, since the launch ceremony was supposed to merely consist of a short trip around the solar system, these systems and people were not considered vital, and the ''Enterprise-B''{{'}}s young captain, [[John Harriman]], succumbed to pressure not to delay the press- and dignitary-laden launch ceremony. 
+
+This proved to be a tragic error, when, during the mission, the ''Enterprise'' received a distress call from two Federation freighters, the {{pre|SS|Lakul}} and {{pre|SS|Robert Fox}}, both containing [[El-Aurian]] refugees, caught in the phenomenon known as the [[Nexus]]. When the ''Enterprise''-B arrived to rescue survivors from the freighters, Chekov had to draft the journalists as makeshift medical staff to treat them, as the medical staff was one of those not yet aboard. During the successful attempt to leave the Nexus, Captain Kirk was believed killed. The loss of his longtime commander, mentor, and friend was a severe blow to Chekov. ({{mnc|TNG|Generations}})
+
+A second tragedy came a year later with news of the (apparent) death of his "niece," Ensign [[Demora Sulu]] of the ''Enterprise''-B. Chekov blamed Harriman for this death too, and sucker-punched him at Demora's [[funeral|memorial service]]. Starfleet Command considered the circumstances, and Chekov was allowed to avoid a court-martial by giving a formal and public apology to Captain Harriman. Subsequent events also revealed that Demora Sulu was not, in fact, dead. However, this incident was a black mark that sank any chance he had of gaining a captaincy at this time. ({{n|TOS|The Captain's Daughter}})
+
+===The USS ''Excelsior''===
+After a few years cooling his heels, the job of first officer on the ''Excelsior'' opened up again. This time Chekov accepted Sulu's offer and by [[2295]] he was a key member of Captain Sulu's team on the ''Excelsior''. ({{n|TOS|Excelsior: Forged in Fire}} and {{n|TLE|The Sundered}})
+
+===Later career===
+[[file:captain Pavel Chekov.jpg|thumb|left|[[Captain]] Chekov.]]
+After serving for many years as first officer aboard the ''Excelsior'', he was promoted to captain and assumed command of the {{USS|Undaunted}}. On one of his assignments on the ''Undaunted'', Chekov made [[first contact]] with an enigmatic race known as the [[Watraii]], who hid their true visages behind masks. The contact was brief as the Watraii had little or no interest in contact with other species. However, this brief contact was sufficient for Chekov to be Starfleet's only "expert" on the Watraii when they started a war of extermination against the [[Romulan Star Empire]] in [[2377]]. ({{n|TOS|{{nd|Exodus}}|sub=Vulcan's Soul}})
+
+Chekov later went on to command the starships {{USS|Potemkin|NCC-1657}} and {{USS|Cydonia}}. He eventually served as [[Commander-in-Chief of the Federation Starfleet|Starfleet C-in-C]] for a time. ({{n|ST|{{nd|Federation}}|The Return}})
+
+By the time of the [[Dominion War]], Chekov served as an [[Admiral]] and an instructor at [[Starfleet Academy]]. With the onset of the war, Chekov was instructed to accelerate his students' lessons, focusing primarily on tactical and battle strategies. After the war, Chekov was given a desk job at [[Starfleet Command]]. ({{n|TOS|{{nd|Exodus}}|sub=Vulcan's Soul}})
+
+Later in the [[2370s]], Chekov had reached the rank of [[grand admiral]], and was considered the foremost authority of Starfleet. In [[2375]], [[Jean-Luc Picard]] felt very strongly in his opposition to Starfleet orders to allow the [[Ferengi]] to donate [[sensor]] technology to the [[planet]] [[Halka]]n—so much so, in fact, as to feel that he would even object to Grand Admiral Chekov's orders if they had indeed been the orders that put him at odds with [[Captain]] [[Christine MacDonald]] in that situation. ({{n|TOS|{{nd|Preserver}}}})
+
+When the Watraii declared a war of extermination against the Romulans in 2377, Chekov was recruited by his old ''Enterprise'' shipmate, Admiral [[Nyota Uhura|Uhura]], who was now the head of [[Starfleet Intelligence]], for an unsanctioned mission into Watraii space onboard the {{USS|Alliance|24th century}}, commanded by another old ''Enterprise'' shipmate, Captain [[Saavik]]. Also along for the mission was another old shipmate from the ''Enterprise'', Saavik's husband, [[Ambassador]] [[Spock]].
+
+The confrontation with the Watraii ended in a stalemate after Spock and the [[Romulan]] named [[Ruanek]] managed to steal a key piece of technology from the lead Watraii vessel. When the Watraii beamed somebody to the ''Alliance'' to retrieve their technology, Chekov struggled with him in an attempt to stop him. When the Watraii attempted to beam their man back, Chekov was caught in the [[transporter]]'s energies and was believed to have been killed. ({{n|TOS|{{nd|Exodus}}|sub=Vulcan's Soul}})
+
+Two months later, Admiral Uhura received word that Chekov was alive and being held on the Watraii homeworld. Uhura arranged another covert mission for Captain Saavik and the ''Alliance'', this time to rescue Admiral Chekov. The ''Alliance'' successfully infiltrated Watraii space, and a rescue team consisting of Spock, Ruanek, Captain [[Montgomery Scott]], and [[Lieutenant Commander]] [[Data]] of the {{USS|Enterprise|NCC-1701-E|-E}} successfully retrieved Chekov from his Watraii captors. 
+
+Following his rescue, Chekov announced that he was now retired from Starfleet, and was looking forward to returning home. ({{n|TOS|sub=Vulcan's Soul|{{dis1|Exiles|Vulcan's Soul}}}})
+
+Information obtained from the future indicated that Chekov eventually served as [[Federation President]], but the information was unspecific as to the date. ({{ss|TOS|One Last Adventure}})
+
+==Legacy==
+A statue of Chekov was sited in the grounds of Starfleet Academy. ({{n|DS9|sub=Millennium|The Fall of Terok Nor}})
+
+When {{dis|Nero|Romulan}} and [[Ambassador]] [[Spock]] were sent back to the [[23rd century]], causing what was called the [[Kelvin timeline]] after Nero's assault of the {{uSS|Kelvin|NCC-0514}}, a photo of Chekov and [[uSS Enterprise (NCC-1701-A) personnel|Spock's crewmates]] aboard the {{uSS|Enterprise|NCC-1701-A|-A}} was among the personal effects bequeathed to the alternate {{kt|Spock}} after Ambassador Spock passed away in the [[year]] [[2263]]. ({{m|TOS|Beyond}})
+
+Chekov had a son named [[Anton Chekov|Anton]], who by [[2401]] was the [[President of the United Federation of Planets]]. ({{e|PIC|{{ed|The Last Generation}}}})
+
+==Starfleet service record==
+{| class="chart"
+! location
+! assignment
+! dates
+! rank or rate
+! assignment insignia
+! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || [[2263]]-[[2267]] || [[cadet]] || align="center" | [[file:starfleet base insignia.jpg|30px|Assignment patch.]] || [[file:2250s cadet sleeve.png|110px|Uniform sleeve.]]
+|-
+| {{USS|Enterprise|NCC-1701}} || [[navigator]] || [[2267]]-[[2269]] || [[ensign]] || align="center" | [[file:enterprise cmd insignia.jpg|30px|Assignment patch.]] || [[file:2250s conn sleeve.png|110px|Sleeve rank.]]
+|-
+| [[Starfleet Security School]] || student [[officer]] || [[2270]]-[[2273]] || [[cadet]]-[[lieutenant]] || rowspan="2" align="center" | [[file:enterprise 2270s gray insignia.jpg|38px|Assignment patch.]] || rowspan="2" | [[file:2270s sec lt.png|110px|Sleeve rank.]]
+|-
+| rowspan="2" | {{USS|Enterprise|NCC-1701}} || rowspan="2" | [[security chief]] / [[tactical officer]] || rowspan="2" | [[2273]]-[[2279]] || rowspan="2" | [[lieutenant]]
+|-
+| rowspan="11" align="center" | [[file:starfleet 2280s insignia.jpg|80px|Assignment patch.]] ||[[file:2270s-2350 service lt.png|110px|Shoulder strap rank.]]
+|-
+| rowspan="2" | {{USS|Reliant|NCC-1864}} || rowspan="2" | [[first officer]] / [[tactical officer]] || [[2279]]-[[2280]] || [[lieutenant commander]] || [[file:2285 Lt Cmdr Ep Grey.png|110px|Shoulder strap rank.]]
+|-
+| [[2280]]-[[2285]] || rowspan="6" | [[commander]] || rowspan="5" | [[file:rank starfleet 2270s-2350s sciences-operations commander shoulder.png|110px|Shoulder strap rank.]]
+|-
+| {{USS|Enterprise|NCC-1701}} || acting [[Science officer]] || 2285 
+|-
+| {{USS|Excelsior|NCC-2000}} || rowspan="2" | [[security chief]] / [[tactical officer]] || [[2285]]
+|-
+| {{USS|Enterprise|NCC-1701-A|-A}} || [[2286]]-[[2293]]
+|-
+| [[Starfleet Academy]] || [[instructor]] || [[2293]]
+|-
+| {{USS|Excelsior|NCC-2000}} || [[first officer]] || [[2290s]] || [[file:tWOK commander.png|110px|Shoulder strap rank.]]
+|-
+| {{USS|Undaunted}} || rowspan="3" | [[commanding officer]] || rowspan="3" | || rowspan="3" | [[captain]] || rowspan="3" | [[file:2285 Capt Ep Whi.png|110px|Shoulder strap rank.]]
+|-
+| {{USS|Potemkin|NCC-1657}}
+|-
+| {{USS|Cydonia}}
+|-
+| [[Starfleet Command]] || [[Commander-in-Chief of the Federation Starfleet|commander-in-chief]] || c.[[2360s]] || rowspan="2" | [[admiral]] || align="center" | [[file:starfleet 2360s insignia.jpg|40px|Assignment badge.]] || [[file:Adm 2364.png|110px|Uniform collar insignia.]]
+|-
+| [[Starfleet Academy]] || [[instructor]] || until [[2375]] || rowspan="2" align="center" | [[file:starfleet 2370s insignia.jpg|40px|Assignment badge.]] ||[[file:Red Adm 2373.png|110px|Uniform collar insignia.]]
+|-
+| [[Starfleet Command]] || [[flag officer]] || [[2375]]-[[2377]] || [[grand admiral]] || [[file:Red Flt Adm 2373.png|110px|Uniform collar insignia.]]
+|}
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+{{uSS Enterprise (NCC-1701) security personnel}}
+{{uSS Reliant personnel}}
+{{hMS Bounty personnel}}
+{{uSS Enterprise (NCC-1701-A) personnel}}
+{{uSS Potemkin personnel}}
+{{starfleet commanders in chief}}
+{{starfleet Command personnel}}
+{{uESS Enterprise personnel}}
+}}
+
+===Background===
+* There is no known Starfleet insignia for grand admiral in the era at which Chekov held that rank, but since that rank has shared a historical equivalency with fleet admiral, the fleet admiral uniform rank will be shown for Chekov for the purposes of this wiki.
+* {{g|TOS|The Kobayashi Alternative}} and {{r|TOS|Star Trek II Biographies}} provided a birth day of [[6 March]], though with varying years not aligned with the later timeline established in ''[[Star Trek Chronology]]''. The year was implied in {{e|TOS|Who Mourns for Adonais?}} and explicitly cited in {{g|ST|Starship Creator}}.
+
+===Appearances===
+{{scroll box|
+* {{stt}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+;[[2266]]
+:* {{n|TOS|The Kobayashi Maru}} (Chapter 4)
+:* {{n|TOS|Present Tense}}
+:* {{n|TOS|{{nd|Future Imperfect}}}}
+:* {{n|TOS|{{nd|Past Prologue}}}}
+;[[2267]]
+:* {{n|TOS|Web of the Romulans}}
+:* {{ss|TOS|Indomitable}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Apple}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{e|TOS|The Trouble with Tribbles}}
+:* {{en|DS9|Trials and Tribble-ations}}
+:* {{e|TOS|Bread and Circuses}}
+:* {{n|TOS|Twilight's End}}
+:* {{e|TOS|Journey to Babel}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+;[[2268]]
+:* {{e|TOS|A Private Little War}}
+:* {{e|TOS|The Gamesters of Triskelion}}
+:* {{e|TOS|Obsession}}
+:* {{n|TOS|Treaty's Law}}
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{e|TOS|A Piece of the Action}}
+:* {{e|TOS|By Any Other Name}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Patterns of Force}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Spectre of the Gun}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{e|TOS|The Paradise Syndrome}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There In Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{n|TOS|First Frontier}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|The Mark of Gideon}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|The Way to Eden}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+;[[2270]]
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+;[[2271]]
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+;[[2272]]
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+;[[2273]]
+:* {{m|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+;[[2274]]
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+;[[2275]]
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+;[[2276]]
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+;[[2278]]
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+;[[2279]]
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+;[[2280]]
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+;[[2281]]
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+;[[2284]]
+:* {{n|TOS|Strangers from the Sky}}
+;[[2285]]
+:* {{n|TOS|Time for Yesterday}}
+:* {{m|TOS|The Wrath of Khan}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{m|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|Around the Clock}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+;[[2286]]
+:* {{m|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Paradise Lost!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Devil Down Below!}}
+:* {{c|TOS|Getaway}}
+:* {{c|TOS|Idol Threats}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Aspiring to be Angels}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+;[[2287]]
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{m|TOS|The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Homeworld}}}}
+:* {{c|TOS|The Return!}}
+:* {{c|TOS|The Sentence}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Fast Friends}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|Going, Going...}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+;[[2288]]
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Great Expectations!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|God's Gauntlet}}
+:* {{c|TOS|{{cd|The Last Stand}}}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{n1|SA|{{nd|Starfleet Academy}}}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|Echoes of Yesterday}}
+:* {{c|TOS|Debt of Honor}}
+:* {{c|TOS|{{cd|Veritas}}}}
+;[[2293]]
+:* {{m|TOS|The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Sarek}}}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+:* {{n|TOS|War Dragons}}
+:* {{m|TOS|Generations}}
+;[[2295]]
+:* {{n|ST|Excelsior: Forged in Fire}}
+;[[2298]]
+:* {{n|TLE|The Sundered}}
+;[[2377]]
+:* {{n|ST|{{nd|Exodus}}}}
+:* {{n|ST|{{dis1|Exiles|Vulcan's Soul}}}}
+:* {{n|ST|Epiphany}}
+}}
+
+===References===
+<references />
+
+===External links===
+:* {{memoryalpha}}
+
+{{DEFAULTSORT:Chekov, Pavel Andreievich}}
+[[category:humans]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet cadets]]
+[[category:starfleet ensigns]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[category:starfleet admirals]]
+[[category:starfleet navigators]]
+[[category:starfleet security chiefs]]
+[[category:starfleet security officers]]
+[[category:starfleet security personnel]]
+[[category:starfleet tactical personnel]]
+[[category:starfleet tactical officers]]
+[[category:starfleet first officers]]
+[[category:starfleet commanders in chief]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:uSS Reliant personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Excelsior personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:starfleet Command personnel]]
+[[category:starfleet Academy personnel]]
+[[category:time travellers]]
+[[category:2245 births]]
+[[category:humans (23rd century)]]
+[[category:humans (24th century)]]
