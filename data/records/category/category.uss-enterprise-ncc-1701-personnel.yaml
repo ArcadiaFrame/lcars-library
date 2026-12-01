@@ -1,0 +1,19 @@
+id: category.uss-enterprise-ncc-1701-personnel
+type: category
+title: USS Enterprise (NCC-1701) personnel
+summary: Served aboard the Constitution-class Enterprise. Nested under Starfleet personnel. Sample category.
+placeholder: true
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: computed
+  applies_to: [person]
+  parents: [category.starfleet-personnel]
+  rule: { type: person, field: /service_record/*/unit, equals: ship.enterprise-ncc-1701 }
+  wiki:
+    - { site: memory-alpha, name: USS Enterprise (NCC-1701) personnel }
+    - { site: memory-beta, name: USS Enterprise (NCC-1701) personnel }

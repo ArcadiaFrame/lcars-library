@@ -1,0 +1,13 @@
+# expect: does not match
+id: person.category-not-category
+type: person
+title: Bad category
+categories: [org.starfleet]
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-gary-mitchell }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  name: { full: Bad category }

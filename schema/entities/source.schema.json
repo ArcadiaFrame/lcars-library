@@ -132,6 +132,54 @@
             "retrieved": {
               "type": "string",
               "format": "date"
+            },
+            "pageid": {
+              "type": "integer"
+            },
+            "timestamp": {
+              "type": "string",
+              "description": "When the imported revision was saved on the wiki (ISO 8601)."
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Wiki categories on the page at that revision, without the 'Category:' prefix."
+            },
+            "redirects_from": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Wiki titles that redirect here. They become aliases."
+            },
+            "disambiguation": {
+              "type": "boolean",
+              "description": "true = the page is a wiki disambiguation page."
+            },
+            "infobox": {
+              "type": "object",
+              "properties": {
+                "template": {
+                  "type": "string"
+                },
+                "fields": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                }
+              },
+              "additionalProperties": false,
+              "description": "The page's infobox as plain text, field by field, before mapping."
+            },
+            "sections": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Section headings, so facts can cite a section."
             }
           },
           "additionalProperties": false,
@@ -156,6 +204,23 @@
             },
             "verified": {
               "type": "boolean"
+            },
+            "terms": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "attribution",
+                  "non-commercial",
+                  "share-alike",
+                  "personal-use-only"
+                ]
+              },
+              "uniqueItems": true,
+              "description": "What the licence asks of us. The importer applies the union of every term found."
+            },
+            "verified_from": {
+              "type": "string",
+              "description": "Where it was verified, e.g. the copyright page and its revision id."
             }
           },
           "additionalProperties": false,

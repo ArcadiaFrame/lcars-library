@@ -100,6 +100,9 @@ In the Carrington reality he was saved.
 | Source | `source.` | What facts cite: episode, film, novel, STA book, wiki page (+ revision id), Carrington chapter, campaign session, chat session. Holds **licence** and **handling**. |
 | Organization | `org.` | Kind, parent (tagged, so Section 31 → Temporal Investigations can change over time), founded, leaders, dated history. *Added in Phase 1.* |
 | Ship class | `class.` | Based-on class, role, mission parameters, lead ship, features, STA block. *Added in Phase 1.* |
+| Category | `category.` | Wiki category / Kanka tag; nests; hand or computed. *Added with spec 06.* |
+| Disambiguation | `disambig.` | One term, several records, each with a gloss. *Added with spec 06.* |
+| Wiki import | `import.` | Candidate facts from one wiki page revision, waiting for review. *Added with spec 07.* |
 | Ruling | `ruling.` | Arcadia's adjudication: subjects, conflict, decision, required `change` for adapt, reasons, the AI suggestion, date, and which source revisions to watch. |
 
 References to types that get schemas later (region, planet, station, era, timeline, session, tech, phenomenon, language...) are allowed now as **stubs**: the validator warns but doesn't fail. They become errors once that type has a schema.

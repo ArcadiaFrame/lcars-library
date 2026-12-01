@@ -22,6 +22,22 @@
       },
       "uniqueItems": true
     },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^category\\.[a-z0-9][a-z0-9-]*$"
+      },
+      "uniqueItems": true,
+      "description": "Hand-assigned categories (category.* records). Computed categories (e.g. '2265 deaths') are added by the build, not written here. See docs/spec/06-wiki-structure.md."
+    },
+    "see_also": {
+      "type": "array",
+      "items": {
+        "$ref": "ref.schema.json"
+      },
+      "description": "Curated 'See also' links, shown at the foot of the article. Backlinks are computed and need no entry here."
+    },
     "summary": {
       "type": "string",
       "description": "One or two sentences for cards and search results."

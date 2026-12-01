@@ -1,0 +1,15 @@
+id: category.carrington-divergences
+type: category
+title: Carrington divergences
+summary: Where Carrington parts from Prime. Maintenance-style list, filled from rulings. Sample category.
+placeholder: true
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  kind: computed
+  applies_to: [event, ruling]
+  rule: { type: event, field: /kind, equals: divergence }

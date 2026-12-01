@@ -1,0 +1,130 @@
+# How each record type is shown (spec 06). The wiki half (infobox, article
+# sections, categories) and the 5e.tools half (compendium columns, filters,
+# card) are both driven from here, so the web app (Phase 2/4) needs no
+# per-type code. Field paths are JSON Pointers into a record's EFFECTIVE data
+# (record data overlaid with the facts that apply to the viewer's continuity,
+# date and visibility; spec 01).
+#
+# Filter kinds: enum (pick values), ref (pick records), range (numbers/years),
+# era (data/vocab/eras.yaml), tag (one of the five tags), bool.
+# Every type gets the five tag filters (status, source kind, continuity,
+# era/date, visibility) for free; only type-specific ones are listed.
+# [Proposed] Arcadia to review labels and order.
+
+common:
+  filters:
+    - { key: status,     label: Status,     kind: tag }
+    - { key: continuity, label: Continuity, kind: tag }
+    - { key: era,        label: Era,        kind: era }
+    - { key: source,     label: Source,     kind: tag, note: "by source kind: screen, novel, STA book, chapter..." }
+    - { key: category,   label: Category,   kind: ref, of: category }
+  article_footer: [see_also, backlinks, categories, sources, attribution]
+
+person:
+  infobox:
+    - { label: Species,      path: /species }
+    - { label: Born,         path: /born }
+    - { label: Died,         path: /died }
+    - { label: Rank,         from: service_record, pick: latest, field: rank }
+    - { label: Post,         from: service_record, pick: latest, field: post }
+    - { label: Assignment,   from: service_record, pick: latest, field: unit }
+    - { label: Affiliation,  path: /affiliations }
+    - { label: Family,       relations: [parent-of, sibling-of, married, bonded] }
+  sections: [Early life, Career, Personal life, Alternate continuities, Appendices]
+  compendium:
+    columns: [title, /species, rank, assignment, status, continuity]
+    filters:
+      - { key: species,     label: Species,     kind: ref,  path: /species, of: species }
+      - { key: affiliation, label: Affiliation, kind: ref,  path: /affiliations, of: organization }
+      - { key: unit,        label: Served aboard, kind: ref, path: /service_record/*/unit }
+      - { key: rank,        label: Rank,        kind: enum, path: /service_record/*/rank }
+      - { key: alive,       label: Alive in era, kind: bool, note: computed from born/died and the era filter }
+      - { key: sta,         label: Has STA block, kind: bool, path: /sta }
+    card: { title: title, subtitle: "/species · rank", body: summary, statblock: /sta }
+
+species:
+  infobox:
+    - { label: Homeworld,  path: /homeworld }
+    - { label: Telepathy,  path: /telepathy }
+    - { label: Lifespan,   path: /lifespan_years }
+    - { label: Related,    path: /related_species }
+  compendium:
+    columns: [title, /homeworld, /telepathy, status]
+    filters:
+      - { key: telepathy, label: Telepathy, kind: enum, path: /telepathy }
+      - { key: edition,   label: STA edition, kind: enum, path: /sta/*/edition }
+    card: { title: title, body: summary, statblock: /sta }
+
+ship:
+  infobox:
+    - { label: Registry,  path: /registry }
+    - { label: Class,     path: /class }
+    - { label: Operator,  path: /operator }
+    - { label: Launched,  path: /launched }
+    - { label: Commanding officers, path: /commanding_officers }
+    - { label: Fate,      path: /fate }
+  compendium:
+    columns: [title, /registry, /class, /operator, status, continuity]
+    filters:
+      - { key: class,    label: Class,    kind: ref, path: /class, of: ship-class }
+      - { key: operator, label: Operator, kind: ref, path: /operator }
+      - { key: scale,    label: STA scale, kind: range, path: /sta/scale }
+    card: { title: title, subtitle: "/registry · /class", statblock: /sta }
+
+ship-class:
+  compendium:
+    columns: [title, status, continuity]
+    card: { title: title, body: summary, statblock: /sta }
+
+organization:
+  infobox:
+    - { label: Kind,         path: /kind }
+    - { label: Parent,       path: /parent }
+    - { label: Founded,      path: /founded }
+    - { label: Headquarters, path: /headquarters }
+    - { label: Leaders,      path: /leaders }
+  tree: { parent: /parent, note: "Kanka-style nesting: Starfleet > Starfleet Intelligence > Section 31 > the three Investigations" }
+  compendium:
+    columns: [title, /kind, /parent, status]
+    filters:
+      - { key: kind, label: Kind, kind: enum, path: /kind }
+
+star-system:
+  infobox:
+    - { label: Designations, path: /designations }
+    - { label: Region,  path: /region }
+    - { label: Quadrant, path: /quadrant }
+    - { label: Stars,   path: /stars }
+  tree: { parent: /region, note: "Kanka-style nesting: quadrant > region > sector > system > planet" }
+  compendium:
+    columns: [title, /quadrant, /region, status]
+    filters:
+      - { key: quadrant, label: Quadrant, kind: enum, path: /quadrant }
+
+event:
+  infobox:
+    - { label: When, path: /when }
+    - { label: Where, path: /where }
+    - { label: Participants, path: /participants }
+  timeline: { date: /when, lane: continuity, note: "Chronometrics draws events per continuity branch; divergence events join two lanes" }
+
+mission-brief:
+  compendium:
+    columns: [title, /edition, /origin, status]
+    filters:
+      - { key: edition, label: STA edition, kind: enum, path: /edition }
+      - { key: origin,  label: Origin,      kind: enum, path: /origin }
+
+award:
+  compendium:
+    columns: [title, /kind, /awarded_by, status]
+
+publication:
+  compendium:
+    columns: [title, /field, /authors, status]
+
+category:
+  tree: { parent: /parents }
+
+disambiguation:
+  note: Shown as a chooser when a search or [[link]] matches its term.

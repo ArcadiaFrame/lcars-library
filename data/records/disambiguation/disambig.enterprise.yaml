@@ -1,0 +1,16 @@
+id: disambig.enterprise
+type: disambiguation
+title: Enterprise (disambiguation)
+summary: Searching "Enterprise" offers a chooser. Sample; Kelvin and later ships are stubs until imported.
+placeholder: true
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  term: Enterprise
+  entries:
+    - { target: ship.enterprise-ncc-1701, gloss: "Constitution-class starship, Pike's then Kirk's command (2245-2285)" }
+    - { target: class.constitution, gloss: "Not a ship: the class the Enterprise leads in this era" }

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/disambiguation.schema.json",
+  "title": "Disambiguation page",
+  "description": "One title, several things: e.g. 'Enterprise' or 'Gary Mitchell' (Prime, Kelvin, Mirror). Each entry says how it differs, so search can show a chooser.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "disambiguation"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^disambig\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "term": {
+          "type": "string"
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "$ref": "../common/id.schema.json"
+              },
+              "gloss": {
+                "type": "string",
+                "description": "Short distinguishing line, e.g. 'Kelvin timeline counterpart'."
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "required": [
+              "target",
+              "gloss"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "term",
+        "entries"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

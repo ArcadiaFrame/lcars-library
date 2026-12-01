@@ -1,0 +1,16 @@
+# expect: is not memory-alpha page
+id: import.source-mismatch
+type: wiki-import
+title: Import pointing at the wrong source
+tags:
+  status: canon
+  sources: [{ source: source.memory-alpha-gary-mitchell }]
+  continuity: [prime]
+  date_range: {}
+  visibility: { level: players }
+data:
+  site: memory-alpha
+  page: Spock
+  revision_id: 1
+  source: source.memory-alpha-gary-mitchell
+  state: pending
