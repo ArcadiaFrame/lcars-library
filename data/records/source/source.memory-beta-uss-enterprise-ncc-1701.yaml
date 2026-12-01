@@ -1,0 +1,118 @@
+id: source.memory-beta-uss-enterprise-ncc-1701
+type: source
+title: 'Memory Beta: USS Enterprise (NCC-1701)'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-uss-enterprise-ncc-1701
+    revision_id: 982293
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: USS Enterprise (NCC-1701)
+    url: https://memory-beta.fandom.com/wiki/USS_Enterprise_(NCC-1701)
+    revision_id: 982293
+    retrieved: '2026-12-01'
+    pageid: 80044
+    timestamp: '2026-11-10T13:41:39Z'
+    categories:
+    - 2285 spacecraft losses
+    - 23rd century Federation starships
+    - Achernar class starships
+    - Articles with spoilers
+    - Bonhomme Richard class starships
+    - Constitution class starships
+    - Enterprise class starships
+    - Federation starships
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from Starfleet Command
+    - 'Memory Beta articles sourced from Starfleet Command: Orion Pirates'
+    - Memory Beta articles sourced from Starfleet Command II
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta good articles
+    redirects_from:
+    - NX-0002
+    infobox:
+      template: starship
+      fields:
+        type: fed
+        name: USS Enterprise
+        class: Constitution class
+        registry: NCC-1701
+        affiliation: Federation, Starfleet
+        launched: '2245'
+        status: scuttled (2285)
+        commander: Charles Rasmussen; Robert April; Christopher Pike; James T. Kirk; Willard Decker; Spock
+        icon1: ''
+    sections:
+    - Lineage
+    - Early history
+    - Under Captain April
+    - Construction and shakedown
+    - The first five-year mission
+    - Under Captain Pike
+    - First Missions under Captain Kirk
+    - Kirk's five-year mission
+    - Discoveries
+    - List of first contacts
+    - The galactic barrier
+    - Time travel
+    - Spaceborne entities
+    - Battles
+    - Klingon engagements
+    - Romulan engagements
+    - Casualties
+    - Refit and further service
+    - Another five-year mission
+    - Training ship
+    - Final days
+    - Alternate Enterprises
+    - IUES Enterprise I
+    - ISS Enterprise
+    - Vardaine copy
+    - Janus Gate timeline
+    - VSS ShiKahr
+    - UESS Enterprise
+    - USS Enterprise
+    - Crew
+    - Commanding officers
+    - Auxiliary craft
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "USS Enterprise (NCC-1701)", revision 982293
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/uss-enterprise-ncc-1701.wiki

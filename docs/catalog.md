@@ -215,20 +215,73 @@ Visibility **gm** marks spoilers and plans for unwritten chapters.
 | [Ruling: Sam Kirk survives](../data/records/ruling/ruling.sam-kirk-lives.yaml) | carrington | omega-001 | gm |  |
 | [Ruling: Spock's betrothal to T'Pring dissolved in 2254](../data/records/ruling/ruling.spock-betrothal-dissolved.yaml) | carrington | omega-001 | gm |  |
 
-## Source (27)
+## Category (3)
+
+| Record | Status | Continuity | Vis. | Summary |
+|---|---|---|---|---|
+| [Carrington divergences](../data/records/category/category.carrington-divergences.yaml) | proposed | omega-001 | gm | Where Carrington parts from Prime. Maintenance-style list, filled from rulings. Sample category. |
+| [Starfleet personnel](../data/records/category/category.starfleet-personnel.yaml) | proposed | prime, omega-001 | players | Everyone who served in Starfleet, in any continuity. Sample category. |
+| [USS Enterprise (NCC-1701) personnel](../data/records/category/category.uss-enterprise-ncc-1701-personnel.yaml) | proposed | prime, omega-001 | players | Served aboard the Constitution-class Enterprise. Nested under Starfleet personnel. Sample category. |
+
+## Disambiguation (1)
+
+| Record | Status | Continuity | Vis. | Summary |
+|---|---|---|---|---|
+| [Enterprise (disambiguation)](../data/records/disambiguation/disambig.enterprise.yaml) | proposed | prime, omega-001 | players | Searching "Enterprise" offers a chooser. Sample; Kelvin and later ships are stubs until imported. |
+
+## Wiki Import (18)
+
+| Record | Status | Continuity | Vis. | Summary |
+|---|---|---|---|---|
+| [Memory Alpha import: Battle of the Binary Stars](../data/records/wiki-import/import.memory-alpha-battle-of-the-binary-stars.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Battle of the Binary Stars" (revision 3473189), matched to event.battle-of-the-binary-stars. |
+| [Memory Alpha import: Christopher Pike](../data/records/wiki-import/import.memory-alpha-christopher-pike.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Christopher Pike" (revision 3518539), matched to person.christopher-pike. |
+| [Memory Alpha import: Constitution class](../data/records/wiki-import/import.memory-alpha-constitution-class.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Constitution class" (revision 3522979), matched to class.constitution. |
+| [Memory Alpha import: Gary Mitchell](../data/records/wiki-import/import.memory-alpha-gary-mitchell.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Gary Mitchell" (revision 3515058), matched to person.gary-mitchell. |
+| [Memory Alpha import: James T. Kirk](../data/records/wiki-import/import.memory-alpha-james-t-kirk.yaml) | canon | prime | players | Candidate facts from Memory Alpha "James T. Kirk" (revision 3528451), matched to person.james-t-kirk. |
+| [Memory Alpha import: Section 31](../data/records/wiki-import/import.memory-alpha-section-31.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Section 31" (revision 3493449), matched to org.section-31. |
+| [Memory Alpha import: Spock](../data/records/wiki-import/import.memory-alpha-spock.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Spock" (revision 3525075), matched to person.spock. |
+| [Memory Alpha import: USS Enterprise (NCC-1701)](../data/records/wiki-import/import.memory-alpha-uss-enterprise-ncc-1701.yaml) | canon | prime | players | Candidate facts from Memory Alpha "USS Enterprise (NCC-1701)" (revision 3525590), matched to ship.enterprise-ncc-1701. |
+| [Memory Alpha import: Vulcan](../data/records/wiki-import/import.memory-alpha-vulcan.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Vulcan" (revision 3517429), matched to species.vulcan. |
+| [Memory Beta import: Battle of the Binary Stars](../data/records/wiki-import/import.memory-beta-battle-of-the-binary-stars.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Battle of the Binary Stars" (revision 941408), matched to event.battle-of-the-binary-stars. |
+| [Memory Beta import: Christopher Pike](../data/records/wiki-import/import.memory-beta-christopher-pike.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Christopher Pike" (revision 982974), matched to person.christopher-pike. |
+| [Memory Beta import: Constitution class](../data/records/wiki-import/import.memory-beta-constitution-class.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Constitution class" (revision 983675), matched to class.constitution. |
+| [Memory Beta import: Gary Mitchell](../data/records/wiki-import/import.memory-beta-gary-mitchell.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Gary Mitchell" (revision 982976), matched to person.gary-mitchell. |
+| [Memory Beta import: James T. Kirk](../data/records/wiki-import/import.memory-beta-james-t-kirk.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "James T. Kirk" (revision 980861), matched to person.james-t-kirk. |
+| [Memory Beta import: Section 31](../data/records/wiki-import/import.memory-beta-section-31.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Section 31" (revision 981034), matched to org.section-31. |
+| [Memory Beta import: Spock](../data/records/wiki-import/import.memory-beta-spock.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Spock" (revision 976569), matched to person.spock. |
+| [Memory Beta import: USS Enterprise (NCC-1701)](../data/records/wiki-import/import.memory-beta-uss-enterprise-ncc-1701.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Enterprise (NCC-1701)" (revision 982293), matched to ship.enterprise-ncc-1701. |
+| [Memory Beta import: Vulcan](../data/records/wiki-import/import.memory-beta-vulcan.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Vulcan" (revision 964781), matched to species.vulcan. |
+
+## Source (43)
 
 | Record | Status | Continuity | Vis. | Summary |
 |---|---|---|---|---|
 | [Phase 0 spec session (2026-12-01)](../data/records/source/source.chat-2026-12-01-phase-0.yaml) | proposed | omega-001 | gm |  |
+| [Wiki structure and importer session (2026-12-01)](../data/records/source/source.chat-2026-12-01-wiki-structure.yaml) | proposed | omega-001 | gm |  |
 | [The Q Continuum trilogy (Greg Cox)](../data/records/source/source.cox-q-continuum-trilogy.yaml) | apocrypha | apocrypha-general | players | Novels in which the Q built the galactic barrier to keep 0 out. |
 | [Star Trek: Discovery, season 2](../data/records/source/source.dsc-season-2.yaml) | canon | prime | players |  |
 | ["The Vulcan Hello" / "Battle at the Binary Stars"](../data/records/source/source.dsc-the-vulcan-hello.yaml) | canon | prime | players |  |
 | [IAU 2015 Resolution B3 (nominal solar values)](../data/records/source/source.iau-2015-nominal-solar-values.yaml) | canon | prime, kelvin, omega-001, prime-02, mirror | players | Real-physics anchor for stellar data. |
+| [Memory Alpha: Battle of the Binary Stars](../data/records/source/source.memory-alpha-battle-of-the-binary-stars.yaml) | canon | prime | players |  |
+| [Memory Alpha: Christopher Pike](../data/records/source/source.memory-alpha-christopher-pike.yaml) | canon | prime | players |  |
+| [Memory Alpha: Constitution class](../data/records/source/source.memory-alpha-constitution-class.yaml) | canon | prime | players |  |
 | [Memory Alpha: Gary Mitchell](../data/records/source/source.memory-alpha-gary-mitchell.yaml) | canon | prime | players |  |
+| [Memory Alpha: James T. Kirk](../data/records/source/source.memory-alpha-james-t-kirk.yaml) | canon | prime | players |  |
+| [Memory Alpha: Section 31](../data/records/source/source.memory-alpha-section-31.yaml) | canon | prime | players |  |
 | [Memory Alpha: Sol system](../data/records/source/source.memory-alpha-sol-system.yaml) | canon | prime | players |  |
+| [Memory Alpha: Spock](../data/records/source/source.memory-alpha-spock.yaml) | canon | prime | players |  |
 | [Memory Alpha: USS Enterprise (NCC-1701)](../data/records/source/source.memory-alpha-uss-enterprise-ncc-1701.yaml) | canon | prime | players |  |
 | [Memory Alpha: Vulcan](../data/records/source/source.memory-alpha-vulcan.yaml) | canon | prime | players |  |
 | [Memory Alpha: Where No Man Has Gone Before](../data/records/source/source.memory-alpha-where-no-man-has-gone-before.yaml) | canon | prime | players |  |
+| [Memory Beta: Battle of the Binary Stars](../data/records/source/source.memory-beta-battle-of-the-binary-stars.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Christopher Pike](../data/records/source/source.memory-beta-christopher-pike.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Constitution class](../data/records/source/source.memory-beta-constitution-class.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Gary Mitchell](../data/records/source/source.memory-beta-gary-mitchell.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: James T. Kirk](../data/records/source/source.memory-beta-james-t-kirk.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Section 31](../data/records/source/source.memory-beta-section-31.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Spock](../data/records/source/source.memory-beta-spock.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: USS Enterprise (NCC-1701)](../data/records/source/source.memory-beta-uss-enterprise-ncc-1701.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Vulcan](../data/records/source/source.memory-beta-vulcan.yaml) | apocrypha | apocrypha-general | players |  |
 | ["Under the Cloak of War"](../data/records/source/source.snw-under-the-cloak-of-war.yaml) | canon | prime | players |  |
 | [Star Trek Adventures: The 23rd Century Campaign Guide](../data/records/source/source.sta-23rd-century-campaign-guide.yaml) | apocrypha | prime | gm |  |
 | [STA Mission Briefs: Ancient Civilizations](../data/records/source/source.sta-briefs-ancient-civilizations.yaml) | apocrypha | prime | gm |  |

@@ -1,0 +1,494 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Constitution class", revision 983675. https://memory-beta.fandom.com/wiki/Constitution_class?oldid=983675
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}
+{{starship class
+| type = fed
+| Class Name = ''Constitution''-class
+| Image = ent1701phaserfight.jpg
+| Caption = The {{uSS|Enterprise|NCC-1701}} during a [[five-year mission]].
+| Affiliation = [[Federation]], [[Starfleet]]; [[Khitomer Alliance]]; {{mu|Terran}} [[terran Empire|Imperial]] {{mu|Starfleet}} {{bsmall|([[mirror universe]])}}
+| icon1 = {{iconUFP|25th}} {{icon|sTO alt cmd badge.jpg|Starfleet}}
+| Type = [[heavy cruiser]]<ref name="TSFS">{{mnc|TOS|The Search for Spock}}.</ref>, [[light cruiser]]<ref name="Welcome to ESD">{{sTO|sub=Klingon War|Welcome to Earth Spacedock}}.</ref>, [[Explorer]]<ref name="LUGTOS">{{rpg|Last Unicorn RPG|Star Trek: The Original Series Core Game Book}}.</ref>
+| Service period = [[2245]]<ref name="F150Y">{{r|ST|Federation: The First 150 Years}}.</ref>-[[2410s]]<ref name="Welcome to ESD"/>; [[3060s]]-[[3190s]] {{bsmall|({{subclass|Kirk}})}}<ref name="Shipyards">{{r|ST|sub=Star Trek Shipyards|Starfleet Ships 2294 - The Future}}.</ref>; [[2155]]<ref name="Mirror, Darkly">{{e|ENT|In a Mirror, Darkly}}.</ref>-[[2293]]<ref name="Sorrows of Empire">{{n|TOS|sub={{st|Mirror Universe}}|The Sorrows of Empire}}</ref> {{bsmall|([[mirror universe]])}}
+| Length = 288.6 [[meter]]s<ref name="Spotter">{{r|ST|Starship Spotter}}</ref>
+| Width = 127.1 [[meter]]s<ref name="Spotter" />
+| Height = 72.6 [[meter]]s<ref name="Spotter" />
+| Mass = 190,000 [[metric ton]]s<ref name="Spotter" />
+| Decks = 23
+| Crew = 435 (crew) <br> 235 (passengers) <br> 3500 (evacuation limit)<ref name="LUGTOS"/>
+| Maxspeed = [[warp factor|Warp]] 8 (old scale)<ref name="Spotter" /> for 12 hours<ref name="LUGTOS"/>
+| Cruspeed = [[warp factor|Warp]] 6 (old scale)<ref name="Spotter" />
+| Armaments = 7 dual [[phaser emitter|emitter]] [[phaser]] [[phaser bank|bank]]s, 2 [[photon torpedo|photon]] [[torpedo]] [[torpedo launcher|launcher]]s
+| Defences = [[Deflector shield]]s
+| Auxiliary Craft = 5-7 [[Federation shuttlecraft|shuttlecraft]]<ref name="Spotter" />
+| altimage = constitution class ortho.jpg
+}}
+The '''''Constitution''-class''' was a [[Federation]] [[heavy cruiser]] [[starship]] in [[Starfleet]] service in the mid-to-late [[23rd century]]. The design underwent several [[refit]]s in its many decades of service. The original configuration and refit variants of this class influenced starship design significantly, and accelerated the standardization of the fleet.
+
+Celebrated members of the class included the {{uSS|Enterprise|NCC-1701}} and the {{uSS|Enterprise|NCC-1701-A|-A}}—two of the most venerated starships in Federation history, having risen to prominence under the captaincy of [[James T. Kirk]].
+
+==History==
+===Development===
+Development of the ''Constitution''-class began in the [[2230s]] when key Fleet personnel, including [[Admiral]] [[William Jefferies]] and [[Captain]] [[Robert April]], came to see the necessity of an all-purpose vessel that could explore space while protecting Federation interests and expanding its reach. When a design team led by [[Doctor]] [[Lawrence Marvick]] finished plans late in that decade for just such a ship, a new class was swiftly approved by [[Starfleet Command]].
+
+Starfleet authorized its [[San Francisco Fleet Yards|Fleet Yards]] in [[San Francisco]] to build two vessels, with Admiral Jefferies overseeing NX 1700 -- christened ''Constitution'' -- and Captain April supervising its sister ship 1701, as yet unnamed. ({{n|TOS|Final Frontier}})
+
+Construction of these ships was primarily accomplished by the [[San Francisco Fleet Yards]], the [[Newport News Orbital Complex]] and the [[Copernicus Ship Yards]] all located in the [[Sol|Sol System]] but by the end of the first five-years missions other core system begun manifacturing new spaceframes. ({{rpg|{{rpgd|Star Trek Adventures}}|Utopia Planitia Starfleet Sourcebook}})
+
+The {{uSS|Constitution|NCC-1700}}'s [[hull]] was completed in [[2244]], with enhanced [[sensor]] and [[deflector shield]] systems installed. When hostilities broke out late in the year, Jefferies pulled her from drydock to take decisive part in the [[Battle of Donatu V]]. Blunting the [[Klingon]] invasion force -- without weaponry -- she rescued {{uSS|Yorkshire}} but was badly damaged and required extensive repairs. ({{n|TOS|Killing Blow|sub=Errand of Vengeance}})
+
+[[file:uSS Enterprise, This Side of Paradise.jpg|thumb|The USS ''Enterprise'' (NCC-1701)]]
+Construction on NX 1701 continued apace, employing new [[Duotronic]] computer systems designed by Doctor [[Richard Daystrom]], which afforded 1701 better control of her systems. After a secret mission into the [[Romulan]] [[Romulan Neutral Zone|Neutral Zone]], April christened her the ''Enterprise''. ({{n|TOS|Final Frontier}})
+
+By [[2245]], both the ''Constitution'' and the ''Enterprise'' had begun their first [[five-year mission]]s of exploration, the results of which led Starfleet to order nine more ships of the class. ({{r|TOS|Star Fleet Technical Manual}})
+
+Even after over a decade of service, the ''Constitution''-class was known for its hardiness, and posting on one of them was considered a privilege. The ''Constitution''-class was largely kept away from the battlefield during the [[Federation-Klingon War of 2256-2257|Federation-Klingon War]], ostensibly as a weapon of last resort, the only known exception being the {{uSS|Defiant|NCC-1764}} which patrolled [[Sector 006]]. By this stage, however, the ''Constitution''-class was beginning to show its age compared to newer models such as the {{class|Crossfield}}. ({{e|DSC|{{ed|Lethe}}|Despite Yourself|Brother}})
+
+Often sent on long-term missions far from Federation space, ''Constitution''-class ships were equipped to operate alone for extended periods of time and could go for long periods of time without seeing a sister ship. A notable exception occurred in [[2267]] when several of them were docked at [[Starbase 11]]. ({{e|TOS|Court Martial|}})
+
+During the brief [[Federation-Klingon War of 2267]] that took place over [[Organia]], eleven ''Constitution''-class ships - including the ''Constitution'' and the ''Enterprise'' - led a Federation fleet into battle against a Klingon fleet before the [[Organian]]s forced a [[Organian Peace Treaty|ceasefire]]. ({{e|TOS|Errand of Mercy|}}; {{c|ST|sub={{st|Klingons}}|sub2=Blood Will Tell|Against Their Nature}})
+
+[[2268|The following year]], five ''Constitution''-classes were used in the testing of the [[M-5 computer]] only for the computer's malfunctions to result in the destruction of the {{uSS|Excalibur|NCC-1664}} and the {{uSS|Lexington|NCC-1709}} being severely damaged. ({{e|TOS|The Ultimate Computer|}})
+
+After the ''Enterprise'' had stolen a Romulan [[cloaking device]], the ''Constitution''-class was used to test Federation built copies of the device. While the ''Enterprise''{{'}}s cloak initially malfunctioned, the cloaks of five others had been properly refined and were used to scare off [[Kor, son of Rynar|Kor]]'s fleet before the [[Treaty of Algeron]] prevented any further usage of cloaking technology by the Federation. ({{c|TOS|sub=Year Four: The Enterprise Experiment|{{a|The Enterprise Experiment, Part 4|Part 4}}|{{a|The Enterprise Experiment, Part 5|Part 5}}}} & {{e|TNG|The Pegasus|}})
+
+Their long-term missions meant that the ''Constitution''-classes often missed out on upgrades such that, by [[2270]], their technology was considered ancient by fleetwide standards. ({{c|TOS|sub=Year Five|{{a|Year Five, Issue 1|Issue 1}}}})
+
+===Refit===
+[[file:koerner Enterprise.jpg|thumb|One of many proposals for the ''Constitution'' refit project]]
+It was in the [[2270s]], after decades of continued service with only minor modifications, that the ''Constitution''-class underwent a significant [[refit]]. Upgrade proposals all shared a more efficient power plant, with some versions streamlining the hull for better warpfield geometry, and others emphasizing enhanced weaponry or science capability with the final design merging many of the proposals. ({{r|ST|{{bd|Ships of the Line}}}})
+
+[[file:1701 Refit.jpg|thumb|The refitted USS ''Enterprise'']]
+The first major refit was ''Enterprise'', and its success ensured the refit of the rest, bringing the fleet in line with newer technologies and extending its life. ({{r|ST|{{st|Starship Spotter}}}}; {{rpg|WizKids|{{st|Attack Wing}}}})
+{{Clear}}
+
+
+===Later service===
+[[file:uSS Explorer.jpg|thumb|right|Refit USS ''Explorer'']]
+A ''Constitution''-class ship served into the late [[24th century]] and was destroyed in battle at [[Battle of Wolf 359|Wolf 359]]; others, reactivated or still in service, fought in the [[Dominion War]], and took part in the task force to retake [[Deep Space 9]]. ({{e|TNG|The Best of Both Worlds}}; {{r|ST|Fact Files}})
+
+At least one [[decommissioned]] ''Constitution''-class ship was sold to a private entity; later known as ''[[Glory]]'', it was acquired by [[Romulan]]s and given to privateer Deigo DeBlazio to harass Federation shipping.  As the ''Glory'' had been stripped of her weapons and engines prior to being sold, the Romulans rearmed the ship and fitted her with a cloaking device.  When DeBlazio realized the Romulans planned to betray him, he helped Captain Picard defeat a Romulan attack before heading to Romulan space to harass their shipping networks. ({{n|TNG|{{nd|Blaze of Glory}}}})
+
+Another ''Constitution''-class ship, the {{uSS|New Jersey|NCC-1975}}, survived in a fleet museum. ({{e|TNG|Relics}}, {{e|PIC|The Bounty}})
+
+The construction of the ''Constitution''-class started again in late 24th and early 25th centuries, it was designated as a [[standard cruiser]] and the [[commanding officer]] was commonly a [[Lieutenant Commander]]. When the [[Alpha Quadrant Alliance]] began to get involved in [[Temporal Cold War]], Starfleet commissioned new vessels with experimental molecular reconstruction technology that allowed the vessels to assume their original, refit, [[Vesper class|Vesper]], [[Excalibur class|Excalibur]] and [[Exeter class|Exeter]] appearances, and allowed the ship to assume offensive, defensive and support configurations during combat. These variants were designated Temporal [[Light cruiser|Light Cruisers]] and were commandeered by a select group of Admirals. ({{g|STO|Star Trek Online}})
+
+==Specification==
+[[file:shuttlebay exterior.jpg|thumb|Aft view, with a shuttle exiting the open hangar bay]]
+The largest and most elaborate vessel class Starfleet had yet fielded, with an unprecedented fourteen research labs each, ships of the ''Constitution''-class became the most extensive mobile research platforms ever deployed by the Federation, and were responsible for expanding known space by thousands of cubic parsecs. 
+
+The class utilized a greater level of modularity, which allowed for incremental changes to configuration -- so flexible that it became standard starship design practice. As other classes began to employ such modularity, Fleet design became increasingly more uniform. ({{r|ST|{{st|Starship Spotter}}}})
+
+[[file:seperated.jpg|thumb|The ''Enterprise'' en route to [[Starbase 13]] after a saucer separation]]
+The ''Constitution'' class were also among the first to allow for primary-hull [[saucer separation]] -- though only in emergencies, since the separation's use of explosive bolts required [[starbase]] facilities for reconnection. By the [[24th century]], the saucer separation had become a routine maneuver with {{class|Galaxy}} starships having the ability to separate their saucers, and reconnect them. ({{c|TOS|{{a|'Til Death (manga)|'Til Death}}}}; {{e|TOS|The Apple}}; {{n1|TNG|Encounter at Farpoint}})
+
+[[file:enterprise landed.jpg|thumb|The USS ''Enterprise'' landed in 2266]]
+The saucer section of the class was also capable of making an emergency [[planet]]ary landing using retractable [[landing gear]]. A boarding ramp could be lowered from the [[dorsal connector]] point to allow crew on and off the ship. ({{c|TOS|Life Form Nonexistent}}; {{r|TOS|Mr. Scott's Guide to the Enterprise}})
+
+''Constitution''-class ships of early service modifications crewed about 200 people. ({{e|TOS|The Cage}})
+
+By the time of [[James T. Kirk]]'s [[five-year mission]], the vessels were normally crewed by roughly 400 people. ({{e|TOS|Who Mourns for Adonais?}} & {{e|ENT|In a Mirror, Darkly}})
+
+For short missions, the ships could be crewed by lesser crew numbers should the need arise. At minimum, discounting any special modifications to aid in operating the ship, twenty-three crewmembers were required. ({{c|TAS|{{a|Star Trek vs. Transformers, Issue 3|Issue 3}}||sub = Star Trek vs. Transformers}})
+
+At least one ''Constitution''-class vessel, the USS ''Enterprise'', had a rec lounge that could hold at least half of the crew compliment, which was over 400 personnel at the time ([[2270]]). ({{n|TOS|Mindshadow}})
+
+=== Internal layout ===
+It's Bridge was located on Deck 1 and took up the entire deck with an aft turbolift.
+
+Deck 2 had several science labs.
+
+Most of the crew quarters were located on Decks 5, 6, and 7.
+
+Sickbay was located on Deck 7 and featured several rooms including a primary medical triage the chief medical officer's office and a medical lab along with a medical examination room
+
+A secondary medical bay was located on Deck 19
+
+===Subclasses===
+[[file:legendary miracle worker light cruiser classes.jpg|thumb|Some ''Constitution'' subclasses.]]
+* ''Constitution''-class, mk I
+** [[Pergamum Nebula]] [[hull]] and systems [[refit]](s) ({{uSS|Enterprise|NCC-1701}} ''circa'' [[2250s]]-[[2260s]], {{uSS|Cayuga}})
+** {{subclass|Bonhomme Richard}}, mk II
+** {{subclass|Achernar}}, mk III
+** {{subclass|Tikopai}}, mk IV
+* {{subclass|Jefferies}}
+* {{subclass|Enterprise|23rd century}} (''Constitution II''), mk I
+** mk II
+** mk III
+** mk IV
+* {{subclass|Excalibur}}
+* {{subclass|Vesper}}
+* {{subclass|Exeter}}
+* {{subclass|Constitution III}}
+* [[constitution class (31st century)|''Constitution''-class (31st century)]]
+** {{subclass|Kirk}}
+
+===Tactical summary===
+{| class="chart"
+|-
+! subseries
+! beam armaments
+! launcher armaments
+! defensive arrangement
+|-
+| ''Constitution'' (mk I) || FL-6 [[laser weapon]]s (6 in 3 banks, port, starboard, fore) || FAC-3 [[accelerator cannon]]s (2, fore) || FSG [[deflector shield]]
+|-
+| ''Bonhomme Richard'' (''Constitution'' mk II) || FH-3 [[phaser]]s (6 in 3 banks, port and starboard or aft, fore) || FP-1 [[torpedo launcher]]s (2, fore or fore and aft) || FSN [[deflector shield]]
+|-
+| ''Achernar'' (''Constitution'' mk III) || FH-3 [[phaser]]s (6 in 3 banks, port, starboard, fore) || FP-1 [[torpedo launcher]]s (2, fore) || FSO [[deflector shield]]
+|-
+| ''Tikopai'' (''Constitution'' mk IV) || FH-3 [[phaser]]s (6 in 3 banks, port, starboard, fore) || FP-1 [[torpedo launcher]]s (2, fore) || FSO [[deflector shield]]
+|-
+| ''Enterprise'' (mk I) || FH-11 [[phaser]]s (6 in 3 banks, port, starboard, fore) || FP-4 [[torpedo launcher]]s (2, fore) || FSP [[deflector shield]]
+|-
+| ''Enterprise'' (mk II) || FH-11 [[phaser]]s (6 in 3 banks, port, starboard, fore) || FP-4 [[torpedo launcher]]s (2, fore) || FSP [[deflector shield]]
+|-
+| ''Enterprise'' (mk III) || FH-11 [[phaser]]s (8 in 4 banks, port, starboard, fore, aft) || FP-4 [[torpedo launcher]]s (3, fore, aft) || FSP [[deflector shield]]
+|-
+| ''Enterprise'' (mk IV) || FH-11 [[phaser]]s (8 in 4 banks, port, starboard, fore, aft) || FP-4 [[torpedo launcher]]s (4, fore, aft) || FSP [[deflector shield]]
+|}
+The ''Constitution'' vessels of the original series had slightly different features than the succeeding subclasses ''Bonhomme Richard'', ''Achernar'', ''Tikopai'' and ''Enterprise'', with early [[laser]] and [[phaser]] [[weapon]]s available to [[security team]]s onboard as [[hand-held weapon]]s, as well as [[starship weapon|ship-mounted]] emplacements, in concert with [[accelerator cannon]]s and [[photon torpedo]] launchers. The ''Constitution'' vessels of the [[2240s]] and [[2250s]] began the use of the class's standard emplacements, with forward arcs of fire. Most early ''Constitution'' variants had 6 phasers, usually dual mounted, in 3 or more [[phaser bank]]s, although some variation exists between the various subseries. For example, the one modifications of the ''Enterprise'' modification had a series with 8 phasers in 4 banks. ({{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+Starships of the ''Bonhomme Richard'' modification, such as the ''Enterprise'', had forward firing [[phaser bank]]s that could fire beams or pulses, located on the lower [[saucer section]], just above the sensor dome and a torpedo launcher. The ''Defiant'' was noted to use, with dramatic effect, its rear firing phaser and torpedoes located above the [[secondary hull]]'s [[shuttlebay]], as well as the upper saucer banks. ({{e|ENT|In a Mirror, Darkly}})
+
+Some vessels of the ''Achernar'' series, such as the USS ''Constitution'' had port and starboard upper saucer phasers as well as a forward firing phaser on the lower saucer and upper and lower saucer torpedo tubes. All of the ''Achernar'' series weapons were forward or side firing, leaving the rear arc uncovered. ({{r|TOS|Star Fleet Technical Manual}})
+
+The ''Enterprise''-subclass, with one more launcher than the preceding series, had a move in the torpedo launchers to an outrigged tube control room at the separation between the secondary hull and the connecting hull. By subsequent ''Enterprise'' modifications, the rear arcs had been restored. (''[[Mr. Scott's Guide to the Enterprise]]'')
+
+==Known vessels==
+{{categoried|Constitution class starships}}
+[[file:defiant1764.jpg|thumb|The {{uSS|Defiant|NCC-1764}}]]<!--
+This list is based upon the listing from the ''[[Star Fleet Technical Manual]]'' with alternate registrations noted, it is arranged by registration with an indented listing if the ship is known to be of a sub-class, when only the name is know listing occurs alphabetically. When canon evidence contradicts the Technical Manual, it takes precedence: -->
+
+===Various ''Constitution'' configuration===
+[[file:uSS Intrepid 1631.jpg|thumb|The {{uSS|Intrepid|NCC-1631}}]]
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Boone|Constitution class}}
+* {{uSS|Browning}}
+* {{uSS|Hamilton|NCC-1145}}
+* {{uSS|Huntington|Constitution class}}
+* {{uSS|Independence|Constitution class}}
+* {{uSS|Indomitable|Constitution class}}
+* {{uSS|Isshasshte}}
+* {{uSS|John F. Kennedy}}
+* {{uSS|Kelleghan}}
+* {{uSS|Lucas}}
+* {{uSS|Ortisei}}
+* {{uSS|Rauer}}
+* {{uSS|Salazar}}
+* {{uSS|Somers|Constitution class}}
+* {{uSS|Surak|Constitution class}}
+* {{uSS|Tao Feng}}
+* {{uSS|Tigress}}
+* {{uSS|Trojan|NCC-4200}} (NCC-4200)
+* {{uSS|Vengeance|Constitution class}}
+* {{uSS|Venture|Constitution class}}
+* {{uSS|Zimbabwe|Constitution class}}
+</div>
+
+===''Constitution'' (mk I)===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Constitution|NCC-1700}} (NX/NCC-1700)
+* {{uSS|Enterprise|NCC-1701}} (NCC-1701)
+* {{uSS|Endeavor|NCC-1001}} (NCC-1001 or NCC-1705)
+* {{uSS|Constellation|NCC-1017}} (NCC-1017)
+* {{uSS|Republic|NCC-1371}} (NCC-1371 or NCC-1373 or NCC-1378)
+* {{uSS|Intrepid|NCC-1631}} (NCC-1631 or NCC-1708 or NCC-1831)
+* {{uSS|Farragut|NCC-1647}} (NCC-1647 or NCC-1702)
+* {{uSS|Excalibur|NCC-1664}} (NCC-1664 or NCC-1705)
+* {{uSS|Exeter|NCC-1672}} (NCC-1672 or NCC-1706)
+* {{uSS|Potemkin|NCC-1657}} (NCC-1657 or NCC-1702 or NCC-1711)
+* {{uSS|Hood|NCC-1703}} (NCC-1703 or NCC-1707)
+* {{uSS|Lexington|NCC-1709}} (NCC-1703 or NCC-1704 or NCC-1709)
+* {{uSS|Yorktown|Constitution class}} (NCC-1704 or NCC-1717)
+* {{uSS|Valiant|Constitution class}} (NCC-1709 or NCC-1718)
+* {{uSS|Kongo|NCC-1710}} (NCC-1710)
+* {{uSS|Defiant|NCC-1764}} (NCC-1717 or NCC-1764)
+* {{uSS|Asimov|NCC-1691}} (NCC-1691) 
+* {{uSS|Douglas|NCC-1685}} (NCC-1685) 
+</div>
+
+===Pergamum Nebula-optimized model===
+* {{uSS|Enterprise|NCC-1701}} (NCC-1701)
+* {{uSS|Cayuga}}
+
+===''Bonhomme Richard'' (''Constitution'' mk II)===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Bonhomme Richard|NCC-1712}} (NCC-1712 or NCC-1776)
+* {{uSS|Eagle|NCC-956}} (NCC-956 or NCC-1719 or NCC-1738)
+* {{uSS|Bismark}} (NCC-1704)
+* {{uSS|Yamato|NCC-1705}} (NCC-1705)
+* {{uSS|Monitor|NCC-1713}} (NCC-1713)
+* {{uSS|Hornet|NCC-1714}} (NCC-1714 or NCC-1778)
+* {{uSS|Challenger|NCC-1715}} (NCC-1715)
+* {{uSS|Merrimac|NCC-1715}} (NCC-1715)
+* {{uSS|Defiance|Constitution class}} (NCC-1717)
+* {{uSS|Excelsior|NCC-1718}} (NCC-1718)
+* {{uSS|Endeavor|NCC-1895| or ''Endeavour'' (II)}} (NCC-1716 or NCC-1777 or NCC-1895)
+* {{uSS|Essex|Constitution class}} (NCC-1697 or NCC-1719 or NCC-1727)
+* {{uSS|Lafayette|NCC-1720}} (NCC-1720)
+* {{uSS|Saratoga|NCC-1724}} (NCC-1720 or NCC-1724)
+* {{uSS|Kearsarge|NCC-1721}} (NCC-1721)
+* {{uSS|Wasp|Constitution class}} (NCC-1721 and NCC-1734)
+* {{uSS|Ari}} (NCC-1723)
+* {{uSS|El Dorado|Constitution class}} (NCC-1722 or NCC-1724)
+* {{uSS|Kent|NCC-1725}} (NCC-1725)
+* {{uSS|Tori|NCC-1725}} (NCC-1725)
+* {{uSS|Krieger|NCC-1726}} (NCC-1726)
+* {{uSS|Constellation|II| II}} (NCC-1017 or NCC-1706 or NCC-1728)
+* {{uSS|Farragut|NCC-1729| II}} (NCC-1702 or NCC-1708 or NCC-1729)
+* {{uSS|Intrepid|NCC-1730| II}} (NCC-1631 or NCC-1708 or NCC-1730)
+* {{uSS|Valiant|II| II}} (NCC-1731)
+</div>
+
+===''Achernar'' (''Constitution'' mk III)===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Achernar|prototype}} (NCC-1732)
+* {{uSS|Littorio|NCC-1727}} (NCC-1727)
+* {{uSS|Sol|NCC-1733}} (NCC-1733)
+* {{uSS|Jupiter|NCC-1734}} (NCC-1734)
+* {{uSS|Rigil Kentaurus}} (NCC-1735)
+* {{uSS|Ticonderoga|NCC-1736}} (NCC-1736)
+* {{uSS|Quindar}} (NCC-1736)
+* {{uSS|Proxima|NCC-1737}} (NCC-1737)
+* {{uSS|Androcus}} (NCC-1738)
+* {{uSS|Astrad}} (NCC-1739)
+* {{uSS|Mondoloy}} (NCC-1740)
+* {{uSS|Alfr}} (NCC-1741)
+* {{uSS|Santissima Trinidad}} (NCC-1742)
+* {{uSS|Thelonii}} (NCC-1742) 
+* {{uSS|Xanthii}} (NCC-1743)
+* {{uSS|Sirius|Constitution class}} (NCC-1744)
+* {{uSS|Marseille}} (NCC-1744)
+* {{uSS|Shahr}} (NCC-1745)
+* {{uSS|Pilar}} (NCC-1746)
+* {{uSS|Tholus}} (NCC-1747)
+* {{uSS|Horok}} (NCC-1748)
+* {{uSS|Ghondr}} (NCC-1749)
+* {{uSS|Langley|NCC-1749}} (NCC-1749)
+* {{uSS|Pelione}} (NCC-1750)
+* {{uSS|Richelieu|NCC-1750}} (NCC-1750)
+* {{uSS|Tali}} (NCC-1751)
+* {{uSS|Forrestal|NCC-1751}} (NCC-1751)
+* {{uSS|Annobon}} (NCC-1752)
+* {{uSS|Caspan|NCC-1753}} (NCC-1753)
+* {{uSS|Jassan}} (NCC-1754)
+* {{uSS|Kitty Hawk|NCC-1754}} (NCC-1754)
+* {{uSS|Paegan}} (NCC-1755)
+* {{USS|Procyon|NCC-1756}} (NCC-1756)
+* {{uSS|Phardos}} (NCC-1757)
+* {{uSS|Ndele}} (NCC-1758)
+* {{uSS|Zindar}} (NCC-1759)
+* {{uSS|Chikuma|Constitution class}} (NCC-1759)
+* {{uSS|Za'faran}} (NCC-1760)
+* {{uSS|Victory|NCC-1760}} (NCC-1760)
+* {{uSS|Oomaru}} (NCC-1761)
+* {{uSS|Yaan}} (NCC-1762)
+* {{uSS|Temir}} (NCC-1763)
+* {{uSS|Galina}} (NCC-1764)
+* {{uSS|Samaara}} (NCC-1765)
+* {{uSS|Rivoli}} (NCC-1765)
+* {{uSS|Kestral}} (NCC-1766)
+* {{uSS|Kep Salu}} (NCC-1767)
+* {{uSS|Ketoi}} (NCC-1768)
+* {{uSS|Kars}} (NCC-1769)
+* {{uSS|Sinuiji}} (NCC-1770)
+* {{uSS|Ekinus}} (NCC-1771)
+* {{uSS|Oblik}} (NCC-1772)
+* {{uSS|Mengen}} (NCC-1773)
+* {{uSS|Salayna}} (NCC-1774)
+* {{uSS|Qizan}} (NCC-1775)
+* {{uSS|Qual'at}} (NCC-1776)
+* {{uSS|Tulan}} (NCC-1777)
+* {{uSS|Mazda}} (NCC-1778)
+* {{uSS|Akagi|NCC-1779| (NCC-1779)}}
+* {{uSS|Esabl}} (NCC-1779)
+* {{uSS|Zaahm}} (NCC-1780)
+* {{uSS|Kaga}} (NCC-1780)
+* {{uSS|Alferaz}} (NCC-1781)
+* {{uSS|Hajj}} (NCC-1782)
+* {{uSS|Tajarhi}} (NCC-1783)
+* {{uSS|Kasimar}} (NCC-1784)
+* {{uSS|Mongo}} (NCC-1785)
+* {{uSS|Ghar}} (NCC-1786)
+* {{uSS|Pari}} (NCC-1787)
+* {{uSS|Mirazh}} (NCC-1788)
+* {{uSS|Eskiis}} (NCC-1789)
+* {{uSS|Ahzdar}} (NCC-1790)
+* {{uSS|Jenshahn}} (NCC-1791)
+* {{uSS|Ark Royal|NCC-1791| (NCC-1791)}}
+* {{uSS|Elohim}} (NCC-1792)
+* {{uSS|Radetsky}} (NCC-1792)
+* {{uSS|Hiemdal}} (NCC-1793)
+* {{uSS|Maat}} (NCC-1794)
+* {{uSS|Shaandra}} (NCC-1795)
+* {{uSS|Alam'ak}} (NCC-1796)
+* {{uSS|Behr'ak}} (NCC-1797)
+* {{uSS|Czar'ak}} (NCC-1798)
+* {{uSS|Discovery|Constitution class}} (NCC-1798)
+* {{uSS|Tutakai}} (NCC-1799)
+</div>
+
+===''Tikopai'' (''Constitution'' mk IV)===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Tikopai}} (NCC-1800)
+* {{uSS|K'ushui}} (NCC-1801)
+* {{uSS|K'hotan}} (NCC-1802)
+* {{uSS|Altair|NCC-1803}} (NCC-1803)
+* {{uSS|Fomalhaut}} (NCC-1804)
+* {{uSS|Nakarat}} (NCC-1805)
+* {{uSS|Vega|NCC-1806}} (NCC-1806)
+* {{uSS|Arcturus|NCC-1807}} (NCC-1807)
+* {{uSS|Pollux|NCC-1808}} (NCC-1808)
+* {{uSS|Capella|NCC-1809}} (NCC-1809)
+* {{uSS|Darion|NCC-1810}} (NCC-1810)
+* {{uSS|Sardar}} (NCC-1811)
+* {{uSS|Aldebaran|NCC-1812}} (NCC-1812)
+* {{uSS|Hor}} (NCC-1813)
+* {{uSS|Canopus|NCC-1814}} (NCC-1814)
+* {{uSS|Spica|NCC-1815}} (NCC-1815)
+* {{uSS|Agena|NCC-1816}} (NCC-1816)
+* {{uSS|Vena|NCC-1817}} (NCC-1817)
+* {{uSS|Acrux|NCC-1818}} (NCC-1818)
+* {{uSS|Binar|NCC-1819}} (NCC-1819)
+* {{uSS|Antares|NCC-1820}} (NCC-1820)
+* {{uSS|Anak|NCC-1821}} (NCC-1821)
+* {{uSS|Betelgeuse|NCC-1822}} (NCC-1822)
+* {{uSS|Lux}} (NCC-1823)
+* {{uSS|Rigel|NCC-1824}} (NCC-1824)
+* {{uSS|Helios|NCC-1825}} (NCC-1825)
+* {{uSS|Deneb|NCC-1826}} (NCC-1826)
+* {{uSS|Adhara}} (NCC-1827)
+* {{uSS|Alioth}} (NCC-1828)
+* {{uSS|Alkaid}} (NCC-1829)
+* {{uSS|Alnilam}} (NCC-1830)
+* {{uSS|Arided}} (NCC-1831)
+* {{uSS|Bellatrix|NCC-1832}} (NCC-1832)
+* {{uSS|Castor}} (NCC-1833)
+* {{uSS|Dubhe}} (NCC-1834)
+* {{uSS|El Nath}} (NCC-1835)
+* {{uSS|Miaplacidas}} (NCC-1836)
+* {{uSS|Mirfak|NCC-1837}} (NCC-1837)
+* {{uSS|Murzim}} (NCC-1838)
+* {{uSS|Polaris|NCC-1839}} (NCC-1839)
+* {{uSS|Regulus}} (NCC-1840)
+* {{uSS|Shaula}} (NCC-1841)
+* {{uSS|Wezen}} (NCC-1842)
+* {{uSS|Emden}} (NCC-1856)
+</div>
+
+===Various ''Enterprise'' (''Constitution II'') configuration===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Agincourt|NCC-1813}} (NCC-1813)
+* {{uSS|Apollo|NCC-1725}} (NCC-1725)
+* {{uSS|Explorer|NCC-1966}} (NCC-1966)
+* {{uSS|Furious|NCC-1704}} (NCC-1704)
+* {{uSS|Kestral}} (NCC-1766)
+* {{uSS|Musashi|NCC-1804}} (NCC-1804)
+* {{uSS|Ranger|NCC-1707}} (NCC-1707)
+</div>
+===''Enterprise'' (mk I ''Constitution II'')===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Valley Forge|NCC-1732}} (NCC-1732)
+* {{uSS|Oriskany}} (NCC-1733)
+* {{uSS|Hancock|NCC-1735}} (NCC-1735)
+* {{uSS|Minsk|NCC-1752}} (NCC-1752)
+* {{uSS|Republic|NCC-1753}} (NCC-1753)
+</div>
+===''Enterprise'' (mk II ''Constitution II'')===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Zuiho}} (NCC-1716)
+* {{uSS|Graf Zepplin}} (NCC-1726)
+* {{uSS|Soryu}} (NCC-1730)
+* {{uSS|Hiryu}} (NCC-1731)
+* {{uSS|King George V}} (NCC-1740)
+* {{uSS|Prince of Wales}} (NCC-1741)
+* {{uSS|Franklin|NCC-1743}} (NCC-1743)
+* {{uSS|Scharnhorst|NCC-1772}} (NCC-1772)
+* {{uSS|Gneisenau|NCC-1773}} (NCC-1773)
+* {{uSS|Kashima}} (NCC-1775)
+* {{uSS|Freidland}} (NCC-1781)
+* {{uSS|Konigsberg|NCC-1782}} (NCC-1782)
+* {{uSS|Clemenceau}} (NCC-1784)
+</div>
+
+===''Enterprise'' (mk III ''Constitution II'')===
+<div style="-moz-column-count:2; column-count:2;">
+* {{uSS|Enterprise|NCC-1701-A}} (NCC-1701-A)
+* {{uSS|Bunker Hill|NCC-1745}} (NCC-1745) 
+* {{uSS|Emperador}} (NCC-1774)
+* {{uSS|Ukrania}} (NCC-1783)
+* {{uSS|Marcello}} (NCC-1785)
+* {{uSS|Fontana|NCC-1793}} (NCC-1793)
+* {{uSS|Java}} (NCC-1794)
+</div>
+
+===Mirror universe===
+<div style="-moz-column-count:2; column-count:2;">
+* {{ISS|Banshee}} (NCC-1798 or NCC-1885)
+* {{ISS|Carnage}} (NCC-1785)
+* {{ISS|Constellation}} (NCC-1017 or NCC-1656)
+* {{ISS|Constitution}} (NCC-1700 or NCC-1705)
+* {{ISS|Deceiver}} (NCC-1502 or NCC-1821)
+* [[uSS Defiant (NCC-1764)|ISS ''Defiant'']] (NCC-1764)
+* {{ISS|Defiant|23rd century}} (NCC-1764-A)
+* {{ISS|Enterprise|NCC-1701}} (NCC-1701)
+* {{ISS|Enterprise|NCC-1701-A}} (NCC-1701-A) 
+* {{ISS|Excalibur|NCC-1664}} (NCC-1664)
+* {{ISS|Farragut}} (NCC-1708)
+* {{ISS|Hood}} (NCC-1703) 
+* {{ISS|Intrepid|NCC-1631}} (NCC-1631 or NCC-1831)
+* {{ISS|Kodos}} (NCC-1585)
+* {{iSS|Lexington|NCC-1709| (NCC-1709)}}
+* {{ISS|Nixon}} (NCC-2285)
+* {{ISS|Nobunaga}} (NCC-2315)
+* {{ISS|Potemkin}} (NCC-1657 or NCC-2435)
+* {{ISS|Relentless}} (NCC-1735 or NCC-1745)
+* {{ISS|Yorktown|Constitution class}} (NCC-1704 or NCC-1717) 
+</div>
+
+==Appendices==
+===Connections===
+{{constitution classes}}
+{{federation starship classes}}
+
+===Appearances===
+The Constitution class appeared as the {{uSS|Enterprise|NCC-1701| (NCC-1701)}} and {{uSS|Enterprise|NCC-1701-A| (NCC-1701-A)}} and a handful of other vessels throughout ''[[TOS]]'' and other TOS subseries including ''[[TAS]]'', ''{{ST|Early Voyages}}'' and ''[[Untold Voyages]]'' in all media. Appearances, apart from the ''Enterprise'' in TOS and related series include: 
+
+{{scroll box|width = 100%|content =
+* {{n|VAN|{{nd|Harbinger}}}}
+* {{e|ENT|In a Mirror, Darkly}}
+* {{eb|SCE|Interphase, Part One|Interphase, Part Two}}
+* {{n|TNG|{{nd|Reunion}}}}
+* {{g|TOS|Judgment Rites}}
+* {{g|ST|Klingon Academy}}
+* {{g|SA|{{gd|Starfleet Academy}}}}
+* {{n2|TOS|sub=The Brave and the Bold, Book One|The First Artifact}}
+* {{e|TNG|The Best of Both Worlds}} (seen briefly as wreckage)
+* {{n|TNG|The Captains' Honor}}
+* {{e|TOS|The Doomsday Machine}}
+* {{e|TOS|The Omega Glory}}
+* {{e|TOS|The Tholian Web}}
+* {{e|TOS|The Ultimate Computer}}
+* {{n|TOS|The Wounded Sky}}
+* {{e|ENT|These Are the Voyages...}}
+* {{e|DS9|Trials and Tribble-ations}}
+* {{n|TNG|Worf's First Adventure}}
+}}
+
+===References and notes===
+<references />
+
+===External link===
+* {{memoryalpha}}
+* {{sfu-wiki|Constitution class heavy cruiser}}
+
+[[category:federation starship classes]]
+[[category:mirror universe starship classes]]
+[[category:terran Empire starship classes]]
+[[category:federation cruiser classes]]
+[[category:federation heavy cruiser classes]]
+[[Category:23rd century Federation starship classes]]
+
+[[ja:コンスティチューション級]]

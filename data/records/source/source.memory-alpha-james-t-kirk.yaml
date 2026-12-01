@@ -1,0 +1,195 @@
+id: source.memory-alpha-james-t-kirk
+type: source
+title: 'Memory Alpha: James T. Kirk'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-james-t-kirk
+    revision_id: 3528451
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: James T. Kirk
+    url: https://memory-alpha.fandom.com/wiki/James_T._Kirk
+    revision_id: 3528451
+    retrieved: '2026-12-01'
+    pageid: 147243
+    timestamp: '2026-11-25T22:40:01Z'
+    categories:
+    - Educators
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet Headquarters personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Farragut (NCC-1647) personnel
+    redirects_from:
+    - James Kirk
+    - James R. Kirk
+    - James T. Kirk (alternate timeline)
+    - James Tiberius Kirk
+    - Jim Kirk
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2371'
+        tab2: '2269'
+        tab3: '2266'
+        tab4: '2259'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain
+        occupation: Starfleet officer
+        serial number: SC937-0176CEC
+        status: Deceased
+        datestatus: '2371'
+        born: 2233; Riverside, Iowa, United States, Earth
+        died: 2293 (presumed dead), USS Enterprise (NCC-1701-B) deflector control room; 2371, Veridian III (aged
+          60)
+        father: George Kirk
+        mother: Winona Kirk
+        sibling: George Samuel Kirk (brother)
+        relative: Kirk's pioneer ancestors; Tiberius Kirk (paternal grandfather); (maternal grandfather); Kirk's
+          uncle; Aurelan Kirk (sister-in-law); Peter Kirk (nephew); Kirk's other nephews
+        mstatus: Widower
+        partner: Miramanee (wife)
+        children: David Marcus (son via Carol Marcus)
+        pet: (dog)
+        actor: William Shatner; Sandra Smith (in Janice Lester's body); Paul Wesley
+    sections:
+    - Biography
+    - Early history
+    - Origins
+    - Childhood
+    - Starfleet career
+    - Academy years
+    - Early postings and assignments
+    - Service aboard the Republic
+    - Academy instructor
+    - Service aboard the Farragut
+    - Mission to Neural
+    - First encounter with the cloud creature
+    - Pike's interest
+    - Contact by La'An Noonien-Singh
+    - First officer Kirk
+    - Commanding the USS Enterprise NCC-1701
+    - Year One
+    - Year Two
+    - Year Three
+    - Year Four
+    - Year Five
+    - Chief of Starfleet operations
+    - The V'ger crisis
+    - First retirement
+    - Return to Starfleet
+    - Inspection tour
+    - Stealing the Enterprise
+    - Saving Earth
+    - Commanding the USS Enterprise NCC-1701-A
+    - Sybok and Sha Ka Ree
+    - Final mission
+    - Second Retirement
+    - Maiden voyage of the Enterprise-B
+    - The Nexus and death
+    - Legacy
+    - Personal interests
+    - Beliefs
+    - Skills and hobbies
+    - Personal combat
+    - Relationships
+    - Family
+    - George Kirk, Sr.
+    - Sam Kirk
+    - Children
+    - David Marcus
+    - Unborn child
+    - Friendships
+    - Nyota Uhura
+    - Spock
+    - Leonard McCoy
+    - Montgomery Scott
+    - Hikaru Sulu
+    - Janice Rand
+    - Ben Finney
+    - Jean-Luc Picard
+    - Romances
+    - Ruth
+    - Janice Lester
+    - La'An Noonien-Singh
+    - Carol Marcus
+    - Janet Wallace
+    - Areel Shaw
+    - Helen Noel
+    - Janice Rand
+    - Miri
+    - Lenore Karidian
+    - Edith Keeler
+    - Sylvia
+    - Marlena Moreau
+    - Drusilla
+    - Kelinda
+    - Elaan
+    - Miramanee
+    - Shahna
+    - Deela
+    - Marta
+    - Odona
+    - Rayna Kapec
+    - Antonia
+    - Martia
+    - Enemies
+    - Khan Noonien Singh
+    - Kor
+    - Harry Mudd
+    - Time travel
+    - Earth's 20th century
+    - Other temporal events
+    - Alternate timelines
+    - Captain of the UEF Enterprise
+    - Captain of the USS Farragut
+    - Corrupted Timeline
+    - Thelin's commanding officer
+    - Awards and honors
+    - Key dates
+    - Memorable quotes
+    - Existential Kirk
+    - Kirk on death
+    - In Harm's Way
+    - Kirk on women
+    - Kirk and Spock
+    - Opinions of Kirk
+    - Appendices
+    - Appearances
+    - Background information
+    - Casting Kirk
+    - Naming Kirk
+    - Character development
+    - Kirk's demise
+    - Ambiguities
+    - Reiteration
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "James T. Kirk", revision 3528451
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/james-t-kirk.wiki

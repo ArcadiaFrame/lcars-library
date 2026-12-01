@@ -1,0 +1,183 @@
+id: source.memory-beta-james-t-kirk
+type: source
+title: 'Memory Beta: James T. Kirk'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-james-t-kirk
+    revision_id: 980861
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: James T. Kirk
+    url: https://memory-beta.fandom.com/wiki/James_T._Kirk
+    revision_id: 980861
+    retrieved: '2026-12-01'
+    pageid: 79407
+    timestamp: '2026-10-26T16:19:59Z'
+    categories:
+    - 2233 births
+    - Articles with spoilers
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Rura Penthe prisoners
+    - Starfleet Academy personnel
+    - Starfleet Award of Valor recipients
+    - Starfleet Medal of Honor recipients
+    - Starfleet admirals
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet engineers
+    - Starfleet ensigns
+    - Starfleet first officers
+    - Starfleet helmsmen and flight controllers
+    - Starfleet lieutenants
+    - Starfleet operations personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Starfleet personnel (31st century)
+    - Starfleet tactical personnel
+    - Tarsus IV residents
+    - Time travellers
+    - USS Constitution (NCC-1700) personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    - USS Farragut personnel
+    - USS Omega personnel
+    - USS Republic (NCC-1371) personnel
+    - USS Sacagawea personnel
+    - USS Saladin personnel
+    redirects_from:
+    - Captain Kirk
+    - James Tiberius Kirk
+    - Jim Kirk
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: James Tiberius Kirk
+        alias: Kirok, Sam Jameson, Jim
+        species: Human
+        gender: male
+        homeworld: Earth
+        birthplace: Riverside, Iowa, Earth
+        born: 22 March 2233
+        death: 2371 aged 138
+        temporal displacement: Nexus displacement (2293–2371)
+        affiliation: Federation, Starfleet
+        father: George Samuel Kirk, Sr. aka Eugene Claudius Kirk
+        mother: Winona Kirk aka Marjorie Wimpole
+        sibling(s): George Samuel Kirk, Jr., Michele Suzanne Kirk
+        marital status: widowed
+        spouse(s): Miramanee, Lori Ciana, Teilani
+        children: David Marcus, Joseph Kirk
+        other relatives: Tiberius Kirk (paternal grandfather), James Davis (maternal grandfather), Aurelan Kirk
+          (sister-in-law, deceased), Peter Kirk, Alexander Kirk, Julius Kirk (nephews), Sinjin Kirk (great-nephew),
+          Henry (uncle, deceased), James Kirk (uncle), Frank Davis (uncle, deceased), Samuel Abraham Kirk (great-gran
+        occupation: Starfleet officer
+        serial number: SC937-0176CEC
+        prevassign: CO, USS Enterprise (NCC-1701-A)
+        assign: CO, Belle Reve
+        rank: Captain
+        insignia: 110pz|Uniform collar rank insignia image.
+        height: 5'10"
+        weight: 170 lbs.
+        eye color: hazel
+        hair color: brown (graying)
+        icon1: ''
+    sections:
+    - Biography
+    - Early history
+    - Starfleet Academy
+    - First year (2250-2251)
+    - Second year (2251-2252)
+    - Fourth year (2253-2254)
+    - Early Starfleet career
+    - Aboard the Farragut (2254-2257)
+    - Aboard the Constitution (2257-2258)
+    - Road to command (2258-2263)
+    - 'Captain of the Enterprise: The first five-year mission'
+    - Promotion to Captain (2264)
+    - Shakedown (2264-2265)
+    - First year (2265-2266)
+    - Second year (2266-2267)
+    - Third year (2267-2268)
+    - Fourth year (2268-2269)
+    - Fifth year (2269-2270)
+    - Return to Earth and promotion to the admiralty (2270-2273)
+    - The V'Ger incident and return to the Enterprise
+    - Second five-year mission (2273-2278)
+    - Retirement and romance (2280s)
+    - Return to the desk job (2284-2285)
+    - Khan and the Genesis incident (2285)
+    - Aftermath
+    - Retaining command
+    - Restoring Spock, exile, and losses
+    - Return to the mirror universe
+    - Excelsior
+    - Cetacean probe incident
+    - 'Enterprise-A: next five-year mission'
+    - Murder attempt
+    - Nimbus III incident
+    - Hunted man
+    - The trial of James T. Kirk
+    - R.J. Blaise
+    - Once a hero
+    - The Praxis Incident and the Khitomer Conference
+    - Final missions and romance aboard the Enterprise-A
+    - Death
+    - Return and life in the 24th century
+    - Second death and final resting place
+    - Legacy
+    - Credentials
+    - Alternate realities
+    - Starfleet service record
+    - Quotes
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "James T. Kirk", revision 980861
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/james-t-kirk.wiki

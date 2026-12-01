@@ -1,0 +1,94 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Battle of the Binary Stars", revision 941408. https://memory-beta.fandom.com/wiki/Battle_of_the_Binary_Stars?oldid=941408
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}{{battle
+| conflict = [[Federation-Klingon War of 2256]]
+|date = [[May]] 11, [[2256]]
+|location = ''[[The Binaries]]'' at the edge of Federation space
+|result = Klingon victory
+*Unification of Klingon [[Great House]]s
+*[[T'Kuvma]] martyred
+|combatant1 = [[United Federation of Planets]]
+|combatant2 = [[Klingon Empire]]
+|commander1 = [[Captain]] [[Philippa Georgiou]]†
+[[Admiral]] [[Brett Anderson]]†
+|commander2 = [[T'Kuvma]]†
+|strength1 = {{USS|Clarke|NCC-1661}}, {{USS|Dana}}, {{USS|Earhart|23rd century}}, {{USS|Edison|NCC-1683}}, {{USS|Europa|NCC-1648}}, {{USS|Gagarin|NCC-1309}}, {{USS|Kerala|NCC-1255}}, {{USS|Ride}}, {{USS|Shenzhou|NCC-1227}}, {{USS|Shran|NCC-1413}}, {{USS|Sioux}}, {{USS|T'Plana-Hath}}, {{USS|Yeager|NCC-1437}}
+|strength2 = ''[[Sarcophagus]]'', [[Klingon cleave ship]], 24+ Klingon [[warship]]s
+|casualties1 = Heavy, with seven starships destroyed (USS ''Clarke'', USS ''Edison'', USS ''Europa'', USS ''Shenzhou'', ''USS Shran'', USS ''T'Plana-Hath'', USS ''Yeager'')
+|casualties2 = Moderate; Klingon cleave ship and several [[Birds-of-Prey]] destroyed, T'Kuvma's flagship heavily damaged)}}
+The '''Battle of the Binary Stars''', also known as the '''Battle of the Binaries''', was the first opening battle of [[United Federation of Planets|Federation]]-[[Klingon]] [[Federation-Klingon War of 2256|War]] of [[2256]].
+
+==Prelude==
+Eleven [[year]]s after the [[Battle of Donatu V|Battle]] of [[Donatu V]] in [[2245]], [[T'Kuvma]] ordered his [[House of T'Kuvma|House]]'s [[T'Kuvma's flagship|flagship]] to disable a [[Interstellar Positioning Relay|interstellar relay]] near [[Gamma Hydra]] in order to lure in a [[Starfleet]] vessel, so that he could provoke a [[war]] between the Federation and [[Klingon Empire]]. The {{USS|Shenzhou|NCC-1227}} under [[Captain]] [[Philippa Georgiou]] investigated the relay. The ''Shenzhou''{{'}}s [[XO]], [[Commander]] [[Michael Burnham]] investigated the relay and discovered that the Klingons were there. She then came under attack by the Klingon {{dis|Rejac|Torchbearer}} and killed him in self-defense.
+
+Following Burnham's return to the ''Shenzhou'', Georgiou then sent a [[distress call]] to other Starfleet vessels in the area and informed them off the Klingons' incursion. Following Rejac's [[funeral]], T'Kuvma then lit the [[Beacon of Kahless]] to call upon the 24 [[Great House]]s of the Empire and it's [[Klingon High Council|High Council]]. During this [[time]], Commander Burnham, following advice given to her by [[Ambassador]] [[Sarek]], tried to talk Captain Georgiou into firing at the Klingons. However, when Georgiou refused, Burnham subdued her and attempted to order the [[crew]] to open fire. However, Captain Georgiou retook command before Burnham's order could be carried out and the Commander was then sent to the [[brig]] for [[mutiny]]. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars}})
+
+==The Battle==
+When 10 Starfleet vessels under the [[CO|command]] of [[Admiral]] {{dis|Brett Anderson|Admiral}} arrived, T'Kuvma claimed to want to discuss a [[Cease fire|truce]], but used this opportunity to destroy the {{USS|Europa|NCC-1648}} by having his [[cloaking device|cloak]]ed [[Klingon cleave ship|cleave ship]] ram into the Starfleet vessel. The ''Europa'' then initiated a self-destruct sequence which destroyed itself, it's crew and the cleave ship. ({{e|DSC|Battle at the Binary Stars}})
+
+Klingon reinforcements arrived destroying several more Starfleet ships. After most of the Starfleet ships were destroyed, T'Kuvma told the heads of the other houses to return to Qo'NoS to declare that Klingons would fight as a united Empire. The ''Sarcophagus'' then stayed behind to collect the Klingon dead for a funeral. ({{e|DSC|Battle at the Binary Stars}})
+
+During this time, the ''Shenzhou'''s crew then placed a explosive inside one of the klingon corpses and detonated. This crippled the ''Sarcophagus'' and allowed Captain Georgiou and Commander Burnham to beam aboard the ship and capture T'Kuvma. However, they came under attack by several Klingons and Georgiou was killed. Burnham then killed T'Kuvma. She was then beamed back, but was unable to retrieve Georgiou's body. ({{e|DSC|Battle at the Binary Stars}})
+
+==Aftermath==
+The Federation and Starfleet considered the battle a massacre. During this time, the Klingons took one of the {{USS|Yeager|NCC-1437}}'s officers, Lt. [[Ash Tyler]], prisoner and held him aboard a prison ship. Despite taking casualties, T'Kuvma was able to achieve his goal: unifying the Empire's [[Great house|Great houses]] to fight the Federation. However, with T'Kuvma's death, the Empire was without a leader and his flagship, along with its [[cloaking device]], were left adrift for six months. However, {{Dis|Kol|Commander}} of the [[House of Kor]] was able to take command of the ''Sarcophagus'' after he bribed its surviving crew to follow him and abandon [[Voq]] by stranding him on the {{USS|Shenzhou|NCC-1227}}. ({{E|DSC|Into the Forest I Go|Battle at the Binary Stars|The Vulcan Hello|The Butcher's Knife Cares Not for the Lamb's Cry|Choose Your Pain}})
+
+However, L'Rell then had Voq taken to the Matriarchs of the [[House of Mo'Kai]], where he underwent surgery to pose as Tyler in order to infiltrate Starfleet. Kol later became a general and consolidated his power over the [[Klingon High Council|High Council]]. ({{E|DSC|The Butcher's Knife Cares Not for the Lamb's Cry|Choose Your Pain|{{ed|Lethe}}|The Wolf Inside}})
+
+The Battle at the Binary Stars would be regarded as one of the most important historic battles between the Federation and the Klingon Empire, with every [[cadet]] studying it at [[Starfleet Academy]]. In [[2410]], in light of the emergence of a fleet of rogue Klingon ships led by [[J'Ula]], having been temporally displaced from [[2256]], [[Federation Alliance]] captains undertook a training simulation based on the Battle of the Binary Stars in order to understand [[23rd century]] Klingon tactics. ({{STO|Battle at the Binary Stars}})
+
+{{Stub-event}}
+
+==Ships at the Battle of the Binary Stars==
+===Federation vessels===
+{| class="chart" class="article-table sortable"
+|-
+! ship name !! [[registry number]] !! ship class !! earliest possible [[ship commissioning|launch date]] !! disposition !! legacy !! sources
+|-
+| {{uSS|Clarke|NCC-1661}} || [[NCC]]-1661 || {{class|Malachowski}} || [[2210]]<ref name="UPSS">{{rpg|Star Trek Adventures RPG|Utopia Planitia Starfleet Sourcebook}}.</ref> || destroyed ([[stardate]] 1207.3, [[11 May]] [[2256]])<ref name="BatBS">{{e|DSC|Battle at the Binary Stars}}.</ref> || {{class|Clarke|25th century}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Dana|NCC-1690}} || {{dislk|NCC-1690}} || {{class|Hoover}} || [[2209]]<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="ST">{{web|ST|StarTrek.com}}</ref> || {{uSS|Dana|hologram| (hologram)}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Earhart|NCC-1052}} || NCC-1052 || {{class|Engle}} || [[2224]]<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="ST"/> || {{class|Earhart}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Edison|NCC-1683}} || {{dislk|NCC-1683}} || {{class|Hoover}} || 2209<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="BatBS"/> || {{uSS|Edison|NCC-1683) (II| II}}; {{class|Edison}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Europa|NCC-1648}} || {{dislk|NCC-1648}} || {{class|Nimitz}} || [[2235]]<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="BatBS"/> || {{uSS|Europa|NCC-1648) (II| II}}; {{class|Europa}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Kerala|NCC-1255}} || NCC-1255 || {{class|Shepard}} || [[2195]]<ref name="UPSS"/> || active (2256)<ref name="BatBS"/><ref name="ST"/> || || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Ride}} || NCC-1265 || {{class|Shepard}} || 2195<ref name="UPSS"/> || active (2256)<ref name="BatBS"/><ref name="ST"/> || || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Shenzhou}} || {{dislk|NCC-1227}} || {{class|Walker}} || 2195<ref name="UPSS"/> || wrecked (stardate 1207.3, 11 May 2256)<ref name="BatBS"/> || {{class|Shenzhou}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Shran|NCC-1413}} || {{dislk|NCC-1413}} || {{class|Magee}} || [[2196]]<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="BatBS"/> || {{uSS|Shran|NCC-1413) (II| II}}; {{class|Shran|escort}} || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Sioux|NCC-1621}} || {{dislk|NCC-1621}} || {{class|Malachowski}} || 2210 || active (2256)<ref name="BatBS"/> || || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|T'Plana-Hath|NCC-1004}} || {{dislk|NCC-1004}} || {{class|Engle}} || 2224<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="ST"/> ||  || {{e|DSC|Battle at the Binary Stars}}
+|-
+| {{uSS|Yeager|NCC-1437}} || {{dislk|NCC-1437}} || {{class|Cardenas}} || [[2202]]<ref name="UPSS"/> || destroyed (stardate 1207.3, 11 May 2256)<ref name="ST"/> || {{uSS|Yeager|NCC-1437) (II| II}} || {{e|DSC|Battle at the Binary Stars}}
+|}
+
+===Klingon vessels===
+{| class="chart"
+|-
+! ship name !! ship class !! disposition !! sources
+|-
+| {{ship||Sarcophagus|starship}} || {{class|Sacrophagus}} || active ([[2410]])<ref name="Emergence">{{ss|STO|sub=Emergence|Step Right Up}}.</ref> || {{e|DSC|Battle at the Binary Stars}}
+|}
+
+==Appendices==
+===Connections===
+{{federation-Klingon War (2256)}}
+
+===References===
+<references/>
+
+===External link===
+* {{memoryalpha}}
+
+[[category:conflicts]]
+[[category:federation conflicts]]
+[[category:klingon conflicts]]

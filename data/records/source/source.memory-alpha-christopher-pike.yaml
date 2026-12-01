@@ -1,0 +1,142 @@
+id: source.memory-alpha-christopher-pike
+type: source
+title: 'Memory Alpha: Christopher Pike'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-christopher-pike
+    revision_id: 3518539
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Christopher Pike
+    url: https://memory-alpha.fandom.com/wiki/Christopher_Pike
+    revision_id: 3518539
+    retrieved: '2026-12-01'
+    pageid: 3106
+    timestamp: '2026-10-10T13:06:33Z'
+    categories:
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - Starfleet operations personnel
+    - USS Antares (23rd century) personnel
+    - USS Aryabhatta personnel
+    - USS Chatelet personnel
+    - USS Discovery personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Christopher Pike (alternate timeline)
+    - Christopher Pike (hologram)
+    - James Winter
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2267'
+        tab2: '2259'
+        tab3: '2254'
+        tab4: '2253'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Admiral
+        occupation: Starfleet officer
+        status: Uncertain
+        datestatus: '2267'
+        born: Early 23rd century, Mojave, California, United States of America, Earth
+        died: Uncertain, Talos IV
+        father: Pike's father
+        mother: Pike's mother
+        relative: (uncle), Pike's cousins
+        pet: Sir-Neighs-a-Lot; Tango; Mary Lou (horses)
+        actor: Jeffrey Hunter; Sean Kenney; Anson Mount (primary)
+        partner: Marie Batel
+    sections:
+    - Biography
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - Early postings and assignments
+    - First officer of the USS Enterprise
+    - Commanding the USS Enterprise
+    - Promotion of Lynne Lucero
+    - Testing Thira Sidhu
+    - First mission to Rigel VII
+    - Meeting the Talosians
+    - Sitting out the Klingon War
+    - Investigating the red bursts
+    - Commanding the USS Discovery
+    - Rescuing the Hiawatha crew
+    - New Eden
+    - Going after Spock
+    - Conflict with Control
+    - Continuing the mission
+    - '2258'
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - Passing the torch
+    - Tragic near-fate
+    - Return to Talos
+    - Legacy
+    - Alternate timelines
+    - Awards and honors
+    - Personal interests
+    - Pets
+    - Religion
+    - Relationships
+    - Friendships
+    - Robert April
+    - Una Chin-Riley
+    - Spock
+    - Leland
+    - Michael Burnham
+    - Joseph M'Benga
+    - T'Pring
+    - George Samuel Kirk
+    - Romances
+    - Alora
+    - Vina
+    - Marie Batel
+    - Memorable quotes
+    - Catchphrases
+    - Opinions of Pike
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Identifying performers
+    - Name and preliminary depictions
+    - Original casting
+    - Rewriting the part
+    - Recasting the part
+    - Disfigured portrayal
+    - Reception and aftermath
+    - First portrayal
+    - Reiteration
+    - Discovery
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Christopher Pike", revision 3518539
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/christopher-pike.wiki

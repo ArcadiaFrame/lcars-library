@@ -1,22 +1,74 @@
 id: source.memory-alpha-gary-mitchell
 type: source
-title: "Memory Alpha: Gary Mitchell"
+title: 'Memory Alpha: Gary Mitchell'
 tags:
   status: canon
-  sources: [{ source: source.memory-alpha-gary-mitchell }]
-  continuity: [prime]
+  sources:
+  - source: source.memory-alpha-gary-mitchell
+    revision_id: 3515058
+  continuity:
+  - prime
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   kind: wiki-page
   wiki:
     site: memory-alpha
-    page: "Gary Mitchell"
-    url: "https://memory-alpha.fandom.com/wiki/Gary_Mitchell"
-    revision_id: null   # filled by the Phase 3 importer
+    page: Gary Mitchell
+    url: https://memory-alpha.fandom.com/wiki/Gary_Mitchell
+    revision_id: 3515058
+    retrieved: '2026-12-01'
+    pageid: 3976
+    timestamp: '2026-09-27T15:45:14Z'
+    categories:
+    - Humans
+    - Starfleet operations personnel
+    - Telepaths
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Mitch
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human (Esper)
+        height: 5'9"
+        affiliation: Federation Starfleet
+        rank: Lieutenant commander
+        occupation: Helmsman, USS Enterprise (NCC-1701)
+        status: Deceased (KIA)
+        datestatus: '2265'
+        born: 1087.7; Eldman
+        died: 2265 (Stardate 1313.7); Delta Vega
+        sibling: Jenna Mitchell (stepsister)
+        relative: Mitchell's maternal ancestors
+        actor: Gary Lockwood
+    sections:
+    - Early history
+    - Starfleet career
+    - Starfleet Academy
+    - Later career
+    - Final mission
+    - Legacy
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
   licence:
-    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
-    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Gary Mitchell\""
-    verified: false
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Gary Mitchell", revision 3515058
   handling: attribution-required
   default_status: canon
+  path: data/wiki/memory-alpha/gary-mitchell.wiki

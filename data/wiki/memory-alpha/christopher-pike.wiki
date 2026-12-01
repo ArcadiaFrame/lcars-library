@@ -1,0 +1,799 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Christopher Pike", revision 3518539. https://memory-alpha.fandom.com/wiki/Christopher_Pike?oldid=3518539
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+{{Sidebar individual
+|tab           = 2267
+|image         = Christopher Pike, 2267.jpg
+|caption       = Christopher Pike in 2267
+|tab2          = 2259
+|image2        = Christopher Pike, 2259.png
+|caption2      = Christopher Pike in 2259
+|tab3          = 2254
+|image3        = Christopher Pike, 2254.jpg
+|caption3      = Christopher Pike in 2254
+|tab4          = 2253
+|image4        = Christopher Pike, 2253.png
+|caption4      = Christopher Pike in 2253
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Admiral]]
+|occupation    = [[Starfleet]] [[officer]]
+|status        = Uncertain
+|datestatus    = 2267
+|born          = Early [[23rd century]], [[Mojave]], [[California]], [[United States of America]], [[Earth]]
+|died          = Uncertain, [[Talos IV]]
+|father        = [[Pike's father 001|Pike's father]]
+|mother        = [[Pike's mother 001|Pike's mother]]
+|relative      = {{dis|Art|uncle}} ([[uncle]]), [[Pike's cousin 001|Pike's cousins]]
+|pet           = [[Sir-Neighs-a-Lot]]<br>[[Tango]]<br>[[Mary Lou]] ([[horse]]s)
+|actor         = [[Jeffrey Hunter]]<br>[[Sean Kenney]]<br>[[Anson Mount]] (primary)
+|partner       = [[Marie Batel]]}}
+{{alt disambiguation}}
+{{mirror disambiguation}}
+{{disambiguation link}}
+{{aquote|You're a Starfleet captain. You believe in service, sacrifice, compassion, and love. No. I'm not going to abandon the things that made me who I am because of a future... that contains an ending I... I hadn't foreseen for myself.|Christopher Pike<nowiki/>|2257|Through the Valley of Shadows}}
+
+'''Christopher "Chris" Pike''' was a [[23rd century]] [[male]] [[Human]] [[Federation]] [[Starfleet]] [[officer]] who was perhaps best known for serving as the [[commanding officer]] of the {{USS|Enterprise|NCC-1701}}. During his service, Pike was considered to be one of the most highly [[decoration|decorated]] [[starship]] [[captain]]s in Starfleet [[history]]. ({{ST|Q&A}}; {{DIS|Choose Your Pain|Brother}}; {{TOS|The Cage|The Menagerie, Part I}})<section begin=Christopher />
+
+== Biography ==
+=== Early life ===
+Pike was born in the [[city]] of [[Mojave]] on [[Earth]] in the early [[23rd century]]. ({{DIS|Saints of Imperfection}})
+
+During his time in Mojave, he learned that the best way to get into a cold stream was to jump right in. ({{DIS|Brother}})
+
+Pike had a [[pony]] named [[Sir-Neighs-a-Lot]] who [[fracture|broke]] his [[leg]] in a [[rainstorm]]. Pike's parents had the pony [[euthanasia|put down]], which caused Pike to cry for a [[week]]. ({{SNW|A Quality of Mercy}})
+
+Later on in life, Pike had two [[horse]]s &ndash; [[Tango]] and [[Mary Lou]] &ndash; which he rode through [[park]]land that surrounded the city. ({{TOS|The Cage|The Menagerie, Part I}})
+
+[[Pike's father 001|Pike's father]] was a [[science teacher]] who also taught [[comparative religion]]. This led to a very confusing household for Pike, causing him not to agree with his father on much. ({{DIS|New Eden}}) Pike also had a [[Pike's cousin 001|evasive female]] [[cousin]] who, according to Pike, apparently only gave a straight answer in [[church]]. ({{DIS|Saints of Imperfection}}) At one point during his [[childhood]], Pike heard a [[fable]] that described [[Hell-Fire]], something that he carried with him into his [[adulthood]]. ({{TOS|The Cage}})
+
+Since he was quite young, Pike had enjoyed the book ''[[A Princess of Mars]]'', which his father criticized as absurd. ({{SNW|Valles Marineris}})
+
+During his childhood, he was [[diagnose]]d with [[asthma]], and also suffered from [[space sickness]]. ({{DIS|Brother}})
+
+One of Pike's favorite [[foods and beverages|foods]] was [[Pike's mother 001|his mother]]'s homemade [[tomato]] [[sauce]]. ({{SNW|Among the Lotus Eaters}}) Pike [[hate]]d [[spider]]s. ({{DIS|An Obol for Charon}})
+
+{{bginfo|Pike was explained in dialogue to be "about [Kirk's] age" as of 2267 in "The Menagerie, Part I", which suggested a birth date around the late [[2220s]] or early [[2230s]], however, it was later indicated in ''Star Trek: Discovery'' that he was already in the Academy by the early 2220s.|A biography of Pike was included on the ''Star Trek'' movie app. According to that source, he was born in [[2205]], to {{Mb|Charlie Pike|Charles}} and {{mb|Willa McKinnies|Willa Pike}}, and spent part of his childhood living on the planet Elysium.|According to production designer [[Tamara Deverell]], the table in Pike's ready room aboard ''Discovery'' dated from his childhood. ''{{TrekMovie.com|2019/02/11/interview-tamara-deverell-on-designing-pikes-ready-room-section-31-and-more-for-star-trek-discovery}}''}}
+
+=== Starfleet career ===
+[[Alexander Marcus]] talked Pike into joining Starfleet. ({{film|12}})
+
+==== Starfleet Academy ====
+Sometime before [[2224]], Pike attended [[Starfleet Academy]], where he received top marks in all his classes with the exception of an "F" in {{dis|Astrophysics|course}}.
+
+He was part of the [[graduating class of 3201.14]]. He also met [[Philippa Georgiou]], who during their time at the Academy was able to drink Pike and their fellow [[cadet]]s under the table. ({{DIS|Brother|Saints of Imperfection}})
+<section end=Christopher/>
+
+==== Early postings and assignments ====
+[[File:Pike's file.jpg|thumb|Pike's dossier]]
+Upon [[graduation|graduating]] from Starfleet Academy, Pike was commissioned as an officer in Starfleet, with his first assignment being as a [[test pilot]]. ({{DIS|Light and Shadows}})
+
+As an [[ensign]], Pike served as a [[security officer]]. During an encounter with a [[Nausicaan]], Pike drew his [[phaser]] and ran after the pants-less Nausicaan. After tripping during the pursuit, he discovered that he had been entangled in the Nausicaan's pants. Following the encounter, [[Pike's lieutenant 001|Pike's lieutenant]] pulled him aside and told Pike that maybe a career path in security wasn't for him. ({{SNW|Children of the Comet}})
+
+Pike served on three Federation starships, the {{USS|Antares|23rd century}}, the {{USS|Chatelet}}, and the {{USS|Aryabhatta}}.
+{{bginfo|According to his biography on the ''Star Trek'' movie app, Pike enrolled in Starfleet in [[2223]] and was commissioned as an officer in [[2227]]. He served aboard several vessels, including the {{mb|USS Olympus (23rd century)|USS ''Olympus''}}, the {{mb|USS Aldrin (23rd century)|USS ''Aldrin''}}, and the {{USS|Yorktown|23rd century}}.}}
+
+Sometime during his career, he made a speech to [[Una Chin-Riley]]'s Academy class about a test mission he had flown. It was there that the two met and began a lasting friendship. ({{SNW|Ad Astra per Aspera}})
+{{Bginfo|The {{s|SNW}} novel [[Asylum (novel)|''Asylum'']] dates Pike's lecture as occurring in [[2233]].}}
+
+==== First officer of the USS ''Enterprise'' ====
+[[File:Pike and April picture.jpg|thumb|April and Pike]]
+During the [[2240s]], he was assigned to the {{USS|Enterprise|NCC-1701}} as [[Captain]] [[Robert April]]'s [[first officer]]. ({{DIS|Brother}})
+
+In [[2249]], [[Lieutenant]] Pike participated in a [[rescue mission]] in the [[Majalan system]] of the [[Majalan]] [[Alora]] from a damaged [[shuttle]]. Pike was nearly killed by a [[pulsar]] during the mission. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+{{bginfo|[[File:Christopher Pike, 2249.jpg|thumb|left|100px|Pike in 2249]]|A [[deleted scene]] from {{e|Lift Us Where Suffering Cannot Reach}} reveals that Pike was aboard the ''Aryabhatta'' when he met [[Alora]] in [[2249]].{{clear}}}}
+
+==== Commanding the USS ''Enterprise'' ====
+In [[2250]], Pike was given command of the ''Enterprise''. ({{DIS|Brother}}) He chose [[Una Chin-Riley]] as his first officer. She spent a week shadowing Pike before she took on her new role. ({{SNW|Ad Astra per Aspera}} ''display graphic'', {{SNW|Subspace Rhapsody}})
+
+By [[2253]], Una said that Pike was "the most heavily decorated fighting captain in Starfleet". ({{ST|Q&A}}) In 2259, he was regarded by [[Vice Admiral]] [[Pasalk]] as "one of Starfleet's most decorated officers." ({{SNW|Ad Astra per Aspera}})
+
+===== Promotion of Lynne Lucero =====
+[[File:Constitution transporter 2250s.jpg|thumb|left|Captain Pike saying farewell to Captain Lynne Lucero in the Enterprise's transporter room.]]
+Sometime during his tenure as captain of the ''Enterprise'', Pike oversaw the transfer of [[Lynne Lucero]] from the ''Enterprise'' to the {{USS|Cabot}}, as Lucero was taking command of the ''Cabot''. He noted in his captain's log that the ''Cabot'' was lucky to have her. ({{ST|The Trouble with Edward}})
+
+===== Testing Thira Sidhu =====
+[[File:Starfleet mask.png|thumb|Pike as a prisoner]]
+Pike also participated in a [[simulation]], designed by Chin-Riley, to test Cadet [[Thira Sidhu]]'s suitability to serve on the ''Enterprise'' during her evaluation; he was brought [[handcuffs|handcuffed]] and masked to [[Inventory Two]] on [[Starbase 28]] as a [[mutiny|mutineer]]. Pike told her that the station was under attack by [[Tholian]]s and ordered her to release him; Cadet Sidhu stood her ground, going so far as to threaten to shoot the captain. This prompted Pike to reveal that the situation had been simulated to test her resolve in a difficult situation. Pike then escorted Sidhu aboard the ''Enterprise'' and revealed her new assignment: ''Enterprise'''s [[engineering department]]. ({{ST|Ask Not}})
+
+===== First mission to Rigel VII =====
+[[File:Christopher Pike, 2254.jpg|thumb|left|Christopher Pike in 2254]]
+[[2254|Four years]] after assuming command of the ''Enterprise'', Pike led a [[landing party]] to [[Rigel VII]]. On this mission, the group was attacked by the [[Kalar]], and Pike himself was trapped by [[Kalar warrior 001|one of the warriors]] in an abandoned [[fortress]]. Three crewmen, including Pike's own [[yeoman]], [[Zac Nguyen]], were listed as casualties of this mission, while an additional seven, including [[Spock]], were injured, some severely. [[2259|Five years later]], it was discovered that Nguyen survived, and had since become ruler of a group of [[Kalar]]. The loss weighed heavily on Pike; with all the strain and overwork that followed, he began to question his own continuation as starship commander, his personality temporarily becoming closed off and brooding. The ''Enterprise'' then set out for [[Vega colony]] to [[hospital]]ize the sick and injured. ({{TOS|The Cage}}; {{SNW|Among the Lotus Eaters}})
+
+===== Meeting the Talosians =====
+[[File:Mojave remastered.jpg|thumb|Vina, Pike, Tango, and Mary Lou near Mojave]]
+En route to the Vega colony, the ''Enterprise'' intercepted an old-style [[radio-interference distress call]] carrying the [[call letters]] of the {{SS|Columbia}}, a [[survey]] expedition from the [[American Continent Institute]] which had been lost in the [[Talos star group]] in [[2236]]. At Pike's reluctant command, the ''Enterprise'' diverted and traced the signal to a [[crash land|crash site]] on [[Talos IV]]. After an initial encounter with supposed survivors, including an out-of-place young beauty named [[Vina]], it was revealed that the native [[Talosian]]s had used [[telepathy]] to create the illusion of an encampment; all the survivors except Vina were dead.
+
+[[File:Talosians 3.jpg|thumb|left|The Talosians]]
+Pike was overpowered and [[kidnap]]ped, and placed in a Talosian [[menagerie]]. There the Talosians attempted to manipulate him into mating with Vina, to create a population of illusion-controlled [[Human]] servants. Due to the Talosians' telepathy, Pike was forced to relive old memories and placed in illusory scenarios of lives that he could have if he abandoned his career as a starship captain. The scenarios included reliving the fight on Rigel VII, a picnic in parkland near Mojave with his two horses, and an illusory day in the life of an [[Orion]] slave-trader dealing in [[Orion slave girl|green animal women]]. Pike refused to mate with Vina, so the Talosians began to take steps to convince him to breed with other females of his crew; to this end, Yeoman [[J.M. Colt]] and Chin-Riley were captured.
+
+{{bginfo|In an ultimately unused line of dialogue from the final draft script of {{e|The Cage}}, Pike (then called "Winter") angrily told the Talosians, "''I'm not an [[ape]] beating its chest! I'm a thinking, rational being!''" Another excised line of dialogue, from the Mojave picnic scene, featured him admitting to Vina, "''I've been aching to be back here.''" It was also made clear in the script that he preferred Vina in the form she had taken when he had first seen her, due to how "wild" and "barbaric" she had seemed, a realization that led to her subsequently appearing as an Orion slave girl. In scripted but unused dialogue from that later scene, Pike was said to have stopped intermittently at the [[Orion colony|Orion colonies]], to "check things out," then sent "blistering report[s] on... 'the Orion traders taking shocking advantage of the natives...'" Also in the script, Pike prevented Vina's slave master from whipping her, though this situation doesn't arise in the final version of the installment.}}
+
+[[File:Vina, Pike, and Number One.jpg|thumb|Pike escapes his cage with Vina and Chin-Riley]]
+Inside his cell, Pike managed to capture [[The Keeper]]. Pike then threatened to break the Talosian's neck if he resisted, and all the illusions ceased from that point forward. Escaping with the others to the outside of the Talosian complex, Pike had Chin-Riley set a laser to overload, in an effort to make a statement to the Talosians about holding Humans captive. Indeed, the Talosians believed this violent reaction made Humans unsuitable for breeding. Vina's true appearance was then revealed, and Pike convinced the Talosians to restore her illusion of health and beauty while letting him and his crew members go free. Although the experience with the illusory worlds restored Pike's confidence in his command, it was recommended that all contact with the Talosians be restricted. [[General Order 7]] was enacted, threatening the [[death penalty]] should anyone travel there, for fear of the [[Federation]] falling under illusory indulgence. The mission refreshed Pike and he recommitted to being a Starfleet captain and continuing his 5 year mission, reverting back to his friendly and optimistic personality. ({{TOS|The Menagerie, Part I|The Menagerie, Part II}}; {{e|The Cage}})
+
+{{Bginfo|Captain Pike is significantly different in "The Cage" compared to how he normally is in Short Treks, Discovery and Strange New Worlds. As the events at Rigel VII weighed heavily on him, it is possible that this caused a temporary personality to change due to the grief and stress. At the end of "The Cage", Pike is quite clearly in a better state, making a joke with Dr. Bois responding with "And all ship doctors are dirty old men," smiling at that, and then immediatly after making a silly remark with Una by saying "What are we running here, a cadet ship number one?". Captain Pike is normally open and not serious all the time, showing that he has recovered by the end of "The Cage", being more like the Pike in other shows. This personality change is also briefly shown only for a moment upon hearing about the news and when returning to Rigel VII in the Strange New Worlds season 2 "Among the Lotus Eaters".}}
+
+===== Sitting out the Klingon War =====
+At the [[Battle of the Binary Stars|outbreak]] of the {{dis|Federation-Klingon War|2256-57}} in [[2256]], the ''Enterprise'' was engaged in a [[five-year mission]] and was ordered to remain on mission by Starfleet, held out of combat in reserve as a last resort. Missing the war took a toll on Pike and the rest of his crew. ({{DIS|Brother}})
+
+===== Investigating the red bursts =====
+As the war wound down in [[2257]], Spock took an unspecified leave of absence from Starfleet and voluntarily admitted himself to receive psychiatric care aboard [[Starbase 5]], a fact that Spock requested Pike to keep from his father, [[Sarek]], and his foster sister, [[Michael Burnham]]. ({{DIS|Brother|New Eden}})
+
+Following the end of the Klingon War in 2257 and the detection of seven [[red burst]]s across the [[Milky Way Galaxy|galaxy]], Starfleet ordered Pike to investigate the location of the only burst which could be traced. When the ''Enterprise'' suffered a catastrophic systems failure en route, Pike issued a [[priority one]] [[distress call]] that was picked up by the {{USS|Discovery}}. ({{DIS|Will You Take My Hand?|Brother}})
+
+==== Commanding the USS ''Discovery'' ====
+===== Rescuing the ''Hiawatha'' crew =====
+[[File:Burnham, Saru, and Pike.jpg|thumb|left|Pike meeting Saru and Michael Burnham]]
+With the ''Enterprise'' unable to continue its mission, Pike was ordered to assume command of the ''Discovery'' from [[acting captain]] [[Saru]] under [[Starfleet]] [[Regulation 19]], Section C. ({{DIS|Brother}})
+
+During the encounter with the [[interstellar asteroid]] at the location of a [[red burst]], Pike led a [[landing party]] to the {{USS|Hiawatha}}. His [[landing pod]] was hit by debris, forcing him to eject using a malfunctioning [[exo-suit]], after which he was rescued by [[Michael Burnham]]. When Burnham became trapped aboard the ''Hiawatha'', Pike returned to the stricken starship to rescue her.
+
+[[File:Pike in standard uniform.jpg|thumb|Pike in his ready room aboard the ''Discovery'']]
+Shortly thereafter, Starfleet temporarily assigned Pike as captain of ''Discovery,'' due to the ''Enterprise'' being compromised far worse than originally thought. He was tasked with determining the source of the signals and their intent. ({{DIS|Brother}})
+
+A millennium later, while being questioned by Starfleet in 3189, Jett Reno made reference to Pike's rescue of her from the ''Hiawatha''. ({{DIS|Die Trying}})
+
+===== New Eden =====
+[[File:Pike at the White Church.jpg|left|thumb|Pike in the White Church]]
+A short time later, another burst led Pike and the ''Discovery'' to an inhabited [[Terralysium|planet]] deep in the [[Beta Quadrant]]. A distress call and subsequent scans of the planet revealed it was inhabited by Humans. Not wanting to violate [[General Order 1]], Pike led an away team with Burnham and [[Lieutenant junior grade]] [[Joann Owosekun|Owosekun]] to the surface to investigate. On the surface, they discovered a unique syncretic blend of many Earth religions. While investigating, they were confronted by a local named [[Jacob]], prompting Pike to claim that they were visitors from the [[Northern Territory]]. While attending a local religious ceremony that night, they discovered the planet was populated by people saved from [[World War III]] nuclear exchange by an "[[Red Angel|angel]]".
+
+While doing further investigations on the surface, the away team was incapacitated by Jacob, who accurately believed them to be people from the "old Earth". They were able to escape and returned to the ''Discovery''. Pike returned to the surface, however, where he revealed the truth to Jacob, but told him he could not interfere in their society. As the two parted ways, Jacob gave him a World War III [[camera]] [[helmet]] in exchange for a long-lasting [[power cell]]. In the camera footage, Pike spotted an angel-like figure, which Burnham admitted she had seen earlier.
+
+During the same mission, a young girl named {{dis|Rose|New Eden}} discovered one of the landing parties' [[Type 2 phaser|phaser]] and accidentally caused it to discharge. Pike pushed her out of the way, causing him to suffer from the [[phaser]] blast instead. Pike would eventually recover. ({{DIS|New Eden}})
+
+===== Going after Spock =====
+Shortly afterwards, Spock's mother, [[Amanda Grayson]], rendezvoused with ''Discovery''. At her request, he contacted Starbase 5's commanding officer, [[Diego Vela]], who claimed Spock had killed several of their personnel and fled the station. Pike, Grayson, and Burnham all rejected this possibility. ({{DIS|Point of Light}})
+
+[[File:Pike and Number One.jpg|thumb|Pike and Chin-Riley talking aboard the ''Discovery'']]
+As part of his continuing investigation into the allegations against Spock, Pike met with Chin-Riley aboard the ''Discovery'', discussing the repairs to the ''Enterprise''. During this conversation, Chin-Riley revealed that [[Starfleet Command]] had placed a Level One classification on Spock's case, a very unusual decision to make regarding a line officer. They both agreed that the facts didn't add up before they parted ways. ({{DIS|An Obol for Charon}})
+
+Shortly after he began his search for Spock, Pike came into contact with [[Leland]] and [[Section 31]]. Leland made his presence known while assisting ''Discovery'' in its mission to rescue [[Ensign]] [[Sylvia Tilly|Tilly]] from the [[mycelial plane]]. ({{DIS|Saints of Imperfection}})
+
+[[File:Spock, Burnham, and Pike.jpg|thumb|left|Pike with Spock and Burnham]]
+After Michael Burnham and Spock escaped with assistance from {{mu|Philippa Georgiou}}, Pike came into conflict with Section 31 while heading towards Talos IV to rendezvous with Burnham, who had discovered Spock. He learned of this fact when a projection of Vina once more appeared and revealed the location of the two to him. When Pike and Section 31 operatives attempted to retrieve the two from the surface with a transporter, Vina appeared to Pike one final time and convinced him to break off the attempt, which was a ruse to trick Section 31 into thinking they had captured Spock and Burnham. Reuniting with Spock and Burnham, he ignored Leland's request for him to report for disciplinary action. ({{DIS|If Memory Serves}})
+
+===== Conflict with Control =====
+The situation came to a head when Pike and ''Discovery'', now wanted for [[treason]] by Starfleet, arrived at [[Section 31 Headquarters]]. While attempting to reset [[Control]], ''Discovery'' was attacked by the [[space station|station]]'s defenses in an attack that was ostensibly ordered by Starfleet. Upon beaming over to the station, the [[landing party]] discovered that [[Admiral]] [[Patar]] and all the personnel aboard the station had been killed two weeks prior when Control went rogue. ({{DIS|Project Daedalus}})
+
+During a mission to the [[Klingon]] [[monastery]] world of [[Boreth]] to recover a [[time crystal]], Pike experienced a vision of an unavoidable future if he continued with his quest. His vision showed him aboard a [[Class J starship]] on a training cruise when a [[baffle plate]] ruptured, leaking [[delta radiation]] into [[engineering]], causing severe burns and damage to his body. The vision then transported him to an empty corridor where he came face-to-face with himself in the [[wheelchair|life-support chair]] he would inhabit following the accident.
+
+[[File:Pike with a time crystal.jpg|thumb|Following a vision of the future, Pike accepts his fate]]
+Following this vision, he recoiled screaming in terror, and was given the option to give up and leave empty-handed, but carried on and retrieved the crystal. ({{DIS|Through the Valley of Shadows}})
+
+After the mission to Boreth, he returned to the ''Discovery'', only to detect thirty Control-commandeered Section 31 vessels on an intercept course. He ordered a distress call sent to the ''Enterprise'' and to prepare to [[auto-destruct|destroy]] the ''Discovery'' to prevent Control from taking possession of the time crystal. ({{DIS|Through the Valley of Shadows}})
+
+==== Continuing the mission ====
+===== 2258 =====
+[[File:Pike on the Enterprise, 2258.jpg|thumb|left|Pike on the bridge of the ''Enterprise'']]
+In [[2258]], after a few months of serving as captain of the ''Discovery'', Pike returned to his position as captain of the ''Enterprise'' to face a Control-possessed Leland and his Section 31 fleet. ({{DIS|Such Sweet Sorrow}}) After Burnham and the ''Discovery'' traveled through the [[wormhole]] to the [[32nd century]], in order to preserve the truth and ensure the sacrifices had not been made for nothing, Pike and his senior staff reported to Starfleet Command that the ''Discovery'' was lost with all hands.
+
+A hundred and twenty-seven days after the battle, the ''Enterprise'' departed to investigate a new moon in orbit of [[Edrin II]]. ({{DIS|Such Sweet Sorrow, Part 2}})
+
+Following the mission to Edrin II, Pike and the ''Enterprise'' returned to Earth for repair and downtime. ({{SNW|Strange New Worlds}})
+
+===== 2259 =====
+Pike spent his leave in [[Bear Creek]], [[Montana]], where he pursued a relationship with Captain [[Marie Batel]]. Affected by his vision of the future, Pike ignored several attempts at contact from [[Admiral]] Robert April, and was reluctant to resume command of ''Enterprise''. April eventually visited Pike at Bear Creek, where he informed him that Una Chin-Riley had been taken captive during a first contact mission to [[Kiley 279]]. Pike agreed to reassume command to rescue Una. He was able to locate Una on Kiley 279, and joined the away team to rescue her, using an experimental epigenetic serum to blend in with the locals. While Pike was able to rescue Una and her crew, he did wind up allowing himself and the ''Enterprise'' to be exposed as aliens, in an attempt to stop the Kiley from destroying themselves. ({{SNW|Strange New Worlds}})
+[[File:Christopher Pike, 2259.png|thumb|Pike in 2259]]
+
+Following the mission to Kiley, Pike was subsequently by Robert April for his actions on that world, but avoided repercussions due to a loophole April found. Pike decided to keep the captain's chair, as he was re-inspired to lead the ''Enterprise'' on new missions of exploration. Although he resumed his duties, Pike remained haunted by visions of his eventual fate shown as to him by the [[Boreth]] [[time crystal]]. ({{SNW|Strange New Worlds|Children of the Comet}})
+
+While on a mission to survey the [[Persephone system]], Pike hosted a dinner for his senior staff. During the survey, Pike was informed that a comet in the system would impact the system's inhabited planet. While searching for solutions, the ''Enterprise'' made contact with the {{dis|Shepherd|species}}s, who wished to prevent the planet from being saved. Pike attempted to negotiate with them, but failed due to the species' religious zealotry. However, after an exchange of fire, and damage to both ships, Pike was able to negotiate a ceasefire, while simultaneously, Spock altered the path of the comet from a shuttle without notice. ({{SNW|Children of the Comet}})
+
+On a mission to [[Hetemit IX]], Pike joined the away team, searching for evidence of the fate of a lost Illyrian colony. When an ion storm hit, Pike and Spock were trapped on the planet. While taking shelter in an old building, they encountered energy beings who wound up protecting them from the effects of the storm, which they discovered were actually the colonists themselves. After returning to the ''Enterprise'', Una confessed her Illiyrian heritage to Pike, and attempted to resign, which Pike refused, indicating that he would attempt to protect her from Starfleet, should the need arise. ({{SNW|Ghosts of Illyria}})
+
+The ''Enterprise'' was on a mission to [[Finibus III]], and found the colony there destroyed and empty. While searching for clues, they found a [[Federation cargo vessel]], which Pike ordered to dock with. As Pike was communicating with the leader of the survivors, the two ships were ambushed by a [[Gorn hunter ship]]. In an attempt to escape, Pike ordered them to hide in the gas clouds surrounding the system's [[brown dwarf]]. While hiding, Pike ordered maneuvers to get above the Gorn ship, and manually drop a torpedo on it. When more Gorn ships appeared, Pike put forward another unconventional idea: slingshot the ship around the neighboring [[black hole]], and leave behind something that would explode in their wake, making seem as if they had been destroyed by being sucked into the black hole. The maneuver proved successful, and Lieutenant Ortegas dubbed it the "[[Pike Maneuver]]". ({{SNW|Memento Mori}})
+
+[[File:Starbase 1 conference room.jpg|thumb|Pike negotiates with the R'ongovians]]
+At Starbase 1, Robert April recruited Pike and Spock to assist with negotiations with the [[R'ongovian]]s. After several challenging meetings with the R'ongovians, Pike played off a hunch, and argued that they in fact should not ally themselves with the Federation, appalling the admirals present. His approach, to appeal to various points of view of the R'ongovians, actually was the needed push to formalize the alliance. ({{SNW|Spock Amok}})
+
+On a cartographic mapping mission to the [[Majalan system]], Pike encountered an old acquaintance, [[Alora]], and became involved in the transfer of power of the [[First Servant]] of [[Majalis]], obligated to investigate as one of the parties involved had fired on a Federation ship. As his feelings for Alora developed, Pike learned of the true nature of the role of the First Servant, and left the planet disgusted, yet conflicted. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+
+When the ''Enterprise'' was hosting "Dr. [[Aspen]]", Pike prepared a formal meal for the guest, and some of his senior officers. Attempting to offer aid to colonists "Dr. Aspen" worked with, they discovered wrecked remnants of a colony, and became trapped in an energy net. Much to Spock's discomfort, Pike relied on "going with his gut" to escape the situation. Upon discovering the pirate ship responsible, the ''[[Serene Squall]]'', Pike assembled a boarding party that he led. Una chastised him for "playing fast and loose" with rules and regulations that day, seemingly in response to being called a "Boy Scout" earlier that day. The boarding party was promptly captured as soon as they beamed over. Pike negotiated an attempt to cook for the crew of the ''Serene Squall'' in exchange for his safety, which Pike used as an opportunity to seed concepts of mutiny in the crew. Pike eventually seized control of the ship enough to rendezvous with the ''Enterprise'', and be rescued. ({{SNW|The Serene Squall}})
+
+While surveying the [[Jonisian Nebula]], an alien [[consciousness]] brought the [[fairy tale]] ''[[The Kingdom of Elysian]]'' to life on the ''Enterprise'', in which Pike was used for the character of Sir [[Amand Rauth]]. Pike retained no memory of these events afterward. ({{SNW|The Elysian Kingdom}})
+
+Pike threw a celebration for Cadets [[Chia]] and Uhura finishing their cadet cruise, as well as the promotion of some other officers. The crew was then redirected to [[Valeo Beta V]] to attempt to recue the {{USS|Peregrine}} and its crew, if possible. Pike made the decision to give the cadets 'one last mission', which he would lead personally. The mission turned deadly, and Pike was left to question his role in the death of the several crewmembers who were lost at their memorial ceremony. ({{SNW|All Those Who Wander}})
+
+[[File:Christopher Pike, admiral and captain.jpg|thumb|Pike meets... himself]]
+During a mission to [[Outpost 4]] along the [[Romulan Neutral Zone]], Pike met [[Maat Al-Salah]], whom he recognized as one of the cadets who would die during the training accident that would ultimately seriously injure Pike. Pike considered writing a letter to Maat to dissuade him from joining Starfleet, in an attempt to avoid the accident. Before he could finish his letter, he was visited by an older version of himself from the future. This future Admiral Pike warned his 2259 counterpart that changing his own pre-ordained future would have dire consequences. To demonstrate this, he used a time crystal to send Pike to the year [[2266]] of his future, where he was still in command of the ''Enterprise'' during the [[Neutral Zone Incursion]]. Pike's involvement in this [[alternate timeline]] led to an endless war with the Romulans, with Spock being injured in his place. Returning to his own time, Pike deleted the letter and accepted his fate. He also began to take an interest in [[James T. Kirk]], currently a lieutenant aboard the ''{{dis|USS Farragut|NCC-1647}},'' after witnessing his command potential during these events. ({{SNW|A Quality of Mercy}})
+
+Shortly after Pike's return, Una was arrested for lying about being an [[Illyrian]], something that Pike was aware of and didn't officially report. Pike vowed to try to save Una from her fate of being imprisoned for hiding the truth about being from a genetically augmented species when joining Starfleet.({{SNW|A Quality of Mercy|Ghosts of Illyria}})
+
+Shortly thereafter, Pike and the ''Enterprise'' returned to Starbase 1 for inspection and shore leave. Pike left Spock in command for three days while he travelled to find a [[lawyer]] to defend Chin-Riley during her court-martial. Pike wound up on a planet in the [[Vaultera Nebula]], and negotiated the services of the lawyer [[Neera Ketoul]]. Ketoul and Batel convinced Pike to not testify at Una's hearing, despite his desire to do so, at which Una was ultimately not convicted of anything.  ({{SNW|The Broken Circle|Ad Astra per Aspera}})
+
+During a joint mission with the ''Cayuga'', Pike received information from Starfleet Command about his mission to [[Rigel VII]] five years earlier - apparently, during the ill-fated mission, cultural contamination had occurred, and the locals were now building structures in the shape of Starfleet deltas. Pike lead a small team - himself, Dr. M'Benga, and La'An Noonien-Singh - to go down to the planet and assess the situation. Pike piloted the shuttle himself, landing a long distance from any settlements. The group began experiencing strange symptoms almost immediately, which led to their capture. Pike was brought before the Kalar King Zacarias, who turned out to be the Starfleet officer [[Zac Nguyen]], whom Pike had left for dead five years ago. Nguyen explained how the planet caused the loss of memories, and that he would enjoy watching Pike suffer. Not long after, Pike awoke in the Kalar village with near-total amnesia. The trio fought for their escape, though La'An was wounded in the effort. While caring for La'An, Pike and M'Benga were told a Kalar legend of the Palace Kalar, who kept the memories of all in a sealed casket. Pike swore he would restore their memories, and fought his way into the Zacarias's palace, eventually taking the ex-officer hostage. Nguyen, though captive and injured, found it hilarious that Pike actually believed the Kalar legends, and explained the scientific basis of the amnesia - radiation from an asteroid that had impacted the planet, and the palace shielded from it. After some time in the palace, Pike began to regain his memories, and brought the others into the palace to regain theirs as well. After returning to the ''Enterprise'' with Nguyen in custody, Pike proposed a creative interpretation of the Prime Directive, which he used as grounds for removing the asteroid from the planet, restoring memory to all Kalar. ({{SNW|Among the Lotus Eaters}})
+
+[[File:Pike with green tunic 2.png|thumb|Pike hosts a Vulcan ceremony]]
+During a mission to the [[Kerkhovian moon]], a shuttle accident occurred, during which alien technology was left in the shuttle and Spock was transformed into a fully human form. Pike used the technology left behind to open a dialogue with the alien intelligence behind the incident, to no immediate result. Later that day, Pike welcomed Spock's guests - Amanda Grayson, T'Pring, and her parents - onboard, and hosted a formal dinner for them, preparing Vulcan cuisine specifically for them, and helped Spock ensure the rituals performed went smoothly. ({{SNW|Charades}})
+
+[[File:Pike and Kirk meet.jpg|thumb|left|Fleet Captain Pike and Lt. James T. Kirk meeting for the first time.]]
+Around stardate 2394.8, Pike was temporarily promoted to [[fleet captain]] and was given temporary command of the operation conducted in [[Bannon's Nebula]], which included command of [[Bavali Station]], the USS ''Farragut'', and several other support craft. During this mission he would meet James T. Kirk, soon-to-be [[first officer]] of the ''Farragut'', for the first time in this timeline. Kirk aided Pike and his crew in saving the lifeforms found in the nebula's deuterium, and met many of his future shipmates for the first time. ({{SNW|Lost in Translation}}; {{TOS|The Menagerie, Part I}})
+
+[[File:Christopher Pike, two-dimensional.jpg|thumb|Pike feels 'two-dimensional' after having an Orion Hurricane on his birthday.]]
+On stardate 2291.6, Pike met a pair of ensigns, [[Brad Boimler]] and [[Beckett Mariner]], from [[2381|one-hundred twenty-two]] years in the future at [[Krulmuth-B]]'s [[Krulmuth-B portal|portal]]. He also met Captain [[Harr Caras]] of the Orion "science" ship ''[[D'Var]]''. Pike was able to convince Caras to allow sending Boimler and Mariner back to the future in exchange for giving Caras' crew credit in discovering the portal. Pike was given a bottle of [[Orion delaq]], which he shared with his command crew on his birthday a short time later. ({{SNW|Those Old Scientists}})
+
+On stardate 2398.3, Pike and the ''Enterprise'' were then sent to transport Ambassador [[Dak'Rah]] to [[Starbase 12]]. Pike was concerned about Dr. M'Benga's and Nurse Chapel's reaction to the ambassador due to their [[Battle of J'Gal|encounter]] with his forces on [[J'Gal]]. Following a troublesome dinner, Pike agreed to speed up the Ambassador's departure. However, Rah was killed when he attacked the doctor. ({{SNW|Under the Cloak of War}})
+
+===== 2260 =====
+In [[2260]], Pike and his crew were infected by something from a subspace fold that caused them to sing like they were in a [[Musical]]. He inadvertently sang his disgust about his and the {{USS|Cayuga}}'s captain, [[Marie Batel]]'s choice of vacationing on [[Crivo]]. Pike was able to convince Uhura to help the crew in ending the singing with finale musical number. When the singing ended, Pike contacted Captain Batel and apologized. ({{SNW|Subspace Rhapsody}})
+
+After the Gorn established a [[Demarcation line]] between the Federation and [[Parnassus Beta]], Pike and several volunteers of his crew took in a rescue mission. Pike were able to find Captain Batel, Lt. [[Montgomery Scott]], and several members of her crew and the colonists. However, several of Pike's officers and the remaining colonists on the surface were taken by the Gorn aboard one of their [[Gorn destroyer|destroyer]]<nowiki/>s. The ''Enterprise'' was able place a wolkite tracker on the destroyer via a dual torpedo before they were forced to retreat. Pike then rendezvoused with Admiral April and the {{USS|Pablo Picasso}}. He had Spock and Nurse Chapel attend to Captain Batel's infection by the Gorn.
+
+Despite Pike wanting to rescue his officers and the colonists, April ordered Pike and the ''Enterprise'' to officially monitor the Demarcation line only. April told Pike to show the Gorn they were not prey. Thus, Pike had the ''Enterprise'' to follow the destroyer. He also approved of Commander Chin-Riley's donation of her [[Illyrian]] blood for Captain Batel. After following the destroyer through magnetic fields near a binary star system, Pike and his crew saw a armada of Gorn ships and sent a message to Starfleet warning of the armada heading towards Federation territory. After launching a long rage communications buoy, Pike wanted them to create a solar flare to signal the gorn. The ''Enterprise'' was able rescue the colonists and their officers and their signal made the Gorn return home for their hibernation cycle. ({{SNW|Hegemony|Hegemony, Part II}})
+
+===== 2261 =====
+Three months later, the ''Enterprise'' and its crew berthed at Starbase 1 for the [[Federation Day]] Centennial. While there, Pike and Batel discussed her recovery and the future of their relationship. When, during Centennial preparations, [[Trelane]] altered reality so that Spock and Christine Chapel were to be married, Pike participated in the wedding rehearsal. Afterwards, Pike threw Spock a bachelor party, during which Spock tried and failed to break Pike out of the altered reality they were currently experiencing. The next day, Pike attended the wedding. When Trelane's tricks were stopped, Pike awkwardly took to the stage and attempted to pivot the event into a Centennial celebration, which he was ultimately successful in. During the ensuing festivities, he offered [[Kelzing]], the bartender of the event, a position on the ''Enterprise''. ({{SNW|Wedding Bell Blues}})
+
+After the ''Enterprise'' departed, Batel stayed onboard, to spend time with Pike as she recovered. However, after returning to their quarters one day, he found her passed out on the floor, and medical scans showed her infection returning. Extremely worried over Batel, Pike agreed to a proposal by Dr. M'Benga to go search out a [[chimera blossom]] for use in an experimental treatment, which involved an illicit crossing into disputed space. Pike insisted only he and Dr. M'Benga would go on the mission to [[Kenfori]] to locate the [[flower]]s. Shortly after locating the chimera blossoms, The two officers detected Klingons, and hid in an abandoned building. Inside, they encountered anomalous figures that Pike could only describe as '[[zombie]]s'. After fighting their way to the roof, they discovered a [[Klingon raider]], which Pike suggested sealing to escape, but before they could, were cornered by the Klingon [[Bytha]], who had been hunting M'Benga. Before they coudl use the raider to escape, Pike and M'Benga were beamed back to the ''Enterprise''. After returning, Pike and Batel attempted to console each other over their fears of what her future may hold. ({{SNW|Shuttle to Kenfori}})
+
+Some time after, Pike allowed Ortegas' brother [[Beto Ortegas|Beto]] onboard, to make a documentary aboard the ''Enterprise''.
+
+During this time, Beto was allowed to observe a classified mission transporting a [[Jikaru]] from [[Tychus-B]] to [[Lutani VII]]. During this time, Pike learned learned of the sentience and suffering of the Jikaru, and made the decision to allow it to commit [[suicide]], and assisted by leading it into the [[Tychus|Tychus sun]]. To protect the remaining Jikaru on their [[homeworld]], Pike received authorization from [[Starfleet]] to end the Lutani project and place Tychus-B under [[quarantine]]. ({{SNW|What Is Starfleet?}})
+
+Not long afterwards, Pike was assigned to assist with a mission to [[Tezaar]]. As the [[Tezaarian]]s were pre-warp, but aware of the Vulcans, only Vulcans could interact with them. Pike, as well as several other members of the away team, used the [[Kerkhovian serum]] to transform into Vulcans, in what was supposed to be a short-lived experiment. However, after completion of the mission, the away team did not revert back to Humans as they were expected to. Pike's newfound Vulcan mind initially caused him to express a strong desire to remain Vulcan, but he was eventually returned to his original form. ({{SNW|Four-and-a-Half Vulcans}})
+
+{{Pna}}
+
+({{SNW|Through the Lens of Time|New Life and New Civilizations}})
+
+Pike would spend the next six months pushing the ''Enterprise'' and its crew though constant missions, with essentially no downtime, in an effort to prevent himself from dwelling on Marie Batel's fate. ({{SNW|Valles Marineris}})
+
+===== 2262 =====
+In [[2262]], Pike joined Dr. M'Benga and Lieutenant La'An Noonien-Singh on an away mission to [[Tulaxar]]. The mission involved delivering medical supplies and, much to Pike's enjoyment, riding [[horse]]s. After the conclusion of that mission, Pike was informed by Robert April that he he was being considered for promotion to [[Commodore]], which would move him away from the ''Enterprise''. Deeply unsure, Pike was given one mission's time to make a decision. 
+
+That next mission was indented to be a short, enjoyable mission to observe a [[category 10 interstellar squall]]. However, upon hearing a distress call from inside the anomaly, Pike ordered the ''Enterprise'' into it. The ''Enterprise'' was transported to an unfamiliar location, and severely damaged. Very soon after, the ''Enterprise'' was seized by [[Martian warship|an unfamiliar ship]]. After learning from Spock where and when they were, Pike attempted to negotiate with the captors. Pike offered medical and translation technology to the {{dis|Martian|prehistoric}}s, and described the mutually beneficial nature of the Federation, but the Martians remained unconvinced. Eventually, they stole [[antimatter]] from the ''Enterprise'', and departed. Pike made the difficult call to allow the Martians to use the antimatter to destroy [[Dol'drm (planet)|an entire inhabited planet that did not exist in the future]], which in turn would allow the evolution of humanity. 
+
+After returning to their home era, Pike debriefed April on what had happened. April joked that he would love to tell everyone that Pike was responsible for the existence of humanity, but instead swore him to secrecy regarding the events. Pike formally turned down his promotion to Commodore, and instead recommended Una Chin-Riley for a promotion to Commander. ({{SNW|Valles Marineris}})
+
+As of 2262, Captain Pike had referred six cases to [[Division 12]], the arm of Starfleet that investigated phenomena that couyld not be explained or handled by typical Starfleet personnel. Four were eventually resolved with scientific or alien explanations, but the outcomes of the other two were unknown to Pike as of that time. Reporting the discovery of the {{USS|Griffin}} added an additional occurrence to that tally. Pike's official report of the ''Griffin'' discovery intentionally left out many details, which La'An Noonien-Singh criticized him for, as she felt she should have been judged harsher for her actions on the ''Griffin''. ({{SNW|The Griffin Incident}})
+
+[[File:Envelope.png|thumb|Pike under the influence]]
+The ''Enterprise'' was assigned to host and mediate peace talks regarding the [[Rodaxian]] [[civil war]]. Recent events had left the crew highly stressed, and it was proposed to Pike that shore leave was required. On the ''Enterprise''s path was the resort world [[Cesnar]], known for its intoxicating atmosphere, and Pike agreed for arrangements to be made there. However, while under the influence of the planetary gases, Pike decided to reach out the the Rodaxians and move up the timeline of the peace talks, cutting preparation time for the crew off almost entirely. Pike promptly forgot that he had done this, and continued his vacation, which included getting substantial amounts of [[tattoo]]s. These included a portrait of a horse on his upper arm, a face tattoo, and parts of the speech for the pace talks down his arms on his hands. He also expressed interest in getting custom stationary for the ''Enterprise'', and having the crew use it. After returning to the ''Enterprise'', Pike did not have sufficient time to purge the effects of Cesnar's atmosphere from his system, resulting in the talks going poorly. Fortunately, a shuttle explosion was mistaken for the Rodaxian [[Formal Rite of Peace]], resulting a a positive resolution to the talks. As Pike began to fully return to his normal self, one of the first things he request was the removal of the tattoos. ({{SNW|Human Best Friend}})
+
+==== Passing the torch ====
+Around [[2263]], command of the ''Enterprise'' was passed from Pike to Captain Kirk. Around that time, Pike was promoted to Admiral. ({{SNW|Tomorrow's Enterprise}})
+
+Prior to joining Kirk on the ''Enterprise'', Pike's former science officer, Spock, had served with Pike for a total of eleven years, four months, and five days. ({{TOS|The Menagerie, Part I}})
+
+{{bginfo|According to {{e|Q2}}, Kirk's first five-year mission ended in [[2270]], and so it presumably started in [[2265]]. According to [[StarTrek.com]], Pike commanded the ''Enterprise'' from [[2251]] to [[2262]]. ''{{st.com|bl=1|archivedate=20230000000000|database_article/pike-kelvin}}''}}
+
+==== Tragic near-fate ====
+[[File:Christopher Pike with radiation burns.png|thumb|Fleet Captain Pike wounded by delta rays]]
+In 2266, Fleet Captain Pike was on an inspection tour of the ''[[Lucas]]'', a [[Class J starship|class J]] [[Training ship|training vessel,]] when one of the [[baffle plate]]s ruptured, causing a [[radiation leak]], just as he had seen in the time crystal vision on Boreth nine years earlier. Pike managed to rescue [[Starfleet Academy 23rd class J cadets|all the cadets]] who were still alive, but found himself caught in the automatic [[lockdown]] as [[delta radiation]] reached critical levels. ({{TOS|The Menagerie, Part I}}; {{DIS|Through the Valley of Shadows}}; [[New Life and New Civilizations (episode)|SNW:"New Life And New Civilizations]]")
+
+Prior to his injury, he was described by [[Jose I. Mendez]] as being "''big, handsome man, vital, active.''" Afterwards, the disfigured Pike was put on a form of advanced life support which sustained his withered body and life functions, as he was too weak and incapacitated to move or respond to physical stimuli. His [[wheelchair]] was tuned to his brain and could use blinking light signals to respond to simple queries in the affirmative (one flash) or negative (two flashes), but that was the extent to which he could communicate. ({{TOS|The Menagerie, Part I}})
+
+{{bginfo|According to StarTrek.com, Pike was on board the {{USS|Republic}} when he suffered his radiation poisoning. ''{{st.com|bl=1|archivedate=20230000000000|database_article/pike}}''}}
+
+==== Return to Talos ====
+[[File:Kirk, Pike, and Spock.jpg|thumb|left|Pike with Kirk and Spock]]
+In [[2267]], after being contacted by the Talosians, [[Commander]] Spock devised a plan to use a fake message in an attempt to divert the ''Enterprise'' (of which he was now first officer under Captain Kirk) to [[Starbase 11]], where Pike was hospitalized. Spock's intention, risking execution if caught, was to deliver Pike to Talos IV, where the Talosians could tap Pike's mind with telepathy and illusions, providing a hospice of sorts in sparing him from dying helplessly in his lifeless body.
+
+Pike, also contacted beforehand by the Talosians, at first refused Spock's plot to spirit him away to Talos IV. However, on the journey to the forbidden planet, images of Pike's earlier experience on Talos IV &ndash; presented during Spock's on-board [[court martial]] (a court martial later revealed to have been concocted by the Talosians) &ndash; convinced Pike to accept the Talosians' offer.
+
+[[File:Pike and Vina.jpg|thumb|A restored Pike descending with Vina on Talos IV]]
+On Talos IV, with the help of the Talosians, Pike lived out a life of illusion with Vina, in which his devastating handicap no longer existed. Pike went into retirement from Starfleet active duty and lived on Talos IV permanently, with no further outside contact, since the secrecy of the Talosian power made his fate largely unknown. ({{TOS|The Menagerie, Part I|The Menagerie, Part II}})
+{{clear}}
+
+== Legacy ==
+Pike had a strong moral center and devotion to the values he found embodied in the Federation, spending his life in its service and defense. In numerous incidents, he risked his life for causes he deemed just. Even when faced with evidence of his future, Pike accepted this fate as he had confirmed that his sacrifice saved lives. ({{DIS|Brother|New Eden|Through the Valley of Shadows}}; {{SNW|A Quality of Mercy}})
+
+In the mid-[[24th century]], [[Pike's Birthday]] was celebrated as a Federation holiday. He was revered by [[Brad Boimler]], who would dress up as Pike for [[Halloween]]. According to Boimler, he was known for "diplomacy ...patience, forgiveness, benevolence... really great hair." ({{SNW|Those Old Scientists}})
+
+In [[3189]], after failing to connect with his crew, Captain Saru compared his efforts with Pike's and noted to Tilly that Pike made connecting with his crew seem so effortless. ({{DIS|Forget Me Not}})
+
+When Captain Saru was trying to come up with a catchphrase, he asked Ensign Tilly for suggestions, and one of the options was Pike's own catchphrase "Hit it". ({{DIS|The Sanctuary}})
+[[File:Pike quote in Turbolift.png|thumb|left|A famous Pike quote]]
+In [[3191]], while preparing to fly the {{ISS|Enterprise|NCC-1701}} -- the USS ''Enterprise'' from the [[mirror universe]] -- out of a [[wormhole]] with the help of the {{USS|Discovery}}, [[Cleveland Booker]] suggested saying "hit it" before beginning their plan. Well aware that it was Pike's catchphrase, [[Captain]] [[Michael Burnham]] called it too weird and decided to go with her own "let's fly." ({{DIS|Mirrors}})
+
+In [[3195]], he was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+A quote from Pike was also displayed inside a [[Starfleet Academy]] [[turbolift]]. ({{SA|Vitus Reflux}})
+
+== Alternate timelines {{anchor|Alternate timeline}} ==
+In an [[alternate timeline]], Pike managed to avoid his life-altering accident by writing a letter dissuading Cadet [[Maat Al-Salah]] from joining Starfleet using the information that he gained from the [[time crystal]] on [[Boreth]]. As a result, Pike remained captain of the USS ''Enterprise'' for years more to come. However, Pike's actions when confronted with the [[Neutral Zone Incursion]] differed from that of Captain Kirk in the prime timeline, and resulted in an endless war between the [[Romulan]]s and the Federation in which millions died.
+
+[[File:Christopher Pike, late 23rd century.jpg|thumb|Rear Admiral Christopher Pike in an alternate timeline]]
+This version of Pike was eventually promoted to [[rear admiral]] and consulted with the monks at Boreth, learning that his actions also prevented reunification between the Vulcans and Romulans, due to Spock having suffered serious injuries (resembling Pike's own in the original timeline). In order to stop himself from making this mistake, Pike convinced the monks to give him another time crystal to travel back in time, and show his past self the consequences of his actions. As a result, this timeline was erased from existence. ({{SNW|A Quality of Mercy}})
+{{clear}}
+
+== Awards and honors ==
+:[[Starfleet Medal of Valor]]
+:[[Medal of Excellence]]
+:[[Order of Tactics]]
+:[[Legion of Honor]]
+:[[Star Cross]]
+:[[Medal of Commendation]]
+:[[Decoration for Gallantry]]
+:[[Extended Tour Ribbon]]
+:[[Starfleet Silver Palm]]
+:[[Proficient Service Medallion]]
+:[[Legate's Crest of Valor]]
+:[[Scientific Legion of Honor]]
+:[[Carrington Award]]
+:[[Federation Citation of Honor]]
+:[[Okuda Award]]
+:[[Rigel Cup]]
+:[[Campbell Award]]
+[[File:Starfleet database, decorated captains.jpg|left|thumb|Pike was listed among Starfleet's finest captains in 2256]]
+By [[2256]], Pike was one of Starfleet's most decorated captains, ranked among other legends such as Robert April, [[Jonathan Archer]], [[Matthew Decker]], and [[Philippa Georgiou]]. ({{DIS|Choose Your Pain}})
+
+The [[Christopher Pike Medal of Valor]] was named in Pike's honor. [[Benjamin Sisko]] and {{dis|Solok|Vulcan}} received the award in the [[24th century]]. ({{DS9|Tears of the Prophets|Take Me Out to the Holosuite}})
+
+On the planet [[Cestus III]], [[Pike City]] was named after him. ({{DS9|Family Business|The Way of the Warrior}}) There was also a [[shuttlecraft]] ''{{dis|Pike|shuttlepod}}'' carried on board the {{USS|Enterprise|NCC-1701-D|-D}}. ({{TNG|The Most Toys}})
+
+{{bginfo|Upon naming the Cestus III settlement Pike City after Christopher Pike, the writers of {{s|DS9}} also speculated somewhat about the character. "''We figured, hey, for all we know, Pike was the one who discovered that world in the first place,''" recalled [[Robert Hewitt Wolfe]]. ({{ds9c|241}})|In the first draft script of {{VOY|Flashback}}, it was established that [[Harry Kim]] had never read Captain Pike's journals, though [[Kathryn Janeway]] recommended them to Kim. All mention of Pike was excised from the episode by the time the final draft of the script was issued.}}
+{{clear}}
+
+== Personal interests ==
+=== Pets ===
+{{Christopher Pike's Horses}}
+Pike was fond of horses, having owned equines at multiple times in his life. ({{SNW|Strange New Worlds}},{{TOS|The Cage|The Menagerie, Part I}}) On two separate occasions, he suffered the traumatic loss of a horse to an [[accident]], causing an [[injury]] serious enough to warrant [[euthanasia]]. ({{SNW|A Quality of Mercy|What Is Starfleet?}})
+
+=== Religion ===
+
+== Relationships ==
+=== Friendships ===
+==== Robert April ====
+[[File:Pike and April, 2259.jpg|thumb|Captain Pike and Admiral April on ''Starbase 1'']]
+Due to Pike being [[Robert April]]'s first officer, the two became friends. Even after April was promoted to [[admiral]], Pike was still able to call him by his first name "Bob". ({{SNW|Strange New Worlds}})
+
+Sometime prior to April's promotion, Pike and him took a picture when they were both still wearing an earlier version of the Starfleet uniform. ({{SNW|Children of the Comet|A Quality of Mercy}})
+{{clear}}
+
+==== Una Chin-Riley ====
+[[File:Pike and Una hug.jpg|thumb|Pike and Una hug]]
+Pike met [[Una Chin-Riley]] when he gave a speech to her Academy class about a test mission he had flew. Following Pike's speech, Chin-Riley came up to him afterwards and pointed out a [[flaw]] he had made during reentry. He found it bold and annoying, but she was right. ({{SNW|Ad Astra per Aspera}})
+
+Over the years, the two would develop a friendship and a respect for one another. ({{SNW|Strange New Worlds|Ghosts of Illyria}})
+
+{{bginfo|According to the {{s|SNW}} novel {{dis|Asylum|novel}}, Chin-Riley and Pike met in [[2233]].}}
+{{clear}}
+
+==== Spock ====
+[[File:Spock likes the sound.jpg|thumb|Christopher Pike and Spock on Talos IV]]
+Pike first met Spock in [[2253]] when he transferred to the ''Enterprise'' from [[Starbase 40]] to become Pike's new [[science officer]]. ({{ST|Q&A}}) By [[2257]], Spock became one of Pike's most valued bridge officers as he trusted him implicitly. ({{DIS|Brother}}; {{SNW|Among the Lotus Eaters}} ''display graphic'')
+
+When Spock decided to remain onboard the ''Discovery'', Pike believed there weren't words to describe the pride Pike had for him. ({{DIS|Such Sweet Sorrow}})
+
+Spock wound up returning to the ''Enterprise'' during the events at [[Battle near Xahea|Xahea]], and served under Pike for several more years, during which time they continued to become friends. After realizing that preventing his own death meant that Spock would die instead, and take with him any chance of peace with Romulus, Pike again accepted his fate without hesitation and expressed relief at Spock's own survival. ({{DIS|Such Sweet Sorrow|Such Sweet Sorrow, Part 2}}; {{SNW|Strange New Worlds|A Quality of Mercy}})
+
+Even after Pike was promoted to [[fleet captain]] and left the ''Enterprise'', Spock was fond of Pike even so far as to risk court martial in 2267 to kidnap his disabled former captain and bring him to Talos IV to live a life of illusion and happiness. ({{TOS|The Menagerie, Part I|The Menagerie, Part II}})
+{{clear}}
+
+==== Leland ====
+During his lifetime, Pike and Section 31 [[agent]] [[Leland]] had been friends, though their differing career paths and resulting value systems strained that friendship considerably. ({{DIS|Saints of Imperfection}})
+{{clear}}
+
+=== Michael Burnham ===
+As the adoptive sister of his science officer, Pike was somewhat familiar with [[Michael Burnham]] through Spock, who assured the captain that she was smart. Because of this, Pike had a reasonably good opinion of Commander Burnham when the two met each other and was pleased when she was able to make a quick summary of the red signals, comparing them to how a compass pointed towards the North Pole. After Pike assumed captaincy over the USS ''Discovery'', the two continued to work besides one another without issue and both showed high opinions about the other as colleagues and friends. After bidding farewell to the bridge crew of ''Discovery'' before their departure from the [[23rd century]], Pike praised Burnham for having become one of the few people to discover what lay at their hearts and thanked her for allowing him to watch her journey to this realisation. When the captain told the departing crew that he was confident that the officers would face whatever waited for them with bravery and honour, Burnham led her comrades in saluting Pike, who proceeded to defend their vessel from Control in the ensuing battle, watching as Michael guided ''Discovery'' into the unknown. Several months later, after Spock noted that he continued to feel the weight of Burnham's absence, Captain Pike expressed similar feelings, telling the science officer that he also missed her. ({{DIS|Brother|Such Sweet Sorrow|Such Sweet Sorrow, Part 2}}; {{SNW|Strange New Worlds}})
+
+==== Joseph M'Benga ====
+[[File:Pike and M'Benga.jpg|thumb|Pike and Joseph M'Benga]]
+Pike and Joseph M'Benga became friends sometime prior to [[2259]]. M'Benga toured [[Mojave]] with Pike and in return, Pike toured [[Kenya]] with him. The two were reunited when M'Benga was assigned to the ''Enterprise'' as chief medical officer. ({{SNW|Strange New Worlds}})
+{{clear}}
+
+==== T'Pring ====
+Due to Spock being assigned to Captain Pike's command, T'Pring and Pike were acquainted with one another as T'Pring called Pike by his first name. ({{SNW|Strange New Worlds}})
+{{clear}}
+
+==== George Samuel Kirk ====
+[[File:Sam Kirk and Chris Pike.jpg|thumb|Pike and Sam Kirk]]
+Sometime prior to [[2259]], Pike met [[George Samuel Kirk]] and was well acquainted with Sam and his family. Upon Pike's return to the ''Enterprise'', he personally requested Kirk be assigned to the ''Enterprise''. ({{SNW|Strange New Worlds}})
+{{clear}}
+
+=== Romances ===
+==== Alora ====
+[[File: Pike and Alora.jpg|thumb|Pike and Alora]]
+Pike met the [[Majalan]] [[Alora]] in [[2249]] when he was a lieutenant. He struck up a relationship with her, after he risked his life to rescue her shuttle from a [[pulsar]]. According to Pike, he was hitting on her just a little. The two wouldn't meet again until a decade later when the ''Enterprise'' saved Alora's life again. During their second encounter, the two would sleep together. Their relationship ended when Pike soon discovered that the ascension ceremony involved connecting the [[First Servant]] directly to Majalis' power systems to keep the city afloat. Pike was disgusted at the idea of a civilization being built on the suffering of a child, and brusquely requested to be beamed back to his ship, leaving a tearful Alora behind. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+{{clear}}
+
+==== Vina ====
+[[File:Pike and Vina, 2257.jpg|thumb|Pike and Vina reuniting]]
+Christopher Pike first met [[Vina]] when the ''Enterprise'' made contact with Talos IV in 2254. ({{TOS|The Cage}})
+
+Three years later, in [[2257]], Pike and Vina reunited when the Talosians used their powers to project Vina's image to Pike on the ''Discovery''. ({{DIS|If Memory Serves}})
+
+[[2267|Ten years later]], following Pike's delta radiation exposure accident, Spock commandeered the ''Enterprise'' and transported Pike from [[Starbase 11]] to [[Talos IV]], where The [[Talosian]]s allowed Pike to function in his normal state, and he and Vina were finally reunited in person. ({{TOS|The Menagerie, Part I|The Menagerie, Part II}})
+{{clear}}
+
+==== Marie Batel ====
+[[File:Pike and Batel.jpg|thumb|Pike and Batel kissing]]
+Sometime after returning to Earth, Pike and fellow Starfleet Captain [[Marie Batel]] began a romantic liaison. The day before Captain Batel was supposed to ship out, Pike made breakfast for the two of them at his home in [[Bear Creek]], [[Montana]]. Batel inquired about if he had made a decision about returning to captain the ''Enterprise'' or resign. She also inquired about what was bothering him but Pike told her that it was so classified that even her high [[security clearance]] wouldn't allow him to tell her. Before she left, Batel told Pike that she hoped he wasn't around when she returned as she believed he had better places to be. ({{SNW|Strange New Worlds}})
+
+Pike's relationship with Batel continued as the ''Enterprise'' and her ship, the {{USS|Cayuga}}, participated in upgrades to outposts along the Romulan Neutral Zone. In the course of that mission, Batel was forced to arrest Una Chin-Riley for her illegal genetic modifications, placing a strain on their relationship, although Batel admitted that she didn't like her arresting Una any more than Pike did. ({{SNW|A Quality of Mercy}})
+{{clear}}
+
+== Memorable quotes ==
+"''You either live life &ndash; bruises, skinned knees and all &ndash; or you turn your back on it and start dying.''"
+:- '''Pike''', understanding the advice of [[Phil Boyce]] ({{TOS|The Cage}})
+
+
+"''Wherever our mission takes us, we'll try to have a little fun along the way, too, huh? Make a little noise? Ruffle a few feathers."''
+:- '''Pike''', to Michael Burnham, on ''Discovery''{{'}}s new mission ({{DIS|Brother}})
+
+
+"''Be bold. Be brave. Be courageous. [[Black alert]]."''
+:- '''Pike''', to the crew of the ''Discovery'' prior to his first spore jump ({{DIS|New Eden}})
+
+
+"''Our mission? We explore. We seek out new life and new civilizations. We boldly go where no one has gone before."''
+:- '''Pike''', to the ''Enterprise''{{'}}s bridge crew about their mission ({{SNW|Strange New Worlds}})
+
+
+"''Right up until the very end, life is to be worn gloriously because, until our last moment, the future is what we make it.''"
+:- '''Pike''', to the [[Kiley]] council ({{SNW|Strange New Worlds}})
+
+=== Catchphrases ===
+"''Hit it.''"
+:- '''Pike'''{{'}}s order for implementing an idea just suggested ({{DIS|Brother|Such Sweet Sorrow, Part 2}}; {{s|SNW}})
+
+=== Opinions of Pike ===
+"''Chris, you set standards for yourself no one could meet. You treat everyone on board like a Human being except yourself.''"
+:- '''Phil Boyce''', on Pike's personality. ({{TOS|The Cage}})
+
+
+"''What are the three most salient facts about Captain Pike?"''<br>
+"''One, his capacity for hearing out another point of view is exceeded only by his willingness to change his own once he's heard you out. Two, even though he is the most heavily decorated fighting captain in Starfleet, he views resorting to force as an admission of failure. And three... he is utterly unsentimental except when it comes to horses.''"
+:- '''Spock''' and '''Una Chin-Riley''', on Pike ({{ST|Q&A}})
+
+
+"''I know diplomacy is one of your many, many strengths. That and patience, forgiveness, benevolence... really great hair.''"
+:- '''Bradward Boimler''', to Christopher Pike ({{SNW|Those Old Scientists}})
+
+== Key dates ==
+* Early [[2200s]] &ndash; Pike is born in [[Mojave]], [[California]] on [[Earth]]
+* [[Stardate|Stardate 3201.4]]: graduates from [[Starfleet Academy]]
+* Between stardate 3201.4 and the year [[2249]]:
+** Assigned to the {{USS|Antares|23rd century}}
+** Assigned to the {{USS|Chatelet}}
+** Assigned to the {{USS|Aryabhatta}}
+* 2240s&ndash;[[2250]]: Assigned to the {{USS|Enterprise|NCC-1701}} under [[Captain]] [[Robert April]] as First officer
+* 2250: Appointed captain of the USS ''Enterprise''
+* [[2250s]]: Sets out on a [[Five-year mission]]
+* [[2254]]: Achieved [[first contact]] with the [[Talosian]]s
+* [[2256]]&ndash;[[2257]]: Along with the rest of the ''Enterprise'' crew, sits out the {{dis|Federation-Klingon War|2256-57}}
+* 2257-[[2258]]:
+** Temporarily appointed captain of the {{USS|Discovery}}
+** Achieved first contact with the [[New Eden]] Humans on [[Terralysium]]
+* 2258: Returns to the ''Enterprise'' on Stardate 1050.8
+* [[2259]]:
+** Achieved first contact with the [[Kiley]] on [[Kiley 279]]
+** Achieved first contact with the {{dis|Shepherd|species}}
+** Temporarily promoted to fleet captain
+* [[2266]]: Exposed to [[delta radiation]] leaving him disfigured and confined to a [[wheelchair]].
+* [[2267]]: With assistance from the Talosians, is able to live out a life of illusion on [[Talos IV]]
+
+{{Enterprise 1st officers}}
+{{Enterprise COs}}
+{{Discovery COs}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}}
+** {{e|The Menagerie, Part I}}
+** {{e|The Menagerie, Part II}}
+* {{DIS}}
+** {{e|Brother}}
+** {{e|New Eden}}
+** {{e|Point of Light}}
+** {{e|An Obol for Charon}}
+** {{e|Saints of Imperfection}}
+** {{e|The Sound of Thunder}}
+** {{e|Light and Shadows}}
+** {{e|If Memory Serves}}
+** {{e|Project Daedalus}}
+** {{e|The Red Angel}}
+** {{e|Perpetual Infinity}}
+** {{e|Through the Valley of Shadows}}
+** {{e|Such Sweet Sorrow}}
+** {{e|Such Sweet Sorrow, Part 2}}
+* {{ST}}
+** {{e|Q&A}}
+** {{e|The Trouble with Edward}}
+** {{e|Ask Not}}
+* {{SNW}}
+** {{e|Strange New Worlds}}
+** {{e|Children of the Comet}}
+** {{e|Ghosts of Illyria}}
+** {{e|Memento Mori}}
+** {{e|Spock Amok}}
+** {{e|Lift Us Where Suffering Cannot Reach}}
+** {{e|The Serene Squall}}
+** {{e|The Elysian Kingdom}}
+** {{e|All Those Who Wander}}
+** {{e|A Quality of Mercy}}
+** {{e|The Broken Circle}}
+** {{e|Ad Astra per Aspera}}
+** {{e|Tomorrow and Tomorrow and Tomorrow}}
+** {{e|Among the Lotus Eaters}}
+** {{e|Charades}}
+** {{e|Lost in Translation}}
+** {{e|Those Old Scientists}}
+** {{e|Under the Cloak of War}}
+** {{e|Subspace Rhapsody}}
+** {{e|Hegemony}}
+** {{e|Hegemony, Part II}}
+** {{e|Wedding Bell Blues}}
+** {{e|Shuttle to Kenfori}}
+** {{e|A Space Adventure Hour}}
+** {{e|Through the Lens of Time}}
+** {{e|The Sehlat Who Ate Its Tail}}
+** {{e|What Is Starfleet?}}
+** {{e|Four-and-a-Half Vulcans}}
+** {{e|Terrarium}}
+** {{e|New Life and New Civilizations}}
+** {{e|Valles Marineris}}
+** {{e|The Griffin Incident}}
+** {{e|Human Best Friend}}
+** {{e|A Case of Chiaroscuro}}
+** {{e|Level-Five Transporter Accident}}
+** {{e|Off-Hour}}
+** {{e|Like Chronitons Through the Hourglass}}
+** {{e|Orders of Magnitude}}
+** {{e|Once La'An a Time}}
+** {{e|Tomorrow's Enterprise}}
+</div>
+
+=== Background information ===
+==== Identifying performers ====
+[[File:Robert Herron, The Cage.jpg|thumb|Pike's stunt double Robert Herron]]
+Captain Pike was [[Roles with multiple performers|played by]] [[Jeffrey Hunter]] in the original unaired pilot, {{e|The Cage}}, and in segments of archive footage from that episode which were included in {{e|The Menagerie, Part I}} and {{e|The Menagerie, Part II}}.
+
+Actor [[Sean Kenney]] portrayed a disfigured Pike in the "The Menagerie" two-parter, because the part of a wheelchair-bound Captain Pike was a bit role in the context of the script and would not justify the expense of hiring back the more popular Jeffrey Hunter for such a small part, especially since he had moved on to other projects. Hunter's [[stunt double]] for the role, [[Robert Herron]], made appearances in "The Cage" and "The Menagerie, Part II".
+
+In {{s|DIS}}, {{s|ST}} and {{s|SNW}}, Christopher Pike was portrayed by [[Anson Mount]].
+
+==== Name and preliminary depictions ====
+Christopher Pike was originally named [[Robert April]], which was then changed to James Winter. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', pp. 206 & 209) [[James Blish]] noted that the scripts for ''[[Star Trek]]''{{'}}s original unaired pilot, {{e|The Cage}}, were "heavily revised in various handwritings and Pike confusingly appears from time to time as 'Captain Spring' and 'Captain Winter.'" A revised draft of the script for "The Cage", from {{d|20|November|1964}}, listed him as Captain James Winter. {{OrionPress|articles/thecage.htm}} However, that moniker was used only briefly; the name change from James Winter to Christopher Pike was made on [[25 November]]. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 206)
+
+An ultimately unused concept for the depiction of Captain Pike was suggested to Gene Roddenberry by "The Cage" Director [[Robert Butler]]. "''I begged him to do [...] a captain who had been out there for seven [years] [...] but it all fell on deaf ears,''" Butler recalled. (''[[The Star Trek Interview Book]]'', p. 101)
+
+In the aforementioned script, Captain Winter was described thus; "''Our first and most important impression is that he would not be completely out of place on the bridge of a naval cruiser in our own day. About [[2220|thirty-four]], he is a complex personality with a sensitivity and warmth which the responsibilities of command often forces him to hide.''"
+
+''Star Trek'' consultant and historian [[Larry Nemecek]] once claimed the character's full name, by the time the part was filmed for "The Cage", was changed to "Christopher R. Pike". Nemecek also suggested a holdover of the middle initial as a possible reason for why a tombstone commemorating Captain [[James T. Kirk|Kirk]] in {{TOS|Where No Man Has Gone Before}} is emblazoned "James R. Kirk", though his middle name was later established as "Tiberius". ({{STM|98|37}}) However, no [[canon]]ical evidence provides Pike's middle initial as "R", or even states he had a middle name.
+
+In reality, [[LeVar Burton]] knew, when he auditioned for the role of [[Geordi La Forge]] in {{s|TNG}}, that the name of the captain from the original ''Star Trek'' pilot had been "Christopher Pike". He used that knowledge to "break the ice" with [[John Pike]], the President of Paramount Network Television, during the audition. (''[[Stardate Revisited: The Origin of Star Trek - The Next Generation]], Part Two: Launch'', [[TNG Season 1 Blu-ray]] special features)
+
+The American author {{w|Kevin McFadden}} (b. 1955) took "Christopher Pike" as his pen name.
+
+==== Original casting ====
+Trying to find a suitable lead actor for ''Star Trek'' was the most difficult factor in casting "The Cage". The role had several requirements. These included physical attractiveness, the ability to project a huge degree of personal warmth to increase the chances of likeability and, thirdly, believability in the part, such as by looking athletic and being convincing in a position of leadership. (''[[Star Trek: The Original Series 365]]'', p. 007; ''[[The Making of Star Trek]]'', p. 111) By the time ''Star Trek'' started casting for the lead actor, so many other series were in production that there were very few performers available. Those who were could afford to be selective about what part they took. (''[[The Making of Star Trek]]'', p. 111)
+
+Before [[Gene Roddenberry]] wrote "The Cage" (but once the captain's name was Christopher Pike), he asked [[Lloyd Bridges]] to accept ''Star Trek''{{'}}s lead role. (''[[The Star Trek Interview Book]]'', p. 9; ''[[These Are the Voyages: TOS Season One]]'', "Chapter Three: Designing ''Star Trek''"; {{ste|4|2|146}}) "''When I approached him with it,''" stated Roddenberry, "''he said, 'Gene, I like you, I've worked with you before in the past, but I've seen science fiction and I don't want to be within a hundred miles of it...{{'}}''" (''[[The Star Trek Interview Book]]'', p. 9) Not only had Bridges seen science fiction, he had been burned by it. Less than two years had passed since ''Daily Variety'' had complained about an episode of ''The Lloyd Bridges Show'' wherein he had played an astronaut who landed on an alien planet. Thus, Bridges was not eager to participate in another outer space adventure any time soon. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Three: Designing ''Star Trek''") Concerning the performer's anxious reaction to the prospect of featuring on ''Star Trek'', Roddenberry noted, "''I understood what he meant then.''" (''[[The Star Trek Interview Book]]'', p. 9) This was because Roddenberry accepted that science fiction of the time was poor. Hence, he thought the choice Bridges made "wasn't a foolish move on his part." (''[[Star Trek - Where No One Has Gone Before]]'', p. 9) Roddenberry attempted to make a persuasive argument that he could do science fiction differently, but was not yet sure himself if he could manage to do so. (''[[The Star Trek Interview Book]]'', p. 9) Ultimately, Bridges made it clear that he strongly believed appearing in an outer-space series would obliterate his future credibility.
+
+Following Lloyd Bridges' rejection, Gene Roddenberry spent several weeks in search of a suitable actor to play the part. (''[[Star Trek Memories]]'', paperback ed., p. 41) "''I came to realize [...] that there just weren't a lot of actors who would do it,''" he related. "''I was talking about what was in many people's eyes a silly show.''" (''[[The Star Trek Interview Book]]'', p. 9) Nonetheless, many actors were considered. Roddenberry noted, "''We went through a lot of film in casting the part.''" (''[[Star Trek - Where No One Has Gone Before]]'', p. 9) Several casting consultants submitted lists of names to Roddenberry, which he then analyzed. One such list was comprised of forty names, including the following:
+
+:Nick Adams
+:Jack Cassidy
+:Mike Connors
+:Frank Converse
+:Ray Danton
+:Howard Duff
+:Steve Forrest
+:Peter Graves
+:Sterling Hayden
+:Earl Holliman
+:[[Skip Homeier]]
+:Ed Kemmer
+:Robert Loggia
+:[[Jack Lord]]
+:Cameron Mitchell
+:Leslie Nielson
+:Hugh O'Brien
+:[[Rhodes Reason]]
+:Jason Robards, Jr.
+:George Segal
+:[[William Shatner]]
+:[[Robert Stack]]
+:[[Warren Stevens]]
+:Guy Stockwell
+:[[Liam Sullivan]]
+:Rod Taylor
+:Efram Zimbalist, Jr.
+
+Though not included in the above list, James Coburn was an additional possibility; [[Majel Barrett Roddenberry|Majel Barrett]] strongly suggested him to Gene Roddenberry and a group of other men. Barrett found her suggestion rejected because Coburn &ndash; in the opinions of the aforementioned men, including Roddenberry &ndash; "wasn't sexy enough," although Roddenberry later revised his judgment. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 209; ''[[The Star Trek Interview Book]]'', p. 9)
+
+After analyzing the lists from his casting consultants, Gene Roddenberry sent a shorter list of names to the television network [[NBC]] for their comments. This list included James Coburn, [[Jeffrey Hunter]], Dan O'Herlihy, Patrick O'Neal, and Tom Tryon. The next day, he was notified by [[Herbert F. Solow]], via memo, that the network was "very much against" Jeffrey Hunter and two others on the list. NBC proposed several alternatives, including Patrick McGoohan and Mel Farrar. The memo ended by saying, "''There was a strong reaction for both James Coburn and Patrick O'Neal.''" (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', pp. 209-210)
+
+[[File:Jeffrey Hunter and Gene Roddenberry with the 3-foot Enterprise model.jpg|thumb|Jeffrey Hunter, dressed as Pike, with Roddenberry and the ''Enterprise'']]
+Gene Roddenberry finally selected Jeffrey Hunter &ndash; who had recently portrayed Jesus in ''King of Kings'' &ndash; to feature as Captain Pike. (''[[Star Trek Memories]]'', paperback ed., p. 41) "''Jeff Hunter seemed to be about the closest to what I had in mind for a captain,''" Roddenberry stated. (''[[Star Trek - Where No One Has Gone Before]]'', p. 9)
+
+At this point, [[Robert Butler]] &ndash; director of "The Cage" &ndash; was unfamiliar with Jeffrey Hunter, who was aged thirty-seven. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Three: Designing ''Star Trek''") Butler remembered, "''Jeffrey Hunter had probably been cast beyond my control, which is the way it goes, but I certainly knew of him.''" ({{STM|6|53}})
+
+[[Joseph D'Agosta]], a casting director who Gene Roddenberry consulted, later explained that the casting of Jeffrey Hunter as Pike was "a network-producer-[[Desilu]] decision." (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 211) D'Agosta clarified about the actor, "''That was a selection made from the name list given by the network and the studio. I was not even involved in that.''" (''[[The Star Trek Interview Book]]'', p. 213) However, D'Agosta also laid claim to having somehow "dealt" with Hunter from a casting perspective. (''[[Star Trek Memories]]'', paperback ed., p. 58)
+
+Though Jeffrey Hunter had found starring as the title character in the short-lived television series ''Temple Houston'' to have been a disastrous experience (one year earlier), he nonetheless accepted the ''Star Trek'' role, agreeing to make another TV pilot. The [[reference works|reference book]] ''[[These Are the Voyages: TOS Season One]]'' ("Chapter Three: Designing ''Star Trek''") postulates that he did so while possibly motivated by "fearing his initial failure in television had hurt his chances to reclaim big screen status." In a comment Hunter made upon acquiring the Captain Pike role, he joked that any actor able to rule over all of Christianity could easily command a starship crew. After some typical haggling between agents, Hunter was hired. (''[[Star Trek Memories]]'', paperback ed., p. 41) Hunter was contracted to play Pike over the course of sixteen days, receiving US$10,000 in return. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 211) The captain was the final role in "The Cage" to be cast. (''[[The Making of Star Trek]]'', p. 111)
+
+At about this time, Jeffrey Hunter was highly enthusiastic about ''Star Trek'', particularly about the potential of the series. He talked enthusiastically about the project, after production on "The Cage" ended. In an interview for the ''Los Angeles Citizen News'', he raved, "''It's a great format because the writers will have a free hand [regarding the kinds of stories they could tell].''" In addition, he told the same publication (on {{d|30|January|1965}}) that the thing which most intrigued him about the show was the high reliability of its projections as regards the future. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Four: Test Flight & Filming 'The Cage'" and "Chapter Five: Double or Nothing: A Second Pilot")
+
+On {{d|19|March|1965}}, Gene Roddenberry sent a note to Jeffrey Hunter, inviting him, his wife and a few other people to a Desilu screening of "The Cage". (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot"; ''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 225) Although NBC had unofficially revealed they planned to give the unprecedented go-ahead for the making of a second pilot (having been dissatisfied with "The Cage"), Hunter's contract required his participation in only one pilot, not two. If the already-produced pilot sold, he would be locked into a five-year contract. If the pilot was not purchased, he was contractually free to pursue other interests. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot") Recollected Herb Solow, "''We therefore had to devise a plan that would enable us to keep Jeff Hunter in the fold [[...] ] We [...] looked forward to running the completed pilot for our star, Jeff Hunter. We hoped it would convince him to do another pilot.''" (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 63)
+
+The screening, which turned out to be a fateful event, was held on {{d|25|March|1965}}. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 225) Remembered Herb Solow, "''Gene and I waited in the Desilu projection room for [Jeff Hunter] [...] to arrive. He never did.''" Hunter's wife, Joan 'Dusty' Bartlett, attended the ceremony in his stead. "''We traded hellos, and I nodded to Gene,''" Solow carried on. "''He flicked the projection booth intercom switch. 'Let's go.' And so it went. As the end credits rolled, and the lights came up, Jeff Hunter's wife gave us our answer: 'This is not the kind of show Jeff wants to do, and besides, it wouldn't be good for his career. Jeff Hunter is a movie star.' Mrs. Hunter was very polite and very firm. She said her good-byes and left, having surprisingly and swiftly removed our star from our new pilot.''" (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 63) Having decided she hated the pilot episode, Bartlett didn't want Hunter to remain in the role of Captain Pike. She convinced him that, being a dutiful husband, he didn't want to resume the persona either and that science fiction was beneath him. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 225; ''[[The Star Trek Interview Book]]'', p. 10) In contrast to how Pike firstly contemplates resigning his commission and retiring from Starfleet but later changes his mind, Hunter's change of heart led him to want to quit. (''[[Star Trek: The Original Series 365]]'', p. 007)
+
+In his {{y|1993}} autobiography ''[[Star Trek Memories]]'' (paperback ed., p. 70), [[William Shatner]] alleged that Jeffrey Hunter was essentially "fired" from playing the part of Captain Pike. Shatner asserted, "''Apparently there were problems with Jeffrey. Not while he was shooting or on the set or anything like that, but afterward. They started when the go-ahead came in for the second pilot, and Hunter's wife, who was an ex-model, suddenly started coming to production meetings. Evidently she hated the first pilot, and as a result she began to frequently storm into Gene's office, loudly making demands like 'from now on, my Jeff must only be shot from certain angles,' and apparently it became 'Jeff wants this' and 'Jeff demands that.' Gene later told me that he'd much rather be dealing with Jeff and his agent, or even Jeff and a gorilla, than Jeff and his wife. He continued that there were so many tantrums, restrictions and ultimatums being laid out on the table that he finally thought, 'Well, I can't possibly do an entire series like this. They'll drive me nuts.{{'}}''" In [[Leonard Nimoy]]'s {{y|1995}} autobiography ''[[I Am Spock]]'' (hardback ed., p. 32), Nimoy agreed with Shatner, saying, "''Jeff Hunter was let go when his wife began to represent him and made what Gene considered excessive demands.''"
+
+In reality, Jeffrey Hunter &ndash; having decided to give up the character of Pike &ndash; made his feelings known to Gene Roddenberry within two weeks of the Desilu screening. On {{d|5|April|1965}}, Roddenberry responded with a private letter between them in which he stated, "''I am told you have decided not to go ahead with ''Star Trek''. This has to be your decision, of course, and I must respect it. You may be certain I hold no grudge or ill feelings and expect to continue to reflect publicly and privately the high regard I learned for you during the production of our pilot.''" (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', pp. 225-226)
+
+Even though a second ''Star Trek'' pilot was commissioned, Jeffrey Hunter was insistent that he not participate in the making of that episode, entitled {{e|Where No Man Has Gone Before}}. "''Business affairs negotiated with Jeffrey Hunter,''" remembered [[Oscar Katz]], "''and we all thought it was the usual actor/network situation. They don't want to do it for reason XYZ, and it's a device [...] for getting the price up. We kept increasing the price and he kept saying no. One day I said, 'What's up with Jeffrey Hunter?' and I was told he just won't do it at any price. Finally I said, 'Tell Jeffrey Hunter to get lost. Tell him we're going to do the pilot without him.{{'}}''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 14) Shortly thereafter, once the trade papers began reporting about a second ''Star Trek'' pilot, Hunter told J.D. Spiro for his ''Milwaukee Journal'' report, "''I was asked to do it, but, had I accepted, I would have been tied up much longer than I care to be.''" Hunter's decision to depart was propelled specifically by the fact he wanted to focus on his career in feature films, instead of resuming his participation in television productions. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot") In his autobiography, Shatner acknowledged that the "official" story reported over years had been that Hunter turned down the role of Pike and was unable to commit to the series due to a film commitment, despite Shatner disputing this account. (''[[Star Trek Memories]]'', paperback ed., p. 70) Hunter's departure left an opening for the series lead. "''I just had to pick someone else,''" noted Roddenberry. William Shatner was who he picked, Shatner going on to regularly appear as [[James T. Kirk]]. (''[[The Star Trek Interview Book]]'', p. 11) The replacing of Hunter with Shatner was reported in ''Daily Variety'' on {{d|4|May|1965}}. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot")
+
+Desilu and NBC executives had discussed possibly broadcasting "The Cage" as a movie-of-the-week if ''Star Trek'' did not proceed as a series. After that pilot episode was rejected, Jeffrey Hunter was approached by Desilu; they requested he rejoin the cast in order to enable the filming of enough additional footage to make the movie option viable. (''[[Star Trek: The Original Series 365]]'', p. 092) The year was {{y|1965}} when Gene Roddenberry proposed to film added scenes to lengthen "The Cage" into a feature-length movie. He also planned to try organizing a theatrical release for it. Hunter refused, though, to have any participation in these plans. (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 251)
+
+=== Rewriting the part ===
+Despite Jeffery Hunter's rejections, the canon portrayal of Christopher Pike was affected when the decision was made for the archive footage from the original pilot to be edited into a two-parter together with contemporary scenes that would form an "envelope" around those depictions of the past. In an early version of the two-parter &ndash; which was called "From the First Day to the Last" and was written by [[John D.F. Black]] &ndash; an official review of Pike's actions on Talos IV took place at Trium Supply Base after Spock asked Kirk to take Pike, who was now in a disabled condition and confined to a wheelchair but was still capable of nodding, back to the planet, to die there. The request was opposed by Commander Jermane, a desk-bound officer who had placed a ban on travel to Talos IV, because he believed the Talosians were a menace, and he wanted to do everything he could to make Pike look bad. Although otherwise residing at the base hospital, Pike attended an initial, morning review session. He was then examined by his doctor at the hospital, who decided the strain was too much for him. After Jermane persuaded the doctor to change his mind, however, Pike was forced to attend another review session that afternoon, an arrangement [[Doctor]] [[Leonard McCoy|McCoy]] protested against without success.
+
+In the second part of the "From the First Day to the Last" two-parter, Kirk expressed that he was determined to enable Pike to return to the planet but that an imperative question for the review to consider was whether Pike had escaped from Talos IV or solved "the problem of Talosian menace" there. Despite the potential consequence of being hanged, McCoy was ready to take Pike out of the hearing room if he seemed at all to be becoming too ill. As the afternoon session got underway, Pike glared at Commander Jermane, moments before the footage of Pike's previous visit to Talos VI began to be displayed and analyzed by the group. After their review of Pike's past actions and a private (unseen) discussion between Kirk and Jermane, Kirk returned to the hearing room and asked Pike how he was feeling. Pike managed to answer Kirk with a small nod, just as a male nurse arrived to take Pike back to the base hospital.
+
+As it turned out, "Commander Jermane" was actually a Talosian who had taken the place of the real Jermane, who had dreamt of personal glorification and had sought that dream on Talos IV but had died in the instant when the Talosians had given him it. Pike had been restricted from being returned to Talos IV because the Talosian impostor strongly believed that the gift of complete illusion was too powerful for any person to have. When the Talosian admitted defeat to Kirk, however, Pike was permitted to be taken back to Talos IV aboard the ''Enterprise'' on the condition that Kirk, even in his personal log, would subsequently maintain a lie that Pike had been murdered by the Talosians. Kirk felt this requirement extremely hard to accept, but the impostor insisted it was necessary in order to keep the planet restricted.
+
+Pike, in his wheelchair, was beamed aboard the ''Enterprise'' together with Kirk, Spock, and McCoy. At Kirk's suggestion, he was given a tour of the ship by Spock, who, at one point in the tour, mentioned that Pike had made numerous reports and recommendations about enlarging the [[Jefferies tube]]s, suggestions that Spock pointed out had evidently been taken notice of. Pike reacted to this discovery with a smile that was almost imperceptible but noticed by Spock. Other areas of the ''Enterprise'' which Pike viewed were the [[recreation room]], engineering, and the bridge, the last of which nearly brought a tear to his eye. As Spock said farewell to Pike in the ship's transporter room, Pike tearfully nodded in response to Spock saying he hoped Pike would be successful in finding what he wanted to find on the planet, McCoy also wishing Pike "good [[luck]]." He was then transported down to Talos IV along with Kirk alone, although Spock had wanted to accompany them too. Pike's return to Talos IV, by the time it actually happened, felt very important to him. Upon beaming down to the planet, he and Kirk found nobody there, though a Talosian soon arrived and pushed Pike, in his wheelchair, away. The next thing Kirk knew, Pike seemed to be miraculously transformed into his younger, able-bodied form and appeared to walk up a slope with the youthful Vina, pause to turn back and wave, then move on, to which a surprised-looking Kirk waved back but not with vigor. Later, in his captain's log, Kirk mentioned he had "''left Captain Christopher Pike in the care of the Talosians per his request.''" Contacted by "Commander Jermane" from Trium Supply Base, Kirk refused to lie about what had happened to Pike, explaining that his example provided evidence that, despite being potentially dangerous, illusion was not necessarily corruptive nor overly powerful.
+
+While Roddenberry was scripting {{e|The Menagerie, Part I}} and {{e|The Menagerie, Part II}} in 1966, the production staff had some puzzlement about whether Jeffery Hunter would okay segments of footage from "The Cage" to be reused throughout the forthcoming two-parter. On {{d|14|September|1966}}, [[Robert H. Justman]] wrote a fairly apprehensive message to Ed Perlstein at Desilu Legal, wherein &ndash; among other related points &ndash; Justman wondered, "''Does Jeff Hunter's original contract allow for this sort of contingency? Perhaps you ought to check it out with his agent.''" (''[[These Are the Voyages: TOS Season One]]'')
+
+Gene Roddenberry had the idea, while the two-parter was in development, of [[roles with multiple performers|casting another actor]] in the role of Christopher Pike for the new scenes. That method was to be used in the foreseeable eventuality that Jeffrey Hunter declined to take part in the envelope scenes himself. After Roddenberry turned in his first draft script for part one of the duology (on {{d|21|September|1966}}), Herb Solow sent the teleplay draft to Grant Schloss and Jerry Stanley at NBC, telling them, "''Should Jeff Hunter's wife won't ''[sic]'' agree to let him appear in any envelope, Roddenberry has come up with an interesting device to treat Pike ''[sic]'' Character (Hunter) as having been injured beyond recognition &ndash; this so the actor can play the part.''" (''[[These Are the Voyages: TOS Season One]]'') The dramatic device of disfiguring Pike beyond recognition did allow a replacement actor to appear in the same role, apparently at an older age. (''[[Star Trek: The Original Series Sketchbook]]'', p. 188)
+
+In the final draft script of {{e|The Menagerie, Part I}} (dated {{d|7|October|1966}}), Pike was described as "''A shadow of a man, the marks of Delta ray burns, impossibly thin and sagging, hair dull white, without life, skin pale, almost lifeless. He sits in a complex power wheelchair which operates on brain impulses. The dull eyes, once clear and blue.''" The script went on to say that, aside from merely a single tear, "the sagging, lifeless muscles are incapable of emotion."
+
+Jeffery Hunter eventually agreed for the necessary archive footage featuring himself as Captain Pike to be reused in the two-parter. He was paid US$5,000 for the reuse of this footage, and his residuals were minimal. (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 259) On {{d|18|October|1966}}, Ed Perlstein wrote a memo to Shirley Stahnke at Desilu Business Affairs, announcing the news he had closed a deal to pay Hunter US$5,000. (''[[These Are the Voyages: TOS Season One]]'') Hunter was unwilling, though, to take part in further filming for the budget-saving remake of "The Cage" into the two-parter. (''[[Star Trek: The Original Series Sketchbook]]'', p. 188) Since he had turned down the prospect of "The Cage" becoming a movie, there was no chance he would cooperate to redo the pilot episode for televised ''Star Trek''. (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 251) He was not only unavailable but also unaffordable for what amounted to a minor supporting role. (''[[The Star Trek Compendium]]'', 4th ed., p. 48) Therefore, finding another actor became a necessity to produce the two-parter.
+
+=== Recasting the part ===
+Since the story imagined Pike as being confined to a [[23rd century]] wheelchair and so permanently wounded as to be unable to speak, there was considerable latitude in recasting the role. (''[[Star Trek: Aliens & Artifacts]]'', p. 38) On the other hand, the two actors had to look somewhat alike. "''Because Jeffrey Hunter wasn't available to play the disabled Capt. Pike, they had to find an actor who had the same facial structure and features,''" [[Sean Kenney]] pointed out. (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+At first, [[John D.F. Black]] &ndash; who had recently departed from working on ''Star Trek'' from behind the scenes &ndash; was asked to represent the disabled Pike. John's wife, [[Mary Black]] (who had also been involved in the show from a production perspective), offered, "''[[D.C. Fontana|Dorothy [Fontana]]] called and said that they had this really fun idea. Because John's eyes matched the eyes of Jeffrey Hunter &ndash; and they couldn't find another actor who had the right eyes, and they were so sure John's did &ndash; they wanted him to come in and sit in the wheelchair and be Captain Pike, with lots of makeup on.''" John Black himself stated, "''Both of us immediately had the attitude that that wouldn't be very much fun. I didn't hesitate at all in turning it down.''" The search for a suitable actor resumed. (''[[These Are the Voyages: TOS Season One]]'')
+
+Sean Kenney was initially invited to try out for the role of Christopher Pike one evening right after making a one-off appearance in the Los Angeles stage show "The Deputy", on its opening night. As he removed his makeup backstage, a woman who turned out to be talent agent Mitzi MacGregor approached him and explained that she wanted him to meet with a man at [[Paramount Pictures|Paramount]] called Gene Roddenberry, even though Kenney didn't yet know who he was. ({{STM|175|74}}; ''[[Captain Pike Found Alive!]]'', "Chapter One: Lift Off!") The agent arranged to schedule an appointment between the two men, on the condition that Kenney &ndash; who didn't have an agent at that point &ndash; signed with her. ({{STM|175|74}}) "''My life completely changed that night,''" admitted Kenney. MacGregor agreed to ensure him a lead role on ''Star Trek'', which was in the very early days of its creation at Paramount. (''[[Captain Pike Found Alive!]]'', "Chapter One: Lift Off!") Kenney eagerly accepted the arrangement proposed by MacGregor. ({{STM|175|74}}; ''[[Captain Pike Found Alive!]]'', "Chapter One: Lift Off!") A profile picture of the actor was then promptly sent to Paramount. ({{STM|175|74}})
+
+One week after Sean Kenney first met Mitzi MacGregor and the image of him was dispatched, Kenney was interviewed by Joseph D'Agosta. ({{STM|175|74}}; ''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") D'Agosta recommended Kenney for the part of former starship captain Christopher Pike to Gene Roddenberry, with whom the actor met during the next week. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Years later, Kenney noted, "''Gene Roddenberry himself interviewed me and OKed my casting in the part.''" (''{{dis|Starlog|magazine}}'' #113) The interview between them was in October 1966. "''I felt like I was in 'alpha state' when I entered Desilu Studios [...] I was ushered into a small interviewing office and waited about ten minutes until Gene's secretary came by and stated, 'Mr. Roddenberry wants to interview you personally. Would you please step into his office?' [...] [After doing so] I sat facing his desk and noticed my casting photo was lying there. I waited only a few minutes and when he came in, I stood up and shook his hands.''" (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero")
+
+Gene Roddenberry began the discussion by speaking about the concept of ''Star Trek'' and the fact he had been searching for a lead actor to portray former starship captain Pike. "''As I sat back down,''" continued Sean Kenney, "''Gene got up and walked around me holding my casting photo in his hand.''" (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Meanwhile, Roddenberry looked at Kenney from every side. The actor, though, was perplexed by this behavior. Roddenberry finally stopped circling Kenney and spoke. ({{STM|175|74}}) "''Continuing, he said that the lead character, Pike, had been severely injured in a training accident and was unable to speak or move any body parts. Much of this role would come from emoting feeling through my eyes.''" Roddenberry outlined that the ''Star Trek'' creative team would age Kenney to look about eighty years old and that Pike would answer all questions with "yes" or "no" replies using a specially rigged light system. Kenney contemplated the seeming oddness of hiring a young actor to play an old man, a main part without any lines whatsoever. "''I'm thinking, why me, why don't they just get an old guy?''" the performer related. Roddenberry also voiced some direct questions. For instance, he inquired about whether Kenney would be able to handle intensive makeup for the part. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Another example was Roddenberry asking the interviewee if he had a problem with being confined within a tight area for long durations, to which Kenney declared he would be honored to play Pike. (''[[Star Trek: Aliens & Artifacts]]'', pp. 38 & 40) He believed the reasoning why Roddenberry "asked so many pointed questions when [Kenney] [...] grabbed the role of Captain Pike" was that Roddenberry wanted to ensure the actor could be trusted to know what he was doing and was going to deliver reliable performances as Pike, whatever happened on the set. (''[[Captain Pike Found Alive!]]'', "Chapter Twenty-One: Thespian Style")
+
+According to a statement made by Gene Roddenberry in his interview with Sean Kenney, Jeffrey Hunter was unavailable because he was busy filming a movie in Spain. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Of course, Kenney owed much to Hunter for his inclusion in the "The Menagerie" two-parter. "''I received the part of Captain Pike in the wheelchair because of my strong resemblance to Jeff Hunter,''" Kenney explained. (''{{dis|Starlog|magazine}}'' #113) He elaborated that his extreme physical similarity to Hunter was "to the point that nobody else in town resembled him as much as I did, though I was only 24 years old." ({{STM|175|75}}) The huge resemblance between the two performers was first noticed by Joseph D'Agosta. (''[[Star Trek: Aliens & Artifacts]]'', p. 38) Roddenberry noted aloud the strong degree of likeness between the actors, during Kenney's interview with him. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Kenney later hypothesized, "''Maybe there is some ancestral DNA at play here. Jeff's real name was McKinney and most likely his family was from Ireland like my own.''" (''[[Captain Pike Found Alive!]]'', "Chapter Ten: Watch Your Back!")
+
+==== Disfigured portrayal ====
+Despite the similarities between Sean Kenney and Jeffrey Hunter, the role of Christopher Pike required Kenney to undergo some drastic physical alterations. After-the-fact, Director [[Marc Daniels]] remarked, "''It took a considerable amount of preparation and work to get it done properly.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 33)
+
+During their initial meeting with one another, Gene Roddenberry informed Sean Kenney that the sides of his eyes would be taped down with extensive makeup, that his hair and eyebrows would be dyed stark white and that latex makeup would be extensively used on his face, with the same makeup reconstructed every day for at least a week. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") In fact, Roddenberry even went as far as to explain that the latex makeup would so inhibit Kenney's movements he would likely end up having to eat through a straw. (''[[Star Trek: Aliens & Artifacts]]'', p. 38) When Roddenberry asked if Kenney had any problem with having his hair and eyebrows dyed white, the actor stated he had absolutely no such difficulty, very eager to accept the role. Towards the end of their first encounter, Roddenberry ascertained the actor had no allergies to latex makeup. (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero")
+
+Disfiguring Sean Kenney gave the makeup team a lot to do. "''In retrospect, regarding the makeup, I have a few insights,''" detailed Kenney. "''The two makeup geniuses who worked on my face, [[Fred Phillips]] [...] along with a young artist named [[Ray Sebastian]], had their work cut out for themselves.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") The creation of the makeup soon began. "''When Fred Phillips, who was Paramount's head makeup man, had me come into the studio the week before,''" Kenney recounted, "''we experimented with the different types of scars and aging processes available. I was then screen-tested for matching with Jeff's facial structure, makeup reality and hair color [...] Fred Phillips wanted to perfect the makeup by making a life mask of my face during the early stages of the experiments. They applied plaster of Paris to my face with [...] two little rubber hoses in my nostrils for breathing.''" (''{{dis|Starlog|magazine}}'' #113) Phillips' interest in constructing a life mask was so he could use it as a makeup-testing device. (''[[Star Trek: Aliens & Artifacts]]'', p. 40)
+
+Sean Kenney found the creation of a life mask of his own face was "a scary time" and highly claustrophobic. "''And, I'm no claustrophobe!''" he exclaimed. "''My face hardened up like a rock and suddenly, I wondered whether I was going to breathe or not. It was quite an experience.''" (''{{dis|Starlog|magazine}}'' #113)
+
+Meanwhile, hairstylist [[Virginia Darcy]] commenced work on Sean Kenney's hair. Gene Roddenberry wanted it white and brittle, not merely streaked with temporary makeup, but dyed so white it made the entire character seem damaged as well as aged. After Darcy finished, she and Roddenberry walked Kenney to the set for testing his hair under the studio lights. The actor's hair was so bright, it was off the color band and consequently made the television signal almost crackle. (''[[Star Trek: Aliens & Artifacts]]'', p. 40) "''Gene felt the first screen test showed my hair to be too white looking on camera,''" he recalled. "''They sent me back to the Paramount hairdresser who agreed something was amiss. So she dyed my hair to a light blonde color.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") The synthetic dulling of Kenney's hair was done with a beige powder. (''{{dis|Starlog|magazine}}'' #113) Darcy combined this with a hair preparation and combed the resulting mix through Kenney's hair, before allowing it to dry. Afterwards, the hair color passed the color registration assessment, then Kenney was moved onto another stage of makeup tests. (''[[Star Trek: Aliens & Artifacts]]'', p. 40) In hindsight, he decided he "wasn't too happy about" the dying of his hair. (''{{dis|Starlog|magazine}}'' #113)
+
+Two days before filming, Fred Phillips and Ray Sebastian initiated camera tests on the makeup layouts they'd devised using Sean Kenney's life mask. Applying the designs for real and testing them on camera depended on a six-and-a-half-hour application procedure. Sebastian, instead of Phillips, was in charge of applying the makeup and was assisted by [[Fred Obringer]]. The makeup was arranged directly on Kenney's own skin, rather than using latex appliances. The first step of the technique was applying spirit gum all over the actor's face to produce a tacky surface on the skin, which subsequently was covered with cotton. The excess cotton was removed. Then, liquid latex was stippled onto various parts of Kenney's face while the skin was stretched tightly. Owing to the fact they were working under tight time constraints throughout the process, the makeup artists used hair dryers to quicken the drying time, opting not to wait for the latex to dry naturally. They next applied a second coat of latex. (''[[Star Trek: Aliens & Artifacts]]'', p. 40)
+
+Representing the scar on the right side of Pike's head was originally very difficult, when the Sean Kenney mask was under development. (''[[Star Trek: Aliens & Artifacts]]'', p. 40) After the makeup appliances began to melt a lot in rehearsals, a piece of fabric was designed to be incorporated into the makeup. Recalling how this came to be, Kenney offered, "''One day, they were so frustrated with the melting of the horrific scar on the side of my face that Ray [Sebastian] came up with an ingenious solution. He reached down and cut out a piece of his own Levis he was wearing, made it into the shape of the scar, then taped it to the side of my face, creating an ideal radiation burn scar that would not melt or appear to be healing.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") After the material was applied, a base color of Rubber Mask Greasepaint was put on, covering nearly all of Kenney's face. The only exception was the artificial scar, which was next colored with a blueish-purple center and a deep red outer area to make it seem constantly painful. The entire makeup was lastly set with a translucent face powder. (''[[Star Trek: Aliens & Artifacts]]'', p. 40)
+
+The makeup designers gave Pike's eye special attention because, amid their tests, they realized Pike would appear more sympathetic if he had a drooping eyelid. Hence, Ray Sebastian pulled down the outer edge of Sean Kenney's eyelid using clear medical tape. (''[[Star Trek: Aliens & Artifacts]]'', p. 40) Tying the corners of the actor's eyes down with scotch mending tape had the added effect of giving him an aged appearance. (''{{dis|Starlog|magazine}}'' #113)
+
+The development time for the Pike makeup was at least twenty hours. (''[[Captain Pike Found Alive!]]'', "gallery pix") Daily, it took the makeup artists nearly five hours to apply. (''{{dis|Starlog|magazine}}'' #113) "''Every day, they would have to start from scratch applying the same makeup,''" Sean Kenney reported, "''and placing that valuable piece of jean material in the correct spot [[...] ] The makeup job on the first day took almost five hours to construct while on the last day they had it down to two and a half hours.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") As a result of the multiple reapplications that were needed each time over the course of five production days, Kenney found the proceedings painstaking and tedious. (''[[Star Trek: Aliens & Artifacts]]'', p. 40) Because the appliances started to often melt in rehearsals, his time in front of the camera was extremely limited. (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") He practically lived in the makeup room, spending ten to twelve hours there each day of the shoot. (''[[Star Trek: Aliens & Artifacts]]'', p. 40)
+
+Due to Sean Kenney's long hours in makeup, the shooting company did not become familiar with the appearance of the actor under all those appliances. "''I'd come in before everyone to get the make-up on and left after everyone because I had to get the make-up off,''" Kenney recollected. "''It was the weirdest feeling, because no one ever saw me.''" ({{STM|175|75}}) Moreover, Kenney was rendered unable to converse with any of the cast and crew due to the restrictive makeup. (''[[These Are the Voyages: TOS Season One]]''; ''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero") Looking back, he said, "''With the Captain Pike makeup limiting my socializing, I didn't linger on the set after we wrapped for the day. I would quickly remove my [...] latex mask [[...] ] Through that whole eight day shoot, I walked and talked to everyone outside the studio as a perfect looking albino gent.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") Kenney's predicament during the shoot elicited pity from fellow actor [[Malachi Throne]], who mentioned, "''Poor Sean &ndash; Sean was stuck in the box.''" (''[[These Are the Voyages: TOS Season One]]'')
+
+Sean Kenney once described his latex mask as "dreaded." (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula") "''The appliances were very tight around the face,''" he expressed. "''Eating was very difficult [due to the heavy makeup restrictions] so my lunches were taken through a straw, consisting of soups and mush, so to speak.''" (''{{dis|Starlog|magazine}}'' #113) Kenney elaborated, "''On the set, I actually felt like I was being starved.''" (''[[Captain Pike Found Alive!]]'', "Chapter Two: Ground Zero")
+
+For his portrayal of Christopher Pike, Sean Kenney concentrated much of his attention on his eyes. "''Most of the feeling had to come through my eyes,''" he stated, "''especially due to the fact that they would tie the corners of my eyes down with scotch mending tape.''" (''{{dis|Starlog|magazine}}'' #113) The actor clarified, "''It was an immense acting challenge, trying to say so much only through my eyes.''"
+
+For one specific scene, Sean Kenney thought about his father having died when he had been eight years old. "''That's where the tears came from in my big scene,''" he reflected. "''I remember everyone saying, 'OK, we got it.{{'}}''" ({{STM|175|75}})
+
+Towards the end of filming the scenes involving the injured Christopher Pike, an issue arose concerning the scrap of denim used as the character's scar. Sean Kenney remembered, "''About the eighth day into the shoot, Ray [Sebastian] was so tired he placed the scar on the wrong side of my face. When I looked in the mirror, I knew something was wrong and we both cracked up, realizing exhaustion had finally taken its toll.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+==== Reception and aftermath ====
+===== First portrayal =====
+Originally, NBC, Herb Solow, Gene Roddenberry, and Robert Butler were all delighted they were able to secure Jeffrey Hunter for the part of Christopher Pike in "The Cage". (''[[Inside Star Trek: The Real Story]]'', paperback ed., p. 36)
+
+Robert Butler was left with the feeling Jeffrey Hunter's stint as Christopher Pike was not wholly satisfying. "''I thought he was probably a good, chiseled hero for this type of part,''" Butler critiqued about Hunter. "''He was an extremely pleasant, centered guy, and maybe decent and nice to a fault... I remember thinking, 'God, he's handsome,' and this was sadly the opinion of him at the time. When one is trying to bring reality into an unreal situation, that usually isn't a wise thing to do &ndash; to hire a somewhat perfect looking actor. You should find someone who seems more natural and more 'real.{{'}}''" (''[[These Are the Voyages: TOS Season One]]'', "Chapter Three: Designing ''Star Trek''") Butler also stated about Hunter, "''I [...] found him to be a real cooperative good guy. He was a little heroic and a little stiff, and I tried to modify that a little bit, and maybe I did and maybe I didn't.''" ({{STM|6|53-54}})
+
+According to Joseph D'Agosta and Robert Justman, the executives at NBC opted for William Shatner as James T. Kirk rather than Jeffrey Hunter as Christopher Pike because they were disappointed with Hunter's depiction of Pike. (''[[Cinefantastique]]'', Vol. 27, No. 11/12, p. 56 ''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 14) "''The network seemed to feel that Jeff Hunter was rather woolen,''" remembered Justman. (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 14) D'Agosta concurred, "''When they saw the pilot, they didn't like Jeffrey Hunter. They'd pick up ''Star Trek'' based on recasting him.''" (''[[Cinefantastique]]'', Vol. 27, No. 11/12, p. 56) In accordance with these opinions, the Press-TV Radio reported in 1967 that Hunter was let go from ''Star Trek'' because "he didn't cut the meteoric mustard as the Captain." ({{STM|166|55}}) However, in the book ''[[Inside Star Trek: The Real Story]]'' (paperback ed., p. 60), Herb Solow recorded that, upon specifying their wants and desires for the second ''Star Trek'' pilot, NBC proclaimed, "''Jeffrey Hunter was okay, and if you want to use him again, that's fine with us.''" In the book ''Star Trek Memories'' (paperback ed., p. 70), Shatner referred to Hunter as "one of the few cast members [from 'The Cage' who was] spared the wrath of the network."
+
+Robert Justman thought Jeffrey Hunter lacked a sense of energy in his portrayal of the captain, whereas William Shatner provided the much-needed quota of energy. (''[[Inside Star Trek: The Real Story]]'', paperback ed., pp. 71-72) Justman also claimed he and Roddenberry felt strongly that Hunter was a less "accomplished" actor than Shatner, with less "dimension" and unable to exhibit as varied an emotional range as Shatner could. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot"; ''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 14) Joseph D'Agosta agreed with this notion. (''[[These Are the Voyages: TOS Season One]]'', "Chapter Five: Double or Nothing: A Second Pilot") However, Roddenberry himself speculated about Hunter, "''He would have made a grand captain.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 14) Likewise, writer [[D.C. Fontana]] once commented that, in her view, Hunter regularly appearing as Pike would have resulted in "a good captain," and also said, "''He wouldn't have been Captain Kirk; his approach would have been very different, but I think he would have been perfectly fine.''" ({{STM|128|45}}) TOS fan and ''Star Trek'' spin-off writer/producer [[Ira Steven Behr]] concurred, "''I would have been just as happy if Jeffrey Hunter had played the lead. I liked him a lot.''" (''[[Cinefantastique]]'', Vol. 23, No. 6, p. 42)
+
+Actor [[Mark Lenard]] once voiced an alternative opinion, commenting, "''Using a straighter fellow like the original choice, the character would have been stiffer than [William] Shatner with less of a personality. I don't think it would have worked as well with Jeffrey Hunter in the lead.''" (''[[Cinefantastique]]'', Vol. 27, No. 11/12, p. 77) Leonard Nimoy similarly expressed that he believed Pike's relationship with Nimoy's own character of [[Spock]] would not have been anywhere near as successful as that between Kirk and Spock. "''Hunter was more reticent and less dramatic in his acting choices,''" Nimoy criticized, "''leaving Spock's maneuvering space less clearly defined.''" (''{{dis|Starlog|magazine}}'' #63) Despite liking Jeffrey Hunter as an actor, [[Ronald D. Moore]] was also doubtful that Pike would have been as successful in the lead character role as Kirk turned out to be. "''I don't think Jeffrey Hunter, as Captain Pike in the adventures of the ''Enterprise'' was really going to work,''" he noted. In agreement, [[Michael Taylor]] commented about Pike, "''Looks like he stepped out of ''Forbidden Planet'' or something.''" ([[audio commentary]], ''[[Star Trek III: The Search for Spock (Blu-ray)]]'' special features)
+
+By {{y|2009}}, Jeffrey Hunter's performance as Captain Pike had become highly popular. [[Bruce Greenwood]], who played the {{NIR}} version of {{NIR|Christopher Pike}}, referred to Hunter as having a "legion of fans he had from creating that role." {{st.com|article/busy-greenwood-wants-more-trek}} "''People feel so strongly about every tiny little aspect of it,''" Greenwood stated. (''[[Star Trek Magazine Souvenir Special]]'', p. 34) On the other hand, Hunter's portrayal of Pike is less well known than William Shatner's depictions of Kirk and Leonard Nimoy's take on Spock, a situation which Greenwood pointed out. ({{STM|175|16}})
+
+In the critical review [[reference works|reference book]] ''[[Trek Navigator: The Ultimate Guide to the Entire Trek Saga]]'' (pp. 144, 29 & 30), [[Mark A. Altman]] and [[Edward Gross]] make remarks on Jeffrey Hunter's characterization of Captain Pike. Altman refers to it as "a powerful performance" and reckons of Hunter, "''Although he probably wouldn't have proved Shatner's equal in a continuing series, he shines in his sole ''Star Trek'' outing.''" Gross opines, "''Jeffrey Hunter is a bit stiff as Captain Pike, but he's an effective enough progenitor of William Shatner's James T. Kirk.''"
+
+British writer {{w|Paul Cornell}} found Jeffrey Hunter in the role of Captain Pike particularly memorable and a performance "no one is ever likely to forget." ({{STM|19|75}}) Similarly, British journalist and author {{w|Andy Lane}} rhetorically asked, "''Who can resist speculating on an entire parallel ''Star Trek'' history where ''Christopher Pike'' is captain of the ''U.S.S. Enterprise''?''" ({{STM|28|40}}) American writer [[Robert Greenberger]] observed, "''There's a lot of [[Horatio Hornblower|[Horatio] Hornblower]] in Jeffrey Hunter's Pike, but it's mixed with a dash of [[Hamlet]].''" (''[[Star Trek: Enterprise Logs]]'', "Introduction") American writer [[Stuart Moore]] noticed a particularly curious element of the character, commenting, "''Pike [...] had an interesting set of relationships with the women under his command.''" ({{STM|154|9}})
+
+===== Reiteration =====
+[[Michael Okuda]] thought recasting the character of Christopher Pike for the "The Menagerie" two-parter, due to the unavailability of Jeffrey Hunter, worked "perfectly" and was done in an exceedingly clever fashion. Concerning how Sean Kenney adopted the role of Pike, Okuda supposed, "''This is probably his most famous role, on ''Star Trek'' at least.''" ({{e|The Menagerie, Part I}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]])
+
+In the two-parter, Christopher Pike is highlighted in the credits. "''I guess they figured top feature credit,''" Sean Kenney speculated, "''was the least they could do to compensate all the restructuring to my anatomy and reward my patience.''" He revealed, "''I had no misgivings about not being recognized. It was a thrill to be in the show [...] All in all, I felt proud of my efforts.''" (''{{dis|Starlog|magazine}}'' #113) However, he also conceded, "''I'm not tooting my own horn I hope, I just happened to be in the right place at the right time for their sake and for mine.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+Sean Kenney's appearances as Pike were highly successful with [[Marc Daniels]], who directed Kenney in the "The Menagerie" two-parter, as well as with the creative staff at large. Daniels characterized the method in which they dealt with Jeffrey Hunter's absence as "a neat way out if it." Additionally, the director commented, "''We were all satisfied by the results.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 33)
+
+Gene Roddenberry also approved of Sean Kenney's performances as Pike. Said the actor, "''On the last day of the shoot Gene came up to me and congratulated me for my terrific 'emoting job' [...] He said that I had put up with a lot and he wanted to reward my tenacity and good spirit. I certainly agreed with his point.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+One reason why Sean Kenney concurred with the idea he had gone through a lot was because he was still suffering hair loss. He specified, "''My hair was falling out from the two dye jobs they'd done on me [...] After the show wrapped [the Paramount hairdresser] [...] had to dye my hair back to its original dark brown color (a third dye job within a month). My hair was coming out in large clumps. I remember she used a product called Fermadil from Austria (placenta from unborn sheep), and rolled it into my scalp and it stopped the hair loss.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+After playing the deformed Christopher Pike, Sean Kenney sent a photograph of himself in the part to Fred Phillips. On it, the performer had written a message including the statement, "''Thank you for your wonderful 'face lift'.''" (''[[Star Trek: The Original Series Sketchbook]]'', p. 188) The photo was from the series of screen tests conducted while the Pike makeup had been in development. The particular image Kenney used showed the makeup in its "final" form. (''[[Captain Pike Found Alive!]]'', "gallery pix")
+
+In 1966, a ''TV Times'' Preview &ndash; misunderstanding that the wheelchair-bound Pike was Jeffrey Hunter under heavy makeup &ndash; was amazed by the performance. The publication praised Hunter for doing "excellent work" in the part. ({{STM|166|55}})
+
+The representations of Christopher Pike in "The Menagerie" inspired curiosity in [[J.K. Woodward]], who (decades later) collaborated with Stuart Moore on the comic ''[[Captain's Log: Pike]]''. Woodward's interest in Pike was piqued when he saw "The Menagerie" at age seven. He related, "''I remember thinking at the time, 'What's that guy's story? How do you get from being like Captain Kirk to being stuck in that chair?{{'}}''" ({{STM|154|9}})
+
+Sean Kenney's stint of playing Christopher Pike was instrumental in landing him the role of Lieutenant [[DePaul]], the casting of which was one way Gene Roddenberry attempted to reward Kenney for the job he had done as Pike. While Kenney was playing DePaul in {{e|Arena}}, however, very few people really knew he had played the earlier part. When [[Leonard McCoy|McCoy]] actor [[DeForest Kelley]] became curious how such a young actor could have been cast as DePaul, it was one of the men assigned to the makeup department who revealed Kenney's previous role, to which Kelley either responded, "''You were Pike? Damn, you're so young,''" or "''You played Pike? You're so damn young.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula"; {{STM|175|75}})
+
+Pike was to have been mentioned in [[Bem (outline)|the original version]] of the episode {{e|Bem}}, undeveloped for TOS. (''[[The Trek 25th Anniversary Celebration]]'', p. 51) In the original outline of that installment (dated {{d|14|March|1968}}), Kirk told Spock, "''I remember reading Captain Pike's reports on the trouble you had adjusting.''"
+
+One night after ten years had elapsed since his appearances on ''Star Trek'', Sean Kenney was visiting Chuck Norris' wife's restaurant in Marina Del Ray when he had an encounter with Jeffrey Hunter's wife, Emily McLaughlin. "''As I approached her table, her face nearly turned white,''" Kenney related. "''I did resemble her late husband quite a bit and by now I was in my late thirties and more mature looking than when I played Pike. As I sat, I calmed her nerves and relayed the story of how Gene Roddenberry had hand-picked me to play Pike because Jeff was not available. She kept shaking her head at the strong resemblance [...]] I often wish that I had met Jeff at some point, while he was still alive.''" (''[[Captain Pike Found Alive!]]'', "Chapter Ten: Watch Your Back!")
+
+Andy Lane noted that Pike's disfigured face is "not unlike that of the Phantom of the Opera." Lane went on to comment, "''The result on the audience is horror tinged with disquiet [...] We are only too aware that disease or accident might one day result in us wearing the same face.''" ({{STM|9|15}})
+
+In ''[[Cinefantastique]]'' (Vol. 22, No. 3, p. 27), the mistake of crediting Jeffrey Hunter with the role of the disfigured Pike was made by critic Thomas Doherty. He also likened the character's fate, as established at the end of {{e|The Menagerie, Part II}}, to the experience of watching science fiction fantasy. He concluded, "''Like the viewer, locked in a chair, Pike is free to roam the galaxy in his mind.''"
+
+{{s|ENT}} Co-Executive Producer [[Chris Black]] reckoned that, had he recommended that ENT adhere to canon by portraying someone other than [[Jonathan Archer]] as the first captain of the starship ''Enterprise'', he would have suggested that Pike had historically filled that role (whereas [[Robert April]] had actually preceded Pike). Black therefore reasoned that he would have submitted that Pike, rather than Archer, be prominently featured in ENT. (''[[The Fifty-Year Mission: The Next 25 Years]]'', p. 646)
+
+Christopher Pike was an influence on one particular military protocol, which Sean Kenney learned when two F-16 pilots approached him. One of the pilots, who was extremely military-looking, asked Kenney if he was aware the Air Force uses "a Captain Pike code" when flying over hostile territory in Iraq. Kenney was highly surprised and at first questioned whether the pilot was joking. ({{st.com|article/the-menageries-captain-pike}}; {{STM|175|73}}) "''He said, 'No. When we break radio silence we say, "Is that a one-beep or two-beep Roger?" Only a person who is a Trekker would know that code,{{'}}''" Kenney relayed. ({{STM|175|73}}) He was still stunned by the news. "''I thought that's hilarious,''" he expressed, "''that now I'm a code in Iraq for the pilots there.''" {{st.com|article/the-menageries-captain-pike}}
+
+Shortly before his death in {{y|2008}}, a wheelchair-bound Robert Justman introduced himself to Sean Kenney at an annual ''Star Trek'' convention in Las Vegas and thanked him personally for having played Pike. "''He told me,''" relayed Kenney, "''that if Gene and he hadn't found me for the role of Pike they were in big trouble.''" (''[[Captain Pike Found Alive!]]'', "Chapter Three: The Formula")
+
+Sean Kenney was proud of the ways in which his representation of Captain Pike inspired physically disabled people, in general. When interviewed in {{y|2010}}, he mused, "''Here was a guy, Captain Pike, who was almost the first physically challenged person anyone saw on TV in a major part [...] I meet people now [in wheelchairs] who roll up to me and say, 'When I saw that show I thought, what if I lost my voice? I've only lost my legs.{{'}}''" (''[[These Are the Voyages: TOS Season One]]''; {{st.com|article/the-menageries-captain-pike}})
+
+At a San Francisco signing show called Wondercon in November {{y|2012}}, [[Christian Slater]] directly thanked Sean Kenney for, in Kenney's words, "the Pike inspiration." (''[[Captain Pike Found Alive!]]'', "Chapter Twenty-Two: Looking for a Galaxy... Try Ours!")
+
+In {{y|2013}}, Sean Kenney referenced Pike in the title of his autobiography, ''[[Captain Pike Found Alive!]]'' He ended the book by addressing ''Star Trek'' fans with the statement, "''I [...] want you to remember what Captain Pike would have wanted to say to you as you look toward the heavens... 'Your being here does matter.{{'}}''" (''[[Captain Pike Found Alive!]]'', "Chapter Twenty-Six: The Future")
+
+Bruce Greenwood learned about the popularity of the Pike character, especially Jeffrey Hunter's presentment of it, after he received the task of adopting the alternate reality variant. {{st.com|article/busy-greenwood-wants-more-trek}} "''Regardless of what I choose to do, I thought I'd better know what other people's frame of reference is,''" he remembered. (''[[Star Trek Magazine Souvenir Special]]'', p. 34) He noticed the original Pike was highly ambivalent and torn about remaining with Starfleet, whereas these qualities seem to be essentially reversed in the character's alternate reality counterpart. ({{STM|175|16}}) Greenwood pointed out, "''The central dilemma for Jeffrey Hunter is not the central dilemma for my Pike.''" {{st.com|article/busy-greenwood-wants-more-trek}} The actor suggested, "''They are almost opposites [...] Yet you can look at it as though they are two sides of the same coin, because of the parallel universe.''" Owing to the relative obscurity of Hunter's portrayal of Pike (compared to William Shatner's and Leonard Nimoy's depictions of Kirk and Spock respectively), Greenwood admitted feeling no need to infuse any of Hunter's performance style in the way he re-enacted the character, being unsure if such likenesses would actually be apparent. As a result, only one unmistakable "tip of the hat" to televised Pike was included in Greenwood's portrayal, which was that Pike ends up in a wheelchair at the end of the [[Star Trek films|film]] {{film|11}}. ({{STM|175|16}}) Despite this, Sean Kenney reckoned, "''I think Bruce was inspired by Jeffrey Hunter's work because, obviously, I played the crippled Pike.''" He also announced, "''If [[J.J. Abrams]] ever goes into looking for the crippled Pike, I'd love to do it again.''" {{st.com|article/the-menageries-captain-pike}}
+
+Although the alternate reality version of Pike dies in {{film|12}}, a scene in {{film|13}}, involving Captain {{NIR|James T. Kirk}} and Doctor {{NIR|Leonard McCoy}}, was inspired by Pike's interaction with Dr. Boyce in "The Cage". ''Beyond'' director [[Justin Lin]], during his boyhood, had repeatedly been confused by seeing Pike in that episode, while Lin was watching out-of-sequence reruns of TOS. (''[[SFX]]'', issue 276, p. 47)
+
+===== ''Discovery'' =====
+In 2019, Anson Mount appeared in the role of Christopher Pike during the second season of ''Star Trek: Discovery'', serving as the captain of the USS ''Discovery'' in-between stints on the ''Enterprise''. Reception to Mount's portrayal of Pike was largely positive. In a review of the season as a whole, Kyle Hadyniak of the site TrekNews cited Mount's portrayal of Pike as the highlight of the show's second season. [[File:Paramount Mountain 3.jpg|thumb|Christopher Pike and Dora the Explorer in a commercial for Paramount+]]He stated that Mount "''brought charm, intelligence, gravitas, and authority''" to a character that had previously been seen only briefly in the franchise and that it was easy to see why fans had grown attached to the character.
+
+{{el|treknews.net/2019/05/02/star-trek-discovery-season-2-review}} Keisha Hatchett of ''TV Guide'' described Mount's portrayal as dashing and charismatic, stating that he was "''very much the man Gene Roddenberry envisioned so many decades ago but never feels like a relic of the past.''" {{el|tvguide.com/news/star-trek-discovery-season-2-review-stronger-more-fun/}}
+
+Following the news that Mount's Pike character would not be a part of the program's third season, fans began a petition for the character to return to the franchise in some form, possibly as part of his own spin-off series. Mount expressed openness to the idea, saying "''It's a character I love; it's a franchise I love; it's an experience that I have already loved.''" {{TrekToday|content/2019/04/mount-and-peck-would-like-to-reprising-pike-and-spock}} In May 2020, the series ''[[Star Trek: Strange New Worlds]]'', featuring Mount's Pike character, as well as Spock and Una Chin-Riley, was announced.
+
+The fan reception to the characters was stated to have played a part in the decision to create the series. {{trekcore|s=blog|2020/05/captain-pike-lieutenant-spock-and-number-one-return-for-star-trek-strange-new-worlds}}
+
+Mount was inspired by Shatner's portrayal of Kirk: ''"I saw this thing from Shatner that he used to do, which is really smart actually. When he would sit in the command chair, and he would have his elbow up on the armrest like this, right? Which is very smart because what he's doing is getting his hand into the frame. While you're remaining focused, and a decision has not yet been made, your hand can kind of subtly reveal what's going on inside.''"{{el|cinemablend.com/interviews/star-treks-anson-mount-reveals-the-acting-trick-he-learned-from-watching-william-shatners-captain-kirk}}
+
+=== Apocrypha ===
+Outside of the [[canon]] information derived from Christopher Pike's on-screen appearances, [[Diane Carey]]'s ''{{dis|Final Frontier|novel}}'' {{novel}} lists his full name as "Christopher Richard Pike." His adventures as captain of the ''Enterprise'' were the center of [[Marvel Comics|Marvel]]'s ''[[Star Trek: Early Voyages]]'' {{comic}} series, establishing his father as retired Admiral Josh Pike. Pike was also featured in a handful of novels and comics, some of them depicting his life after being injured and left on Talos IV, some of them depicting his earlier adventures.
+
+The Pocket novel ''[[Vulcan's Glory]]'' by [[TOS]] script writer [[D.C. Fontana]] states that Pike previously commanded the starship {{USS|Yorktown|23rd century}}, a reference to the original name intended to be given to the ''Enterprise''. Some stories (published prior to it becoming canon in {{DIS|Brother}}) have also said that Pike served as the executive officer on board the ''Enterprise'' under Captain Robert T. April. (''[[Crisis on Vulcan]]''; ''[[Star Trek: Federation - The First 150 Years]]'')
+
+In the ''Star Trek'' novel ''[[Enterprise: The First Adventure]],'' Pike is promoted to [[commodore]] upon relinquishing command of the ''Enterprise''. This could indicate that "fleet captain" was considered a position and not a rank.
+
+Pike is also the main focus of the non-canon novel ''[[Burning Dreams]]'', which gives a detailed account of his life and career, as well as ''The Captain's Table #6'': ''Where Sea Meets Sky''. ''Burning Dreams'' establishes that, after the incident on Talos IV, Pike spent much of the rest of his career wondering if his life and everything that he was experiencing in life was an illusion and if he was still in the cell on Talos IV, until, while on a mission with Spock, Pike asked him about it. Spock clearly refutes the idea, saying the idea that the Talosians could have made such a perfect illusion that none of the crew ever saw through it as extremely unlikely. According to the novel, his parents were Charlie Pike and Willa McKinnies, and he lived on Elysium as a child.
+
+In the {{s|DS9}} novel ''{{dis|Unity|novel}}'', [[Ezri Dax]] said that Pike was part of the joint Starfleet-[[Trill]] mission where the [[parasitic being]] was first discovered. At that time, Pike was a fleet captain. This is from ''[[The Lives of Dax]]''.
+
+The novel ''[[The Enterprise War]]'' depicts Pike and the adventures of the ''Enterprise'' and its crew during the 2256-57 Federation-Klingon War.
+
+=== External links ===
+* {{mbeta}}
+* {{wikipedia|Christopher Pike (Star Trek)|Christopher Pike}}
+
+{{DEFAULTSORT:Pike, Christopher}}
+[[bg:Кристофър Пайк]]
+[[ca:Christopher Pike]]
+[[de:Christopher Pike]]
+[[es:Christopher Pike]]
+[[fr:Christopher Pike]]
+[[it:Christopher Pike]]
+[[ja:クリストファー・パイク]]
+[[nl:Christopher Pike]]
+[[pl:Christopher Pike]]
+[[pt:Christopher Pike]]
+[[ro:Christopher Pike]]
+[[ru:Кристофер Пайк]]
+[[sr:Кристофер Пајк]]
+[[sv:Christopher Pike]]
+[[Category:Humans]]
+[[Category:Starfleet Academy personnel]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet operations personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:USS Discovery personnel]]
+[[Category:Starfleet flag officers]]
+[[Category:USS Aryabhatta personnel]]
+[[Category:USS Chatelet personnel]]
+[[Category:USS Antares (23rd century) personnel]]

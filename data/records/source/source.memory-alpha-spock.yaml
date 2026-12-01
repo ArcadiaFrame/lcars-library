@@ -1,0 +1,173 @@
+id: source.memory-alpha-spock
+type: source
+title: 'Memory Alpha: Spock'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-spock
+    revision_id: 3525075
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Spock
+    url: https://memory-alpha.fandom.com/wiki/Spock
+    revision_id: 3525075
+    retrieved: '2026-12-01'
+    pageid: 202697
+    timestamp: '2026-11-06T16:16:53Z'
+    categories:
+    - Alternate reality inhabitants
+    - Ambassadors
+    - Human authors
+    - Humans
+    - Hybrids
+    - Scientists
+    - Sh'Rel personnel
+    - Starfleet Academy personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet sciences personnel
+    - USS Discovery personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - Vulcans
+    redirects_from:
+    - Herbert Weicker
+    - S'chn T'Gai Spock
+    - Spock (hologram)
+    - Spock Prime
+    - Sprok
+    disambiguation: true
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2387'
+        tab2: '2293'
+        tab3: '2259'
+        tab4: '2236'
+        species: Vulcan/Human hybrid
+        affiliation: United Federation of Planets
+        rank: Captain (retired)
+        occupation: Federation ambassador
+        serial number: S 179-276 SP
+        status: MIA (prime universe); Deceased (alternate reality)
+        datestatus: 2263, alternate reality
+        born: January 6, 2230 (stardate 2230.06); ShiKahr
+        died: 2285 (resurrected that same year); USS Enterprise (NCC-1701) engine room; January 2, 2263 (stardate
+          2263.02) (alternate reality); New Vulcan (aged 161)
+        father: Sarek
+        mother: Amanda Grayson (biological); Perrin (stepmother)
+        sibling: Sybok (paternal half-brother); Michael Burnham (foster sister)
+        relative: Arthur Conan Doyle (ancestor); Spock's maternal grandmother; Skon (grandfather); Solkar (great-grandfather);
+          Selek (cousin); (cousin); Sasak (cousin); Spock Two (clone); Cleveland Booker (adoptive brother-in-law);
+          (adoptive nephew)
+        mstatus: Divorced
+        spouse: T'Pring (wife; later annulled)
+        pet: I-Chaya (sehlat)
+        blood type: T-negative
+        actor: Leonard Nimoy (primary); Billy Simpson; Carl Steven (as a 9-year-old child); Vadia Potenza (as a
+          13-year-old teenager); Stephen Manley (as a 17-year-old teenager); Joe W. Davis (as a 25-year-old man);
+          Liam Hughes; Ethan Peck (primary); Gia Sandhu (while in T'Pring's body)
+    sections:
+    - Childhood
+    - Starfleet career
+    - Starfleet Academy
+    - Early postings and assignments
+    - Service aboard the USS Enterprise
+    - Early service on the Enterprise
+    - Searching for the Red Angel
+    - Stopping Control
+    - Return to the Enterprise
+    - '2258'
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - Later service under Pike
+    - First officer of the USS Enterprise
+    - Year One
+    - Year Two
+    - Year Three
+    - Year Four
+    - Year Five
+    - Purging emotions
+    - V'ger crisis
+    - Death and resurrection
+    - First officer of the USS Enterprise-A
+    - Diplomatic career
+    - Reunification attempts
+    - '"Cowboy diplomacy"'
+    - Rumors
+    - The Red Matter incident
+    - Legacy
+    - Involvement in the Narada incursion reality
+    - Final death
+    - Alternate timelines and realities
+    - Alternate Neutral Zone incursion
+    - Alternate 2259
+    - Physiology
+    - Personal interests
+    - Relationships
+    - Friendships
+    - James T. Kirk
+    - Leonard McCoy
+    - Christopher Pike
+    - Nyota Uhura
+    - Family
+    - Sarek
+    - Amanda Grayson
+    - Sybok
+    - Michael Burnham
+    - Romances
+    - T'Pring
+    - Christine Chapel
+    - La'an Noonien-Singh
+    - Leila Kalomi
+    - Zarabeth
+    - Holograms
+    - Key dates
+    - Memorable quotes
+    - Catchphrases
+    - Kirk and Spock
+    - Awards and achievements
+    - Appendices
+    - Appearances
+    - Background information
+    - Performers
+    - Name
+    - From concept to series
+    - Season 2 salary issue
+    - Animated depictions
+    - Reappearances
+    - Other language voice actors
+    - Reception
+    - Rank
+    - Trivia
+    - Apocrypha
+    - very Short Treks
+    - First Contact Day party
+    - Klingons destroy the Enterprise
+    - Jam session on the bridge
+    - Hologram
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Spock", revision 3525075
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/spock.wiki

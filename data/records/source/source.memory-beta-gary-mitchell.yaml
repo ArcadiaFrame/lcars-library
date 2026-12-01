@@ -1,0 +1,101 @@
+id: source.memory-beta-gary-mitchell
+type: source
+title: 'Memory Beta: Gary Mitchell'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-gary-mitchell
+    revision_id: 982976
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Gary Mitchell
+    url: https://memory-beta.fandom.com/wiki/Gary_Mitchell
+    revision_id: 982976
+    retrieved: '2026-12-01'
+    pageid: 3218
+    timestamp: '2026-11-20T18:26:44Z'
+    categories:
+    - 2234 births
+    - 2265 deaths
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Starfleet casualties
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet navigators
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Constitution (NCC-1700) personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Farragut personnel
+    - USS Republic (NCC-1371) personnel
+    - USS Sacagawea personnel
+    redirects_from: []
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        character name: Gary Mitchell
+        name: Gary Mitchell
+        gender: male
+        species: Human
+        born: '2234'
+        died: '2265'
+        father: Thomas Mitchell
+        mother: Dana Mitchell
+        other relatives: Jenna Mitchell (stepsister)
+        marital status: single
+        affiliation: Federation Starfleet
+        prevassign: USS Lydia Sutherland
+        finalassign: Navigator, USS Enterprise (NCC-1701)
+        rank: lieutenant commander
+        insignia: File:2250s ops officer sleeve.png
+        height: 6'
+        weight: 150 lbs.
+        eye color: Brown
+        hair color: Dark Brown
+    sections:
+    - Biography
+    - Early life and Starfleet Academy
+    - Aboard the Constitution
+    - Aboard the Lydia Sutherland
+    - Aboard the Enterprise
+    - Resurrection
+    - Alternate timelines
+    - Appendices
+    - Appearances & References
+    - Appearances
+    - References
+    - Connections
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Gary Mitchell", revision 982976
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/gary-mitchell.wiki

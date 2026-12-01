@@ -1,0 +1,170 @@
+id: source.memory-beta-spock
+type: source
+title: 'Memory Beta: Spock'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-spock
+    revision_id: 976569
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Spock
+    url: https://memory-beta.fandom.com/wiki/Spock
+    revision_id: 976569
+    retrieved: '2026-12-01'
+    pageid: 160
+    timestamp: '2026-09-08T22:32:07Z'
+    categories:
+    - 2230 births
+    - 2263 deaths
+    - 2285 deaths
+    - Articles with spoilers
+    - Bounty hunters
+    - Federation ambassadors
+    - Genetic hybrids
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Kelvin timeline deaths
+    - Maquis Remnant members
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Poets
+    - Scientists
+    - Starfleet Award of Valor recipients
+    - Starfleet Intelligence field agents
+    - Starfleet Intelligence personnel
+    - Starfleet admirals
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet chief science officers
+    - Starfleet commanders
+    - Starfleet ensigns
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Starfleet sciences personnel
+    - Starfleet second officers
+    - Time travellers
+    - USS Defiant (2375) personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Intrepid II (Oberth class) personnel
+    - USS Surak personnel
+    - Vulcans
+    redirects_from:
+    - Selek (alias)
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: S'chn T'gai Spock
+        gender: male
+        species: Vulcan/Human hybrid
+        born: 2230 (stardate 2230.06)
+        temporal displacement: 2387 to 2258 (Kelvin timeline)
+        died: Kelvin timeline 2263 (stardate 2263.02), aged 162
+        father: Sarek
+        mother: Amanda Grayson
+        sibling(s): Sybok, Michael Burnham (foster sister)
+        other relatives: Jeremy Grayson (ancestor), Dora Grayson (ancestor), Solkar (great-grandfather), Supek (great-grandfather),
+          Skon (grandfather), T'Rama (grandmother), Silek (uncle), Perrin (stepmother), Cleveland Booker (adoptive
+          brother-in-law), Leto (adoptive nephew)
+        marital status: married
+        spouse(s): Alexandra Tremontaine, Saavik
+        children: Zar, T'Amanda
+        affiliation: United Federation of Planets, Starfleet, Starfleet Intelligence; Unification movement; Confederacy
+          of Surak
+        occupation: ambassador
+        prevassign: USS Enterprise (NCC-1701)
+        assign: USS Enterprise (NCC-1701-A)
+        rank: admiral (retired)
+        icon1: ''
+        insignia: Uniform sleeve image.
+        height: 6'1".
+        weight: 180 lbs.
+        eye color: brown
+        hair color: black
+        serial number: S 179-276 SP
+    sections:
+    - Biography
+    - Early life
+    - Education
+    - Starfleet Academy
+    - The Enterprise under Pike
+    - Early Voyages Begin
+    - Vulcan's Glory
+    - Eleven years of service
+    - Discovery
+    - The Enterprise under Kirk
+    - The Five-Year Mission
+    - Kolinahr
+    - V'Ger
+    - Zar
+    - Yesterday's Son
+    - Time For Yesterday
+    - Death and Rebirth
+    - The Genesis Incident
+    - The mirror universe and the Surak
+    - The voyage home
+    - The Enterprise-A
+    - Sybok
+    - Once a hero
+    - Gorkon
+    - After the Enterprise-A
+    - Ambassador Spock
+    - Saavik
+    - Romulus and Reunification
+    - Romulan Supernova
+    - The Kelvin timeline
+    - Alternate timelines and realities
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Background
+    - Rank insignia
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Spock", revision 976569
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/spock.wiki

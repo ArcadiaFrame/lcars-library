@@ -1,22 +1,91 @@
 id: source.memory-alpha-uss-enterprise-ncc-1701
 type: source
-title: "Memory Alpha: USS Enterprise (NCC-1701)"
+title: 'Memory Alpha: USS Enterprise (NCC-1701)'
 tags:
   status: canon
-  sources: [{ source: source.memory-alpha-uss-enterprise-ncc-1701 }]
-  continuity: [prime]
+  sources:
+  - source: source.memory-alpha-uss-enterprise-ncc-1701
+    revision_id: 3525590
+  continuity:
+  - prime
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   kind: wiki-page
   wiki:
     site: memory-alpha
-    page: "USS Enterprise (NCC-1701)"
-    url: "https://memory-alpha.fandom.com/wiki/USS_Enterprise_%28NCC-1701%29"
-    revision_id: null   # filled by the Phase 3 importer
+    page: USS Enterprise (NCC-1701)
+    url: https://memory-alpha.fandom.com/wiki/USS_Enterprise_(NCC-1701)
+    revision_id: 3525590
+    retrieved: '2026-12-01'
+    pageid: 211420
+    timestamp: '2026-11-09T15:24:23Z'
+    categories:
+    - Federation starships
+    redirects_from:
+    - NCC-1701
+    disambiguation: true
+    infobox:
+      template: sidebar starship
+      fields:
+        name: USS Enterprise
+        dt: USS Enterprise (NCC-1701)
+        class: Constitution class ; (2245-2270) ; Constitution II class ; (2270s-2285)
+        registry: NCC-1701
+        owner: United Federation of Planets
+        operator: Starfleet
+        status: Scuttled, Genesis Planet, Beta Quadrant
+        datestatus: '2285'
+    sections:
+    - Lineage
+    - Service history
+    - Construction and launch
+    - Robert April's command
+    - Christopher Pike's command
+    - Early voyages
+    - Federation-Klingon War
+    - The red bursts
+    - Battling Control
+    - Continuing mission of exploration
+    - James T. Kirk's command
+    - Discoveries
+    - Battles
+    - Klingon engagements
+    - Romulan engagements
+    - Refit of the 2270s
+    - V'ger
+    - Khan's return
+    - Final mission
+    - Legacy
+    - Alternate timelines and realities
+    - List of first contacts
+    - Robert April's notable first contacts
+    - Christopher Pike's notable first contacts
+    - James T. Kirk's notable first contacts
+    - Command crew
+    - Robert April's command crew
+    - Christopher Pike's command crew
+    - James T. Kirk's command crew
+    - Crew
+    - Complement
+    - Casualties
+    - Appendices
+    - Appearances
+    - Background information
+    - External links
   licence:
-    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
-    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"USS Enterprise (NCC-1701)\""
-    verified: false
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "USS Enterprise (NCC-1701)", revision 3525590
   handling: attribution-required
   default_status: canon
+  path: data/wiki/memory-alpha/uss-enterprise-ncc-1701.wiki
