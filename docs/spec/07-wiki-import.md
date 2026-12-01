@@ -1,0 +1,92 @@
+# 07 · Importing Memory Alpha and Memory Beta
+
+Status: **[Proposed]**. Tool: `tools/import_wiki.py` (with `tools/wiki/`). First sample batch run 2026-12-01.
+
+## Licences (checked 2026-12-01)
+
+Recorded in `data/vocab/wiki-licences.yaml` and copied onto every wiki source record.
+
+| Wiki | What it says | What we do |
+|---|---|---|
+| **Memory Alpha** | *Memory Alpha:Copyrights* (revision 3497067): CC BY-NC 4.0, "intended for personal and non-profit use only". The API's rights info agrees. Images are fair use and not covered. | Attribution (site, page, link, revision) on every imported fact; non-commercial; private to the group; no images. |
+| **Memory Beta** | The wiki's configured licence (API rights info) is **CC BY-SA** (Fandom's default). Its own *Memory Beta:Copyrights* page (revision 226295, which flags itself "may be outdated or incorrect") asks for **non-commercial** use, attribution and stating the licence, and says the site is for "personal and non-profit use only". | We apply both: attribution + share-alike + non-commercial, private to the group; no images. [Guess] the BY-SA version is 3.0; Fandom's licensing page couldn't be fetched to confirm. |
+
+Both are compatible with a private, non-commercial group library. Share-alike matters only if we ever *distribute* derived text, which we don't (the repo stays private).
+
+## What one import writes
+
+For a page and its current revision:
+
+| File | What |
+|---|---|
+| `data/wiki/<site>/<slug>.wiki` | The page's wikitext, verbatim, with an attribution and licence header (an HTML comment). Re-import to refresh; never edit. |
+| `data/records/source/source.<site>-<slug>.yaml` | The page as a source: URL, **revision id**, page id, timestamp, categories, redirects (→ aliases), parsed infobox, section headings, licence. Existing source records are updated in place. |
+| `data/records/wiki-import/import.<site>-<slug>.yaml` | **Candidate facts**: infobox fields mapped onto our fields (`field` + `value`) or kept as plain claims, candidate relations, proposed categories and aliases, **conflicts** with the target record and its facts, the page's outgoing links (resolved to records, or not yet), and an era span. `state: pending`. |
+
+Defaults (spec 02 step 1): Memory Alpha → `canon`, continuity `prime`; Memory Beta → `apocrypha`, continuity `apocrypha-general`. Titles with "(Kelvin…)" / "(alternate reality)" → `kelvin`, "(mirror…)" → `mirror`. Visibility `players` [Guess: canon is public knowledge]. Candidate facts carry no tags of their own: they inherit the import record's, per the "only what differs" rule.
+
+**Records are never edited by the importer.** Merging candidates into a record (and writing an Omega-001 fact with a ruling where Carrington differs) is the reviewed Phase 3 step, so a canon fact is never overwritten.
+
+## Matching pages to records
+
+In order: `data/vocab/wiki-titles.yaml` (hand map, for records whose title isn't the wiki's, e.g. "Battle of the Binary Stars (May 2256)"); the wiki page a record already cites; the record's title; its aliases. Pages with no match get a `proposed_type` and `proposed_id` from their infobox.
+
+## Politeness
+
+API only (Fandom refuses scripted HTML fetches). One request at a time, ≥1.5 s apart, `maxlag=5`, backoff on 429/5xx and `Retry-After`, up to 50 titles per request, generic user agent with no personal details. Responses are cached in `.cache/wiki/` (git-ignored) per day. The 18-page sample took **2 requests**.
+
+## Scope
+
+* **Default:** records already in the library that are canon/apocrypha or cite a wiki page (58 records × 2 wikis; `python tools/import_wiki.py plan`).
+* **Expand:** `expand --limit N` follows the most-linked unresolved links from earlier imports, keeps only entity pages (with a known infobox) whose era overlaps the scoped eras in `eras.yaml` (2150–2279).
+* **Not supported:** a full-wiki import. Ask Arcadia first.
+
+## First sample batch (2026-12-01)
+
+Nine records, both wikis. Columns: candidate facts, relations, conflicts, outgoing links that already resolve to records, era span [Guess heuristic].
+
+| Wiki | Page | Revision | Target | Facts | Rel. | Conflicts | Links → records | Era |
+|---|---|---|---|---|---|---|---|---|
+| MA | Battle of the Binary Stars | 3473189 | `event.battle-of-the-binary-stars` | 0 | 0 | 0 | 4 | 2245–2256 |
+| MA | Christopher Pike | 3518539 | `person.christopher-pike` | 10 | 0 | 0 | 13 | 2223–2267 |
+| MA | Constitution class | 3522979 | `class.constitution` | 1 | 0 | 0 | 8 | 2254–2401 |
+| MA | Gary Mitchell | 3515058 | `person.gary-mitchell` | 9 | 0 | 0 | 9 | 2263–2381 |
+| MA | James T. Kirk | 3528451 | `person.james-t-kirk` | 12 | 0 | 1 | 28 | 2233–2381 |
+| MA | Section 31 | 3493449 | `org.section-31` | 4 | 2 | 0 | 12 | 2151–2382 |
+| MA | Spock | 3525075 | `person.spock` | 12 | 2 | 0 | 21 | 2230–2381 |
+| MA | USS Enterprise (NCC-1701) | 3525590 | `ship.enterprise-ncc-1701` | 4 | 0 | 0 | 21 | 2246–2383 |
+| MA | Vulcan | 3517429 | `species.vulcan` | 3 | 0 | 1 | 12 | 2063–2370 |
+| MB | Battle of the Binary Stars | 941408 | `event.battle-of-the-binary-stars` | 0 | 0 | 0 | 4 | 2196–2410 |
+| MB | Christopher Pike | 982974 | `person.christopher-pike` | 13 | 1 | 0 | 10 | 2219–2373 |
+| MB | Constitution class | 983675 | `class.constitution` | 1 | 0 | 0 | 5 | 2155–2293 |
+| MB | Gary Mitchell | 982976 | `person.gary-mitchell` | 11 | 1 | 0 | 10 | 2234–2268 |
+| MB | James T. Kirk | 980861 | `person.james-t-kirk` | 14 | 0 | 1 | 15 | 2233–2373 |
+| MB | Section 31 | 981034 | `org.section-31` | 3 | 1 | 0 | 14 | 2150–2376 |
+| MB | Spock | 976569 | `person.spock` | 15 | 2 | 1 | 19 | 2230–2377 |
+| MB | USS Enterprise (NCC-1701) | 982293 | `ship.enterprise-ncc-1701` | 4 | 0 | 0 | 17 | 2242–2284 |
+| MB | Vulcan | 964781 | `species.vulcan` | 2 | 0 | 1 | 1 | ?–? |
+
+Conflicts found (step 2 of the queue):
+
+* **Kirk's birth year:** both wikis say 2233; our Open Carrington fact `person.james-t-kirk#born-carrington` says 2232.
+* **Vulcan classification:** ours "Humanoid (Vulcanoid)", MA "Humanoid", MB "Mammalian humanoid" (wording only).
+* **Spock's affiliations:** Memory Beta adds Starfleet Intelligence.
+
+## Known limits [Guess]
+
+* Infobox mapping covers person, species, ship, ship class, organization, star system and planet. Events have no infobox mapping yet (their pages import with links only).
+* Era spans are heuristic (infobox years, year categories, and the middle 80% of year links), so pages about long-lived things span centuries.
+* Unresolved links include generic concepts ("Captain", "Feet"); `expand` skips pages without an entity infobox.
+* Stub ids already used in records (e.g. `planet.earth`) aren't yet matched to wiki pages; they will be once those types get schemas.
+
+## Commands
+
+```sh
+pip install -r requirements.txt
+python tools/import_wiki.py plan
+python tools/import_wiki.py run --only person.gary-mitchell,species.vulcan
+python tools/import_wiki.py run --site memory-beta --limit 10
+python tools/import_wiki.py run --pages "Garth of Izar|Robert April" --site memory-alpha
+python tools/import_wiki.py expand --limit 20
+python tools/validate.py --selftest && python tools/build_links.py && python tools/build_catalog.py
+```

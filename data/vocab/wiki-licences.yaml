@@ -1,0 +1,34 @@
+# Licences of the wikis we import from, as checked on 2026-12-01.
+# The importer copies these onto every wiki source record. Re-check yearly or
+# whenever a wiki's footer changes; set verified: false until re-checked.
+
+memory-alpha:
+  name: CC BY-NC 4.0
+  url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+  terms: [attribution, non-commercial, personal-use-only]
+  verified: true
+  verified_from: >-
+    Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is
+    intended for personal and non-profit use only. Content ... is licensed under
+    the Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0) license."
+    The API's rightsinfo agrees (CC-BY-NC).
+  notes: Images are fair-use and NOT covered; the importer never downloads images.
+
+memory-beta:
+  name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+  url: https://www.fandom.com/licensing
+  terms: [attribution, non-commercial, share-alike, personal-use-only]
+  verified: true
+  verified_from: >-
+    Two sources disagree, so we apply both. (1) The wiki's configured licence
+    (API siteinfo rightsinfo, read 2026-12-01) is CC-BY-SA, linking Fandom's
+    licensing page. (2) Memory Beta:Copyrights, revision 226295, which the page
+    itself flags as "may be outdated or incorrect", says text may be reused
+    under its Creative Commons licence if you do not use it commercially,
+    acknowledge authorship and state the licence, and that the site is "for
+    personal and non-profit use only". We follow the stricter union:
+    attribution + share-alike + non-commercial, private to the group.
+  notes: >-
+    [Guess] The CC BY-SA version is most likely 3.0 (Fandom's long-standing
+    default); Fandom's licensing page was not fetchable from the importer.
+    Images are not covered and are never downloaded.
