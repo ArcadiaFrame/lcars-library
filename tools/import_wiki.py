@@ -371,6 +371,9 @@ def conflicts_for(lib: Library, target: str | None, facts: list[dict]) -> list[d
                 note = _differs(x["value"], f["value"])
                 if note:
                     cont = ", ".join(x.get("tags", {}).get("continuity", rec["tags"]["continuity"]))
+                    ruled = x.get("tags", {}).get("ruling")
+                    if ruled:
+                        note += f"; already ruled in {ruled}, nothing to decide"
                     out.append({"field": f["field"], "ours": x["value"], "theirs": f["value"],
                                 "existing_fact": f"{target}#{x['id']}",
                                 "note": f"{f['id']} vs fact {x['id']} ({x.get('tags', {}).get('status', rec['tags']['status'])}, {cont}): {note}"})

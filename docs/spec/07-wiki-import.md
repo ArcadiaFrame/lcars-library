@@ -68,7 +68,7 @@ Nine records, both wikis. Columns: candidate facts, relations, conflicts, outgoi
 
 Conflicts found (step 2 of the queue):
 
-* **Kirk's birth year:** both wikis say 2233; our Open Carrington fact `person.james-t-kirk#born-carrington` says 2232.
+* **Kirk's birth year:** both wikis say 2233; Carrington's `person.james-t-kirk#born-carrington` says 2232. Already settled by Arcadia's ruling, so the import marks it "nothing to decide": the queue working as intended.
 * **Vulcan classification:** ours "Humanoid (Vulcanoid)", MA "Humanoid", MB "Mammalian humanoid" (wording only).
 * **Spock's affiliations:** Memory Beta adds Starfleet Intelligence.
 

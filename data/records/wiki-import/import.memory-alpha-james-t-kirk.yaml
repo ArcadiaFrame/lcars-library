@@ -337,4 +337,5 @@ data:
     theirs:
       year: 2233
     existing_fact: person.james-t-kirk#born-carrington
-    note: 'ma-born vs fact born-carrington (open, omega-001): year: ours 2232, wiki 2233'
+    note: 'ma-born vs fact born-carrington (adapted, omega-001): year: ours 2232, wiki 2233; already ruled in ruling.kirk-born-2232,
+      nothing to decide'
