@@ -1,0 +1,131 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "United Earth", revision 969768. https://memory-beta.fandom.com/wiki/United_Earth?oldid=969768
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+''For the [[mirror universe]] counterpart, see [[Terran Empire]].''
+{{federationMemberStateInfobox
+| State Name=United Earth
+| Emblem Image=seal of United Earth.jpg
+| planet name=[[Earth]]
+| city name=[[Paris]]<ref>{{n|S31|Control}}.</ref>/[[London]]<ref>{{n|ST|Starfleet Year One }}.</ref>
+| 2city name=[[New York City]], [[San Francisco]], [[Paris]], [[Rome]], [[Mexico City]], [[Berlin]], [[Tokyo]], [[Seoul]], [[Sydney]], [[Lima]], [[Cape Town]], [[London]], [[Beijing]], [[Edinburgh]]
+| language name=[[English language|English]], [[German language|German]], Mandarin, Spanish, Arabic, French, Russian
+| Head of State Title (Person's Name)=[[President of United Earth]] ([[Lydia Littlejohn]], c. [[2161]])
+| Head of govt title (Person's name)=[[Prime Minister of United Earth]] ([[Nathan Samuels]], c. [[2155]]&ndash;[[2161]]
+| name of legislature=[[Parliament of United Earth]]
+| name of judiciary if applicable=
+| federation councillor=[[Matthew Mazibuko]] (c. [[2370s]], [[2380s]])
+| building's name=
+| names of establishing document=[[Traité d'Unification]]
+| year of establishment=[[2130]] (Traité d'Unification signed); [[Unification Day|14 July 2150]] (final unification)
+| year of membership=[[12 August 2161|12 August]] [[2161]] (Founding Member State)
+| colonies=[[Luna]], [[Mars]], [[Terra Nova]], [[Alpha Centauri]], [[Proxima Centauri]], [[Vega IX]], [[Alpha III]], [[Alpha V]], [[Deneva]]
+| holiday name=[[Unification Day]] (July 14), [[First Contact Day]] (April 5), [[Federation Day]] (August 12), [[Christmas]] (December 25)
+| religions=Various
+| space force name =[[United Earth Starfleet]] (defunct), [[Military Assault Command Organization]] (defunct), [[United Earth Defense Force]]
+| name of intelligence service=[[Earth Surface Forces]]
+| list of nearby member states=[[Vulcan (planet)|Vulcan]], [[Tellar]], [[Alpha Centauri]], [[Andoria]]
+| pop=10.7 billion (Humanoid); 8.1 million ([[Cetacean]])
+| flag=[[File:Flag of United Earth.svg|155px|border|The Flag of United Earth]]
+| flagcap=
+}}
+'''United Earth''' is one of the founding [[Federation Members|Member States]] of the [[United Federation of Planets]] and the planetary state for [[Earth]]. ({{e|ENT|Zero Hour|These Are the Voyages...|Home|The Forge}}) 
+
+==History and specifics==
+United Earth is a semi-presidential republic headed by a [[President of United Earth|President]] as head of state. ({{n|ST|Starfleet: Year One}})
+
+A [[Prime Minister of United Earth|Prime Minister]] is the head of government. ({{ss|TNG|sub=Tales of the Dominion War|Eleven Hours Out}})
+
+:''The ''[[Tales of the Dominion War]]'' short story "Eleven Hours Out" established a role of [[Prime Minister of United Earth]], which is confirmed by the ''[[ENT]]'' [[novel]]s ''[[The Good That Men Do]]'' and ''[[Beneath the Raptor's Wing]]''. This is taken to indicate that United Earth is a parliamentary or semi-presidential republic, with the President as head of state and the Prime Minister as head of government.''
+
+Members of the United Earth Cabinet receive the title of "Minister." ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}, {{n|ENT|The Good That Men Do}})
+
+In [[2155]], the United Earth Prime Minister's office was located in [[London]], as was the President's office in [[2160]]. ({{n|ST|Starfleet: Year One}}) 
+
+In the [[2150s]], the United Earth Parliament building was located in [[Paris]]. ({{n|S31|Control}}) 
+
+The Prime Minister also maintained an office in Paris near the [[Place de la Concorde]]. ({{n|ENT|sub={{st|The Romulan War}}|Beneath the Raptor's Wing}})
+
+United Earth was responsible for the creation of the [[Coalition of Planets]] in [[2155]]. ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}) 
+
+United Earth Prime Minister [[Nathan Samuels]] began the initial talks the previous year and presided over the signing of the [[Coalition Compact]] ({{n|ENT|The Good That Men Do}}) on the floor of the United Earth Parliament chamber. [[United Earth Interior Minister]] [[Haroun al-Rashid]], who would later go on to serve as the first [[President of the United Federation of Planets|Federation President]], was also a significant representative in the Coalition talks. ({{n|S31|Control}}; {{n|ENT|The Good That Men Do}}) 
+
+After fighting [[Earth-Romulan War|a war]] with the [[Romulan Star Empire]], United Earth was one of the five founding states of the Federation, with its citizens being amongst the primary architects of the [[Articles of the Federation (document)|Articles of the Federation]]. ({{e|ENT|Zero Hour|These Are the Voyages...}})
+
+In the [[2150s]], United Earth's primary defense agency was the [[Military Assault Command Organization]], with the [[United Earth Starfleet]] eventually being pressed into the role of planetary defense during the [[Xindi crisis]]. ({{e|ENT|The Expanse}}) 
+
+Internal security was the purview of the [[Earth Security Agency]]. ({{n|S31|Control}}) 
+
+[[Earth Surface Forces]] served as the domestic security organization for the planet through the early part of the [[23rd century]]. ({{n|TOS|The Final Reflection}})
+
+The leaders of the United Earth civil government were criticized by investigators for their inaction during "the [[Leyton Affair]]" in [[2372]]. ({{eb|TNG|sub=Slings and Arrows|The Insolence of Office}})
+
+In the late [[32nd century]], in the wake of the cataclysm known as [[The Burn]] (where [[dilithium]] stores throughout the galaxy simultaneously detonated, causing widespread destruction), United Earth seceded from the Federation and once again became a sovereign entity. In the absence of the Federation, the [[United Earth Defense Force]] was then created to see to the defense of the independent Earth. During this time, Earth's defense force came into conflict with colonists from {{Dis|Titan|moon}} who believed they were left out to dry. Following a truce negotiated by the {{USS|Discovery|NCC-1031}}, Titan became of United Earth. This coalition became known as '''United Earth and Titan'''. After the Federation kept Earth from being destroyed by a [[Dark matter anomaly|Dark Matter Anomaly]], Earth decided to rejoin the [[United Federation of Planets|Federation]], marking the return of another founding world of the Federation. ({{e|DSC|People of Earth|...But to Connect|Coming Home}})
+==High-Ranking United Earth Officials==
+* [[Nathan Samuels]] - [[Prime Minister of United Earth]], c. 2155
+* [[Lydia Littlejohn]] - [[President of United Earth]] c. 2161
+* [[Haroun al-Rashid]] - [[United Earth Interior Minister]], c. 2155
+* [[Thomas Vanderbilt]] - [[United Earth Defense Minister]], c. 2155
+* [[Diatta Ndoye]] - [[United Earth Defense Force]] [[General]], c. [[3190]]
+
+==Territory==
+===Planets===
+*[[Earth]] (capital world)
+*{{Dis|Titan|moon}}
+*[[Luna]]
+*[[Mars]]
+*[[Terra Nova]]
+*[[Centauri III]]
+*[[Vega IX]]
+*[[Alpha III]]
+*[[Alpha V]]
+*[[Deneva]]
+*[[Calder II]]
+*[[Gault]]
+*[[Tarod IX]]
+*[[Caldos II]]
+*[[Altair VI]]
+*[[Berengaria VII]]
+
+===Stars and Star systems===
+*[[Sol System]]
+*[[Alpha Centauri]]
+*[[Proxima Centauri]]
+*[[Vega System]]
+*[[Deneva System]]
+*[[Tau Ceti]]
+*[[Terra Nova]]
+
+== Military organizations ==
+* [[United Earth Ground Forces|United Earth Ground Force]] (Possibly also referred to as Earth Surface Forces) 
+** [[Ground Forces Intelligence]]
+
+* [[Earth Navy]]
+* [[United Earth AeroNav Forces]]
+* [[Military Assault Command Organization]]
+* [[United Earth Starfleet]]
+** [[Starfleet Intelligence]]
+* [[United Earth Defense Force]]
+
+''Note: Some of these defense organizations could have been integrated into [[Federation Starfleet]] and other Federation defense organizations (such as [[Federation Naval Patrol]]) after the founding of the [[United Federation of Planets]].''
+
+==Alternate timelines==
+In an [[alternate timeline]] where the attack on [[San Francisco]] by [[Terra Prime]] was successful, the [[Isolationist Party]] took control of Earth’s parliament, and in [[2161]], opted not to have the United Earth join in an alliance with the [[Vulcan]]s, [[Andorian]]s and [[Tellarite]]s. Instead, United Earth remained an independent stellar power well into the mid [[23rd century]] and significant rival of the [[Interstellar Coalition]], the union eventually formed by the coming together of the Vulcans, Andorians, Tellarites and [[Denobulan]]s. In this timeline, United Earth exploited ideological and philosophical differences on [[Halka]] and in the Rigel star system so as to continue its mining operations unopposed; the exploitation was the cause of much heated debate when Humans petitioned to join the Interstellar Coalition in [[2264]].
+
+As of 2264, colony worlds of United Earth included [[Mars]], [[Vega colony]], [[Aldebaran Colony]], [[Benecia Colony]], [[Ivor Prime]], [[Tarsus IV]] and [[Epsilon Canaris III]]. Secessionist or independence movements existed (or had existed) on worlds such as Mars and Epsilon Canaris III. However, they were quickly quelled by the government of United Earth. 
+
+In addition to colony worlds, United Earth, by the mid 23rd century, had spheres of influence which included [[Canopus Planet]], [[Halka]], [[Neural]], [[Rigel IV]], [[Rigel V]], and [[Rigel VII]]. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+==Background==
+''Canonical information on the dating of the establishment of United Earth is somewhat contradictory and unclear. The {{e|TNG|Attached}} mentions the year [[2150]] as the date all Earth's nation-states joined a global government, while the [[movie]] ''[[Star Trek: First Contact]]'' suggests a united world government was established in [[2113]]. Adding to the confusion, ''Articles of the Federation'' states that "all the governments" on Earth signed the treaty in Paris "two hundred and fifty years ago" (i.e. [[2130]]). Presumably, the establishment of a truly united Earth was an evolutionary process.''
+
+==Connections==
+{{Earth nations}}
+
+==External links==
+* {{memoryalpha}}
+* {{memoryalpha|United Earth and Titan}}
+[[Category:Earth]]
+[[Category:Federation member states]]
+[[Category:Alpha Quadrant states]]
+[[Category:States]]

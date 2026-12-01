@@ -1,0 +1,87 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Ceti Alpha V", revision 3517737. https://memory-alpha.fandom.com/wiki/Ceti_Alpha_V?oldid=3517737
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar planet
+| name            = Ceti Alpha V
+| orbital         = Ceti Alpha V, 2156.jpg
+| ocaption        = Ceti Alpha V in 2156
+| surface         = Ceti Alpha V surface, 2156.jpg
+| scaption        = A Human colony on Ceti Alpha V in an alternate timeline in 2156
+| class           = [[Class M|M]] ([[2156]])
+| type            = [[Planet]]
+| species         = [[Ceti eel]]
+| location        = [[Ceti Alpha star system|Ceti Alpha]] [[star system|system]]<br>[[Sector 25712]]<br>[[Alpha Quadrant]]
+| status          = Intact
+| datestatus      = 3196
+}}
+
+{{aquote|...Admiral Kirk sent seventy of us into exile on this... barren sand heap, with only the contents of these cargo bays to sustain us."<br>"You lie! On Ceti Alpha V, there was life! A fair chance &ndash;"<br>"''THIS'' IS CETI ALPHA V!!!|Khan Noonien Singh''' and '''Pavel Chekov|2285|2}}
+
+'''Ceti Alpha V''' was the [[fifth planets|fifth]] [[planet]] in the [[Ceti Alpha star system|Ceti Alpha]] [[star system|system]], [[Sector 25712]], [[Alpha Quadrant]]. This planet was home to the non-sentient [[Ceti eel]]s, and hosted a [[colony]] made up by the crew of the {{SS|Botany Bay}} for nearly two decades.
+
+The planet was described as "barely [[Class M|Minshara-class]]" in [[2156]] and "habitable, although a bit savage, somewhat inhospitable" in [[2267]]. However, shortly thereafter its [[orbit]] shifted and it became decidedly more hostile. ({{TOS|Space Seed}}; {{ENT|Twilight}}; {{film|2}})
+
+Ceti Alpha V was located a considerable [[distance]] from the [[Delphic Expanse]] and the planet [[Denobula]] as well as three [[day]]s away from [[Regula I]] at an unspecified [[warp speed]]. The nearest [[starbase]] was [[Starbase 12]]. ({{ENT|Twilight}}; {{TOS|Space Seed}}; {{film|2}})
+
+== History ==
+''In an [[alternate timeline]], Ceti Alpha V was the refuge for the last 6,000 members of the [[Human]] race from 2156 to [[2165]] &ndash; [[survivor]]s of the devastating [[Xindi]] attacks on [[Earth]] and its [[earth colonies|colonies]] &ndash; as it was far from the [[Delphic Expanse]]. The colony's location was kept secret for a great deal of time, but a [[Yridian]] discovered it by tailing [[Doctor]] [[Phlox]], thus allowing the Xindi to attack. This timeline was negated during the subsequent [[Battle of Ceti Alpha V]] when [[Captain]] [[Jonathan Archer]] triggered a [[subspace implosion]] onboard the badly damaged {{EnterpriseNX}} to destroy the [[interspatial parasite]]s impairing his cognitive functions.'' ({{ENT|Twilight}})
+
+[[File:Ceti Alpha V, 2285.jpg|thumb|Ceti Alpha V, unrecognizable in 2285]]
+[[File:Ceti Alpha V surface, 2285.jpg|thumb|The desolate surface of Ceti Alpha V in 2285]]
+In 2267, after discovering the ''Botany Bay'' adrift in [[space]] in an unnamed [[sector]], the ancient [[spacecraft]] was rigged for towing by crew from the ''Enterprise''. Traveling at [[warp factor]] 2, the ''Enterprise'', with the ''Botany Bay'' traveling alongside, entered the adjacent Sector 25712 on a heading toward the sector's command base - [[Starbase 12]]. This heading brought the [[starship]] near the Ceti Alpha star system. After a failed spacejacking by [[Khan Noonien Singh]], he, his lover [[Marla McGivers]], and his [[Augment]] followers were settled on this planet by [[Captain]] [[James T. Kirk]]. ({{TOS|Space Seed}})
+
+Only six [[month]]s later, [[Ceti Alpha VI]] exploded, shifting Ceti Alpha V's orbit and turning it into a [[desert]]-like world, dominated by [[craylon gas]], [[sand]] and high-[[velocity]] [[wind]]s. The planet thus became inimical to [[life]], with the only remaining known indigenous species being the [[Ceti eel]].
+
+In 2285, the {{USS|Reliant|NCC-1864}} visited the planet as part of [[Project Genesis]]. Mistaking it for [[Ceti Alpha VI]], [[Captain]] [[Clark Terrell]] and [[XO]] [[Commander]] [[Pavel Chekov]] [[beam]]ed down to the [[surface]], only to be taken prisoner by Khan and his surviving followers. Khan then [[hijacking|hijacked]] the ''Reliant'' and stranded its crew on the planet's surface. The crew were later recovered by the [[USS Enterprise (NCC-1701)|USS ''Enterprise'']], following Khan's [[death]] at the [[Battle of the Mutara Nebula]]. ({{film|2}})
+
+After being stranded on Ceti Alpha IV by [[Beckett Mariner]] sometime in the [[2370s]], [[Malvus]] noted in retrospect that the conditions on Ceti Alpha IV were "much worse" than those on Ceti Alpha V. ({{LD|An Embarrassment Of Dooplers}})
+
+[[File:Ceti Alpha V cloud cover.jpg|thumb|Cloud cover at starting point for skydiving scenario]]
+[[Skydiving]] on Ceti Alpha V was one of the [[holodeck]] [[Holographic program|programs]] available on the {{USS|Protostar}}. [[Hologram Janeway]] showed this program to [[Dal R'El]] and [[Jankom Pog]] in [[2383]]. ({{PRO|Kobayashi}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this planet was within the enclosed region. ({{SA|300th Night|Rubincon}})
+
+== Ceti Alpha V inhabitants ==
+[[Khan Noonien Singh]] and his followers including [[Ling]], [[McPherson]], [[Otto]], [[Joaquin]], [[Joachim]], [[Rodriguez]], and [[Kati]], as well as [[Marla McGivers]] were the first known settlers. 
+
+Temporary inhabitants included the crew of the ''Reliant'' comprising of [[Kyle]] (a [[commander]] at that time), [[Helmsman]] [[Beach]], and others.
+
+{{Ceti Alpha system}}
+
+== Appendices ==
+=== Appearances ===
+* {{ENT|Twilight}}
+* {{film|2}}
+* {{PRO|Kobayashi}} {{small|(hologram only)}}
+
+=== Background information ===
+Starbase 12's sector was named in {{s|TNG}} episode {{e|Aquiel}}. This planet's quadrant of origin is inferred based on the position of this starbase as seen in the [[star chart]] appearing in the {{s|DIS}} episode {{e|Magic to Make the Sanest Man Go Mad}}.
+
+In the [[script]] of {{ENT|Twilight}}, a scene description referring to a view of Ceti Alpha V from space in [[2156]] characterized the planet as "a dry, inhospitable-looking class-M planet." In the same script, the surface view of Ceti Alpha V as of [[2165]] was described thus: "''Dozens of makeshift Human dwellings are clustered in this small [[valley]]. We're on a harsh but habitable Class-M world... only a few occasional patches of [[vegetation]] are visible here and there.''"
+
+The writers joked on the [[audio commentary]] for "Twilight" that, if it wasn't bad enough the Xindi killed off almost all of Humanity, a hundred years from "Twilight", Ceti Alpha V would have been destroyed as well.
+
+For "Twilight", a [[CGI|digital]] [[matte painting]] of the surface of Ceti Alpha V was created by [[Black Pool Studios]]. {{el|http://www.blackpoolstudios.com/shot_library/index.php?id{{=}}455}}
+
+The {{STE|4|1|128}} located Ceti Alpha V in the [[Mutara sector]].
+
+=== Apocrypha ===
+In the audio drama {{s|KHA}}, set three months after Captain Kirk's apparent death on the {{USS|Enterprise|NCC-1701-B}}, Captain [[Hikaru Sulu]] transported the historian [[Rosalind Lear]] to Ceti Alpha V in order to determine if there were records left behind at the Augment encampment. Upon arrival, Lear and Ensign [[Tuvok]] discovered a large cache of data tapes which detailed the exile of Khan and his followers on that world. ({{KHA|Paradise (KHA)}})
+
+The spin-off {{novel}} ''[[To Reign in Hell: The Exile of Khan Noonien Singh]]'' explicitly addressed the above issue. Spock postulated that Ceti Alpha VI's destruction and the environmental impacts on Ceti Alpha V had another, shared cause (possibly a small [[black hole]] passing through the system), while apparently the miscounting resulted from the ''Reliant''{{'}}s crew counting inward, finding the outermost planet (and mistaking the remains of Ceti Alpha VI for part of an outer [[asteroid belt]]).  The ''Vanguard'' novel ''Storming Heaven'' had Ceti Alpha VI being destroyed as a result of experimentations with Shedai technology by Dr. Marcus and Ming Xiong.
+
+In [[Vonda N. McIntyre]]'s novelization of ''[[Star Trek: The Wrath of Khan]]'', the planet was called Alpha Ceti V. There was some dialogue between the ''Reliant''{{'}}s bridge crew speculating about the cause of the discrepancy between the planet count of the system reported by an old interstellar probe (20) and the current count (19) &ndash; one possible conclusion they drew was that the limitations of the probe's imaging systems had led to inaccurate data being reported. This dialogue occurred shortly before Terrell and Chekov decided to beam down to the planet.
+
+=== External link ===
+* {{mbeta}}
+
+[[Category:Planets|Ceti Alpha 05]]
+[[Category:Colonies]]
+[[Category:Homeworlds]]
+
+[[de:Ceti Alpha V]]
+[[es:Ceti Alpha V]]
+[[it:Ceti Alpha V]]
+[[ja:セティ・アルファ5号星]]
+[[nl:Ceti Alpha V]]

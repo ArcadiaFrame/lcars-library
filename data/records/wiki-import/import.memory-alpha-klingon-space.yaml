@@ -3,7 +3,7 @@
 id: import.memory-alpha-klingon-space
 type: wiki-import
 title: 'Memory Alpha import: Klingon space'
-summary: Candidate facts from Memory Alpha "Klingon space" (revision 3527693), no matching record yet.
+summary: Candidate facts from Memory Alpha "Klingon space" (revision 3527693), matched to region.klingon-space.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Klingon space
   revision_id: 3527693
   source: source.memory-alpha-klingon-space
-  match: none
-  state: pending
-  proposed_type: region
-  proposed_id: region.klingon-space
+  match: source-link
+  state: merged
+  target: region.klingon-space
   era:
     from: 2152
     to: 2373
@@ -39,15 +38,37 @@ data:
   - id: ma-location
     claim: 'Klingon space location: Alpha and Beta Quadrants.'
     from: infobox:location
+    field: /location
+    value: Alpha and Beta Quadrants
     raw: Alpha and Beta Quadrants
   links:
     resolved:
     - event.battle-of-the-binary-stars
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.airiam
+    - person.charles-tucker-iii
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - person.paul-stamets
+    - person.phlox
+    - person.saru
+    - person.tkuvma
+    - person.tpol
+    - planet.qonos
+    - planet.rura-penthe
+    - region.federation-space
+    - region.milky-way-galaxy
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - species.cardassian
     - species.human
+    - species.klingon
+    - species.romulan
     unresolved:
     - Territory
     - Region
@@ -56,7 +77,6 @@ data:
     - Klingon Empire
     - Space
     - Klingon Zone
-    - Qo'noS
     - Ty'Gokor
     - Colony
     - Annexation
@@ -70,26 +90,20 @@ data:
     - Independence
     - Ambassador
     - Rebellion
-    - Romulan Star Empire
     - Neutral zone
     - Vulcan 21st ship 001
     - H'atoria
-    - Klingon
     - Klingon transport
     - Protectorate
     - Raatooras
     - Star system
     - Vessel
     - Captain
-    - Jonathan Archer
     - Trial
     - Narendra III
     - Conspiracy
     - Sub-commander
-    - T'Pol
     - Commander
-    - Charles Tucker III
-    - Rura Penthe
     - Tezra
     - Tellarite Mining Consortium
     - Skalaar
@@ -110,24 +124,16 @@ data:
     - Klingon language
     - Dialect
     - Doctor
-    - Phlox
     - Starlog
     - Narada
-    - Romulan
     - Prime timeline
-    - T'Kuvma
-    - Sarcophagus
     - Subspace band
-    - Federation
     - Month
     - Scuttle
     - Sister ship
     - Shuttlecraft
     - Acting captain
-    - Saru
-    - Airiam
     - Lieutenant
-    - Paul Stamets
     - Spore jump
     - Ripper
     - DNA
@@ -140,9 +146,7 @@ data:
     - Sabotage
     - Advanced long-range torpedo
     - Warp drive
-    - Federation space
     - Ursva
-    - Hikaru Sulu
     - Sector 21185
     - Azure Nebula
     - Kang's battle cruiser (2293)
@@ -167,7 +171,6 @@ data:
     - Pentath system
     - Border
     - Rudellian plague
-    - Cardassian
     - Pentath III
     - Raid
     - Convoy
@@ -176,7 +179,6 @@ data:
     - Tuvok
     - Year
     - B'Elanna Torres
-    - Milky Way
     - Infiltration team
     - Klingon Chancellor
     - Gowron
@@ -204,7 +206,6 @@ data:
     - NX Enterprise
     - NX Columbia
     - USS Kelvin
-    - USS Discovery
     - USS Glenn
     - D7 class
     - USS Enterprise (NCC-1701-A)

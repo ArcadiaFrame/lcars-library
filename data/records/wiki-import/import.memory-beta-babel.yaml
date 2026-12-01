@@ -3,7 +3,7 @@
 id: import.memory-beta-babel
 type: wiki-import
 title: 'Memory Beta import: Babel'
-summary: Candidate facts from Memory Beta "Babel" (revision 929181), no matching record yet.
+summary: Candidate facts from Memory Beta "Babel" (revision 929181), matched to planet.babel.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Babel
   revision_id: 929181
   source: source.memory-beta-babel
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.babel
+  match: source-link
+  state: merged
+  target: planet.babel
   era:
     from: 2087
     to: 2268
@@ -39,18 +38,34 @@ data:
   - id: mb-location
     claim: 'Babel location: Wolf 424, Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Wolf 424, Beta Quadrant
     raw: Wolf 424, Beta Quadrant
+  - id: mb-classification
+    claim: 'Babel: class class D planet.'
+    from: infobox:classification
+    field: /class
+    value: class D planet
+    raw: class D planet
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.sarek
     - ship.enterprise-ncc-1701
+    - species.klingon
+    - species.orion
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
     - Babel (episode)
     - Moon
     - Class D planet
-    - Federation
     - Wolf 424
     - Beta Quadrant
     - Ba
@@ -64,12 +79,10 @@ data:
     - System
     - Diplomacy
     - Alpha Quadrant
-    - United Earth
     - Confederacy of Vulcan
     - Andorian Empire
     - United Planets of Tellar
     - Bible
-    - Federation Council
     - Babel Station
     - Ramatis Choral Debates
     - Babel Interplanetary Conference
@@ -79,19 +92,12 @@ data:
     - Undersecretary for Agricultural Affairs
     - Sorak (Undersecretary)
     - Spence
-    - Orion
     - Leata
     - Coridan III
-    - United Federation of Planets
     - Ambassador
-    - Sarek
     - Klingon Empire
     - Robert Fox
-    - Klingon
-    - Romulan
-    - Romulan Star Empire
     - Vulcan-Andorian conflict
     - Alternate timeline
     - Terra Prime
-    - Coalition of Planets
     - Interstellar Coalition

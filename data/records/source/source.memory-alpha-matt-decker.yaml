@@ -1,0 +1,69 @@
+id: source.memory-alpha-matt-decker
+type: source
+title: 'Memory Alpha: Matt Decker'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-matt-decker
+    revision_id: 3503480
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Matt Decker
+    url: https://memory-alpha.fandom.com/wiki/Matt_Decker
+    revision_id: 3503480
+    retrieved: '2026-12-01'
+    pageid: 6323
+    timestamp: '2026-08-22T07:23:45Z'
+    categories:
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Matthew Decker
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Commodore
+        occupation: Commanding officer, USS Constellation (NCC-1017)
+        status: Deceased (KIA)
+        datestatus: '2267'
+        died: '2267'
+        actor: William Windom
+    sections:
+    - Starfleet career
+    - Facing the planet killer
+    - Legacy
+    - Awards and honors
+    - Memorable dates
+    - Memorable quotes
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Matt Decker", revision 3503480
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/matt-decker.wiki

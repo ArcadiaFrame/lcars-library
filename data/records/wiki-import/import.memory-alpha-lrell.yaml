@@ -3,7 +3,7 @@
 id: import.memory-alpha-lrell
 type: wiki-import
 title: 'Memory Alpha import: L''Rell'
-summary: Candidate facts from Memory Alpha "L'Rell" (revision 3420466), no matching record yet.
+summary: Candidate facts from Memory Alpha "L'Rell" (revision 3420466), matched to person.lrell.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: L'Rell
   revision_id: 3420466
   source: source.memory-alpha-lrell
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.lrell
+  match: source-link
+  state: merged
+  target: person.lrell
   era:
     from: 2258
     to: 2258
@@ -30,6 +29,9 @@ data:
   - id: ma-species
     claim: L'Rell is Klingon.
     from: infobox:species
+    field: /species
+    value:
+    - species.klingon
     raw: Klingon
   - id: ma-affiliation
     claim: L'Rell is affiliated with House of T'Kuvma; House of Mo'Kai.
@@ -64,16 +66,39 @@ data:
     claim: 'L''Rell: Active (as of 2258).'
     from: infobox:status
     raw: Active
+  candidate_relations:
+  - type: parent-of
+    target: person.tenavik
+    note: 'wiki children: Tenavik (son)'
+  - type: related-to
+    target: person.tkuvma
+    role: relative
+    note: 'wiki relative: T''Kuvma (kinsman); Ujilli (uncle)'
   links:
     resolved:
     - event.battle-of-the-binary-stars
     - event.klingon-war
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.katrina-cornwell
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
+    - person.tenavik
+    - person.tkuvma
+    - person.voq
+    - planet.boreth
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.gorn
+    - species.klingon
+    - species.orion
     unresolved:
-    - Klingon
     - House of T'Kuvma
     - House of Mo'Kai
     - Leader
@@ -82,20 +107,15 @@ data:
     - Commanding officer
     - L'Rell's father 001
     - L'Rell's mother 001
-    - Voq
-    - Tenavik
     - Son
-    - T'Kuvma
     - Ujilli
     - Uncle
     - Mary Chieffo
     - Lord
     - Warrior
     - Klingon High Council
-    - Sarcophagus
     - Long-range sensor
     - Beacon of Kahless
-    - Qo'noS
     - Champion
     - ChoH'a'
     - Ash Tyler
@@ -104,9 +124,7 @@ data:
     - Rape
     - Scar
     - Admiral
-    - Katrina Cornwell
     - House of Kor
-    - Federation
     - Grafk
     - Torath
     - Silrek
@@ -115,20 +133,16 @@ data:
     - Brig
     - Ash Tyler (Klingon)
     - Kahless
-    - Saru
     - Klingon death ritual
     - Mirror universe
     - Philippa Georgiou (mirror)
-    - Philippa Georgiou
     - Hydro bomb
     - Volcano
     - Sector 001
-    - Sarek
     - D7 class
     - Kol-Sha
     - Kidnap
     - Coup
-    - Boreth
     - Mother
     - Time crystal
     - Battle near Xahea
@@ -149,8 +163,6 @@ data:
     - Sto-vo-kor
     - Gowron
     - Fek'Ihri
-    - Gorn
-    - Orion
     - Sword of Kahless
     - Torchbearer
     - Ca:L'Rell
@@ -161,5 +173,3 @@ data:
     - Pt:L'Rell
     - Ru:Л'Релл
     - Sr:Л'Рел
-    - USS Shenzhou
-    - USS Discovery

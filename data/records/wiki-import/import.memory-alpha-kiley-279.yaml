@@ -3,7 +3,7 @@
 id: import.memory-alpha-kiley-279
 type: wiki-import
 title: 'Memory Alpha import: Kiley 279'
-summary: Candidate facts from Memory Alpha "Kiley 279" (revision 3524044), no matching record yet.
+summary: Candidate facts from Memory Alpha "Kiley 279" (revision 3524044), matched to planet.kiley-279.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Kiley 279
   revision_id: 3524044
   source: source.memory-alpha-kiley-279
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.kiley-279
+  match: source-link
+  state: merged
+  target: planet.kiley-279
   era:
     from: 2258
     to: 2259
@@ -30,7 +29,19 @@ data:
   - id: ma-location
     claim: 'Kiley 279 location: Kiley system; Kiley Local sector; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Kiley system; Kiley Local sector; Alpha Quadrant
     raw: Kiley system; Kiley Local sector; Alpha Quadrant
+  - id: ma-class
+    claim: 'Kiley 279: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Kiley 279 is home to Kiley.
+    from: infobox:species
+    raw: Kiley
   - id: ma-status
     claim: 'Kiley 279: Habitable (as of 3196).'
     from: infobox:status
@@ -38,12 +49,15 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.una-chin-riley
+    - planet.earth
+    - region.federation-space
     - ship.enterprise-ncc-1701
     unresolved:
     - Class M
     - Planet
-    - United Federation of Planets
     - Moon
     - Kiley
     - Kiley system
@@ -74,7 +88,6 @@ data:
     - Civil war
     - Warp signature
     - Commander
-    - Una Chin-Riley
     - Beam
     - First contact
     - Orbit
@@ -84,10 +97,8 @@ data:
     - Warp bomb
     - Battle near Xahea
     - General Order 1
-    - Earth
     - World War III
     - Venari Ral
     - Omega-47 mine
-    - Federation space
     - Es:Kiley 279
     - USS Archer (NCC-627)

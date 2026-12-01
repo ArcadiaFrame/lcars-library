@@ -3,7 +3,7 @@
 id: import.memory-alpha-federation-council
 type: wiki-import
 title: 'Memory Alpha import: Federation Council'
-summary: Candidate facts from Memory Alpha "Federation Council" (revision 3416631), no matching record yet.
+summary: Candidate facts from Memory Alpha "Federation Council" (revision 3416631), matched to org.federation-council.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Federation Council
   revision_id: 3416631
   source: source.memory-alpha-federation-council
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.federation-council
+  match: source-link
+  state: merged
+  target: org.federation-council
   era:
     from: 2161
     to: 2380
@@ -42,33 +41,41 @@ data:
     claim: 'Federation Council: Active (as of 2380).'
     from: infobox:status
     raw: Active
+  candidate_relations:
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
+    - planet.earth
+    - planet.kiley-279
     - ship.enterprise-ncc-1701
+    - species.borg
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - San Francisco
-    - Earth
     - Council
-    - United Federation of Planets
     - Federation members
     - General Orders and Regulations
     - Prime Directive
-    - Kiley 279
     - Ensign
     - Harry Kim
     - Lobi crystal
     - Quark
     - Kathryn Janeway
-    - Ferengi
     - Klingon Chancellor
     - Gowron
     - Klingon Empire
-    - Cardassian
     - Archanis sector
     - Archanis IV
     - Grand Nagus
@@ -89,8 +96,6 @@ data:
     - Starfleet regulations
     - T'Pau
     - Bajor
-    - Jonathan Archer
-    - United Earth
     - Federation President
     - Jaresh-Inyo
     - Battle of Genesis
@@ -102,7 +107,6 @@ data:
     - Whale Probe
     - Demote
     - Emergency session
-    - Romulan
     - Nelvana III
     - Alidar Jarok
     - Ambassador
@@ -115,7 +119,6 @@ data:
     - Warp drive
     - Federation-Cardassian Treaty
     - Dorvan V
-    - Klingon
     - Cardassian Union
     - Industrial replicator
     - Dougherty
@@ -126,7 +129,6 @@ data:
     - Alternate timeline
     - Conspiracy
     - Chakotay
-    - Borg
     - Temporal transmitter
     - Federation Headquarters
     - Starfleet Headquarters

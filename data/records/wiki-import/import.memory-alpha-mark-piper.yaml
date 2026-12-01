@@ -19,7 +19,7 @@ data:
   page: Mark Piper
   revision_id: 3154910
   source: source.memory-alpha-mark-piper
-  match: title
+  match: source-link
   state: pending
   target: person.mark-piper
   era:
@@ -40,6 +40,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -59,15 +60,20 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - planet.delta-vega
+    - planet.earth
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Officer
     - Physician
     - Paul Fix
@@ -82,9 +88,7 @@ data:
     - Life sciences
     - Department head
     - Bridge
-    - Milky Way Galaxy
     - Doctor
-    - Galactic barrier
     - Galaxy
     - Lieutenant commander
     - Sickbay
@@ -92,13 +96,11 @@ data:
     - Medical officer
     - Dispensary screen
     - Landing party
-    - Delta Vega
     - Power pack
     - Delta-Vega Station
     - Warp engine
     - Psychokinetic
     - Hour
-    - Earth
     - Starbase
     - Maximum warp
     - Planet
@@ -126,7 +128,6 @@ data:
     - William Shatner
     - 'Star Trek: Vanguard'
     - David Mack
-    - Jonathan Archer
     - 'Enterprise: The First Adventure'
     - Strangers from the Sky
     - Traitor Winds

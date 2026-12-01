@@ -3,7 +3,7 @@
 id: import.memory-alpha-essof-iv
 type: wiki-import
 title: 'Memory Alpha import: Essof IV'
-summary: Candidate facts from Memory Alpha "Essof IV" (revision 3443648), no matching record yet.
+summary: Candidate facts from Memory Alpha "Essof IV" (revision 3443648), matched to planet.essof-iv.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Essof IV
   revision_id: 3443648
   source: source.memory-alpha-essof-iv
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.essof-iv
+  match: source-link
+  state: merged
+  target: planet.essof-iv
   era:
     from: 2257
     to: 2257
@@ -36,8 +35,10 @@ data:
     - event.red-angel-2257
     - org.section-31
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.michael-burnham
     - person.spock
+    - ship.uss-discovery
     - species.human
     unresolved:
     - Planetoid
@@ -60,7 +61,6 @@ data:
     - Commander
     - Lieutenant
     - Gravimetric instability
-    - Gabrielle Burnham
     - Captain
     - Photon torpedo
     - Control
@@ -68,4 +68,3 @@ data:
     - Qowat Milat
     - Hearn Generating Station
     - Fr:Essof IV
-    - USS Discovery

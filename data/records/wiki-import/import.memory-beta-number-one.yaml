@@ -3,7 +3,7 @@
 id: import.memory-beta-number-one
 type: wiki-import
 title: 'Memory Beta import: Number One'
-summary: Candidate facts from Memory Beta "Number One" (revision 976130), no matching record yet.
+summary: Candidate facts from Memory Beta "Number One" (revision 976130), matched to person.una-chin-riley.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Number One
   revision_id: 976130
   source: source.memory-beta-number-one
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.number-one
+  match: source-link
+  state: merged
+  target: person.una-chin-riley
   era:
     from: 2245
     to: 2271
@@ -37,6 +36,9 @@ data:
   - id: mb-species
     claim: Number One is Illyrian.
     from: infobox:species
+    field: /species
+    value:
+    - species.illyrian
     raw: Illyrian
   - id: mb-born
     claim: Number One was born 23rd century.
@@ -53,6 +55,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -88,18 +91,32 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.christopher-pike
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.katrina-cornwell
+    - person.laan-noonien-singh
+    - person.robert-april
     - person.spock
+    - planet.darien-224
+    - planet.kiley-279
+    - planet.rigel-vii
+    - planet.talos-iv
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.illyrian
+    - species.klingon
+    - species.romulan
+    - species.talosian
     unresolved:
     - Navy
     - Title
-    - Number one
-    - Illyrian
     - Illyria
-    - Federation
     - Hudek
     - Leighton
     - Officer
@@ -123,7 +140,6 @@ data:
     - Tau Alpha III
     - Lieutenant, junior grade
     - Beta Eridani III
-    - Robert April
     - Landing party
     - Lieutenant Commander
     - Alpha Tau IV
@@ -144,15 +160,10 @@ data:
     - Ngultor
     - Marrat Nebula
     - Project Pharos
-    - Klingon
     - Transporter
-    - Rigel VII
-    - Talos IV
-    - Talosian
     - J. Mia Colt
     - Gamma Quadrant
     - Halogian
-    - Darien 224
     - Deep Space Station K-12
     - Rigelian fever
     - Cypria III
@@ -166,12 +177,9 @@ data:
     - Self destruct
     - Xahea
     - Photon torpedo
-    - Katrina Cornwell
     - First contact
     - Kiley
-    - Kiley 279
     - Warp bomb
-    - La'An Noonien-Singh
     - Fleet captain
     - Cargo hold
     - Phillip Boyce
@@ -182,11 +190,8 @@ data:
     - Tim Shimizu
     - Raul Martinez
     - Commodore
-    - Starfleet Command
-    - Romulan Neutral Zone
     - Cloaking device
     - Koloth
-    - Romulan
     - Warbird
     - Praetor of the Romulan Star Empire
     - Gaius
@@ -198,7 +203,6 @@ data:
     - Captain to Captain
     - John Byrne
     - Jack Ransom
-    - Brad Boimler
     - Vulcan's Glory (novel)
     - Ilyria
     - The Children of Kings
@@ -206,7 +210,6 @@ data:
     - The Rift
     - David Mack
     - Legacies
-    - Hikaru Sulu
     - 'Star Trek: New Frontier'
     - Morgan Primus
     - Immortal
@@ -245,7 +248,6 @@ data:
     - USS Ventura (NCC-1585)
     - USS Cortez (NCC-1834)
     - USS Nelson (2250s)
-    - USS Discovery
     - Crossfield class
     - USS Archer (NCC-627)
     - USS Yorktown (NCC-1717)

@@ -1,0 +1,151 @@
+id: person.tenavik
+type: person
+title: Tenavik
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tenavik
+    revision_id: 3484611
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Tenavik
+  species:
+  - species.klingon
+facts:
+- id: ma-species
+  claim: Tenavik is Klingon.
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: ma-affiliation
+  claim: Tenavik is affiliated with Timekeepers.
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: ma-father
+  claim: 'Tenavik, father: Voq.'
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: ma-mother
+  claim: 'Tenavik, mother: L''Rell.'
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: ma-relative
+  claim: 'Tenavik, relative: Ujilli (Great Uncle).'
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: ma-status
+  claim: 'Tenavik: Active (as of 2257).'
+  tags:
+    sources:
+    - source: source.memory-alpha-tenavik
+      revision_id: 3484611
+      section: infobox
+- id: mb-species
+  claim: Tenavik is Klingon.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Tenavik was born 2257.
+  field: /born
+  value:
+    year: 2257
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Tenavik is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Tenavik is affiliated with Clerics of Boreth.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Tenavik''s occupation: monk.'
+  field: /occupation
+  value: monk
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Tenavik, father: Voq.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Tenavik, mother: L''Rell.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Tenavik, other relatives: Ujilli (great uncle), T''Kuvma (kinsman), J''Ula (kinswoman), T''Klor (kinsman).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tenavik
+      revision_id: 975984
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-tenavik, import.memory-beta-tenavik (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

@@ -19,7 +19,7 @@ data:
   page: Gary Mitchell
   revision_id: 982976
   source: source.memory-beta-gary-mitchell
-  match: title
+  match: source-link
   state: pending
   target: person.gary-mitchell
   era:
@@ -61,6 +61,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: mb-rank
@@ -96,25 +97,36 @@ data:
     - event.tycho-iv-2257
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.carol-marcus
+    - person.elizabeth-cassady
     - person.elizabeth-dehner
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.lee-kelso
     - person.leonard-mccoy
+    - person.rollin-bannock
     - person.spock
+    - planet.archernar-iv
+    - planet.delta-vega-i
+    - planet.earth
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.uss-republic-ncc-1371
+    - species.archernarian
+    - species.gorn
     - species.human
+    - species.klingon
     unresolved:
     - Thomas Mitchell
     - Dana Mitchell
     - Jenna Mitchell
-    - Federation
     - Navigator
     - Lieutenant commander
     - City
     - Eldman
     - New York City
-    - Earth
     - Stardate
     - Racquetball
     - New York
@@ -127,10 +139,7 @@ data:
     - History
     - Philosophy
     - Comparative sociology
-    - Carol Marcus
     - Captain
-    - Rollin Bannock
-    - Klingon
     - Neutral Zone
     - Alpha Varangis
     - Beta Bora system
@@ -148,25 +157,18 @@ data:
     - Admiral
     - Kimitake Noguchi
     - Helmsman
-    - Hikaru Sulu
     - Dimorus
     - Muhlari system
     - Starbase 31
     - Ellen Mangione
     - M'tachtar
     - Kang
-    - Elizabeth Cassady
     - First contact
-    - Archernarian
-    - Archernar IV
-    - Galactic barrier
-    - Delta Vega I
     - Proteus (mutant)
     - Star system
     - Kahless (clone)
     - Orb of Destruction
     - Marshall Hoffman
-    - Gorn
     - Cestus III
     - Metron
     - Terra Prime
@@ -177,5 +179,4 @@ data:
     - Novel
     - A Less Perfect Union
     - USS Lydia Sutherland
-    - USS Republic (NCC-1371)
     - USS Constitution (NCC-1700)

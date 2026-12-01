@@ -1,0 +1,54 @@
+id: person.elizabeth-cassady
+type: person
+title: Elizabeth Cassady
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-elizabeth-cassady
+    revision_id: 980249
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  gender: female
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: officer
+  name:
+    full: Elizabeth Cassady
+facts:
+- id: mb-born
+  claim: Elizabeth Cassady was born 23rd century.
+  tags:
+    sources:
+    - source: source.memory-beta-elizabeth-cassady
+      revision_id: 980249
+      section: infobox
+- id: mb-rank
+  claim: 'Elizabeth Cassady''s rank (latest shown on the wiki): captain.'
+  tags:
+    sources:
+    - source: source.memory-beta-elizabeth-cassady
+      revision_id: 980249
+      section: infobox
+- id: mb-prevassign
+  claim: 'Elizabeth Cassady, previous assignment: diplomatic envoy, Archernar IV.'
+  tags:
+    sources:
+    - source: source.memory-beta-elizabeth-cassady
+      revision_id: 980249
+      section: infobox
+- id: mb-assign
+  claim: 'Elizabeth Cassady, assignment: CO, USS Hawking (NCC-618).'
+  tags:
+    sources:
+    - source: source.memory-beta-elizabeth-cassady
+      revision_id: 980249
+      section: infobox
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-elizabeth-cassady (Arcadia approved creating the
+  proposals). No Memory Alpha page: apocrypha only.'

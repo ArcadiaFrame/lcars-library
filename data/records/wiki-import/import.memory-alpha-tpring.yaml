@@ -19,7 +19,7 @@ data:
   page: T'Pring
   revision_id: 3504659
   source: source.memory-alpha-tpring
-  match: title
+  match: source-link
   state: pending
   target: person.t-pring
   era:
@@ -59,10 +59,18 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.amanda-grayson
     - person.christopher-pike
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.montgomery-scott
+    - person.sarek
     - person.spock
     - person.stonn
+    - person.surak
+    - person.sybok
     - ship.enterprise-ncc-1701
     - species.human
     - species.vulcan
@@ -93,8 +101,6 @@ data:
     - Holiday
     - Hurk'ah
     - Starbase 1
-    - Sybok
-    - Montgomery Scott
     - Kal Rekk
     - Pon farr
     - Kal-if-fee
@@ -105,9 +111,7 @@ data:
     - Star Trek
     - Star Trek (DC volume 2)
     - The Vulcan Academy Murders
-    - Sarek
     - Spock's World
-    - United Federation of Planets
     - The Lost Years
     - D.C. Fontana
     - Vulcan's Glory
@@ -115,12 +119,8 @@ data:
     - 'Star Trek: Spock: Reflections'
     - Kolinahr
     - Forgotten History
-    - Vulcan High Command
-    - Jonathan Archer
     - Kir'Shara
-    - Surak
     - A.C. Crispin
-    - Amanda Grayson
     - Strange New Worlds 9
     - Veridian III
     - Unification

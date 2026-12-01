@@ -29,24 +29,30 @@ data:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.amanda-grayson
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.leland
+    - person.lrell
     - person.michael-burnham
+    - person.sarek
     - person.spock
+    - person.tenavik
+    - planet.boreth
+    - planet.doctari-alpha
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.klingon
     unresolved:
     - Time travel
     - Red burst
-    - Federation
-    - Klingon
     - Klingon Empire
     - Time crystal
     - Micro-wormhole
     - Graviton beam
-    - Gabrielle Burnham
     - Mike Burnham
-    - Doctari Alpha
-    - Milky Way Galaxy
     - Antimatter
     - Controllers
     - Artificial intelligence
@@ -59,19 +65,13 @@ data:
     - All-Mother
     - Amesha
     - Jacob
-    - Sarek
-    - Amanda Grayson
     - Starbase 5
     - Jett Reno
     - Pulsar
     - Kaminar
     - Electromagnetic pulse
     - Ba'ul
-    - Boreth
     - Chancellor of the High Council of the Klingon Empire
-    - L'Rell
-    - Tenavik
     - Xahea
     - Me Hani Ika Hali Ka Po
-    - USS Discovery (NCC-1031)
     - USS Hiawatha (NCC-815)

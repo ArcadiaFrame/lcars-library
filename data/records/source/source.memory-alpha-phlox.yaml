@@ -1,0 +1,82 @@
+id: source.memory-alpha-phlox
+type: source
+title: 'Memory Alpha: Phlox'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-phlox
+    revision_id: 3473315
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Phlox
+    url: https://memory-alpha.fandom.com/wiki/Phlox
+    revision_id: 3473315
+    retrieved: '2026-12-01'
+    pageid: 4116
+    timestamp: '2026-05-22T10:12:26Z'
+    categories:
+    - Denobulans
+    - Enterprise (NX-01) personnel
+    - Medical practitioners
+    - Scientists
+    - Starfleet Medical personnel
+    redirects_from:
+    - Phlox (hologram)
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2161'
+        species: Denobulan
+        affiliation: Denobulan Infantry; Interspecies Medical Exchange; Federation Starfleet
+        status: Active
+        datestatus: '2161'
+        mstatus: Married
+        spouse: Three wives; the second was named Feezal
+        children: Five; the youngest was a son named Mettus; Sim (adoptive son)
+        relative: A fifth grandmother; Another grandmother
+        actor: John Billingsley
+        tab2: '2154'
+        tab3: '2151'
+        occupation: Doctor
+    sections:
+    - Early life and career
+    - Aboard Enterprise
+    - Year 1
+    - Year 2
+    - Year 3
+    - Year 4
+    - Later career
+    - Family
+    - Relationships
+    - Jonathan Archer
+    - Hoshi Sato
+    - Cutler
+    - Dr. Lucas
+    - Alternate realities and timelines
+    - Appendices
+    - Appearances
+    - Background information
+    - Reception
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Phlox", revision 3473315
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/phlox.wiki

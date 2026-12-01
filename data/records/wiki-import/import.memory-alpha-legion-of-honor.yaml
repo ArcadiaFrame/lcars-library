@@ -19,7 +19,7 @@ data:
   page: Legion of Honor
   revision_id: 3521387
   source: source.memory-alpha-legion-of-honor
-  match: title
+  match: source-link
   state: pending
   target: award.legion-of-honor
   era:
@@ -33,19 +33,19 @@ data:
     - org.starfleet
     - person.christopher-pike
     - person.leonard-mccoy
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.una-chin-riley
     - ship.enterprise-ncc-1701
+    - species.klingon
     unresolved:
     - Honor
-    - Philippa Georgiou
     - Commendation
     - Personnel file
-    - Una Chin-Riley
     - Admiral
     - Terral
-    - Klingon
     - Battle at Pahvo
     - Pahvo
-    - Paul Stamets
     - Data
     - Captain
     - Jean-Luc Picard

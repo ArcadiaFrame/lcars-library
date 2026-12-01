@@ -1,0 +1,72 @@
+id: source.memory-alpha-rura-penthe
+type: source
+title: 'Memory Alpha: Rura Penthe'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-rura-penthe
+    revision_id: 3507137
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Rura Penthe
+    url: https://memory-alpha.fandom.com/wiki/Rura_Penthe
+    revision_id: 3507137
+    retrieved: '2026-12-01'
+    pageid: 116912
+    timestamp: '2026-09-01T11:13:45Z'
+    categories:
+    - Asteroids
+    - Prisons and penal colonies
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Rura Penthe
+        orbital: Rura Penthe.jpg
+        ocaption: A representation of Rura Penthe as seen in Operation Retrieve
+        surface: Rura Penthe surface.jpg
+        scaption: The surface of Rura Penthe
+        type: Planetoid
+        location: Beta Penthe star system; Sector 21166; Klingon Zone; Beta Quadrant
+        affiliation: Klingon Empire; Klingon diaspora
+        status: Habitable
+        datestatus: '3196'
+    sections:
+    - Overview
+    - History
+    - 22nd century
+    - 23rd century
+    - Stellar Cartography
+    - Appendices
+    - Related topics
+    - Background information
+    - Concept
+    - Filming the surface for Star Trek VI
+    - Filming of the underground for Star Trek VI
+    - Filming for Enterprise
+    - Appearance in deleted scene
+    - Other notes
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Rura Penthe", revision 3507137
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/rura-penthe.wiki

@@ -19,7 +19,7 @@ data:
   page: Tellarite
   revision_id: 896482
   source: source.memory-beta-tellarite
-  match: title
+  match: source-link
   state: pending
   target: species.tellarite
   aliases:
@@ -38,11 +38,15 @@ data:
     raw: porcine humanoid
   links:
     resolved:
+    - org.united-federation-of-planets
+    - planet.andoria
     - species.andorian
+    - species.cardassian
+    - species.gorn
+    - species.kzinti
     unresolved:
     - Tellar
     - United Planets of Tellar
-    - United Federation of Planets
     - Porcine
     - Humanoid
     - Class M planet
@@ -66,7 +70,6 @@ data:
     - Warp drive
     - Decipher
     - ENT
-    - Andoria
     - ColAndor Scrolls
     - High Councillor to the First Seat of Tellar
     - Ger
@@ -74,7 +77,6 @@ data:
     - Rigellian (furred)
     - Orion Colonies
     - Sirillium
-    - Cardassian
     - Agram
     - Rif jav Balkar
     - Sagar bav Balkar
@@ -155,6 +157,4 @@ data:
     - Zhag
     - 'Star Trek: The Animated Series'
     - The Time Trap
-    - Gorn
-    - Kzinti
     - Unnamed Tellarites

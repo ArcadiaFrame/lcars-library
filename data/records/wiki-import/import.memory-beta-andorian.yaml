@@ -19,7 +19,7 @@ data:
   page: Andorian
   revision_id: 975191
   source: source.memory-beta-andorian
-  match: title
+  match: source-link
   state: pending
   target: species.andorian
   era:
@@ -29,6 +29,8 @@ data:
   - id: mb-planet
     claim: The Andorian homeworld is Andor.
     from: infobox:planet
+    field: /homeworld
+    value: planet.andoria
     raw: Andor
   - id: mb-classification
     claim: 'Andorian: humanoid.'
@@ -38,24 +40,31 @@ data:
     raw: humanoid
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.soval
+    - person.sybok
+    - planet.andoria
+    - planet.earth
+    - species.ferengi
+    - species.gorn
     - species.human
+    - species.kzinti
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
     - Hravishran th'Zoarhi
     - Thaan
     - Humanoid
-    - Andor
     - Class M
     - Andorian Empire
-    - United Federation of Planets
     - Year
     - Chan
     - Zhen
     - Aenar
     - Antennae
-    - Federation
     - Federation Members
     - Telepathy
     - Andorian genders
@@ -86,7 +95,6 @@ data:
     - Uzaveh
     - Mythology
     - The One
-    - Sybok
     - 'Star Trek V: The Final Frontier'
     - Bondgroup
     - Shelthreth
@@ -97,7 +105,6 @@ data:
     - Alcohol
     - Syrinx III
     - Romulan ale
-    - Ferengi
     - Nog
     - Lemon oil
     - Goat
@@ -150,12 +157,10 @@ data:
     - History
     - Krotus
     - Tharan Mountains
-    - Earth
     - Time of Lament
     - Tarsk
     - Council of Tarsk
     - Impulse
-    - Romulan
     - Starship
     - Emperor of the Romulan Star Empire
     - Vitellus
@@ -175,8 +180,6 @@ data:
     - Tau Ceti Accords
     - FASA RPG
     - ENT
-    - Romulan Star Empire
-    - Soval
     - Ka'Thalen Krotus
     - Battle of Threllvia IV
     - Threllvia IV
@@ -190,5 +193,3 @@ data:
     - Reiji
     - 'Star Trek: The Animated Series'
     - The Time Trap
-    - Gorn
-    - Kzinti

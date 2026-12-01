@@ -1,0 +1,144 @@
+id: person.surak
+type: person
+title: Surak
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-surak
+    revision_id: 3481911
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.vulcan
+  occupation: Philosopher, scientist, logician
+  name:
+    full: Surak
+facts:
+- id: ma-died
+  claim: Surak died 4th century.
+  tags:
+    sources:
+    - source: source.memory-alpha-surak
+      revision_id: 3481911
+      section: infobox
+- id: ma-status
+  claim: 'Surak: Deceased (as of 4th century).'
+  tags:
+    sources:
+    - source: source.memory-alpha-surak
+      revision_id: 3481911
+      section: infobox
+- id: mb-species
+  claim: Surak is Vulcan.
+  field: /species
+  value:
+  - species.vulcan
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Surak was born circa 279.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: Surak died 4th century.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Surak is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Surak is affiliated with Vulcan.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Surak''s occupation: computer scientist, philosopher.'
+  field: /occupation
+  value: computer scientist, philosopher
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Surak, father: Stef or Solek.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Surak, mother: T''Leia.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Surak, sibling(s): Surrel, several other older brothers.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Surak, other relatives: a nephew.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-surak
+      revision_id: 954184
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-surak, import.memory-beta-surak (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

@@ -3,7 +3,7 @@
 id: import.memory-beta-matthew-decker
 type: wiki-import
 title: 'Memory Beta import: Matthew Decker'
-summary: Candidate facts from Memory Beta "Matthew Decker" (revision 974681), no matching record yet.
+summary: Candidate facts from Memory Beta "Matthew Decker" (revision 974681), matched to person.matt-decker.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Matthew Decker
   revision_id: 974681
   source: source.memory-beta-matthew-decker
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.matthew-decker
+  match: source-link
+  state: merged
+  target: person.matt-decker
   era:
     from: 2244
     to: 2267
@@ -60,6 +59,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -90,9 +90,12 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
     - ship.enterprise-ncc-1701
+    - species.borg
     - species.human
     unresolved:
     - Jane Decker
@@ -100,7 +103,6 @@ data:
     - Matthew Decker (24th Century)
     - Cm
     - Kg
-    - Federation
     - CO
     - Commodore
     - Decker family
@@ -121,12 +123,10 @@ data:
     - Darok (Klingon)
     - Taurus Reach
     - Meta-genome
-    - Starfleet Command
     - Distress call
     - Malkus Artifact
     - Zalkat Union
     - Doomsday machine
-    - Borg
     - Novelization
     - USS Yorktown (Constitution class)
     - USS Constellation (NCC-1017)

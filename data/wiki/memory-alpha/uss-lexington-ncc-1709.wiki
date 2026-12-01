@@ -1,0 +1,66 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "USS Lexington (NCC-1709)", revision 3526718. https://memory-alpha.fandom.com/wiki/USS_Lexington_(NCC-1709)?oldid=3526718
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+
+{{sidebar starship
+|image      = USS Lexington remastered.jpg
+|name       = USS ''Lexington''
+|dt         = USS ''Lexington'' (NCC-1709)
+|class      = {{class|Constitution}}
+|registry   = [[NCC]]-1709
+|owner      = {{Federation}}
+|operator   = [[Starfleet]]
+|status     = Active
+|datestatus = 2268
+}}
+
+The '''USS ''Lexington'' (NCC-1709)''' was a [[23rd century]] [[Federation]] {{class|Constitution}} [[starship]] operated by [[Starfleet]].
+
+== History ==
+[[File:Quantum uncertainty reach star chart.jpg|thumb|USS Lexington located on the star chart.]]
+In [[2260]], the ''Lexington'' was located in the [[Alpha Quadrant]] when the {{USS|Enterprise|NCC-1701}} discovered a [[subspace fissure]]. The ''Lexington'' was outside the area of effect of the [[quantum uncertainty field]] that was created.  ({{SNW|Subspace Rhapsody}}, ''display graphic'')
+
+In [[2267]], the ''Lexington'' underwent a layover at [[Starbase 11]]. The ship's [[registry]] was on a [[Star ship status|chart]] indicating the repair status of several vessels. ({{TOS|Court Martial}})
+
+[[Lieutenant]] {{dis|Watley|Lieutenant}} was assigned to the ''Lexington'' prior to her transfer to the ''Enterprise'' in [[2268]]. ({{DS9|Trials and Tribble-ations}})
+
+Later that year, the ''Lexington'', under the command of [[Commodore]] [[Bob Wesley]], rendezvoused with the {{USS|Enterprise|NCC-1701}} at [[Starbase 6]] to inform [[Captain]] [[James T. Kirk]] that the ''Enterprise'' was to participate in the [[M-5 drill]]s.  Designed to test the new [[M-5 multitronic unit]]. It was in these war games that the ''Lexington'' served as the [[flagship]] of the four-ship [[task force]] (USS ''Lexington'', {{USS|Excalibur|NCC-1664}}, {{USS|Hood|NCC-1703}}, {{USS|Potemkin|NCC-1657}}) that was opposing the ''Enterprise''.
+
+[[File:Constitutions formation, remastered.jpg|thumb|The USS ''Lexington'' in battle formation]]
+The simulation began with the ''Lexington'' and the ''Excalibur'' engaging the ''Enterprise'' near the planet [[Alpha Carinae II]] in an unscheduled battle to test the M-5's reaction to a surprise attack. After-action analysis, based on the quantity and quality of hits on the ''Lexington'', indicated that the ''Enterprise'', directed by the M-5, had been victorious.
+
+Later, when the M-5 became unstable, the ''Lexington'' was hit multiple times by full-powered [[phaser]]s from the ''Enterprise'' in the [[engineering]] section, damaging [[impulse engine]]s and leaving her maneuverable only on [[warp drive]]. Fifty-three of her crew were killed.
+
+When the ''Excalibur''{{'}}s entire crew was killed and she was left adrift by the M-5, Wesley requested and received permission to destroy the ''Enterprise'' with the remainder of his damaged ships. However, the M-5 was deactivated before this could be carried out. ({{TOS|The Ultimate Computer}})
+
+==''Lexington'' personnel==	
+{{See-list|Lexington 1709 unnamed 000||USS ''Lexington'' (NCC-1709) personnel}}
+
+{{Starships Lexington}}
+{{Constitution class starships}}
+
+== Appendices ==
+=== Background information ===
+[[File:Starbase 11 ship chart.jpg|thumb|The registry NCC-1709, displayed on Commodore {{dis|Stone|Commodore}}'s chart]]
+[[Greg Jein]]'s influential "[[The Case of Jonathan Doe Starship]]" article, published in the April 1973 issue 27 of the ''[[T-Negative]]'' [[fanzine]], was the first work to assign the NCC-1709 [[registry number]] to this ship. In the article, Jein had made an attempt to "logically" couple the registry numbers as seen in "Court Martial" with the names listed in the [[reference book]] ''[[The Making of Star Trek]]''. [[Michael Okuda]] took his cue from the article, and propagated the number throughout his subsequent [[reference work]] writings, most notably the {{ste}}. When the [[TOS-R|remastered]] version of the series began its release, Okuda, then visual effects producer for the project, made use of the opportunity to elevate Jein's until then conjectural ship's registry to [[canon]]. 
+
+In the remastered version of "The Ultimate Computer", the ''Lexington''{{'}}s [[bridge]] [[viewscreen]] was larger and had rounded edges compared to that of the USS ''Enterprise''.
+
+The name of the ship had already been established by the producers at the start of [[TOS Season 2|second season]] of {{s|TOS}}, when they composed a definitive [[Constitution class#Footnotes|fourteen ship list]] belonging to the ''Constitution''-class, then still referred to as "''Starship''-class" by them, including the ''Lexington''. The annotations of [[D.C. Fontana]] and Producer [[Robert H. Justman]] on their first two memo proposals, stated that they had named the ''Lexington'' after one of the two historical US World War II [[aircraft carrier]]s named ''Lexington'', either the {{w|USS Lexington (CV-2)|USS ''Lexington'' (CV-2)}} or the {{w|USS Lexington (CV-16)|USS ''Lexington'' (CV-16)}}. The {{ste|4|1|462}} stated that the ''Lexington'' was named for one of these carriers, failing to specify which one. These carriers fought in the Pacific theater during this war. (''[[The Making of Star Trek]]'', pp. 164-165; {{ste|4|1|462}})
+
+=== Apocrypha ===
+According to ''[[Star Fleet Technical Manual]]'' the registry of the ''Lexington'' was NCC-1703, with NCC-1709 given to the {{USS|Valiant|23rd century}}. In the {{novel}} ''[[Yesterday's Son]]'', the ''Lexington'''s registry is given as NCC-1704.
+
+According to the reference work ''[[Ships of the Line]]'' (p. 86), the ''Lexington'' went through the same refitting process as her sister ship, the ''Enterprise''. 
+
+The ''Lexington'' is one of four vessels (and the sole TOS-era ship) selected as a setting for the ''{{dis|Star Trek Adventures|Modiphius}}'' playtest in 2016.
+
+=== External links ===
+* {{mbeta|USS Lexington (NCC-1709)|USS ''Lexington'' (NCC-1709)}}
+
+[[bg:USS Лексингтън (NCC-1709)]]
+[[de:USS Lexington (NCC-1709)]]
+[[fr:USS Lexington (NCC-1709)]]
+[[ja:USSレキシントン(NCC-1709)]]
+[[nl:USS Lexington (Constitution klasse)]]
+[[Category:Federation starships|Lexington (NCC-01709), USS]]

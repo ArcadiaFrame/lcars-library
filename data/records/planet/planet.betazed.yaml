@@ -1,0 +1,90 @@
+id: planet.betazed
+type: planet
+title: Betazed
+aliases:
+- Beta Veldonna V
+- Beta Zeta V
+- Cyndriel
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-betazed
+    revision_id: 3513441
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Beta Zeta system; Betazoid space; Kiley Local sector; Alpha Quadrant
+  class: M
+  kind: planet
+facts:
+- id: ma-species
+  claim: Betazed is home to Betazoid.
+  tags:
+    sources:
+    - source: source.memory-alpha-betazed
+      revision_id: 3513441
+      section: infobox
+- id: ma-status
+  claim: 'Betazed: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-betazed
+      revision_id: 3513441
+      section: infobox
+- id: mb-alternate-name
+  claim: Betazed is also called Cyndriel, Beta Veldonna V.
+  field: /designations
+  value:
+  - Cyndriel
+  - Beta Veldonna V
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-betazed
+      revision_id: 979061
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Betazed location: Beta Veldonna star system, the galaxy''s Alpha Quadrant.'
+  field: /location
+  value: Beta Veldonna star system, the galaxy's Alpha Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-betazed
+      revision_id: 979061
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Betazed: class class M planet.'
+  field: /class
+  value: class M planet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-betazed
+      revision_id: 979061
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Betazed is home to Betazoidalso Human, Centauran.
+  field: /native_species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-betazed
+      revision_id: 979061
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-betazed, import.memory-beta-betazed (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

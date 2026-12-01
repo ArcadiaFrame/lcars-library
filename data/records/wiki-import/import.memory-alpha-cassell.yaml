@@ -3,7 +3,7 @@
 id: import.memory-alpha-cassell
 type: wiki-import
 title: 'Memory Alpha import: Cassell'
-summary: Candidate facts from Memory Alpha "Cassell" (revision 3496158), no matching record yet.
+summary: Candidate facts from Memory Alpha "Cassell" (revision 3496158), matched to person.cassell.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Cassell
   revision_id: 3496158
   source: source.memory-alpha-cassell
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.cassell
+  match: source-link
+  state: merged
+  target: person.cassell
   era:
     from: 2262
     to: 2262
@@ -37,8 +36,11 @@ data:
     raw: Deceased
   links:
     resolved:
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - planet.mars
     - ship.enterprise-ncc-1701
+    - species.doldrm
     unresolved:
     - Battle commander
     - Deceased
@@ -50,16 +52,13 @@ data:
     - Interstellar squall
     - Starship
     - War
-    - Dol'drm
     - Wartime covenant
     - Captain
     - Weapon
     - Guard
-    - Federation
     - Species
     - Alliance
     - Computer
-    - Mars
     - Phasing technology
     - Stole
     - Antimatter fuel cell

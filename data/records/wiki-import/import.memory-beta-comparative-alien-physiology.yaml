@@ -19,7 +19,7 @@ data:
   page: Comparative Alien Physiology
   revision_id: 708694
   source: source.memory-beta-comparative-alien-physiology
-  match: title
+  match: source-link
   state: pending
   target: publication.comparative-alien-physiology
   era:
@@ -28,11 +28,11 @@ data:
   links:
     resolved:
     - person.james-t-kirk
+    - person.joanna-mccoy
     - person.leonard-mccoy
     - ship.enterprise-ncc-1701
     unresolved:
     - Doctor
-    - Joanna McCoy
     - Reiko Onami
     - Aquarius Formation
     - Beverly Crusher

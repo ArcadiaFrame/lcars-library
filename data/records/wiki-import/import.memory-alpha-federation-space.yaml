@@ -3,7 +3,7 @@
 id: import.memory-alpha-federation-space
 type: wiki-import
 title: 'Memory Alpha import: Federation space'
-summary: Candidate facts from Memory Alpha "Federation space" (revision 3484885), no matching record yet.
+summary: Candidate facts from Memory Alpha "Federation space" (revision 3484885), matched to region.federation-space.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Federation space
   revision_id: 3484885
   source: source.memory-alpha-federation-space
-  match: none
-  state: pending
-  proposed_type: region
-  proposed_id: region.federation-space
+  match: source-link
+  state: merged
+  target: region.federation-space
   era:
     from: 2257
     to: 2373
@@ -39,27 +38,34 @@ data:
   - id: ma-location
     claim: 'Federation space location: Alpha and Beta Quadrants.'
     from: infobox:location
+    field: /location
+    value: Alpha and Beta Quadrants
     raw: Alpha and Beta Quadrants
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - planet.betazed
+    - planet.earth
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - species.ferengi
+    - species.klingon
     unresolved:
     - Territory
     - Region
     - Alpha Quadrant
     - Beta Quadrant
-    - Klingon
     - Suicide
     - Space
-    - United Federation of Planets
     - Non-Federation space
     - Federation members
     - Federation colonies
     - Light year
     - Galactic core
-    - Milky Way Galaxy
     - Orion Arm
     - VOY Season 7
     - :File:USS Voyager flight path, Rhode Island.jpg
@@ -72,10 +78,8 @@ data:
     - Female Changeling
     - Weyoun 8
     - Dominion
-    - Earth
     - Breen Confederacy
     - The Burn
-    - Betazed
     - Kaleb sector
     - Planet
     - Kurl
@@ -83,8 +87,6 @@ data:
     - Border
     - Klingon Empire
     - Federation-Klingon border
-    - Romulan Star Empire
-    - Romulan Neutral Zone
     - Gorn Hegemony
     - Tholian Assembly
     - Cardassian Union
@@ -112,6 +114,5 @@ data:
     - Citizen
     - Alien
     - Treaty of Alliance
-    - Ferengi
     - Arms dealer
     - 'Star Trek: Star Charts'

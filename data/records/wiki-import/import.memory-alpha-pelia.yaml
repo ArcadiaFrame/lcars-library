@@ -3,7 +3,7 @@
 id: import.memory-alpha-pelia
 type: wiki-import
 title: 'Memory Alpha import: Pelia'
-summary: Candidate facts from Memory Alpha "Pelia" (revision 3516508), no matching record yet.
+summary: Candidate facts from Memory Alpha "Pelia" (revision 3516508), matched to person.pelia.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Pelia
   revision_id: 3516508
   source: source.memory-alpha-pelia
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.pelia
+  match: source-link
+  state: merged
+  target: person.pelia
   era:
     from: 2022
     to: 2262
@@ -42,6 +41,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -62,23 +62,34 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.amanda-grayson
+    - person.brad-boimler
     - person.christopher-pike
+    - person.hemmer
     - person.james-t-kirk
+    - person.laan-noonien-singh
+    - person.montgomery-scott
     - person.nyota-uhura
     - person.spock
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - planet.earth
+    - planet.mars
+    - planet.parnassus-beta
     - ship.enterprise-ncc-1701
+    - species.doldrm
+    - species.gorn
     - species.human
     - species.vulcan
     unresolved:
     - Lanthanite
-    - Federation
     - Commander
     - Engineer
     - Distant past
     - Carol Kane
     - Female
     - Officer
-    - Earth
     - Instructor
     - Operational Support Services
     - Chief fleet inspector
@@ -101,7 +112,6 @@ data:
     - Curio shop
     - Vermont
     - The Archeology Department
-    - La'An Noonien-Singh
     - Time travel
     - Alternate timeline
     - Cold fusion
@@ -119,13 +129,9 @@ data:
     - Socialism
     - Utopia
     - Fad
-    - Amanda Grayson
     - Doctor
-    - Una Chin-Riley
     - Starship Maintenance 307
     - Cadet
-    - Montgomery Scott
-    - Hemmer
     - Declan Milder
     - Student
     - Distress call
@@ -136,14 +142,10 @@ data:
     - Bloodwine
     - Dilithium
     - Fleet captain
-    - Bannon's Nebula
     - Bavali Station
     - Ensign
-    - Brad Boimler
     - Anything Goes
     - Quantum uncertainty field
-    - Gorn
-    - Parnassus Beta
     - Lieutenant junior grade
     - Coronal mass ejection
     - Hibernation
@@ -158,8 +160,6 @@ data:
     - Kerkhovian serum
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Captain's chair
     - Slipstream wormhole

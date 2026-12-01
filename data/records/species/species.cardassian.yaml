@@ -1,0 +1,60 @@
+id: species.cardassian
+type: species
+title: Cardassian
+aliases:
+- Cardassian philosophy
+- Cardie
+- Species 2000
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-cardassian
+    revision_id: 3492844
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+facts:
+- id: ma-planet
+  claim: The Cardassian homeworld is Cardassia Prime, Cardassian system.
+  tags:
+    sources:
+    - source: source.memory-alpha-cardassian
+      revision_id: 3492844
+      section: infobox
+- id: ma-quadrant
+  claim: Cardassian space is in the Alpha Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-cardassian
+      revision_id: 3492844
+      section: infobox
+- id: mb-planet
+  claim: The Cardassian homeworld is Cardassia Prime.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-cardassian
+      revision_id: 983740
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Cardassian: reptilian humanoid.'
+  field: /classification
+  value: reptilian humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-cardassian
+      revision_id: 983740
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-cardassian, import.memory-beta-cardassian (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

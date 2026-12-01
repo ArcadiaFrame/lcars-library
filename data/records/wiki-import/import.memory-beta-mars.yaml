@@ -3,7 +3,7 @@
 id: import.memory-beta-mars
 type: wiki-import
 title: 'Memory Beta import: Mars'
-summary: Candidate facts from Memory Beta "Mars" (revision 978566), no matching record yet.
+summary: Candidate facts from Memory Beta "Mars" (revision 978566), matched to planet.mars.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Mars
   revision_id: 978566
   source: source.memory-beta-mars
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.mars
+  match: source-link
+  state: merged
+  target: planet.mars
   era:
     from: 2009
     to: 2385
@@ -33,26 +32,49 @@ data:
   - id: mb-location
     claim: 'Mars location: Sol system.'
     from: infobox:location
+    field: /location
+    value: Sol system
     raw: Sol system
+  - id: mb-classification
+    claim: 'Mars: class Class M (Terraformed), previously Class K.'
+    from: infobox:classification
+    field: /class
+    value: Class M (Terraformed), previously Class K
+    raw: Class M (Terraformed), previously Class K
+  - id: mb-species
+    claim: Mars is home to Human & various; s (formerly; extinct).
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.human
+    raw: Human & various; s (formerly; extinct)
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.carol-marcus
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - planet.earth
+    - planet.luna
     - ship.enterprise-ncc-1701
+    - ship.enterprise-nx-01
     - species.human
     - species.vulcan
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Class M planet
     - Terraforming
     - Class K planet
     - Confederated Martian Colonies
-    - United Federation of Planets
     - Phobos
     - Deimos
     - Extinction
     - Ares City
-    - Federation
     - Federation Members
     - First contact
     - Water
@@ -64,7 +86,6 @@ data:
     - Year
     - Atmosphere
     - Concrete
-    - Earth
     - Radiation
     - Attack on Mars
     - Mining
@@ -76,14 +97,11 @@ data:
     - Star Trek Live
     - Ares IV
     - Colony
-    - United Earth
     - Zubrin crater
     - Consortium
     - Eugenics Wars
-    - Khan Noonien Singh
     - Augment
     - Alaska
-    - Luna
     - Sahara Reclamation Zone
     - Native American
     - Martian Hopi-Pueblo nation
@@ -92,24 +110,19 @@ data:
     - Rayla Gundersdotter
     - Fundamental Declarations of the Martian Colonies
     - Assembly of the Martian Colonies
-    - Alpha Centauri
     - Local Planetary Time
     - Verteron Array
     - Terra Prime
-    - Enterprise (NX-01)
     - Gas
     - Earth-Romulan War
-    - Romulan Star Empire
     - Utopia Planitia Fleet Yards
     - Reference stardate
     - Shipyard
     - Frigate
-    - Carol Marcus
     - Federation Councillor
     - Genesis Device
     - Alternate reality
     - Mirror universe
-    - Terran Empire
     - Martian
     - Lake Lyot
     - Lake Cassini

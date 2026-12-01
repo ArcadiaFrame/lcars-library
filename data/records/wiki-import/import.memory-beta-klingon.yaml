@@ -3,7 +3,7 @@
 id: import.memory-beta-klingon
 type: wiki-import
 title: 'Memory Beta import: Klingon'
-summary: Candidate facts from Memory Beta "Klingon" (revision 955280), no matching record yet.
+summary: Candidate facts from Memory Beta "Klingon" (revision 955280), matched to species.klingon.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Klingon
   revision_id: 955280
   source: source.memory-beta-klingon
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.klingon
+  match: source-link
+  state: merged
+  target: species.klingon
   era:
     from: 2256
     to: 2364
@@ -33,6 +32,8 @@ data:
   - id: mb-planet
     claim: The Klingon homeworld is Qo'noS.
     from: infobox:planet
+    field: /homeworld
+    value: planet.qonos
     raw: Qo'noS
   - id: mb-classification
     claim: 'Klingon: Humanoid.'
@@ -43,12 +44,17 @@ data:
   links:
     resolved:
     - person.michael-burnham
+    - person.tkuvma
+    - planet.earth
+    - planet.qonos
+    - species.cardassian
     - species.human
+    - species.orion
+    - species.romulan
     unresolved:
     - 'Star Trek: Klingon'
     - 'Star Trek: Klingons'
     - Humanoid
-    - Qo'noS
     - Class M
     - Klingon Empire
     - Planet
@@ -84,7 +90,6 @@ data:
     - Tawi'Yan
     - Sword
     - Molor
-    - T'Kuvma
     - Rejac (Torchbearer)
     - Gorkon, son of Toq
     - Assassination
@@ -93,7 +98,6 @@ data:
     - Hologram
     - K'ajii
     - Discommendation
-    - Romulan
     - Mock
     - Age of Inclusion
     - Ak'voh
@@ -149,8 +153,6 @@ data:
     - Federation Standard
     - Klingonese
     - Rihannsu
-    - Earth
-    - Cardassian
     - Forehead
     - Founders
     - Alpha Quadrant
@@ -158,7 +160,6 @@ data:
     - Dominion
     - Animal
     - Tribble
-    - Orion
     - Maltos IV natives
     - Maltos IV
     - Bat'leth

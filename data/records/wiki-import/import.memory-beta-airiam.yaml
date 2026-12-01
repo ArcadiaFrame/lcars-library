@@ -3,7 +3,7 @@
 id: import.memory-beta-airiam
 type: wiki-import
 title: 'Memory Beta import: Airiam'
-summary: Candidate facts from Memory Beta "Airiam" (revision 983697), no matching record yet.
+summary: Candidate facts from Memory Beta "Airiam" (revision 983697), matched to person.airiam.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Airiam
   revision_id: 983697
   source: source.memory-beta-airiam
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.airiam
+  match: source-link
+  state: merged
+  target: person.airiam
   era:
     from: 2256
     to: 2258
@@ -54,6 +53,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -64,16 +64,21 @@ data:
     claim: 'Airiam, final assignment: spore drive ops, USS Discovery (NCC-1031).'
     from: infobox:finalassign
     raw: spore drive ops, USS Discovery (NCC-1031)
+  candidate_relations:
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Final assignment
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.michael-burnham
     - person.spock
+    - ship.uss-discovery
     - species.human
     unresolved:
     - Section 31 Headquarters
-    - Federation
     - Lieutenant commander
     - Spore drive
     - Operations manager
@@ -88,6 +93,4 @@ data:
     - Far future
     - Nhan
     - USS Athena commemoration wall
-    - USS Discovery (NCC-1031)
-    - USS Discovery
     - USS Athena

@@ -19,7 +19,7 @@ data:
   page: Starfleet Academy
   revision_id: 971137
   source: source.memory-beta-starfleet-academy
-  match: title
+  match: source-link
   state: pending
   target: org.starfleet-academy
   era:
@@ -30,17 +30,22 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.starfleet-command
+    - org.united-earth
     - person.james-t-kirk
+    - person.pavel-chekov
+    - person.sylvia-tilly
+    - planet.earth
+    - planet.mars
+    - ship.uss-discovery
     - system.sol
     unresolved:
     - Officer
     - San Francisco
     - Presidio
-    - Starfleet Command
     - Point Bonita Lighthouse
     - 13 December
     - Starfleet training
-    - United Earth
     - Somers
     - Jack Somers
     - Jean-Luc Picard
@@ -55,7 +60,6 @@ data:
     - The Burn
     - Class of 3190
     - Federation Headquarters
-    - Earth
     - Enlisted
     - Starfleet Academy Preparatory Program
     - Holodeck
@@ -72,7 +76,6 @@ data:
     - James Atheling
     - Joen B'ton
     - Leo Brownell
-    - Pavel Chekov
     - Margaret C. Clark
     - Crown
     - Howard Delapore
@@ -110,7 +113,6 @@ data:
     - Zakarian
     - Zarsh
     - Jovar Tal
-    - Sylvia Tilly
     - Dream Team
     - Falcon Squadron
     - Forester's bridge simulation group
@@ -120,7 +122,6 @@ data:
     - Team Delta
     - Zeta Squadron
     - Starfleet Academy Phobos Campus
-    - Mars
     - Starfleet Academy Venusian Campus
     - Venus
     - Starfleet Academy Flight Range
@@ -140,7 +141,6 @@ data:
     - Starfleet Academy graduating classes
     - USS Enterprise (NCC-1701-D)
     - SS TNG ({{ssd|Home Soil}})
-    - USS Discovery
     - USS Athena
     - SS DS9 (Best Tools Available)
     - SS DS9 (The Devil You Know)

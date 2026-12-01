@@ -1,0 +1,59 @@
+id: source.memory-beta-coalition-of-planets
+type: source
+title: 'Memory Beta: Coalition of Planets'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-coalition-of-planets
+    revision_id: 976629
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Coalition of Planets
+    url: https://memory-beta.fandom.com/wiki/Coalition_of_Planets
+    revision_id: 976629
+    retrieved: '2026-12-01'
+    pageid: 19623
+    timestamp: '2026-09-09T07:06:37Z'
+    categories:
+    - Andorian Empire
+    - Confederacy of Vulcan
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Politics
+    - United Earth
+    - United Planets of Tellar
+    redirects_from: []
+    sections:
+    - History and specifics
+    - Alternate timeline
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Coalition of Planets", revision 976629
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/coalition-of-planets.wiki

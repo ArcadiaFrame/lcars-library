@@ -19,7 +19,7 @@ data:
   page: Elizabeth Dehner
   revision_id: 778456
   source: source.memory-beta-elizabeth-dehner
-  match: title
+  match: source-link
   state: pending
   target: person.elizabeth-dehner
   era:
@@ -54,6 +54,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-father
@@ -71,13 +72,15 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.gary-mitchell
     - person.james-t-kirk
+    - planet.delta-vega-i
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
     - Gerald Dehner
-    - Federation
     - Psychiatry
     - Doctor
     - Psychiatrist
@@ -90,8 +93,6 @@ data:
     - Telekinesis
     - Aldebaran III
     - Captain
-    - Galactic barrier
     - Message buoy
     - Lieutenant Commander
-    - Delta Vega I
     - Norinda

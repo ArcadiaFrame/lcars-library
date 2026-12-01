@@ -19,7 +19,7 @@ data:
   page: Nyota Uhura
   revision_id: 3520888
   source: source.memory-alpha-nyota-uhura
-  match: title
+  match: source-link
   state: pending
   target: person.nyota-uhura
   era:
@@ -50,6 +50,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -85,30 +86,73 @@ data:
   links:
     resolved:
     - class.constitution
+    - event.klingon-war
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.carol-marcus
+    - person.charles-tucker-iii
     - person.christine-chapel
     - person.christopher-pike
+    - person.dakrah
+    - person.erica-ortegas
     - person.gary-mitchell
+    - person.hemmer
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.john-kyle
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
     - person.leonard-mccoy
+    - person.marie-batel
+    - person.montgomery-scott
+    - person.pavel-chekov
     - person.richard-daystrom
+    - person.saavik
     - person.sam-kirk
+    - person.saru
     - person.spock
+    - person.sybok
+    - person.tpol
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.earth
+    - planet.kenfori
+    - planet.kiley-279
+    - planet.mars
+    - planet.rigel-vii
+    - planet.valeo-beta-v
+    - region.klingon-space
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.nomad
+    - ship.uss-lexington-ncc-1709
     - species.andorian
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.kerkhovian
+    - species.klingon
+    - species.kzinti
+    - species.rodaxian
+    - species.romulan
+    - species.tholian
+    - species.vger
     - species.vulcan
     unresolved:
-    - Federation
     - Captain
     - Commanding officer
     - Retire
     - Kenya
-    - Earth
     - Uhura's father 001
     - Uhura's mother 001
     - Uhura's brother 001
@@ -149,15 +193,10 @@ data:
     - Kiley system
     - Kiley
     - First contact
-    - Kiley 279
     - Tagball
-    - Erica Ortegas
     - Aenar
-    - Hemmer
     - Comet
     - C/2260-Quentin
-    - La'An Noonien-Singh
-    - George Samuel Kirk
     - Persephone III
     - Linguistics
     - Xenoanthropology
@@ -166,53 +205,39 @@ data:
     - Music
     - Light virus
     - Cargo bay
-    - Gorn
     - AP 350
     - EV suit
     - Starbase 1
     - R'ongovian
     - Chief of security
     - Consciousness
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Neve
-    - Valeo Beta V
-    - Romulan Neutral Zone
     - Earth Outpost Station
-    - Starfleet Command
-    - Marie Batel
     - Ensign
     - Operational Support Services
     - Klingonese
     - Kach-Ugh
     - Augment
-    - Rigel VII
     - Tinnitus
     - Headache
     - Disorientation
     - Amnesia
     - Kerkhovian moon
     - Calling card
-    - Kerkhovian
-    - Bannon's Nebula
     - CMO
     - Saul Ramon
     - Bavali Station
-    - Brad Boimler
     - Beckett Mariner
     - Orion hurricane
-    - Dak'Rah
-    - Klingon War
     - Subspace fold
     - Keep Us Connected
     - We Are One
     - Beto Ortegas
     - Federation Day
     - Clandestine operation
-    - Kenfori
     - XCV-100
-    - Montgomery Scott
     - Acting captain
     - Tezaar
     - Tezaarian
@@ -220,18 +245,12 @@ data:
     - A'Sha
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Cookie
-    - Carol Marcus
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Cesnar Grand
     - Tech-free zone
     - Angelo-1
-    - Klingon space
     - Mat'Aar XII
     - Kor
     - Mind scanner
@@ -276,7 +295,6 @@ data:
     - Polywater intoxication
     - Commander
     - Brent
-    - Hikaru Sulu
     - Vulcan nerve pinch
     - Crew lounge
     - Vulcan lyre
@@ -284,7 +302,6 @@ data:
     - Oh, On the Starship Enterprise
     - Yeoman
     - Janice Rand
-    - Romulan
     - Class M
     - Shuttlecraft
     - Murasaki 312
@@ -293,7 +310,6 @@ data:
     - Bridge
     - Taurus II
     - Marla McGivers
-    - Khan Noonien Singh
     - Commendation
     - Briefing room
     - Computer
@@ -303,3 +319,33 @@ data:
     - Landing party
     - Beam
     - Guardian of Forever
+    - Dr.
+    - Cordrazine
+    - Apollo
+    - Probe
+    - Beyond Antares
+    - Transporter
+    - Mirror universe
+    - Commodore
+    - Stocker
+    - Code 2
+    - Orbit
+    - Gamma Hydra IV
+    - Code 3
+    - Rogue comet
+    - Radiation
+    - Adrenaline
+    - Hijack
+    - Norman
+    - Harcourt Fenton Mudd
+    - Android
+    - Andromeda Galaxy
+    - Stella Mudd
+    - Shore leave
+    - Deep Space Station K-7
+    - Cyrano Jones
+    - Tribble
+    - 892-IV
+    - Radio
+    - Broadcast
+    - Sun worship

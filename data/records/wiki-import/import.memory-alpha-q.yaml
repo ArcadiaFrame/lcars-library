@@ -3,7 +3,7 @@
 id: import.memory-alpha-q
 type: wiki-import
 title: 'Memory Alpha import: Q'
-summary: Candidate facts from Memory Alpha "Q" (revision 3502082), no matching record yet.
+summary: Candidate facts from Memory Alpha "Q" (revision 3502082), matched to person.q.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Q
   revision_id: 3502082
   source: source.memory-alpha-q
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.q
+  match: source-link
+  state: merged
+  target: person.q
   era:
     from: 2079
     to: 2402
@@ -46,19 +45,31 @@ data:
     claim: 'Q: Active (as of 2402).'
     from: infobox:status
     raw: Active
+  candidate_relations:
+  - type: parent-of
+    target: person.trelane
+    note: 'wiki children: Trelane'
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.christine-chapel
     - person.james-t-kirk
+    - person.pavel-chekov
+    - person.sarek
     - person.spock
+    - person.trelane
+    - planet.earth
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - species.human
+    - species.romulan
     - system.sol
     unresolved:
     - Q Continuum
     - Miss
-    - Trelane
     - Bartell La Rue
     - John de Lancie
     - Michael Kagan
@@ -71,7 +82,6 @@ data:
     - Starfleet uniform
     - Captain
     - Mentality
-    - Federation
     - Scientist
     - God of Lies
     - IQ
@@ -90,11 +100,8 @@ data:
     - William T. Riker
     - Borg cube
     - Borg Collective
-    - Earth
     - Magnus Hansen
     - Erin Hansen
-    - Romulan
-    - Romulan Neutral Zone
     - Bartender
     - Ten Forward
     - Geordi La Forge
@@ -119,7 +126,6 @@ data:
     - Alpha Quadrant
     - Bajoran wormhole
     - Gamma Quadrant
-    - Milky Way Galaxy
     - Deep Space 9
     - Embryonic lifeform
     - Auction
@@ -139,7 +145,6 @@ data:
     - Icheb
     - Transwarp hub
     - Ensign
-    - Brad Boimler
     - Simile
     - Girlfriend
     - Barbara Brinson
@@ -166,7 +171,6 @@ data:
     - Skull
     - Dukat
     - Martok
-    - Sarek
     - Seven of Nine
     - Raffaela Musiker
     - Borg Queen
@@ -255,4 +259,12 @@ data:
     - Universe
     - Mind meld
     - Connection, Part 1
-    - Pavel Chekov
+    - Canon
+    - Audio productions
+    - Spock Vs. Q
+    - 'Star Trek: Borg - Experience the Collective'
+    - Novels
+    - I, Q
+    - Q-Space
+    - Q-Zone
+    - Q-Strike

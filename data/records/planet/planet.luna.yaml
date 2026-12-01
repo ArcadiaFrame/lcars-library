@@ -1,0 +1,75 @@
+id: planet.luna
+type: planet
+title: Luna
+aliases:
+- Earth's moon
+- Sol IIIa
+- Terra Luna
+- The moon
+- The Moon
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-luna
+    revision_id: 3480026
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: moon
+facts:
+- id: mb-alternate-name
+  claim: Luna is also called The Moon.
+  field: /designations
+  value:
+  - The Moon
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-luna
+      revision_id: 930597
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Luna location: In orbit of Earth, Sol system.'
+  field: /location
+  value: In orbit of Earth, Sol system
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-luna
+      revision_id: 930597
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Luna: class class D.'
+  field: /class
+  value: class D
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-luna
+      revision_id: 930597
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Luna is home to Human.
+  field: /native_species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-luna
+      revision_id: 930597
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-luna, import.memory-beta-luna (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

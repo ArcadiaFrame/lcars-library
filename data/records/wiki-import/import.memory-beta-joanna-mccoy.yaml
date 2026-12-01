@@ -3,7 +3,7 @@
 id: import.memory-beta-joanna-mccoy
 type: wiki-import
 title: 'Memory Beta import: Joanna McCoy'
-summary: Candidate facts from Memory Beta "Joanna McCoy" (revision 982813), no matching record yet.
+summary: Candidate facts from Memory Beta "Joanna McCoy" (revision 982813), matched to person.joanna-mccoy.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Joanna McCoy
   revision_id: 982813
   source: source.memory-beta-joanna-mccoy
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.joanna-mccoy
+  match: source-link
+  state: merged
+  target: person.joanna-mccoy
   era:
     from: 2246
     to: 2288
@@ -52,6 +51,9 @@ data:
   - id: mb-affiliation
     claim: Joanna McCoy is affiliated with Federation.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: Federation
   - id: mb-occupation
     claim: 'Joanna McCoy''s occupation: nurse, Ravent General Hospital, Mantilles (c. 2282-2288).'
@@ -88,17 +90,21 @@ data:
     note: 'wiki father: Leonard McCoy'
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.sarek
     - person.spock
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     - species.vulcan
     unresolved:
-    - Earth
     - 7 January
-    - Federation
     - Jocelyn Treadway
     - Barbara McCoy
     - Conner
@@ -123,7 +129,6 @@ data:
     - Elara Soath
     - Klingon Empire
     - Romulan bird-of-prey
-    - Sarek
     - Transfer Key
     - Antimatter bomb
     - New Athens Spaceport
@@ -142,13 +147,10 @@ data:
     - Suvak
     - Ambassador
     - Hephaestus
-    - Klingon
     - Commander
     - Kagg
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - University of Mississippi
     - Chief medical officer
     - Light-year

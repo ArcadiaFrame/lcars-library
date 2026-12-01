@@ -19,7 +19,7 @@ data:
   page: James T. Kirk
   revision_id: 980861
   source: source.memory-beta-james-t-kirk
-  match: title
+  match: source-link
   state: pending
   target: person.james-t-kirk
   era:
@@ -58,6 +58,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -106,41 +107,93 @@ data:
     claim: 'James T. Kirk, assignment: CO, Belle Reve.'
     from: infobox:assign
     raw: CO, Belle Reve
+  candidate_relations:
+  - type: sibling-of
+    target: person.sam-kirk
+    note: 'wiki sibling(s): George Samuel Kirk, Jr., Michele Suzanne Kirk'
+  - type: parent-of
+    target: person.david-marcus
+    note: 'wiki children: David Marcus, Joseph Kirk'
   links:
     resolved:
     - award.palm-leaf-of-axanar-peace-mission
+    - event.klingon-war
     - event.tycho-iv-2257
+    - org.coalition-of-planets
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.areel-shaw
+    - person.benjamin-finney
+    - person.carol-marcus
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.david-marcus
+    - person.elizabeth-cassady
+    - person.garrovick
     - person.gary-mitchell
+    - person.joanna-mccoy
+    - person.khan-noonien-singh
     - person.leonard-mccoy
+    - person.matt-decker
+    - person.montgomery-scott
+    - person.pavel-chekov
+    - person.robert-april
+    - person.roger-korby
+    - person.rollin-bannock
+    - person.saavik
+    - person.sam-kirk
+    - person.sarek
     - person.spock
+    - person.sybok
     - person.t-pring
+    - person.tpol
+    - person.tprynn
+    - planet.archernar-iv
+    - planet.babel
+    - planet.ceti-alpha-v
+    - planet.delta-vega-i
+    - planet.earth
+    - planet.mestiko
+    - planet.qonos
+    - planet.rura-penthe
+    - planet.vulcan
+    - region.galactic-barrier
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.enterprise-nx-01
     - ship.farragut
+    - ship.uss-republic-ncc-1371
     - species.andorian
+    - species.archernarian
+    - species.borg
+    - species.dikironium-cloud-creature
+    - species.ferengi
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - Captain
-    - Earth
     - Riverside
     - Iowa
     - 22 March
     - Nexus
-    - Federation
     - George Samuel Kirk, Sr.
     - Winona Kirk
-    - George Samuel Kirk, Jr.
     - Michele Suzanne Kirk
     - Miramanee
     - Lori Ciana
     - Teilani
-    - David Marcus
     - Joseph Kirk
     - Tiberius Kirk
     - James Davis
@@ -183,10 +236,8 @@ data:
     - Tarsus IV Massacre
     - Kevin Riley
     - Ambassador
-    - Sarek
     - Mind meld
     - Grex
-    - Orion
     - Eliza Mae
     - Kozhu
     - Vragax
@@ -199,7 +250,6 @@ data:
     - Piracy
     - Rex Moss
     - Shark
-    - Robert April
     - Admiral
     - R. Mallory
     - Cadet
@@ -216,14 +266,10 @@ data:
     - Ensign
     - Baffle plate
     - Atomic matter pile
-    - Benjamin Finney
-    - Rollin Bannock
     - Navigator
     - Vulcanian Expedition
     - Axanar Peace Mission
     - Axanarri
-    - United Federation of Planets
-    - Klingon
     - Lieutenant
     - Federation History
     - Racquetball
@@ -247,7 +293,6 @@ data:
     - Jublik
     - Zheng
     - Victoria Leigh
-    - Stephen Garrovick (I)
     - Cargo bay
     - Neural
     - Tyree
@@ -256,18 +301,14 @@ data:
     - Decoration of Valor
     - Starbase 7
     - Doctor
-    - Joanna McCoy
     - Faith Morgan
-    - Dikironium cloud creature
     - Starbase 16
     - Art Chenowyth
-    - Romulan
     - T'Cel
     - Secondary hull
     - Primary hull
     - Escape pod
     - Ionization effect
-    - Romulan Neutral Zone
     - Romulan Bird-of-Prey
     - Stasis box
     - Chief of Starfleet Operations
@@ -285,14 +326,10 @@ data:
     - Lieutenant commander
     - Starship
     - Chief engineer
-    - Scotty
-    - Saavik
     - Briefing room
     - Year
-    - Federation-Klingon War of 2256
     - King
     - Stevvin
-    - Carol Marcus
     - Mark Rousseau
     - Timshel
     - Kemal Marouk
@@ -310,11 +347,8 @@ data:
     - Warp-Speed Classic Vaudeville Company
     - Federation Phalanx
     - Science officer
-    - Archernar IV
-    - Elizabeth Cassady
     - Quundar
     - Amelinda Lukarian
-    - Montgomery Scott
     - Warp drive
     - Mandylion Rift
     - Kaul
@@ -323,15 +357,37 @@ data:
     - Ellen Mangione
     - Starbase 31
     - M'tachtar
-    - Qo'noS
     - Emperor of the Klingon Empire
     - Grannoch
+    - Kang
+    - Kruge
+    - My Brother's Keeper
+    - Refit
+    - Five-year mission
+    - Joy Machine
+    - Payday
+    - First Federation
+    - Balok
+    - Fesarius
+    - Vulcanoid
+    - Transporter
+    - Alfa 177
+    - Psi 2000 virus
+    - Neural neutralizer
+    - Tantalus V
+    - The Captain's Daughter
+    - The Enemy Within
+    - Annie Rand
+    - Klingon Empire
+    - Kell (Jon Anderson)
+    - Jon Anderson
+    - System 1324
+    - Starbase 42
   conflicts:
-  - field: /born
+  - field: /affiliations
     ours:
-      year: 2232
+    - org.starfleet
     theirs:
-      year: 2233
-    existing_fact: person.james-t-kirk#born-carrington
-    note: 'mb-born vs fact born-carrington (adapted, omega-001): year: ours 2232, wiki 2233; already ruled in ruling.kirk-born-2232,
-      nothing to decide'
+    - org.united-federation-of-planets
+    - org.starfleet
+    note: 'mb-affiliation vs record data: wiki adds org.united-federation-of-planets'

@@ -39,14 +39,21 @@ data:
     raw: sector 001, treaty boundary quadrant 0
   links:
     resolved:
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.montgomery-scott
+    - planet.earth
+    - planet.luna
+    - planet.mars
     - ship.enterprise-ncc-1701
+    - species.borg
     - species.human
+    - species.klingon
+    - system.alpha-centauri
     unresolved:
     - Sector 001
     - Treaty boundary quadrant
     - Quadrant 0
-    - Federation
     - Planet
     - Moon
     - Yellow dwarf
@@ -57,27 +64,20 @@ data:
     - Orbit
     - Planetoid
     - Asteroid
-    - Earth
     - Civilization
-    - Luna
-    - Mars
     - Titan (moon)
     - Coordinates
     - Slingshot effect
     - Black star
     - Admiral
-    - Klingon
     - Bird-of-Prey
     - Humpback whale
     - Cetacean Probe
     - Alternate timeline
-    - Montgomery Scott
     - Nexus
     - Borg Collective
     - Borg Queen
-    - Borg
     - Borg cube
-    - Alpha Centauri
     - Protectorate's timeline
     - 70 Ophiuchus
     - Vedala

@@ -3,7 +3,7 @@
 id: import.memory-beta-kzinti
 type: wiki-import
 title: 'Memory Beta import: Kzinti'
-summary: Candidate facts from Memory Beta "Kzinti" (revision 949778), no matching record yet.
+summary: Candidate facts from Memory Beta "Kzinti" (revision 949778), matched to species.kzinti.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Kzinti
   revision_id: 949778
   source: source.memory-beta-kzinti
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.kzinti
+  match: source-link
+  state: merged
+  target: species.kzinti
   era:
     from: 2063
     to: 2399
@@ -40,7 +39,14 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.hikaru-sulu
+    - planet.earth
+    - ship.uss-republic-ncc-1371
     - species.andorian
+    - species.gorn
+    - species.orion
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
@@ -50,7 +56,6 @@ data:
     - Class M
     - Felinoid
     - War
-    - Earth
     - Military
     - Uniform
     - Cat
@@ -65,7 +70,6 @@ data:
     - Corridor
     - Mimit
     - Ravager Hunt
-    - Hikaru Sulu
     - Bebebebeque
     - Hamstringer
     - Treaty of Sirius
@@ -94,7 +98,6 @@ data:
     - Caitian
     - Cait
     - Colony
-    - Romulan
     - Earth-Kzin Wars
     - World War III
     - Stavos Keniclius 5
@@ -108,14 +111,12 @@ data:
     - Weapon
     - Self destruct
     - Maria Kellog
-    - Orion
     - Trisk
     - Bridge crew
     - Communications officer
     - Shiboline M'Ress
     - Dominion War
     - Klingon Empire
-    - Federation
     - Klingon Defense Force
     - Nepenthe
     - William T. Riker
@@ -135,11 +136,9 @@ data:
     - 'Star Trek: Voyager'
     - 'Star Trek: Enterprise'
     - The Time Trap
-    - Gorn
     - Mirak
     - 'Starfleet Command II: Empires at War'
     - The Captains' Honor
     - M'dok
     - USS Defiant (NX-74205) (II)
     - USS Hood (NCC-1703)
-    - USS Republic (NCC-1371)

@@ -3,7 +3,7 @@
 id: import.memory-beta-hikaru-sulu
 type: wiki-import
 title: 'Memory Beta import: Hikaru Sulu'
-summary: Candidate facts from Memory Beta "Hikaru Sulu" (revision 976086), no matching record yet.
+summary: Candidate facts from Memory Beta "Hikaru Sulu" (revision 976086), matched to person.hikaru-sulu.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Hikaru Sulu
   revision_id: 976086
   source: source.memory-beta-hikaru-sulu
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.hikaru-sulu
+  match: source-link
+  state: merged
+  target: person.hikaru-sulu
   era:
     from: 2237
     to: 2308
@@ -55,6 +54,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -96,17 +96,32 @@ data:
     - class.constitution
     - org.starfleet
     - org.starfleet-academy
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.gary-mitchell
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.montgomery-scott
+    - person.pavel-chekov
     - person.spock
+    - planet.earth
+    - planet.mestiko
+    - planet.rura-penthe
+    - planet.vulcan
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - species.bajoran
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
+    - species.tholian
+    - species.vger
     - system.sol
     unresolved:
     - Captain
-    - Federation
     - Hosato Sulu
     - Shimizu Hana Sulu
     - Demora Sulu
@@ -117,13 +132,11 @@ data:
     - Lieutenant
     - Decade
     - San Francisco
-    - Earth
     - Japan
     - The Tale of Genji
     - Ishikawa
     - Planet
     - Ganjitsu
-    - Klingon
     - Hafjian
     - Lieber exoskeleton
     - Fencing
@@ -141,7 +154,6 @@ data:
     - Pilot certificate
     - Federation Phalanx
     - Lieutenant Commander
-    - Mestiko
     - Landing party
     - Vanani Manprasad
     - Janice Rand
@@ -157,19 +169,14 @@ data:
     - A-and-A officer
     - Mai Duyen Trinh
     - Second officer
-    - Bajoran
     - Colony
     - Ascendant
     - Michael Caulder
     - Jordan Costley
     - Five-year mission
-    - Pavel Chekov
     - Susan Ling
-    - V'Ger
-    - Vulcan (planet)
     - First officer
     - Kobayashi Maru scenario
-    - Montgomery Scott
     - Shuttlecraft
     - Plasma grenade
     - Cragon V
@@ -202,20 +209,17 @@ data:
     - Ambassador
     - Curzon Dax
     - Kang
-    - United Federation of Planets
     - Klingon Empire
     - Piracy
     - Albino
     - Tabukan
     - Ensign junior grade
     - Tuvok
-    - Rura Penthe
     - Camp Khitomer
     - Janus Vortex
     - Mirror universe
     - Alternate universe
     - Universe
-    - Terran Empire
     - Fighter
     - Battlecruiser
     - Kael
@@ -225,7 +229,6 @@ data:
     - M5 Unit
     - Drone
     - ISS Hood
-    - Orion
     - Brigand class (mirror)
     - Dilithium
     - Warp drive
@@ -235,13 +238,10 @@ data:
     - Outpost
     - Warp core
     - Doomsday Machine
-    - Romulan
     - Balok
     - First Federation
     - Space buoy
-    - Romulan Neutral Zone
     - Space amoeba
-    - Tholian
     - Wormhole
     - Warhead
     - Cipriano
@@ -254,7 +254,6 @@ data:
     - Tholian Assembly
     - Shore leave
     - S'slee
-    - Gorn
     - Arena
     - Phaser
     - Holographic projector

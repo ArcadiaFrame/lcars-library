@@ -19,7 +19,7 @@ data:
   page: Daystrom Institute
   revision_id: 3522680
   source: source.memory-alpha-daystrom-institute
-  match: title
+  match: source-link
   state: pending
   target: org.daystrom-institute
   era:
@@ -33,14 +33,18 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.q
     - person.richard-daystrom
+    - planet.earth
+    - planet.mars
+    - species.romulan
     - system.sol
     unresolved:
-    - Earth
     - Sector 001
     - Alpha Quadrant
     - Japanese language
-    - Federation
     - Okinawa
     - Japan
     - Doctor
@@ -60,7 +64,6 @@ data:
     - Quantum mechanics
     - Tomographic imaging scanner
     - Multiphasic resolution
-    - Mars
     - Leah Brahms
     - Doctor of Theoretical Physics
     - Thesis
@@ -81,7 +84,6 @@ data:
     - Vash
     - Professor
     - Woo
-    - Q
     - Suicide
     - Shuttlecraft
     - Epsilon 119
@@ -97,7 +99,6 @@ data:
     - Evil computer
     - Roboticist
     - Ensign
-    - Brad Boimler
     - Beckett Mariner
     - AGIMUS
     - Peanut Hamper
@@ -120,7 +121,6 @@ data:
     - Dahj Asha
     - Artificial intelligence
     - Quantum consciousness
-    - Romulan
     - Assassin
     - Experiment
     - Quantum tunneling
@@ -151,6 +151,5 @@ data:
     - De:Daystrom-Institut
     - Nl:Daystrom instituut
     - Es:Instituto Daystrom
-    - United Federation of Planets
     - USS Enterprise (NCC-1701-D)
     - USS Cerritos

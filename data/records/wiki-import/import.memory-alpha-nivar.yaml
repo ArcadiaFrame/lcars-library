@@ -3,7 +3,7 @@
 id: import.memory-alpha-nivar
 type: wiki-import
 title: 'Memory Alpha import: Ni''Var'
-summary: Candidate facts from Memory Alpha "Ni'Var" (revision 3485725), no matching record yet.
+summary: Candidate facts from Memory Alpha "Ni'Var" (revision 3485725), matched to planet.vulcan.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Ni'Var
   revision_id: 3485725
   source: source.memory-alpha-nivar
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.nivar
+  match: source-link
+  state: merged
+  target: planet.vulcan
   era:
     from: 2152
     to: 2401
@@ -43,31 +42,74 @@ data:
     claim: 'Ni''Var location: In orbit of 40 Eridani A; Vulcan system; Vulcan space; Vulcan sector; Beta Quadrant;
       ~16 light years from Sol.'
     from: infobox:location
+    field: /location
+    value: In orbit of 40 Eridani A; Vulcan system; Vulcan space; Vulcan sector; Beta Quadrant; ~16 light years
+      from Sol
     raw: In orbit of 40 Eridani A; Vulcan system; Vulcan space; Vulcan sector; Beta Quadrant; ~16 light years from
       Sol
+  - id: ma-class
+    claim: 'Ni''Var: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Ni'Var is home to Vulcan; Romulan.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.vulcan
+    - species.romulan
+    raw: Vulcan; Romulan
   - id: ma-status
     claim: 'Ni''Var: Habitable (as of 3196).'
     from: infobox:status
     raw: Habitable
   links:
     resolved:
+    - org.coalition-of-planets
     - org.section-31
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.charles-tucker-iii
     - person.elizabeth-dehner
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.michael-burnham
+    - person.paul-stamets
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.surak
+    - person.tpol
+    - planet.andoria
+    - planet.betazed
+    - planet.earth
+    - planet.luna
+    - planet.mars
+    - planet.qonos
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.cardassian
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
+    - species.tholian
+    - species.trill
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - Class M
     - Planet
-    - Romulan
     - Orbit
     - 40 Eridani A
     - Vulcan system
@@ -76,25 +118,19 @@ data:
     - Beta Quadrant
     - Light year
     - Sol
-    - Vulcan High Command
-    - Coalition of Planets
     - Ni'Var Government
     - Inhabited planets
     - Star
     - Moon
     - Binary planet
     - T'Khut
-    - United Federation of Planets
     - Dominion War
-    - Andor
     - Berengaria VII
-    - Earth
     - The Burn
     - Century
     - Homeworld
     - Ancestor
     - Colonize
-    - Surak
     - Atmosphere
     - Temperature
     - Climate
@@ -109,7 +145,6 @@ data:
     - District
     - Volcano
     - Lava field
-    - Charles Tucker III
     - Temple of Amonak
     - Temple of T'Panit
     - T'Karath Sanctuary
@@ -163,20 +198,13 @@ data:
     - Vulcan history
     - Alien
     - Statue
-    - Cardassian
-    - Klingon
-    - Tholian
-    - Trill
     - Physician
     - Death penalty
     - Court
     - Treason
     - Coridanite
     - Ambassador
-    - Qo'noS
     - Babel Crisis
-    - Amanda Grayson
-    - Sarek
     - Cargo container
     - Regula
     - Tobin Dax
@@ -200,7 +228,6 @@ data:
     - Zek
     - Ferenginar
     - Ear
-    - Betazed
     - Major
     - Kira Nerys
     - Ronald D. Moore
@@ -215,12 +242,9 @@ data:
     - Warship
     - Viridian
     - Extradition
-    - Saru
     - Venari Ral
     - Omega-47 mine
-    - Federation space
     - Mirror universe
-    - Terran Empire
     - Terran Empire rebellion
     - Terran emperor
     - Title
@@ -234,7 +258,6 @@ data:
     - Andorian system
     - Heavy cruiser
     - Warp speed
-    - United Earth
     - Star chart
     - Quarters
     - Courtroom
@@ -247,11 +270,8 @@ data:
     - Starfleet Headquarters
     - Bridge
     - Commander
-    - Paul Stamets
     - Dark Matter Anomaly
-    - Milky Way Galaxy
     - Omega-47
-    - Mars
     - NBC
     - TOS Season 1
     - Paramount Pictures
@@ -265,3 +285,26 @@ data:
     - Leonard Nimoy
     - Matt Jefferies
     - William Shatner
+    - Star Trek Memories
+    - Stan Robertson
+    - 'These Are the Voyages: TOS Season Two'
+    - Matte painting
+    - D.C. Fontana
+    - Deneva
+    - Gamma Canaris N
+    - TOS-R
+    - CGI
+    - Theodore Sturgeon
+    - Paramount Stage 32
+    - Dave Rossi
+    - 'Star Trek: The Official Starships Collection'
+    - Max Gabl
+    - Doctor Who
+    - Tardis:Vulcan (The Power of the Daleks)
+    - Star Trek - Where No One Has Gone Before
+    - Star Trek convention
+    - Undeveloped Star Trek projects
+    - Gene Roddenberry
+    - 'The Making of Star Trek: The Motion Picture'
+    - Filming locations
+    - California

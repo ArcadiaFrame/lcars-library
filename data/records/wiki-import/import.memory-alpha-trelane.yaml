@@ -3,7 +3,7 @@
 id: import.memory-alpha-trelane
 type: wiki-import
 title: 'Memory Alpha import: Trelane'
-summary: Candidate facts from Memory Alpha "Trelane" (revision 3521984), no matching record yet.
+summary: Candidate facts from Memory Alpha "Trelane" (revision 3521984), matched to person.trelane.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Trelane
   revision_id: 3521984
   source: source.memory-alpha-trelane
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.trelane
+  match: source-link
+  state: merged
+  target: person.trelane
   era:
     from: 2259
     to: 2381
@@ -39,19 +38,29 @@ data:
     claim: 'Trelane: Punished (as of 2267).'
     from: infobox:status
     raw: Punished
+  candidate_relations:
+  - type: child-of
+    target: person.q
+    role: father
+    note: 'wiki father: Q'
   links:
     resolved:
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.nyota-uhura
+    - person.q
+    - person.roger-korby
     - person.spock
     - person.vinci-desalle
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.andorian
     - species.human
     - species.vulcan
     unresolved:
-    - Q
     - Trelane's mother
     - William Campbell
     - Rhys Darby
@@ -67,7 +76,6 @@ data:
     - Q Continuum
     - John de Lancie
     - Akiva Goldsman
-    - Roger Korby
     - Vadia IX
     - Starbase 1
     - Crew
@@ -75,7 +83,6 @@ data:
     - Colony
     - Gothos
     - Planet
-    - Hikaru Sulu
     - Bridge
     - Starship
     - Trelane's house
@@ -83,7 +90,6 @@ data:
     - Hour
     - Landing party
     - Carl Jaeger
-    - Earth
     - Officer
     - Retired
     - General
@@ -122,7 +128,6 @@ data:
     - Insurrection
     - Fencing
     - Time travel
-    - Brad Boimler
     - Beckett Mariner
     - Shuttlecraft
     - Script
@@ -133,7 +138,6 @@ data:
     - World War I
     - Town
     - Brainwash
-    - Federation
     - Locket
     - Clock
     - School

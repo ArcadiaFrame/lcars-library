@@ -3,7 +3,7 @@
 id: import.memory-beta-carol-marcus
 type: wiki-import
 title: 'Memory Beta import: Carol Marcus'
-summary: Candidate facts from Memory Beta "Carol Marcus" (revision 800241), no matching record yet.
+summary: Candidate facts from Memory Beta "Carol Marcus" (revision 800241), matched to person.carol-marcus.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Carol Marcus
   revision_id: 800241
   source: source.memory-beta-carol-marcus
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.carol-marcus
+  match: source-link
+  state: merged
+  target: person.carol-marcus
   era:
     from: 2254
     to: 2376
@@ -61,6 +60,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: United Federation of Planets; formerly Starfleet
   - id: mb-occupation
@@ -89,23 +89,36 @@ data:
     claim: 'Carol Marcus, previous assignment: science officer, USS Eagle (NCC-956).'
     from: infobox:prevassign
     raw: science officer, USS Eagle (NCC-956)
+  candidate_relations:
+  - type: parent-of
+    target: person.david-marcus
+    note: 'wiki children: David Marcus (son)'
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.david-marcus
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.leonard-mccoy
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.sam-kirk
     - person.spock
+    - person.tprynn
+    - planet.ceti-alpha-v
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     - species.vulcan
     unresolved:
-    - United Federation of Planets
     - Alexander Marcus
     - June Marcus
-    - David Marcus
     - Scientist
     - Science officer
     - Lieutenant
@@ -125,14 +138,10 @@ data:
     - Cell
     - Mutation
     - Radiation
-    - Federation
     - Military
-    - Federation Council
     - Meta-genome
     - Vanguard (station)
-    - George Samuel Kirk, Jr.
     - Stardate
-    - Klingon
     - Beta Canzandia
     - Terraforming
     - ARK-7
@@ -148,11 +157,8 @@ data:
     - Project Genesis
     - Regula I
     - Mutara Nebula
-    - Ceti Alpha V
     - Augment
-    - Khan Noonien Singh
     - Admiral
-    - Pavel Chekov
     - Transporter
     - Genesis Planet
     - Pacifica
@@ -166,12 +172,8 @@ data:
     - Moss Creatures
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
-    - David Kirk
     - Galileo (transport)
     - Interstellar Coalition
-    - T'Prynn
     - USS Eagle (NCC-956)
     - USS Hermes (NCC-10376)
     - SS TOS (The Hero of My Own Life)

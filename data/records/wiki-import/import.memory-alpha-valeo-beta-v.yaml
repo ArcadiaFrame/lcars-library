@@ -3,7 +3,7 @@
 id: import.memory-alpha-valeo-beta-v
 type: wiki-import
 title: 'Memory Alpha import: Valeo Beta V'
-summary: Candidate facts from Memory Alpha "Valeo Beta V" (revision 3170056), no matching record yet.
+summary: Candidate facts from Memory Alpha "Valeo Beta V" (revision 3170056), matched to planet.valeo-beta-v.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Valeo Beta V
   revision_id: 3170056
   source: source.memory-alpha-valeo-beta-v
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.valeo-beta-v
+  match: source-link
+  state: merged
+  target: planet.valeo-beta-v
   era:
     from: 2259
     to: 2259
@@ -30,7 +29,15 @@ data:
   - id: ma-location
     claim: 'Valeo Beta V location: Coordinates 2755.9753; Alpha or Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Coordinates 2755.9753; Alpha or Beta Quadrant
     raw: Coordinates 2755.9753; Alpha or Beta Quadrant
+  - id: ma-class
+    claim: 'Valeo Beta V: class L.'
+    from: infobox:class
+    field: /class
+    value: L
+    raw: L
   - id: ma-status
     claim: 'Valeo Beta V: Intact (as of 2259).'
     from: infobox:status
@@ -38,17 +45,18 @@ data:
   links:
     resolved:
     - org.starfleet
+    - person.hemmer
+    - planet.andoria
+    - region.federation-space
     - ship.enterprise-ncc-1701
+    - species.gorn
     unresolved:
     - Planet
     - Class L
     - Alpha Quadrant
     - Beta Quadrant
-    - Andoria
-    - Hemmer
     - Fifth planets
     - Star system
-    - Federation space
     - Civilization
     - Rotation period
     - Revolution period
@@ -75,7 +83,6 @@ data:
     - Ionic interference
     - Subspace communication
     - Ice storm
-    - Gorn
     - Distress signal
     - Hatchling
     - Civilian

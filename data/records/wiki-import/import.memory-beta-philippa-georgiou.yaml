@@ -3,7 +3,7 @@
 id: import.memory-beta-philippa-georgiou
 type: wiki-import
 title: 'Memory Beta import: Philippa Georgiou'
-summary: Candidate facts from Memory Beta "Philippa Georgiou" (revision 974683), no matching record yet.
+summary: Candidate facts from Memory Beta "Philippa Georgiou" (revision 974683), matched to person.philippa-georgiou.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Philippa Georgiou
   revision_id: 974683
   source: source.memory-beta-philippa-georgiou
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.philippa-georgiou
+  match: source-link
+  state: merged
+  target: person.philippa-georgiou
   era:
     from: 2202
     to: 2256
@@ -61,6 +60,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: mb-rank
@@ -79,19 +79,29 @@ data:
     claim: 'Philippa Georgiou, final assignment: commanding officer, USS Shenzhou.'
     from: infobox:finalassign
     raw: commanding officer, USS Shenzhou
+  candidate_relations:
+  - type: served-aboard
+    target: ship.uss-shenzhou
+    note: Final assignment
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.jonathan-archer
+    - person.matt-decker
     - person.michael-burnham
+    - person.robert-april
+    - person.sarek
+    - person.saru
+    - planet.earth
+    - ship.uss-shenzhou
     - species.human
     - species.vulcan
     unresolved:
     - Pulau Langkawi
     - Malaysia
-    - Earth
-    - Federation
     - First officer
     - Commanding officer
     - Captain
@@ -101,7 +111,6 @@ data:
     - Year
     - Lieutenant
     - Science vessel
-    - Saru
     - Kaminar
     - Prime Directive
     - Starbase 11
@@ -111,11 +120,7 @@ data:
     - Lieutenant commander
     - Gabriel Lorca
     - Kodos
-    - Robert April
-    - Matthew Decker
-    - Jonathan Archer
     - Ambassador
-    - Sarek
     - Rank
     - Ensign
     - Tactical officer
@@ -126,8 +131,6 @@ data:
     - Admiral
     - Commander
     - USS Defiant (NCC-1764)
-    - USS Shenzhou
     - USS Archimedes (23rd century)
     - USS Narbonne
     - USS Tereshkova (23rd century)
-    - USS Shenzhou (NCC-1227)

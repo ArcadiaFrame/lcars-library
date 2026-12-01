@@ -3,7 +3,7 @@
 id: import.memory-beta-uss-shenzhou
 type: wiki-import
 title: 'Memory Beta import: USS Shenzhou'
-summary: Candidate facts from Memory Beta "USS Shenzhou" (revision 959506), no matching record yet.
+summary: Candidate facts from Memory Beta "USS Shenzhou" (revision 959506), matched to ship.uss-shenzhou.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: USS Shenzhou
   revision_id: 959506
   source: source.memory-beta-uss-shenzhou
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.uss-shenzhou
+  match: source-link
+  state: merged
+  target: ship.uss-shenzhou
   era:
     from: 2199
     to: 2256
@@ -55,28 +54,33 @@ data:
     - class.nimitz
     - event.battle-of-the-binary-stars
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.connor
+    - person.lrell
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.tkuvma
+    - person.voq
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - species.klingon
     unresolved:
-    - Federation
-    - Philippa Georgiou
     - NCC-1227
     - Starship
     - Light exploration cruiser
     - CO
     - Captain
-    - Klingon
-    - T'Kuvma
     - First officer
     - Flagship
     - San Francisco Fleet Yards
-    - Earth
     - Dedication plaque
     - Year
-    - Sarek
     - Crew
     - Moser IV
     - Sequoia
@@ -104,7 +108,6 @@ data:
     - Binary star system
     - Klingon Empire
     - Interstellar relay
-    - Sarcophagus
     - Fleet
     - Shield
     - Impulse engine
@@ -112,15 +115,12 @@ data:
     - Asteroid belt
     - Asteroid
     - Month
-    - Voq
-    - L'Rell
     - Dilithium processing unit
     - House of Mo'Kai
     - November
     - Mess hall
     - USS Shenzhou personnel
     - Commanding officer
-    - Saru
     - Chief engineer
     - Saladin Johar
     - Chief medical officer
@@ -139,4 +139,3 @@ data:
     - Belin Oliveira
     - Walker class
     - USS Europa
-    - USS Discovery (NCC-1031)

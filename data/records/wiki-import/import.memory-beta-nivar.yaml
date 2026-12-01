@@ -3,7 +3,7 @@
 id: import.memory-beta-nivar
 type: wiki-import
 title: 'Memory Beta import: Ni''Var'
-summary: Candidate facts from Memory Beta "Ni'Var" (revision 982078), no matching record yet.
+summary: Candidate facts from Memory Beta "Ni'Var" (revision 982078), matched to planet.vulcan.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Ni'Var
   revision_id: 982078
   source: source.memory-beta-nivar
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.nivar
+  match: source-link
+  state: merged
+  target: planet.vulcan
   era:
     from: 2155
     to: 2387
@@ -65,28 +64,51 @@ data:
   - id: mb-location
     claim: 'Ni''Var location: Vulcan system, Vulcan sector, the galaxy''s Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Vulcan system, Vulcan sector, the galaxy's Beta Quadrant
     raw: Vulcan system, Vulcan sector, the galaxy's Beta Quadrant
+  - id: mb-classification
+    claim: 'Ni''Var: class arid world, class M planet.'
+    from: infobox:classification
+    field: /class
+    value: arid world, class M planet
+    raw: arid world, class M planet
+  - id: mb-species
+    claim: Ni'Var is home to Vulcans, Romulans, Romulo-Vulcans, underliers.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.vulcan
+    - species.romulan
+    raw: Vulcans, Romulans, Romulo-Vulcans, underliers
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.khan-noonien-singh
+    - person.surak
+    - planet.betazed
+    - planet.earth
+    - region.milky-way-galaxy
+    - species.borg
     - species.human
+    - species.romulan
     - species.vulcan
+    - system.alpha-centauri
     unresolved:
     - Orbit
     - Planet
     - Arid world
     - Class M planet
-    - Federation
     - Confederacy of Vulcan
     - Vulcan system
     - Vulcan sector
-    - The galaxy
     - Beta Quadrant
     - Trojan orbit
     - T'Khut
     - G
     - Hour
-    - Romulan
     - Romulo-Vulcan
     - Underlier
     - Kelvin timeline
@@ -99,12 +121,9 @@ data:
     - Class M
     - Desert
     - Civilization
-    - Surak
     - Unification movement
     - Hybrid
     - Homeworld
-    - Coalition of Planets
-    - United Federation of Planets
     - Romulan Supernova
     - Klingonese
     - Nevasa
@@ -127,7 +146,6 @@ data:
     - Na'nam
     - Han-shir
     - Xir'tan
-    - Earth
     - Australia
     - Fire Plains
     - Energy
@@ -139,11 +157,8 @@ data:
     - Benjamin Sisko
     - Zach Warner
     - Dominion
-    - Alpha Centauri
-    - Betazed
     - Borg Invasion of 2381
     - Erika Hernandez
-    - Borg
     - Cybermen
     - TARDIS
     - Jean-Luc Picard
@@ -255,7 +270,6 @@ data:
     - Valit
     - Vai-sehlat
     - Alternate reality
-    - Khan Noonien Singh
     - Eugenics Wars
     - Genetic engineering
     - Khanate of Earth

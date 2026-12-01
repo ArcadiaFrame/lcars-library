@@ -3,7 +3,7 @@
 id: import.memory-alpha-kerkhovian
 type: wiki-import
 title: 'Memory Alpha import: Kerkhovian'
-summary: Candidate facts from Memory Alpha "Kerkhovian" (revision 3513887), no matching record yet.
+summary: Candidate facts from Memory Alpha "Kerkhovian" (revision 3513887), matched to species.kerkhovian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Kerkhovian
   revision_id: 3513887
   source: source.memory-alpha-kerkhovian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.kerkhovian
+  match: source-link
+  state: merged
+  target: species.kerkhovian
   era:
     from: 2259
     to: 2261
@@ -43,8 +42,10 @@ data:
     raw: Beta Quadrant
   links:
     resolved:
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
+    - person.erica-ortegas
     - person.nyota-uhura
     - person.spock
     - ship.enterprise-ncc-1701
@@ -62,7 +63,6 @@ data:
     - Civilization
     - Cultural
     - Medicine
-    - Federation
     - Homeworld
     - Vortex
     - Transport tunnel
@@ -78,7 +78,6 @@ data:
     - Captain
     - Subspace communication
     - Lieutenant
-    - Erica Ortegas
     - Ensign
     - Kerkhovian serum
     - Law

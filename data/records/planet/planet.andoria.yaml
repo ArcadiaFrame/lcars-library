@@ -1,0 +1,73 @@
+id: planet.andoria
+type: planet
+title: Andoria
+aliases:
+- Andor
+- Andor (mirror)
+- Fesoan (planet)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-andoria
+    revision_id: 3505029
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  designations:
+  - Andor
+  location: In orbit of a a gas giant; Andorian system; Andorian space; Andorian sector; Beta Quadrant; ~11 light
+    years from Sol
+  native_species:
+  - species.andorian
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Andoria: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-andoria
+      revision_id: 3505029
+      section: infobox
+- id: mb-location
+  claim: 'Andor location: Andorian system, Beta Quadrant.'
+  field: /location
+  value: Andorian system, Beta Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-andor
+      revision_id: 975303
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Andor: class arctic class M moon.'
+  field: /class
+  value: arctic class M moon
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-andor
+      revision_id: 975303
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Andor is home to Andorian, Aenar (formerly).
+  field: /native_species
+  value:
+  - species.andorian
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-andor
+      revision_id: 975303
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-andoria, import.memory-beta-andor (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

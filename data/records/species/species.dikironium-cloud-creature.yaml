@@ -1,0 +1,30 @@
+id: species.dikironium-cloud-creature
+type: species
+title: Dikironium cloud creature
+aliases:
+- Vampire cloud
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-dikironium-cloud-creature
+    revision_id: 3443212
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  homeworld: event.tycho-iv-2257
+  classification: Non-corporeal, intelligent species
+facts:
+- id: ma-quadrant
+  claim: Dikironium cloud creature space is in the Alpha Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-dikironium-cloud-creature
+      revision_id: 3443212
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-dikironium-cloud-creature, import.memory-beta-dikironium-cloud-creature
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise.

@@ -1,0 +1,153 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "David Marcus", revision 3515199. https://memory-alpha.fandom.com/wiki/David_Marcus?oldid=3515199
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{sidebar individual
+|image         = David Marcus.jpg
+|caption       = David Marcus in 2285
+|species       = [[Human]]
+|affiliation   = {{Federation}}
+|born          = [[2260]] or [[2261]]
+|died          = 2285;<br>{{dis|Genesis|planet|Genesis planet}}
+|occupation    = [[Astrophysicist]]
+|status        = [[Deceased]];<br>[[murder]]ed by [[Klingon 23rd Bounty sergeant 001|a Klingon]]
+|datestatus    = 2285
+|father        = [[James T. Kirk]]
+|mother        = [[Carol Marcus]]
+|relative      = [[Tiberius Kirk]] ([[paternal]] [[great-grandfather]])<br>{{dis|James|Winona Kirk's father}} (paternal great-grandfather)<br>[[George Kirk]] (paternal [[grandfather]])<br>[[Winona Kirk]] (paternal [[grandmother]])<br>[[Alexander Marcus]] ([[maternal]] grandfather)<br>[[Wallace]] (maternal grandmother)<br>[[George Samuel Kirk]] (paternal [[uncle]])<br>[[Aurelan Kirk]] ([[aunt]])<br>[[Peter Kirk]] ([[cousin]])<br>[[Kirk's nephews 001|Two other cousins]]
+|actor         = [[Merritt Butrick]]<br>[[Unknown performer]] (ethereal voice)
+}}
+{{aquote|This is where the fun begins, [[Saavik]].''"<br>"''Just like [[James T. Kirk|your father]] &ndash; ''so'' Human.|David Marcus''' and '''Saavik|2285|3}}
+
+[[Doctor]] '''David Marcus''' was a [[male]] [[Human]] {{Federation}} [[scientist]] who lived during the mid-to-late [[23rd century]].
+
+== Early life ==
+David was born in either [[2260]] or [[2261]] to [[Dr.]] [[Carol Marcus]] and then-[[Lieutenant]] [[James T. Kirk]] in connection with their "complicated" long-distance, off-and-on-again relationship. ({{SNW|Subspace Rhapsody}})
+
+Because Carol felt that she and James lived in two different worlds and she wanted David in hers, he grew up in a single-parent environment with his mother, immersed in a world of scientific research. David knew of his father, but never met him because Carol had asked James to remain apart and he did.
+
+David's professional choices were heavily influenced by his mother's status. By his early twenties, he had earned his doctorate and soon became a member of his mother's research team. ({{film|2}})
+
+David also had a half-[[sibling]] who [[death|died]] ''in utero'', the child of James Kirk ([[alias]] "[[Kirok]]") and [[Miramanee]]. ({{TOS|The Paradise Syndrome}})
+
+== Career ==
+=== Project Genesis ===
+In [[2284]], David began work on [[Project Genesis]] with his mother, stationed on [[Regula I]]. ({{film|2}}) As they progressed, traces of his father showed in David; he was impatient for results and eager for solutions. This led him to employ [[protomatter]], denounced by many scientists as hazardous and highly unstable. Nevertheless, it appeared to solve the problems. ({{film|3}})
+
+In [[2285]], David's closeted scientific world was interrupted when [[Khan Noonien Singh]] took control of [[Commander]] [[Pavel Chekov]] and forced him to announce that he was taking Genesis away from Carol's team on orders from Admiral Kirk. This threat was part of Khan's ruse to lure Kirk to them, and it provided the volatile backdrop to the first meeting between father and son. David fled with his mother to the [[Genesis cave]] to hide their research from Starfleet. Khan could not find them, but Kirk arrived afterwards and knew to look for them there, beaming down. 
+
+This encounter actually began as more of a confrontation; David displayed the same eagerness for action as his father when he attacked the admiral with a knife, presuming that Kirk's intent was to take Genesis. Carol intervened, and it was after seeing her that Kirk guessed David was his son. David got a chance to see his father in a more positive light when Kirk battled it out with Khan. He remained on the bridge of the {{USS|Enterprise|NCC-1701}}, acting as advisor on the Genesis wave, and was impressed by his father's courage and abilities.
+
+After this brush with death, David showed his compassion by trying to comfort the man he once despised, when Kirk was grieving over the death of [[Spock]]. He apologized to his father for misjudging him and added, "''I'm proud, very proud, to be your son''". ({{film|2}})
+
+=== USS ''Grissom'' ===
+Shortly afterward, David was assigned to the {{USS|Grissom|NCC-638}} with [[Lieutenant]] [[Saavik]] to study {{dis|Genesis|planet|the planet}} created in the Genesis explosion. At first, he was thrilled with the array of environments, but when he beamed down for a closer look, he found the planet in a state of environmental chaos and recognized the cause as being the protomatter's instability.
+
+David's naivete showed through when a group of [[Klingon]]s arrived and demanded the [[Genesis Device]]. He honestly believed the Klingons wouldn't harm them because, as a planet-building device, Genesis was an obvious failure. To the Klingons, however, Genesis was a powerful weapon, and a hostage was selected to die as proof of their serious intent.
+
+[[File:David Marcus' death.jpg|thumb|David's last moments of life]]
+As a ''[[d'k tahg]]'' knife was raised to Saavik's neck, David lunged toward the Klingon in a burst of courage which might have been expected of his father. However, he lacked Kirk's fighting prowess, and was killed with a single thrust of the three-bladed knife to his chest. ({{film|3}})
+
+Saavik informed Kirk that his son had died "most bravely", adding that he had saved her and Spock. ({{film|4}})
+
+== Death and legacy ==
+[[File:David Marcus photo.jpg|thumb|The photo Kirk kept of his son in his quarters in 2293]]
+David's death at the hands of the Klingons embittered Kirk for years afterward and colored his attitudes towards the entire species during the events leading to the [[Khitomer Conference]] in [[2293]]. At that point, Kirk proclaimed the Klingons were untrustworthy and favored simply allowing them to die, due to his grief and rage over their role in the death of his son. The actions of the [[Khitomer conspiracy]], which used Kirk's hatred to [[framing|frame]] him as the mastermind of [[Gorkon]]'s death, made Kirk realize how much the loss of his son had prejudiced him. 
+
+After saving the [[Federation President]] from the conspiracy and regaining the trust of [[Azetbur]], Kirk was finally able to move on from his grief and abandon his hatred for the Klingons, allowing the [[Khitomer Accords]] to be signed. ({{film|6}})
+{{clear}}
+
+
+== Memorable quotes ==
+"''Well, don't have kittens, [[Genesis Device|Genesis]] is going to work. They'll remember you in one breath with [[Isaac Newton|Newton]], [[Albert Einstein|Einstein]], [[Surak]].''"<br>
+"''Thanks a lot. No respect from my offspring.''"
+: - '''David''' to his mother '''Carol Marcus''' ({{film|2}})
+
+
+''"Every time we have dealings with Starfleet, I get nervous. We are dealing with something that&hellip; could be perverted into a dreadful weapon. Remember that overgrown [[Boy Scout]] you used to hang around with? That's exactly the kind of man&hellip;''"<br>
+''"Listen, kiddo, Jim Kirk was many things, but he was ''never'' a Boy Scout!"''
+: - '''David''' and '''Carol''' ({{film|2}})
+
+
+"''I've tried to tell you before, scientists have ''always'' been pawns of the military!''"
+: - '''David''' to Carol ({{film|2}})
+
+
+"''Where's Dr. Marcus?''"<br>
+"I'm'' Dr. Marcus!''"<br>
+: - '''Kirk''' and '''David'''{{'}}s first exchange, before Kirk realizes David is his son. ({{film|2}})
+
+
+"''Lieutenant Saavik was right. You never have faced death.''"
+: - '''David''', to Kirk ({{film|2}})
+
+
+"''You knew enough to tell Saavik that how we face death is at least as important as how we face life.''"<br>
+"''Just words.''"<br>
+"''But good words. That's where ideas begin. Maybe you should listen to them. I was wrong about you&hellip; and I'm sorry.''"<br>
+"''Is that what you came here to say?''"<br>
+"''Mainly. And also that I'm&hellip; proud, very proud&hellip; to be your son.''"
+: - '''David''' and '''Kirk''' ({{film|2}})
+
+
+"''This is where the fun begins, Saavik.''"<br>
+"''Just like your father &ndash; ''so'' Human.''"
+: - '''David''' and '''Saavik''' when the ''Grissom'' arrives at the Genesis Planet ({{film|3}})
+
+
+"''Hello, sir. It's David.''"<br>
+"''I'm sorry I'm late.''"<br>
+"''It's OK; I should've known you'd come. But Saavik's right. This planet ''is'' unstable; it's going to destroy itself in a matter of hours.''"<br>
+"''David, what went wrong?''<br>
+"''I went wrong.''"<br>
+"''I don't understand.''"<br>
+"''I'm sorry, sir. Just don't surrender. Genesis doesn't work. I can't believe they'd kill us for it.''"
+: - '''David''' and '''Kirk''' ({{film|3}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+*{{Star Trek films}}:
+**{{film|2}}
+**{{film|3}}
+**{{film|6}} {{small|([[photograph]])}}
+*{{SNW|The Griffin Incident}} {{small|([[illusion]]; hand only)}}
+</div>
+
+=== Background information ===
+David Marcus was played by [[Merritt Butrick]]. According to the script notes, David was "''a bright young scientist of twenty. He is good looking and humorous.''" Since the film being set in [[2285]] is later than the intended fifteen years since {{e|Space Seed}}, the latter would still have placed David's birth in the early [[2260s]].
+
+When casting Butrick in the part, director [[Nicholas Meyer]] found the actor's appearance to be acceptable. "''He not only had to be Kirk's son, he had to be Carol's son,''" Meyer recalled, "''so, on a physical level, I think what I liked was that his hair was the same color as hers but it was curly like Bill's, so I thought, 'Well, that's plausible'.{{'}}''" ({{STTM|3|5}}; {{el|ottens.co.uk/forgottentrek/casting-the-wrath-of-khan}}) 
+
+Butrick himself liked that the storyline of ''Star Trek II'' focused on the characters but he also felt somewhat "odd" about playing David because doing so involved interacting with voices he was highly familiar with, having been "raised on ''Star Trek''." (''[[The Making of the Trek Films]]'', 3rd ed., p. 171)
+
+Butrick's costume from ''Star Trek II'' was later sold in the [[It's A Wrap! sale and auction]]. {{stala|2992}}
+
+Regarding the artistic consideration that went into writing Marcus' death, [[Leonard Nimoy]] felt that "''The death of David Marcus has its roots in all the classic tragic forms. It is the vengeance of fate wreaked upon the flawed person who created the problem. David is the character who must pay the price for whatever wrongs he has done, and for whatever pain and suffering he has inflicted &ndash; intentionally or not &ndash; on others. He put the Genesis Device into operation prematurely.''" 
+
+Nimoy continued, "''My major concern regarding David's death was the accuracy of the scientific aspect. I thought we had better tread carefully there because, in effect, we were saying that scientists can't always be dependent upon to be &ndash; you should pardon the expression &ndash; ''logical''. We were accusing a scientist of prematurely finishing an experiment with which he had become impatient. I checked with some very important scientists on this subject, and they told me it happens all the time. So we went ahead with that plot development, which I felt was a very valuable and well-placed story point.''" (''{{dis|Starlog|magazine}}'' #106, {{m|May|1986}}, p. 53)
+
+=== Apocrypha ===
+''[[Star Trek II: Biographies]]'' gives his full name as "'''David James Marcus'''".
+
+According to the {{novel}}ization of ''{{dis|Star Trek III: The Search for Spock|novel}}'' by [[Vonda N. McIntyre]], Lieutenant [[Saavik]] is supposed to have had a short relationship with David. ''[[The Mirror Universe Saga]]'' establishes that, in the [[mirror universe]], {{mb|David Marcus (mirror)|David Marcus}} was believed killed by {{mu|James T. Kirk|Kirk}}, but he had survived and was leading the rebellion against the [[Terran Empire]] on [[Earth#Mirror universe|Earth]].
+
+In the mirror-universe story ''[[The Sorrows of Empire]]'' (which takes place in a different continuity from ''The Mirror Universe Saga''), Carol Marcus thanks [[Emperor]] {{mu|Spock}} for killing {{mu|James T. Kirk|Kirk}} as she had lived in fear for years of what he would have done had he known about David's existence. Spock tells Carol that she was right to fear Kirk, as he would have killed them both.
+
+The ''[[Star Trek: Myriad Universes]]'' novella "[[A Less Perfect Union]]" &ndash; set in an alternate [[quantum reality]] where Earth cut off contact with the rest of the galaxy due to the success of [[Terra Prime]] in [[2155]] &ndash; establishes that David, as well as his mother Carol (who, in this universe, had married Kirk), had been killed aboard an [[United Earth Space Probe Agency|UESPA]] starship en route to a conference on Vulcan, their ship being destroyed by a Vulcan ship near the [[United Earth]]/Interstellar Coalition border, which embittered Kirk for years toward Vulcans.
+
+Additionally, David is a main character in "[[Echoes and Refractions|The Chimes at Midnight]]", set in the [[alternate timeline]] from {{TAS|Yesteryear}} where [[Spock]] died as a child in [[2237]]. In this timeline, because there is no Spock for Kirk to come rescue, David and Saavik are taken aboard [[Kruge]]'s [[Kruge's Bird-of-Prey|Bird-of-Prey]] and David is subsequently tortured for information about Genesis before he and Saavik are rescued by the ''Enterprise'' crew, although Kirk sacrifices his life and destroys the ''Enterprise'' to save everyone else. David and Saavik cultivate a relationship and, as relations between the [[Romulan Star Empire]] and the Federation deteriorate, David remains on [[Romulus]] to live with Saavik.
+
+=== External links ===
+* {{mbeta}}
+* {{wikipedia|David Marcus (Star Trek)|David Marcus}}
+
+{{DEFAULTSORT|Marcus, David}}
+[[de:David Marcus]]
+[[es:David Marcus]]
+[[fr:David Marcus]]
+[[it:David Marcus]]
+[[Category:Humans]]
+[[Category:Scientists]]
+[[Category:USS Grissom (NCC-638) personnel]]
+[[Category:Regula I personnel]]

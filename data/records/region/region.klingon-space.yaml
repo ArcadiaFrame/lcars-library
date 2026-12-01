@@ -1,0 +1,23 @@
+id: region.klingon-space
+type: region
+title: Klingon space
+aliases:
+- Klingon territory
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-klingon-space
+    revision_id: 3527693
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  designations:
+  - Klingon territory
+  location: Alpha and Beta Quadrants
+  kind: territory
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-klingon-space (Arcadia approved creating the proposals).
+  [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

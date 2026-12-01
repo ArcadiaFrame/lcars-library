@@ -30,6 +30,8 @@ data:
   - id: mb-planet
     claim: The Humpback whale homeworld is Earth.
     from: infobox:planet
+    field: /homeworld
+    value: planet.earth
     raw: Earth
   - id: mb-classification
     claim: 'Humpback whale: mammalian cetacean.'
@@ -40,10 +42,10 @@ data:
   links:
     resolved:
     - person.james-t-kirk
+    - planet.earth
     unresolved:
     - George
     - Gracie
-    - Earth
     - Mammal
     - Cetacean
     - Class M

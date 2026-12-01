@@ -3,7 +3,7 @@
 id: import.memory-beta-talos-iv
 type: wiki-import
 title: 'Memory Beta import: Talos IV'
-summary: Candidate facts from Memory Beta "Talos IV" (revision 951719), no matching record yet.
+summary: Candidate facts from Memory Beta "Talos IV" (revision 951719), matched to planet.talos-iv.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Talos IV
   revision_id: 951719
   source: source.memory-beta-talos-iv
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.talos-iv
+  match: source-link
+  state: merged
+  target: planet.talos-iv
   era:
     from: 2236
     to: 2378
@@ -39,17 +38,38 @@ data:
   - id: mb-location
     claim: 'Talos IV location: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant
     raw: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant
+  - id: mb-classification
+    claim: 'Talos IV: class class M planet.'
+    from: infobox:classification
+    field: /class
+    value: class M planet
+    raw: class M planet
+  - id: mb-species
+    claim: Talos IV is home to Talosian.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.talosian
+    raw: Talosian
   links:
     resolved:
     - event.klingon-war
     - event.red-angel-2257
     - org.section-31
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.michael-burnham
     - person.spock
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.talosian
     unresolved:
     - Class M planet
     - Talos star group
@@ -57,20 +77,15 @@ data:
     - Alpha Quadrant
     - Mone
     - Toh
-    - Talosian
     - Civilization
     - Planet
     - Space
-    - The galaxy
     - Orbit
     - Warp drive
     - Thousands of years ago
-    - Federation
     - Psionic combat
     - Shuttlecraft
     - Vina
-    - Earth
-    - Starfleet Command
     - General Order 7
     - Mind meld
     - Lieutenant Commander
@@ -108,6 +123,5 @@ data:
     - Southern Equatorial Mountains
     - Drake Mountains
     - Mia Colt
-    - USS Discovery
     - USS Defiant (NX-74205) (II)
     - USS Bonavista

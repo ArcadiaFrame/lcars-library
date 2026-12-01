@@ -48,17 +48,35 @@ data:
     raw: Inhabited
   links:
     resolved:
+    - org.coalition-of-planets
     - org.section-31
     - org.starfleet
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.cassell
     - person.james-t-kirk
+    - person.jonathan-archer
+    - planet.earth
+    - planet.luna
+    - planet.mars
+    - planet.qonos
+    - planet.vulcan
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - species.borg
+    - species.doldrm
     - species.human
+    - species.talosian
+    - species.vger
+    - system.alpha-centauri
     unresolved:
     - Single star
     - Star system
     - Martian (prehistoric)
     - Extinct
-    - Dol'drm
     - Voth
     - Neanderthal
     - Beluga whale
@@ -68,15 +86,11 @@ data:
     - Alpha Quadrant
     - Sol
     - Venus
-    - Earth
-    - Mars
     - Jupiter
     - Saturn
     - Uranus
     - Neptune
     - Pluto
-    - United Earth
-    - Coalition of Planets
     - United Earth and Titan
     - Peace
     - Friendship 1
@@ -99,7 +113,6 @@ data:
     - Hadrosaur
     - Dinosaur
     - Evolution
-    - Luna
     - Objects in Earth orbit
     - Deimos
     - Utopia Planitia Fleet Yards
@@ -134,7 +147,6 @@ data:
     - Winnecke's Komet
     - Progenitor
     - Humanoid
-    - Cassell
     - Antimatter
     - Chicxulub asteroid
     - Extinction
@@ -149,11 +161,9 @@ data:
     - Starbase
     - Spacedock
     - World War III
-    - Starfleet Command
     - House of D'Ghor
     - Distance
     - Astronomical unit
-    - United Federation of Planets
     - Maiden voyage
     - Flight plan
     - Distress call
@@ -162,18 +172,15 @@ data:
     - Deep Space 9
     - Arrival roster
     - Microscopic singularity
-    - Borg
     - Transwarp conduit
     - Transwarp aperture
     - Light year
     - Venari Ral
     - Omega-47 mine
-    - Federation space
     - Alternate timeline
     - Colony
     - Xindi weapon
     - Interspatial parasite
-    - Jonathan Archer
     - Temporal explosion
     - Henry Starling
     - Timeship
@@ -183,17 +190,12 @@ data:
     - Kathryn Janeway
     - Photon torpedo
     - Temporal rift
-    - Alpha Centauri
     - Wolf system
-    - Ni'Var
-    - Qo'noS
     - German
     - Gala
     - Europa Mission
     - USS Enterprise (NCC-1701) library computer
-    - Talosian
     - Probe
-    - Nomad
     - Auxiliary control
     - Star chart
     - Quarters
@@ -204,8 +206,6 @@ data:
     - Color
     - Trajectory
     - Vaardan
-    - V'ger
-    - Milky Way Galaxy
     - Okudagram
     - Stardate
     - Briefing
@@ -254,6 +254,9 @@ data:
     - USS Enterprise (NCC-1701-A)
     - USS Enterprise (NCC-1701-D)
     - USS Titan (NCC-80102-A)
+    - USS Stargazer (NCC-82893)
+    - SS Eleos XII
+    - USS Athena
   conflicts:
   - field: /designations
     ours:

@@ -19,7 +19,7 @@ data:
   page: Christine Chapel
   revision_id: 3515291
   source: source.memory-alpha-christine-chapel
-  match: title
+  match: source-link
   state: pending
   target: person.christine-chapel
   era:
@@ -44,6 +44,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -67,21 +68,58 @@ data:
   links:
     resolved:
     - event.klingon-war
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.cassell
     - person.christopher-pike
+    - person.dakrah
+    - person.erica-ortegas
+    - person.hemmer
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.joseph-m-benga
+    - person.laan-noonien-singh
     - person.leonard-mccoy
+    - person.marie-batel
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.roger-korby
+    - person.saavik
+    - person.sam-kirk
+    - person.sarek
     - person.spock
+    - person.sybok
     - person.t-pring
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.earth
+    - planet.hetemit-ix
+    - planet.kenfori
+    - planet.mars
+    - planet.parnassus-beta
+    - planet.rigel-vii
+    - planet.valeo-beta-v
+    - region.federation-space
+    - region.klingon-space
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.nomad
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.kerkhovian
+    - species.rodaxian
+    - species.romulan
+    - species.tholian
+    - species.vger
     - species.vulcan
     unresolved:
-    - Federation
     - Commander
     - Doctor
     - Officer
@@ -97,7 +135,6 @@ data:
     - Malamute
     - Chapel's tormentor 001
     - Unnamed Humans (23rd century)
-    - Klingon War
     - J'Gal
     - Shuttlecraft 12648
     - Head nurse
@@ -115,19 +152,15 @@ data:
     - Persephone system
     - Cabin
     - Lieutenant Junior Grade
-    - George Samuel Kirk
     - Lieutenant
-    - La'An Noonien-Singh
     - Cadet
     - Hypospray
     - Cosmic ray
     - Transporter room
-    - Hetemit IX
     - Light virus
     - Contact tracing
     - Antibody
     - Starfleet Remembrance Day
-    - Gorn
     - Starbase 1
     - Dever
     - Majalan system
@@ -135,56 +168,38 @@ data:
     - Majalis
     - Aspen
     - Jefferies tube
-    - Sybok
     - Ankeshtan K'til
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Distress call
     - Buckley
-    - Hemmer
     - Fellowship of Archaeological Medicine
     - Month
     - Cajitar IV
     - NCC-1279
     - Protocol 12
-    - Rigel VII
-    - Kerkhovian
-    - Brad Boimler
     - Krulmuth-B
     - Orion hurricane
-    - Dak'Rah
     - Quantum uncertainty field
     - I'm Ready
-    - Roger Korby
-    - Parnassus Beta
-    - Marie Batel
     - Mount Caleb
     - Vadia IX
     - Assistant
     - Nickname
     - Brownie
     - Federation Day
-    - Trelane
     - Chimera blossom
-    - Kenfori
     - Mind meld
     - Tezaar
     - Tezaarian
     - Doug
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
-    - Cassell
     - House call
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Bingo
     - Dendru
-    - Klingon space
     - Angelo-1
     - Probe
     - Slipstream wormhole
@@ -203,17 +218,14 @@ data:
     - Stardate
     - Android
     - Andrea
-    - Nomad
     - Communications officer
     - Patient
-    - Montgomery Scott
     - Arlene Galway
     - Gamma Hydra IV
     - Radiation
     - Comet
     - Janet Wallace
     - Adrenaline
-    - Pavel Chekov
     - Antidote
     - Commodore
     - Stocker
@@ -238,7 +250,6 @@ data:
     - Food synthesizer
     - Theragen
     - Interphase
-    - Tholian
     - Tri-ox compound
     - Scalosian
     - Promote
@@ -255,7 +266,6 @@ data:
     - Mass
     - Algae
     - Xenylon
-    - Hikaru Sulu
     - Helm station
     - Bridge
     - Arex
@@ -271,13 +281,42 @@ data:
     - Pattern buffer
     - MD
     - Refit
-    - V'ger
     - Top nurse
     - Console
     - Ilia probe
     - Ilia
-    - Earth
     - Whale Probe
-    - Federation Council
     - USS Athena commemoration wall
     - Alternate timeline
+    - Delta radiation
+    - Neutral Zone Incursion
+    - Hair
+    - Color
+    - Titanium
+    - Bracelet
+    - Titanium smith
+    - Libra
+    - Voice
+    - First name
+    - Geisha
+    - Mathews
+    - Science officer
+    - Flirt
+    - Kiss
+    - Time travel
+    - Psi 2000 intoxication
+    - Koon-ut-kal-if-fee
+    - Neural
+    - Henoch
+    - Puncture
+    - Flying parasite
+    - Platonian
+    - Make-up
+    - Polarized conductor
+    - Telepathic
+    - Miss
+    - Love potion crystal
+    - Confession
+    - Argelius II
+    - Phaser
+    - Xenopolycythemia

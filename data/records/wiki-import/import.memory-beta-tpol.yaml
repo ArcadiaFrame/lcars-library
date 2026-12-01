@@ -3,7 +3,7 @@
 id: import.memory-beta-tpol
 type: wiki-import
 title: 'Memory Beta import: T''Pol'
-summary: Candidate facts from Memory Beta "T'Pol" (revision 981056), no matching record yet.
+summary: Candidate facts from Memory Beta "T'Pol" (revision 981056), matched to person.tpol.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: T'Pol
   revision_id: 981056
   source: source.memory-beta-tpol
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.tpol
+  match: source-link
+  state: merged
+  target: person.tpol
   era:
     from: 2088
     to: 2163
@@ -55,7 +54,9 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-earth
     - org.starfleet
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Confederacy of Vulcan, Vulcan Ministry of Security; United Earth; Starfleet; United Federation of Planets,
       Starfleet
@@ -83,33 +84,47 @@ data:
     claim: 'T''Pol, assignment: CO, USS Endeavour (NCC-06).'
     from: infobox:assign
     raw: CO, USS Endeavour (NCC-06)
+  candidate_relations:
+  - type: married
+    target: person.charles-tucker-iii
+    note: 'wiki spouse(s): Koss (dissolved), Charles Tucker III'
+  - type: served-aboard
+    target: ship.enterprise-nx-01
+    note: Previous assignment
   links:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.brad-boimler
+    - person.charles-tucker-iii
+    - person.jonathan-archer
+    - person.soval
+    - planet.earth
+    - planet.qonos
+    - planet.vulcan
+    - ship.enterprise-nx-01
     - species.andorian
     - species.human
+    - species.trill
     - species.vulcan
+    - species.xindi
     unresolved:
-    - Ni'Var
     - Confederacy of Vulcan
     - Vulcan Ministry of Security
-    - United Earth
-    - United Federation of Planets
     - T'Les
     - Koss
-    - Charles Tucker III
     - Elizabeth T'Les Tucker
     - Lorian
     - First officer
     - Science officer
-    - Enterprise (NX-01)
     - CO
     - Captain
     - Officer
     - Starship
     - Time
-    - Jonathan Archer
     - Commanding officer
     - Ch'kariya
     - Kal'ta
@@ -130,12 +145,8 @@ data:
     - Yekda
     - Vulcan Science Directorate
     - Vulcan Consulate
-    - Earth
     - Ambassador
-    - Soval
     - Klaang
-    - Qo'noS
-    - Vulcan High Command
     - Coridan III
     - Shuttlepod
     - Arachnid Nebula
@@ -146,7 +157,6 @@ data:
     - Mind meld
     - Tolaris
     - Pa'nar Syndrome
-    - Xindi
     - Admiral
     - Maxwell Forrest
     - Delphic Expanse
@@ -168,17 +178,14 @@ data:
     - Lieutenant Commander
     - Sub-commander
     - T'Pol (mirror)
-    - T'Pol
     - USS Anaximander (Defiant class)
     - Alternate universe
     - Anaximander
     - William Boimler
-    - Trill
     - Curzon Dax
     - Katra
     - Trill symbiont
     - Beckett Mariner
-    - Brad Boimler
     - Starbase 80
     - Stephen Reynard
     - USS Endeavour (NCC-06)

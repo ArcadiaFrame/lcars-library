@@ -1,0 +1,15 @@
+id: disambig.vulcan
+type: disambiguation
+title: Vulcan (disambiguation)
+summary: '"Vulcan" is both the species and their homeworld (Ni''Var on Memory Alpha).'
+tags:
+  status: canon
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  term: Vulcan
+  entries:
+    - { target: species.vulcan, gloss: "The species" }
+    - { target: planet.vulcan, gloss: "The planet, homeworld of the Vulcans (later renamed Ni'Var)" }

@@ -3,7 +3,7 @@
 id: import.memory-alpha-una-chin-riley
 type: wiki-import
 title: 'Memory Alpha import: Una Chin-Riley'
-summary: Candidate facts from Memory Alpha "Una Chin-Riley" (revision 3528149), no matching record yet.
+summary: Candidate facts from Memory Alpha "Una Chin-Riley" (revision 3528149), matched to person.una-chin-riley.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Una Chin-Riley
   revision_id: 3528149
   source: source.memory-alpha-una-chin-riley
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.una-chin-riley
+  match: source-link
+  state: merged
+  target: person.una-chin-riley
   era:
     from: 2248
     to: 2267
@@ -36,6 +35,9 @@ data:
   - id: ma-species
     claim: Una Chin-Riley is Illyrian.
     from: infobox:species
+    field: /species
+    value:
+    - species.illyrian
     raw: Illyrian
   - id: ma-born
     claim: Una Chin-Riley was born Early 23rd century, Illyria.
@@ -46,6 +48,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -82,16 +85,40 @@ data:
     - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.christine-chapel
     - person.christopher-pike
     - person.joseph-m-benga
+    - person.katrina-cornwell
+    - person.laan-noonien-singh
+    - person.marie-batel
     - person.nyota-uhura
+    - person.pelia
+    - person.robert-april
+    - person.roger-korby
     - person.spock
+    - person.trelane
+    - phenomenon.jonisian-nebula
+    - planet.boreth
+    - planet.cesnar
+    - planet.kenfori
+    - planet.kiley-279
+    - planet.mars
+    - planet.parnassus-beta
+    - region.klingon-space
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.doldrm
+    - species.gorn
+    - species.illyrian
+    - species.klingon
+    - species.rodaxian
+    - species.romulan
+    - species.talosian
     - species.vulcan
     unresolved:
-    - Illyrian
-    - Federation
     - Commander
     - Executive officer
     - Helmsman
@@ -118,14 +145,11 @@ data:
     - Hospital
     - Infect
     - Captain
-    - Robert April
     - Sponsor
     - Application
-    - Pelia
     - Instructor
     - Starship Maintenance 307
     - Ensign
-    - La'An Noonien-Singh
     - Questioning
     - Zier
     - Commanding officer
@@ -141,7 +165,6 @@ data:
     - Turbolift
     - Lieutenant
     - Amin
-    - Talosian
     - Magistrate
     - The Keeper
     - Laser cannon
@@ -156,17 +179,13 @@ data:
     - Louvier
     - Time crystal
     - Monastery
-    - Boreth
     - R.A. Bryce
     - Battle near Xahea
     - Admiral
-    - Katrina Cornwell
     - Saucer section
     - Hull
-    - Starfleet Command
     - San Francisco
     - Edrin II
-    - Kiley 279
     - Warp drive
     - Warp bomb
     - Persephone system
@@ -176,12 +195,10 @@ data:
     - Colony
     - Emergency lockdown
     - Infection
-    - Gorn
     - Shrapnel
     - Archaeological medicine
     - 'Star Trek: Strange New Worlds'
     - Consciousness
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Z'ymira
@@ -189,7 +206,6 @@ data:
     - Medal of Excellence
     - Order of Tactics
     - Medal of Commendation
-    - Marie Batel
     - Dishonorable discharge
     - Sedition
     - Genetic engineering
@@ -201,12 +217,8 @@ data:
     - Quantum uncertainty field
     - Connect to Your Truth
     - Keeping Secrets
-    - Parnassus Beta
     - Coronal mass ejection
     - Federation Day
-    - Roger Korby
-    - Trelane
-    - Kenfori
     - Thermosphere
     - Scavenger ship
     - Airlock
@@ -216,21 +228,15 @@ data:
     - Beto Ortegas
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Cretaceous
     - Dinosaur
     - Dol'drm colony ship
     - Promotion
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Karaoke
-    - Klingon
     - Power ballad
     - Angelo-1
-    - Klingon space
     - Mat'Aar XII
     - Doppelgänger
     - Nevette
@@ -240,7 +246,6 @@ data:
     - Neodymium Munitions Facility
     - Ja'Lem
     - Jack Ransom
-    - Brad Boimler
     - Beckett Mariner
     - Gilbert and Sullivan
     - I Am the Very Model of a Modern Major-General
@@ -290,3 +295,24 @@ data:
     - 'Star Trek: The Captain''s Table'
     - Where Sea Meets Sky
     - IDW Publishing
+    - 'Star Trek: Crew'
+    - 'Star Trek: Romulans - Schism'
+    - Commodore
+    - Cloaking device
+    - 'Star Trek: Leonard McCoy, Frontier Doctor'
+    - The Mirror, Cracked
+    - 'Star Trek: New Visions'
+    - Who's Who in Star Trek
+    - Humanoid
+    - De:Una Chin-Riley
+    - Fr:Una Chin-Riley
+    - Pl:Una Chin-Riley
+    - USS Martin Luther King Jr.
+    - USS Antares (23rd century)
+    - USS Chatelet
+    - USS Aryabhatta
+    - USS Archer (NCC-627)
+    - USS Cayuga
+    - USS Griffin
+    - USS Cerritos
+    - USS Yorktown (23rd century)

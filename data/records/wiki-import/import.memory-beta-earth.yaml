@@ -3,7 +3,7 @@
 id: import.memory-beta-earth
 type: wiki-import
 title: 'Memory Beta import: Earth'
-summary: Candidate facts from Memory Beta "Earth" (revision 973240), no matching record yet.
+summary: Candidate facts from Memory Beta "Earth" (revision 973240), matched to planet.earth.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Earth
   revision_id: 973240
   source: source.memory-beta-earth
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.earth
+  match: source-link
+  state: merged
+  target: planet.earth
   era:
     from: 2026
     to: 2386
@@ -43,22 +42,54 @@ data:
   - id: mb-location
     claim: 'Earth location: Sol star system, coordinates 1.23N 2.79W, sector 001, Alpha/Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Sol star system, coordinates 1.23N 2.79W, sector 001, Alpha/Beta Quadrant
     raw: Sol star system, coordinates 1.23N 2.79W, sector 001, Alpha/Beta Quadrant
+  - id: mb-classification
+    claim: 'Earth: class class M planet.'
+    from: infobox:classification
+    field: /class
+    value: class M planet
+    raw: class M planet
+  - id: mb-species
+    claim: Earth is home to Human.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.human
+    raw: Human
   links:
     resolved:
     - event.klingon-war
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.lrell
+    - person.montgomery-scott
+    - person.q
+    - planet.luna
+    - region.milky-way-galaxy
+    - ship.nomad
     - species.andorian
+    - species.borg
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
+    - species.tholian
+    - species.vger
     - species.vulcan
+    - species.xindi
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Class M planet
-    - United Earth
-    - Federation
     - Federation member
     - Star
     - System
@@ -66,7 +97,6 @@ data:
     - Sector 001
     - Alpha Quadrant
     - Beta Quadrant
-    - Luna
     - Paris
     - San Francisco
     - London
@@ -77,13 +107,11 @@ data:
     - Planet
     - Third planet
     - Space
-    - The galaxy
     - Federation Members
     - Cetacean
     - Moon
     - Latin
     - Terran
-    - Terran Empire
     - France
     - Dinosaur
     - Asteroid
@@ -106,8 +134,6 @@ data:
     - Vulcan probe ship
     - Reticulan
     - Eugenics Wars
-    - Khan Noonien Singh
-    - Romulan
     - Sera
     - Prime Directive
     - Sarpeidon
@@ -122,7 +148,6 @@ data:
     - Missing Time Syndrome
     - Bell Riots
     - UNSS Icarus
-    - Alpha Centauri
     - World War III
     - First contact
     - Zefram Cochrane
@@ -131,15 +156,11 @@ data:
     - European Hegemony
     - Starship
     - Flagship
-    - Klingon
-    - L'Rell
     - Klingon High Council
     - Five-year mission
     - Tholian Assembly
     - Aegis
-    - Tholian
     - Bright Eyes
-    - V'Ger
     - NASA
     - Voyager 6
     - Captain
@@ -154,25 +175,20 @@ data:
     - Gabriel Bell
     - Pre-warp civilization
     - Subspace bubble
-    - Romulan Star Empire
-    - Xindi
     - Xindi superweapon
     - Kelvin timeline
     - Nero (Romulan)
     - Red matter
     - Commander
-    - Q
     - Tera' Colony
     - Changeling
     - Dominion
     - Miri
     - Onlies
-    - Montgomery Scott
     - Nexus
     - Borg sphere
     - Borg cube
     - Battle of Sector 001
-    - Borg
     - Borg Queen
     - Renée Picard
     - Europa
@@ -216,7 +232,6 @@ data:
     - Montana
     - Area 51
     - Mount Rushmore National Memorial
-    - Starfleet Command
     - Seat of government
     - Oakland
     - Marin County
@@ -231,7 +246,6 @@ data:
     - Neyel
     - Heran
     - Terratin
-    - Terra
     - TAS
     - Episode
     - The Terratin Incident
@@ -245,7 +259,6 @@ data:
     - The 37's
     - ENT
     - E²
-    - Nomad
     - Soong-type android
     - Hologram
     - Kathryn Janeway
@@ -256,3 +269,9 @@ data:
     - Novel
     - Gods of Night
     - Mere Mortals
+    - :Category:Earth settlements
+    - :Category:Earth
+    - NX class
+    - USS Enterprise (NCC-1701-D)
+    - USS Defiant (prototype)
+    - USS Enterprise (NCC-1701-E)

@@ -30,6 +30,9 @@ data:
   - id: mb-species
     claim: Borg Queen is Borg (formerly Species 125).
     from: infobox:species
+    field: /species
+    value:
+    - species.borg
     raw: Borg (formerly Species 125)
   - id: mb-died
     claim: Borg Queen died 2401, Borg cube.
@@ -58,12 +61,16 @@ data:
     resolved:
     - org.starfleet
     - person.james-t-kirk
+    - person.montgomery-scott
+    - person.q
+    - planet.earth
+    - species.borg
     - species.human
+    - species.vger
     - species.vulcan
     unresolved:
     - Mirror universe
     - Borg King
-    - Borg
     - Borg cube
     - Borg Collective
     - Time loop
@@ -83,7 +90,6 @@ data:
     - 'Star Trek: Voyager Companion'
     - Commander
     - T'Uerell
-    - V'Ger
     - Caeliar
     - Planet
     - Erigol
@@ -97,7 +103,6 @@ data:
     - Sedín
     - Kiona Thayer
     - Assimilation
-    - Earth
     - Memory
     - First Splinter timeline
     - Alternate timeline
@@ -111,7 +116,6 @@ data:
     - Captain
     - Jean-Luc Picard
     - Borg sphere
-    - Montgomery Scott
     - Nexus
     - Narisian
     - Balitor
@@ -132,7 +136,6 @@ data:
     - Azure Nebula
     - Omega molecule generator
     - History
-    - Q
     - Agnes Jurati
     - 'Star Trek: Picard season 2'
     - Lieutenant commander

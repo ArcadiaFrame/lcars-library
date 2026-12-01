@@ -19,7 +19,7 @@ data:
   page: Michael Burnham
   revision_id: 3514892
   source: source.memory-alpha-michael-burnham
-  match: title
+  match: source-link
   state: pending
   target: person.michael-burnham
   era:
@@ -42,6 +42,11 @@ data:
     value:
       year: 2226
     raw: 2226, Earth
+  - id: ma-birthplace
+    claim: Michael Burnham was born in Earth.
+    from: infobox:birthplace
+    field: /birthplace
+    value: planet.earth
   - id: ma-died
     claim: Michael Burnham died late 2230s (resurrected by Sarek), Vulcan Learning Center, Vulcan; 2257 (resurrected
       by Hugh Culber), Essof IV.
@@ -56,6 +61,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -93,11 +99,27 @@ data:
     from: infobox:status
     raw: Active
   candidate_relations:
+  - type: child-of
+    target: person.sarek
+    role: father
+    note: 'wiki father: Mike Burnham; Sarek (legal guardian)'
+  - type: child-of
+    target: person.gabrielle-burnham
+    role: mother
+    note: 'wiki mother: Gabrielle Burnham; Amanda Grayson (legal guardian)'
+  - type: child-of
+    target: person.amanda-grayson
+    role: mother
+    note: 'wiki mother: Gabrielle Burnham; Amanda Grayson (legal guardian)'
   - type: sibling-of
     target: person.spock
     note: 'wiki sibling: Spock (foster brother); Sybok (foster brother)'
+  - type: sibling-of
+    target: person.sybok
+    note: 'wiki sibling: Spock (foster brother); Sybok (foster brother)'
   links:
     resolved:
+    - award.medal-of-honor
     - award.vulcanian-scientific-legion-of-honor
     - class.constitution
     - event.battle-of-the-binary-stars
@@ -105,52 +127,67 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
     - person.christopher-pike
+    - person.gabrielle-burnham
+    - person.katrina-cornwell
     - person.leland
+    - person.lrell
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.sybok
+    - person.sylvia-tilly
+    - person.tkuvma
+    - person.voq
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.essof-iv
+    - planet.mars
+    - planet.qonos
+    - planet.talos-iv
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.andorian
+    - species.borg
     - species.human
+    - species.orion
+    - species.romulan
     - species.vulcan
     unresolved:
-    - Federation
     - Admiral
     - Flag officer
     - Serial number
-    - Earth
-    - Sarek
     - Vulcan Learning Center
     - Hugh Culber
-    - Essof IV
     - Mike Burnham
     - Legal guardian
-    - Gabrielle Burnham
-    - Amanda Grayson
-    - Sybok
     - Cleveland Booker
     - Sonequa Martin-Green
     - Arista Arhin
     - Kyrie McAlpin
     - Kyheem
     - Mutiny
-    - Katrina Cornwell
     - Female
     - Officer
     - Ambassador
     - Commander
     - First officer
     - Captain
-    - Philippa Georgiou
     - Stripped of rank
     - Specialist
     - Battle at Pahvo
     - Mirror universe
     - Mycelial network
     - Hydro bomb
-    - Qo'noS
     - Pardon
-    - Starfleet Medal of Honor
     - Red burst
     - Control
     - Time travel
@@ -159,18 +196,15 @@ data:
     - The Burn
     - Osyraa
     - Emerald Chain
-    - Galactic barrier
     - First contact
     - Species 10-C
     - Dark Matter Anomaly
     - Childbirth
     - Shadow
     - The girl who made the stars
-    - Doctari Alpha
     - Top secret
     - Daedalus Project
     - Time crystal
-    - Mars
     - Alpha Lupi
     - Supernova
     - Telescope
@@ -204,29 +238,23 @@ data:
     - Prisoner
     - Boarding party
     - Quarters
-    - Sylvia Tilly
     - Command division
     - Sciences division
     - Starfleet uniform
     - Tritanium
-    - Paul Stamets
     - Spore drive
     - Attack on Corvan II
     - Acting captain
-    - Saru
     - Science specialist
     - Stella Mudd
     - Pahvo
     - SONAR
     - Coup
-    - Talos IV
     - Wormhole
     - Booker's ship
     - Hima
-    - United Federation of Planets
     - Dilithium
     - Requiem
-    - Orion
     - Portable transporter
     - Trance worm
     - Sanctuary Four
@@ -245,7 +273,6 @@ data:
     - Deep Space Repair Beta Six
     - Red Directive
     - Kovich
-    - Romulan
     - Romulan science ship
     - Vellek's science ship
     - Moll
@@ -266,21 +293,16 @@ data:
     - Pulau Langkawi
     - Malaysia
     - Beach
-    - T'Kuvma
-    - Voq
     - Legal ward
     - Great House
     - Beacon of Kahless
     - Communications
     - Ship
     - Transporter
-    - Sarcophagus
     - Famine
     - Crew
     - Food
-    - L'Rell
     - Exile
-    - USS Shenzhou
     - House of D'Ghor
     - House of Mókai
     - Cloaking technology
@@ -288,7 +310,6 @@ data:
     - Klingon Empire
     - Interrogation
     - Corridor
-    - USS Discovery
     - Planet
     - Orbit
     - Theft
@@ -314,3 +335,30 @@ data:
     - DIS Season 1 Blu-ray
     - Rod Roddenberry
     - Erika Lippoldt
+    - Bo Yeon Kim
+    - Worf
+    - Mogh
+    - Khitomer Massacre
+    - Canon
+    - Tom Paris
+    - New Zealand Penal Settlement
+    - Tea
+    - Gallery DIS
+    - Desperate Hours
+    - Commanding officer
+    - Star Trek Online
+    - Excalbia
+    - Excalbian
+    - Yarnek
+    - Seven of Nine
+    - Tal Shiar
+    - Iconian
+    - Borg Queen
+    - Hologram
+    - Mobile emitter
+    - Dead Endless
+    - Ca:Michael Burnham
+    - De:Michael Burnham
+    - Es:Michael Burnham
+    - Fr:Michael Burnham
+    - It:Michael Burnham

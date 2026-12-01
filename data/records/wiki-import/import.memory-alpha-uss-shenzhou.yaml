@@ -3,7 +3,7 @@
 id: import.memory-alpha-uss-shenzhou
 type: wiki-import
 title: 'Memory Alpha import: USS Shenzhou'
-summary: Candidate facts from Memory Alpha "USS Shenzhou" (revision 3450992), no matching record yet.
+summary: Candidate facts from Memory Alpha "USS Shenzhou" (revision 3450992), matched to ship.uss-shenzhou.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: USS Shenzhou
   revision_id: 3450992
   source: source.memory-alpha-uss-shenzhou
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.uss-shenzhou
+  match: source-link
+  state: merged
+  target: ship.uss-shenzhou
   era:
     from: 2249
     to: 2259
@@ -51,20 +50,27 @@ data:
     resolved:
     - event.battle-of-the-binary-stars
     - org.starfleet
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
     - person.connor
     - person.john-kyle
+    - person.lrell
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.saru
+    - person.tkuvma
+    - person.voq
+    - planet.earth
+    - region.federation-space
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
     - species.andorian
     unresolved:
     - NCC
-    - Federation
     - Starship
     - Captain
-    - Philippa Georgiou
     - San Francisco Fleet Yards
-    - Earth
     - First officer
     - Crepusculan homeworld
     - Landing party
@@ -77,9 +83,7 @@ data:
     - Sand
     - Transport
     - Binary star system
-    - Federation space
     - Interstellar relay
-    - Sarcophagus
     - Fleet
     - Shields
     - Impulse engine
@@ -87,10 +91,7 @@ data:
     - Asteroid belt
     - Tractor beam
     - Asteroid
-    - T'Kuvma
     - Crew
-    - Voq
-    - L'Rell
     - Dilithium processing unit
     - Mess hall
     - Starfleet Remembrance Day
@@ -100,7 +101,6 @@ data:
     - Nambue
     - Operations officer
     - Science officer
-    - Saru
     - Communications officer
     - Troy Januzzi
     - Helm officer
@@ -134,9 +134,7 @@ data:
     - Ru:USS Шэньчжоу
     - Sr:УСБ Шензоу
     - Walker class
-    - United Federation of Planets
     - USS T'Plana-Hath
     - USS Europa (NCC-1648)
-    - USS Discovery
     - USS Glenn
     - USS Gagarin (NCC-1309)

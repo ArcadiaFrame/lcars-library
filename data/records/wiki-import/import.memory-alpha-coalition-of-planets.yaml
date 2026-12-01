@@ -3,7 +3,7 @@
 id: import.memory-alpha-coalition-of-planets
 type: wiki-import
 title: 'Memory Alpha import: Coalition of Planets'
-summary: Candidate facts from Memory Alpha "Coalition of Planets" (revision 3442678), no matching record yet.
+summary: Candidate facts from Memory Alpha "Coalition of Planets" (revision 3442678), matched to org.coalition-of-planets.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Coalition of Planets
   revision_id: 3442678
   source: source.memory-alpha-coalition-of-planets
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.coalition-of-planets
+  match: source-link
+  state: merged
+  target: org.coalition-of-planets
   era:
     from: 2155
     to: 2161
@@ -40,27 +39,30 @@ data:
     raw: Dissolved
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.charles-tucker-iii
+    - person.jonathan-archer
+    - person.soval
+    - person.tpol
+    - planet.earth
     - species.andorian
     - species.human
+    - species.romulan
     - species.tellarite
     - species.vulcan
     - system.sol
     unresolved:
-    - United Federation of Planets
-    - United Earth
     - Captain
-    - Jonathan Archer
     - Alliance
     - Alpha Quadrant
     - Beta Quadrant
     - Thy'lek Shran
-    - Romulan Star Empire
     - Quadrant
     - Babel Crisis
     - Commanding officer
-    - Romulan
-    - Earth
     - San Francisco
     - Andorian Empire
     - Rigel
@@ -76,11 +78,8 @@ data:
     - Embassy
     - Elizabeth
     - Clone
-    - Charles Tucker III
-    - T'Pol
     - Federation history
     - History
-    - Federation
     - Thoris
     - Andorian 22nd century delegate 1
     - Andorian 22nd century delegate 2
@@ -100,7 +99,6 @@ data:
     - Tellarite 22nd representative 002
     - Tellarite 22nd representative 003
     - Humanoid 22nd Coalition dignitaries 001
-    - Soval
     - Vulcan 22nd century delegate 6
     - Vulcan 22nd century High Command member 4
     - Cs:Koalice planet

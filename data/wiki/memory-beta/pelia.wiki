@@ -1,0 +1,65 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Pelia", revision 969231. https://memory-beta.fandom.com/wiki/Pelia?oldid=969231
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses}}{{characterbox
+| Image = pelia.png
+| type = fed
+| Species = [[Lanthanite]]
+| Gender = female
+| Eye Color = blue
+| Hair Color = blonde
+| Affiliation = [[Federation]], [[Starfleet]], [[Starfleet Academy]]/[[Starfleet Operational Support Services]]
+| PrevAssign = [[professor]] of [[starship maintenance]], [[Starfleet Academy]]/[[chief fleet inspector]], [[Starbase 1]]
+| Occupation = [[engineer]]
+| Assign = [[chief engineer]], {{uSS|Enterprise|NCC-1701}}
+| Rank = [[commander]]}}
+'''Pelia''' was a [[Lanthanite]] woman who had resided on the [[planet]] [[Earth]], passing as a [[Human]], for several [[centuries]].
+
+==Biography==
+After the long-lived nature of the Lanthanites was revealed, Pelia became an [[engineer]]ing [[officer]] in [[Starfleet]]. (''[[SNW]]'')
+
+{{stub-character}}
+
+==Appendices==
+===Connections===
+{{enterprise chief engineers}}
+{{uSS Enterprise (NCC-1701) engineering personnel}}{{Starfleet Academy personnel}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+;[[star Trek: Strange New Worlds season 2|''SNW'' season 2]]
+:* {{e|SNW|The Broken Circle}}
+:* {{e|SNW|Tomorrow and Tomorrow and Tomorrow}}
+:* {{e|SNW|Lost in Translation}}
+:* {{e|SNW|Those Old Scientists}}
+:* {{e|SNW|Subspace Rhapsody}}
+:* {{e|SNW|{{ed|Hegemony}}}}
+;[[star Trek: Strange New Worlds season 3|''SNW'' season 3]]
+:* {{e|SNW|Through the Lens of Time}}
+:* {{e|SNW|The Sehlat Who Ate Its Tail}}
+:* {{e|SNW|Four-and-a-Half Vulcans}}
+:* {{e|SNW|New Life and New Civilizations}}
+;''[[The Scorpius Run]]''
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 2|Issue 2}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 3|Issue 3}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 4|Issue 4}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 5|Issue 5}}}}
+:* {{n|SNW|{{nd|Asylum}}}}
+;''[[The Seeds of Salvation]]''
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 1|Issue 1}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 4|Issue 4}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 5|Issue 5}}}}}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:lanthanites]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet engineers]]
+[[category:starfleet chief engineers]]
+[[category:starfleet officers]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:ancient births]]
+[[category:starfleet commanders]]

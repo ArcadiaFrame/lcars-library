@@ -1,0 +1,151 @@
+id: person.robert-april
+type: person
+title: Robert April
+aliases:
+- Bob April
+- Robert M. April
+- Robert T. April
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-robert-april
+    revision_id: 3501639
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2195
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Flag officer Ambassador-at-large
+  name:
+    full: Robert April
+facts:
+- id: ma-rank
+  claim: 'Robert April''s rank (latest shown on the wiki): Fleet admiral.'
+  tags:
+    sources:
+    - source: source.memory-alpha-robert-april
+      revision_id: 3501639
+      section: infobox
+- id: ma-status
+  claim: 'Robert April: Active (as of 2270).'
+  tags:
+    sources:
+    - source: source.memory-alpha-robert-april
+      revision_id: 3501639
+      section: infobox
+- id: mb-species
+  claim: Robert April is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Robert April was born 14 October 2194.
+  field: /born
+  value:
+    year: 2194
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Robert April is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Robert April is affiliated with Federation Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Robert April''s rank (latest shown on the wiki): commodore.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Robert April, spouse(s): Sarah Poole-April.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Robert April, previous assignment: CO, USS Enterprise (NCC-1701).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'Robert April, final assignment: ambassador-at-large.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: served-aboard
+  target: ship.enterprise-ncc-1701
+  note: Previous assignment
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-robert-april
+      revision_id: 974680
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-robert-april, import.memory-beta-robert-april (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

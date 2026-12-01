@@ -19,7 +19,7 @@ data:
   page: Christopher Pike
   revision_id: 3518539
   source: source.memory-alpha-christopher-pike
-  match: title
+  match: source-link
   state: pending
   target: person.christopher-pike
   era:
@@ -52,6 +52,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -89,22 +90,60 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.amanda-grayson
+    - person.brad-boimler
+    - person.dakrah
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leland
     - person.leonard-mccoy
+    - person.marie-batel
+    - person.matt-decker
     - person.michael-burnham
+    - person.montgomery-scott
+    - person.philippa-georgiou
+    - person.robert-april
+    - person.sam-kirk
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.sylvia-tilly
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - phenomenon.jonisian-nebula
+    - planet.boreth
+    - planet.cesnar
+    - planet.earth
+    - planet.hetemit-ix
+    - planet.kenfori
+    - planet.kiley-279
+    - planet.parnassus-beta
+    - planet.rigel-vii
+    - planet.talos-iv
+    - planet.valeo-beta-v
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.illyrian
+    - species.kalar
+    - species.klingon
+    - species.orion
+    - species.rodaxian
+    - species.romulan
+    - species.talosian
+    - species.tholian
+    - species.trill
     unresolved:
-    - Federation
     - Admiral
     - Officer
     - Mojave
     - California
     - United States of America
-    - Earth
-    - Talos IV
     - Pike's father 001
     - Pike's mother 001
     - Uncle
@@ -116,7 +155,6 @@ data:
     - Jeffrey Hunter
     - Sean Kenney
     - Anson Mount
-    - Marie Batel
     - Male
     - Commanding officer
     - Decoration
@@ -151,7 +189,6 @@ data:
     - Tamara Deverell
     - Alexander Marcus
     - Graduating class of 3201.14
-    - Philippa Georgiou
     - Cadet
     - Graduation
     - Test pilot
@@ -160,9 +197,7 @@ data:
     - Nausicaan
     - Phaser
     - Pike's lieutenant 001
-    - Una Chin-Riley
     - Asylum (novel)
-    - Robert April
     - First officer
     - Lieutenant
     - Rescue mission
@@ -181,11 +216,8 @@ data:
     - Inventory Two
     - Starbase 28
     - Mutiny
-    - Tholian
     - Engineering department
     - Landing party
-    - Rigel VII
-    - Kalar
     - Kalar warrior 001
     - Fortress
     - Yeoman
@@ -199,11 +231,9 @@ data:
     - Talos star group
     - Crash land
     - Vina
-    - Talosian
     - Telepathy
     - Kidnap
     - Menagerie
-    - Orion
     - Orion slave girl
     - J.M. Colt
     - Ape
@@ -213,13 +243,10 @@ data:
     - Death penalty
     - Five-year mission
     - Starbase 5
-    - Sarek
     - Red burst
-    - Milky Way Galaxy
     - Priority one
     - Distress call
     - Acting captain
-    - Saru
     - Regulation 19
     - Interstellar asteroid
     - Landing pod
@@ -236,19 +263,14 @@ data:
     - Helmet
     - Power cell
     - Type 2 phaser
-    - Amanda Grayson
     - Diego Vela
-    - Starfleet Command
-    - Sylvia Tilly
     - Mycelial plane
     - Treason
     - Section 31 Headquarters
     - Control
     - Space station
     - Patar
-    - Klingon
     - Monastery
-    - Boreth
     - Time crystal
     - Class J starship
     - Baffle plate
@@ -260,9 +282,7 @@ data:
     - Edrin II
     - Bear Creek
     - Montana
-    - Kiley 279
     - Persephone system
-    - Hetemit IX
     - Finibus III
     - Federation cargo vessel
     - Gorn hunter ship
@@ -274,26 +294,48 @@ data:
     - Majalis
     - Aspen
     - Serene Squall
-    - Jonisian Nebula
     - Consciousness
     - Fairy tale
     - The Kingdom of Elysian
     - Amand Rauth
     - Chia
-    - Valeo Beta V
     - Outpost 4
-    - Romulan Neutral Zone
     - Maat Al-Salah
     - Neutral Zone Incursion
     - Alternate timeline
-    - Illyrian
     - Lawyer
     - Vaultera Nebula
     - Neera Ketoul
     - Kerkhovian moon
     - Fleet captain
-    - Bannon's Nebula
     - Bavali Station
-    - Brad Boimler
     - Beckett Mariner
     - Krulmuth-B
+    - Krulmuth-B portal
+    - Harr Caras
+    - D'Var
+    - Orion delaq
+    - Starbase 12
+    - Battle of J'Gal
+    - J'Gal
+    - Musical
+    - Crivo
+    - Demarcation line
+    - Gorn destroyer
+    - Federation Day
+    - Kelzing
+    - Chimera blossom
+    - Flower
+    - Zombie
+    - Klingon raider
+    - Bytha
+    - Beto Ortegas
+    - Jikaru
+    - Tychus-B
+    - Lutani VII
+    - Suicide
+    - Tychus
+    - Homeworld
+    - Quarantine
+    - Tezaar
+    - Tezaarian

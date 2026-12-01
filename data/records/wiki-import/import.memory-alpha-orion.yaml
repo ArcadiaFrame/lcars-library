@@ -3,7 +3,7 @@
 id: import.memory-alpha-orion
 type: wiki-import
 title: 'Memory Alpha import: Orion'
-summary: Candidate facts from Memory Alpha "Orion" (revision 3514171), no matching record yet.
+summary: Candidate facts from Memory Alpha "Orion" (revision 3514171), matched to species.orion.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Orion
   revision_id: 3514171
   source: source.memory-alpha-orion
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.orion
+  match: source-link
+  state: merged
+  target: species.orion
   era:
     from: 2152
     to: 2380
@@ -45,14 +44,25 @@ data:
     raw: Beta Quadrant
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
     - org.starfleet-academy
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.phlox
+    - person.roger-korby
     - person.spock
+    - planet.earth
+    - planet.qonos
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.bajoran
     - species.human
+    - species.klingon
     - species.tellarite
     - species.vulcan
     unresolved:
@@ -72,7 +82,6 @@ data:
     - Civilization
     - Medical science
     - History
-    - Federation
     - Historian
     - Archaeologist
     - Great Plague
@@ -81,16 +90,11 @@ data:
     - Coridan
     - Earth Cargo Service
     - Arik Soong
-    - Jonathan Archer
     - Orion Interceptor
     - Slave
-    - United Earth
-    - Coalition of Planets
     - Coridanite
     - Doctor
-    - Roger Korby
     - Stardate
-    - Klingon
     - Shepard sector
     - Feira incident
     - Okudagram
@@ -134,12 +138,9 @@ data:
     - Adrenaline
     - Armpit
     - Denobulan
-    - Phlox
     - Mirror universe
     - Starfleet (mirror)
-    - Terran Empire
     - D'Vana Tendi
-    - Bajoran
     - Bolian
     - Nausicaan
     - Dom-jot
@@ -165,7 +166,6 @@ data:
     - Klingon Empire
     - Borderland
     - Starship
-    - Qo'noS
     - Embassy
     - Outpost
     - Augment
@@ -195,7 +195,6 @@ data:
     - Avenger Orion 001
     - Terran emperor
     - Prime universe
-    - Earth
     - Cadet
     - Orion 23rd century civilian 1
     - San Francisco
@@ -256,3 +255,4 @@ data:
     - NX Enterprise
     - USS Huron
     - ISS Avenger
+    - USS Defiant (NCC-1764)

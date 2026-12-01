@@ -3,7 +3,7 @@
 id: import.memory-alpha-ferengi
 type: wiki-import
 title: 'Memory Alpha import: Ferengi'
-summary: Candidate facts from Memory Alpha "Ferengi" (revision 3512435), no matching record yet.
+summary: Candidate facts from Memory Alpha "Ferengi" (revision 3512435), matched to species.ferengi.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Ferengi
   revision_id: 3512435
   source: source.memory-alpha-ferengi
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.ferengi
+  match: source-link
+  state: merged
+  target: species.ferengi
   era:
     from: 2261
     to: 2381
@@ -49,7 +48,14 @@ data:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.jonathan-archer
+    - planet.earth
+    - region.milky-way-galaxy
+    - species.borg
     - species.human
+    - species.klingon
+    - species.trill
     - species.vulcan
     unresolved:
     - Goss
@@ -76,7 +82,6 @@ data:
     - Species
     - Planet
     - Free enterprise
-    - Borg
     - Borg species designations
     - Economics
     - Science
@@ -127,7 +132,6 @@ data:
     - Year
     - Century
     - Julian Bashir
-    - Earth
     - Cat
     - Insect
     - Crab
@@ -220,7 +224,6 @@ data:
     - Tower of Commerce
     - Sacred Marketplace
     - Weapon
-    - Milky Way Galaxy
     - Mentality
     - Blessed Exchequer
     - Divine Treasury
@@ -252,3 +255,6 @@ data:
     - Battle of Maxia
     - Bajoran wormhole
     - List of Ferengi
+    - Inhabited planets
+    - TNG Season 1
+    - TNG Season 2

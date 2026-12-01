@@ -3,7 +3,7 @@
 id: import.memory-alpha-milky-way-galaxy
 type: wiki-import
 title: 'Memory Alpha import: Milky Way Galaxy'
-summary: Candidate facts from Memory Alpha "Milky Way Galaxy" (revision 3384782), no matching record yet.
+summary: Candidate facts from Memory Alpha "Milky Way Galaxy" (revision 3384782), matched to region.milky-way-galaxy.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Milky Way Galaxy
   revision_id: 3384782
   source: source.memory-alpha-milky-way-galaxy
-  match: none
-  state: pending
-  proposed_type: region
-  proposed_id: region.milky-way-galaxy
+  match: source-link
+  state: merged
+  target: region.milky-way-galaxy
   era:
     from: 2267
     to: 2377
@@ -40,13 +39,22 @@ data:
   - id: ma-location
     claim: 'Milky Way Galaxy location: Local Group; Universe.'
     from: infobox:location
+    field: /location
+    value: Local Group; Universe
     raw: Local Group; Universe
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.gabrielle-burnham
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.sybok
+    - planet.earth
+    - region.galactic-barrier
     - species.human
+    - species.klingon
     unresolved:
     - Galaxy
     - Universe
@@ -65,12 +73,10 @@ data:
     - Great Barrier
     - Sha Ka Ree (planet)
     - Sha Ka Ree
-    - Sybok
     - Black hole
     - Rim
     - Energy field
     - Negative energy
-    - Galactic barrier
     - Starship
     - Stellar cartography
     - Quadrant
@@ -92,8 +98,6 @@ data:
     - Sphere-Builder
     - Delphic Expanse sphere
     - Trans-dimensional disturbance
-    - Federation
-    - Klingon
     - Klingon Empire
     - Kor
     - Organia
@@ -105,15 +109,12 @@ data:
     - Centurion
     - Bochra
     - Millennia
-    - Romulan Empire
     - Unlimited expansion
     - Alternate timeline
     - Battle of Procyon V
-    - Gabrielle Burnham
     - Control
     - Star chart
     - Starfleet Headquarters
-    - Earth
     - Courtroom
     - Outpost
     - Starbase 173

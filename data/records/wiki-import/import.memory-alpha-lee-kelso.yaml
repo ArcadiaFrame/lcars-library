@@ -19,7 +19,7 @@ data:
   page: Lee Kelso
   revision_id: 3480133
   source: source.memory-alpha-lee-kelso
-  match: title
+  match: source-link
   state: pending
   target: person.lee-kelso
   era:
@@ -47,6 +47,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -67,18 +68,21 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.gary-mitchell
     - person.james-t-kirk
     - person.mark-piper
+    - person.montgomery-scott
+    - planet.delta-vega
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Lieutenant
     - Navigator
     - Deceased
     - Murder
-    - Delta Vega
     - Paul Carr
     - Male
     - Officer
@@ -88,8 +92,6 @@ data:
     - Starship
     - First name
     - Helmsman
-    - Galactic barrier
-    - Milky Way Galaxy
     - Warp engine
     - Starboard
     - Impulse pack
@@ -99,7 +101,6 @@ data:
     - Brig
     - Dr.
     - Control room
-    - Montgomery Scott
     - Chief engineer
     - Thief
     - Telekinetic

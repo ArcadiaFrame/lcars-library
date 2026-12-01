@@ -3,7 +3,7 @@
 id: import.memory-alpha-dakrah
 type: wiki-import
 title: 'Memory Alpha import: Dak''Rah'
-summary: Candidate facts from Memory Alpha "Dak'Rah" (revision 3442895), no matching record yet.
+summary: Candidate facts from Memory Alpha "Dak'Rah" (revision 3442895), matched to person.dakrah.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Dak'Rah
   revision_id: 3442895
   source: source.memory-alpha-dakrah
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.dakrah
+  match: source-link
+  state: merged
+  target: person.dakrah
   era:
     from: 2256
     to: 2261
@@ -32,6 +31,9 @@ data:
   - id: ma-species
     claim: Dak'Rah is Klingon.
     from: infobox:species
+    field: /species
+    value:
+    - species.klingon
     raw: Klingon
   - id: ma-died
     claim: Dak'Rah died 2259, USS Enterprise (NCC-1701).
@@ -43,6 +45,9 @@ data:
   - id: ma-affiliation
     claim: Dak'Rah is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'Dak''Rah''s occupation: Ambassador.'
@@ -68,14 +73,17 @@ data:
     raw: Deceased
   links:
     resolved:
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
+    - person.erica-ortegas
     - person.joseph-m-benga
+    - person.laan-noonien-singh
     - person.nyota-uhura
+    - planet.kenfori
     - ship.enterprise-ncc-1701
+    - species.klingon
     unresolved:
-    - Klingon
-    - United Federation of Planets
     - General
     - Ambassador
     - Deceased
@@ -83,11 +91,9 @@ data:
     - Robert Wisdom
     - Bytha
     - Daughter
-    - Erica Ortegas
     - Son
     - Male
     - Defection
-    - Federation
     - War
     - Blood
     - Mother
@@ -134,12 +140,10 @@ data:
     - Knife
     - Nurse
     - Lieutenant
-    - La'An Noonien-Singh
     - Fingerprint
     - DNA
     - Father
     - Honor
-    - Kenfori
     - Mok'bara
     - Culture
     - Philosophy

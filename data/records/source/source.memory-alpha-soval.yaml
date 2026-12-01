@@ -1,0 +1,64 @@
+id: source.memory-alpha-soval
+type: source
+title: 'Memory Alpha: Soval'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-soval
+    revision_id: 3448357
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Soval
+    url: https://memory-alpha.fandom.com/wiki/Soval
+    revision_id: 3448357
+    retrieved: '2026-12-01'
+    pageid: 4139
+    timestamp: '2026-02-23T18:53:29Z'
+    categories:
+    - Ambassadors
+    - Vulcan High Command personnel
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Vulcan
+        affiliation: Vulcan High Command
+        occupation: Ambassador to Earth
+        status: Active
+        datestatus: '2155'
+        born: Prior to 2032
+        actor: Gary Graham
+    sections:
+    - Early career
+    - Diplomacy
+    - Alternate timelines
+    - Personality
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Soval", revision 3448357
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/soval.wiki

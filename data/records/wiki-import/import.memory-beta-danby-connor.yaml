@@ -53,6 +53,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: mb-occupation
@@ -73,24 +74,31 @@ data:
     claim: 'Danby Connor, final assignment: operations officer, USS Shenzhou.'
     from: infobox:finalassign
     raw: operations officer, USS Shenzhou
+  candidate_relations:
+  - type: served-aboard
+    target: ship.uss-shenzhou
+    note: Previous assignment
+  - type: served-aboard
+    target: ship.uss-shenzhou
+    note: Final assignment
   links:
     resolved:
     - event.battle-of-the-binary-stars
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.philippa-georgiou
+    - ship.uss-shenzhou
     - species.human
     unresolved:
     - May
-    - Federation
     - Officer
     - Yeoman
     - Operations officer
     - Ensign
     - Captain
-    - Philippa Georgiou
     - Operations manager
     - Console
     - Sickbay
     - Brig
     - Hull
     - Space
-    - USS Shenzhou

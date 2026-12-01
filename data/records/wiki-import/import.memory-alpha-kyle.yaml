@@ -40,6 +40,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -61,16 +62,33 @@ data:
     - event.battle-of-the-binary-stars
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
+    - person.hemmer
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
     - person.leonard-mccoy
+    - person.marie-batel
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.sam-kirk
     - person.spock
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.hetemit-ix
+    - planet.luna
+    - planet.valeo-beta-v
     - ship.enterprise-ncc-1701
+    - ship.uss-shenzhou
+    - species.gorn
     - species.human
+    - species.illyrian
+    - species.tholian
     unresolved:
-    - Federation
     - Commander
     - Communications officer
     - John Winston
@@ -88,21 +106,13 @@ data:
     - Stamets
     - Persephone system
     - Lieutenant
-    - George Samuel Kirk
-    - La'An Noonien-Singh
     - Cadet
     - Comet
     - C/2260-Quentin
-    - Illyrian
-    - Hetemit IX
-    - Gorn
     - Ensign
     - Enterprise bingo
     - Gamal
     - First Servant
-    - Hemmer
-    - Valeo Beta V
-    - Marie Batel
     - Security officer
     - Sciences division
     - Time travel
@@ -112,13 +122,11 @@ data:
     - Pilot
     - Phaser
     - Beam
-    - Earth
     - US military personnel air policeman 3
     - Chicken soup
     - Food synthesizer
     - Marla McGivers
     - Stardate
-    - Khan Noonien Singh
     - Hijack
     - Assault
     - Cordrazine
@@ -139,7 +147,6 @@ data:
     - Hengist
     - Deep space
     - Lieutenant Commander
-    - Montgomery Scott
     - Vaal
     - Mirror universe
     - Ion storm
@@ -166,7 +173,6 @@ data:
     - Nurse
     - Terra 10
     - Bridge crew
-    - Hikaru Sulu
     - Leg
     - Delta Triangle
     - Pandronian
@@ -175,9 +181,7 @@ data:
     - Goatee
     - Clark Terrell
     - Orbit
-    - Ceti Alpha V
     - Communications
-    - Pavel Chekov
     - Planet
     - Augment
     - Battle of the Mutara Nebula
@@ -204,9 +208,7 @@ data:
     - Wife
     - Daughter
     - New Berlin
-    - Luna
     - Shuttle
-    - Tholian
     - Minefield
     - Second officer
     - The Fire and the Rose
@@ -218,7 +220,6 @@ data:
     - It:Kyle
     - Mu:Kyle
     - USS Reliant (NCC-1864)
-    - USS Shenzhou
     - USS Constellation (NCC-1017)
     - USS Intrepid (NCC-1631)
     - USS Athena

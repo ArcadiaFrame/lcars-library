@@ -1,0 +1,194 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Betazed", revision 979061. https://memory-beta.fandom.com/wiki/Betazed?oldid=979061
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+{{mirror counterpart}}
+{{planetInfobox
+| type = fed
+| Bodytype = [[planet]]
+| Planet Name = Betazed
+| Image = betazed-Decipher.jpg
+| Caption = The planet Betazed.
+| Full name = Betazed
+| Alternate name = Cyndriel, Beta Veldonna V
+| Classification = [[class M planet]]
+| Affiliation = [[United Federation of Planets]]
+| Location = [[Beta Veldonna]] [[star]] [[system]], [[the galaxy]]'s [[Alpha Quadrant]]
+| Moons = 3: [[Avandar]], [[Merandar]], [[Keylandar]]
+| Species = [[Betazoid]]{{bsmall|also [[Human]], [[Centauran]]}}
+| Warp = [[2139]]
+| Population = Betazoid (1.3 billion); Human (11 million); Centauran (6 million)
+| Capital = Rixx
+| Gravity = 1.0 G
+| Diameter =
+| Equatorial circumference=
+| Length of day = 25 hours
+| land mass = 22%
+| altimage = betazed.jpg
+| altcaption = The surface of Betazed.
+| Icon1 = {{icon|alphaQuadrant.jpg|Alpha Quadrant}} {{icon|Betazoid Houses.png|Betazoid Houses}} {{iconUFP}}
+}}
+'''Betazed''' (also known as '''Cyndriel''') is a [[class M]] [[United Federation of Planets|Federation member]] [[planet|world]], and home to the [[Betazoid]]s.
+
+==History and specifics==
+It is the fifth [[planet]] in the [[Beta Veldonna]] [[star system]]. It was within a standard shuttlecraft's range of [[Starbase G-6]]. ({{r|ST|The Worlds of the Federation}}, {{web|ST|StarTrek.com}})
+
+The (ceremonial) ruling family of Betazed is the Fifth House of Betazed. 
+
+The planet's capital [[city]] is {{dis|Rixx|city}}. ({{r|ST|Star Charts}})
+
+:''The {{rpg|Last Unicorn RPG|Planets of the UFP}} gives Betazed's capital as [[Medara]]. Rixx could be another name for Medara, or it has two capitals, but that is pure speculation. In addition, the {{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}} states that the home world of the Betazoids is called [[Haven II]] though canonical sources state its called Betazed.''
+
+According to [[Deanna Troi]], the planet has a similar [[government]] to the one on planet [[Angel I]] (a [[constitutional oligarchy]] that has six elected women headed by another woman). ({{web|ST|StarTrek.com}}, {{e|TNG|Angel One}})
+
+===Scenery===
+The majority of the time, the weather is calm, pleasant, and bordering on tropical. But when the atmospheric conditions shift, they do so with startling speed. Betazed has a blue sky with pink clouds. There is a lot of farmland on Betazed, and cities that are devoted to philosophical studies.
+
+===Sites===
+[[Lake Cataria]] is a beautiful place on Betazed. [[Janaran Falls]] is a waterfall in the [[Jalara Jungle]] on Betazed. It is rare for anyone to travel any distance into the [[jungle]]. It has dangers such as mud pits, but there are very few dangerous animals. [[Bacarba Lake]] is a lake located on Betazed. The [[Valley of Song]] is located on Betazed. The northern cliffs in the Valley of Song is a popular location for scattering the ashes of deceased loved ones. The [[Loneel Mountains]] is a [[mountain]] range on Betazed. [[Loneel Valley]] is the caldera of an ancient [[volcano]]. It is honeycombed with tunnels and caves. High concentrations of [[fistrium]] in the rock prevented detection by sensors. There was a resistance stronghold in these mountains during the Dominion occupation of Betazed.
+
+===History===
+In an early extraterrestrial observation, Betazed was surveyed by the [[Vulcan]] [[civilization]]'s [[starship]] ''[[Yeht Fai-Tukh]]''. ({{rpg|Decipher RPG|Starships}})
+
+:''The ''Yeht Fai-Tukh'' is of the [[T'Plana Hath class|''T'Plana Hath''-class]], which was commissioned in [[2053]], and such ships were in operation as late as [[2135]].''
+
+In the [[21st century]], the [[human]] [[astronomer]], Sir [[John Burke]] of [[Earth]], observed the planet and named it Beta Zeta V. ({{r|ST|Star Charts}})
+
+In [[2139]], the [[Avandar (ship)|''Avandar'']] was the first Betazoid starship to successfully break the light-speed barrier. Its crew went on to make [[first contact]] with the [[Terabian]]s. ({{rpg|Decipher RPG|Player's Guide}})
+
+Betazoids explored their home [[sector]] and maintained relations with several neighboring worlds; however, they had no knowledge of [[Human]]s and [[Vulcan]]s in the years leading up to the founding of the [[Federation]] in [[2161]]. ({{rpg|Decipher RPG|Aliens}}) 
+
+[[Earth]]'s [[Enterprise (NX-01)|''Enterprise'' (NX-01)]] even flew past Betazed's home system within a few light-years, unaware of the civilization there due to limited sensor technology and the circumstances of their mission. ({{rpg|Decipher RPG|Worlds}}) 
+
+But its central location made contact imminent, and more comprehensive exploration by the early Federation ensured contact. ({{rpg|Decipher RPG|Aliens}})
+
+Though they initially feared another conflict like with the [[Terabian]]s, the Betazoids eventually saw the benefits in joining, and they became a quiet but visible component of Federation affairs by the [[23rd century]]. However, they had to abolish the religious requirements of their matriarchal government before they could join. ({{rpg|Decipher RPG|Worlds}})
+
+Betazed was finally admitted into the Federation at some point not long prior to [[2246]], as the 81st member world (''Federation: The First 150 Years''), after accepting its invitation for membership. [[Enamori Jenn]] was one of the first Betazoids to join [[Starfleet]]. ({{n|DSC|Drastic Measures}}) Betazoid involvement soon proved essential to negotiating a number of important agreements of the time, including the [[Second Khitomer Accords]] and the [[Treaty of Algeron]] in [[2311]]. ({{rpg|Decipher RPG|Aliens}}). 
+
+:''The reference work ''[[Star Charts]]'' gives a much later membership-date of [[2273]], while the [[Last Unicorn RPG]] claims a date of [[2294]] for the same event, but they do not necessarily contradict. The two settings normally agree with each other, so it seems likely that it took around a century to make the necessary reforms to qualify for membership, and these conflicting dates may indicate different degrees of membership. Meanwhile, the {{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}} meanwhile says that the Betazoids were first encountered by the Federation nearly a century before its setting of ''circa'' 2364; ''i.e.'', after [[2264]]. However, as it also says they came from Haven, and contradicts with the above sources, this is assumed to be incorrect.''<nowiki/>''
+
+In [[2366]], Betazed held a conference of the Federation's biennial trade agreements. ({{e|TNG|Ménage à Troi}}, {{web|ST|StarTrek.com}})
+
+In [[2369]], Betazoids have no legends of ghosts or goblins. ({{n|TNG|Debtors' Planet}})
+
+As of [[2374]], Betazed had a population of 5.6 billion Betazoids, 11 million [[human]]s and 6 million [[Centaurian]]s. ({{rpg|Last Unicorn RPG|Planets of the UFP}})
+
+In [[2374]], the [[Dominion]] invaded Betazed while the [[Starfleet 10th Fleet]] was on a training run. ({{e|DS9|In the Pale Moonlight}})
+
+The Dominion used Betazoid slave labor to construct [[Sentok Nor]] in [[orbit]] of Betazed. Sentok Nor was used as a [[Jem'Hadar]] breeding facility during the Dominion occupation. [[Starbase 19]] is only a few hours at warp from Betazed.
+
+[[Captain]] [[David Gold]]'s son, [[Nathan Gold|Nathan]], was visiting [[Ambassador]] [[Lwaxana Troi]] just as the [[Jem'Hadar]] attacked. Her assistant, [[Homn]], was killed when the Dominion fired on the surface. However, the inhabitants fought back, and eventually rid the world of Dominion forces, but not until after suffering heavy casualties themselves. ({{ss|ST|sub=Tales of the Dominion War|The Ceremony of Innocence is Drowned}}; {{n|TNG|The Battle of Betazed}})
+
+As of [[2377]], Betazed had a population of 1.3 billion. ({{r|ST|Star Charts}})
+
+:''The novel ''The Battle of Betazed'' indicates many Betazoids perished during the Dominion invasion and occupation, and that four out of ten telepaths were killed during the final drive to push back the Jem'Hadar. However, this does not seem adequate to explain a more than 75% reduction in population between 2374 and 2377. Either one figure is mistaken, or there was another, unrevealed population exodus we are not aware of.''
+
+===Geography===
+[[file:betazed2.JPG|thumb|right|]]
+Betazed is a remarkably lush, beautiful world, sometimes described as "the jewel of the outer crown" by traders and other visitors. Its gravity and atmosphere are comparable to Earth, and water covers 78 percent of the planet's surface. ({{r|ST|The Worlds of the Federation}})
+
+The planet has five continents and hundreds of [[island]]s. ({{rpg|Last Unicorn RPG|Planets of the UFP}})
+
+High mountain peaks of multicolored crystal catch the rays of the Betazoid sun, throwing delicate layers of color upon the landscape. The soil possesses crystals of a faceted green mineral called ''[[versina]]''. ({{r|ST|The Worlds of the Federation}})
+
+The Betazoid sky is blue with pink clouds. Climatic zones range from tropical to arctic, with temperatures averaging 23 degrees Celsius in summer and 13 degrees in winter. The majority of the time, the weather is calm and pleasant in most areas, but when atmospheric conditions shift, they do so with startling speed. Average rainfall in all zones is roughly one and a half times that of Earth, though some seasons are wetter and some drier. No weather-control technology is employed. ({{e|TNG|Ménage à Troi}}, {{rpg|Last Unicorn RPG|Planets of the UFP}})
+
+There is much farmland on Betazed, and many cities devoted to philosophical studies. ({{rpg|Last Unicorn RPG|Planets of the UFP}})
+
+Great expanses of natural wilderness cover much of the planet, varying from dense jungles to wide canyons and cliffs. Much of the major continents are dotted with lakes, and the planet is home to thousands of forms of native wildlife. ({{rpg|Last Unicorn RPG|Planets of the UFP}})
+
+====Oceans, Seas and Lakes====
+* [[Opal Sea]]
+* [[Thaxan Ocean]]
+* [[Alarmante Sea]]
+* [[Indar Ocean]]
+* [[Lake Cataria]]
+* [[Lake El-Nar]]
+* [[Bacarba Lake]]
+* [[Great Whirlpool]]
+
+====Continents (and Provinces)====
+* [[Tharazad]]
+* [[Kharazad]]
+* [[Hedaya]]
+* [[Dalar]]
+* [[Arandel]]
+* [[Thalzed]]
+* [[Semizad]]
+
+====Regions====
+* [[Loneel Valley]]
+* [[Valley of Song]]
+* [[Jalara jungle]]
+* [[Hedayan Archipelago]]
+* [[Khara Archipelago]]
+
+====Cities====
+* [[Medara]]
+* [[Rixx (city)|Rixx]]
+* [[Dalaria]]
+* [[Arar]]
+* [[Melfi]]
+* [[Dekoa]]
+* [[Iscandar]]
+
+====Mountains and Volcanoes====
+* [[Loneel Mountains]]
+* [[Mount Traxanaxanos]]
+* [[Veliko Mountains]]
+* [[Vathax Mountains]]
+* [[Cataran Mountains]]
+* [[Azure Peaks]]
+
+====Places of Interest====
+* [[Amick Hall]]
+* [[Betazed Institute for Historical Preservation]]
+* [[Betazed museum of art]]
+* [[Carvan Institute]]
+* [[Counseling Academy]]
+* [[Dalaria Spaceport]]
+* [[Enaren University]]
+* [[Janaran Falls]]
+* [[Loring Institute]]
+* [[Plaza of Contemplation]]
+* [[University of Betazed]]
+* [[YloTrap]]
+
+===Natural History===
+====Flora====
+* ''[[cavat]]''
+* ''[[corzon]]''
+* ''[[Katarian emerald grass]]''
+* [[Muktok plant]]
+* ''[[sadi]]''
+* ''[[tarna]]'' 
+* [[Toyar]]
+* [[Uttaberry plant]]
+* ''[[zintaba]]''
+
+====Fauna====
+* [[Flanarian bird]]
+* [[Wanoni tracehound]]
+
+===Alternate timeline===
+In an [[alternate reality|alternate timeline]] in which [[Khan Noonien Singh]] won the [[Eugenics Wars]] and [[Human]]ity underwent [[genetic engineering]] en masse, the [[Khanate of Earth]] conquered Betazed during the [[21st century]]. The Betazoids remained [[helot]]s of Humans well into the [[24th century]]. ({{n|DS9|sub={{st|Myriad Universes}}|Seeds of Dissent}})
+
+==Appendices==
+===Connections===
+{{amargosa investigation star chart}}
+{{nCC-1701-D planets}}
+{{nCC-1701-E planets}}
+
+===References===
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{g|ST|Infinite}}
+* {{m|TNG|Generations}} [[star map]] [[hologram]] display graphic in [[stellar cartography]]
+
+===External link===
+* {{memoryalpha}}
+
+[[category:planets]]
+[[category:federation worlds]]
+[[category:alpha Quadrant planets]]
+[[category:fifth planets]]

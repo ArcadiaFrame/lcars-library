@@ -3,7 +3,7 @@
 id: import.memory-beta-montgomery-scott
 type: wiki-import
 title: 'Memory Beta import: Montgomery Scott'
-summary: Candidate facts from Memory Beta "Montgomery Scott" (revision 976568), no matching record yet.
+summary: Candidate facts from Memory Beta "Montgomery Scott" (revision 976568), matched to person.montgomery-scott.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Montgomery Scott
   revision_id: 976568
   source: source.memory-beta-montgomery-scott
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.montgomery-scott
+  match: source-link
+  state: merged
+  target: person.montgomery-scott
   era:
     from: 2222
     to: 2383
@@ -64,6 +63,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -111,22 +111,38 @@ data:
     resolved:
     - award.prantares-ribbon-of-commendation
     - class.constitution
+    - org.coalition-of-planets
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.leonard-mccoy
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.sarek
     - person.spock
+    - person.sybok
+    - planet.archernar-iv
+    - planet.earth
+    - planet.vulcan
     - ship.enterprise-ncc-1701
+    - ship.uss-lexington-ncc-1709
     - species.andorian
+    - species.borg
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - Captain
     - Engineer
-    - Earth
     - Scotland
     - Transporter
     - Pattern buffer
@@ -138,7 +154,6 @@ data:
     - Katarina Scott
     - Peter Preston
     - Glynnis Campbell
-    - Federation
     - Chief engineer
     - Starfleet Corps of Engineers
     - Lieutenant Commander
@@ -157,7 +172,6 @@ data:
     - Perera Theory
     - Photon torpedo
     - Field generator
-    - Klingon
     - Aberdeen Solution
     - The Encyclopedia of Engineering Development and Design
     - Hang gliding
@@ -191,7 +205,6 @@ data:
     - Utopia Planitia Fleet Yards
     - Starbase 10
     - PXK reactor
-    - Romulan
     - Neutral Zone
     - Universe
     - Gamma Alpha V
@@ -207,7 +220,6 @@ data:
     - The Traveler (Nomad)
     - Phaser
     - Warp speed
-    - Pavel Chekov
     - Inquisitor planet
     - Court-martial
     - Sigma Quadrant
@@ -248,20 +260,16 @@ data:
     - Quarters
     - Warp nacelle
     - Biotechnology
-    - USS Lexington (NCC-1709)
     - Denebia
     - Denebian slime devil (drink)
     - Krong
-    - Archernar IV
     - Black hole
     - Warp coil
     - Five-year mission
     - Commander
     - Will Decker
-    - V'Ger
     - Travel pod
     - Andrea IV
-    - Hikaru Sulu
     - Plasma grenade
     - Landing party
     - Cragon V
@@ -289,11 +297,9 @@ data:
     - Subcommander
     - Tafv
     - Auxiliary control
-    - Khan Noonien Singh
     - Harrison Morrow
     - Transwarp
     - Fal-tor-pan
-    - Vulcan (planet)
     - Starbase 7
     - Gulder
     - Barbit crystal
@@ -302,7 +308,6 @@ data:
     - George
     - Gracie
     - Humpback whale
-    - Sybok
     - Great Barrier
     - Sha Ka Ree
     - Nexus
@@ -324,3 +329,15 @@ data:
     - Wahlkon
     - Buck Stratton
     - Klingon bird-of-prey
+    - Arhennius
+    - Alpha Quadrant
+    - Supreme Arbiter of the Alliance
+    - Alliance
+    - Guardian of Forever
+    - Robin Lefler
+    - Koloth
+    - Starfleet Museum
+    - Ambassador
+    - Constanthus
+    - Argelius II
+    - Burgoyne 172

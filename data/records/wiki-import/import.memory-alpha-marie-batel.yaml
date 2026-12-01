@@ -3,7 +3,7 @@
 id: import.memory-alpha-marie-batel
 type: wiki-import
 title: 'Memory Alpha import: Marie Batel'
-summary: Candidate facts from Memory Alpha "Marie Batel" (revision 3511960), no matching record yet.
+summary: Candidate facts from Memory Alpha "Marie Batel" (revision 3511960), matched to person.marie-batel.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Marie Batel
   revision_id: 3511960
   source: source.memory-alpha-marie-batel
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.marie-batel
+  match: source-link
+  state: merged
+  target: person.marie-batel
   era:
     from: 2245
     to: 2261
@@ -35,12 +34,14 @@ data:
     field: /species
     value:
     - species.human
+    - species.gorn
     raw: Human (later hybridized with Gorn)
   - id: ma-affiliation
     claim: Marie Batel is affiliated with Federation Starfleet; Judge Advocate General's Office.
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet; Judge Advocate General's Office
   - id: ma-occupation
@@ -62,17 +63,25 @@ data:
     - class.constitution
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
     - person.joseph-m-benga
+    - person.montgomery-scott
+    - person.robert-april
+    - person.trelane
+    - person.una-chin-riley
+    - planet.parnassus-beta
+    - planet.rigel-vii
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.gorn
     - species.human
+    - species.illyrian
     - species.vulcan
     unresolved:
     - Hybrid
-    - Gorn
-    - Federation
     - Judge Advocate General's Office
     - Captain
     - Commanding officer
@@ -84,16 +93,12 @@ data:
     - Egg
     - Genome
     - Admiral
-    - Robert April
     - Montana
     - Earth Outpost Station
-    - Romulan Neutral Zone
     - Arrest
     - First officer
     - Lieutenant Commander
-    - Una Chin-Riley
     - Genetic engineering
-    - Illyrian
     - Court martial
     - Vice Admiral
     - Pasalk
@@ -102,7 +107,6 @@ data:
     - Commodore
     - William Geary
     - Binary system
-    - Rigel VII
     - Yeoman
     - Zac Nguyen
     - Alpha Quadrant
@@ -110,19 +114,16 @@ data:
     - Subspace fissure
     - Rendezvous
     - Priority one
-    - Parnassus Beta
     - Distress call
     - Demarcation line
     - Gorn tower
     - Saucer section
     - Lieutenant junior grade
-    - Montgomery Scott
     - Stasis field
     - Cryoserum
     - Plasma
     - Hibernation
     - Federation Day
-    - Trelane
     - Chimera blossom
     - Mind meld
     - Flower

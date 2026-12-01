@@ -19,7 +19,7 @@ data:
   page: Stonn
   revision_id: 3503555
   source: source.memory-alpha-stonn
-  match: title
+  match: source-link
   state: pending
   target: person.stonn
   era:

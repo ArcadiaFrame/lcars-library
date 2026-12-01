@@ -3,7 +3,7 @@
 id: import.memory-alpha-rodaxian
 type: wiki-import
 title: 'Memory Alpha import: Rodaxian'
-summary: Candidate facts from Memory Alpha "Rodaxian" (revision 3500022), no matching record yet.
+summary: Candidate facts from Memory Alpha "Rodaxian" (revision 3500022), matched to species.rodaxian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Rodaxian
   revision_id: 3500022
   source: source.memory-alpha-rodaxian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.rodaxian
+  match: source-link
+  state: merged
+  target: species.rodaxian
   era:
     from: 2262
     to: 2262
@@ -40,6 +39,7 @@ data:
   links:
     resolved:
     - person.christopher-pike
+    - planet.cesnar
     - ship.enterprise-ncc-1701
     unresolved:
     - Co'Rah
@@ -64,7 +64,6 @@ data:
     - Crew
     - Captain
     - Shore leave
-    - Cesnar
     - Planet
     - Intoxication
     - Atmosphere

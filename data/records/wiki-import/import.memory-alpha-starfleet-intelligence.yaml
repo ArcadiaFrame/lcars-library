@@ -19,7 +19,7 @@ data:
   page: Starfleet Intelligence
   revision_id: 3480123
   source: source.memory-alpha-starfleet-intelligence
-  match: title
+  match: source-link
   state: pending
   target: org.starfleet-intelligence
   era:
@@ -44,31 +44,44 @@ data:
     raw: Active
   candidate_relations:
   - type: subordinate-to
+    target: org.united-earth
+  - type: subordinate-to
     target: org.starfleet
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
+    - org.coalition-of-planets
     - org.daystrom-institute
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.malcolm-reed
     - person.nyota-uhura
+    - person.phlox
+    - planet.betazed
+    - planet.earth
+    - planet.qonos
+    - region.romulan-neutral-zone
+    - species.borg
+    - species.cardassian
+    - species.klingon
+    - species.orion
+    - species.romulan
     unresolved:
     - Starfleet Headquarters
-    - United Earth
-    - Federation
     - Starfleet Intelligence personnel
     - Espionage
     - Galaxy
-    - Earth
     - Starship
     - Officer
     - Agent
     - Chief of Starfleet Intelligence
     - Deputy Chief of Starfleet Intelligence
-    - Klingon
     - Qu'Vat Colony
     - Doctor
-    - Phlox
     - Gannet
     - Reporter
     - Travis Mayweather
@@ -77,7 +90,6 @@ data:
     - Terra Prime
     - Lieutenant
     - Universal translator
-    - Coalition of Planets
     - Spy
     - Brig
     - Ensign
@@ -85,7 +97,6 @@ data:
     - Federation database
     - Personnel file
     - Balthazar Edison
-    - Orion
     - Smuggler
     - Coridan system
     - Dilithium
@@ -96,7 +107,6 @@ data:
     - Phasing cloaking device
     - Starfleet Security
     - Romulan High Command
-    - Romulan
     - Erik Pressman
     - Captain
     - Promote
@@ -107,7 +117,6 @@ data:
     - Jean-Luc Picard
     - Treaty of Algeron
     - Court martial
-    - Cardassian
     - Metagenic weapon
     - Celtris III
     - Beverly Crusher
@@ -117,7 +126,6 @@ data:
     - Baran's mercenary ship
     - Archaeological
     - Alternate timeline
-    - Romulan Neutral Zone
     - Temporal anomaly
     - Devron system
     - Nakamura
@@ -131,7 +139,6 @@ data:
     - Kira Nerys
     - Odo
     - Embassy
-    - Qo'noS
     - Klingon Intelligence
     - Industrial replicator
     - Michael Eddington
@@ -150,7 +157,6 @@ data:
     - San Francisco
     - David Gentry
     - Bullock
-    - Borg
     - Temporal transmitter
     - Borg cube
     - Beta Quadrant
@@ -172,11 +178,9 @@ data:
     - Orion Syndicate
     - Chadwick
     - Kalandra sector
-    - Betazed
     - Ro Laren
     - Shinzon
     - Praetor
-    - Romulan Star Empire
     - Commander
     - Raffaela Musiker
     - M'talas Prime

@@ -3,7 +3,7 @@
 id: import.memory-beta-ceti-alpha-v
 type: wiki-import
 title: 'Memory Beta import: Ceti Alpha V'
-summary: Candidate facts from Memory Beta "Ceti Alpha V" (revision 968786), no matching record yet.
+summary: Candidate facts from Memory Beta "Ceti Alpha V" (revision 968786), matched to planet.ceti-alpha-v.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Ceti Alpha V
   revision_id: 968786
   source: source.memory-beta-ceti-alpha-v
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.ceti-alpha-v
+  match: source-link
+  state: merged
+  target: planet.ceti-alpha-v
   era:
     from: 2258
     to: 2287
@@ -30,14 +29,37 @@ data:
   - id: mb-location
     claim: 'Ceti Alpha V location: Ceti Alpha system; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Ceti Alpha system; Alpha Quadrant
     raw: Ceti Alpha system; Alpha Quadrant
+  - id: mb-classification
+    claim: 'Ceti Alpha V: class Class K, previously Class M.'
+    from: infobox:classification
+    field: /class
+    value: Class K, previously Class M
+    raw: Class K, previously Class M
+  - id: mb-species
+    claim: Ceti Alpha V is home to Augment,Ceti eel, Humans (alternate timeline).
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.human
+    raw: Augment,Ceti eel, Humans (alternate timeline)
   links:
     resolved:
     - org.starfleet
+    - org.terran-empire
+    - person.carol-marcus
+    - person.david-marcus
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.pavel-chekov
     - person.spock
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
+    - species.xindi
     unresolved:
     - Star chart
     - Class K planet
@@ -51,11 +73,8 @@ data:
     - Lifeform
     - Ceti Alpha VI
     - Orbit
-    - Earth
-    - The galaxy
     - Colony
     - Captain
-    - Khan Noonien Singh
     - Plant
     - Animal
     - Extinction
@@ -75,18 +94,14 @@ data:
     - Radon
     - Gas
     - Doctor
-    - Carol Marcus
-    - David Marcus
     - Matter
     - Clark Terrell
-    - Pavel Chekov
     - Admiral
     - Paragon Colony
     - Alternate timeline
     - Kelvin timeline
     - New Vulcan
     - Mirror universe
-    - Terran Empire
     - Equatorial Range
     - McGiver's Mountains
     - Joachin Mountains
@@ -104,7 +119,6 @@ data:
     - Prairie
     - Megabison
     - Cerebral cortex
-    - Xindi
     - Ceti Alpha V colony
     - Klingon-Cardassian Alliance
     - Genesis Weapon

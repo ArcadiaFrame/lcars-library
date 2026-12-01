@@ -30,13 +30,13 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
+    - planet.earth
     unresolved:
     - Award
-    - Earth
-    - Federation
     - Captain
-    - Jonathan Archer
     - Personnel file
     - Mirror universe
     - Cavern

@@ -1,0 +1,447 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Bajoran", revision 953063. https://memory-beta.fandom.com/wiki/Bajoran?oldid=953063
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{species
+| type = fed
+| Image = shakaar Edon.jpg
+| Classification = [[humanoid]]
+| Planet = [[Bajor]]
+| Environmental = [[class M planet]]
+| Warp capable = [[2328]]
+| Affiliation = [[Federation]]
+| Lifespan = over 100 [[year]]s
+| Sexes = male and female
+| Racial = fair or dark skin
+| Distinctive Features = ridges on nose
+| Blood = rusty
+| Icon1 = {{icon|bajoranEmblem.jpg|Bajor}} {{quadrantA-icon}} {{iconUFP|32nd}}}}
+'''Bajorans''' are a deeply spiritual people from the [[planet]] [[Bajor]] in [[the galaxy]]'s [[Alpha Quadrant]], also sometimes referred to as the '''[[Bajora]]'''. ({{en|DS9|Emissary}}; {{e|TNG|Ensign Ro}})
+
+==History and specifics==
+===Biology===
+The Bajoran species are similar in appearance to most [[humanoid]]s in terms of average height, weight as well as build. Their skin color as well as hair and eye color variations match those of [[Human]]s. The most distinctive feature among the Bajoran people are their horizontal nose ridges which is the only notable physical feature that is noted in their appearance. ({{rpg|Decipher RPG|Aliens}})
+
+The males also have ridges on their reproductive organs. ({{n|TTN|The Red King}})
+
+There are limited number of Bajorans who do not have the rhinal ridges. The [[Dabo girl]] [[M'Pella]] is an example of this. ({{n|ST|sub={{st|Typhon Pact}}|Raise the Dawn}})
+
+The Bajoran [[heart]] internal arrangement was on a horizontal axis. A puncturing of the lower [[ventricle]] would led to instant [[death]]. ({{web|ST|StarTrek.com}}, {{n1|TNG|Descent}})
+
+===History===
+Bajoran history goes back 30,000 years (making it one of the oldest known civilizations) and is divided in at least four ages. ({{rpg|Decipher RPG|Aliens}})
+
+During their early history, the [[Bajora]] ethnic group dominated the other nations on Bajor on a cultural and economic basis. Because of this, the Bajoran people sometimes refer to themselves as the Bajora.
+
+One of the earliest known governments that the Bajoran people had formed was the [[Old Bajoran Republic]]. During this time, the Bajorans encountered and battle the non-humanoid species known as the [[Vorel]]. During this age, the Old Bajoran Republic stretched as far as the [[Tarvo system]]. ({{ss|TNG|The Naked Truth}})
+
+Certain manuscripts dating from the time of the [[Bajoran First Republic]] survived to the [[24th century]]. ({{e|DS9|Explorers}})
+
+By the [[22nd century]], the Bajorans had established the [[Bajoran Second Republic|Second Republic]], which was at its height at the time. During this age, they ventured into space in their primitive solar-sailing [[Bajoran lightship|lightship]]s, which were capable of reaching as far as [[Cardassia Prime]]. ({{rpg|Decipher RPG|Aliens}})
+
+At some point in this early period, the Bajorans established several colony worlds, including [[B'hal Ta]]. ({{n|DS9|sub=Millennium|The Fall of Terok Nor}})
+
+In [[2270]], the {{USS|Enterprise|NCC-1701}}, under the command of [[Captain]] [[James T. Kirk]], made [[first contact]] with Bajorans of their [[colony]] world [[Pillagra]] in the [[R-855]] [[solar system]] after rescuing the settlement from the [[Ascendant]]s, an alien race from the other side of the [[Bajoran wormhole]]. ({{n|TOS|Allegiance in Exile}})
+
+After the decades that followed, the Bajoran people were suffering from an unknown problem. It was at this point that the [[Cardassian]]s approached their people and offered to help them which resulted in the first contact between the two species. While they initially came to help Bajor, over the next 20 years their presence gradually changed becoming oppressive. Eventually, after 20 years, the [[Cardassian Union]] officially annexed the planet and began the [[Occupation of Bajor]]. This would be a brutal period for the people of Bajor who were enslaved while their world was ravaged in order to produce the necessary resources for Cardassian society. This harsh period would see the rise of the [[Bajoran Resistance]] that began striking against the Union over the years and their tyrannical oppressors began to slowly grow weary after the wave after wave of constant attacks until they eventually decided to relinquish control of the ruined world. From the aftermath, the [[Bajoran Provisional Government]] was formed and sought aid from the [[Federation]] who established a presence at [[Terok Nor]], now renamed Deep Space 9. While recovering, the newly freed Bajorans discovered the [[Celestial Temple]] and would attempt to recover from the horrors of their past until the start of the [[Dominion War]]. Eventually, the people would send at least one probe into the [[Gamma Quadrant]]. ({{rpg|Decipher RPG|Aliens}}, {{web|ST|StarTrek.com}})
+
+Before the [[32nd century]] neared its conclusion, the Bajorans and the Cardassians had learned to grow and change together and their two people &mdash; once bitter enemies &mdash; were at peace. At that time, the [[Bajoran Exchange]] was a [[mercantile exchange]] of the [[Emerald Chain]], a [[capitalist]] [[syndicate]] formed from an alliance between [[Orion]]s and [[Andorian]]s. However, some Bajorans were kept as slaves that were bound in debt to the Chain, including [[Lai]], who was held at the [[salvage yard]] on [[Hunhau]] until his death in [[3189]]. ({{e|DIS|Scavengers|All Is Possible}})
+
+===Alternate timelines and realities===
+In one alternate future reality where the [[Red Orbs of Jalbador]] were uncovered, the Bajoran people began to follow the [[Pah-wraith|False Prophets]] of the [[red wormhole]] and began the [[War of the Prophets]]. They reformed their government into the [[Bajoran Ascendancy]] and were being led by Kai [[Weyoun]]. ({{n|DS9|sub=Millennium|The War of the Prophets}})
+
+In an [[alternate reality]] visited by [[Lieutenant]] [[Worf, son of Mogh|Worf]] in [[2370]], the Bajorans overthrew the [[Cardassian Union]] and became increasingly hostile towards the Federation. On [[stardate]] 47391.2 in 2370, a Bajoran warship destroyed the [[Argus Array]] as they believed that [[Federation Starfleet|Starfleet]] had been using it to conduct espionage. The {{USS|Enterprise|NCC-1701-D|-D}} was damaged during the battle and its [[chief engineer]] [[Geordi La Forge]] died as a result of his injuries. ({{e|TNG|Parallels}})
+
+In an alternate timeline accessed by an [[interdimensional]] [[Androssi]] device in [[2376]], [[Cardassian]] influence on Bajor had been less violent. ({{eb|SCE|Lost Time}})
+
+The Cardassian [[Occupation of Bajor]] was ended in [[2361]] in a timeline where the [[Klingon Empire]] outcompeted the Federation. The [[Klingon]]s annexed Bajor and took over Terok Nor, which was renamed [[Dugh naHjej]]. ({{n|ST|sub={{st|Myriad Universes}}|Honor in the Night}})
+
+====''Kelvin'' timelines====
+In the [[kelvin timeline|''Kelvin'' timeline]], Bajorans were known to the {{kt|Federation}} in by the mid-[[23rd century]]. In the [[2250s]] [[decade]], an imported [[Bajoran rug]] decorated a room at [[Starfleet Academy]]. During a fight between [[Assassination Game]] contestants {{kt|James T. Kirk}} and [[Jake Finnegan]], a vase was pushed and sullied the rug with its contents. [[Cadet]] Kirk then used the rug to prevent Finnegan from tagging him with his [[spork]]. ({{n|TOS|sub={{dis1|Starfleet Academy|2010s book series}}|The Assassination Game}})
+
+However, Bajor itself was unknown to the Federation as of [[2261]]. ({{c|TOS|sub=The Q Gambit|{{a|The Q Gambit, Part 3|Part 3}}}})
+
+However, {{dis|Mudd|Bajoran}} was a half-Bajoran, half-Human hybrid dealing with Federation elements by [[2259]]. ({{c|TOS|sub={{a|Countdown to Darkness, Number Two|Number Two}}}})
+
+====Mirror universes====
+In one permutation of the [[mirror universe]], {{mu|Bajor}} and the {{mu|Bajoran}}s became members of the [[Galactic Commonwealth]] in [[2377]]. ({{n|ST|sub={{st|Mirror Universe}}|Rise Like Lions}})
+
+In a different version of the mirror universe where the [[Terran Rebellion]] rebuilt the [[Terran Empire]], the Bajorans suffered the [[Second Occupation of Bajor]] under the {{mu|Terran}}s. In [[2409]], [[Admiral]] {{mu|Leeta}}, a Bajoran {{mu|Starfleet}} officer, clawed her way to the role of [[commanding officer]], {{iSS|Enterprise|NCC-1701-F|-F}}. ({{sTO|sub=Cardassian Struggle|Jabberwocky}})
+
+===Culture===
+Bajoran naming customs place the family name first, and the given name to follow. If a Bajoran is addressed in this manner, with the proper use of the family name, they will typically consider it an honor; [[Keeve Falor]] was pleased when Captain [[Jean-Luc Picard]] used the correct form and addressed him as "Mr. Keeve". ({{e|TNG|Ensign Ro}})
+
+====Beliefs====
+Bajorans are a highly religious people with their faith revolving around the dimensional entities that occupy the [[Celestial Temple]], known a the [[Bajoran wormhole]] to others, who are known as the [[Prophets]]. The alien race were considered gods by the people of Bajor and believed that they watched over them as well as communicated to them through prophecies that were determined through comets and the eight mysterious [[Tears of the Prophets]]. [[Scientist]]s would state that the Prophets were simply alien entities that resided within a wormhole, however, such a scientific approach has little affect on the bulk of Bajoran society.
+
+This meant that [[Bajoran religion]] engulfed their entire society with even those that rejected the faith being able to quote from the [[Sacred Texts]]. In addition to this, most Bajorans believe that they possess a lifeforce known as a [[Pagh]] with some believing that those who follow the paths dictated in the Texts will possess pure pagh. In contrast, those who turn away from the Prophets and live selfish lives have their pagh become dark as well as corrupt. Its known that some Bajoran mystics are capable of sensing the pagh of a person by close contact with the person. ({{rpg|Decipher RPG|Aliens}})
+
+Certain fringe groups began to develop such as the [[Ohalavaru]] who did not believe that the Prophets were not gods but in fact aliens who served as teachers. This group would be considered heretics by the majority of orthodox Bajoran believers. ({{n|DS9|{{nd|Unity}}}})
+
+Even more heretical groups consisted of the [[Cult of the Pah-wraiths]] who were considered followers of evil gods that would destroy Bajor. These followers themselves were divided in their worship between the [[Pah-wraith]]s of [[Jalbador]] and the Pah-wraiths of the [[Fire Caves]]. ({{n|DS9|sub=Millennium|The Fall of Terok Nor}})
+
+=====Ceremonies=====
+* [[Berajin]]
+* [[Days of Atonement]]
+* [[Gratitude Festival]] 
+* [[Ha'mara]] 
+* [[Time of Cleansing]]
+
+====Behavior====
+Originally, the Bajoran race were a pastoral people who lived simple [[farmer]] lives while others sought artistic pursuits from folk [[art]] to [[music]] or story telling. Such pursuits help derive personal satisfaction by such actions. The species have had little interest in the rest of the [[Milky Way|Galaxy]] as they focused on being contemplative as they were quite an introverted people despite 30,000 years of history. In all that time, there has been very little development within their culture, remaining almost static for centuries. The typical Bajoran simply wanted to go about their business in peace and expected the same from others. They are indifferent towards alien species, neither liking nor disliking them but remaining friendly to them - this attitude has somewhat remained despite the oppression they faced from the Cardassians.
+
+The biggest changes within the Bajoran mind was brought through the harsh brutality the Cardassians brought about the race during the Occupation of Bajor. In order to gain freedom through any means necessary, the people of Bajor began to resort to assassinations, terrorist attacks and other similar actions in order to remove the alien influence from their world. These harsh lessons turned many Bajorans into ruthless fighters with many becoming scarred after the conflict from seeing the horrors they saw such as friends dying in battle. Others become pugnacious and chauvinistic after the Occupation with suspicion being placed on those who did not fight the Cardassian occupiers. This has also resulted in a great deal of paranoia in regards to outsiders. ({{rpg|Decipher RPG|Aliens}})
+
+Their life among the [[Cardassian]]s made the Bajorans see that certain members of their kind believed that one had to sacrifice their comrades in order for the rest of their people to survive. ({{n|TNG|{{dis1|Requiem|TNG novel}}}})
+
+One noted aspect of Bajoran society that has disappeared after the Occupation was the caste based system they used to subscribe to as recently as the [[22nd century]]. These were known as [[D'jarra]]s with a family's caste determining their profession in life as well as placed a restriction on their pursuits. ({{e|DS9|Accession}})
+
+Under the social rules at the time, Bajorans of certain ''D'jarra's'' were forbidden from interacting with one of a lesser ''D'jarra''. The entire system was abolished by the year [[2328]] as all Bajorans, regardless of caste, were called upon to fight the Cardassians. ({{rpg|Decipher RPG|Aliens}})
+
+====Foods and drink====
+* [[moba fruit]]
+* [[Bajoran root tea|root tea]]
+
+==Notable Bajorans==
+{{categoried|Bajorans}}
+* [[Bareil Antos]]
+** [[Bareil Antos (mirror)]]
+* [[Kira Nerys]]
+** [[Kira Nerys (mirror)]]; [[Kira Nerys (1ST)]]
+* [[Opaka Sulan]]
+** [[Opaka Sulan (mirror)]]
+* [[Ro Laren]]
+** [[Ro Laren (mirror)]]
+* [[Shakaar Edon]]
+* [[Sito Jaxa]]
+* [[Winn Adami]]
+** [[Winn Adami (mirror)]]
+====Medical conditions====
+* [[Satai]]
+* [[F'relorn Disease]]
+* [[Kalla-Nohra Syndrome]]
+* [[Tartha pox]]
+* [[Yerrin Syndrome]]
+==Appendices==
+====Appearances====
+{{scroll box|
+*{{n|TOS|Allegiance in Exile}}
+* {{e|TNG|Ensign Ro}}
+* {{e|TNG|Disaster}}
+* {{e|TNG|Conundrum}}
+* {{e|TNG|Power Play}}
+* {{e|TNG|Cause and Effect}}
+* {{e|TNG|The First Duty}}
+* {{e|TNG|The Next Phase}}
+* {{e|TNG|Rascals}}
+* {{e|TNG|Lower Decks}}
+* {{e|TNG|Preemptive Strike}}
+* {{n|TNG|War Drums}}
+* {{n|TNG|Rogue Saucer}}
+* {{n|TNG|{{dis1|Requiem|TNG novel}}}}
+* {{n|TNG|The Romulan Stratagem}}
+*{{n|TNG|Here There Be Dragons}}
+*{{n|TNG|sub=The Dominion War|Behind Enemy Lines}}
+*{{n|TNG|sub=The Dominion War|Tunnel Through the Stars}}
+*{{n|TNG|Pliable Truths}}
+* {{e|DS9|Emissary}}
+* {{e|DS9|{{ed|Past Prologue}}}}
+* {{e|DS9|A Man Alone}}
+* {{e|DS9|{{ed|Babel}}}}
+* {{e|DS9|Captive Pursuit}}
+* {{e|DS9|Q-Less}}
+* {{e|DS9|{{ed|Dax}}}}
+* {{e|DS9|The Passenger}}
+* {{e|DS9|Move Along Home}}
+* {{e|DS9|The Nagus}}
+* {{e|DS9|{{ed|Vortex}}}}
+* {{e|DS9|{{ed|Battle Lines}}}}
+* {{e|DS9|The Storyteller}}
+* {{e|DS9|{{ed|Progress}}}}
+* {{e|DS9|If Wishes Were Horses}}
+* {{e|DS9|The Forsaken}}
+* {{e|DS9|Dramatis Personae}}
+* {{e|DS9|Duet}}
+* {{e|DS9|In the Hands of the Prophets}}
+* {{e|DS9|The Homecoming}}
+* {{e|DS9|The Circle}}
+* {{e|DS9|{{ed|The Siege}}}}
+* {{e|DS9|Invasive Procedures}}
+* {{e|DS9|Cardassians}}
+* {{e|DS9|Melora}}
+* {{e|DS9|{{ed|Rules of Acquisition}}}}
+* {{e|DS9|{{ed|Necessary Evil}}}}
+* {{e|DS9|Second Sight}}
+* {{e|DS9|{{ed|Sanctuary}}}}
+* {{e|DS9|{{ed|Rivals}}}}
+* {{e|DS9|The Alternate}}
+* {{e|DS9|Armageddon Game}}
+* {{e|DS9|Whispers}}
+* {{e|DS9|Shadowplay}}
+* {{e|DS9|Playing God}}
+* {{e|DS9|Profit and Loss}}
+* {{e|DS9|Blood Oath}}
+* {{e|DS9|The Maquis, Part I}}
+* {{e|DS9|The Maquis, Part II}}
+* {{e|DS9|The Wire}}
+* {{e|DS9|{{ed|Crossover}}}}
+* {{e|DS9|The Collaborator}}
+* {{e|DS9|Tribunal}}
+* {{e|DS9|The Jem'Hadar}}
+* {{e|DS9|The Search, Part I}}
+* {{e|DS9|The Search, Part II}}
+* {{e|DS9|The House of Quark}}
+* {{e|DS9|Equilibrium}}
+* {{e|DS9|Second Skin}}
+* {{e|DS9|{{ed|The Abandoned}}}}
+* {{e|DS9|Civil Defense}}
+* {{e|DS9|{{ed|Meridian}}}}
+* {{e|DS9|{{ed|Defiant}}}}
+* {{e|DS9|Fascination}}
+* {{e|DS9|Past Tense, Part I}}
+* {{e|DS9|Past Tense, Part II}}
+* {{e|DS9|Life Support}}
+* {{e|DS9|Heart of Stone}}
+* {{e|DS9|{{ed|Destiny}}}}
+* {{e|DS9|Prophet Motive}}
+* {{e|DS9|Visionary}}
+* {{e|DS9|Distant Voices}}
+* {{e|DS9|{{ed|Through the Looking Glass}}}}
+* {{e|DS9|Improbable Cause}}
+* {{e|DS9|The Die is Cast}}
+* {{e|DS9|Explorers}}
+* {{e|DS9|Family Business}}
+* {{e|DS9|Shakaar}}
+* {{e|DS9|Facets}}
+* {{e|DS9|The Adversary}}
+* {{e|DS9|The Way of the Warrior}}
+* {{e|DS9|The Visitor}}
+* {{e|DS9|{{ed|Hippocratic Oath}}}}
+* {{e|DS9|Indiscretion}}
+* {{e|DS9|Rejoined}}
+* {{e|DS9|Starship Down}}
+* {{e|DS9|Little Green Men}}
+* {{e|DS9|The Sword of Kahless}}
+* {{e|DS9|Our Man Bashir}}
+* {{e|DS9|Homefront}}
+* {{e|DS9|{{ed|Paradise Lost}}}}
+* {{e|DS9|Crossfire}}
+* {{e|DS9|Return to Grace}}
+* {{e|DS9|Sons of Mogh}}
+* {{e|DS9|Bar Association}}
+* {{e|DS9|Accession}}
+* {{e|DS9|{{ed|Rules of Engagement}}}}
+* {{e|DS9|Hard Time}}
+* {{e|DS9|Shattered Mirror}}
+* {{e|DS9|The Muse}}
+* {{e|DS9|For the Cause}}
+* {{e|DS9|To the Death}}
+* {{e|DS9|The Quickening}}
+* {{e|DS9|Body Parts}}
+* {{e|DS9|Broken Link}}
+* {{e|DS9|Apocalypse Rising}}
+* {{e|DS9|The Ship}}
+* {{e|DS9|Looking for par'Mach in All the Wrong Places}}
+* {{e|DS9|Nor the Battle to the Strong}}
+* {{e|DS9|The Assignment}}
+* {{e|DS9|Trials and Tribble-ations}}
+* {{e|DS9|Let He Who Is Without Sin...}}
+* {{e|DS9|Things Past}}
+* {{e|DS9|The Ascent}}
+* {{e|DS9|Rapture}}
+* {{e|DS9|The Darkness and the Light}}
+* {{e|DS9|The Begotten}}
+* {{e|DS9|For the Uniform}}
+* {{e|DS9|In Purgatory's Shadow}}
+* {{e|DS9|By Inferno's Light}}
+* {{e|DS9|Doctor Bashir, I Presume}}
+* {{e|DS9|A Simple Investigation}}
+* {{e|DS9|Business as Usual}}
+* {{e|DS9|Ties of Blood and Water}}
+* {{e|DS9|Ferengi Love Songs}}
+* {{e|DS9|Soldiers of the Empire}}
+* {{e|DS9|Children of Time}}
+* {{e|DS9|{{ed|Blaze of Glory}}}}
+* {{e|DS9|{{ed|Empok Nor}}}}
+* {{e|DS9|In the Cards}}
+* {{e|DS9|{{ed|Call to Arms}}}}
+* {{e|DS9|A Time to Stand}}
+* {{e|DS9|Rocks and Shoals}}
+* {{e|DS9|Sons and Daughters}}
+* {{e|DS9|Behind the Lines}}
+* {{e|DS9|Favor the Bold}}
+* {{e|DS9|{{ed|Sacrifice of Angels}}}}
+* {{e|DS9|You Are Cordially Invited}}
+* {{e|DS9|Resurrection}}
+* {{e|DS9|Statistical Probabilities}}
+* {{e|DS9|The Magnificent Ferengi}}
+* {{e|DS9|Waltz}}
+* {{e|DS9|Who Mourns for Morn?}}
+* {{e|DS9|Far Beyond the Stars}}
+* {{e|DS9|One Little Ship}}
+* {{e|DS9|Honor Among Thieves}}
+* {{e|DS9|{{ed|Change of Heart}}}}
+* {{e|DS9|Wrongs Darker Than Death or Night}}
+* {{e|DS9|Inquisition}}
+* {{e|DS9|In the Pale Moonlight}}
+* {{e|DS9|His Way}}
+* {{e|DS9|The Reckoning}}
+* {{e|DS9|Valiant}}
+* {{e|DS9|Profit and Lace}}
+* {{e|DS9|Time's Orphan}}
+* {{e|DS9|The Sound of Her Voice}}
+* {{e|DS9|Tears of the Prophets}}
+* {{e|DS9|Image in the Sand}}
+* {{e|DS9|Shadows and Symbols}}
+* {{e|DS9|Afterimage}}
+* {{e|DS9|Take Me Out to the Holosuite}}
+* {{e|DS9|{{ed|Chrysalis}}}}
+* {{e|DS9|Treachery, Faith, and the Great River}}
+* {{e|DS9|Once More Unto the Breach}}
+* {{e|DS9|The Siege of AR-558}}
+* {{e|DS9|Covenant}}
+* {{e|DS9|It's Only a Paper Moon}}
+* {{e|DS9|Prodigal Daughter}}
+* {{e|DS9|The Emperor's New Cloak}}
+* {{e|DS9|Field of Fire}}
+* {{e|DS9|Chimera}}
+* {{e|DS9|Badda-Bing, Badda-Bang}}
+* {{e|DS9|Inter Arma Enim Silent Leges}}
+* {{e|DS9|Penumbra}}
+* {{e|DS9|'Til Death Do Us Part}}
+* {{e|DS9|{{ed|Strange Bedfellows}}}}
+* {{e|DS9|The Changing Face of Evil}}
+* {{e|DS9|When It Rains...}}
+* {{e|DS9|Tacking Into the Wind}}
+* {{e|DS9|Extreme Measures}}
+* {{e|DS9|{{ed|The Dogs of War}}}}
+* {{en|DS9|What You Leave Behind}}
+* {{n|DS9|{{nd|The Siege}}}}
+* {{n|DS9|Bloodletter}}
+* {{n|DS9|Warchild}}
+* {{n|DS9|Valhalla}}
+* {{n|DS9|Betrayal}}
+* {{n|DS9|The Big Game}}
+* {{n|DS9|Fallen Heroes}}
+* {{n|DS9|Devil in the Sky}}
+* {{n|DS9|Antimatter}}
+* {{n|DS9|Proud Helios}}
+* {{n|DS9|The Laertian Gamble}}
+* {{n|DS9|The Long Night}}
+* {{n|DS9|Time's Enemy}}
+* {{n|DS9|{{nd|Saratoga}}}}
+* {{n|DS9|Wrath of the Prophets}}
+* {{n|DS9|The Tempest}}
+* {{n|DS9|Armageddon Sky}}
+* {{n|DS9|The Heart of the Warrior}}
+* {{n|DS9|The 34th Rule}}
+* {{n|DS9|Trial by Error}}
+* {{n|DS9|Vengeance}}
+* {{n|DS9|The Conquered}}
+* {{n|DS9|The Courageous}}
+* {{n|DS9|The Liberated}}
+* {{n|DS9|Warped}}
+* {{n|DS9|The Mist}}
+* {{n|DS9|Hollow Men}}
+* {{n|DS9|The Star Ghost}}
+* {{n|DS9|The Pet}}
+* {{n|DS9|{{nd|Field Trip}}}}
+* {{n|DS9|Space Camp}}
+* {{n|DS9|Trapped in Time}}
+* {{n|DS9|The Fall of Terok Nor}}
+* {{n|DS9|The War of the Prophets}}
+* {{n|DS9|Inferno}}
+* {{n|DS9|A Stitch in Time}}
+* {{n|DS9|Avatar, Book One}}
+* {{n|DS9|Avatar, Book Two}}
+* {{n|DS9|sub=S31|Abyss}}
+* {{n|DS9|Demons of Air and Darkness}}
+* {{n|DS9|sub=Mission Gamma|{{nd|Twilight}}}}
+* {{n|DS9|sub=Mission Gamma|This Gray Spirit}}
+* {{n|DS9|sub=Mission Gamma|Cathedral}}
+* {{n|DS9|sub=Mission Gamma|Lesser Evil}}
+* {{n|DS9|{{nd|Unity}}}}
+* {{n|DS9|Hollow Men}}
+* {{n|DS9|Warpath}}
+* {{n|DS9|Fearful Symmetry}}
+* {{n|DS9|The Soul Key}}
+* {{n|DS9|Sacraments of Fire}}
+* {{n|DS9|Ascendance}}
+* {{n|DS9|The Long Mirage}}
+* {{n|DS9|Revenant}}
+* {{e|VOY|Learning Curve}}
+* {{e|VOY|Nothing Human}}
+* {{e|VOY|Survival Instinct}}
+* {{e|VOY|Good Shepherd}}
+* {{e|VOY|The Haunting of Deck Twelve}}
+* {{e|VOY|Repression}} 
+* {{n|TTN|Taking Wing}}
+* {{n|TTN|The Red King}}
+* {{n|TTN|Orion's Hounds}}
+* {{n|TTN|Sword of Damocles}}
+* {{e|DSC|Scavengers}}
+* {{e|DSC|Kobayashi Maru}}
+* {{e|DSC|Anomaly}}
+* {{e|DSC|Choose to Live}}
+* {{e|DSC|All Is Possible}}
+* {{e|DSC|...But to Connect}}
+* {{e|DSC|All In}}
+* {{e|DSC|The Galactic Barrier}}
+* {{e|DSC|Rosetta}}
+* {{e|DSC|Species Ten-C}}
+* {{e|DSC|Coming Home}}
+* {{e|PIC|Remembrance}}
+* {{e|PIC|The Star Gazer}}
+* {{e|PIC|Farewell}}
+* {{e|PIC|The Next Generation}}
+* {{e|PIC|Disengage}}
+* {{e|PIC|Imposters}}
+* {{e|PIC|The Bounty}}
+* {{e|PIC|Dominion}}
+* {{e|PIC|Surrender}}
+* {{e|PIC|Võx}}
+* {{e|PIC|The Last Generation}}
+* {{n|PIC|{{nd|Firewall}}}}
+* {{e|LDs|{{ed|Second Contact}}}}
+* {{e|LDs|Envoys}}
+* {{e|LDs|Temporal Edict}}
+* {{e|LDs|Moist Vessel}}
+* {{e|LDs|Cupid's Errant Arrow}}
+* {{e|LDs|Terminal Provocations}}
+* {{e|LDs|Much Ado About Boimler}}
+* {{e|LDs|{{ed|Veritas}}}}
+* {{e|LDs|No Small Parts}}
+* {{e|LDs|We'll Always Have Tom Paris}}
+* {{e|LDs|Mugato, Gumato}}
+* {{e|LDs|An Embarrassment of Dooplers}}
+* {{e|LDs|The Spy Humongous}}
+* {{e|LDs|I, Excretus}}
+* {{e|LDs|wej Duj}}
+* {{e|LDs|First First Contact}}
+* {{e|LDs|{{ed|Grounded}}}}
+* {{e|LDs|The Least Dangerous Game}}
+* {{e|LDs|Mining the Mind's Mines}}
+* {{e|LDs|Room for Growth}}
+* {{e|LDs|{{ed|Reflections}}}}
+* {{e|LDs|Hear All, Trust Nothing}}
+* {{e|LDs|A Mathematically Perfect Redemption}}
+* {{e|LDs|Trusted Sources}}
+* {{e|LDs|The Stars at Night}}
+* {{e|LDs|Twovix}}
+* {{e|LDs|I Have No Bones Yet I Must Flee}}
+* {{e|LDs|Something Borrowed, Something Green}}
+* {{e|LDs|Empathological Fallacies}}
+* {{e|LDs|Parth Ferengi's Heart Place}}
+* {{e|LDs|A Few Badgeys More}}
+* {{e|LDs|Caves}}
+* {{e|LDs|The Inner Fight}}
+*{{m|ST|Star Trek: First Contact}}
+*{{m|ST|Star Trek: Insurrection}}
+}}
+
+===External links===
+* {{memoryalpha}}
+*{{Wikipedia}}
+[[category:humanoid species]]
+[[category:races and cultures]]
+[[category:alpha Quadrant races and cultures]]
+[[category:federation races and cultures]]

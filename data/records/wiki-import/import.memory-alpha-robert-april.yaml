@@ -3,7 +3,7 @@
 id: import.memory-alpha-robert-april
 type: wiki-import
 title: 'Memory Alpha import: Robert April'
-summary: Candidate facts from Memory Alpha "Robert April" (revision 3501639), no matching record yet.
+summary: Candidate facts from Memory Alpha "Robert April" (revision 3501639), matched to person.robert-april.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Robert April
   revision_id: 3501639
   source: source.memory-alpha-robert-april
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.robert-april
+  match: source-link
+  state: merged
+  target: person.robert-april
   era:
     from: 2195
     to: 2270
@@ -51,6 +50,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -72,14 +72,29 @@ data:
     - class.constitution
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.laan-noonien-singh
+    - person.marie-batel
+    - person.matt-decker
+    - person.philippa-georgiou
     - person.spock
+    - person.una-chin-riley
+    - planet.babel
+    - planet.earth
+    - planet.kiley-279
+    - planet.parnassus-beta
+    - region.klingon-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.uss-discovery
     - species.human
+    - species.illyrian
     unresolved:
-    - Federation
     - Fleet admiral
     - Flag officer
     - Ambassador-at-large
@@ -88,7 +103,6 @@ data:
     - Wife
     - James Doohan
     - Adrian Holmes
-    - Milky Way Galaxy
     - Bridge
     - Home
     - Male
@@ -103,8 +117,6 @@ data:
     - Commodore
     - Childbirth
     - Sponsor
-    - Una Chin-Riley
-    - Illyrian
     - 'Star Trek: Countdown to Darkness'
     - Countdown to Darkness, Issue 2
     - San Francisco Navy Yards
@@ -138,18 +150,14 @@ data:
     - Five-year mission
     - Bear Creek
     - Montana
-    - Earth
     - Lieutenant Commander
-    - Kiley 279
     - Federation High Court
     - Jail
     - Prime Directive
     - Commander-in-chief
     - R'ongovian Protectorate
-    - Klingon space
     - Romulan space
     - Starbase 1
-    - La'An Noonien-Singh
     - Cajitar IV
     - Tafune
     - Gorn attack ship
@@ -159,21 +167,15 @@ data:
     - Neera Ketoul
     - Improbability field
     - Gorn Hegemony
-    - Parnassus Beta
     - Hegemony line
     - Invasion
     - Hibernation
-    - Marie Batel
     - Promotion
     - Commander
-    - Babel
     - Mandatory retirement
     - USS Enterprise (NCC-1701) personnel
     - Karla Five
     - Reverse universe
-    - Jonathan Archer
-    - Matthew Decker
-    - Philippa Georgiou
     - USS Athena commemoration wall
     - R&R
     - Starfleet uniform
@@ -196,7 +198,6 @@ data:
     - J.M. Colt
     - José Tyler
     - Nor Iron Bars a Cage
-    - Starfleet Command
     - Yeoman
     - Thanatos
     - IDW Publishing
@@ -214,7 +215,6 @@ data:
     - Fr:Robert April
     - Ja:ロバート・エイプリル
     - Nl:Robert April
-    - USS Discovery
     - USS Cayuga
     - USS Pablo Picasso
     - USS Athena

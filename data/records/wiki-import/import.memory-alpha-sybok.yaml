@@ -3,7 +3,7 @@
 id: import.memory-alpha-sybok
 type: wiki-import
 title: 'Memory Alpha import: Sybok'
-summary: Candidate facts from Memory Alpha "Sybok" (revision 3511177), no matching record yet.
+summary: Candidate facts from Memory Alpha "Sybok" (revision 3511177), matched to person.sybok.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Sybok
   revision_id: 3511177
   source: source.memory-alpha-sybok
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.sybok
+  match: source-link
+  state: merged
+  target: person.sybok
   era:
     from: 2224
     to: 2287
@@ -70,6 +69,10 @@ data:
     from: infobox:status
     raw: Deceased
   candidate_relations:
+  - type: child-of
+    target: person.sarek
+    role: father
+    note: 'wiki father: Sarek'
   - type: sibling-of
     target: person.spock
     note: 'wiki sibling: Spock (half-brother); Michael Burnham (foster sister)'
@@ -78,20 +81,26 @@ data:
     note: 'wiki sibling: Spock (half-brother); Michael Burnham (foster sister)'
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.amanda-grayson
     - person.christine-chapel
     - person.james-t-kirk
+    - person.laan-noonien-singh
     - person.leonard-mccoy
     - person.michael-burnham
+    - person.sarek
     - person.spock
     - person.t-pring
+    - person.trelane
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.vulcan
     unresolved:
     - V'tosh ka'tur
     - Galactic Army of Light
     - Deceased
-    - Sarek
     - Vulcan 23rd century princess
     - Half-brother
     - Fosterage
@@ -114,7 +123,6 @@ data:
     - Son
     - Ambassador
     - Officer
-    - Amanda Grayson
     - School
     - Teacher
     - Illegitimate child
@@ -128,7 +136,6 @@ data:
     - El-Keshtanktil
     - Engagement
     - Pirate
-    - United Federation of Planets
     - Incarceration
     - God
     - Vulcan mythology
@@ -139,20 +146,15 @@ data:
     - Paradise City
     - Starship
     - St. John Talbot
-    - Federation
     - General
     - Korrd
     - Klingon Empire
     - Caithlin Dar
-    - Romulan Star Empire
-    - Milky Way Galaxy
     - Great Barrier
     - Illusion
     - Days of the Enterprise
     - Soap opera
-    - Trelane
     - Twin
-    - La'An Noonien-Singh
     - Kidnap
     - Donor
     - Living heart transplant

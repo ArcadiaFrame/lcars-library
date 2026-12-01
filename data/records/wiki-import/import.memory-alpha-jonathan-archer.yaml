@@ -3,7 +3,7 @@
 id: import.memory-alpha-jonathan-archer
 type: wiki-import
 title: 'Memory Alpha import: Jonathan Archer'
-summary: Candidate facts from Memory Alpha "Jonathan Archer" (revision 3526867), no matching record yet.
+summary: Candidate facts from Memory Alpha "Jonathan Archer" (revision 3526867), matched to person.jonathan-archer.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Jonathan Archer
   revision_id: 3526867
   source: source.memory-alpha-jonathan-archer
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.jonathan-archer
+  match: source-link
+  state: merged
+  target: person.jonathan-archer
   era:
     from: 2112
     to: 2258
@@ -52,6 +51,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet (veteran); Andorian Imperial Guard (honorary member)
   - id: ma-occupation
@@ -84,20 +84,50 @@ data:
   links:
     resolved:
     - award.prantares-ribbon-of-commendation
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.brad-boimler
+    - person.charles-tucker-iii
     - person.christopher-pike
     - person.james-t-kirk
     - person.malcolm-reed
+    - person.matt-decker
+    - person.philippa-georgiou
+    - person.phlox
+    - person.robert-april
+    - person.soval
+    - person.surak
+    - person.tpol
+    - planet.andoria
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.mars
+    - planet.qonos
+    - planet.rura-penthe
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.borg
+    - species.ferengi
     - species.human
+    - species.illyrian
+    - species.klingon
+    - species.romulan
     - species.tellarite
+    - species.tholian
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
-    - Federation
     - Veteran
     - Andorian Imperial Guard
     - Honorary
@@ -108,7 +138,6 @@ data:
     - Upstate New York
     - New York
     - North America
-    - Earth
     - Henry Archer
     - Sally Archer
     - Archer's great-grandfather 001
@@ -119,17 +148,13 @@ data:
     - Marty Davis
     - Scott Bakula
     - Captain
-    - United Earth
     - Starship
     - Alpha Quadrant
     - Beta Quadrant
     - First contact
     - Species
-    - Klingon
-    - Xindi
     - Historian
     - John Gill
-    - United Federation of Planets
     - Warp
     - Scientist
     - San Francisco
@@ -176,7 +201,6 @@ data:
     - NX-Control
     - Escape pod
     - Lieutenant
-    - Charles Tucker III
     - NX-Beta
     - Titan
     - Omega training mission
@@ -190,7 +214,6 @@ data:
     - Vice Admiral
     - Gardner
     - Ambassador
-    - Soval
     - Quarters
     - NX class decks
     - Brannon Braga
@@ -201,11 +224,9 @@ data:
     - Silik
     - Civil war
     - Temporal Cold War
-    - Qo'noS
     - Denobulan
     - Physician
     - Doctor
-    - Phlox
     - Chief medical officer
     - Chief engineer
     - Armory officer
@@ -216,7 +237,6 @@ data:
     - Klingonese
     - Star chart
     - Science officer
-    - T'Pol
     - Homeworld
     - First officer
     - Ancient
@@ -253,7 +273,6 @@ data:
     - Away mission
     - Coridanite
     - Eska
-    - Ferengi
     - Jean-Luc Picard
     - D'Marr
     - Kantare
@@ -273,7 +292,6 @@ data:
     - Quantum beacon
     - Suliban stealth cruiser
     - Timeline
-    - Romulan Star Empire
     - Hull
     - Automated repair station
     - Kreetassan
@@ -289,11 +307,24 @@ data:
     - Black hole
     - Trinary star system
     - Canamar
-    - Tholian
-    - Borg
     - Borg drones
     - Arctic Circle
     - Assimilate
     - Warp-capable
     - Arctic One
     - Vissian
+    - Drennik
+    - Cogenitor
+    - Suicide
+    - Tribunal
+    - Raatooras
+    - Narendra III
+    - Lawyer
+    - Dilithium
+    - Skalaar
+    - Duras, son of Toral
+    - Xindi probe
+    - Xindus
+    - September
+    - Virus
+    - Loque'eque

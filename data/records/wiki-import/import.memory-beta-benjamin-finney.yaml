@@ -3,7 +3,7 @@
 id: import.memory-beta-benjamin-finney
 type: wiki-import
 title: 'Memory Beta import: Benjamin Finney'
-summary: Candidate facts from Memory Beta "Benjamin Finney" (revision 920317), no matching record yet.
+summary: Candidate facts from Memory Beta "Benjamin Finney" (revision 920317), matched to person.benjamin-finney.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Benjamin Finney
   revision_id: 920317
   source: source.memory-beta-benjamin-finney
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.benjamin-finney
+  match: source-link
+  state: merged
+  target: person.benjamin-finney
   era:
     from: 2250
     to: 2270
@@ -80,18 +79,26 @@ data:
     raw: records officer, USS Enterprise (NCC-1701)
   candidate_relations:
   - type: served-aboard
+    target: ship.uss-republic-ncc-1371
+    note: Previous assignment
+  - type: served-aboard
     target: ship.enterprise-ncc-1701
     note: Final assignment
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.gary-mitchell
+    - person.giotto
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.rollin-bannock
     - person.spock
     - ship.enterprise-ncc-1701
+    - ship.uss-republic-ncc-1371
     - species.human
+    - species.klingon
     unresolved:
     - Naomi Finney
     - Jamie Finney
@@ -105,11 +112,8 @@ data:
     - Impulse engine
     - Atomic matter pile
     - Captain
-    - Rollin Bannock
     - First officer
-    - Barry Giotto
     - Sam Fuller
-    - Federation
     - Ion storm
     - Computer
     - Court martial
@@ -117,7 +121,6 @@ data:
     - Samuel Cogley
     - New Zealand Penal Settlement
     - Rigel II
-    - Klingon
     - Chyrellka
     - Jason Carmody
     - Computer virus
@@ -129,6 +132,5 @@ data:
     - Colony
     - Vancadia
     - Mind meld
-    - USS Republic (NCC-1371)
     - USS Excalibur (NCC-1664)
     - SS TOS (Empty)

@@ -3,7 +3,7 @@
 id: import.memory-alpha-boreth
 type: wiki-import
 title: 'Memory Alpha import: Boreth'
-summary: Candidate facts from Memory Alpha "Boreth" (revision 3508462), no matching record yet.
+summary: Candidate facts from Memory Alpha "Boreth" (revision 3508462), matched to planet.boreth.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Boreth
   revision_id: 3508462
   source: source.memory-alpha-boreth
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.boreth
+  match: source-link
+  state: merged
+  target: planet.boreth
   era:
     from: 2257
     to: 2372
@@ -30,15 +29,31 @@ data:
   - id: ma-location
     claim: 'Boreth location: Boreth system; Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Boreth system; Beta Quadrant
     raw: Boreth system; Beta Quadrant
+  - id: ma-class
+    claim: 'Boreth: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
   - id: ma-status
     claim: 'Boreth: Habitable (as of 3196).'
     from: infobox:status
     raw: Habitable
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.lrell
+    - person.tenavik
+    - person.voq
+    - planet.qonos
+    - ship.uss-discovery
+    - species.klingon
     unresolved:
     - Planetary body
     - Class M
@@ -74,17 +89,11 @@ data:
     - Authority
     - NCIA-93
     - Infant
-    - Tenavik
-    - L'Rell
-    - Voq
     - Red burst
     - Spore drive
     - Timekeepers
     - Alternate timeline
-    - Federation
     - War
-    - Romulan Star Empire
-    - Qo'noS
     - Shuttle
     - Gariman sector
     - Worf
@@ -106,7 +115,6 @@ data:
     - B'Elanna Torres
     - Mother
     - Miral
-    - Klingon
     - Star Trek Online
     - Clone
     - Demon
@@ -115,5 +123,4 @@ data:
     - Es:Boreth
     - Fr:Boreth
     - Nl:Boreth
-    - USS Discovery
     - USS Enterprise (NCC-1701-D)

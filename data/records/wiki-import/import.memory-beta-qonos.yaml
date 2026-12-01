@@ -3,7 +3,7 @@
 id: import.memory-beta-qonos
 type: wiki-import
 title: 'Memory Beta import: Qo''noS'
-summary: Candidate facts from Memory Beta "Qo'noS" (revision 971067), no matching record yet.
+summary: Candidate facts from Memory Beta "Qo'noS" (revision 971067), matched to planet.qonos.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Qo'noS
   revision_id: 971067
   source: source.memory-beta-qonos
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.qonos
+  match: source-link
+  state: merged
+  target: planet.qonos
   era:
     from: 2261
     to: 2410
@@ -45,10 +44,31 @@ data:
     claim: 'Qo''noS location: Klinzhai star system, Qo''noS sector, Omega Leonis sector block, subquadrant 2, the
       galaxy''s Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Klinzhai star system, Qo'noS sector, Omega Leonis sector block, subquadrant 2, the galaxy's Beta Quadrant
     raw: Klinzhai star system, Qo'noS sector, Omega Leonis sector block, subquadrant 2, the galaxy's Beta Quadrant
+  - id: mb-classification
+    claim: 'Qo''noS: class class M planet.'
+    from: infobox:classification
+    field: /class
+    value: class M planet
+    raw: class M planet
+  - id: mb-species
+    claim: Qo'noS is home to Klingons.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.klingon
+    raw: Klingons
   links:
     resolved:
     - org.section-31
+    - org.united-federation-of-planets
+    - planet.earth
+    - region.milky-way-galaxy
+    - species.borg
+    - species.cardassian
+    - species.klingon
     unresolved:
     - Planet
     - Class M planet
@@ -59,11 +79,9 @@ data:
     - Qo'noS sector
     - Omega Leonis sector block
     - Quadrant 2
-    - The galaxy
     - Beta Quadrant
     - Corvix
     - Praxis
-    - Klingon
     - 930 AD
     - First City
     - Homeworld
@@ -77,20 +95,16 @@ data:
     - Oxygen
     - Nitrogen
     - Atmosphere
-    - Earth
     - North America
     - Class M
     - Year
-    - Federation
     - Undine
     - Rear Admiral
     - Tuvok
-    - United Federation of Planets
     - Gothmara
     - Morjod
     - Martok, grandfather of Martok
     - Morjod's Hammer
-    - Borg
     - Elite Command Academy
     - Arhksamm tree
     - En'tach
@@ -121,7 +135,6 @@ data:
     - Alternate reality
     - Bajor
     - Bajoran wormhole
-    - Cardassian
     - Dominion
     - Cardassian Union
     - Jem'Hadar

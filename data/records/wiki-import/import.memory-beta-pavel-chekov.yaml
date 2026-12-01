@@ -3,7 +3,7 @@
 id: import.memory-beta-pavel-chekov
 type: wiki-import
 title: 'Memory Beta import: Pavel Chekov'
-summary: Candidate facts from Memory Beta "Pavel Chekov" (revision 967708), no matching record yet.
+summary: Candidate facts from Memory Beta "Pavel Chekov" (revision 967708), matched to person.pavel-chekov.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Pavel Chekov
   revision_id: 967708
   source: source.memory-beta-pavel-chekov
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.pavel-chekov
+  match: source-link
+  state: merged
+  target: person.pavel-chekov
   era:
     from: 2245
     to: 2298
@@ -58,6 +57,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -102,29 +102,48 @@ data:
   - type: assigned-to
     target: org.starfleet-academy
     note: Previous assignment
+  - type: assigned-to
+    target: org.starfleet-command
+    note: Final assignment
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.carol-marcus
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.leonard-mccoy
     - person.mark-piper
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.saavik
     - person.spock
+    - person.sybok
     - person.vinci-desalle
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.luna
+    - planet.mestiko
     - ship.enterprise-ncc-1701
+    - species.ferengi
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
     unresolved:
     - 6 March
-    - Federation
     - Andrei Chekov
     - Larisa Chekov
     - Nina Popov
     - Kim Chekov
     - Anton Chekov
     - Officer
-    - Starfleet Command
     - Grand admiral
     - Commander
     - Ensign
@@ -133,12 +152,9 @@ data:
     - Chief of security
     - First officer
     - Captain
-    - Hikaru Sulu
     - Commander-in-Chief of the Federation Starfleet
     - Saint Petersburg
     - Russia
-    - Earth
-    - Luna
     - Hockey
     - Minsk
     - Kola Peninsula
@@ -146,24 +162,19 @@ data:
     - Martha Landon
     - Melkot
     - Sylvia (Tombstone)
-    - Klingon
     - Federation Phalanx
     - Novel
     - Uhura's Song
-    - Khan Noonien Singh
     - Augment
-    - Ceti Alpha V
     - Marla McGivers
     - Auxiliary control room
     - Black hole
     - Bridge
     - Lieutenant Commander
-    - Montgomery Scott
     - Lieutenant
     - Planet
     - Modala
     - Doctor
-    - Ferengi
     - Science officer
     - Mariotian sector
     - Harahni
@@ -192,7 +203,6 @@ data:
     - Chief medical officer
     - Johns Hopkins University
     - Sonic disruptor
-    - Romulan
     - Cloaking device
     - Kang
     - Klingon Defense Force
@@ -219,12 +229,8 @@ data:
     - Belle Terre
     - Clark Terrell
     - Halka
-    - Orion
     - Lojur
-    - Mestiko
-    - Gorn
     - Planetoid
-    - Carol Marcus
     - Project Genesis
     - Ceti Alpha VI
     - Genesis Device
@@ -235,7 +241,6 @@ data:
     - Castille
     - Nimbus III
     - Commanding officer
-    - Sybok
     - Protomatter
     - Aegis
     - Gary Seven
@@ -258,13 +263,11 @@ data:
     - Funeral
     - First contact
     - Watraii
-    - Romulan Star Empire
     - Dominion War
     - Admiral
     - Jean-Luc Picard
     - Sensor
     - Christine MacDonald
-    - Saavik
     - Ambassador
     - Ruanek
     - Data

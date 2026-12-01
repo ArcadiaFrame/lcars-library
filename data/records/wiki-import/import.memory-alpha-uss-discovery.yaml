@@ -3,7 +3,7 @@
 id: import.memory-alpha-uss-discovery
 type: wiki-import
 title: 'Memory Alpha import: USS Discovery'
-summary: Candidate facts from Memory Alpha "USS Discovery" (revision 3514142), no matching record yet.
+summary: Candidate facts from Memory Alpha "USS Discovery" (revision 3514142), matched to ship.uss-discovery.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: USS Discovery
   revision_id: 3514142
   source: source.memory-alpha-uss-discovery
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.uss-discovery
+  match: source-link
+  state: merged
+  target: ship.uss-discovery
   era:
     from: 2151
     to: 2384
@@ -61,19 +60,42 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.airiam
+    - person.amanda-grayson
     - person.christopher-pike
+    - person.gabrielle-burnham
+    - person.jonathan-archer
+    - person.katrina-cornwell
     - person.leland
     - person.michael-burnham
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.sylvia-tilly
+    - person.una-chin-riley
+    - planet.betazed
+    - planet.boreth
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.essof-iv
+    - planet.qonos
+    - planet.talos-iv
+    - planet.vulcan
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-shenzhou
+    - species.klingon
+    - species.talosian
     - species.vulcan
     unresolved:
     - Refit
     - NCC
     - Captain
-    - Saru
     - Starship
-    - Federation
     - Time travel
     - Retrofit
     - Sphere (lifeform)
@@ -81,7 +103,6 @@ data:
     - USS Discovery personnel
     - Red Directive
     - Craft
-    - Earth
     - San Francisco Fleet Yards
     - Golden Gate Bridge
     - Galileo Galilei
@@ -89,7 +110,6 @@ data:
     - Science vessel
     - Sister ship
     - Spore drive
-    - Paul Stamets
     - Top secret
     - Breath print
     - Starfleet uniform (late 2230s-2250s)
@@ -103,12 +123,10 @@ data:
     - Specialist
     - Distress call
     - Corvan II
-    - Klingon
     - Star
     - Klingon Bird-of-Prey (mid 23rd century)
     - First officer
     - Admiral
-    - Katrina Cornwell
     - Navigational computer
     - Lieutenant
     - Prisoner of war
@@ -125,25 +143,20 @@ data:
     - Planet
     - Pahvo
     - Pahvan
-    - Sarcophagus
     - Mirror universe
     - Gabriel Lorca
     - Super-mycelial reactor
     - Ambassador
-    - Sarek
     - Starbase 1
     - Au
     - Space station
     - Warp
-    - Qo'noS
     - Terran emperor
     - Veda system
     - Terraform
     - Moon
     - Delta 2
     - Mycelium spore
-    - Philippa Georgiou
-    - Jonathan Archer
     - Senior staff
     - Priority 1 distress call
     - Red burst
@@ -159,10 +172,8 @@ data:
     - Keyla Detmer
     - Donut
     - Dark matter asteroid
-    - Amanda Grayson
     - Computer virus
     - 100,000 years ago
-    - Sylvia Tilly
     - JahSepp
     - Mycelial plane
     - NCIA-93
@@ -172,27 +183,19 @@ data:
     - Ba'ul
     - Vahar'ai
     - Kelpien
-    - Talos IV
-    - Talosian
     - Artificial intelligence
     - Control
     - Threat assessment system
     - Lieutenant Commander
-    - Airiam
     - Section 31 Headquarters
     - Project Daedalus
-    - Essof IV
-    - Gabrielle Burnham
-    - Doctari Alpha
     - Nanotechnology
-    - Boreth
     - Auto-destruct
     - Xahea
     - Queen
     - Me Hani Ika Hali Ka Po
     - Dilithium incubator
     - Landing pod
-    - Una Chin-Riley
     - Treason
     - Starfleet Remembrance Day
     - Hologram Janeway
@@ -216,10 +219,8 @@ data:
     - Su'Kal
     - Dilithium
     - Dark Matter Anomaly
-    - Galactic barrier
     - First contact
     - Species 10-C
-    - Ni'Var
     - United Earth and Titan
     - Rayner
     - Moll
@@ -251,7 +252,6 @@ data:
     - Darem Reymi
     - Starbase J19-Alpha
     - Escape pod
-    - Betazed
     - Nus Braka
     - Omega-47 mine
     - Nahla Ake
@@ -268,3 +268,27 @@ data:
     - Worker bee
     - Shuttlebay
     - DSC 01
+    - DSC 03
+    - DSC 05
+    - DSC 06
+    - DSC 08
+    - DSC 12
+    - DSC 23
+    - DSC 31
+    - Kim-Tara
+    - DSC-02
+    - DSC-03
+    - DSC-04
+    - DSC-09
+    - DSC-21
+    - DSC-44
+    - Halem'nite
+    - Commanding officer
+    - Security chief
+    - Ellen Landry
+    - D. Nhan
+    - Science officer
+    - Linus
+    - Arav
+    - Naya
+    - Conn officer

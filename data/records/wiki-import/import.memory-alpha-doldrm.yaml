@@ -3,7 +3,7 @@
 id: import.memory-alpha-doldrm
 type: wiki-import
 title: 'Memory Alpha import: Dol''drm'
-summary: Candidate facts from Memory Alpha "Dol'drm" (revision 3496391), no matching record yet.
+summary: Candidate facts from Memory Alpha "Dol'drm" (revision 3496391), matched to species.doldrm.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Dol'drm
   revision_id: 3496391
   source: source.memory-alpha-doldrm
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.doldrm
+  match: source-link
+  state: merged
+  target: species.doldrm
   era:
     from: 2262
     to: 2262
@@ -45,6 +44,9 @@ data:
     raw: Alpha Quadrant
   links:
     resolved:
+    - person.cassell
+    - planet.earth
+    - planet.mars
     - species.human
     - system.sol
     unresolved:
@@ -56,12 +58,9 @@ data:
     - Native
     - Planet
     - Distant past
-    - Mars
-    - Earth
     - Valles Marineris
     - Away team
     - Time-travel
-    - Cassell
     - Classified
     - Unnamed Dol'drm
     - USS Enterprise

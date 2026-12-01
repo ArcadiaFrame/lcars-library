@@ -3,7 +3,7 @@
 id: import.memory-beta-saru
 type: wiki-import
 title: 'Memory Beta import: Saru'
-summary: Candidate facts from Memory Beta "Saru" (revision 980877), no matching record yet.
+summary: Candidate facts from Memory Beta "Saru" (revision 980877), matched to person.saru.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Saru
   revision_id: 980877
   source: source.memory-beta-saru
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.saru
+  match: source-link
+  state: merged
+  target: person.saru
   era:
     from: 2152
     to: 2258
@@ -44,6 +43,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet; Kelpien-Ba'ul Alliance, Kaminar High Council
   - id: mb-occupation
@@ -80,17 +80,29 @@ data:
     claim: 'Saru, assignment: XO, USS Discovery.'
     from: infobox:assign
     raw: XO, USS Discovery
+  candidate_relations:
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Previous assignment
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Assignment
   links:
     resolved:
     - award.medal-of-honor
     - event.battle-of-the-binary-stars
     - event.klingon-war
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.katrina-cornwell
+    - person.philippa-georgiou
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     unresolved:
     - Kelpien
-    - Federation
     - Kelpien-Ba'ul Alliance
     - Kaminar High Council
     - Officer
@@ -106,7 +118,6 @@ data:
     - Decade
     - Lieutenant commander
     - Chief science officer
-    - Philippa Georgiou
     - Ba'ul
     - Ba'ul ship
     - Starbase 7
@@ -117,7 +128,6 @@ data:
     - Sirsa III
     - First officer
     - Louvre
-    - Katrina Cornwell
     - Virra
     - Starfleet General Orders and Regulations
     - Red burst
@@ -129,7 +139,6 @@ data:
     - Booker's ship
     - The Burn
     - Senna Tal
-    - United Earth
     - United Earth Defense Force
     - Defense Force ship
     - Diatta Ndoye
@@ -148,10 +157,6 @@ data:
     - Lieutenant
     - Second officer
     - Commanding officer
-    - USS Discovery
-    - USS Shenzhou
     - USS Archimedes (23rd century)
-    - USS Shenzhou (NCC-1227)
     - USS Dorothy Garrod
     - USS Sojourner (32nd century)
-    - USS Discovery (NCC-1031)

@@ -52,22 +52,29 @@ data:
     - event.tycho-iv-2257
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
     - person.garrovick
     - person.james-t-kirk
+    - person.laan-noonien-singh
+    - person.marie-batel
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.sam-kirk
     - person.spock
+    - person.una-chin-riley
+    - planet.cesnar
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.dikironium-cloud-creature
     - species.human
+    - species.romulan
     unresolved:
     - NCC
-    - George Samuel Kirk
-    - Federation
     - Starship
     - San Francisco Fleet Yards
     - California
-    - Earth
     - October
     - Admiral
     - United States Navy
@@ -80,7 +87,6 @@ data:
     - Deep space assignment
     - Graduation
     - Phaser station
-    - Dikironium cloud creature
     - Record tape
     - Phaser
     - Executive officer
@@ -89,7 +95,6 @@ data:
     - George Kirk
     - Fleet Captain
     - Lieutenant Commander
-    - Una Chin-Riley
     - Subspace fissure
     - Quantum uncertainty field
     - V'Rel
@@ -97,7 +102,6 @@ data:
     - Distress call
     - XCV-100
     - Acting captain
-    - Montgomery Scott
     - Chief medical officer
     - Warp nacelle
     - World War III
@@ -106,14 +110,10 @@ data:
     - Vezda
     - Mind meld
     - Synchronicity
-    - Marie Batel
-    - Cesnar
     - Alternate timeline
     - Delta radiation
     - Commander
-    - La'An Noonien-Singh
     - Outpost 4
-    - Romulan
     - Romulan Bird-of-Prey
     - Pincer move
     - Comet
@@ -167,6 +167,5 @@ data:
     - De:USS Farragut (23. Jahrhundert)
     - Fr:USS Farragut
     - Es:USS Farragut (NCC-1647)
-    - United Federation of Planets
     - Bellerophon class
     - USS Republic

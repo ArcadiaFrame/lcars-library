@@ -3,7 +3,7 @@
 id: import.memory-beta-tprynn
 type: wiki-import
 title: 'Memory Beta import: T''Prynn'
-summary: Candidate facts from Memory Beta "T'Prynn" (revision 693656), no matching record yet.
+summary: Candidate facts from Memory Beta "T'Prynn" (revision 693656), matched to person.tprynn.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: T'Prynn
   revision_id: 693656
   source: source.memory-beta-tprynn
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.tprynn
+  match: source-link
+  state: merged
+  target: person.tprynn
   era:
     from: 2191
     to: 2349
@@ -59,6 +58,9 @@ data:
   - id: mb-affiliation
     claim: T'Prynn is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: mb-occupation
     claim: 'T''Prynn''s occupation: Starfleet intelligence officer.'
@@ -92,14 +94,23 @@ data:
     note: Final assignment
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.carol-marcus
+    - person.david-marcus
+    - person.elias-vaughn
     - person.joseph-m-benga
+    - planet.vulcan
+    - species.cardassian
+    - species.klingon
     - species.vulcan
     unresolved:
     - Sivok
     - T'Nel (Healer)
-    - United Federation of Planets
     - Intelligence officer
     - Field operative
     - Lieutenant commander
@@ -108,7 +119,6 @@ data:
     - Katra
     - Mount Seleya
     - Val'reth
-    - Vulcan (planet)
     - Taurus Reach
     - Klingon Empire
     - Tholian Assembly
@@ -121,7 +131,6 @@ data:
     - Anna Sandesjo
     - Ambassador
     - Jetanien
-    - Klingon
     - Imperial Intelligence
     - Lurqal
     - Dr.
@@ -135,7 +144,6 @@ data:
     - Golmira
     - Lieutenant junior grade
     - Serrosel ch'Nayla
-    - Elias Vaughn
     - Special Emissary
     - Raisa Tartovsky
     - Devniad
@@ -143,7 +151,6 @@ data:
     - Ruriko Tenmei
     - Planet
     - Kora II
-    - Cardassian
     - Cren Veruda
     - Artificial intelligence
     - Cardassian Union
@@ -152,15 +159,10 @@ data:
     - Prynn Tenmei
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - Captain
     - Interstellar Coalition
     - ICV Vanik
-    - United Earth
     - Galileo (transport)
-    - Carol Marcus
-    - David Marcus
     - Vanguard (station)
     - De:T'Prynn
     - USS Constellation (NCC-1017)

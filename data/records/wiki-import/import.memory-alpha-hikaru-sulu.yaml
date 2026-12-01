@@ -3,7 +3,7 @@
 id: import.memory-alpha-hikaru-sulu
 type: wiki-import
 title: 'Memory Alpha import: Hikaru Sulu'
-summary: Candidate facts from Memory Alpha "Hikaru Sulu" (revision 3528453), no matching record yet.
+summary: Candidate facts from Memory Alpha "Hikaru Sulu" (revision 3528453), matched to person.hikaru-sulu.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Hikaru Sulu
   revision_id: 3528453
   source: source.memory-alpha-hikaru-sulu
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.hikaru-sulu
+  match: source-link
+  state: merged
+  target: person.hikaru-sulu
   era:
     from: 2265
     to: 2384
@@ -49,6 +48,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -71,26 +71,44 @@ data:
     raw: Active
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.christine-chapel
     - person.eddie-leslie
     - person.gary-mitchell
     - person.james-t-kirk
     - person.john-kyle
     - person.leonard-mccoy
+    - person.pavel-chekov
     - person.richard-daystrom
+    - person.saavik
     - person.spock
+    - person.sybok
+    - person.trelane
+    - planet.earth
+    - planet.luna
+    - planet.qonos
+    - planet.rura-penthe
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.tholian
+    - species.vger
     - species.vulcan
     unresolved:
-    - Federation
     - Captain
     - Commanding officer
     - San Francisco
     - California
-    - Earth
     - Demora Sulu
     - Daughter
     - George Takei
@@ -104,7 +122,6 @@ data:
     - Department head
     - Astrosciences
     - Bridge
-    - Galactic barrier
     - Staff meeting
     - Esper
     - Mathematics
@@ -213,9 +230,7 @@ data:
     - Rogue planet
     - Iron
     - Silica
-    - Trelane
     - Gothos
-    - Gorn
     - Combat officer
     - Third officer
     - Gorn starship
@@ -231,12 +246,10 @@ data:
     - Landru
     - Beta III
     - Ensign
-    - Pavel Chekov
     - Weapons officer
     - Pod plant
     - Spore
     - Omicron Ceti III
-    - Klingon
     - Organia
     - Non-corporeal lifeform
     - Console
@@ -249,7 +262,6 @@ data:
     - Apollo
     - Radiation
     - Apollo's temple
-    - Nomad
     - Planet killer
     - Jack the Ripper
     - Tranquilizer
@@ -279,9 +291,17 @@ data:
     - Medusan
     - Ambassador
     - Kollos
-    - Milky Way Galaxy
     - Larry Marvick
     - Helm console
     - Interphase
-    - Tholian
     - Memorial service
+    - Kalandan outpost
+    - Atmosphere
+    - Geology
+    - Losira
+    - Earthquake
+    - Geologist
+    - Tricorder
+    - Lifeform
+    - Magnetism
+    - Medical tricorder

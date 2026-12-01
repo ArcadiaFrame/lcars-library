@@ -3,7 +3,7 @@
 id: import.memory-alpha-united-earth
 type: wiki-import
 title: 'Memory Alpha import: United Earth'
-summary: Candidate facts from Memory Alpha "United Earth" (revision 3527784), no matching record yet.
+summary: Candidate facts from Memory Alpha "United Earth" (revision 3527784), matched to org.united-earth.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: United Earth
   revision_id: 3527784
   source: source.memory-alpha-united-earth
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.united-earth
+  match: source-link
+  state: merged
+  target: org.united-earth
   era:
     from: 2036
     to: 2268
@@ -41,22 +40,35 @@ data:
     claim: United Earth answers to United Federation of Planets (2161–31st century, 3190–).
     from: infobox:affiliation
     raw: United Federation of Planets (2161–31st century, 3190–)
+  candidate_relations:
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
     - org.section-31
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.malcolm-reed
+    - person.tpol
+    - planet.earth
+    - planet.luna
+    - planet.mars
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.romulan
     - species.vulcan
+    - species.xindi
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Sol Sector
     - Alpha Quadrant
-    - United Federation of Planets
-    - Earth
     - President of United Earth
     - United Earth Military
     - Earth Forces
@@ -68,9 +80,7 @@ data:
     - First Contact
     - The Burn
     - Star system
-    - Luna
     - Lunar Colonies
-    - Mars
     - Martian colonies
     - Asteroid colony
     - Jupiter Station
@@ -78,7 +88,6 @@ data:
     - Gas giant
     - Jupiter
     - Titan
-    - Alpha Centauri
     - Proxima colony
     - Deneva
     - Deneva colony
@@ -87,10 +96,7 @@ data:
     - Vega
     - Vega colony
     - Alternate timeline
-    - Jonathan Archer
     - Xindi weapon
-    - Xindi
-    - T'Pol
     - Earth Cargo Service
     - Boomer
     - Generation
@@ -104,7 +110,6 @@ data:
     - Europa
     - Federation colonies
     - United Earth and Titan
-    - Coalition of Planets
     - Minister
     - Head of state
     - African Confederation
@@ -143,13 +148,10 @@ data:
     - Federation President
     - TOS Season 1
     - Time travel
-    - Romulan
     - Sera
     - Toronto
-    - Federation
     - United Earth Fleet
     - Councilor
-    - Federation Council
     - Ambassador
     - Andorian Empire
     - Paris
@@ -194,4 +196,3 @@ data:
     - Nl:Verenigde Aarde
     - Sr:Уједињена Земља
     - Y class
-    - USS Discovery

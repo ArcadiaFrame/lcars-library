@@ -31,31 +31,36 @@ data:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.amanda-grayson
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.michael-burnham
+    - person.sarek
     - person.spock
+    - planet.boreth
+    - planet.doctari-alpha
+    - planet.essof-iv
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.klingon
     unresolved:
-    - Gabrielle Burnham
     - Sonja Sohn
     - Sonequa Martin-Green
     - Red burst
     - Wing
     - Avian
     - Lifeform
-    - Federation
     - Time travel
     - Red angel suit
     - Daedalus Project
     - Control
     - Temporal arms race
-    - Klingon
     - Mike Burnham
     - Micro-wormhole
     - Time crystal
     - Tachyon
-    - Doctari Alpha
     - East Fork Presbyterian Church
     - Richmond, Indiana
     - Indiana
@@ -69,8 +74,6 @@ data:
     - Helmet
     - Camera
     - Angel
-    - Sarek
-    - Amanda Grayson
     - Logic extremist
     - Nightmare
     - Drawing
@@ -86,12 +89,9 @@ data:
     - Ba'ul
     - Genocide
     - Kelpien
-    - Essof IV
-    - Boreth
     - Me Hani Ika Hali Ka Po
     - Auto-destruct
     - The Enterprise War
     - De:Roter Engel
     - Fr:Ange rouge
-    - USS Discovery
     - USS Hiawatha

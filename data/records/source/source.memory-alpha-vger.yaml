@@ -1,0 +1,72 @@
+id: source.memory-alpha-vger
+type: source
+title: 'Memory Alpha: V''ger'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-vger
+    revision_id: 3480181
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: V'ger
+    url: https://memory-alpha.fandom.com/wiki/V'ger
+    revision_id: 3480181
+    retrieved: '2026-12-01'
+    pageid: 13041
+    timestamp: '2026-06-09T21:46:32Z'
+    categories:
+    - Artificial lifeforms
+    - Non-corporeals
+    redirects_from:
+    - V'Ger
+    - Vejur
+    infobox:
+      template: Sidebar species
+      fields:
+        name: V'ger
+        type: Artificial lifeform (until the 2270s); Non-corporeal lifeform (after the 2270s)
+        planet: Earth
+        planet2: Machine planet
+        language: Binary
+    sections:
+    - Approaching Federation space
+    - Initial contact
+    - Threatening Earth
+    - Making contact
+    - Physical aspects and organization
+    - Structure and layout
+    - The heart of V'ger
+    - Evolution of V'ger
+    - The machine planet
+    - Reprogramming
+    - Sentience
+    - Resolution
+    - Appendices
+    - Background information
+    - Concept and effects development
+    - Spelling of the name
+    - The size controversy
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "V'ger", revision 3480181
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/vger.wiki

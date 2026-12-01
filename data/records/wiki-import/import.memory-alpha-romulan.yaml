@@ -3,7 +3,7 @@
 id: import.memory-alpha-romulan
 type: wiki-import
 title: 'Memory Alpha import: Romulan'
-summary: Candidate facts from Memory Alpha "Romulan" (revision 3522815), no matching record yet.
+summary: Candidate facts from Memory Alpha "Romulan" (revision 3522815), matched to species.romulan.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Romulan
   revision_id: 3522815
   source: source.memory-alpha-romulan
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.romulan
+  match: source-link
+  state: merged
+  target: species.romulan
   era:
     from: 2154
     to: 2399
@@ -47,14 +46,37 @@ data:
     raw: Beta Quadrant
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
     - person.james-t-kirk
     - person.malcolm-reed
+    - person.pavel-chekov
+    - person.q
+    - person.saavik
     - person.spock
+    - person.surak
+    - person.tpol
+    - planet.andoria
+    - planet.earth
+    - planet.qonos
+    - planet.vulcan
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - species.bajoran
+    - species.borg
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.orion
     - species.vulcan
+    - species.xindi
     unresolved:
     - Valdore
     - Humanoid
@@ -69,37 +91,27 @@ data:
     - DeSeve
     - Weyoun 5
     - Planet
-    - Surak
     - Time of Awakening
-    - Romulan Star Empire
     - Major power
-    - Milky Way Galaxy
     - Supernova
     - Romulus (star)
     - Capital planet
     - Romulan Free State
     - Vulcan reunification
-    - Ni'Var
     - Romulan history
     - Arretan
     - DNA
     - Ancient humanoid
     - 4.5 billion years ago
-    - T'Pol
     - Ganmadan
     - Logic
     - Emotion
     - Atomic weapon
     - Remus
-    - Earth
-    - Vulcan High Command
     - Minefield
     - Earth-Romulan War
     - Treaty of Algeron
     - Outpost
-    - Romulan Neutral Zone
-    - Federation
-    - Borg
     - Xenophobic
     - Romulan 23rd commander 001
     - Reman Campaign
@@ -108,7 +120,6 @@ data:
     - Klingon Empire
     - Romulan-Klingon Alliance
     - Khitomer Massacre
-    - Cardassian
     - Embassy
     - Elim Garak
     - Gardener
@@ -134,7 +145,6 @@ data:
     - Zhat Vash
     - Synthetic
     - Attack on Mars
-    - Starfleet Command
     - Château Picard
     - Ban on synthetics
     - Coppelius
@@ -154,7 +164,6 @@ data:
     - Benjamin Sisko
     - Deep Space 9
     - Intendant
-    - Bajoran
     - Vedek
     - Physiology
     - Cousin
@@ -165,15 +174,12 @@ data:
     - Oxygen
     - Cranial ridge
     - Northerner
-    - Pavel Chekov
     - Beverly Crusher
     - Patahk
     - Ribosome
     - Terothka virus
     - Disease
     - Tuvan Syndrome
-    - Klingon
-    - Saavik
     - ENT
     - Michael Sussman
     - Deleted scene
@@ -184,7 +190,6 @@ data:
     - The Doctor
     - Rekar
     - Romulan unk empress 001
-    - Q
     - Praetor
     - Romulan Senate
     - Romulan Continuing Committee
@@ -256,3 +261,20 @@ data:
     - Wah Chang
     - Desilu Productions
     - 10 August
+    - 13 August
+    - TOS Season 2
+    - Romulan Bird-of-Prey
+    - TOS Season 3
+    - Working title
+    - 'Star Trek: The Original Series 365'
+    - Jack Donner
+    - Harve Bennett
+    - Genesis Planet
+    - Audio commentary
+    - DVD
+    - 'Star Trek III: The Search for Spock (Blu-ray)'
+    - Klingon Bird-of-Prey
+    - The Art of Star Trek
+    - Star Trek - Where No One Has Gone Before
+    - TNG Season 1
+    - 'Star Trek: The Next Generation - The Continuing Mission'

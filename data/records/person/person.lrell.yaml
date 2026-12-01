@@ -1,0 +1,137 @@
+id: person.lrell
+type: person
+title: L'Rell
+aliases:
+- L’Rell
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-lrell
+    revision_id: 3420466
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  occupation: Leader of the House of T'Kuvma; Chancellor of the Klingon High Council; Mother of the Klingon Empire;
+    Commander of
+  name:
+    full: L'Rell
+  species:
+  - species.klingon
+facts:
+- id: ma-species
+  claim: L'Rell is Klingon.
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-affiliation
+  claim: L'Rell is affiliated with House of T'Kuvma; House of Mo'Kai.
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-father
+  claim: 'L''Rell, father: An unnamed individual.'
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-mother
+  claim: 'L''Rell, mother: An unnamed individual.'
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-children
+  claim: 'L''Rell, children: Tenavik (son).'
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-relative
+  claim: 'L''Rell, relative: T''Kuvma (kinsman); Ujilli (uncle).'
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: ma-status
+  claim: 'L''Rell: Active (as of 2258).'
+  tags:
+    sources:
+    - source: source.memory-alpha-lrell
+      revision_id: 3420466
+      section: infobox
+- id: mb-species
+  claim: L'Rell is Klingon.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: L'Rell is female.
+  field: /gender
+  value: female
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: L'Rell is affiliated with Klingon Empire, House of T'Kuvma, House of Mo'Kai, Leghbe'lu'wI'.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'L''Rell, children: Tenavik.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'L''Rell, other relatives: T''Kuvma (kinsman) Ujilli (Uncle).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'L''Rell, previous assignment: Battle deck officer.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-lrell
+      revision_id: 982462
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-lrell, import.memory-beta-lrell (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

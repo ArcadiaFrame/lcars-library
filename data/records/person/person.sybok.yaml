@@ -1,0 +1,178 @@
+id: person.sybok
+type: person
+title: Sybok
+aliases:
+- Xaverius
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-sybok
+    revision_id: 3511177
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.vulcan
+  died:
+    year: 2287
+  name:
+    full: Sybok
+facts:
+- id: ma-affiliation
+  claim: Sybok is affiliated with V'tosh ka'tur; Galactic Army of Light.
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: ma-father
+  claim: 'Sybok, father: Sarek.'
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: ma-mother
+  claim: 'Sybok, mother: A Vulcan princess.'
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: ma-sibling
+  claim: 'Sybok, sibling: Spock (half-brother); Michael Burnham (foster sister).'
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: ma-relative
+  claim: 'Sybok, relative: Skon (grandfather); Solkar (great-grandfather); Selek (cousin); (cousin); Sasak (cousin);
+    Cleveland Booker (adoptive brother-in-law); (adoptive nephew).'
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: ma-status
+  claim: 'Sybok: Deceased (as of 2287).'
+  tags:
+    sources:
+    - source: source.memory-alpha-sybok
+      revision_id: 3511177
+      section: infobox
+- id: mb-species
+  claim: Sybok is Vulcan.
+  field: /species
+  value:
+  - species.vulcan
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Sybok was born 2224.
+  field: /born
+  value:
+    year: 2224
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: Sybok died 2287.
+  field: /died
+  value:
+    year: 2287
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Sybok is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Sybok is affiliated with V'tosh ka'tur; Galactic Army of Light.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Sybok, father: Sarek.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Sybok, mother: T''Rea.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Sybok, sibling(s): Spock (half-brother); Michael Burnham (step-sister).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Sybok, other relatives: Skon (paternal grandfather); T''Rama (paternal grandmother); Solkar (great-grandfather);
+    Supek (great-grandfather); Zar (nephew).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-sybok
+      revision_id: 973964
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: sibling-of
+  target: person.spock
+  note: 'wiki sibling: Spock (half-brother); Michael Burnham (foster sister)'
+- type: sibling-of
+  target: person.michael-burnham
+  note: 'wiki sibling: Spock (half-brother); Michael Burnham (foster sister)'
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-sybok, import.memory-beta-sybok (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

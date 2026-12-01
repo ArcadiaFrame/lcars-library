@@ -3,7 +3,7 @@
 id: import.memory-alpha-erica-ortegas
 type: wiki-import
 title: 'Memory Alpha import: Erica Ortegas'
-summary: Candidate facts from Memory Alpha "Erica Ortegas" (revision 3525660), no matching record yet.
+summary: Candidate facts from Memory Alpha "Erica Ortegas" (revision 3525660), matched to person.erica-ortegas.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Erica Ortegas
   revision_id: 3525660
   source: source.memory-alpha-erica-ortegas
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.erica-ortegas
+  match: source-link
+  state: merged
+  target: person.erica-ortegas
   era:
     from: 2233
     to: 2266
@@ -48,6 +47,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -78,26 +78,46 @@ data:
     raw: Active
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.christine-chapel
     - person.christopher-pike
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.roger-korby
     - person.spock
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.earth
+    - planet.kenfori
+    - planet.mars
+    - planet.parnassus-beta
+    - planet.rigel-vii
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.rodaxian
+    - species.romulan
     - species.vulcan
     unresolved:
-    - Federation
     - Captain
     - Flight instructor
     - May
     - Barranquilla
     - Colombia
-    - Earth
     - Unnamed Humans (23rd century)
     - Fabola Ortegas
     - Beto Ortegas
@@ -119,54 +139,39 @@ data:
     - Orders of Magnitude (episode)
     - Alpha shift
     - Quarters
-    - Una Chin-Riley
-    - La'An Noonien-Singh
     - Away mission
     - Shepherd ship
     - M'hanit
-    - Gorn
     - Finibus III
     - Brown dwarf
     - Black hole
     - Gravitational redshift
     - Starbase 1
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Adya
     - Cajitar IV
-    - Rigel VII
     - Main computer
     - Asteroid
     - Gorn attack ship
-    - Parnassus Beta
     - Test pilot
     - Gorn destroyer
     - Gorn hunter ship
     - Post-traumatic stress disorder
     - Federation Day
-    - Roger Korby
-    - Trelane
     - Insubordination
-    - Kenfori
-    - Klingon
     - Klingon raider
     - Duty roster
     - Chain of command
     - Neutron star
     - Gamma ray burst
-    - Montgomery Scott
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Cretaceous
     - Dinosaur
     - Dol'drm colony ship
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Dendru
     - Dragon bomb
     - Paper
@@ -178,17 +183,12 @@ data:
     - Poker
     - Mission
     - Probe
-    - Bradward Boimler
     - USS Athena commemoration wall
     - Lirpa
     - Alternate timeline
-    - Romulan
     - Romulan Bird-of-Prey
     - Earth Outpost Station
-    - Khan Noonien Singh
     - Sera
-    - United Earth
-    - Romulan Star Empire
     - United Earth Fleet
     - Navigation console
     - José Ortegas

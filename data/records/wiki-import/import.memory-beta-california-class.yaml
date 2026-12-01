@@ -19,7 +19,7 @@ data:
   page: California class
   revision_id: 982385
   source: source.memory-beta-california-class
-  match: title
+  match: source-link
   state: pending
   target: class.california
   era:
@@ -33,9 +33,10 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - planet.earth
     - species.human
     unresolved:
-    - Federation
     - Khitomer Alliance
     - Grand Eternal Matrix of Lore
     - Lore Universe
@@ -52,7 +53,6 @@ data:
     - State
     - California
     - Planet
-    - Earth
     - Hull
     - Saucer section
     - Nacelle pylon

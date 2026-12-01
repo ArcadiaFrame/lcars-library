@@ -1,0 +1,173 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Kzinti", revision 3523776. https://memory-alpha.fandom.com/wiki/Kzinti?oldid=3523776
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+{{Sidebar species
+| logo = Kzinti logo.svg
+| image = Chuft-Captain.jpg
+| alt = Chuft Captain, a male Kzinti in 2269
+| caption = [[Chuft-Captain]], a [[male]] Kzinti in [[2269]]
+| type = [[Humanoid]]
+| planet = [[Kzin]]
+| quadrant = [[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]
+}}
+{{Aquote|If we are captured, the [[Highest of Kzin]] will repudiate us. But if we succeed, you are [[meat]] for our [[table]]s!|[[Chuft-Captain]]|2269|The Slaver Weapon}}
+The '''Kzinti''' were a [[species]] of aggressive, [[cat]]-like [[humanoid]]s [[Homeworld|native to]] the [[planet]] [[Kzin]].
+
+== History ==
+In the late [[21st century]], the Kzinti fought [[Kzinti Wars|four wars]] against [[Human]]kind, and lost all of them. In the course of these [[conflicts]], some Kzinti [[taste]]d Human [[meat]]. ({{TAS|The Slaver Weapon}})
+
+{{bginfo|In [[Larry Niven]]'s original short story, "[[The Soft Weapon]]", from which the Kzinti were adapted into ''[[Star Trek]]'', the first such war was fought with [[sublight]] vessels, and the Kzinti could only be defeated thanks to [[Earth]] acquiring technology that enabled [[speed of light|faster-than-light]] travel. However, {{film|8}} establishes that Earth's [[first contact|first recognized encounter]] with [[alien|extraterrestrial]]s occurred immediately after [[Zefram Cochrane]]'s first manned [[warp drive|warp]] flight in [[2063]], and {{VOY|Friendship One}} establishes that [[Friendship 1|the titular probe]] was launched in [[2067]] with Humans still having "no idea" what threats lay in space, so the Kzinti would not seem to have been known to them before that point.|In "The Slaver Weapon", [[Hikaru Sulu]] simply states that the last war between Kzinti and Humans "was [[2069|two hundred years ago]]" from the standpoint of [[2269]].}}
+
+In 2269, [[Dr.]] [[Stavos Keniclius 5|Keniclius 5]] cited the need to subdue the depredations of hostile species including the Kzinti as his justification for planning to create a "[[master race]]" consisting of an [[army]] of giant [[Spock]] [[clone]]s. ({{TAS|The Infinite Vulcan}})
+
+''Among the members of the [[Elysian Ruling Council|Ruling Council]] in the [[alternate universe|pocket universe]] of [[Elysia]] were [[Kzin Elysian councilor|Kzinti]].'' ({{TAS|The Time Trap}})
+
+Later in 2269, Kzinti [[archaeologist]]s discovered two [[Slaver]] [[stasis box]]es on Kzin. One of these boxes was turned over to [[Starfleet]]. The Kzinti kept the other for themselves, only to find it empty. With the secret support of the [[Kzinti government]], a plan was devised to reacquire the former box from Starfleet's custody, one which would be disavowed by the [[Highest of Kzin]] in the event of its failure.
+
+{{bginfo|By this time, the Kzinti government was bound by the [[Treaty of Sirius]] which forbade them all [[weapon]]s apart from [[Kzinti police vessel|police vessels]].}}
+
+[[File:Kzinti ambush 2.jpg|thumb|left|Kzinti privateers ambush the crew of the ''Copernicus'' in the Beta Lyrae system, using illegal phasers]]
+On [[stardate]] 4187.3, as the {{USS|Enterprise|NCC-1701}}'s [[shuttlecraft]] ''{{dis|Copernicus|2269}}'' was transporting the box to [[Starbase 25]], a group of Kzinti [[privateer]]s, led by Chuft-Captain and operating from an ostensibly stolen police vessel, the ''[[Traitor's Claw]]'', lured the [[shuttle]] to a [[Beta Lyrae system planets 001|small, ice-bound world]] in the [[Beta Lyrae system]], using the empty box as bait. In [[Crime|illegal possession]] of [[phaser]]s, the privateers ambushed the shuttle's [[crew]] of three Starfleet [[officer]]s, imprisoning them in a [[police web]] and confiscating the unopened box in hopes of finding within it a weapon.
+
+[[File:Kzinti investigate Slaver weapon.jpg|thumb|Kzinti investigate the Slaver weapon]]
+The Kzinti indeed found a [[Slaver weapon]] among the box's contents, but were initially frustrated and confused by its variable functions. In testing one of its settings, the privateers unwittingly nullified the effect of their own police web, allowing [[Commander]] Spock and [[Lieutenant]] Hikaru Sulu to escape with the weapon. Chuft-Captain was wounded by Spock in the process, and thus humiliated.
+
+The Kzinti offered a bargain in which they would trade the life of their remaining prisoner, Lieutenant [[Nyota Uhura|Uhura]], for the return of the weapon, on the condition that Spock allow Chuft-Captain to regain his [[honor]] by facing him in personal combat. Although the Starfeet officers refused this offer, the Kzinti nevertheless managed to recapture them and the weapon when the pair inadvertently unlocked the device's most powerful setting and were rendered unconscious by the resulting shockwave.
+
+[[File:Traitors Claw damaged.jpg|thumb|left|The ''Traitor's Claw'' disabled, her crew killed]]
+Ultimately, the privateers were undone in their efforts to use the weapon themselves by its own reasoning intelligence. Determining itself to have fallen into enemy hands, the weapon tricked the Kzinti into engaging a [[self-destruct]] mechanism, [[kill]]ing the privateers and severely damaging their vessel by generating a disruptor field. ({{TAS|The Slaver Weapon}})
+
+[[File:Taylor (Ensign).jpg|thumb|Kzinti Starfleet officer]]
+At least one Kzinti, an [[Ensign]] {{dis|Taylor|Ensign}}, served in [[Starfleet]] by [[2381]]. Unlike his species brethren, this Kzinti made a point of maintaining a good Human-like posture to seem more commanding, such as standing up straight. ({{LD|Mugato, Gumato|An Embarrassment Of Dooplers|The Spy Humongous|First First Contact|The Stars At Night}}) 
+
+In [[2399]], the Kzinti were said to be "causing a little trouble" around [[Nepenthe]]. This was part of the reason that the home of [[William T. Riker]] and [[Deanna Troi]] was outfitted with [[shields]] and the ability to perform [[perimeter scan]]s. ({{PIC|Nepenthe}})
+
+== Physiology ==
+[[File:Kzin Elysian councilor.jpg|thumb|left|A Kzinti on the Elysian Ruling Council]]
+Kzinti were [[biped]]al digitigrade felines with orange [[fur]], yellow [[eye]]s, pronounced [[fang]]s, webbed [[ear]]s, four-[[finger]]ed hands, and long tails. [[Male]]s stood over two [[meter]]s tall, with broad hunching shoulders and comparatively slender waists and limbs. Their internal [[anatomy]] included [[rib]]s with vertical bracing and multiple [[heart]]s. They breathed in [[atmosphere]]s similar to those of Humans and [[Vulcan]]s. As carnivores, they were acutely averse to the [[eating|consumption]] of [[plant]]s. Their physical attributes made them powerful combatants; Spock estimated his chances of defeating Chuft-Captain in single combat to be no better than sixteen to one.
+
+[[File:Kzinti telepath.jpg|thumb|Kzinti Telepath]]
+Some male Kzinti were capable of [[telepathy|reading minds]]; the effort required was taxing and took time to recover from, often leaving such individuals [[emotion|unhappy]] and neurotic. There was no sure way to guard one's thoughts from such a telepath, but the experience could be made especially unappealing for the telepath by the subject concentrating intently on images which Kzinti considered distasteful or [[alien]], such as eating a raw [[vegetable]]. They are generally treated poorly by other Kzinti and are considered "a necessary evil" at best.({{TAS|The Slaver Weapon}})
+
+== Culture ==
+The Kzinti were an aggressive, [[carnivore|carnivorous]] race, who were disdainful of [[Herbivore|herbivorous]] species such as Vulcans, and with only marginally more respect for [[Omnivore|omnivorous]] ones such as Humans. Kzinti [[female]]s were considered "dumb [[animal]]s" without intelligence, and Kzinti males were thus predisposed to underestimate females of other species.
+
+Kzinti placed great importance on individual honor, being obliged to seek personal revenge upon an attacker before calling for help. To be defeated or wounded and left alive was considered by them the ultimate insult, which could only be remedied by single combat to the death.
+
+The Kzinti had [[superstition|superstitious]] [[mythology|legends]] about weapons being haunted by their deceased owners, of which some were frightened.
+
+The Kzinti government was led by the Highest of Kzin. They had police vessels and related equipment for the enforcing of [[law]]s, but were disallowed all other weapons by the Treaty of Sirius, yet sought ways of circumventing this and rearming. Other pursuits in which Kzinti engaged included [[archaeology]] and [[astronomy]]. ({{TAS|The Slaver Weapon}})
+{{bginfo|In Larry Niven's ''{{w|Known Space}}'' works, the Kzinti government is known as the Patriarchy. [[Geoffrey Mandel]] included an oblique reference to the Kzinti in his ''[[Star Trek: Star Charts]]'' book under that name.|Kzinti cultural naming conventions were not explicitly discussed in "The Slaver Weapon", but the naming conventions of the characters in the episode corresponded with Niven's descriptions of them in various stories. According to Niven, the Kzinti are not named at birth; they must earn their names through valorous deeds, typically ones that advance the interests of the Patriarchy. Unnamed Kzinti have lower status, and are referred to by the name of their profession, as was [[Kzinti Telepath|Telepath]]. Single-named Kzinti have distinguished themselves in some manner. A Kzin who has distinguished himself somewhat, but not sufficiently for a full name, might be awarded a “partial name”, which was a name combined with a profession as a suffix—such a one was [[Chuft-Captain]]. Kzinti can accumulate multiple names if they continue to perform valorously. ''{{el|larryniven.net/kzin/culture.shtml}}''}}
+
+== People ==
+;Named
+* [[Chuft-Captain]]
+* [[Kzinti Flyer|Flyer]]
+* {{dis|Taylor|Ensign}}
+* [[Kzinti Telepath|Telepath]]
+
+;Unnamed
+* [[Kzinti unnamed 000|Unnamed Kzinti]]
+
+== Appendices ==
+=== See also ===
+* [[Caitian]]
+* [[Nimbus III feline dancer 001|Cat Woman]]
+* [[Worene's species]]
+
+=== Appearances ===
+<div class="appear">
+* {{TAS}}
+** {{e|The Time Trap}} ([[TAS Season 1|Season 1]])
+** {{e|The Slaver Weapon}}
+* {{LD}}
+** {{e|Mugato, Gumato}} ([[LD Season 2|Season 2]])
+** {{e|An Embarrassment Of Dooplers}}
+** {{e|The Spy Humongous}}
+** {{e|I, Excretus}}
+** {{e|First First Contact}}
+** {{e|Crisis Point 2: Paradoxus}} {{small|([[hologram]])}} ([[LD Season 3|Season 3]])
+** {{e|The Stars At Night}}
+** {{e|Twovix}} ([[LD Season 4|Season 4]])
+** {{e|In the Cradle of Vexilon}}
+** {{e|Empathological Fallacies}}
+** {{e|Old Friends, New Planets}}
+</div>
+
+=== Background information ===
+The Kzinti species, unlike other alien antagonists in ''[[Star Trek]]'', was not originally created for the franchise. Instead, they were developed by science fiction author [[Larry Niven]] as part of his {{wt|Known Space}} universe. The Kzinti first appeared in Niven's short story "The Warriors," published in {{y|1966}}. This predates their introduction to ''Star Trek'' by several years, as they made their on-screen debut in {{s|TAS}} in {{y|1973}}. This unique origin sets the Kzinti apart from most other alien species in the ''Star Trek'' universe, as they were integrated into the franchise rather than being created specifically for it. In 1988, Niven's shared-world project, ''The Man-Kzin Wars'', had the first of eventually 15 volumes of short stories published, with 76 of them being written by writers hand-picked by Niven. {{el|news.larryniven.net/biblio/main.asp}}
+
+After reading Larry Niven's story "[[The Soft Weapon]]" and thinking it would be a good fit for ''Star Trek'', [[D.C. Fontana]] recommended it to [[Gene Roddenberry]], who agreed. Niven was then invited to adapt his own story into "The Slaver Weapon". According to Fontana, the pink coloration of the Kzinti uniforms and ship in the episode was a result of Director [[Hal Sutherland]] being [[color blind]], and thus unable to discern them as anything but shades of gray. {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}}  However, storyboard artist/character designer [[Bob Kline]] laid the blame on color director [[Ervin Kaplan]]. "''Pink equals Irv Kaplan,''" shared Kline... "''Irv was in charge of ink and paint, coloring the various characters and props (and he would do it himself in his office, he would sit down with a cel and paint it). He was also referred to by many people there as the purple and green guy. You'll see it in a lot of scenes, purple and green used together &ndash; that was one of his preferences. He made dragons red, the Kzintis' costumes pink. It was all Irv Kaplan's call. He wasn't listening to anyone else when he picked colors or anything.''" ("[[Star Trek: The Official Guide to the Animated Series]]", p. 26)
+
+In Niven's original work, the term "Kzin" was used to refer to the characters individually in the singular form, while "Kzinti" was used for the plural and adjectival forms. As such, the Elysian councilor was identified by the singular term "Kzin" in the {{el|knowitalljoe.com/11007-2/|final draft script and storyboards}} for "The Time Trap". Likewise, "Kzin" was also used in the first and final draft scripts of "The Slaver Weapon". While this reflected Niven's intended usage, the singular term was ultimately never used onscreen because the characters were always referred to in the plural in dialogue.
+
+In a {{el|danhausertrek.com/AnimatedSeries/MRessBio.html|biography}} of [[M'Ress]] made available through [[Lincoln Enterprises]] in {{y|1974}}, it was stated that Kzinti and [[Caitian]]s shared common roots, having long ago split and developed into separate civilizations in much the same manner as Vulcans and [[Romulan]]s. ''[[The Worlds of the Federation]]'' by [[Lora Johnson]] further posited that Caitians were descended from an ancient Kzinti colony.
+
+Their homeworld of Kzin was subtly included on a [[Federation star charts|star chart]] created by [[Mike Okuda]] that was displayed at Starfleet Headquarters in {{TNG|Conspiracy}}, and which made occasional appearances thereafter in that series, in [[James T. Kirk|Kirk]]'s quarters in {{film|6}}, and in the classroom on {{s|DS9}}.
+
+[[File:Linda Fetters, Cat Dancer 2.jpg|left|thumb|Linda Fetters as the "Cat Dancer"]]
+It has often been reported, including by [[User:Therin of Andor|Ian McLean]], that the "[[Nimbus III feline dancer 001|Cat Dancer]]" played by [[Linda Fetters]] in {{film|5}} was jokingly referred to by some backstage source or sources in connection with the film as a "Kzinrrett". {{el|andorfiles.blogspot.com/2009/10/toon-trek.html}} In Larry Niven's ''Known Space'' works, ''Kzinrret'' (plural ''Kzinrretti'') is a term that refers to Kzinti females. Fetters has stated that she herself was unaware of being called this. {{twitter|mighty_mim/status/769434432000315393}}
+
+[[Robert Hewitt Wolfe]] has said that in naming the [[Tzenkethi]], a species first mentioned in {{DS9|The Adversary}}, he may have combined the name "Kzinti" with that of "{{el|glorantha.com/docs/tsankth/|Tsankth}}", a deity of piracy in the ''Glorantha'' role-playing games. However, Wolfe noted that he could not remember whether he was making an intentional homage to Larry Niven in doing so, and also that he did not imagine the Tzenkethi as [[felinoid]], instead picturing them as "''more like the Hakazit ''[from Jack Chalker's ''Well World'' series]'' ...heavily armored lizard things.''" {{el|exisle.net/mb/index.php?/topic/42306-ds9-question-for-robert-hewitt-wolfe/}}
+
+[[File:Jimmy Diggs and Kzinti Warrior.jpg|thumb|Jimmy Diggs with a maquette of a proposed Kzinti redesign]]
+[[Jimmy Diggs]], who contributed a number of stories to both ''Star Trek: Deep Space Nine'' and {{s|VOY}} (and was a friend of Larry Niven's), was a long-time proponent of the Kzinti returning to ''Star Trek''. He made his first pitch for this in {{y|1994}}, as an intern on {{s|TNG}}. In the following years, he pitched ideas for Kzinti-involved stories so persistently that [[Brannon Braga]] came to refer to them as "Jimmy Diggs' Crazy Cats". {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}}
+
+Diggs even penned a screenplay for a proposed feature length [[CGI]]-animated film entitled ''[[Undeveloped Star Trek projects#Star Trek: The Lions of the Night|Star Trek: The Lions of the Night]]'', which was to involve Captain Sulu, Uhura, [[Pavel Chekov|Chekov]], and the {{USS|Enterprise|NCC-1701-B|-B}} facing a Kzinti invasion. For the purposes of pitching this project, Diggs commissioned {{el|courtjones.com/house of diggs3.html|concept art}} by Court Jones, including a design for a Kzin cruiser called the ''Dark Stalker''. The project had the support of [[George Takei]], [[Nichelle Nichols]], [[D.C. Fontana]], and [[Majel Barrett-Roddenberry]], but ultimately failed to capture the interest of [[Paramount Pictures]]. {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}}
+
+[[File:Kzinti vessel c2150s.jpg|thumb|left|A proposed design for a [[22nd century]] Kzinti vessel]]
+Undeterred in his fascination with the Kzinti, Diggs later adapted a story idea originated by Neal and Jana Hallford into a teleplay entitled "Kilkenny Cats", which [[André Bormanis]] arranged to have Diggs pitch to [[Manny Coto]] for a potential fifth season of {{s|ENT}}. The story was to involve a Kzin juvenile being brought on board {{EnterpriseNX}}, and the design of the ''Dark Stalker'' was revised by Josh Finney to fit the [[22nd century]] setting of ENT, incorporating elements resembling components of [[World War II]]-era sea and aircraft per Diggs' instruction. {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}} Finney created a rough {{el|glitchwerk.com/gallery/startrek.htm|CGI rendering}} of the vessel for use in pitching the episode. The revised design bears some similarities in its overall arrangement and coloration to {{el|starfleetstore.com/kzinti-c-12 28/|Kzinti spacecraft}} from the ''[[Star Fleet Universe]]'' (see "Apocrypha" below).
+
+Jimmy Diggs also created a thirty-five-page "Guide To Using The Kzinti In ''Star Trek''", which he distributed to those whom he described as "key people in the ''Star Trek'' and ''Man-Kzin Wars'' franchises," including André Bormanis, Brannon Braga, Manny Coto, D.C. Fontana, Larry Niven, [[Michael Okuda]], Jim Baen, and others. This guide included Diggs' ideas of how Kzinti history and culture should fit within the ''Star Trek'' universe. {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}}
+
+Following Jimmy Diggs' pitch, Manny Coto promised to fight for the reintroduction of the Kzinti on the show, and was so impressed with a Clint Burgin-sculpted maquette of Diggs' proposed redesign for the species that he kept it in his office. However, the series was ultimately canceled after its fourth season. {{el|gordonwaynewatts.com/StarTrek/STP2_eMag_005.pdf}} 
+
+Diggs subsequently sought to re-adapt "Kilkenny Cats" as an installment of the [[fan film]] series ''[[w:c:stexpanded:Star Trek: Phase II|Star Trek: Phase II]]'' &ndash; substituting, by legal necessity, a similar species for the Kzinti &ndash; but even that effort was eventually shelved. {{el|trekbbs.com/threads/nv-p2-why-was-kilkenny-cats-shelved.274632/#post-11209231}}
+
+When asked how the Kzinti reference in the {{s|PIC}} {{e|Nepenthe}} came to be, [[Michael Chabon]] responded by saying:
+
+<blockquote>
+"I sent a fan email to Larry Niven &ndash; one of the writers whose work inspired me to want to become a writer, as a kid &ndash; and asked his permission to include a reference to his battle-and-honor obsessed Kzinti, who as you know crossed over in one episode of TAS &ndash; blowing my ten-year-old, Niven-and-Trek obsessed mind &ndash; and also, I've always suspected, helped inspire TNG's reinvention of the Klingons. Mr. Niven very graciously said that would be okay." {{el|trekbbs.com/threads/star-trek-picard-the-last-best-hope-by-una-mccormack-review-thread.302877/page-19}}
+</blockquote>
+
+=== Apocrypha ===
+==== Kzinti in novels ====
+''[[Star Trek Log 5]]'', by [[Alan Dean Foster]], begins with a {{dis|flashback|story device}} scene of M'Ress' career in Starfleet. Among one of the events is her time as a junior [[communications officer]] aboard the {{USS|Hood|NCC-1703}}; the starship was attacked by a Kzin cruiser, killing all of the bridge crew, including the [[chief engineer]], and crippling several systems, including [[engine]]s and [[communications]]. M'Ress, who speaks little Kzinti, volunteers to beam over to the cruiser, which was disabled in a counterattack. The Kzinti are sending a [[distress call]] to their homebase, which needs to be cut off, and M'Ress' plan is to recode it to send a distress call from her own crew to a [[Federation]] [[starbase]]. Her actions result in a promotion to lieutenant after just two years of service and her transfer to the ''Enterprise''. The battle was mentioned in M'Ress' biography by Lincoln Enterprises, where it was stated, "''She entered Starfleet just three years ago,''" placing the event in [[2266]].
+
+The [[novels|novelization]] of {{e|The Time Trap}} (in ''[[Star Trek Log 4]]'') also mentions Kzinti, when [[James T. Kirk|Kirk]] ponders about the [[Edoan]]s' ongoing neutrality despite the warlike [[Klingon]]s, Romulans, and Kzinti nearby.
+
+[[Pocket TOS]] novel ''{{dis|Ishmael|novel}}'', by [[Barbara Hambly]], additionally references the Kzinti. In the book, Maria Kellog, the [[commanding officer]] of a [[Starbase 12|particular starbase]], is established as having served as chief engineer of the {{USS|Republic}}. She was one of six Human crewmembers aboard that craft; the rest were [[Orion]]s, Kzinti, and Trisk. (Chapter 7, ''Ishmael'') Later, Kellogg and Kirk pass two Kzinti in the starbase's [[corridor]]s, and Kellogg greets them in their native tongue. (Chapter 13, ''Ishmael'')
+
+==== Kzinti in the ''Star Fleet Universe'' ====
+[[File:Kzintiportrait.jpg|thumb|The ''Star Fleet Universe'' Kzinti have cat ears, no tails, and an "s" at the end of their plural species name]]
+The Kzinti race in the ''[[Star Fleet Universe]]'' &ndash; which has traits setting them apart from the Kzin of Larry Niven's works &ndash; has fought wars with all of their neighbors, the Federation, the [[Klingon Empire]] and their perennial nemesis, the Lyran Star Empire. They are long-standing allies &ndash; or more accurately, co-belligerents &ndash; of the Hydran Kingdoms.
+
+The Kzinti Hegemony eventually formed a tentative accord with the Federation, and allied with them in the General War, but they have been involved in major wars with the Klingons and Lyrans, such as the Four Powers War and the General War itself, in which a substantial region of their territory was occupied by their Coalition enemies and two full-scale assaults were made on the Kzinti homeworld of Kzintai.
+
+Eventually, with Federation assistance, they forced the Coalition forces from their territory, but after the war ended, they were involved in a civil war as a disgruntled faction &ndash; which had been opposed to the Hegemony's ruling patriarch, sought refuge, developed a power base in the WYN Cluster, and launched an attempted ''[[coup]]'' of the Hegemony itself in the WYN War of Return.
+
+Also, in a fictional variant of the ''Star Fleet Universe'' as represented in the [[games]] ''[[Star Trek: Starfleet Command II: Empires at War]]'' and ''[[Star Trek: Starfleet Command - Orion Pirates]]'' from [[Taldren]], the Kzinti were renamed and re-interpreted as the more canine Mirak.
+
+==== Other appearances ====
+The Kzinti also made brief appearances in the {{d|1|March|1982}} to {{d|17|July|1982}} {{dis|Star Trek Comic Strip|US|''Star Trek'' newspaper comic strip}} ''[[The Wristwatch Plantation]]'', by [[Sharman DiVono]] and Larry Niven, with art by [[Ron Harris]]. The story involved Kzinti starting an invasion in the [[2270s]]. The authors considered publishing the story as a novel or {{comic}}. {{el|well.com/~sjroby/lostbooks.html#81wp}} However, this did not happen.
+
+According to ''[[Who's Who in Star Trek 2]]'', the USS ''Hood'' (NCC-1703) stopped a proposed invasion of Federation space by the Kzin.
+
+The Ferasan playable species in the Klingon Faction in ''[[Star Trek Online]]'' are stand-ins for the Kzinti in that game. Due to legal issues, the developers could not obtain the rights from Larry Niven to use the species in the game. As previously mentioned in the "biography of M'Ress" concerning the Kzinti, background information in the game reveals that the Ferasans and the Caitians were originally one single species. However, violent disagreements about how to employ genetic engineering forced the Caitians to relocate to another planet, Cait. Unlike Kzinti, Ferasan females are fully sentient.
+
+=== External links ===
+* {{el|larryniven.net/kzin/overview.shtml|Kzin|larryniven.net/|LarryNiven.net}}
+* {{mbeta}}
+* {{wikipedia|Kzin}}
+* {{el|oinc.net/knownspace/enc/|Encyclopedia of Known Space|oinc.net|Oinc.net}}
+* {{el|taldren.com/sfc2/gameplay/racesMirak1.html|Mirak race|taldren.com/sfc2.html|Taldren.com}}
+* {{STOwiki|Ferasan}}
+
+[[de:Kzinti]]
+[[fr:Kzinti]]
+[[ja:クジンティ]]
+
+[[Category:Species]]
+[[Category:Felines]]
+[[Category:Telepathic species]]

@@ -3,7 +3,7 @@
 id: import.memory-beta-kaylar
 type: wiki-import
 title: 'Memory Beta import: Kaylar'
-summary: Candidate facts from Memory Beta "Kaylar" (revision 972405), no matching record yet.
+summary: Candidate facts from Memory Beta "Kaylar" (revision 972405), matched to species.kalar.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Kaylar
   revision_id: 972405
   source: source.memory-beta-kaylar
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.kaylar
+  match: source-link
+  state: merged
+  target: species.kalar
   era:
     from: 2254
     to: 2368
@@ -38,11 +37,14 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - planet.rigel-vii
     - ship.enterprise-ncc-1701
+    - species.orion
+    - species.talosian
     unresolved:
     - Humanoid
-    - Rigel VII
     - Richter Scale of Culture
     - Aton
     - Energy weapon
@@ -52,25 +54,21 @@ data:
     - Captain
     - Yeoman
     - Zac Nguyen
-    - Talosian
     - Vina
     - First contact
     - Warp drive
     - Areen
     - Rigelian (beaded)
-    - Federation
     - Votar VII
     - Contract
     - Dam
     - Worf
     - Rigellian (humanoid)
-    - United Federation of Planets
     - Kaylar legions
     - Zemtar fortress
     - Coup
     - Prime Directive
     - Rigel system
-    - Orion
     - Thakolarivaj
     - SNW
     - USS Enterprise (NCC-1701-D)

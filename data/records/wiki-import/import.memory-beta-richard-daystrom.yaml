@@ -19,7 +19,7 @@ data:
   page: Richard Daystrom
   revision_id: 789649
   source: source.memory-beta-richard-daystrom
-  match: title
+  match: source-link
   state: pending
   target: person.richard-daystrom
   era:
@@ -49,6 +49,9 @@ data:
   - id: mb-affiliation
     claim: Richard Daystrom is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: mb-occupation
     claim: 'Richard Daystrom''s occupation: scientist.'
@@ -68,6 +71,9 @@ data:
     resolved:
     - class.constitution
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.elias-vaughn
     - ship.enterprise-ncc-1701
     - species.human
     - species.vulcan
@@ -75,7 +81,6 @@ data:
     - Göteborg
     - Sweden
     - European Alliance
-    - United Federation of Planets
     - Randall L. Daystrom
     - Richard Daystrom II
     - Foot
@@ -95,7 +100,6 @@ data:
     - Artificial intelligence
     - M-5 computer
     - Starship
-    - Starfleet Command
     - Freighter
     - SS Woden
     - War game
@@ -106,7 +110,6 @@ data:
     - Kazanga
     - Noonien Soong
     - Cren Veruda
-    - Elias Vaughn
     - Principles of Robotics
     - Cadet
     - Starfleet Academy courses

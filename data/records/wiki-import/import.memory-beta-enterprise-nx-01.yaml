@@ -3,7 +3,7 @@
 id: import.memory-beta-enterprise-nx-01
 type: wiki-import
 title: 'Memory Beta import: Enterprise (NX-01)'
-summary: Candidate facts from Memory Beta "Enterprise (NX-01)" (revision 881720), no matching record yet.
+summary: Candidate facts from Memory Beta "Enterprise (NX-01)" (revision 881720), matched to ship.enterprise-nx-01.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Enterprise (NX-01)
   revision_id: 881720
   source: source.memory-beta-enterprise-nx-01
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.enterprise-nx-01
+  match: source-link
+  state: merged
+  target: ship.enterprise-nx-01
   era:
     from: 2151
     to: 2380
@@ -58,19 +57,28 @@ data:
     resolved:
     - class.constitution
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.charles-tucker-iii
+    - person.jonathan-archer
     - person.malcolm-reed
+    - person.phlox
+    - person.tpol
+    - planet.earth
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - species.klingon
+    - species.romulan
+    - species.xindi
     unresolved:
     - Mirror universe
-    - United Earth
-    - Jonathan Archer
     - 16 April
     - Starship
     - Prototype
     - Cruiser
     - CO
     - Captain
-    - United Federation of Planets
     - Tractor beam
     - Technology
     - Henry Archer
@@ -80,12 +88,8 @@ data:
     - Daedalus (ship)
     - April
     - Klaang
-    - Klingon
     - Homeworld
-    - Qo'noS
     - Suliban Cabal
-    - T'Pol
-    - Charles Tucker III
     - Denari (planet)
     - Humanoid
     - Gravitic mine
@@ -112,19 +116,15 @@ data:
     - Refit
     - Spacedock
     - Secondary hull
-    - Xindi
     - Deflector dish
     - ST
     - Calendar
     - Earth-Romulan War
     - Battle of Cheron
-    - Romulan
     - Smithsonian Institution
     - Beckett Mariner
-    - Brad Boimler
     - Deanna Troi
     - Alternate timeline
-    - Earth
     - Xindi superweapon
     - Ceti Alpha
     - Enterprise (NX-01) personnel
@@ -159,7 +159,6 @@ data:
     - Elrene Leydon
     - Chief medical officer
     - Doctor
-    - Phlox
     - Lorian
     - ISS Enterprise (NX-01)
     - NX class

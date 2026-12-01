@@ -1,0 +1,57 @@
+id: source.memory-alpha-babel
+type: source
+title: 'Memory Alpha: Babel'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-babel
+    revision_id: 3515739
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Babel
+    url: https://memory-alpha.fandom.com/wiki/Babel
+    revision_id: 3515739
+    retrieved: '2026-12-01'
+    pageid: 534
+    timestamp: '2026-09-30T13:40:37Z'
+    categories:
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Babel
+        type: Planet
+        location: Wolf 424; Unnamed sector; Beta Quadrant; ~14 light years from Sol
+        affiliation: United Earth; United Federation of Planets (3196)
+        status: Habitable
+        datestatus: '3196'
+    sections:
+    - History
+    - Stellar cartography
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Babel", revision 3515739
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/babel.wiki

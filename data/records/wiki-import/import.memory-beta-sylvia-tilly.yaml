@@ -3,7 +3,7 @@
 id: import.memory-beta-sylvia-tilly
 type: wiki-import
 title: 'Memory Beta import: Sylvia Tilly'
-summary: Candidate facts from Memory Beta "Sylvia Tilly" (revision 969090), no matching record yet.
+summary: Candidate facts from Memory Beta "Sylvia Tilly" (revision 969090), matched to person.sylvia-tilly.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Sylvia Tilly
   revision_id: 969090
   source: source.memory-beta-sylvia-tilly
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.sylvia-tilly
+  match: source-link
+  state: merged
+  target: person.sylvia-tilly
   era:
     from: 2233
     to: 2258
@@ -54,6 +53,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -92,6 +92,9 @@ data:
     from: infobox:assign
     raw: Instructor, Starfleet Academy
   candidate_relations:
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Previous assignment
   - type: assigned-to
     target: org.starfleet-academy
     note: Assignment
@@ -100,11 +103,14 @@ data:
     - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - person.michael-burnham
+    - person.paul-stamets
+    - person.saru
+    - ship.uss-discovery
     - species.human
     unresolved:
-    - Federation
     - Ensign
     - Siobhan
     - Iain Tilly
@@ -125,7 +131,6 @@ data:
     - Planet
     - Science vessel
     - Doctor
-    - Paul Stamets
     - Justin Straal
     - Prototaxites stellaviatori
     - Fungus
@@ -140,7 +145,6 @@ data:
     - Time travel
     - Time
     - Acting captain
-    - Saru
     - First officer
     - Commander
     - Mission
@@ -155,8 +159,6 @@ data:
     - Kaminar
     - Promotion
     - Lieutenant junior grade
-    - Sylvia Tilly
     - Age of Discovery (STO)
-    - USS Discovery
     - USS Dorothy Garrod
     - Crossfield class

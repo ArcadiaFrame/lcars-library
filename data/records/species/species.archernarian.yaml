@@ -1,0 +1,26 @@
+id: species.archernarian
+type: species
+title: Archernarian
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-archernarian
+    revision_id: 909744
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Insectoid
+  homeworld: planet.archernar-iv
+facts:
+- id: mb-planet
+  claim: The Archernarian homeworld is Archernar IV.
+  tags:
+    sources:
+    - source: source.memory-beta-archernarian
+      revision_id: 909744
+      section: infobox
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-archernarian (Arcadia approved creating the proposals).
+  No Memory Alpha page: apocrypha only.'

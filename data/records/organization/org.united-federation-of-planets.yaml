@@ -1,0 +1,30 @@
+id: org.united-federation-of-planets
+type: organization
+title: United Federation of Planets
+aliases:
+- Earth Federation
+- Federation
+- Federation government
+- Federation of Planets
+- FPU
+- Fédération des planètes unies
+- UFP
+- United Fleet of Planets
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-united-federation-of-planets
+    revision_id: 3524016
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  founded:
+    year: 2161
+  kind: government
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-united-federation-of-planets, import.memory-beta-united-federation-of-planets
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise. kind 'government' [Guess] from the name

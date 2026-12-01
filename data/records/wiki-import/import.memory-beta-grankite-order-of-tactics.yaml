@@ -29,18 +29,18 @@ data:
     resolved:
     - award.starfleet-citation-for-conspicuous-gallantry
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.bob-wesley
+    - person.hikaru-sulu
     - person.james-t-kirk
     unresolved:
     - Jean-Luc Picard
     - Grankite Totality
     - Four Years War
     - Battle of Karag
-    - United Federation of Planets
     - Klingon Empire
     - Kristine Reardon
-    - Robert Wesley
     - Lawrence Styles
-    - Hikaru Sulu
     - Picard Maneuver
     - Akolo Tare
     - Dominion War

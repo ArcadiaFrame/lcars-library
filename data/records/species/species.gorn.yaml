@@ -1,0 +1,57 @@
+id: species.gorn
+type: species
+title: Gorn
+aliases:
+- Gornaran archosaur
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-gorn
+    revision_id: 3513235
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Reptilian humanoid
+facts:
+- id: ma-planet
+  claim: The Gorn homeworld is Gorn homeworld.
+  tags:
+    sources:
+    - source: source.memory-alpha-gorn
+      revision_id: 3513235
+      section: infobox
+- id: ma-quadrant
+  claim: Gorn space is in the Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-gorn
+      revision_id: 3513235
+      section: infobox
+- id: mb-planet
+  claim: The Gorn homeworld is Gornar.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-gorn
+      revision_id: 961029
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Gorn: reptilian humanoid.'
+  field: /classification
+  value: reptilian humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-gorn
+      revision_id: 961029
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-gorn, import.memory-beta-gorn (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

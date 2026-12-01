@@ -3,7 +3,7 @@
 id: import.memory-beta-paul-stamets
 type: wiki-import
 title: 'Memory Beta import: Paul Stamets'
-summary: Candidate facts from Memory Beta "Paul Stamets" (revision 983035), no matching record yet.
+summary: Candidate facts from Memory Beta "Paul Stamets" (revision 983035), matched to person.paul-stamets.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Paul Stamets
   revision_id: 983035
   source: source.memory-beta-paul-stamets
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.paul-stamets
+  match: source-link
+  state: merged
+  target: person.paul-stamets
   era:
     from: 2256
     to: 2258
@@ -47,6 +46,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -83,14 +83,20 @@ data:
     claim: 'Paul Stamets, assignment: research engineer, USS Discovery.'
     from: infobox:assign
     raw: research engineer, USS Discovery
+  candidate_relations:
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Assignment
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.michael-burnham
+    - ship.uss-discovery
     - species.human
+    - system.alpha-centauri
     unresolved:
-    - Federation
     - Astromycologist
     - Officer
     - Engineer
@@ -105,10 +111,7 @@ data:
     - Prototaxites stellaviatori
     - Kasseelian
     - Amelia Straal
-    - Alpha Centauri
     - USS Athena commemoration wall
-    - Paul Stamets
     - De:Paul Stamets
-    - USS Discovery
     - USS Somerville (NCC-1322)
     - USS Athena

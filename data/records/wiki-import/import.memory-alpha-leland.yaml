@@ -70,10 +70,19 @@ data:
     - org.section-31
     - org.starfleet-intelligence
     - person.christopher-pike
+    - person.lrell
     - person.michael-burnham
     - person.spock
+    - person.tenavik
+    - planet.boreth
+    - planet.doctari-alpha
+    - planet.essof-iv
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.klingon
+    - species.talosian
+    - species.trill
     unresolved:
     - Captain
     - Operative
@@ -88,20 +97,13 @@ data:
     - Cestus III
     - Time travel
     - Daedalus Project
-    - Doctari Alpha
-    - Klingon
     - Deneva
     - Ambassador
     - Firewall
     - Blackmail
-    - L'Rell
-    - Tenavik
-    - Boreth
     - Starbase 5
-    - Talosian
     - Section 31 Headquarters
     - NCIA-93
-    - Essof IV
     - Nanite
     - Sphere (lifeform)
     - Reaction cube
@@ -111,6 +113,4 @@ data:
     - Bonus scene
     - Deleted scene
     - DIS Season 1
-    - Trill
     - Fr:Leland
-    - USS Discovery

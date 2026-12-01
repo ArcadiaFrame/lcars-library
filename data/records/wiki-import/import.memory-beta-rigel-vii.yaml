@@ -3,7 +3,7 @@
 id: import.memory-beta-rigel-vii
 type: wiki-import
 title: 'Memory Beta import: Rigel VII'
-summary: Candidate facts from Memory Beta "Rigel VII" (revision 834812), no matching record yet.
+summary: Candidate facts from Memory Beta "Rigel VII" (revision 834812), matched to planet.rigel-vii.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Rigel VII
   revision_id: 834812
   source: source.memory-beta-rigel-vii
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.rigel-vii
+  match: source-link
+  state: merged
+  target: planet.rigel-vii
   era:
     from: 2254
     to: 2365
@@ -40,14 +39,33 @@ data:
   - id: mb-location
     claim: 'Rigel VII location: Rigel system, coordinates 8.51S 1.27E.'
     from: infobox:location
+    field: /location
+    value: Rigel system, coordinates 8.51S 1.27E
     raw: Rigel system, coordinates 8.51S 1.27E
+  - id: mb-classification
+    claim: 'Rigel VII: class Class M.'
+    from: infobox:classification
+    field: /class
+    value: Class M
+    raw: Class M
+  - id: mb-species
+    claim: Rigel VII is home to Rigellian.
+    from: infobox:species
+    raw: Rigellian
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.spock
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
+    - species.kalar
+    - species.klingon
+    - species.orion
+    - species.talosian
     unresolved:
     - Class M
     - Rigel system
@@ -60,17 +78,14 @@ data:
     - Seventh planet
     - Orbit
     - Space
-    - The galaxy
     - Alpha Quadrant
     - Class M planet
     - Moon
     - Homeworld
-    - Kaylar
     - Star Trek Maps
     - The Worlds of the Federation
     - Rigel VI
     - Double planet
-    - Earth
     - Moon Over Rigel VII
     - Metal
     - Radioactivity
@@ -81,8 +96,6 @@ data:
     - Thousands of years ago
     - Reference stardate
     - Masters (Rigellian)
-    - Orion
-    - Federation
     - Coup
     - Nano
     - Sita Mohindas
@@ -90,11 +103,9 @@ data:
     - Dermot Leon Cusack
     - Star Charts
     - Captain
-    - Talosian
     - Rigellian Parliamentary Assembly
     - Rigel Space Control
     - Orion blood fever
-    - Klingon
     - The Triangle
     - Kobliad
     - Rao Vantika

@@ -19,7 +19,7 @@ data:
   page: Constitution class
   revision_id: 3522979
   source: source.memory-alpha-constitution-class
-  match: title
+  match: source-link
   state: pending
   target: class.constitution
   era:
@@ -36,16 +36,35 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
+    - person.laan-noonien-singh
+    - person.matt-decker
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.paul-stamets
     - person.richard-daystrom
+    - person.robert-april
     - person.spock
+    - planet.earth
+    - planet.kiley-279
+    - planet.luna
+    - planet.parnassus-beta
+    - planet.talos-iv
+    - region.federation-space
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.nomad
+    - ship.uss-discovery
+    - ship.uss-lexington-ncc-1709
+    - species.klingon
+    - species.talosian
     - species.vulcan
     unresolved:
-    - Terran Empire
     - Imperial Starfleet
     - Class I heavy cruiser
     - Meter
@@ -60,19 +79,15 @@ data:
     - Phaser bank
     - Photon torpedo
     - Deflector shield
-    - Federation
     - Starship
     - Diplomacy
     - Five-year mission
-    - Earth
     - San Francisco Fleet Yards
     - California
-    - Luna
     - Tranquility Base
     - Exploration
     - Patrol
     - Defense
-    - Federation space
     - Civilian
     - Designer
     - Larry Marvick
@@ -82,7 +97,6 @@ data:
     - Captain
     - Chief engineer
     - Lieutenant Commander
-    - Montgomery Scott
     - Bet
     - Bottle
     - Scotch
@@ -90,29 +104,23 @@ data:
     - Tricobalt
     - Gravity well
     - Star
-    - Starfleet Command
-    - Robert April
     - April
     - Enterprise dedication plaque
     - The Making of Star Trek
     - Stephen Whitfield
     - TOS Season 2
     - First contact
-    - Talosian
-    - Talos IV
     - Flagship
     - Sector 006
     - Battle of Zeta Reticuli
     - Spore drive
     - Starfleet uniform (late 2230s-2250s)
-    - Kiley 279
     - Control
     - General Orders and Regulations
     - Prime Directive
     - Starbase 11
     - Captain's ready room
     - Commodore
-    - Matt Decker
     - Doomsday machine
     - L-374
     - Neutronium-alloy fiber
@@ -171,11 +179,9 @@ data:
     - Propulsion system
     - Speed of light
     - Cestus III
-    - Romulan Neutral Zone
     - Beta XII-A entity
     - Lokai
     - Creation point
-    - Nomad
     - Kelvan
     - Constitution II class
     - Antimatter engine
@@ -216,7 +222,6 @@ data:
     - Nuclear warhead
     - Radiation
     - Impulse reactor
-    - Klingon
     - Battle cruiser
     - Disruptor
     - Deflector beam
@@ -245,3 +250,18 @@ data:
     - Communications station
     - Engineering station
     - Weapons control
+    - Gravity control
+    - Damage control
+    - Environmental engineering
+    - Science station
+    - Library computer
+    - Duotronic
+    - 203-R
+    - Briefing room
+    - Viewscreen
+    - Automatic bridge defense system
+    - Dilithium chamber
+    - Main engineering
+    - Landing bay
+    - Shuttlecraft
+    - Class F shuttlecraft

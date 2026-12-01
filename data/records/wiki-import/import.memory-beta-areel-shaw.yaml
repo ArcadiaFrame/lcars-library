@@ -19,7 +19,7 @@ data:
   page: Areel Shaw
   revision_id: 875006
   source: source.memory-beta-areel-shaw
-  match: title
+  match: source-link
   state: pending
   target: person.areel-shaw
   era:
@@ -33,6 +33,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet (JAG)
   - id: mb-occupation
@@ -47,17 +48,22 @@ data:
     raw: Samuel Cogley
   links:
     resolved:
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.benjamin-finney
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.spock
+    - planet.andoria
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     unresolved:
     - Attorney
     - Samuel Cogley
-    - Federation
     - JAG
     - Attorney General of the United Federation of Planets
     - President of the United Federation of Planets
@@ -66,14 +72,11 @@ data:
     - Lawyer
     - Starbase 11
     - Court martial
-    - Benjamin Finney
     - Commander
     - Five-year mission
     - Originalist
     - Admiral
     - Koraxi
-    - Klingon
-    - Andor
     - Renei
     - Tholian Assembly
     - Aegis
@@ -81,9 +84,7 @@ data:
     - Lloyd-Zeta 9
     - Marriage
     - Cogley and Cogley
-    - Earth
     - Year
-    - Federation Council
     - Nasgul
     - Memorial service
     - USS Theseus (NX-1987)

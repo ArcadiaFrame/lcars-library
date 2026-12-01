@@ -3,7 +3,7 @@
 id: import.memory-beta-elizabeth-cassady
 type: wiki-import
 title: 'Memory Beta import: Elizabeth Cassady'
-summary: Candidate facts from Memory Beta "Elizabeth Cassady" (revision 980249), no matching record yet.
+summary: Candidate facts from Memory Beta "Elizabeth Cassady" (revision 980249), matched to person.elizabeth-cassady.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Elizabeth Cassady
   revision_id: 980249
   source: source.memory-beta-elizabeth-cassady
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.elizabeth-cassady
+  match: source-link
+  state: merged
+  target: person.elizabeth-cassady
   era:
     from: 2264
     to: 2270
@@ -51,6 +50,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -71,17 +71,22 @@ data:
     claim: 'Elizabeth Cassady, assignment: CO, USS Hawking (NCC-618).'
     from: infobox:assign
     raw: CO, USS Hawking (NCC-618)
+  candidate_relations:
+  - type: assigned-to
+    target: planet.archernar-iv
+    note: Previous assignment
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - planet.archernar-iv
+    - species.archernarian
     - species.human
     unresolved:
     - Ambassador
-    - Federation
     - Officer
     - Diplomacy
-    - Archernar IV
     - CO
     - Captain
     - Sciences division
@@ -92,7 +97,6 @@ data:
     - Archernar airlock station
     - Year
     - First contact
-    - Archernarian
     - High Minister
     - Kel-M
     - Coup

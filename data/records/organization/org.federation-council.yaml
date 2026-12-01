@@ -1,0 +1,39 @@
+id: org.federation-council
+type: organization
+title: Federation Council
+aliases:
+- Council of the United Federation of Planets
+- Federation Grand Council
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-federation-council
+    revision_id: 3416631
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  founded:
+    year: 2161
+  kind: government
+facts:
+- id: ma-affiliation
+  claim: Federation Council answers to United Federation of Planets.
+  tags:
+    sources:
+    - source: source.memory-alpha-federation-council
+      revision_id: 3416631
+      section: infobox
+- id: ma-status
+  claim: 'Federation Council: Active (as of 2380).'
+  tags:
+    sources:
+    - source: source.memory-alpha-federation-council
+      revision_id: 3416631
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-federation-council, import.memory-beta-council-of-the-united-federation-of-planets
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise. kind 'government' [Guess] from the name

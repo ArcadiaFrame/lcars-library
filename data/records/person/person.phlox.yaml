@@ -1,0 +1,170 @@
+id: person.phlox
+type: person
+title: Phlox
+aliases:
+- Phlox (hologram)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-phlox
+    revision_id: 3473315
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Doctor
+  name:
+    full: Phlox
+facts:
+- id: ma-species
+  claim: Phlox is Denobulan.
+  tags:
+    sources:
+    - source: source.memory-alpha-phlox
+      revision_id: 3473315
+      section: infobox
+- id: ma-spouse
+  claim: 'Phlox, spouse: Three wives; the second was named Feezal.'
+  tags:
+    sources:
+    - source: source.memory-alpha-phlox
+      revision_id: 3473315
+      section: infobox
+- id: ma-children
+  claim: 'Phlox, children: Five; the youngest was a son named Mettus; Sim (adoptive son).'
+  tags:
+    sources:
+    - source: source.memory-alpha-phlox
+      revision_id: 3473315
+      section: infobox
+- id: ma-relative
+  claim: 'Phlox, relative: A fifth grandmother; Another grandmother.'
+  tags:
+    sources:
+    - source: source.memory-alpha-phlox
+      revision_id: 3473315
+      section: infobox
+- id: ma-status
+  claim: 'Phlox: Active (as of 2161).'
+  tags:
+    sources:
+    - source: source.memory-alpha-phlox
+      revision_id: 3473315
+      section: infobox
+- id: mb-species
+  claim: Phlox is Denobulan.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Phlox was born 2080s.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Phlox is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Phlox is affiliated with Interspecies Medical Exchange, United Earth Starfleet, United Federation of Planets.
+  field: /affiliations
+  value:
+  - org.united-earth
+  - org.starfleet
+  - org.united-federation-of-planets
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Phlox''s occupation: physician.'
+  field: /occupation
+  value: physician
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Phlox, spouse(s): Vesena, Feezal, Nullim.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Phlox, children: Mettus, Tullis, , Vaneel, and one other daughter.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Phlox, other relatives: Palbak (great-grandmother).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Phlox, previous assignment: chief medical officer, /USS Endeavour (NCC-06).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'Phlox, final assignment: Director, Stanford Morehouse Epigenetic Project.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-phlox
+      revision_id: 951686
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-phlox, import.memory-beta-phlox (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

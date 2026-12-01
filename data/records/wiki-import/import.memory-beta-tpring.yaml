@@ -19,7 +19,7 @@ data:
   page: T'Pring
   revision_id: 956276
   source: source.memory-beta-tpring
-  match: title
+  match: source-link
   state: pending
   target: person.t-pring
   era:
@@ -82,13 +82,19 @@ data:
     note: 'wiki spouse(s): Stonn'
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.vulcan-high-command
     - person.christopher-pike
     - person.james-t-kirk
+    - person.sarek
     - person.spock
     - person.stonn
+    - person.una-chin-riley
     - ship.enterprise-ncc-1701
+    - species.romulan
     - species.vulcan
     unresolved:
     - Sevet
@@ -99,11 +105,9 @@ data:
     - El-Keshtanktil
     - Solen
     - Marriage
-    - Sarek
     - Pon farr
     - T'Pris
     - Lieutenant
-    - Una Chin-Riley
     - Starbase 1
     - Kolinahr
     - Space
@@ -115,15 +119,11 @@ data:
     - Virogen plague
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - Subcommander
     - Councillor
     - Grand Council of the Interstellar Coalition
-    - Romulan
     - V'Shar
     - Captain
     - Miri's World
-    - Vulcan High Command
     - De:T'Pring
     - SS TOS (The Smallest Choices)

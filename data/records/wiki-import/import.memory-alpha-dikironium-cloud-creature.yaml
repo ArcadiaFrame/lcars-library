@@ -3,7 +3,7 @@
 id: import.memory-alpha-dikironium-cloud-creature
 type: wiki-import
 title: 'Memory Alpha import: Dikironium cloud creature'
-summary: Candidate facts from Memory Alpha "Dikironium cloud creature" (revision 3443212), no matching record yet.
+summary: Candidate facts from Memory Alpha "Dikironium cloud creature" (revision 3443212), matched to species.dikironium-cloud-creature.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Dikironium cloud creature
   revision_id: 3443212
   source: source.memory-alpha-dikironium-cloud-creature
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.dikironium-cloud-creature
+  match: source-link
+  state: merged
+  target: species.dikironium-cloud-creature
   era:
     from: 2257
     to: 2385
@@ -48,9 +47,11 @@ data:
   links:
     resolved:
     - event.tycho-iv-2257
+    - org.united-federation-of-planets
     - person.garrovick
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.montgomery-scott
     - person.spock
     - ship.enterprise-ncc-1701
     - ship.farragut
@@ -95,10 +96,8 @@ data:
     - First officer
     - Chief medical officer
     - Dr.
-    - United Federation of Planets
     - Evil
     - Chief Engineer
-    - Montgomery Scott
     - Spawn
     - Antimatter
     - Jankom Pog

@@ -1,0 +1,165 @@
+id: person.jonathan-archer
+type: person
+title: Jonathan Archer
+aliases:
+- Jon Archer
+- Jonathan Archer (alternate reality)
+- Jonathan Archer (hologram)
+- Jonny Archer
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-jonathan-archer
+    revision_id: 3526867
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2112
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: President of the United Federation of Planets
+  name:
+    full: Jonathan Archer
+facts:
+- id: ma-rank
+  claim: 'Jonathan Archer''s rank (latest shown on the wiki): Admiral (retired)↓.'
+  tags:
+    sources:
+    - source: source.memory-alpha-jonathan-archer
+      revision_id: 3526867
+      section: infobox
+- id: ma-father
+  claim: 'Jonathan Archer, father: Henry Archer.'
+  tags:
+    sources:
+    - source: source.memory-alpha-jonathan-archer
+      revision_id: 3526867
+      section: infobox
+- id: ma-mother
+  claim: 'Jonathan Archer, mother: Sally Archer.'
+  tags:
+    sources:
+    - source: source.memory-alpha-jonathan-archer
+      revision_id: 3526867
+      section: infobox
+- id: ma-relative
+  claim: 'Jonathan Archer, relative: Archer''s great-grandfather; Karyn Archer (great-granddaughter; alternate timeline).'
+  tags:
+    sources:
+    - source: source.memory-alpha-jonathan-archer
+      revision_id: 3526867
+      section: infobox
+- id: ma-status
+  claim: 'Jonathan Archer: Active (2233); Active (as of 2258, alternate reality).'
+  tags:
+    sources:
+    - source: source.memory-alpha-jonathan-archer
+      revision_id: 3526867
+      section: infobox
+- id: mb-species
+  claim: Jonathan Archer is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Jonathan Archer was born October 9, 2112.
+  field: /born
+  value:
+    year: 2112
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Jonathan Archer is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Jonathan Archer is affiliated with United Earth Starfleet; Coalition of Planets; Federation Starfleet;
+    Andorian Imperial Guard.
+  field: /affiliations
+  value:
+  - org.united-earth
+  - org.starfleet
+  - org.coalition-of-planets
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Jonathan Archer''s rank (latest shown on the wiki): admiral.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Jonathan Archer, father: Henry Archer.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Jonathan Archer, mother: Sally Archer.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Jonathan Archer, previous assignment: Starfleet Chief of Staff.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-jonathan-archer
+      revision_id: 971858
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-jonathan-archer, import.memory-beta-jonathan-archer
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise.

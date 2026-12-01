@@ -3,7 +3,7 @@
 id: import.memory-alpha-rigel-vii
 type: wiki-import
 title: 'Memory Alpha import: Rigel VII'
-summary: Candidate facts from Memory Alpha "Rigel VII" (revision 3527093), no matching record yet.
+summary: Candidate facts from Memory Alpha "Rigel VII" (revision 3527093), matched to planet.rigel-vii.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Rigel VII
   revision_id: 3527093
   source: source.memory-alpha-rigel-vii
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.rigel-vii
+  match: source-link
+  state: merged
+  target: planet.rigel-vii
   era:
     from: 2254
     to: 2401
@@ -30,7 +29,22 @@ data:
   - id: ma-location
     claim: 'Rigel VII location: Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Beta Quadrant
     raw: Beta Quadrant
+  - id: ma-class
+    claim: 'Rigel VII: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Rigel VII is home to Kalar.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.kalar
+    raw: Kalar
   - id: ma-status
     claim: 'Rigel VII: Habitable (as of 3196).'
     from: infobox:status
@@ -39,18 +53,23 @@ data:
     resolved:
     - class.constitution
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.erica-ortegas
     - person.james-t-kirk
     - person.joseph-m-benga
+    - person.laan-noonien-singh
     - person.leonard-mccoy
     - person.spock
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.kalar
+    - species.orion
     unresolved:
     - Planet
     - Class M
     - Rigel VII moon 001
     - Stecora debris field
-    - Kalar
     - Beta Quadrant
     - Arrested culture
     - Inhabited planets
@@ -120,11 +139,9 @@ data:
     - Starfleet delta
     - Garden
     - Lieutenant
-    - La'An Noonien-Singh
     - Doctor
     - High Lord
     - Phaser rifle
-    - Erica Ortegas
     - Pilot
     - Shield harmonic
     - Song
@@ -132,8 +149,6 @@ data:
     - Campfire
     - Shore leave
     - Yosemite National Park
-    - Earth
-    - Federation
     - Okudagram
     - Kobliad
     - Rao Vantika
@@ -182,7 +197,6 @@ data:
     - Comics
     - 'Star Trek: Early Voyages'
     - Decipher
-    - Orion
     - De:Rigel VII
     - Es:Rigel VII
     - Ja:ベータ・ライジェル7号星

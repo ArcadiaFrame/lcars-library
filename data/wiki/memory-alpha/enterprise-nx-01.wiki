@@ -1,0 +1,525 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Enterprise (NX-01)", revision 3519940. https://memory-alpha.fandom.com/wiki/Enterprise_(NX-01)?oldid=3519940
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar starship
+|image       = USS Enterprise (NX-01), 2401.jpg
+|caption     = USS Enterprise NX-01 in 2401
+|name        = USS ''Enterprise''
+|dt          = ''Enterprise'' (NX-01)
+|class       = {{class|NX}} ([[refit]])
+|registry    = [[NX]]-01
+|owner       = [[United Earth]]
+|operator    = [[Starfleet]]
+|status      = [[Fleet Museum|Preserved]]
+|datestatus  = 2402
+|logo        = Enterprise NX-01 assignment patch.svg
+|image2      = Enterprise NX-01.jpg
+|caption2    = The Enterprise NX-01
+}}
+
+{{mirror disambiguation|ISS Enterprise (NX-01)|ISS ''Enterprise'' (NX-01)}}
+{{aquote|We're making history with every light year.|[[Captain]] [[Jonathan Archer]]|2152|Shockwave}}
+One of the most important [[starship]]s in interstellar history, '''''Enterprise'' (NX-01)''', later redesignated the '''USS ''Enterprise''''', was the culmination of the [[NX Project]]. The NX-01 was the first {{class|NX}} starship, launched by the [[United Earth]] [[United Earth Starfleet|Starfleet]] in [[2151]]. ({{ENT|Broken Bow|Shockwave|First Flight|Home}})
+
+''Enterprise'' established United Earth as a legitimate interstellar power and caused a wholesale revolution in [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]] politics, paving the way for the creation of the [[Coalition of Planets]] in [[2155]], and eventually the [[United Federation of Planets]] in [[2161]]. ({{ENT|Zero Hour|Kir'Shara|United|The Aenar|Demons}}, {{e|Terra Prime}}, {{e|These Are The Voyages...}})
+
+== History ==
+=== Development ===
+[[File:Enterprise out of control.jpg|thumb|left|''Enterprise'' at maximum warp]]
+For [[Human]]ity to make space exploration missions possible within a single natural lifetime, Humans had to make themselves capable of traveling faster than [[warp factor|warp 1]], the [[speed of light]]. After [[Zefram Cochrane]] made a successful warp test flight in the ''[[Phoenix]]'' in [[2063]], the [[warp drive|propulsion system]] he created was further developed. In [[2119]], several engineers, such as [[Henry Archer]] and Cochrane himself, began the work that paved the way directly to ''Enterprise'', at the [[Warp Five Complex]] in [[Bozeman]], [[Montana]].
+
+Over the next thirty-two years, warp engine development continued until Humanity's first [[warp 5 engine]] was created. This engine was capable of speeds that finally made interstellar travel in more survivable periods possible &ndash; that is, in days, weeks or months, instead of years. Consequently, Humanity was able to construct its first warp 5 capable starship, ''Enterprise'', completed in 2151. Initially, ''Enterprise'' had a theoretical maximum speed of warp 4.5.
+
+Aside from its engine, ''Enterprise'' was also the first Earth vessel to be equipped with a [[transporter]] rated for transporting biological organisms. ({{ENT|Broken Bow}}) However, the machine malfunctioned a number of times before the initial bugs were worked out. ({{ENT|Strange New World|Vanishing Point}}) Most of the crew was initially hesitant to use the transporter, its use became more widespread during ''Enterprise''{{'}} third and especially fourth year in space.
+
+{{bginfo|Captain Archer himself holds the distinction of being the "most beamed" main character over the course of the series, going through ''Enterprise''{{'}} transporter nineteen times, followed by Reed (nine times) and Tucker (six times). Both T'Pol and Hoshi are beamed two times, while Phlox and Mayweather use the ''Enterprise'' transporter only once.}}
+
+The preferred method of travel was still the {{dis|shuttlepod|22nd century}}, unless all other options were exhausted. After trips in the pod, it was standard procedure for returning crew and passengers to utilize the [[decontamination chamber]]. ({{ENT|Broken Bow}}, et al.) The ship was not as advanced in all areas, however; unlike the [[Vulcan]] ships of its day, it did not possess [[tractor beam]]s, merely magnetic [[grappler]]s. ({{ENT|Broken Bow|Breaking the Ice}}, et al.)
+
+''Enterprise'' had a standard crew complement of eighty-three Humans, with the addition of a Vulcan and a [[Denobulan]]; approximately a third of the crew was female. ({{ENT|Oasis|Rajiin|E²}})
+
+{{bginfo|In the final draft script of "Oasis", the female contingent aboard ''Enterprise'' was said to be "about" a third of the crew. This was changed per the episode itself to "nearly" a third of the crew.}}
+
+Prior to its launch, [[Captain]] [[Gardner]] was considered for command of ''Enterprise'', regarded as the most suitable choice by [[Ambassador]] [[Soval]]. [[Admiral]] [[Maxwell Forrest]] ultimately narrowed down the candidates for the captaincy to [[Jonathan Archer]] and [[A.G. Robinson]] instead, though, pointing out that the [[Vulcan High Command]] was not in charge of Starfleet's personnel assignments. In [[2150]], the year her {{dis|keel|ship}} was laid, Forrest finally selected Archer. ({{ENT|Shadows of P'Jem|First Flight}})
+
+[[File:Enterprise NX-01 drawing, United.jpg|thumb|A drawing of ''Enterprise'']]
+The historical significance of ''Enterprise'' was related in a drawing of the ship that hung in [[Captain's ready room#NX class|Archer's ready room]]; the image was part of a series of drawings depicting the historical lineage of ships called ''Enterprise''. ({{ENT|Broken Bow}})
+
+{{bginfo|The print of ''Enterprise'', as well as the other drawings in this series, were made by [[John Eaves]], who, due to an oversight on his part, had only twenty-four hours to produce the drawings. ''{{eavesdropping|2009/04/03/the-24-hour-nightmare}}'' For information on the other illustrations, see [[Captain's ready room#NX class|Captain's ready room]].}}
+
+=== Launch and early missions ===
+[[File:Enterprise repairs finished.jpg|thumb|left|''Enterprise'' in spacedock]]
+Following the [[Broken Bow Incident]] in [[April]] 2151, the launch of ''Enterprise'' was rearranged for three weeks ahead of schedule. The reason the ship's maiden voyage was brought forward was that United Earth needed to return [[Klaang]], a [[Klingon]], to his [[homeworld]] of [[Qo'noS]]. ({{ENT|Broken Bow}})
+
+{{bginfo|In the ENT series bible, the change in rescheduling was said to be three months, rather than three weeks.}}
+
+[[File:Enterprise (NX-01) leaving drydock.jpg|thumb|''Enterprise''{{'}}s launch]]
+The early launch was strongly protested by Vulcan Ambassador [[Soval]], who believed Humanity was not ready to explore [[space]]. He did manage to wrangle a concession from Starfleet, forcing Archer to allow the placement of [[Sub-Commander]] [[T'Pol]], of the Vulcan High Command, on his vessel in exchange for [[Vulcan star chart]]s. The send-off went ahead, ''Enterprise'' launching from the [[Orbital Drydock Facility]] in mid-April, 2151, under Captain Archer's command. ({{ENT|Broken Bow}}) However, the vessel's early launch meant it left [[Enterprise spacedock|spacedock]] somewhat unfinished; its [[spatial torpedo]]es were not calibrated, and its [[phase cannon]]s had not even been installed. ({{ENT|Fight or Flight}})
+
+{{bginfo|In the ENT series bible, it was stated that the systems which still needed to be tested when the ship launched included "[[dilithium]] injectors and hand [[phaser]]s." ''{{st-minutiae|resources/scripts/ent001.txt}}''}}
+
+Once Klaang was returned, ''Enterprise'' soon explored an [[argon]]-rich [[planet]] occupied by [[slug]]-like animals. The ship's spatial torpedoes were calibrated in the heat of battle, in [[May]] 2151; the ship only survived because of the intervention of the [[Axanar]]. ({{ENT|Fight or Flight}}) Not long afterwards, the crew descended on and explored their first [[class M]] planet, eventually named [[Archer IV]]. ({{ENT|Strange New World|In A Mirror, Darkly, Part II}} ''[[USS Defiant (NCC-1764) library computer|library computer file]]'') The crew also made [[first contact]] with a [[pre-warp civilization]] called [[Akaali]] shortly afterwards. ({{ENT|Civilization}})
+
+The phase cannons were not installed until [[September]] 2151, while ''Enterprise'' battled an unknown enemy. ({{ENT|Silent Enemy}}) When a [[Mazarite ship]] attacked ''Enterprise'' in February [[2152]], the first shot disabled ''Enterprise''{{'}}s aft sensors. ({{ENT|Singularity}}) ''Enterprise'' reached Warp 5 for the first time while attempting to outrun the Mazarite ship and carrying Vulcan ambassador [[V'Lar]]. ({{ENT|Fallen Hero}})
+
+{{bginfo|The final draft script of "Silent Enemy" established that, by the time of that episode, interior inspections of the ship were carried out by Captain Archer and Commander [[Charles Tucker III|Charles "Trip" Tucker]] "on a regular basis since ''Enterprise'' was launched."|As part of dialogue included in the script for {{e|Shadows of P'Jem}} (both the first draft and the final draft) but not in the final edit of that episode, ''Enterprise'' was said to be six hours away from [[Coridan]] when Captain Archer informed T'Pol that she was about to be recalled to Vulcan in two days. In the final edit of the episode, there is no such indication of the distance between the ship and its destination of Coridan at that point in the story. Similarly, a reference to the ship being twenty hours away from [[Tesnia]], in {{e|Shuttlepod One}}, was written &ndash; in the episode's final draft script &ndash; as being forty hours away from the planet.|In the final draft script of {{ENT|Desert Crossing}}, an ultimately unused piece of dialogue established that ''Enterprise''{{'}}s armaments, as of February 2152, consisted of "particle cannons, warheads, plenty of hand-weapons." In a conversation from that script that is not in the final version of the installment, Archer and Tucker spoke a lot about the "territory" they had covered on board ''Enterprise'', which the captain remarked was "not even a fraction of what's out here" in space. They agreed they could think of "one or two" star systems they would have preferred not to have visited. "''But,''" Archer commented, "''all in all, there isn't much I'd change about the last nine months.''" Nodding in agreement, Tucker concluded, "''It's been some ride.''" In a later scripted but dropped discussion from the same teleplay, Archer told Tucker the ship had so far visited sixteen Minshara class planets and Tucker gathered this meant the vessel's crew "held the record," at least for Humans.}}
+
+=== Brief cancellation and missions afterward ===
+[[File:Paraagan II.jpg|thumb|''Enterprise'' at Paraagan II]]
+By {{dis|March|month}} 2152, ten months after launching, ''Enterprise'' had engaged in armed conflicts with more than a dozen species. That month, the ship's mission was canceled when one of its shuttlepods appeared to have ignited [[tetrazine]] [[gas]] within the [[atmosphere]] of [[Paraagan II]], killing 3,600 innocent [[colonist]]s. It was this event, along with the ship's actions at other planets including [[P'Jem]] and [[Tandar Prime]], that caused the Starfleet [[Command Council]] to recall ''Enterprise'' to Earth. ({{ENT|Shockwave|Shockwave, Part II}}) Ambassador Soval recommended that United Earth wait another ten to twenty years before trying another deep space exploration mission. ({{ENT|Shockwave}})
+
+{{bginfo|In unused dialogue from the final draft script of "Shockwave", Tucker reckoned ''Enterprise'' would probably "end up in mothballs in a couple of weeks."}}
+
+Captain Archer was able to convince the Starfleet Command Council and the Vulcan High Command to allow ''Enterprise'' to continue, particularly after it was revealed that the accident had been triggered by the [[Suliban]] {{dis|Cabal|Suliban}}. ({{ENT|Shockwave|Shockwave, Part II}})
+
+[[File:Thermokinetic explosion.jpg|thumb|left|''Enterprise'' encounters a Romulan minefield, resulting in a [[thermokinetic explosion]]]]
+In April 2152, ''Enterprise'' struck a [[cloak]]ed [[Romulan mine|mine]] in a [[Romulan]] [[minefield]] and consequently suffered a large series of [[hull breach]]es. Another of the mines became attached to the ship's hull, pinning [[Lieutenant]] [[Malcolm Reed]] to the hull. After Captain Archer failed to defuse this mine, the section of the ship's hull that Reed and the mine were attached to was separated from the rest of the ship, with Archer on it together with Reed.
+
+Because a pair of {{dis|Romulan Bird-of-Prey|22nd century|Romulan Birds-of-Prey}} that were nearby charged their weapons, ''Enterprise''{{'}}s hull plating needed to be polarized, even despite the absence of the detached hull section. ({{ENT|Minefield}}) The damage was so extensive, though, that the ship's port bow plating couldn't be polarized until the hull breaches were sealed. ({{ENT|Dead Stop}}) After the mine was safely detonated, ''Enterprise'' rescued Archer and Reed, then vacated the area. ({{ENT|Minefield}})
+
+{{bginfo|Even before it was decided that Romulans would menace the ship in "Minefield", the idea of ''Enterprise''{{'}}s exterior being a major setting for the story was thought up. [[Brannon Braga]] later recalled, "'' The concept was, how cool would it be to tell a story that's set entirely on the hull of the ship, with Reed pinned to it? How far could we do it?''" ({{STC|145|24}})|In the final draft script of "Minefield", the explosion (and resulting damage) on ''Enterprise''{{'}}s hull was stated to be in the "port-aft quarter" of the outer hull. However, this is changed to "port forward quarter" in the final version of the episode. The mine that attaches to the hull was referred to in the script as being on the "upper-fore quadrant," though this is instead said to be the "upper aft quadrant" in the final edit. Also in the script, the ship was said to be seven hundred meters from the detached hull section when the Romulans charged their weapons, though no such distance is given in the episode.|Parts of ''Enterprise''{{'}}s hull had to be specially built for "Minefield" but were discarded thereafter. "''We had to throw the pieces away,''" recalled Production Designer [[Herman Zimmerman]], "''we just didn't have any room to store them, they were so large!''" ({{STC|151|59}})}}
+
+[[File:Kreetassa.jpg|thumb|''Enterprise'' at Kreetassa]]
+It was estimated that repairing the damage to ''Enterprise'' would take, assuming the ship found some [[tritanium alloy]], between three and four months. The ship was reduced to only short-range communications &ndash; as its [[subspace antenna]] had been damaged &ndash; and a possible maximum speed of warp 2.1. Fortunately, the craft was directed by a passing [[Tellarite]] vessel to an [[automated repair station]].
+
+''Enterprise'' was repaired, though the crew was forced to destroy the facility when it was revealed that it had taken hostage one of their crew members. ({{ENT|Dead Stop}}) A [[plasma injector]] nevertheless failed shortly thereafter, necessitating a trip to the [[Kreetassan]] [[homeworld]]. There, the ship was gifted three plasma injectors, despite only needing one, and kept the other two as spares. ({{ENT|A Night In Sickbay}}) ''Enterprise'' likewise picked up two thousand liters of [[deuterium]] from a [[mining]] [[colony]], whereas only two hundred liters had been requested. ({{ENT|Marauders}})
+
+Owing to the ship's actions in previous conflicts such as its latest with the Suliban and the battle with the Mazarites, Lieutenant Reed came to the opinion that ''Enterprise'' and its crew were taking too long to respond to potential threats, so he began developing a tactical alert system for the vessel. According to him, security aboard the craft had been a point of contention between himself and Captain Archer since ''Enterprise''{{'}}s launch, with Reed taking more of a proactive approach than the captain.
+
+[[File:Enterprise navigates black hole.jpg|thumb|left|''Enterprise'' passing through a debris field]]
+Because the vessel's crew became affected by a dangerous type of mind-altering [[radiation]] from a nearby [[trinary star system]], ''Enterprise'' had to be piloted through a debris field. The ship was steered by Archer almost single-handedly, though with navigational assistance from T'Pol, and the newly invented tactical alert was at one point instrumental in executing these maneuvers without the craft receiving too much damage. ({{ENT|Singularity}})
+
+{{bginfo|The notion of depicting "a day in the life of ''Enterprise''" provided the genesis for the writing of "Singularity". ({{STC|145|26}})}}
+
+While attempting to pursue and detain a [[Retellian freighter]] in September 2152, a cloud released from the freighter, comprised of [[dilithium hydroxyl]]s and [[ion]]ized [[pyrosulfate]]s, clogged ''Enterprise''{{'}}s [[plasma vent]]s, temporarily preventing the vessel from engaging its warp drive. ({{ENT|Precious Cargo}})
+
+By [[September]] 18, 2152, ''Enterprise'' had traveled over a hundred [[light year]]s from Earth. In order to traverse a [[neutronic storm]] which reached the ship on that date, the ship's structural integrity was reinforced and the craft's [[power grid]] was deactivated, illuminating all shipboard areas in only blue [[emergency light]]s. These modifications were made by the crew, who took refuge in the vessel's [[catwalk]] together with their belongings. To accommodate the crew, the ship's warp reactor was shut down and numerous modifications were made to the catwalk. For example, command of the vessel was transferred from the main bridge to a temporary command post in one of the catwalk's compartments. The engineering team had only four hours to make the necessary changes. Upon addressing the crew with an initial speech whose audio was broadcast from the makeshift command area, Archer referred to ''Enterprise'' as "the sturdiest ship" in Starfleet.
+
+[[File:NX01 in neutronic storm.jpg|thumb|''Enterprise'' traversing a neutronic storm]]
+After the vessel's hull plating was polarized, ''Enterprise'' shakily entered the neutronic storm, with early [[spatial turbulence]] that at first disabled the vessel's aft [[stabilizer]]s. The ship continued to experience occasional turbulence, albeit mostly minor, through its duration in the storm, which was scheduled to take eight days. Also during that period, the vessel &ndash; while more than twenty light years away from the Takret homeworld &ndash; was invaded by the [[Takret Militia]], who were under the impression the ship had been abandoned by its crew.
+
+The military officers therefore worked on restoring power to the craft, though a three-person team of ''Enterprise'' officers set out to stop them, with the lives of the other crew members at stake. In an on-screen confrontation between Archer and the [[Takret captain 001|Takret captain]], Archer threatened to destroy the ship. The Takret captain, who had been reading about the craft, extremely doubted Archer would do anything to even damage the vessel, but Takret Lieutenant [[Paltani]] did believe Archer.
+
+The ship, heading towards a [[plasma eddy]] which gradually increased the turbulence felt aboard the craft, was successfully sabotaged by its crew, and the worsening shipboard conditions influenced the Takret Militia to withdraw. The vessel was in danger of being ripped in two by the plasma eddy when the craft finally veered away from it. Shortly thereafter, ''Enterprise'' managed to leave the storm earlier than expected, allowing all the crew to return with their belongings to the rest of the ship. ({{ENT|The Catwalk}})
+
+{{bginfo|A scene description in the final draft script of "The Catwalk" stated about the shut-down ''Enterprise'', "''It's eerie... like a [[ghost]] town.''" The script also didn't always specify exactly when the craft would shudder (for example, saying merely that it would do so "intermittently"), leaving it mostly up to the production team to decide precisely when.|In the final draft script of {{e|Cease Fire}}, ''Enterprise'' was described as traveling through warp faster than usual, with a note pointing out that the same effect is used in {{e|Fallen Hero}}. ''{{el|leethomson.myzen.co.uk/Star_Trek/5_Enterprise/Enterprise_2x15_-_Cease_Fire.pdf}}''}}
+
+[[File:Wisp ship maw.jpg|thumb|left|''Enterprise'' being swallowed by a wisp ship]]
+Later that year, ''Enterprise'' was consumed by a [[wisp ship]] while they were 150 light years from Earth. Due to being encased in the alien vessel, ''Enterprise'' had its weapons, both the phase cannons and torpedoes, and engines, both warp and impulse, disabled. Also, ''Enterprise''{{'}}s sensors were rendered unable to penetrate the other ship's hull or detect any lifeforms in the wisp craft, though the [[wisp]]s themselves were actually [[non-corporeal lifeform|non-corporeal beings]] which proceeded to inhabit officers aboard ''Enterprise'' but also released the ship.
+
+The vessel's impulse engines were made operational shortly thereafter thanks to the engineering staff, but the fact that the wisps had captured the officers they had replaced prevented Archer from ordering the ship's departure until the missing personnel had been returned. After it was discovered that an [[osmium]] alloy which reinforced the ship's catwalk additionally shielded that area from the wisps, the uninhabited members of the crew, of whom there were fifty-eight persons, took refuge in the catwalk, leaving the possessed officers [[Military parlance#Confined to quarters|confined to quarters]]. Phlox managed to temporarily vent [[carbon dioxide]] into all areas except for the catwalk, which rid the vessel of the alien intruders, and ''Enterprise'' finally departed, destroying the wisp ship while leaving. ({{ENT|The Crossing}})
+
+{{bginfo|While designing the wisp ship, [[Doug Drexler]] considered how ''Enterprise'' would be depicted in relation to it. "''In the script, ''Enterprise'' is described as 'caught' by a very alien looking spacecraft,''" he explained. "''I visualized the ''Enterprise'' being attacked by an insect [...] [such as] a spider.''" ''{{DrexFiles|2009/08/23/mobynbs}}''|In ultimately unused dialogue from the final draft script of "The Crossing", it was decided that, following its encounter with the wisp vessel, ''Enterprise'' was to resume its previous course at warp, once the crew had left the catwalk.}}
+
+Shortly thereafter, ''Enterprise'' picked up a [[distress call]] from a group of [[Arin'Sen]] fugitives who had left a [[colony]] which had been annexed by the [[Klingon Empire]]. The ship docked with their [[Klingon transport]] and brought them aboard. By the time it first detected the {{class|D5}} [[battle cruiser]] {{IKS|Bortas|D5 class}} approaching, ''Enterprise'' had brought all the refugees aboard, so the starship left their transport behind. In preparation for defending ''Enterprise'', Archer ordered the ship to assume tactical alert and instructed that a torpedo be readied to ignite [[plasma]] in a nearby planetary [[ring system]]. ''Enterprise'' was subsequently attacked by the ''Bortas'' but retaliated, and a space battle ensued.
+
+During the confrontation, ''Enterprise'' lured the Klingon vessel into the rings of the planetary ring system and, by igniting the plasma, severely damaged the Klingon ship before escaping with the refugees. ''Enterprise'' didn't destroy the ''Bortas'' because Archer didn't consider the ship's commanding officer &ndash; [[Duras, son of Toral]] &ndash; his enemy. When Duras subsequently gave false testimony against Captain Archer, the latter's ship was referred to as "the battle cruiser ''Enterprise''".
+
+Duras, no longer the commander of the ''Bortas'', had apparently warned Archer that ''Enterprise'' was "inferior" to that vessel. In Duras's version of events, ''Enterprise'' had nonetheless been the first craft to open fire. The ship was permitted to orbit [[Narendra III]] while Archer was tried there, but as soon as he was sentenced to life imprisonment on [[Rura Penthe]], the vessel complied with orders from the Klingons that forced the craft to immediately leave. Archer was covertly freed by Lieutenant Reed some time later. ({{ENT|Judgment}})
+
+In [[January]] [[2153]], ''Enterprise'' received orders to reverse course and make a temporary detour by nearly thirty light years, in order to study [[Unnamed Alpha and Beta Quadrant planets#System with shifted orbits|a certain planet]] that was about to start erupting with active [[volcano]]es. Since the rescheduled course was going to pass near the {{ECS|Horizon}}, ''Enterprise'' took ten hours off its flight path in order to briefly rendezvous with the ''Horizon'', allowing [[Ensign]] [[Travis Mayweather]] an opportunity to make a return visit home, as he had grown up on the ''Horizon'' and most of his family still lived there. By this time, eighteen months after launching, ''Enterprise'' had visited twenty-two inhabited planets, though had not been to [[Trelkis III]]. ({{ENT|Horizon}})
+
+{{bginfo|In ultimately unused dialogue from the final draft script of "Horizon", ''Enterprise'' was referred to &ndash; when it received orders to double back &ndash; as the closest ship to the geologically active planet and the only vessel within range.}}
+
+=== Search for the Xindi weapon (2153&ndash;2154) ===
+[[File:Enterprise (NX-01) approaches thermobaric clouds.jpg|thumb|''Enterprise'' enters the Expanse]]
+After the [[Xindi]] attacked Earth in March 2153, ''Enterprise'' was recalled home. Arriving on April 24, ''Enterprise'' was refitted and upgraded with the new [[photonic torpedo]]es, enhanced [[hull plating]], a [[universal translator]] update, and a new [[command center]]. The ship also took on board a detachment of [[MACO]]s, before being relaunched on a new mission to the [[Delphic Expanse]] to search for the [[Xindi weapon]]. On the way into the Expanse, the ''Enterprise''{{'}}s new weapons allowed her to defeat [[Duras, son of Toral|Duras's]] ship during a final engagement, destroying it and finally killing the crew's persistent enemy. ({{ENT|The Expanse|The Xindi}})
+
+The search for the Xindi was long and perilous, taking almost a year. ''Enterprise'' was in danger much of the time in the Expanse, due to the presence of [[spatial anomaly|spatial anomalies]] generated by [[Delphic Expanse sphere|massive spheres]] in the region. ({{ENT|Anomaly (ENT)}}) It was discovered that insulating the [[hull]] with [[trellium-D]] could protect the ship from the anomalies, but unfortunately, trellium was hazardous to Vulcan neural pathways, and Captain Archer refused to let Sub-Commander T'Pol leave the ship. Hence, the shielding could not be used. ({{ENT|Impulse}})
+
+{{bginfo|In the final edit of "Anomaly", a view of ''Enterprise'' at warp is shown as the episode's first shot. However, that scene wasn't scripted. Similarly, a shot of the vessel during "movie night" in "Impulse" was scripted to show the craft at warp. However, it is depicted traveling at impulse in the final version of that shot. The final view of the ship in "Impulse", where the vessel is actually portrayed at warp, wasn't scripted.}}
+
+Eventually, T'Pol discovered a way to determine or predict the spatial anomalies as well as the locations of the spheres. During an exploration to verify T'Pol's theory, decks B, C, and E were breached and decompressed. ({{ENT|Exile}})
+
+{{bginfo|In the final draft script of "Exile", ''Enterprise'' was described as traveling at warp in the episode's first view of the ship. However, the final version of that shot depicts the ship at impulse speed.}}
+
+''Enterprise'' then spent around two weeks in a [[polaric field]], in which the ship was covered with highly charged and [[magnetic]] [[nucleonic particle]]s, primarily [[iron|ferric]] [[ion]]s, that formed a strong particulate which generated a power-dampening [[dia-magnetic field]] capable of shutting down all shipboard systems, including {{dis|life support|system}}. The crew eventually was able to use the ship's shuttlepods to tow the ship out of the field, and the nucleonic particles detached from the hull once ''Enterprise'' was clear. ({{ENT|Similitude}})
+
+{{bginfo|In the final draft script of "Similitude", a scene description regarding the appearance of the vessel while covered with nucleonic particles stated the craft was "starting to resemble an old dock piling." The same teleplay also likened the ship to "an ocean liner", with the craft's two shuttlepods likened to "a pair of tugboats about to haul [the] ocean liner from port." When the vessel finally starts "lumbering forward", the script characterized the ship as "like a behemoth stirring to life".}}
+
+Afterwards, ''Enterprise'' was [[hijack]]ed by [[Triannon]] fanatics with organic explosives implanted in their bodies. During the event, part of the ship's hull was damaged and one crewman died. The crew managed to retake the ship with the help of Triannons tired of conflict and returned the hijackers to their home planet which had been utterly devastated by a war in their absence. ({{ENT|Chosen Realm}})
+
+In [[February]] [[2154]], ''Enterprise'' determined the location of the Xindi weapon and arrived in the [[Unnamed Alpha and Beta Quadrant star systems#Azati Prime system|Azati Prime system]]. ({{ENT|Azati Prime}}) There, the ship suffered severe damage, due to attacks by multiple Xindi vessels. The ship's primary [[warp coil]] was destroyed, damage that required Captain Archer to eventually attack an [[Illyrian]] ship. That craft had a warp coil that ''Enterprise''{{'}}s crew could use, which would let them arrive on time to a meeting with [[Degra]]. ({{ENT|Damage}}) ''Enterprise'' might have endured even more damage in the Delphic Expanse, if not for the intervention of an alternate future version of ''Enterprise'', which had traveled 117 years into the past when attempting to use a [[subspace corridor]]. ({{ENT|E²}})
+
+[[File:Enterprise severely damaged, 2154.jpg|thumb|''Enterprise'' damaged in the Delphic Expanse]]
+''Enterprise'' accomplished its mission to destroy the Xindi weapon successfully, though Captain Archer was presumed to have died when the weapon had exploded. The starship was returned to Earth by a [[Xindi-Aquatic cruiser]] following the end of the mission, though ''Enterprise'' made a slight detour to {{dis|World War II|Temporal War|an}} [[Alternate timeline|alternate version]] of [[1944]] with the help of [[temporal agent]] {{dis|Daniels|Crewman}}. During this mission, Archer rejoined the ship after [[Battle of New York City|stopping]] [[Vosk]]'s attempt to return to his own time, and subsequently bringing an end to the [[Temporal Cold War]] that had, for so long, plagued ''Enterprise''{{'}}s mission. ({{ENT|Zero Hour|Storm Front|Storm Front, Part II}})
+
+The crew of ''Enterprise'' spent nearly 10 months in the Delphic Expanse during their mission to find the Xindi from April 24th, 2153 to [[February]] 2154. ({{ENT|The Expanse|Zero Hour}}) During those ten months, twenty-seven ''Enterprise'' crew members died in search of the Xindi weapon. ({{ENT|Home}})
+
+:'''See also:''' [[Xindi incident]]
+
+=== After returning home ===
+[[File:Enterprise (NX-01) above Earth.jpg|thumb|left|''Enterprise'' flies above Earth]]
+The members of ''Enterprise''{{'}}s crew were hailed as heroes upon returning to Earth, especially Captain Archer, for whom several schools were named. ''Enterprise'' was placed into drydock, where it began an extensive repair and refit. Modifications to the ship included a new [[command chair|captain's chair]], an upgrade to the transporter, and repainted door panels. ({{ENT|Home}})
+
+==== The Augment crisis ====
+In May 2154, a group of rogue [[Augment]]s, left over from the [[Eugenics Wars]], stole a [[Malik's Bird-of-Prey|Klingon Bird-of-Prey]] and killed [[Malik's Bird-of-Prey personnel#Original crew|its entire crew]]. The [[Klingon Empire]] threatened United Earth with war, unless the Augments were apprehended. After a debriefing and refit, ''Enterprise'' was relaunched with [[Arik Soong]] on board to try to [[Augment Crisis|hunt down]] the Augments on the border of the [[Orion Syndicate]]. After several brief firefights with [[Orion Interceptor]]s, the Augments found ''Enterprise'', took Soong aboard their ship, and set course to [[Cold Station 12]]. ''Enterprise'' pursued but failed to stop Soong from taking thousands of unborn Augment embryos. Soong then headed to the [[Briar Patch]]; however, the Augments turned on him, and headed to a Klingon colony to attempt the release of several types of pathogens into the atmosphere. ''Enterprise'' arrived in time to stop the Augments, destroying them and their Bird-of-Prey. ({{ENT|Borderland|Cold Station 12|The Augments}})
+
+==== The Vulcan reformation ====
+When the [[United Earth Embassy]] on {{dis|Vulcan|planet}} was bombed, ''Enterprise'' was ordered to the [[Vulcan system]] to investigate. The [[Vulcan High Command]] postulated that the [[Syrrannite]]s had been behind the bombing. The crew discovered a bomb still in the wreckage of the [[embassy]] and confirmed that [[DNA]] of a well-known Syrrannite, [[T'Pau]], was on the bomb, but this was later discovered to be faked. Archer and T'Pol went on a quest to find T'Pau in [[Vulcan's Forge|The Forge]], leaving ''Enterprise'' in command of Commander Tucker. After challenging [[V'Las]]'s evidence on the bombing, Ambassador Soval was thrown out of the High Command and decided to stay aboard the ship with the Humans.
+
+''Enterprise'' was eventually ordered to leave the system, and refused to do so with its captain still on the planet, causing a skirmish with the Vulcans. Soval informed [[acting captain|Acting Captain]] Tucker that the Vulcan High Command was preparing to attack [[Andoria]]. ''Enterprise'' traveled to [[Unnamed Alpha and Beta Quadrant nebulae#Andorian hideout nebula|a nearby nebula]] where they warned the Andorians, and then assisted them when the two fleets [[Battle of Andoria|engaged]] each other. The Vulcan High Command called off the attack after only a short time, due to political changes &ndash; back on their homeworld &ndash; that caused the High Command to withdraw. The discovery of the ancient texts of [[Surak]] caused the dismissal of the High Command, and Starfleet activity was no longer to be regulated by the Vulcans. ({{ENT|The Forge|Awakening|Kir'Shara}})
+
+Some time after the [[Vulcan Reformation]], [[Emory Erickson]] performed a major overhaul of the transporter in an experiment on ''Enterprise'', boosting the transporter range to more than forty thousand [[kilometer]]s. The upgrade replaced the old transporter control pedestal with a much more advanced control system. The upgrade turned out to be part of a ruse to try to get back his son, who had been lost in a transporter accident, many years before. ({{ENT|Daedalus}})
+
+Later in 2154, Commander Tucker and Ensign [[Hoshi Sato]] were infected with a [[silicon]]-based [[virus]] while on an away mission. The virus was used by the [[Organian]]s to test races, then, if passing, make first contact with them. As a result, a part of ''Enterprise'' had to be sealed off in quarantine. ({{ENT|Observer Effect}})
+
+==== The Babel Crisis ====
+In [[November]] 2154, ''Enterprise'' carried a [[Tellarite]] delegation, including Ambassador {{dis|Gral|Tellarite}}, to [[Babel]]. On the way there, the starship received a [[distress call]] from the [[Andorian battle cruiser|Andorian warship]] ''[[Kumari]]''. The warship had [[Babel Crisis|been attacked by an unknown ship]], although Andorian [[Commander]] {{Shran}} blamed the Tellarites for the destruction of his vessel. Eventually, the crew of ''Enterprise'' learned that the ''Kumari'' had been attacked by a [[prototype]] [[Romulan drone ship]] which was able to holographically disguise itself as other vessels.
+
+Gral and Shran eventually managed to work out their differences, and ''Enterprise'' rendezvoused with a Tellarite transport ship which returned Gral and his delegation to [[Tellar Prime]]. ''Enterprise'' continued to Andoria, where Captain Archer and Commander Shran encountered the [[Aenar]], a blind race of [[telepath]]s. A member of the Aenar, [[Jhamel]], returned to ''Enterprise'' with Archer and Shran, and assisted in the destruction of the drone ships which the Romulans had launched from their [[Romulus system|home system]]. Again, the starship journeyed to Andoria, where Shran and Jhamel left the ship. ({{ENT|Babel One|United|The Aenar}})
+
+[[File:Enterprise and Columbia merge warp fields.jpg|thumb|''Enterprise'' (top) attempts a risky personnel transfer with ''Columbia'' (bottom)]]
+''Enterprise'' returned to Earth on November 27, 2154. While there, [[Chief Engineer]] Charles Tucker transferred to the new NX-02, ''[[Columbia]]''. On Earth, [[Doctor]] [[Phlox]] was assaulted and captured by [[Rigelian]]s. ''Enterprise'' followed the [[warp trail]] of a {{dis|Rigelian freighter|22nd century}} which had left Earth, two hours after Phlox's abduction. When the starship arrived at the freighter's coordinates, the Rigelian craft had been seriously damaged and only wreckage remained.
+
+As ''Enterprise''{{'}}s crew attempted to determine the identity of the freighter's destroyer, a Klingon vessel attacked the starship. An [[away team]] from the Klingon craft beamed aboard and [[sabotage]]d ''Enterprise''{{'}}s systems. Although the Klingons returned to their ship, ''Enterprise'' was unable to follow, due to the sabotage. ({{ENT|Affliction}}) In the end, ''Enterprise'' was repaired thanks to a risky maneuver on the part of ''Columbia'', when Tucker was sent back to his old ship via a grappler wire extended between the two ships while at warp.
+
+''Columbia'' and ''Enterprise'' then took on the mission of rescuing Phlox together. The crews were able to also save the Klingon [[species]], with the help of Phlox, from a mutated version of a virus combined with Augment DNA. The infected Klingons were left with flat foreheads like Humans, without cranial ridges, a state from which it took almost a century for them to recover. ({{ENT|Divergence}})
+
+A few days after this Klingon mission, an [[Orion]] man named [[Harrad-Sar]] came to present an offer to Archer; he would permit Starfleet use of a planet he had discovered, rich in [[magnesite]]. Starfleet would do the mining, BUT in return however he would get ten percent of the shares. To seal the deal, three [[Orion slave girl]]s were given, as a gift, to Captain Archer. The girls were able to seduce the crew by controlling the men, and disable the women. Tucker and T'Pol, the only two unaffected, were able to foil their plans. Harrad-Sar came to drag ''Enterprise'' back to the Orion Syndicate, because they wanted Archer's head, whether or not it was attached to his body. The crew of ''Enterprise'' stopped him by sending a shock through the deflector temporarily disabling his ship. ({{ENT|Bound}})
+
+[[File:Enterprise at Earth in 2155.jpg|thumb|left|''Enterprise'' orbiting Earth in 2155]]
+''Enterprise'' was also present when Earth's leadership announced new trade relations with Vulcan, Andoria, Tellar, and [[Coridan]], in January [[2155]]. The members of ''Enterprise''{{'}}s crew were hailed as heroes laying the ground work for that alliance, a precursor to the formation of the United Federation of Planets. During this conference, the crew was instrumental in thwarting the militant [[Terra Prime]] organization, preventing efforts to eject all non-Humans after Terra Prime hijacked the [[Mars]] [[verteron array]]. ({{ENT|Terra Prime}})
+
+=== Later missions ===
+In or after [[2157]], ''Enterprise'' made a second visit to the Klingon homeworld, remaining the last Starfleet vessel to do so until the {{USS|Discovery}} in [[2257]]. ({{DIS|The War Without, The War Within}})
+
+[[File:USS Enterprise (NX-01), 2401.jpg|thumb|The refit USS ''Enterprise'' at the Fleet Museum in 2401]]
+Later in its service, ''Enterprise'' underwent a massive [[refit]] and was recommissioned as the USS ''Enterprise''. ({{PIC|The Bounty}})
+
+{{bginfo|The fact that it was recommissioned was noted in a tweet by [[Dave Blass]]. ''{{twitter|DaveBlass/status/1641118182214713349}}''}}
+
+''Enterprise'' was retired in 2161 to make way for new, more advanced starships. By the [[23rd century]], it had been turned into a [[museum ship]] and was housed at the [[Fleet Museum]]. ({{ENT|These Are The Voyages...}}; {{PIC|The Bounty|Vox|The Last Generation}}; {{SNW|Those Old Scientists}})
+
+{{bginfo|It is unknown how <!--altering this note again by removing the words "or if" will result in an immediate reversion, protection of the page, and the temporary blocking of whoever removed the words, so it's highly recommended you leave it alone.-->or if <!--Thank you for not altering this comment.-->''Enterprise'' participated in the [[Earth-Romulan War]]. However, the question of ''Enterprise''{{'}}s involvement in that conflict was elaborated on in the first draft script of the aborted [[Star Trek films|film]] ''[[Star Trek: The Beginning]]'', set in [[2159]]. The ship, which was only ever referred to in dialogue and wasn't scripted to appear, was said to be at Risa during a series of Romulan attacks in the [[Sol system]] which initiated the Earth-Romulan War.}}
+
+=== Legacy ===
+Starfleet did not commission another ''Enterprise'' until [[2245]], with the launch of the {{USS|Enterprise|NCC-1701| (NCC-1701)}}. ({{DIS|Brother}}) A piece of the NX-01 which contained [[horonium]] was used in the construction of the NCC-1701. In [[2259]], the horonium from the NX-01 piece was used to power a time portal in order to return [[Ensign]]s [[Brad Boimler]] and [[Beckett Mariner]] to their own time. ({{SNW|Those Old Scientists}})
+
+A [[painting]] of the ''Enterprise'' NX-01 was kept in the [[captain's ready room]] aboard the USS ''Enterprise'' (NCC-1701). ({{SNW|The Broken Circle}})
+
+In the [[2310s]], a young  [[Jean-Luc Picard]] kept a model of the refit ''Enterprise'' NX-01 when he was living in his home along with other models. ([[Star Trek: Picard|PIC]]: [[Hide and Seek (episode)|“Hide and Seek”]])
+
+In [[2370]], Commander [[William T. Riker|William Riker]] spent time on the holodeck of the {{USS|Enterprise|NCC-1701-D|-D}} watching the story of Archer and ''Enterprise'' NX-01. While the ''Enterprise''-D was on a mission searching for the {{USS|Pegasus}}, Riker observed the historical record before revealing to Captain [[Jean-Luc Picard]] that he was involved in an attempted mutiny on that ship while on his first assignment. ({{ENT|These Are The Voyages...}}; {{TNG|The Pegasus}})
+
+In [[2381]], when Riker was Captain of the {{USS|Titan|NCC-80102}}, he again spent time on the holodeck watching the story of Archer and ''Enterprise'' NX-01, commenting when he returned to the bridge that those guys "[[Faith of the heart|had a long road getting from there to here]]." ({{LD|No Small Parts}})
+
+In [[2383]], {{dis|Kathryn Janeway|hologram|Hologram Janeway}} showed the young crew of the {{USS|Protostar}} an image of the ''Enterprise'' NX-01 while explaining the history of the Federation and Starfleet to them. ({{PRO|Starstruck}})
+
+In [[2401]], the ''Enterprise'' NX-01 was among the vessels that were shown in the posters promoting [[Frontier Day]]. ([[Star Trek: Picard|PIC]]: [[The Next Generation (episode)|“The Next Generation”]])
+
+In [[3191]], Doctor [[Kovich]] revealed to [[Captain]] [[Michael Burnham]] that he was Agent {{dis|Daniels|Crewman}} from the ''Enterprise'' "and other places." ({{DIS|Life, Itself}})
+
+In [[32nd century|3195]], Chancellor [[Nahla Ake]] kept a gold model of the ''Enterprise'' NX-01 in her ready room along with other legendary models of famous starships aboard the [[USS Athena|USS ''Athena'']] and [[Starfleet Academy]]. ([[Star Trek: Starfleet Academy|SA]]: [[Come, Let's Away (episode)|“Come Let's Away”]])
+
+== Achievements ==
+''Enterprise''{{'}}s voyages of exploration were not entirely into unknown territory, as the ship was aided by the Vulcan star charts. However, it participated in several historically significant events, such as the discovery of the Temporal Cold War, ({{ENT|Broken Bow}}) the return to [[Terra Nova]], ({{ENT|Terra Nova}}) continued involvement in Vulcan/Andorian hostilities, ({{ENT|The Andorian Incident}}, et al.) the destruction of the colony on Paraagan II, ({{ENT|Shockwave}}) the first Human encounter with a non-corporeal lifeform, ({{ENT|The Crossing}}) the discovery of a lost Human [[tribe]] in the Delphic Expanse, ({{ENT|North Star}}) the [[Xindi incident]], ({{ENT|The Expanse}}, ''et al.'') the Augment Crisis, ({{ENT|Borderland}}, ''et al.'') the Vulcan Reformation, ({{ENT|The Forge}}, ''et al.'') and the formation of {{dis|Alliance|2154|the first alliance}} with the Vulcans, Andorians, and Tellarites, ({{ENT|Babel One}}) which led to the founding of the Coalition of Planets. ({{ENT|Terra Prime}})
+
+''Enterprise'' also made Earth's [[first contact]] with numerous species, including:
+* [[Akaali]], [[July]] 2151 ({{ENT|Civilization}})
+{{bginfo|Official first contact was unavoidably made with only [[Riaan|a single Akaali]], as this species was too [[pre-industrial society|pre-industrial]] and still not [[warp-capable]].}}
+* [[Andorian]]s, [[June]] 2151 ({{ENT|The Andorian Incident}})
+* [[Antaran]]s, early 2153 ({{ENT|The Breach}})
+* [[Arkonian]]s, late 2152 ({{ENT|Dawn}})
+* [[Axanar]], [[May]] 2151 ({{ENT|Fight or Flight}})
+* [[Borg]], {{dis|March|month}} 2153 ({{ENT|Regeneration}}) ''Note: This first contact remained unconfirmed until at least [[2365]]'' ({{TNG|Q Who}})
+* [[Coridanite]]s, [[October]] 2151 ({{ENT|Shadows of P'Jem}})
+* [[Enolian]]s, late 2152 ({{ENT|Canamar}})
+* [[Eska]], [[November]] 2151 ({{ENT|Rogue Planet}})
+* [[Ferengi]], [[December]] 2151 ({{ENT|Acquisition}}) ''Note: This first contact remained unconfirmed until at least [[2364]]'' ({{TNG|The Last Outpost}})
+* [[Illyrian]]s, early 2154 ({{ENT|Damage}})
+* [[Kantare]], [[December]] 2151 ({{ENT|Oasis}})
+* [[Klingon]]s, [[April]] 2151 ({{ENT|Broken Bow}})
+* [[Kriosian]]s, [[September]] 2152 ({{ENT|Precious Cargo}})
+* [[Kreetassan]]s, [[January]] 2152 ({{ENT|Vox Sola}}) ''Note: The ship later conducted a follow-up visit to the Kreetassan homeworld in mid-2152'' ({{ENT|A Night In Sickbay}})
+* [[Malurian]]s, [[July]] 2151 ({{ENT|Civilization}})
+* [[Menk]], [[September]] 2151 ({{ENT|Dear Doctor}})
+* [[Na'kuhl]], 1944 of an alternate timeline ({{ENT|Storm Front}})
+* [[Orion]]s, [[May]] 2154 ({{ENT|Borderland}})
+* [[Organian]]s, 2154 ({{ENT|Observer Effect}}) ''Note: The Organians wiped the minds of all on board, erasing all memories of this first contact. First contact wouldn't be officially made until [[2267]].''
+* [[Osaarian]]s, [[September]] 2153 ({{ENT|Anomaly (ENT)}})
+* [[Paraagan]]s, {{dis|March|month}} 2152 ({{ENT|Shockwave}})
+* [[Retellian]]s, [[September]] 2152 ({{ENT|Precious Cargo}})
+* [[Risian]]s, [[February]] 2152 ({{ENT|Two Days and Two Nights}})
+* [[Romulan]]s, [[April]] 2152 ({{ENT|Minefield}}) ''Note: First visual contact was not made until [[2266]]; all that was seen of the Romulans was their ship'' ({{TOS|Balance of Terror}})
+* [[Sphere-Builder]]s, [[December]] 2153 ({{ENT|Harbinger}})
+* [[Skagaran]]s, [[October]] [[2153]] ({{ENT|North Star}})
+* [[Suliban]], [[April]] 2151 ({{ENT|Broken Bow}})
+* [[Takret]], [[September]] 2152 ({{ENT|The Catwalk}})
+* [[Tandaran]]s, [[January]] 2152 ({{ENT|Detained}})
+* [[Tholian]]s, late 2152 ({{ENT|Future Tense}})
+* [[Triannon]]s, [[November]] 2153 ({{ENT|Chosen Realm}})
+* [[Valakian]]s, [[September]] 2151 ({{ENT|Dear Doctor}})
+* [[Vissian]]s, early 2153 ({{ENT|Cogenitor}})
+* [[Wraith]]s, [[November]] 2151 ({{ENT|Rogue Planet}})
+* [[Xindi]], [[September]] 2153 ({{ENT|The Xindi}})
+* [[Xyrillian]]s, [[May]] 2151 ({{ENT|Unexpected}})
+
+== Command crew ==
+<!--Used the best possible dating as given in the series-->
+[[File:NX01 crew on Earth.jpg|thumb|The regular command crew of ''Enterprise'' NX-01]]
+[[File:Enterprise NX-01 plaque.jpg|thumb|''Enterprise''{{'}}s [[dedication plaque]], located to the left of the bridge [[turbolift]]]]
+* [[Commanding officer]]
+** [[Jonathan Archer]] ([[2150]]&ndash;[[2161]])
+** [[T'Pol]] ([[2152]], [[2154]]) {{small|(acting)}}
+** [[Charles Tucker III]] (2152, [[2153]], 2154) {{small|(acting)}}
+* [[First officer]] / [[science officer]]
+** T'Pol ([[2151]]&ndash;2161)
+** Charles Tucker III (2154) {{small|(acting first officer)}}
+* [[Chief engineer]]
+** Charles Tucker III (2151&ndash;2161)
+** [[Kelby]] (2154)
+* [[Tactical officer]] / [[armory officer]]
+** [[Malcolm Reed]] (2151&ndash;2161)
+** {{dis|Billy|Starfleet}} (2152)
+** [[Alex]] (2153)
+* [[Helmsman]]
+** [[Travis Mayweather]] (2151&ndash;2161)
+** [[Tanner]] (2151&ndash;2153)
+** [[Hutchison]] (2152&ndash;2154)
+** [[Rossi]] (2153)
+* [[Communications officer]]
+** [[Hoshi Sato]] (2151&ndash;2161)
+* [[Chief medical officer]]
+** [[Phlox]] (2151&ndash;2161)
+* [[Military Assault Command Operations|MACO detachment]] [[commanding officer|CO]]
+** [[J. Hayes]] (2153&ndash;2154)
+* [[Security chief]]
+** Malcolm Reed (2151&ndash;2161)
+{{bginfo|See also: [[Enterprise (NX-01) personnel|''Enterprise'' (NX-01) personnel]]}}
+
+== Alternate timelines ==
+=== 2153 through 2165 ===
+In one alternate timeline, Captain Archer's [[brain]] was infected with [[interspatial parasite]]s in [[October]] 2153. These parasites caused him to develop [[anterograde amnesia]], and led to him being relieved of command. Sub-Commander T'Pol received a field commission from Starfleet, becoming the ship's new captain. She continued the search for the Xindi weapon.
+
+[[File:Enterprise with disabled nacelle.jpg|thumb|left|''Enterprise'', severely damaged]]
+In 2154, the crew of ''Enterprise'' learned the weapon was being built at Azati Prime. But as they drew close, the ship was attacked by two [[Xindi-Reptilian]] vessels. The ship suffered substantial damage: thirteen crew members died, including Travis Mayweather, and twenty-three were injured. In addition, the [[starboard]] [[nacelle]] was out of commission, limiting the ship to warp 1.7. By the time ''Enterprise'' reached Azati Prime at that speed, the weapon had been launched. ''Enterprise'' managed to follow it back to Earth through a [[subspace vortex]], but the crew's efforts were in vain and Earth was destroyed.
+
+In 2155, ''Enterprise'' led one of several convoys of survivors to [[Ceti Alpha V]], where Humanity hoped to resettle, to escape the wrath of the Xindi. When the ship arrived there in [[2156]], T'Pol turned command over to Commander Tucker; the ship's new responsibility was to patrol the [[Ceti Alpha system]]. The ship was upgraded with [[shields]] provided by General Shran of the [[Andorian Imperial Guard]].
+
+[[File:Enterprise bridge destroyed.jpg|thumb|The bridge explodes, shortly before ''Enterprise'' does]]
+In [[2165]], ''Enterprise'' was [[Battle of Ceti Alpha V|attacked by Xindi forces]] that had finally located Ceti Alpha, just as Archer and T'Pol had returned to the ship to attempt a treatment that would cure Archer. During the treatment, it was discovered that destruction of the parasites in the present erased them in the past; curing Archer of the parasites would change history, so that he was never infected. In a desperate bid to change the timeline and save Earth, Archer and T'Pol vaporized the ship in a [[subspace implosion]], thus preventing the parasites in Archer's brain from ever having infected him, creating a new timeline. ({{ENT|Twilight}})
+
+=== 2037 ===
+[[File:Enterprise (NX-01) alternate, E2.jpg|thumb|left|The alternate ''Enterprise'']]
+In a different alternate timeline, the ship's trip through a subspace corridor from the [[Kovaalan]] nebula to the [[Xindi Council planet]] in February 2154 would have sent it to the year [[2037]]. The [[particle]] wake from a damaged [[impulse manifold]] caused the corridor to shift in time. Unable to return to the present, and at pains to prevent damaging the timeline by visiting Earth, Captain Archer decided to wait in the Delphic Expanse until the ship could stop the Xindi primary weapon from attacking Earth.
+
+To survive for all that time, ''Enterprise'' forged alliances with other species, trading its advanced technology for food and supplies. The ship even acquired alien crew members, such as Archer's wife, [[Esilia]]; his great-granddaughter remained a member of the crew. With time, the ship acquired advances from other races as well. By 2154, its atmosphere processors had been doubled in efficiency, it acquired an [[isomagnetic collector]] from the [[Ikaaran]]s, and it had a tractor beam installed. In addition, [[Haradin]] traders provided the technology to upgrade the [[plasma injector]]s and allow the ship to reach warp 6.9 for a brief time, but the ship's injectors were too old to take the stress, and so they couldn't use the technology. The ship had been repeatedly detected by Xindi tracking stations, but the readings were never confirmed.
+
+By 2153, all of the original crew had died except for T'Pol, now more in touch with her emotions than she had been in the past. [[Lorian]] was in command of the ship, [[Karyn Archer]] was executive officer and [[pilot]], and [[Greer]] was tactical officer. ''Enterprise''{{'}}s crew tried to stop the Xindi probe from being launched at Earth, but Lorian gave the order to ram it too late, and the probe departed. In 2154, ''Enterprise'' rendezvoused with the ''Enterprise'' of that time period, just before it entered the corridor.
+
+Lorian provided Archer with the Haradin specifications, but the future T'Pol intervened, showing that performing the upgrade was too dangerous. She suggested ''Enterprise'' upgrade its impulse manifold to reduce particle wake, but Lorian refused to let Archer carry out the plan; he stole the 2154 ship's injectors to use them himself. The two ''Enterprise''s deadlocked in space battle, and Lorian eventually relented, agreeing to follow Archer's plan; Archer's ''Enterprise'' made it safely through the corridor. ({{ENT|E²}})
+
+{{bginfo|The fate of Lorian's ''Enterprise'' is unknown. It may have been destroyed by the Kovaalans it was fighting at last sight, it may have escaped, or it may have been erased from history by allowing the 2154 ''Enterprise'' to make it through the corridor.|In the final draft script of "E²", this version of ''Enterprise'' was commonly referred to as "''Enterprise''-2" and was described thus; "''Although identical to our ship in many ways, this ''Enterprise'' is more than a century old... its well-worn and battlescarred... and its hull has been modified in places with alien technology.''" Regarding the vessel's interior, the script commented, "''This ship has a distinctive 'lived-in' feel... the lighting is different, some panels on the wall have been modified with alien technology [....] This ship is a little more crowded than our ''Enterprise."|[[Brannon Braga]] once recalled, "''I was just very intrigued with the idea of a duplicate ''Enterprise'' that's much more ancient. The idea of two ''Enterprise''s locked in battle was very cool.''" ({{STC|151|34}})}}
+
+=== Alternate reality ===
+[[File:Enterprise NX-01 model.jpg|thumb|A model of ''Enterprise'' on Marcus's desk]]
+In [[2259]] of the {{NIR}}, a replica of this starship was on display in the office of Admiral {{NIR|Alexander Marcus}}. This ship was considered historically on par with the ''[[Wright Flyer]]'', the ''[[Spirit of St. Louis]]'', and the ''Phoenix'', among others. ({{film|12}})
+
+{{bginfo|Although not clearly identified in the film as being the NX-01, the creators of the model have revealed that it is indeed a replica of Archer's ''Enterprise''. ''{{TrekMovie.com|2013/05/23/qmx-made-props-for-star-trek-into-darkness-replicas-available-to-buy-this-summer-hot-wheels-into-darkness-die-cast}}''}}
+
+{{Ships Enterprise}}
+{{NX class starships}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{ENT}}
+** {{e|Broken Bow}}
+** {{e|Fight or Flight}}
+** {{e|Strange New World}}
+** {{e|Unexpected}}
+** {{e|Terra Nova}}
+** {{e|The Andorian Incident}}
+** {{e|Breaking the Ice}}
+** {{e|Civilization}}
+** {{e|Fortunate Son}}
+** {{e|Cold Front}}
+** {{e|Silent Enemy}}
+** {{e|Dear Doctor}}
+** {{e|Sleeping Dogs}}
+** {{e|Shadows of P'Jem}}
+** {{e|Shuttlepod One}}
+** {{e|Fusion}}
+** {{e|Rogue Planet}}
+** {{e|Acquisition}}
+** {{e|Oasis}}
+** {{e|Detained}}
+** {{e|Vox Sola}}
+** {{e|Fallen Hero}}
+** {{e|Desert Crossing}}
+** {{e|Two Days and Two Nights}}
+** {{e|Shockwave}}
+** {{e|Shockwave, Part II}}
+** {{e|Carbon Creek}}
+** {{e|Minefield}}
+** {{e|Dead Stop}}
+** {{e|A Night In Sickbay}}
+** {{e|Marauders}}
+** {{e|The Seventh}}
+** {{e|The Communicator}}
+** {{e|Singularity}}
+** {{e|Vanishing Point}}
+** {{e|Precious Cargo}}
+** {{e|The Catwalk}}
+** {{e|Dawn}}
+** {{e|Stigma}}
+** {{e|Cease Fire}}
+** {{e|Future Tense}}
+** {{e|Canamar}}
+** {{e|The Crossing}}
+** {{e|Judgment}}
+** {{e|Horizon}}
+** {{e|The Breach}}
+** {{e|Cogenitor}}
+** {{e|Regeneration}}
+** {{e|First Flight}}
+** {{e|Bounty}}
+** {{e|The Expanse}}
+** {{e|The Xindi}}
+** {{e|Anomaly (ENT)}}
+** {{e|Extinction}}
+** {{e|Rajiin}}
+** {{e|Impulse}}
+** {{e|Exile}}
+** {{e|The Shipment}}
+** {{e|Twilight}}
+** {{e|North Star}}
+** {{e|Similitude}}
+** {{e|Carpenter Street}}
+** {{e|Chosen Realm}}
+** {{e|Proving Ground}}
+** {{e|Stratagem}}
+** {{e|Harbinger}}
+** {{e|Doctor's Orders}}
+** {{e|Hatchery}}
+** {{e|Azati Prime}}
+** {{e|Damage}}
+** {{e|The Forgotten}}
+** {{e|E²}}
+** {{e|The Council}}
+** {{e|Countdown}}
+** {{e|Zero Hour}}
+** {{e|Storm Front}}
+** {{e|Storm Front, Part II}}
+** {{e|Home}}
+** {{e|Borderland}}
+** {{e|Cold Station 12}}
+** {{e|The Augments}}
+** {{e|The Forge}}
+** {{e|Awakening}}
+** {{e|Kir'Shara}}
+** {{e|Daedalus}}
+** {{e|Observer Effect}}
+** {{e|Babel One}}
+** {{e|United}}
+** {{e|The Aenar}}
+** {{e|Affliction}}
+** {{e|Divergence}}
+** {{e|Bound}}
+** {{e|Demons}}
+** {{e|Terra Prime}}
+** {{e|These Are The Voyages...}}
+* {{Film|12}} {{small|(model)}}
+* {{PIC}}
+** {{e|Hide and Seek}} {{small|(model)}}
+** {{e|The Next Generation}} {{small|(poster)}}
+** {{e|The Bounty}}
+** {{e|Vox}}
+** {{e|The Last Generation}}
+* {{SNW}}
+** {{e|The Broken Circle}} {{small|(painting)}}
+** {{e|Ad Astra per Aspera}} {{small|(painting)}}
+** {{e|Under the Cloak of War}} {{small|(painting)}}
+** {{e|Subspace Rhapsody}} {{small|(painting)}}
+** {{e|Hegemony}} {{small|(painting)}}
+* {{vST}}
+** {{e|Holograms All the Way Down}} {{small|(hologram)}}
+* {{SA}}
+** {{e|Come, Let's Away}} {{small|(model)}}
+</div>
+
+=== Background information ===
+==== Name ====
+As evidenced by the second draft script of {{s|ENT}} pilot episode {{e|Broken Bow}}, this ship was originally to have been called the SS ''Enterprise''. In the proceedings before the show's premiere, that was how the vessel was repeatedly referred to. (''{{dis|Broken Bow|novel}}'', paperback ed., p.&nbsp;260; {{STC|134|76}})
+
+Unlike later ships to bear the name, the NX ''Enterprise'' is generally referred to as a proper name, without a "the", in the manner that one refers to [[James T. Kirk]]'s ship, '''the''' {{USS|Enterprise|NCC-1701}}.
+
+==== Concept origins ====
+Among the first thoughts that ''Star Trek: Enterprise'' co-creator [[Rick Berman]] had for the series that became ''Enterprise'' was that he wanted the new series to be set on a spaceship that was heading out rather than making a return journey home, in order to differentiate the craft from the likes of [[Deep Space 9]] and the {{USS|Voyager}}. ({{STC|134|12}}) Having considered alternatives such as focusing the series on an era before there were ships or instead featuring a fleet of ships, Berman and fellow series co-creator [[Brannon Braga]] finally selected the idea that was to become ''Enterprise''. "''We decided to make it the first warp five starship,''" Braga noted. ({{e|Broken Bow}} [[audio commentary]], [[ENT Season 1 DVD]]/[[ENT Season 1 Blu-ray|Blu-ray]])
+
+[[File:USS Enterprise (alternate reality) under construction.jpg|thumb|The {{NIR}} {{USS|Enterprise|NCC-1701 alternate reality}}: the "hero" ship that succeeded the NX-class ''Enterprise'' in reality, and a vessel which, unlike its immediate predecessor, was depicted as being built on Earth]]
+Rick Berman originally imagined the series as following the ship's construction on Earth, an idea Brannon Braga also wanted to see actualized. They were interested in making either all or most of the series' [[ENT Season 1|first season]] focus on the building of the vessel &ndash; which was, at that time, conceived as Earth's first warp 5 capable starship &ndash; and for the ship's development to be controversial among the Humans who were on Earth. The ship would have been depicted as launching after its construction was completed. Because executives at [[Paramount Pictures|Paramount]] favored a more conventional setting for the new ''[[Star Trek]]'' series, however, the starship's launch was in the pilot episode {{e|Broken Bow}}. ("To Boldly Go: Launching ''Enterprise'', Part I: Countdown", [[ENT Season 1 Blu-ray]] special features)
+
+The dropped concept of showing ''Enterprise''{{'}}s construction thrilled [[Manny Coto]]. "''That would have been fascinating, to see ''Enterprise'' built, to start from scratch, from the very beginning,''" he enthused. Coto, a long-time fan of how Romulan [[scope]]s are used in {{TOS|Balance of Terror}} without a viewscreen, also wished that ''Enterprise'' initially had had no viewscreen, with tubes similar to the Romulan devices instead being used by the crew to look outside the vessel, and that a viewscreen had been installed on the ship during the course of the series. ("Before Her Time: Decommissioning ''Enterprise'', Part One: New Voices", [[ENT Season 4 Blu-ray]] special features)
+
+==== Impact of identity ====
+The fact that the NX-class ''Enterprise'' was planned to be the focus of a weekly series, which viewers would hopefully watch each week, meant that the design of its bridge was purposefully made to look comfortable and less claustrophobic than a [[submarine]] interior. ({{STC|134|76}}) Production Designer [[Herman Zimmerman]] contemplated the importance of the vessel's lineage while orchestrating the ship's design. He subsequently mused, "''In the case of ''Star Trek'', it's a special kind of vehicle &ndash; no pun intended &ndash; for storytelling because it has such a rich history.''" (''{{dis|Broken Bow|novel}}'', paperback ed., p.&nbsp;261) Both the historical significance of the vessel and how the craft was to be focused on in the show meant the ship not only needed to look like a realistic precursor of Captain Kirk's USS ''Enterprise'' but also "had to be interesting and something that the ''Star Trek'' fans would find exciting," in Rick Berman's words. ({{STTM|2|7|13}})
+
+[[File:Enterprise (NX-01) approval model.jpg|thumb|left|The unrefined approval model of ''Enterprise'']]
+''Enterprise'' was the first "hero" ship in a ''Star Trek'' series for which the development of its design was aided by [[CGI]]. ({{STC|136}}, p.&nbsp;34) The fact that the ship was planned to be portrayed on-screen over the course of seven years was not on CGI illustrator [[Doug Drexler]]'s mind, though, as he set to work on creating a preliminary approval [[CGI model]] of the vessel, which he originally assumed would serve merely as a quick mock-up. ({{STTM|2|10}}, p.&nbsp;26)
+
+The [[UPN]] press kit promoting the series included a blurred photograph that seemed to be of a door or a corridor aboard the ship, which stirred up online fan speculation about what the image showed. Rick Berman later responded, "''That's actually funny. We had no art which was approved at that point and that was an out-of-focus picture that was actually taken on one of our sets.''" ({{STC|134}}, p.&nbsp;15) The prototype CG model of the ship garnered promotion for the vessel, prior to the launch of the series. "''It appeared very early on in print before the high resolution model was ready,''" offered Doug Drexler. {{DrexFiles|2009/04/03/nx-approval-model}} The vessel's early publicity also included Archer actor [[Scott Bakula]] giving {{wt|Entertainment Tonight}} a tour of the ''Enterprise'' sets. (''[[Cinefantastique]]'', Vol. 33, No. 5, p.&nbsp;19)
+
+The uncertainty over how ''Enterprise'' would look was immediately apparent to [[Michael Sussman]] and [[Phyllis Strong]] as they set to work on writing {{e|Strange New World}}, the first regular episode of ''Star Trek: Enterprise''. Hence, Sussman's first thought straight after they wrote "EXT. SPACE &ndash; ENTERPRISE" was to wonder what the ship actually looked like. {{el|larrynemecek.com/articles/mike-sussman-profile.pdf}}
+
+==== Depicting the ship ====
+[[File:Doug Drexler and Enterprise NX.jpg|thumb|Doug Drexler with a [[QMx]] prototype model of ''Enterprise'']]
+Although both Herman Zimmerman and Doug Drexler favored a slightly bronze tint for ''Enterprise''{{'}}s hull, this coloration was altered after they sent the approval CG model of the craft to [[Foundation Imaging]], to be refined into the high resolution version of the ship, for production. Regarding the alteration in color, Drexler later conceded, "''I don't know where that change originated.''" {{DrexFiles|2009/04/03/nx-approval-model}}
+
+At the time the high-resolution model was created, ''Enterprise'' was technically the most photo-realistic ship ever built for ''Star Trek''. Fully meaning for that eventual model to be shown over the projected seven-year series run, Foundation Imaging attempted to make it as detailed as they possibly could. ({{STTM|2|10}}, pp.&nbsp;25 & 26)
+
+No practical [[studio model]]s of ''Enterprise'' were ever made for the series; it was the first ''Star Trek'' main ship to be depicted without the creation of a practical model. However, Doug Drexler did create a paper miniature of the vessel, a study model for Foundation Imaging to view what the ship would probably look like from certain angles. ({{STM|86|21 & 22}})
+
+In the revised final draft script of "Broken Bow", ''Enterprise'' was to be introduced with a close-up on a small section of the ship's hull, followed by the camera pulling back and action continuing from that point on. This doesn't match how the craft is introduced in the final version of the episode. However, the script did make it clear, in that and subsequent scenes, that the ship was only ever to be partly shown prior to its launch (which was described as "''Our first full view of the majestic ship''"), which is true of how the vessel is depicted in the episode's final edit. {{st-minutiae|resources/scripts/ent001.txt}}
+
+During ''Star Trek: Enterprise''{{'}}s ultimately four-season run, the NX-class ''Enterprise'' appeared in all episodes of the series except for the two-part {{e|In A Mirror, Darkly}} and {{e|In A Mirror, Darkly, Part II}} (though its [[ISS Enterprise (NX-01)|mirror counterpart]] did appear in the former episode).
+
+As scripted for ENT penultimate episode {{e|Terra Prime}} and series finale {{e|These Are The Voyages...}}, ''Enterprise'' was to be depicted in the last shot of both episodes in a slightly different way to how it is shown on screen at the conclusion of those two installments. For instance, the final draft script of "Terra Prime" had ''Enterprise'', in the episode's final view of the ship, travel from the dark side of Earth to the side of the planet illuminated by Sol. In the final edit of the episode, though, ''Enterprise'' goes the opposite way, traveling from the light side of Earth to the darkened part. Also, ''Enterprise'' is traveling towards a blue nebula in the series' last shot of the vessel, though no such nebula was mentioned in the final draft script of "These Are the Voyages...".
+
+==== Other notes ====
+[[File:Enterprise NX-01, Drexler refit.jpg|thumb|"(SS) ''Enterprise'' NX-01 Refit"]]
+[[File:USS Enterprise NX-01, production fact sheet.jpg|thumb|USS ''Enterprise'' NX-01]]
+Doug Drexler had a concept for the development of ''Enterprise'' that was, until {{s|PIC}}, never used on the show. "''My idea was that at the end of the fourth season, the ship would put into drydock for a major refit,''" he explained. "''After four years, out there, dealing with unknowns, it would be time to upgrade the ship based on everything they had learned.''" {{DrexFiles|2009/06/13/nx-01-enterprise-class}} Drexler later assisted in the production of models of this "(SS) ''Enterprise'' NX-01 Refit" for [[Polar Lights]] and the [[Star Trek: The Official Starships Collection]]. A CG render of the ship also appeared in the ''{{dis|Star Trek: Ships of the Line|2014}}'' calendar.
+
+The distinctive ''Enterprise'' NX-01 emblem was created by [[Wendy Drapanas]]. ({{STC|144|36}}) (Also see [[assignment patch]])
+
+A great number of panels from the ''Enterprise'' sets have been sold off in the [[It's A Wrap! sale and auction|''It's A Wrap!'' sale and auction]] on eBay. {{stala|9471}} {{stala|9472}} {{stala|9480}} {{stala|9481}} {{stala|9578}} {{stala|9579}} {{stala|9583}} {{stala|9645}} {{stala|9647}} {{stala|9649}} {{stala|9664}} {{stala|9694}} A [[shelf]], seen inside the set for the crew quarters, was also sold off at the [[Star Trek auctions|auction]]. {{stala|9516}}
+
+The Artisan prop and model shop of [[Quantum Mechanix]], QMx FX Cinema Arts, was asked to illustrate the history of space flight with models for {{film|12}}. The NX-class ''Enterprise'' was included in the models constructed, of which there were fourteen different classes in total. On the organization's website, there was a picture of the ship. {{broken link|qmxonline.com/news/stid-history-of-starflight-models}}
+
+=== Apocrypha ===
+In novels set after the events of the Terra Prime crisis &ndash; during which it is revealed that Tucker's death was faked and future records altered so that he could investigate Romulan activity &ndash; ''Enterprise'' is involved in several major battles during the Earth-Romulan War up until the climactic Battle of Cheron in 2160, during which she was attacked by the Romulan flagship, sustaining such serious damage that she had to be decommissioned. (''[[To Brave the Storm]]''; ''[[A Choice of Futures]]'') She is subsequently acquired by the Smithsonian Institution for its orbital annex, being meticulously restored with many interior surfaces covered in plastic to protect them from contact by visiting tourists. (''A Choice of Futures'') Archer himself later canceled a proposal to construct the first Federation starship ''Enterprise'' in the mid 2160s, feeling the name should remain in honorable retirement for sometime before being used again. (''Live by the Code'')
+
+[[File:Star Trek Operation Annihilate Young Kirk and Winona 2240s.jpg|thumb|230px|Holographic projection of the NX-01 (top right) in alternate Jim Kirk's room]]
+''Enterprise'' is featured in the first few levels of the ''[[Star Trek: Encounters]]'' video game. Its levels are based off of the third season of ''Enterprise'', and involve the search for and destruction of the [[Xindi weapon]], as well as defeating the plans of the [[Sphere-Builder]]s. In addition, ''Enterprise'' appears in the game's last level, when a temporal anomaly appears near [[Earth]]. When the anomaly causes the {{USS|Enterprise|NCC-1701-E|-E}} to vanish, ''Enterprise'' is left alone to battle a fleet of [[Dominion]] warships. In the end, ''Enterprise'' NX-01 joins forces with the {{USS|Enterprise|NCC-1701-A|-A}}, ''Enterprise''-E, the {{USS|Defiant|2370}}, and USS ''Voyager'' to defeat a combined Xindi, [[Klingon]], Romulan, Dominion, and [[Borg]] fleet.
+
+In the [[Pocket ENT]] novel ''[[Beneath the Raptor's Wing]]'', the [[Latin language|Latin]] phrase "Ad eundum quo nemo ante iit" was added to ''Enterprise''{{'}}s mission patch. It was chosen, and then translated, from a speech given by Zefram Cochrane before his disappearance.
+
+In the {{NIR}}, ''Enterprise'' appears as a holographic depiction in young {{NIR|James T. Kirk}}'s bedroom during the [[2240s]] near the start of the comic "[[Operation: Annihilate, Part 1]]".
+
+=== External links ===
+* {{wikipedia|Enterprise (NX-01)|''Enterprise'' (NX-01)}}
+* {{eavesdropping|2009/03/25/the-early-nx-01/|Early design sketches|external}}
+* {{mbeta|Enterprise (NX-01)|''Enterprise'' (NX-01)}}
+* {{STOwiki}}
+
+{{featured|date=June 2004|id=18092|re-date=June 2012|re-id=1407567}}
+
+[[Category:Earth starships]]
+
+[[bg:Ентърпрайз (NX-01)]]
+[[ca:Enterprise (NX-01)]]
+[[cs:Enterprise (NX-01)]]
+[[de:Enterprise (NX-01)]]
+[[es:Enterprise (NX-01)]]
+[[fr:Enterprise (NX-01)]]
+[[it:Enterprise (NX-01)]]
+[[ja:エンタープライズ(NX-01)]]
+[[nl:Enterprise (NX-01)]]
+[[pl:Enterprise (NX-01)]]
+[[pt:Enterprise (NX-01)]]
+[[ro:Enterprise (NX-01)]]
+[[ru:Энтерпрайз (NX-01)]]
+[[sv:Enterprise (NX-01)]]

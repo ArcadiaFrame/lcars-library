@@ -3,7 +3,7 @@
 id: import.memory-alpha-cesnar
 type: wiki-import
 title: 'Memory Alpha import: Cesnar'
-summary: Candidate facts from Memory Alpha "Cesnar" (revision 3517583), no matching record yet.
+summary: Candidate facts from Memory Alpha "Cesnar" (revision 3517583), matched to planet.cesnar.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Cesnar
   revision_id: 3517583
   source: source.memory-alpha-cesnar
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.cesnar
+  match: source-link
+  state: merged
+  target: planet.cesnar
   era:
     from: 2262
     to: 2262
@@ -30,7 +29,13 @@ data:
   - id: ma-location
     claim: 'Cesnar location: Alpha or Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Alpha or Beta Quadrant
     raw: Alpha or Beta Quadrant
+  - id: ma-species
+    claim: Cesnar is home to Cesnar natives.
+    from: infobox:species
+    raw: Cesnar natives
   - id: ma-status
     claim: 'Cesnar: Habitable (as of 2262).'
     from: infobox:status
@@ -40,6 +45,7 @@ data:
     - person.christopher-pike
     - person.james-t-kirk
     - ship.enterprise-ncc-1701
+    - species.rodaxian
     unresolved:
     - Planet
     - Cesnar native
@@ -63,7 +69,6 @@ data:
     - Cesnar Grand
     - Alpha crew
     - Shore leave
-    - Rodaxian
     - Vacation
     - Gas
     - Captain

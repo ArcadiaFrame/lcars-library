@@ -1,0 +1,19 @@
+id: planet.archernar-iv
+type: planet
+title: Archernar IV
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-archernar-iv
+    revision_id: 906942
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Archernar star system, the galaxy's Alpha Quadrant, coordinates 4029.27, mark 1329
+  class: planetoid / generational ship with class M analogous interio
+  kind: planet
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-archernar-iv (Arcadia approved creating the proposals).
+  No Memory Alpha page: apocrypha only.'

@@ -42,6 +42,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -61,11 +62,14 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.trelane
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Lieutenant
     - Navigator
     - Assistant chief engineer
@@ -79,13 +83,10 @@ data:
     - Landing party
     - Planet
     - Gothos
-    - Hikaru Sulu
     - Abduction
-    - Trelane
     - Alien
     - Climate
     - Oasis
-    - Earth
     - Communications
     - Laser beacon
     - Phaser

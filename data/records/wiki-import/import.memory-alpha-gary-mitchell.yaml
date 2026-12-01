@@ -57,6 +57,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -85,24 +86,32 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.benjamin-finney
+    - person.brad-boimler
     - person.christopher-pike
     - person.elizabeth-dehner
+    - person.erica-ortegas
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.lee-kelso
     - person.nyota-uhura
+    - person.q
+    - person.trelane
+    - planet.delta-vega
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
     - Extrasensory perception
     - Feet
     - Inch
-    - Federation
     - Lieutenant commander
     - Helmsman
     - Deceased
     - KIA
     - Eldman
-    - Delta Vega
     - Jenna Mitchell
     - Mitchell's maternal ancestors 001
     - Gary Lockwood
@@ -132,7 +141,6 @@ data:
     - Leg
     - Blonde lab technician 001
     - Married
-    - Erica Ortegas
     - Starbase 6
     - Solar storm
     - Poker
@@ -147,7 +155,6 @@ data:
     - Deneb IV
     - Nova
     - Disaster recorder
-    - Galactic barrier
     - Strange energies
     - Telepathy
     - Telekinesis
@@ -158,7 +165,6 @@ data:
     - Neutron radiation
     - Ensign
     - Beckett Mariner
-    - Brad Boimler
     - Mentor
     - Commander
     - Jack Ransom
@@ -187,17 +193,12 @@ data:
     - Dave Rossi
     - Roberto Orci
     - Star Trek films
-    - Khan Noonien Singh
     - John Harrison
     - My Brother's Keeper
     - The Autobiography of James T. Kirk
-    - Benjamin Finney
     - Q-Zone
-    - Q
     - Q Continuum characters
-    - Milky Way Galaxy
     - Q-Squared
-    - Trelane
     - Parallel universe
     - Star TreX
     - Second Contact (comic)

@@ -1,0 +1,88 @@
+id: planet.rigel-vii
+type: planet
+title: Rigel VII
+aliases:
+- Aulia
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-rigel-vii
+    revision_id: 3527093
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Beta Quadrant
+  class: M
+  kind: planet
+  native_species:
+  - species.kalar
+facts:
+- id: ma-species
+  claim: Rigel VII is home to Kalar.
+  tags:
+    sources:
+    - source: source.memory-alpha-rigel-vii
+      revision_id: 3527093
+      section: infobox
+- id: ma-status
+  claim: 'Rigel VII: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-rigel-vii
+      revision_id: 3527093
+      section: infobox
+- id: mb-alternate-name
+  claim: Rigel VII is also called Aulia, Beta Orionis A VII.
+  field: /designations
+  value:
+  - Aulia
+  - Beta Orionis A VII
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rigel-vii
+      revision_id: 834812
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Rigel VII location: Rigel system, coordinates 8.51S 1.27E.'
+  field: /location
+  value: Rigel system, coordinates 8.51S 1.27E
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rigel-vii
+      revision_id: 834812
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Rigel VII: class Class M.'
+  field: /class
+  value: Class M
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rigel-vii
+      revision_id: 834812
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Rigel VII is home to Rigellian.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rigel-vii
+      revision_id: 834812
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-rigel-vii, import.memory-beta-rigel-vii (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

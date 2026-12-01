@@ -19,7 +19,7 @@ data:
   page: George Samuel Kirk, Jr.
   revision_id: 978680
   source: source.memory-beta-george-samuel-kirk-jr
-  match: title
+  match: source-link
   state: pending
   target: person.sam-kirk
   era:
@@ -64,6 +64,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -117,15 +118,25 @@ data:
     role: relative
     note: 'wiki other relatives: Henry (distant uncle), Samuel Abraham Kirk (great-grandfather), Tiberius Kirk (paternal
       grandfather), James Davis (mater'
+  - type: related-to
+    target: person.david-marcus
+    role: relative
+    note: 'wiki other relatives: Henry (distant uncle), Samuel Abraham Kirk (great-grandfather), Tiberius Kirk (paternal
+      grandfather), James Davis (mater'
   - type: served-aboard
     target: ship.enterprise-ncc-1701
     note: Previous assignment
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.carol-marcus
     - person.christopher-pike
+    - person.david-marcus
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.spock
+    - planet.earth
     - ship.enterprise-ncc-1701
     - ship.farragut
     - species.andorian
@@ -133,10 +144,8 @@ data:
     unresolved:
     - Riverside
     - Iowa
-    - Earth
     - 12 August
     - 13 April
-    - Federation
     - George Samuel Kirk, Sr.
     - Winona Kirk
     - Aurelan Kirk
@@ -149,7 +158,6 @@ data:
     - Tiberius Kirk
     - James Davis
     - Frank Davis
-    - David Marcus
     - Joseph Kirk
     - Sinjin Kirk
     - Scientist
@@ -158,14 +166,12 @@ data:
     - Lieutenant
     - Deneva
     - Ganjitsu
-    - Hikaru Sulu
     - Hosato Sulu
     - Shimizu Hana
     - Fire
     - Captain
     - Neural parasite
     - Funeral
-    - Carol Marcus
     - Echoes of Yesterday
     - DC Comics
     - 7 September

@@ -3,7 +3,7 @@
 id: import.memory-alpha-delta-vega
 type: wiki-import
 title: 'Memory Alpha import: Delta Vega'
-summary: Candidate facts from Memory Alpha "Delta Vega" (revision 3364109), no matching record yet.
+summary: Candidate facts from Memory Alpha "Delta Vega" (revision 3364109), matched to planet.delta-vega.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Delta Vega
   revision_id: 3364109
   source: source.memory-alpha-delta-vega
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.delta-vega
+  match: source-link
+  state: merged
+  target: planet.delta-vega
   era:
     from: 2265
     to: 2387
@@ -30,7 +29,15 @@ data:
   - id: ma-location
     claim: 'Delta Vega location: Near the Galactic barrier; Delta Vega sector; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Near the Galactic barrier; Delta Vega sector; Alpha Quadrant
     raw: Near the Galactic barrier; Delta Vega sector; Alpha Quadrant
+  - id: ma-class
+    claim: 'Delta Vega: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
   - id: ma-status
     claim: 'Delta Vega: Habitable (as of 2265).'
     from: infobox:status
@@ -38,20 +45,23 @@ data:
   links:
     resolved:
     - class.constitution
+    - org.united-federation-of-planets
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.james-t-kirk
     - person.lee-kelso
+    - planet.earth
+    - planet.talos-iv
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     unresolved:
     - Planet
     - Class M
-    - Galactic barrier
     - Delta Vega sector
     - Alpha Quadrant
     - Vulcan system
     - Uninhabited planets
-    - Earth
     - Crystal
     - Mineral
     - Sector
@@ -61,7 +71,6 @@ data:
     - Okudagram
     - Stardate
     - Galactic Mining Company
-    - Federation
     - Delta-Vega Station
     - Lithium cracking station
     - Valley
@@ -97,7 +106,6 @@ data:
     - Ship
     - Duty
     - Location
-    - Milky Way Galaxy
     - Star chart
     - Quarters
     - Navigation console
@@ -115,7 +123,6 @@ data:
     - Desilu Culver Stage 16
     - 28 July
     - 'These Are the Voyages: TOS Season One'
-    - Talos IV
     - Starfleet Access
     - TOS Season 1 Blu-ray
     - Text commentary
@@ -166,7 +173,6 @@ data:
     - Fr:Delta Vega
     - It:Delta Vega
     - Nl:Delta Vega
-    - United Federation of Planets
     - USS Enterprise (NCC-1701-A)
     - USS Enterprise (NCC-1701-B)
     - USS Enterprise (NCC-1701-D)

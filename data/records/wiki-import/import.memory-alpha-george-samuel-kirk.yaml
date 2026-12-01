@@ -19,7 +19,7 @@ data:
   page: George Samuel Kirk
   revision_id: 3511111
   source: source.memory-alpha-george-samuel-kirk
-  match: title
+  match: source-link
   state: pending
   target: person.sam-kirk
   era:
@@ -55,6 +55,9 @@ data:
   - id: ma-affiliation
     claim: George Samuel Kirk is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'George Samuel Kirk''s occupation: Xenoanthropologist; Research biologist.'
@@ -96,18 +99,43 @@ data:
   - type: sibling-of
     target: person.james-t-kirk
     note: 'wiki sibling: James T. Kirk (brother)'
+  - type: related-to
+    target: person.david-marcus
+    role: relative
+    note: 'wiki relative: Kirk''s pioneer ancestors; Tiberius Kirk (paternal grandfather); (maternal grandfather);
+      Kirk''s uncle; David Marcus (neph'
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - person.cassell
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.david-marcus
+    - person.hemmer
     - person.james-t-kirk
     - person.joseph-m-benga
+    - person.laan-noonien-singh
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.roger-korby
     - person.spock
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - planet.earth
+    - planet.kiley-279
+    - planet.mars
+    - planet.parnassus-beta
+    - planet.valeo-beta-v
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.kerkhovian
     unresolved:
     - Lieutenant junior grade
     - Xenoanthropologist
@@ -117,7 +145,6 @@ data:
     - Flying parasite
     - Riverside
     - Iowa
-    - Earth
     - Deneva
     - George Kirk
     - Winona Kirk
@@ -128,7 +155,6 @@ data:
     - Grandfather
     - Maternal
     - Kirk's uncle 001
-    - David Marcus
     - Nephew
     - Married
     - Aurelan Kirk
@@ -138,7 +164,6 @@ data:
     - Kirk's nephews 001
     - William Shatner
     - Dan Jeannotte
-    - La'An Noonien-Singh
     - Male
     - Scientist
     - Sciences division
@@ -155,30 +180,19 @@ data:
     - Comet
     - C/2260-Quentin
     - Persephone III
-    - Valeo Beta V
-    - Gorn
     - Funeral
     - Chief Engineer
-    - Hemmer
     - Bavali Station
     - Deuterium
     - Refinery
-    - Bannon's Nebula
-    - Parnassus Beta
-    - Montgomery Scott
     - Coronal mass ejection
     - Shangdi system
     - Locust
     - Federation Day
-    - Roger Korby
-    - Trelane
     - Wine
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
-    - Cassell
     - Simon Reeger
     - Acting first officer
     - Acting captain
@@ -199,11 +213,8 @@ data:
     - Dead
     - USS Athena commemoration wall
     - First officer
-    - Kiley 279
     - Mustache
     - DNA
-    - Kerkhovian
-    - Una Chin-Riley
     - Alternate timeline
     - Neutral Zone Incursion
     - Narada incursion reality
@@ -220,7 +231,6 @@ data:
     - Blu-ray
     - 'Star Trek: The Compendium'
     - Last Full Measure
-    - Charles Tucker III
     - Birthdate
     - August
     - TOS Special 3
@@ -237,13 +247,11 @@ data:
     - IDW Publishing
     - 'Star Trek: Ongoing'
     - Mirror universe
-    - Terran Empire
     - Shards and Shadows
     - Zee-Magnees Prize
     - De:George Samuel Kirk
     - Es:George Samuel Kirk
     - Fr:George Samuel Kirk
-    - United Federation of Planets
     - USS Peregrine
     - USS Constitution
     - USS Athena

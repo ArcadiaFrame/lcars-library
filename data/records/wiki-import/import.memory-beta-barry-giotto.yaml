@@ -19,7 +19,7 @@ data:
   page: Barry Giotto
   revision_id: 981041
   source: source.memory-beta-barry-giotto
-  match: title
+  match: source-link
   state: pending
   target: person.giotto
   era:
@@ -55,6 +55,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -78,13 +79,15 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.benjamin-finney
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.spock
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     unresolved:
-    - Federation
     - Security
     - Officer
     - Security chief
@@ -108,10 +111,8 @@ data:
     - Security team
     - Capella IV
     - Capellan
-    - Klingon
     - Belle Terre Colonial Expedition
     - Yukon
-    - Ben Finney
     - Rank insignia
     - Wagon Train to the Stars
     - From History's Shadow

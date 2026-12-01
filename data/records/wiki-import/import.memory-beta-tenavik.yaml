@@ -3,7 +3,7 @@
 id: import.memory-beta-tenavik
 type: wiki-import
 title: 'Memory Beta import: Tenavik'
-summary: Candidate facts from Memory Beta "Tenavik" (revision 975984), no matching record yet.
+summary: Candidate facts from Memory Beta "Tenavik" (revision 975984), matched to person.tenavik.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Tenavik
   revision_id: 975984
   source: source.memory-beta-tenavik
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.tenavik
+  match: source-link
+  state: merged
+  target: person.tenavik
   era:
     from: 2256
     to: 2411
@@ -30,6 +29,9 @@ data:
   - id: mb-species
     claim: Tenavik is Klingon.
     from: infobox:species
+    field: /species
+    value:
+    - species.klingon
     raw: Klingon
   - id: mb-born
     claim: Tenavik was born 2257.
@@ -66,17 +68,31 @@ data:
     claim: 'Tenavik, other relatives: Ujilli (great uncle), T''Kuvma (kinsman), J''Ula (kinswoman), T''Klor (kinsman).'
     from: infobox:other relatives
     raw: Ujilli (great uncle), T'Kuvma (kinsman), J'Ula (kinswoman), T'Klor (kinsman)
+  candidate_relations:
+  - type: child-of
+    target: person.voq
+    role: father
+    note: 'wiki father: Voq'
+  - type: child-of
+    target: person.lrell
+    role: mother
+    note: 'wiki mother: L''Rell'
+  - type: related-to
+    target: person.tkuvma
+    role: relative
+    note: 'wiki other relatives: Ujilli (great uncle), T''Kuvma (kinsman), J''Ula (kinswoman), T''Klor (kinsman)'
   links:
     resolved:
     - person.christopher-pike
+    - person.lrell
+    - person.tkuvma
+    - person.voq
+    - planet.boreth
+    - ship.uss-discovery
+    - species.klingon
     unresolved:
-    - Klingon
-    - Boreth
     - Clerics of Boreth
-    - L'Rell
-    - Voq
     - Ujilli
-    - T'Kuvma
     - J'Ula
     - T'Klor
     - Monk
@@ -90,4 +106,3 @@ data:
     - Year
     - Son of none
     - House Mo'Kai
-    - USS Discovery (NCC-1031)

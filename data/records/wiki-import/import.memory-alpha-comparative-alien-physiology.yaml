@@ -19,7 +19,7 @@ data:
   page: Comparative Alien Physiology
   revision_id: 2479892
   source: source.memory-alpha-comparative-alien-physiology
-  match: title
+  match: source-link
   state: pending
   target: publication.comparative-alien-physiology
   era:
@@ -28,6 +28,7 @@ data:
   links:
     resolved:
     - person.leonard-mccoy
+    - species.borg
     unresolved:
     - Medicine
     - Textbook
@@ -40,7 +41,6 @@ data:
     - The Doctor
     - Alpha Quadrant
     - Seven of Nine
-    - Borg
     - Children
     - De:Vergleichende Physiologie von fremden Wesen
     - USS Voyager

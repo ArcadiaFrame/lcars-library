@@ -19,7 +19,7 @@ data:
   page: Christine Chapel
   revision_id: 975449
   source: source.memory-beta-christine-chapel
-  match: title
+  match: source-link
   state: pending
   target: person.christine-chapel
   era:
@@ -61,6 +61,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -86,25 +87,33 @@ data:
   links:
     resolved:
     - event.klingon-war
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.gary-mitchell
     - person.james-t-kirk
     - person.lee-kelso
     - person.leonard-mccoy
+    - person.montgomery-scott
+    - person.phlox
+    - person.roger-korby
+    - person.sarek
     - person.spock
+    - person.una-chin-riley
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
+    - species.trill
+    - species.vger
     - species.vulcan
     unresolved:
     - Cleveland
     - Ohio
     - United States of America
-    - Earth
     - Patterson Chapel
     - Lauren Chapel
-    - Federation
     - Starfleet Medical
     - CMO
     - Commander
@@ -117,7 +126,6 @@ data:
     - Biochemistry
     - Humanoid
     - Psychotherapy
-    - Phlox
     - Stanford Morehouse Epigenetic Project
     - Atlanta
     - Project Chimera
@@ -126,7 +134,6 @@ data:
     - J'Gal
     - Starfleet Medical Academy
     - Professor
-    - Roger Korby
     - Vestalan
     - Hualan
     - Planet
@@ -143,25 +150,18 @@ data:
     - Head Nurse
     - Salad
     - Galileo II
-    - Scotty
     - Starbase 12
-    - Number One
     - Chief medical officer
     - Will Decker
-    - V'Ger
     - Turbolift
     - Transwarp
     - Torias Dax
-    - Trill
     - Training vessel
     - Cadet
     - Senior staff
     - Alcohol
-    - Sarek
-    - Federation Council
     - Genesis Device
     - Ambassador
-    - Montgomery Scott
     - Morgan Primus
     - USS Excelsior (NCC-2000)
     - SS TOS (Snake Pit!)

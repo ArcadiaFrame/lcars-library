@@ -3,7 +3,7 @@
 id: import.memory-alpha-starfleet-command
 type: wiki-import
 title: 'Memory Alpha import: Starfleet Command'
-summary: Candidate facts from Memory Alpha "Starfleet Command" (revision 3514007), no matching record yet.
+summary: Candidate facts from Memory Alpha "Starfleet Command" (revision 3514007), matched to org.starfleet-command.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Starfleet Command
   revision_id: 3514007
   source: source.memory-alpha-starfleet-command
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.starfleet-command
+  match: source-link
+  state: merged
+  target: org.starfleet-command
   era:
     from: 2152
     to: 2385
@@ -49,36 +48,50 @@ data:
     raw: Active (33rd century, prime reality); Active
   candidate_relations:
   - type: subordinate-to
+    target: org.united-earth
+  - type: subordinate-to
     target: org.starfleet
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.charles-tucker-iii
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
     - person.malcolm-reed
     - person.michael-burnham
+    - person.phlox
+    - person.soval
+    - planet.earth
+    - planet.mars
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.human
+    - species.klingon
     - species.vulcan
+    - species.xindi
     unresolved:
     - Starfleet Headquarters
-    - United Earth
     - Prime reality
-    - United Federation of Planets
     - San Francisco
-    - Earth
     - Marin
     - UESPA
     - Captain
-    - Jonathan Archer
     - Admiral
     - Maxwell Forrest
     - Daniel Leonard
     - Commander
-    - Klingon
     - Klaang
-    - Qo'noS
     - Paraagan II
     - Mining
     - Colony
@@ -87,11 +100,9 @@ data:
     - Tactical alert
     - Borg drone
     - Month
-    - Xindi
     - Search for the Xindi weapon
     - Xindi weapon
     - February
-    - Soval
     - Delphic Expanse
     - Shore leave
     - Year
@@ -101,19 +112,14 @@ data:
     - Embryo
     - Cold Station 12
     - Nathan Samuels
-    - Coalition of Planets
     - Xenophobia
     - Terra Prime
     - Verteron array
-    - Mars
     - John Frederick Paxton
     - Travis Mayweather
-    - Phlox
     - Chief engineer
-    - Charles Tucker III
     - San Francisco Bay
     - Federation Charter
-    - Federation Council
     - Chief of staff
     - Time
     - Subspace communication
@@ -152,7 +158,6 @@ data:
     - Alpha Quadrant
     - Bajoran wormhole
     - Dominion War
-    - Romulan Star Empire
     - Christopher Pike Medal of Valor
     - Operation Return
     - Quarantine
@@ -242,8 +247,6 @@ data:
     - Ja:宇宙艦隊司令部
     - Nl:Starfleet commando
     - USS Enterprise (NCC-1701-D)
-    - USS Shenzhou
-    - USS Discovery
     - USS Enterprise (NCC-1701-B)
     - USS Defiant (2370)
     - USS Valiant (NCC-74210)

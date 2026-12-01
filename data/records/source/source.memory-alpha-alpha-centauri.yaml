@@ -1,0 +1,67 @@
+id: source.memory-alpha-alpha-centauri
+type: source
+title: 'Memory Alpha: Alpha Centauri'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-alpha-centauri
+    revision_id: 3515523
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Alpha Centauri
+    url: https://memory-alpha.fandom.com/wiki/Alpha_Centauri
+    revision_id: 3515523
+    retrieved: '2026-12-01'
+    pageid: 1049
+    timestamp: '2026-09-29T21:00:33Z'
+    categories:
+    - Star systems
+    redirects_from:
+    - Alpha Centauri colony
+    - Alpha Centauri outpost
+    - Alpha Centauri system
+    infobox:
+      template: sidebar star system
+      fields:
+        name: Alpha Centauri
+        type: Binary star system
+        location: Beta Quadrant; ~4 light years from Sol
+        star: Alpha Centauri A Alpha Centauri B
+        planets: ''
+        affiliation: United Federation of Planets (3196)
+        status: Inhabited
+        datestatus: '3196'
+    sections:
+    - Components
+    - Stellar system
+    - Planetary system
+    - See also
+    - History
+    - See also
+    - Stellar cartography
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Alpha Centauri", revision 3515523
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/alpha-centauri.wiki

@@ -3,7 +3,7 @@
 id: import.memory-alpha-qonos
 type: wiki-import
 title: 'Memory Alpha import: Qo''noS'
-summary: Candidate facts from Memory Alpha "Qo'noS" (revision 3513962), no matching record yet.
+summary: Candidate facts from Memory Alpha "Qo'noS" (revision 3513962), matched to planet.qonos.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Qo'noS
   revision_id: 3513962
   source: source.memory-alpha-qonos
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.qonos
+  match: source-link
+  state: merged
+  target: planet.qonos
   era:
     from: 2152
     to: 2378
@@ -49,28 +48,59 @@ data:
     claim: 'Qo''noS location: Qo''noS system; Klingon space; Qo''noS sector; Omega Leonis sector block (); Klingon
       Zone (32nd century); Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Qo'noS system; Klingon space; Qo'noS sector; Omega Leonis sector block (); Klingon Zone (32nd century);
+      Beta Quadrant
     raw: Qo'noS system; Klingon space; Qo'noS sector; Omega Leonis sector block (); Klingon Zone (32nd century);
       Beta Quadrant
+  - id: ma-class
+    claim: 'Qo''noS: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Qo'noS is home to Klingons.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.klingon
+    raw: Klingons
   - id: ma-status
     claim: 'Qo''noS: Devastated (as of 3069).'
     from: infobox:status
     raw: Devastated
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.katrina-cornwell
     - person.michael-burnham
+    - planet.betazed
+    - planet.boreth
+    - planet.earth
+    - planet.rura-penthe
+    - region.klingon-space
+    - region.milky-way-galaxy
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
+    - species.tholian
     - species.vulcan
     - system.sol
     unresolved:
     - Class M
     - Planet
     - Praxis
-    - Klingon
     - Qo'noS system
-    - Klingon space
     - Sector 70
     - Block 27
     - Klingon Zone
@@ -98,7 +128,6 @@ data:
     - Sol
     - Warp factor
     - Light year
-    - Earth
     - :File:The Explored Galaxy.jpg
     - The Worlds of the Federation
     - Portable transwarp beaming device
@@ -121,10 +150,8 @@ data:
     - Quark
     - Warp drive
     - Boreth Monastery
-    - Boreth
     - Canon
     - Reference works
-    - Ferengi
     - Ferenginar
     - Little Green Men (episode)
     - Script
@@ -139,17 +166,14 @@ data:
     - Vulcan star charts
     - Decade
     - Admiral
-    - Katrina Cornwell
     - Decommissioning
     - ENT Season 4 Blu-ray
     - Rock
     - Captain
-    - Jonathan Archer
     - Henry Archer
     - Black market
     - Survey
     - Xenophobic
-    - Orion
     - Orion outpost
     - Outpost
     - Population
@@ -157,9 +181,7 @@ data:
     - Energy
     - Subspace shock wave
     - Khitomer Accords
-    - Federation
     - Location
-    - Milky Way Galaxy
     - Star chart
     - Quarters
     - Okudagram
@@ -193,7 +215,6 @@ data:
     - Miles O'Brien
     - Evidence
     - Working title
-    - Betazed
     - Logistics
     - Dilithium
     - Extinction
@@ -223,8 +244,6 @@ data:
     - Mission
     - Confederation of Earth
     - Alternate timeline
-    - United Earth
-    - United Federation of Planets
     - General
     - Jean-Luc Picard
     - Bioengineering
@@ -265,3 +284,16 @@ data:
     - Glob fly
     - Klingon goat
     - Grint hound
+    - Grishnar cat
+    - Jackal mastiff
+    - Lingta
+    - Klingon monster dog
+    - Klingon octopus
+    - Kolar beast
+    - Night-Blooming Throgni
+    - Pipius claw
+    - Saber bear
+    - Serpent of Xol
+    - Serpent worm
+    - Sark
+    - Targ

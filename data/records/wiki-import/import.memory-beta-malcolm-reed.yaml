@@ -19,7 +19,7 @@ data:
   page: Malcolm Reed
   revision_id: 920577
   source: source.memory-beta-malcolm-reed
-  match: title
+  match: source-link
   state: pending
   target: person.malcolm-reed
   era:
@@ -51,6 +51,9 @@ data:
   - id: mb-affiliation
     claim: Malcolm Reed is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: mb-occupation
     claim: 'Malcolm Reed''s occupation: Starfleet officer.'
@@ -82,17 +85,31 @@ data:
     claim: 'Malcolm Reed, assignment: aide-de-camp to Admiral Jonathan Archer.'
     from: infobox:assign
     raw: aide-de-camp to Admiral Jonathan Archer
+  candidate_relations:
+  - type: assigned-to
+    target: person.jonathan-archer
+    note: Assignment
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.charles-tucker-iii
+    - person.jonathan-archer
+    - person.phlox
+    - person.tpol
+    - planet.earth
+    - planet.rigel-vii
+    - ship.enterprise-nx-01
     - species.human
+    - species.kalar
+    - species.klingon
+    - species.xindi
     unresolved:
     - England
-    - Earth
     - 2 September
-    - United Federation of Planets
     - Mary Reed
     - Stuart Reed
     - Madeline Reed
@@ -100,9 +117,7 @@ data:
     - Commanding officer
     - Aide-de-camp
     - Admiral
-    - Jonathan Archer
     - Captain
-    - Charles Tucker III
     - UESPA
     - Chief of Staff for the Federation Starfleet
     - Planet
@@ -120,17 +135,12 @@ data:
     - Armory officer
     - Alana Hart
     - Delphic Expanse
-    - Xindi
-    - Phlox
-    - Klingon
     - Augment
     - Terra Prime
-    - Romulan Star Empire
     - Chief engineer
     - Commander
     - Lieutenant commander
     - Earth-Romulan War
-    - T'Pol
     - Transporter
     - Hansen's Planet
     - Homo Hansonii
@@ -156,8 +166,6 @@ data:
     - Rigelian Trade Commission
     - First Families of Rigel
     - Rigel IV
-    - Kaylar
-    - Rigel VII
     - Lieutenant
     - Samuel Abraham Kirk
     - Bodor chim Grev
@@ -166,7 +174,6 @@ data:
     - Philip Collier
     - Caroline Paris
     - Marcus Williams
-    - Enterprise (NX-01)
     - Second officer
     - First officer
     - Starfleet Headquarters

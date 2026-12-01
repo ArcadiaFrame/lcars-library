@@ -3,7 +3,7 @@
 id: import.memory-alpha-galactic-barrier
 type: wiki-import
 title: 'Memory Alpha import: Galactic barrier'
-summary: Candidate facts from Memory Alpha "Galactic barrier" (revision 3514156), no matching record yet.
+summary: Candidate facts from Memory Alpha "Galactic barrier" (revision 3514156), matched to region.galactic-barrier.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Galactic barrier
   revision_id: 3514156
   source: source.memory-alpha-galactic-barrier
-  match: none
-  state: pending
-  proposed_type: phenomenon
-  proposed_id: phenomenon.galactic-barrier
+  match: source-link
+  state: merged
+  target: region.galactic-barrier
   era:
     from: 2065
     to: 2374
@@ -30,26 +29,32 @@ data:
   - id: ma-location
     claim: 'Galactic barrier location: Outer rim of the Milky Way Galaxy.'
     from: infobox:location
+    field: /location
+    value: Outer rim of the Milky Way Galaxy
     raw: Outer rim of the Milky Way Galaxy
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.q
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.romulan
     unresolved:
     - Negative energy
     - Energy field
-    - Milky Way Galaxy
     - Rim
     - Eye
     - Purple
     - Pink
     - Color
     - Warp drive
-    - Earth
     - Starship
     - Stilph
     - Magnetic storm
@@ -105,7 +110,6 @@ data:
     - Bio-neural gel pack
     - Betazoid
     - Wormhole
-    - Q
     - Q-Squared
     - The Wounded Sky
     - 'Star Trek: Stargazer'
@@ -116,9 +120,7 @@ data:
     - The Higher Frontier
     - Paracortex
     - Non-corporeal lifeform
-    - Romulan
     - Humanoid
-    - Romulan Star Empire
     - Xon
     - Beyond the Galactic Edge, Humanity's Quest for Infinity
     - De:Galaktische Barriere
@@ -126,7 +128,6 @@ data:
     - It:Barriera galattica
     - Nl:Galactische barrière
     - SS Valiant
-    - USS Discovery
     - USS Voyager
     - USS Leondegrance
     - USS Enterprise (NCC-1701-E)

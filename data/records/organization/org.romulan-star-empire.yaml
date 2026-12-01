@@ -1,0 +1,22 @@
+id: org.romulan-star-empire
+type: organization
+title: Romulan Star Empire
+aliases:
+- Empire of the Rihansu
+- Romulan Empire
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-romulan-star-empire
+    revision_id: 3405834
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: government
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-romulan-star-empire, import.memory-beta-romulan-star-empire
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise. kind 'government' [Guess] from the name

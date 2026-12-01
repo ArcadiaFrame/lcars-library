@@ -19,7 +19,7 @@ data:
   page: Nyota Uhura
   revision_id: 976570
   source: source.memory-beta-nyota-uhura
-  match: title
+  match: source-link
   state: pending
   target: person.nyota-uhura
   era:
@@ -56,6 +56,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -89,27 +90,51 @@ data:
   links:
     resolved:
     - class.constitution
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.benjamin-finney
+    - person.bob-wesley
+    - person.carol-marcus
     - person.christopher-pike
+    - person.elias-vaughn
+    - person.elizabeth-cassady
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.matt-decker
+    - person.montgomery-scott
+    - person.q
+    - person.saavik
+    - person.sarek
     - person.spock
+    - person.sybok
+    - person.trelane
+    - planet.archernar-iv
+    - planet.earth
+    - planet.mars
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - ship.uss-lexington-ncc-1709
+    - species.archernarian
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
     - species.vulcan
     unresolved:
     - Alhamisi Uhura
     - M'Umbha Uhura
     - Malcolm Uhura
-    - Federation
     - CO
     - Admiral
     - Uniform
     - Officer
     - Captain
     - United States of Africa
-    - Earth
     - Kitui Province
     - Kenya
     - Swahili
@@ -138,10 +163,7 @@ data:
     - Starfleet College of Communications
     - Duotronic
     - Lieutenant Commander
-    - Benjamin Finney
     - Cadet
-    - Matthew Decker
-    - Orion
     - Alternate reality
     - Kelvin timeline
     - Prime reality
@@ -161,28 +183,19 @@ data:
     - Daniel Alden
     - Kabaka Buganda
     - Landing party
-    - Klingon
     - Universal translator
     - First contact
-    - Archernarian
-    - Archernar IV
-    - Elizabeth Cassady
     - Harcourt Fenton Mudd
     - Command division
     - Engineering
     - Neutral Zone
-    - Romulan
     - Micropulse code
     - Egypt
-    - Q
-    - Trelane
     - Commodore
-    - Robert Wesley
     - Gamma Xaridian system
     - Planet
     - Merope IV
     - Stephen Hawking
-    - Nomad
     - Tan-Ru
     - English
     - ADF syndrome
@@ -197,36 +210,28 @@ data:
     - Five-year mission
     - Linguacode
     - Hoshi Sato
-    - Starfleet Command
     - Commander
     - Spacedock
     - Transporter
     - Scott Heisenberg
     - Genesis
-    - Sarek
     - William Bearclaw
     - Dilithium
     - Cetacean Probe
-    - Sybok
     - Great Barrier
     - Sha Ka Ree
-    - Montgomery Scott
     - Plato
     - Quatrain system
     - Quatrain
     - Beta
     - Betan
     - Praxis
-    - Qo'noS
     - Inter-Galactic Systems
-    - Mars
-    - Hikaru Sulu
     - The Last Roundup
     - The Fearful Summons
     - First officer
     - Command
     - Gillian Taylor
-    - Carol Marcus
     - Genesis Device
     - Pacifica
     - Khitomer
@@ -235,15 +240,12 @@ data:
     - Subspace
     - Starbase 47 (24th century)
     - Betreka Nebula Incident
-    - Elias Vaughn
     - Raknal IV
-    - Saavik
     - Romulus
     - Charvanek
     - Benjamin Sisko
     - Selar
     - Tuvok
-    - Romulan Star Empire
     - Gnawing
     - Dominion War
     - Watraii
@@ -269,7 +271,6 @@ data:
     - Saladin class
     - USS Ahriman
     - USS Potemkin (NCC-1657)
-    - USS Lexington (NCC-1709)
     - SS TOS (Surprise!)
     - USS Excelsior (NCC-2000)
     - USS Enterprise (NCC-1701-A)

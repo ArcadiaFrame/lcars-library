@@ -67,22 +67,22 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.spock
+    - person.sylvia-tilly
+    - person.tenavik
+    - person.voq
+    - region.milky-way-galaxy
+    - ship.uss-discovery
     - species.human
+    - species.trill
     unresolved:
     - Captain
-    - Federation
     - Covert operative
     - Year
-    - Trill
     - Philippa Georgiou (mirror)
     - Control (program)
-    - Voq
-    - Tenavik
     - Emperor of the Terran Empire
-    - Sylvia Tilly
     - Nanite
-    - Milky Way Galaxy
     - Temporal anomaly crisis
-    - USS Discovery (NCC-1031)

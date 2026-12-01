@@ -1,0 +1,218 @@
+id: person.pavel-chekov
+type: person
+title: Pavel Chekov
+aliases:
+- Pavel A. Chekov
+- Pavel Andreievich Chekov
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-pavel-chekov
+    revision_id: 3523097
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2245
+  died:
+    year: 2293
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Starfleet officer
+  name:
+    full: Pavel Chekov
+facts:
+- id: ma-rank
+  claim: 'Pavel Chekov''s rank (latest shown on the wiki): Commander.'
+  tags:
+    sources:
+    - source: source.memory-alpha-pavel-chekov
+      revision_id: 3523097
+      section: infobox
+- id: ma-father
+  claim: 'Pavel Chekov, father: Andrei Chekov.'
+  tags:
+    sources:
+    - source: source.memory-alpha-pavel-chekov
+      revision_id: 3523097
+      section: infobox
+- id: ma-children
+  claim: 'Pavel Chekov, children: Anton Chekov (son).'
+  tags:
+    sources:
+    - source: source.memory-alpha-pavel-chekov
+      revision_id: 3523097
+      section: infobox
+- id: ma-status
+  claim: 'Pavel Chekov: Deceased (as of 2401).'
+  tags:
+    sources:
+    - source: source.memory-alpha-pavel-chekov
+      revision_id: 3523097
+      section: infobox
+- id: mb-species
+  claim: Pavel Chekov is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Pavel Chekov was born 6 March 2245.
+  field: /born
+  value:
+    year: 2245
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Pavel Chekov is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Pavel Chekov is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Pavel Chekov''s occupation: officer, Federation Starfleet (retired).'
+  field: /occupation
+  value: officer, Federation Starfleet (retired)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Pavel Chekov''s rank (latest shown on the wiki): grand admiral (retired).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Pavel Chekov, father: Andrei Dimitrievich Chekov.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Pavel Chekov, mother: Larisa Irinova Chekov.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Pavel Chekov, sibling(s): none.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Pavel Chekov, children: Kim Chekov, Anton Chekov.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Pavel Chekov, other relatives: Nina Popov (cousin).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Pavel Chekov, previous assignment: instructor, Starfleet Academy.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'Pavel Chekov, final assignment: Starfleet Command.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: assigned-to
+  target: org.starfleet-academy
+  note: Previous assignment
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-pavel-chekov
+      revision_id: 967708
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-pavel-chekov, import.memory-beta-pavel-chekov (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

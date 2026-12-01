@@ -3,7 +3,7 @@
 id: import.memory-beta-phlox
 type: wiki-import
 title: 'Memory Beta import: Phlox'
-summary: Candidate facts from Memory Beta "Phlox" (revision 951686), no matching record yet.
+summary: Candidate facts from Memory Beta "Phlox" (revision 951686), matched to person.phlox.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Phlox
   revision_id: 951686
   source: source.memory-beta-phlox
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.phlox
+  match: source-link
+  state: merged
+  target: person.phlox
   era:
     from: 2124
     to: 2376
@@ -47,7 +46,9 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-earth
     - org.starfleet
+    - org.united-federation-of-planets
     raw: Interspecies Medical Exchange, United Earth Starfleet, United Federation of Planets
   - id: mb-occupation
     claim: 'Phlox''s occupation: physician.'
@@ -77,19 +78,24 @@ data:
     raw: Director, Stanford Morehouse Epigenetic Project
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christine-chapel
+    - person.jonathan-archer
     - person.joseph-m-benga
     - person.leonard-mccoy
+    - person.tpol
+    - planet.babel
     - ship.enterprise-ncc-1701
     - species.vulcan
     unresolved:
     - Denobulan
     - Denobula
     - Interspecies Medical Exchange
-    - United Earth
-    - United Federation of Planets
     - Vesena
     - Feezal
     - Nullim
@@ -102,7 +108,6 @@ data:
     - Director
     - Stanford Morehouse Epigenetic Project
     - Captain
-    - Jonathan Archer
     - February
     - Quarters
     - Time travel
@@ -110,7 +115,6 @@ data:
     - Nausicaan
     - Piracy
     - Earth-Romulan War
-    - T'Pol
     - Antaran
     - Pehle Retab
     - Sohon Retab
@@ -127,7 +131,6 @@ data:
     - Vulcans scourge
     - Julian Bashir
     - Beverly Crusher
-    - Federation
     - Starbase
     - Deep Space 9
     - Dominion
@@ -137,14 +140,11 @@ data:
     - Admiral
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - Isolationist Party
     - Parliament of United Earth
     - Vleb
     - Ambassador
     - Interstellar Coalition
-    - Babel
     - Nancy Hedford
     - Comic
     - 'Star Trek: The Fall'

@@ -19,7 +19,7 @@ data:
   page: Human
   revision_id: 970900
   source: source.memory-beta-human
-  match: title
+  match: source-link
   state: pending
   target: species.human
   era:
@@ -33,6 +33,8 @@ data:
   - id: mb-planet
     claim: The Human homeworld is Earth.
     from: infobox:planet
+    field: /homeworld
+    value: planet.earth
     raw: Earth
   - id: mb-classification
     claim: 'Human: mammalian Humanoid.'
@@ -43,16 +45,18 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.soval
+    - planet.earth
     - species.andorian
+    - species.klingon
     - species.tellarite
     - species.vulcan
     unresolved:
     - Hiram Roth
     - Mammal
     - Humanoid
-    - Earth
     - Class M planet
-    - Federation
     - Federation members
     - Year
     - Iron
@@ -67,14 +71,12 @@ data:
     - 'Star Trek: Enterprise'
     - 'Star Trek: Deep Space Nine'
     - Arkonian
-    - Klingon
     - Vulcanoid
     - Cell
     - Brain
     - Android
     - Carbon
     - Terran
-    - Terra
     - Water
     - Alzheimer's disease
     - Arthritis
@@ -84,7 +86,6 @@ data:
     - Taggart's Syndrome
     - Prime Directive
     - Vulcan Ambassador to United Earth
-    - Soval
     - Admiral
     - Maxwell Forrest
     - Emotion

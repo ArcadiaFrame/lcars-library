@@ -19,7 +19,7 @@ data:
   page: Michael Burnham
   revision_id: 972097
   source: source.memory-beta-michael-burnham
-  match: title
+  match: source-link
   state: pending
   target: person.michael-burnham
   era:
@@ -63,7 +63,10 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.vulcan-science-academy
+    - org.united-federation-of-planets
     - org.starfleet
+    - org.terran-empire
     raw: Vulcan Science Academy; Federation Starfleet; Terran Empire, Imperial Starfleet (undercover; briefly);
       Courier network
   - id: mb-occupation
@@ -113,9 +116,28 @@ data:
     from: infobox:assign
     raw: CO, USS Discovery
   candidate_relations:
+  - type: child-of
+    target: person.gabrielle-burnham
+    role: mother
+    note: 'wiki mother: Gabrielle Burnham'
+  - type: child-of
+    target: person.amanda-grayson
+    note: 'wiki parents: Amanda Grayson, Sarek (foster parents)'
+  - type: child-of
+    target: person.sarek
+    note: 'wiki parents: Amanda Grayson, Sarek (foster parents)'
   - type: sibling-of
     target: person.spock
     note: 'wiki sibling(s): Spock, Sybok (foster brothers)'
+  - type: sibling-of
+    target: person.sybok
+    note: 'wiki sibling(s): Spock, Sybok (foster brothers)'
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Previous assignment
+  - type: served-aboard
+    target: ship.uss-discovery
+    note: Assignment
   links:
     resolved:
     - award.vulcanian-scientific-legion-of-honor
@@ -125,21 +147,39 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-intelligence
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.gabrielle-burnham
+    - person.katrina-cornwell
     - person.leland
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
     - person.spock
+    - person.sybok
+    - person.sylvia-tilly
+    - person.tkuvma
+    - person.voq
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.essof-iv
+    - planet.vulcan
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.cardassian
     - species.human
+    - species.romulan
+    - species.trill
     - species.vulcan
     unresolved:
     - Captain
-    - Ni'Var Science Institute
-    - Federation
-    - Terran Empire
     - Imperial Starfleet
     - Couriers
-    - Gabrielle Burnham
     - Mike Burnham
-    - Sybok
     - Officer
     - Science officer
     - CO
@@ -149,22 +189,15 @@ data:
     - Insignia
     - Cleveland Booker
     - Leto Booker
-    - Amanda Grayson
-    - Sarek
-    - Earth
-    - Ni'Var
     - Vulcan Learning Center
     - Hugh Culber
-    - Essof IV
     - Zar
-    - United Federation of Planets
     - Time travel
     - Starship
     - Decade
     - Torus 4
     - Deep space research outpost
     - The girl who made the stars
-    - Doctari Alpha
     - Supernova
     - House of Konjah
     - Raid on Doctari Alpha
@@ -180,10 +213,8 @@ data:
     - Quantum mechanics
     - Vulcan Expeditionary Group
     - Commander
-    - Philippa Georgiou
     - Xenoanthropologist
     - Protégé
-    - Saru
     - Sirsa III
     - Turanian Dynasty
     - XO
@@ -197,8 +228,6 @@ data:
     - Thruster pack
     - Nerve pinch
     - Mutiny
-    - T'Kuvma
-    - Voq
     - Court martial
     - Cold
     - Psycho
@@ -207,9 +236,7 @@ data:
     - Keyla Detmer
     - Starfleet General Orders and Regulations
     - Sciences division
-    - Sylvia Tilly
     - Doctor
-    - Paul Stamets
     - President of the United Federation of Planets
     - Hima
     - Liaison officer
@@ -232,10 +259,7 @@ data:
     - Radok Sien
     - Nose
     - First contact
-    - Trill
-    - Cardassian
     - Unification movement
-    - Romulan
     - Xahean
     - Cardassian Union
     - Dominion
@@ -261,8 +285,3 @@ data:
     - Lieutenant commander
     - Science specialist
     - Commanding officer
-    - Katrina Cornwell
-    - USS Discovery
-    - USS Shenzhou
-    - USS Discovery (NCC-1031)
-    - USS Shenzhou (NCC-1227)

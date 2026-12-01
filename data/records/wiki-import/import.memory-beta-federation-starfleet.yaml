@@ -19,7 +19,7 @@ data:
   page: Federation Starfleet
   revision_id: 975839
   source: source.memory-beta-federation-starfleet
-  match: alias
+  match: source-link
   state: pending
   target: org.starfleet
   era:
@@ -45,29 +45,32 @@ data:
     claim: Federation Starfleet answers to United Federation of Planets.
     from: infobox:allegiance
     raw: United Federation of Planets
+  candidate_relations:
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
+    - org.federation-council
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.tellarite
+    - system.alpha-centauri
     unresolved:
     - Mirror universe
     - Imperial Starfleet
     - Starfleet (Galactic Commonwealth)
-    - United Federation of Planets
     - Starfleet Headquarters
     - San Francisco
-    - Earth
     - Science
     - Diplomacy
     - First contact
     - Starfleet history
     - Year
-    - Federation
     - Andorian Imperial Guard
     - Vulcan Space Council
-    - Alpha Centauri
-    - Starfleet Command
     - Borg Collective
     - Federation Department of Temporal Investigations
     - Timefleet
@@ -76,7 +79,6 @@ data:
     - Universal Fleet
     - Commander-in-Chief of the Federation Starfleet
     - Federation President
-    - Council of the United Federation of Planets
     - Commanding Officer, Starfleet Command
     - Chief of Staff for the Federation Starfleet
     - Free Agent

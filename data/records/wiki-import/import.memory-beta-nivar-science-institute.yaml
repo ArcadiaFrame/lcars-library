@@ -19,7 +19,7 @@ data:
   page: Ni'Var Science Institute
   revision_id: 982545
   source: source.memory-beta-nivar-science-institute
-  match: title
+  match: source-link
   state: pending
   target: org.vulcan-science-academy
   era:
@@ -31,19 +31,28 @@ data:
   - Vulcan Science Academy
   links:
     resolved:
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - person.sarek
     - person.spock
+    - person.surak
+    - person.tpol
+    - planet.earth
+    - planet.vulcan
+    - region.milky-way-galaxy
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.tholian
     - species.vulcan
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - ShiKahr
-    - Ni'Var
     - 40 Eridani
     - Sector 005
     - Planet
-    - Surak
     - Vulcan Ministry of Science
     - Artificial intelligence
     - Master scientist
@@ -51,9 +60,7 @@ data:
     - Professor
     - Director of the Vulcan Science Academy
     - Map
-    - Earth
     - World War III
-    - Alpha Centauri
     - Wormhole
     - Jupiter
     - Warp signature
@@ -62,29 +69,23 @@ data:
     - First contact
     - Sobon
     - T'Les
-    - T'Pol
     - Earth-Romulan War
-    - Romulan
     - Vulcan-Romulan War
     - Vulcan Diplomatic Compound
     - Skon
     - Cochrane Institute of Alpha Centauri
     - Romulan War
     - Starfleet Bureau of Standards
-    - Milky Way Galaxy
     - Greenwich Mean Time
     - Stardate
     - Hypospray
     - Chlortheragen
-    - Klingon
     - Daniel Corrigan
     - Sekla
-    - Sarek
     - He-shii
     - Vulcan's Glory
     - Federation Bureau of Scientific Investigation
     - Psionic
-    - Tholian
     - Stlur
     - T'Vann
     - Nobel Prize
@@ -107,7 +108,6 @@ data:
     - Deep Space 9
     - Hobus
     - Romulan Supernova
-    - Federation Council
     - Red matter
     - Destruction of Vulcan
     - Battle of Altamid

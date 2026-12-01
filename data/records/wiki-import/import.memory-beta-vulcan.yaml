@@ -19,13 +19,15 @@ data:
   page: Vulcan
   revision_id: 964781
   source: source.memory-beta-vulcan
-  match: title
+  match: source-link
   state: pending
   target: species.vulcan
   candidate_facts:
   - id: mb-planet
     claim: The Vulcan homeworld is Ni'Var.
     from: infobox:planet
+    field: /homeworld
+    value: planet.vulcan
     raw: Ni'Var
   - id: mb-classification
     claim: 'Vulcan: Mammalian humanoid.'
@@ -35,13 +37,22 @@ data:
     raw: Mammalian humanoid
   links:
     resolved:
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.jonathan-archer
+    - person.surak
+    - person.tpol
+    - planet.darien-224
+    - planet.vulcan
+    - region.milky-way-galaxy
+    - ship.enterprise-nx-01
     - species.human
+    - species.orion
+    - species.romulan
     unresolved:
     - Mammal
     - Humanoid
-    - Ni'Var
     - Class M
-    - United Federation of Planets
     - Mind meld
     - Copper
     - Civilization
@@ -54,10 +65,8 @@ data:
     - Vulcan system
     - Vulcan Colonial Protectorate
     - Space force
-    - Vulcan High Command
     - Vulcan Science Directorate
     - Century
-    - Romulan
     - Unification movement
     - 'Star Trek: Enterprise'
     - 'Star Trek: Discovery'
@@ -65,7 +74,6 @@ data:
     - Nictitating membrane
     - Water
     - Xialite
-    - The galaxy
     - Blood
     - Skin
     - Oxygen
@@ -82,12 +90,9 @@ data:
     - Bendii Syndrome
     - Nasal numbing agent
     - Deltan
-    - Orion
     - Pon farr
     - Yamareen
     - Sanshiin
-    - T'Pol
-    - Enterprise (NX-01)
     - Lieutenant Commander
     - Tuvok
     - Trellium
@@ -102,7 +107,6 @@ data:
     - Oroborus virus
     - Vulcan bebonea
     - Last-of-all-Cities
-    - Darien 224
     - Balance of Terror
     - Fri'slen
     - Debrune
@@ -113,7 +117,6 @@ data:
     - Sargon
     - V'gelnian
     - Vulcan history
-    - Surak
     - T'san s'at
     - Cthia
     - Kolinahr
@@ -124,7 +127,6 @@ data:
     - Kahr-y-Tan
     - Kir'Shara
     - Captain
-    - Jonathan Archer
     - Commander
     - Inner Chorus
     - Tel-alep
@@ -237,6 +239,17 @@ data:
     - Saffir
     - Soltar
     - T'coraca
+    - T'miirq soup
+    - T'mirak rice
+    - Tolik fruit
+    - Tono'pak berry
+    - Ulan soup
+    - Vranto salad
+    - Wafer fruit
+    - Kellorica
+    - Relen tea
+    - Kasa juice
+    - Vulcan ale
   conflicts:
   - field: /classification
     ours: Humanoid (Vulcanoid)

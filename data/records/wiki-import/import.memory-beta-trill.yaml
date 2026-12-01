@@ -3,7 +3,7 @@
 id: import.memory-beta-trill
 type: wiki-import
 title: 'Memory Beta import: Trill'
-summary: Candidate facts from Memory Beta "Trill" (revision 981328), no matching record yet.
+summary: Candidate facts from Memory Beta "Trill" (revision 981328), matched to species.trill.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Trill
   revision_id: 981328
   source: source.memory-beta-trill
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.trill
+  match: source-link
+  state: merged
+  target: species.trill
   era:
     from: 2161
     to: 2264
@@ -38,10 +37,11 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - species.vulcan
     - system.sol
     unresolved:
-    - Federation
     - Humanoid
     - Marsupial
     - Class M planet
@@ -61,7 +61,6 @@ data:
     - Pool
     - Trill Symbiosis Commission
     - Meritocracy
-    - United Federation of Planets
     - Trade route
     - Lela Dax
     - L'Dira
@@ -76,7 +75,6 @@ data:
     - Jadzia Dax
     - Bajoran religion
     - Mirror universe
-    - Terran Empire
     - Emperor of the Terran Empire
     - Caves of Mak'ala
     - Captain

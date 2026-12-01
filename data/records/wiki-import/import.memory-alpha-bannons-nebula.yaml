@@ -3,7 +3,7 @@
 id: import.memory-alpha-bannons-nebula
 type: wiki-import
 title: 'Memory Alpha import: Bannon''s Nebula'
-summary: Candidate facts from Memory Alpha "Bannon's Nebula" (revision 3524571), no matching record yet.
+summary: Candidate facts from Memory Alpha "Bannon's Nebula" (revision 3524571), matched to phenomenon.bannons-nebula.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Bannon's Nebula
   revision_id: 3524571
   source: source.memory-alpha-bannons-nebula
-  match: none
-  state: pending
-  proposed_type: phenomenon
-  proposed_id: phenomenon.bannons-nebula
+  match: source-link
+  state: merged
+  target: phenomenon.bannons-nebula
   era:
     from: 2259
     to: 2259
@@ -30,6 +29,8 @@ data:
   - id: ma-location
     claim: 'Bannon''s Nebula location: Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Alpha Quadrant
     raw: Alpha Quadrant
   - id: ma-status
     claim: 'Bannon''s Nebula: Intact (as of 3196).'
@@ -39,9 +40,11 @@ data:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
     - person.nyota-uhura
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.gorn
     unresolved:
     - Nebula
     - Emission nebula
@@ -54,14 +57,12 @@ data:
     - Deuterium
     - Bavali Station
     - Refinery
-    - Gorn
     - Ensign
     - Extradimensional lifeform
     - Atom
     - Stardate
     - Star chart
     - Briefing
-    - Federation
     - Bridge
     - Omega-47
     - Omega-47 mine

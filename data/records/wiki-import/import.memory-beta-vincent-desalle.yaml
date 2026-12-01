@@ -50,6 +50,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -73,12 +74,15 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.spock
+    - person.trelane
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Officer
     - Commanding officer
     - Timeship One
@@ -89,18 +93,15 @@ data:
     - Title
     - Surname
     - French language
-    - Earth
     - Commander
     - M-155
     - Quadrant 904
     - Year
     - Lieutenant
-    - Hikaru Sulu
     - Planet
     - Gothos
     - Landing party
     - USS Enterprise (NCC-1701) personnel
-    - Trelane
     - French
     - Language
     - Security chief

@@ -19,7 +19,7 @@ data:
   page: Leonard McCoy
   revision_id: 980917
   source: source.memory-beta-leonard-mccoy
-  match: title
+  match: source-link
   state: pending
   target: person.leonard-mccoy
   era:
@@ -58,6 +58,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -103,32 +104,58 @@ data:
     claim: 'Leonard McCoy, final assignment: Starfleet Medical.'
     from: infobox:finalassign
     raw: Starfleet Medical
+  candidate_relations:
+  - type: parent-of
+    target: person.joanna-mccoy
+    note: 'wiki children: Barbara McCoy, Joanna McCoy (b. 2249)'
   links:
     resolved:
+    - org.federation-council
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.carol-marcus
     - person.christine-chapel
     - person.christopher-pike
+    - person.elizabeth-cassady
     - person.gary-mitchell
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.joanna-mccoy
+    - person.khan-noonien-singh
     - person.mark-piper
+    - person.montgomery-scott
+    - person.pavel-chekov
+    - person.saavik
+    - person.sarek
     - person.spock
+    - person.sybok
+    - person.una-chin-riley
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.rura-penthe
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.uss-lexington-ncc-1709
+    - ship.uss-republic-ncc-1371
     - species.andorian
+    - species.bajoran
+    - species.borg
     - species.human
+    - species.klingon
+    - species.trill
+    - species.vger
     - species.vulcan
     unresolved:
-    - Earth
     - Georgia
-    - Federation
     - David Andrew McCoy
     - Eleanora McCoy
     - Donna Withers
     - Jocelyn Treadway
     - Natira
     - Barbara McCoy
-    - Joanna McCoy
     - Thomas Jackson McCoy
     - Doctor
     - CMO
@@ -152,7 +179,6 @@ data:
     - Tennessee
     - Sunday school
     - Aberdeen
-    - Montgomery Scott
     - Janice Lester
     - Chattahoochee River
     - David McCoy
@@ -166,7 +192,6 @@ data:
     - University of Mississippi
     - Tessma
     - Sinnit Arvid
-    - Trill
     - Emony Dax
     - Menlo T. Hodgkiss Memorial Gymnasium
     - Skiing
@@ -192,7 +217,6 @@ data:
     - Christina Velasquez
     - Lieutenant Commander
     - Starfleet Teaching Hospital
-    - Carol Marcus
     - Ghioghe
     - Pyrrhoneuritis
     - Capella IV
@@ -205,7 +229,6 @@ data:
     - Twenty-First Street Mission
     - Mirror universe
     - Subcranial hemorrhage
-    - United Federation of Planets
     - Klingon-Cardassian Alliance
     - Eduardo Cortejo Alvarez
     - Crewman
@@ -224,14 +247,11 @@ data:
     - Biotechnology
     - Starbase 10
     - Denebia
-    - Klingon
     - Krong
     - Vulcan nerve pinch
     - Emma Saenz
-    - Elizabeth Cassady
     - Archenar IV
     - Blake's disease
-    - Pavel Chekov
     - Crawlers
     - Medical
     - Frontier Medic Program
@@ -245,49 +265,38 @@ data:
     - Roberta Lincoln
     - US Army
     - Kloor
-    - Number One
-    - V'Ger
     - R'Kgg
     - Raytag M'Gora
     - Haunted house
     - Frankenstein
     - Flyspeck
     - Fal-tor-pan
-    - Khan Noonien Singh
-    - Ceti Alpha V
     - Genesis Device
     - Mind meld
     - Katra
     - Federation-Klingon Neutral Zone
-    - Saavik
     - Konom
     - Klingon Empire
     - Federation-Klingon War of 2285
     - Spacedock
     - Mount Seleya
-    - Sarek
-    - Starfleet Command
     - Genesis Planet
     - Kruge
     - HMS Bounty
     - T'Lar
     - Cetacean Probe
     - Humpback whale
-    - Hikaru Sulu
     - George
     - Gracie
     - Time travel
-    - Federation Council
     - Earth Spacedock
     - Yosemite National Park
     - California
     - El Capitan
     - Brig
-    - Sybok
     - Chancellor of the Klingon Empire
     - Gorkon
     - Photon torpedo
-    - Rura Penthe
     - General
     - Chang
     - Clone
@@ -297,7 +306,6 @@ data:
     - Starfleet Medical Academy
     - Jo Stern
     - Perrin
-    - Romulan Empire
     - Eric John Stiles
     - Bethesda Starfleet Hospital
     - Farpoint Station
@@ -309,17 +317,46 @@ data:
     - Teilani
     - Eugenic
     - Starbase 11
-    - Bajoran
     - Corrin Tal
     - Orbit
     - Jean-Luc Picard
     - Médecins Sans Fronti&egrave;res
     - P'Jem
-    - Borg
     - Kelvin timeline
     - USS Enterprise (NCC-1701-A) personnel
     - Year
+    - Commander
+    - USS Enterprise (NCC-1701-A)
+    - 'SS TOS (Bum Radish: Five Spins on a Turquoise Reindeer)'
+    - SS DS9 (Old Souls)
+    - USS Hood (NCC-1703)
+    - USS Richard Feynman
+    - USS Koop
+    - USS Constitution (NCC-1700)
+    - USS Lydia Sutherland
+    - USS Pasteur (science vessel)
+    - SS TOS (Where Everybody Knows Your Name)
+    - USS Yorktown (NCC-1717)
+    - USS Reliant (NCC-1864)
+    - USS Enterprise (NCC-1701-B)
+    - USS Intrepid II (Oberth class)
+    - USS Enterprise (NCC-1701-D)
+    - USS Hood (NCC-42296)
+    - Defiant class
+    - SS TOS (Doctors Three)
+    - SS ST (225 Years of Service)
+    - USS Enterprise (NCC-1701-E)
+    - SS TNG (Final Flight)
+    - USS Kelvin (NCC-0514)
+    - USS Excelsior (NCC-2000)
   conflicts:
+  - field: /affiliations
+    ours:
+    - org.starfleet
+    theirs:
+    - org.united-federation-of-planets
+    - org.starfleet
+    note: 'mb-affiliation vs record data: wiki adds org.united-federation-of-planets'
   - field: /occupation
     ours: Physician
     theirs: Starfleet officer, doctor

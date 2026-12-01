@@ -19,7 +19,7 @@ data:
   page: Daystrom Institute
   revision_id: 971889
   source: source.memory-beta-daystrom-institute
-  match: title
+  match: source-link
   state: pending
   target: org.daystrom-institute
   era:
@@ -32,21 +32,23 @@ data:
   links:
     resolved:
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.carol-marcus
+    - person.david-marcus
     - person.richard-daystrom
     - person.stonn
+    - planet.earth
     unresolved:
     - University
     - Okinawa
     - Japan
-    - Earth
     - Sector 001
     - Galor IV
     - Alpha Sigma IX
     - Noxon Martina IV
     - Omicron Theta
-    - Federation
     - Soong Foundation
-    - Starfleet Command
     - Starship
     - Captain
     - Landing party
@@ -86,7 +88,6 @@ data:
     - Glenn Hauman
     - Kolb (scientist)
     - Jacqueline LaSalle
-    - Carol Marcus
     - Murial Paquinn
     - Benjamin Sisko (alternate)
     - Vash
@@ -96,7 +97,6 @@ data:
     - Sen Dolla
     - Ellen Henricksen
     - Velissa Kerrigan
-    - David Marcus
     - Advanced Supercomputing Annex
     - Daystrom Cybernetics Institute
     - Daystrom Institute Annex

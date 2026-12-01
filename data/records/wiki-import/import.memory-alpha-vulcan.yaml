@@ -33,6 +33,8 @@ data:
   - id: ma-planet
     claim: The Vulcan homeworld is Ni'Var, Vulcan system.
     from: infobox:planet
+    field: /homeworld
+    value: planet.vulcan
     raw: Ni'Var, Vulcan system
   - id: ma-type
     claim: 'Vulcan: Humanoid.'
@@ -47,23 +49,41 @@ data:
   links:
     resolved:
     - award.vulcanian-scientific-legion-of-honor
+    - org.romulan-star-empire
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
     - person.james-t-kirk
     - person.leonard-mccoy
+    - person.saavik
+    - person.sarek
+    - person.soval
     - person.spock
     - person.stonn
+    - person.surak
+    - person.sybok
     - person.t-mir
     - person.t-pring
+    - person.tpol
+    - person.trelane
+    - planet.earth
+    - planet.vulcan
     - species.andorian
+    - species.bajoran
+    - species.borg
+    - species.cardassian
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.tholian
+    - species.trill
     - system.sol
     unresolved:
-    - Sarek
     - Male
     - Humanoid
     - Vulcan language
-    - Ni'Var
     - Vulcan system
     - Beta Quadrant
     - T'Pau
@@ -74,28 +94,22 @@ data:
     - Logic
     - Homeworld
     - Federation members
-    - United Federation of Planets
-    - Borg
     - Borg species designations
     - Vulcan history
-    - T'Pol
     - Evolution
     - Arretan
     - Narek
     - Myth
     - Ganmadan
-    - Romulan
     - DNA
     - Ancient humanoid
     - 4.5 billion years ago
     - Emotion
-    - Earth
     - Paranoia
     - God
     - Death
     - Technology
     - Extinction
-    - Surak
     - Philosophy
     - Time of Awakening
     - Ethics
@@ -104,14 +118,11 @@ data:
     - Atomic bomb
     - Colony
     - Romulus
-    - Romulan Star Empire
     - Romulan-Vulcan War
     - Quinn
     - Q Continuum
-    - Klingon
     - V'tosh ka'tur
     - Ankeshtan K'til Retreat
-    - Sybok
     - Warp drive
     - Warp 2 barrier
     - Syrrannite
@@ -144,9 +155,6 @@ data:
     - Brannon Braga
     - 'Star Trek: Enterprise'
     - Manny Coto
-    - Cardassian
-    - Trill
-    - Tholian
     - Alcohol
     - Demilitarized Zone
     - Cardassian Union
@@ -173,7 +181,6 @@ data:
     - 'Star Trek: Discovery'
     - Mirror universe
     - Terran
-    - Terran Empire
     - Propaganda
     - Slave
     - Terran Empire rebellion
@@ -259,6 +266,21 @@ data:
     - Telekinesis
     - 'Star Trek: Vulcan''s Soul'
     - Exodus
+    - Mesiofrontal cortex
+    - Pon farr
+    - Plak tow
+    - Dopamine
+    - Fever
+    - Vonda N. McIntyre
+    - Intoxicate
+    - Pa'nar Syndrome
+    - Tuvan Syndrome
+    - Bendii Syndrome
+    - Choriocytosis
+    - Elizabeth
+    - Tal-shaya
+    - Suus Mahna
+    - Sha'mura
   conflicts:
   - field: /classification
     ours: Humanoid (Vulcanoid)

@@ -19,7 +19,7 @@ data:
   page: Garrovick
   revision_id: 3444012
   source: source.memory-alpha-garrovick
-  match: title
+  match: source-link
   state: pending
   target: person.garrovick
   era:
@@ -45,6 +45,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -69,11 +70,12 @@ data:
     resolved:
     - event.tycho-iv-2257
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - ship.farragut
+    - species.dikironium-cloud-creature
     - species.human
     unresolved:
-    - Federation
     - Captain
     - Commanding officer
     - Deceased
@@ -87,7 +89,6 @@ data:
     - Deep space assignment
     - Farragut unnamed 000
     - Kill
-    - Dikironium cloud creature
     - Survivor guilt
     - Phaser
     - Creature

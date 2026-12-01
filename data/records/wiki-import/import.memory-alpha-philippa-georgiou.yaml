@@ -3,7 +3,7 @@
 id: import.memory-alpha-philippa-georgiou
 type: wiki-import
 title: 'Memory Alpha import: Philippa Georgiou'
-summary: Candidate facts from Memory Alpha "Philippa Georgiou" (revision 3477962), no matching record yet.
+summary: Candidate facts from Memory Alpha "Philippa Georgiou" (revision 3477962), matched to person.philippa-georgiou.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Philippa Georgiou
   revision_id: 3477962
   source: source.memory-alpha-philippa-georgiou
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.philippa-georgiou
+  match: source-link
+  state: merged
+  target: person.philippa-georgiou
   era:
     from: 2202
     to: 2257
@@ -55,6 +54,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -77,21 +77,34 @@ data:
     - event.battle-of-the-binary-stars
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.jonathan-archer
+    - person.matt-decker
     - person.michael-burnham
+    - person.robert-april
+    - person.sarek
+    - person.saru
+    - person.sylvia-tilly
+    - person.tkuvma
+    - person.una-chin-riley
+    - person.voq
+    - planet.andoria
+    - planet.earth
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.human
+    - species.klingon
     unresolved:
-    - Federation
     - Captain
     - Commanding officer
     - Serial number
     - Deceased
     - Pulau Langkawi
     - Malaysia
-    - Earth
-    - Sarcophagus
     - Michelle Yeoh
-    - Sarek
     - Female
     - Officer
     - Command division
@@ -105,13 +118,11 @@ data:
     - Cadet
     - General Orders and Regulations
     - Lieutenant
-    - Saru
     - Kaminar
     - Prime Directive
     - Star Cross
     - Diploma
     - Laikan Military Academy
-    - Andoria
     - Advanced Interstellar Combat
     - Legal guardian
     - Bridge
@@ -124,10 +135,8 @@ data:
     - Interstellar relay
     - Beacon of Kahless
     - Thruster pack
-    - Klingon
     - Red alert
     - Decloak
-    - Starfleet Command
     - Fleet Admiral
     - Brett Anderson
     - Vulcan nerve pinch
@@ -135,7 +144,6 @@ data:
     - Fleet
     - Death
     - Rejac
-    - T'Kuvma
     - Hull breach
     - Deck
     - Brig
@@ -152,9 +160,7 @@ data:
     - Mek'leth
     - Funeral
     - Debris field
-    - Voq
     - Corpse
-    - Sylvia Tilly
     - Last will and testament
     - Starfleet insignia
     - House of Kor
@@ -163,12 +169,8 @@ data:
     - Mirror universe
     - Terran emperor
     - Prime universe
-    - Robert April
-    - Jonathan Archer
-    - Matthew Decker
     - USS Athena commemoration wall
     - November 2016
-    - Number One
     - Aaron Harberts
     - Gretchen J. Berg
     - David Semel
@@ -188,10 +190,8 @@ data:
     - Pt:Philippa Georgiou
     - Ru:Филиппа Георгиу
     - Sr:Филипа Ђорђио
-    - USS Shenzhou
     - USS Archimedes (23rd century)
     - USS T'Plana-Hath
     - USS Europa (NCC-1648)
-    - USS Discovery
     - USS Athena
     - USS Defiant (NCC-1764)

@@ -3,7 +3,7 @@
 id: import.memory-alpha-earth
 type: wiki-import
 title: 'Memory Alpha import: Earth'
-summary: Candidate facts from Memory Alpha "Earth" (revision 3528292), no matching record yet.
+summary: Candidate facts from Memory Alpha "Earth" (revision 3528292), matched to planet.earth.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Earth
   revision_id: 3528292
   source: source.memory-alpha-earth
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.earth
+  match: source-link
+  state: merged
+  target: planet.earth
   era:
     from: 2113
     to: 2379
@@ -44,29 +43,77 @@ data:
   - id: ma-location
     claim: 'Earth location: Sol system; Sector 001; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Sol system; Sector 001; Alpha Quadrant
     raw: Sol system; Sector 001; Alpha Quadrant
+  - id: ma-class
+    claim: 'Earth: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Earth is home to Humans Neanderthals (extinct) Voth Beluga and Humpback whales Bottlenose dolphins.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.human
+    raw: Humans Neanderthals (extinct) Voth Beluga and Humpback whales Bottlenose dolphins
   - id: ma-status
     claim: 'Earth: Habitable (as of 33rd century).'
     from: infobox:status
     raw: Habitable
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.cassell
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - person.lrell
     - person.michael-burnham
+    - person.paul-stamets
+    - person.phlox
+    - person.q
+    - person.saru
     - person.spock
+    - person.tpol
+    - planet.andoria
+    - planet.betazed
+    - planet.luna
+    - planet.mars
+    - planet.qonos
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - species.borg
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.talosian
+    - species.vger
     - species.vulcan
+    - species.xindi
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Class M
     - Planet
-    - Luna
     - Neanderthal
     - Extinct
     - Voth
@@ -75,8 +122,6 @@ data:
     - Bottlenose dolphin
     - Sector 001
     - Alpha Quadrant
-    - United Earth
-    - Coalition of Planets
     - United Earth and Titan
     - Kilometer
     - Mile
@@ -85,7 +130,6 @@ data:
     - Crusades
     - Spanish Inquisition
     - Watergate
-    - Q
     - Kelis
     - Third planets
     - Star system
@@ -96,13 +140,10 @@ data:
     - Alliance
     - Starfleet Headquarters
     - Berengaria VII
-    - Andor
-    - Borg
     - Dominion
     - Isolationism
     - Titan
     - Federation President
-    - Federation Council
     - Campus
     - Sentient
     - Lifeform
@@ -143,13 +184,11 @@ data:
     - :Category:Earth conflicts
     - 4.5 billion years ago
     - Progenitor
-    - Milky Way Galaxy
     - DNA
     - Evolution
     - 3.5 billion years ago
     - Amino acid
     - Protein
-    - Mars
     - Rock
     - Space
     - Comet
@@ -161,7 +200,6 @@ data:
     - Warm-blooded
     - Cold-blooded
     - Chicxulub asteroid
-    - Cassell
     - Antimatter
     - Extinction-level event
     - Reptile
@@ -199,7 +237,6 @@ data:
     - Sky Spirit
     - Preservers
     - 4th millennium BC
-    - Vulcan High Command
     - Whale Probe
     - Whale song
     - Skagaran
@@ -211,14 +248,12 @@ data:
     - Individual
     - Pilot
     - Amelia Earhart
-    - Ferengi
     - Crash land
     - Roswell
     - New Mexico
     - Spacecraft
     - Surface
     - Apollo 11
-    - Nomad
     - Phoenix
     - Friendship 1
     - Warp Five Complex
@@ -233,11 +268,9 @@ data:
     - Dark Matter Anomaly
     - Video wall
     - Paris
-    - Betazed
     - Natural disaster
     - Chris Black
     - ENT Season 3 Blu-ray
-    - Xindi
     - Temporal Cold War
     - Prototype
     - Xindi weapon
@@ -249,18 +282,33 @@ data:
     - ENT Season 3
     - February
     - Captain
-    - Jonathan Archer
     - Terra Prime
     - John Frederick Paxton
     - Verteron array
     - Commander
-    - Charles Tucker III
     - San Francisco Bay
-    - Klingon
     - Starbase 1
-    - L'Rell
     - Klingon High Council
     - Cease fire
-    - V'ger
     - Energy
     - Ocean
+    - HMS Bounty
+    - Extinction
+    - Borg cube
+    - Battle of Wolf 359
+    - Assimilation
+    - Battle of Sector 001
+    - Armada
+    - Borg sphere
+    - Borg drone
+    - Nanoprobe virus
+    - Borg Queen
+    - Novels
+    - Breen Confederacy
+    - San Francisco
+    - Dominion War
+    - Praetor
+    - Shinzon
+    - Thalaron radiation
+    - Reman
+    - Warbird

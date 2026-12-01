@@ -3,7 +3,7 @@
 id: import.memory-alpha-gorn
 type: wiki-import
 title: 'Memory Alpha import: Gorn'
-summary: Candidate facts from Memory Alpha "Gorn" (revision 3513235), no matching record yet.
+summary: Candidate facts from Memory Alpha "Gorn" (revision 3513235), matched to species.gorn.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Gorn
   revision_id: 3513235
   source: source.memory-alpha-gorn
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.gorn
+  match: source-link
+  state: merged
+  target: species.gorn
   era:
     from: 2155
     to: 2381
@@ -44,16 +43,32 @@ data:
   links:
     resolved:
     - class.constitution
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
+    - person.erica-ortegas
     - person.james-t-kirk
+    - person.laan-noonien-singh
+    - person.marie-batel
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.robert-april
     - person.sam-kirk
     - person.spock
+    - person.una-chin-riley
+    - planet.parnassus-beta
+    - planet.rura-penthe
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
     - species.human
+    - species.illyrian
+    - species.klingon
+    - species.orion
     - species.tellarite
     - species.vulcan
     unresolved:
@@ -98,7 +113,6 @@ data:
     - Federation Standard
     - Parasitic
     - Egg
-    - Orion
     - Hatchling
     - Molting
     - Quadruped
@@ -114,9 +128,6 @@ data:
     - Pregnant
     - Caesarean section
     - Octuplets
-    - Marie Batel
-    - Una Chin-Riley
-    - Illyrian
     - Plasma
     - Infection
     - Gorn infection
@@ -146,23 +157,17 @@ data:
     - Aaron Harberts
     - Colony ship
     - Planetary nursery
-    - La'An Noonien-Singh
     - Ritual
     - Mark IV liferaft
     - Finibus III
     - Refugee
     - Landing party
     - Warm-blooded
-    - United Federation of Planets
     - EV suit
     - Galdonterre system
-    - Robert April
     - Gorn Protocol
-    - Erica Ortegas
-    - Parnassus Beta
     - Demarcation line
     - Lieutenant junior grade
-    - Montgomery Scott
     - Solar flare
     - Red supergiant
     - Coronal mass ejection
@@ -172,7 +177,6 @@ data:
     - Gorn destroyer
     - Radiation zone
     - Invasion
-    - Federation space
     - Transporter code
     - Wormhole
     - Gorn language
@@ -257,3 +261,14 @@ data:
     - Earl Ellis
     - John Teska
     - Eden FX
+    - CGI
+    - Vince Deadrick, Jr.
+    - William T. Riker
+    - Deanna Troi
+    - Bachelor party
+    - Barney Burman
+    - Proteus Make-up FX Team
+    - Star Trek films
+    - Deleted scene
+    - Don Lanning
+    - J.J. Abrams

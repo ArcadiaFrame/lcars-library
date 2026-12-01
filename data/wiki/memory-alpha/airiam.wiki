@@ -1,0 +1,126 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Airiam", revision 3521922. https://memory-alpha.fandom.com/wiki/Airiam?oldid=3521922
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Airiam, 2257.jpg
+|tab=2257
+|image2        = Airiam, 2256.jpg
+|species       = [[Human]] ([[cyborg]])
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant commander]]
+|occupation    = [[Spore drive]] [[ops officer]], {{USS|Discovery}}
+|status        = [[Deceased]]
+|datestatus    = 2257
+|died          = 2257, [[Section 31 Headquarters]]
+|mstatus       = [[Widow]]ed
+|spouse        = [[Stephen]] ([[husband]])
+|actor         = [[Sara Mitich]]<br>[[Hannah Cheesman]]
+|caption=Airiam in 2257|tab2=2256|caption2=Airiam in 2256}}
+{{mirror disambiguation}}
+{{Aquote|Some people choose to live their lives as if nothing is a [[miracle]]. But Airiam fought for her life, and so everything was. Everything that she saw, everything that she felt, all of her memories, they made a kind of... [[constellation]] for her.|[[Sylvia Tilly]]'''{{'}}s [[eulogy]] for Airiam'''<nowiki/>|2257|The Red Angel}}
+
+[[Lieutenant Commander]] '''Airiam''' was a [[female]] [[Human]] [[cyborg]], a [[Starfleet]] [[science officer]] who lived during the mid-[[23rd century]]. Beginning in [[2256]], she served aboard the {{USS|Discovery}} as the [[spore drive]] [[ops officer]]. ({{DIS|Context Is for Kings|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+== Early life ==
+[[File:Airiam at the beach, 2257.jpg|thumb|Airiam and Stephen]]
+At some point in her life, Airiam [[elope]]d with a man named [[Stephen]]. However, Stephen was [[death|killed]] and Airiam was seriously injured when the [[shuttle]] they were traveling in [[shuttle accident|crashed]] on their return home.
+{{bginfo|The location of this elopement might be [[Hawaii]], as she kept sand of the beach in a bottle labeled with the words "[[aloha]]" and "Hawaii".}}
+
+Following the aftermath of the accident, Airiam received cybernetic augmentations. One side-effect of her augmentation was the requirement to manually manage her memories, choosing for each individual memory whether to delete it or archive it. ({{DIS|Project Daedalus}})
+
+By [[2256]], Airiam had risen to the [[rank]] of lieutenant commander and served aboard the USS ''Discovery'' as the spore drive [[officer]], assisting [[Lieutenant]] [[Paul Stamets]]. ({{DIS|Context Is for Kings}})
+
+== Service aboard ''Discovery'' ==
+=== Federation-Klingon War ===
+During a battle with the [[Klingon]]s to save [[Corvan II]], Airiam managed the ship's [[excess energy cavitation]] and maintained contact with Stamets and engineering, apprising the bridge when the spore drive was ready to use for escape. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}}) She frequently maintained communication between the bridge and the spore drive engineers during critical situations. ({{DIS|Choose Your Pain}})
+
+[[File:Airiam captains chair.jpg|thumb|left|Airiam in command during repairs]]
+Lieutenant Commander Airiam was one of the higher-ranking bridge officers, and, as such, was occasionally left in command when [[Captain]] {{mu|Gabriel Lorca|Lorca}} and [[Commander]] [[Saru]] were away from the bridge. After Lorca's death, she held the bridge while Saru met [[Michael Burnham]] in the transporter room following ''Discovery''{{'}}s return from the [[mirror universe]]. ({{DIS|The War Without, The War Within}}, et al.)
+
+In [[2257]], in recognition for her role in ending the {{dis|Federation-Klingon War|2256-57}}, Airiam was awarded the [[Starfleet Medal of Honor]]. ({{DIS|Will You Take My Hand?}})
+
+==== The red bursts ====
+Airiam was at her post on the bridge when ''Discovery'' responded to a [[distress call]] by the {{USS|Enterprise|NCC-1701}}. She was among the [[bridge officer]]s present to witness the transfer of [[command code]]s when Captain [[Christopher Pike]] took command to investigate the [[red burst]]s, and identified herself as part of a bridge officer [[roll call]] Pike ordered (the only one who stated her rank, despite orders to the contrary). Later, preparing for the deployment of a [[gravity simulator]] to capture a fragment of an [[interstellar asteroid]], she coordinated communication from the [[shuttlebay]] to the bridge and confirmed they had a [[flux coupler]] ready. ({{DIS|Brother}})
+
+Airiam was involved in the use of the spore drive during the mission to [[Terralysium]], ({{DIS|New Eden}}) and again for the mission to rescue [[Sylvia Tilly]] from the [[mycelial network]]. ({{DIS|Saints of Imperfection}})
+
+Working together with Sylvia Tilly, Airiam was instrumental in sorting through the hundreds of thousands of years of information transmitted to ''Discovery''{{'}}s computers by a mysterious {{dis|sphere|lifeform}} lifeform. According to Tilly, the task would have taken months without Airiam. ({{DIS|An Obol for Charon|The Sound of Thunder}})
+
+==== Corruption and death ====
+In 2257, her cybernetic parts became infected by an unknown entity from the [[28th century]]; any time it would assert control over her, an inverted pyramid of three red dots flashed in each eye. ({{DIS|Light and Shadows}})
+
+This infection led to [[Section 31]]'s [[threat assessment system]], [[Control]], taking over her motor functions in an attempt to upload the [[distant past|hundred thousand years]] of information the entity dubbed "{{dis|Sphere|lifeform}}" had collected on artificial intelligence in an attempt to gain full sentience and, as believed by the crew of the ''Discovery'', fulfill the vision [[Spock]] was shown by the [[Red Angel]].
+
+She was able to upload 25% of the data before Michael Burnham and [[D. Nhan|Nhan]] intervened. Burnham was able to lock Airiam in an [[airlock]] in the course of the fight. After an attempt by Burnham to save Airiam by deleting the data Airiam had uploaded failed, she &ndash; at her insistence, in a moment of lucidity &ndash; was ejected into space by Nhan. She subsequently froze due to exposure, causing her systems to shut down. ({{DIS|Project Daedalus}})
+
+[[File:Discovery Crew 2257.jpg|thumb|Crew assembled in the shuttlebay, 2257]]
+Prior to her away mission to the Section 31 base and subsequent death, she uploaded the majority of her personal memories to the ''Discovery''{{'}}s database. ({{DIS|Project Daedalus}}) Her body was retrieved by the crew, who held a [[funeral]] for her in the [[shuttlebay]] before releasing her torpedo casket into space. In Ariam's systems, Tilly found a file on the [[Daedalus Project]] that was planted by a digital parasite and a bio-neural signature of the Red Angel that matched [[Michael Burnham]]. ({{DIS|The Red Angel}})
+
+== Legacy ==
+In [[3195]], she was listed twice with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Alternate timelines and realities ==
+In an [[alternate timeline]], while [[time cycling]] due to a [[time bug]], a [[Captain]] [[Michael Burnham]] from the future visited ''Discovery'' in [[2256]] at a point in time when Airiam was still alive and Burnham herself was a former mutineer who was not well trusted by the crew. In order to gain the bridge crew's trust, Burnham revealed to Airiam the details of her future death. Although the rest of the bridge crew refused to believe that Airiam would die in such a way, Airiam confirmed that she would sacrifice herself in such a way if it came down to it and ordered the crew to stand down. Airiam, who was in charge as {{mu|Gabriel Lorca}} was on an away mission, had ''Discovery'' taken to maximum warp and then had Detmer break the [[warp bubble]] as a part of [[Paul Stamets]]' plan. This timeline was erased when the time bug was removed before it could reset the cycle again as the changes made in each time period wouldn't become permanent until the bug reset. ({{DIS|Face the Strange}})
+
+== Personal relationships ==
+{{aquote|... please tell everyone I love them.|Some of Airiam's last words|2257|Project Daedalus}}
+[[File:Airiam memory of kadis-kot.jpg|thumb|left|Saving a memory of discussing kadis-kot skills in the mess hall]]
+Aboard ''Discovery'', Airiam was popular among the bridge officers. She was particularly close friends with Sylvia Tilly, [[Keyla Detmer]], and [[Joann Owosekun]]. The four of them enjoyed playing [[kadis-kot]] together, though Owosekun poked fun at Tilly and Airiam for having memorized every possible gambit. Detmer later joked "''don't forget about us little people,''" when she envied Airiam's assignment to an away mission.
+
+Even until late [[2257]], Airiam kept some of the details of her life before her accident private, only sharing them with Tilly a few days before her death.
+
+In reviewing her memories, Airiam also held fondly time spent looking out a window into space with Michael Burnham, whom she considered a friend. Their friendship over the course of Burnham's time aboard ''Discovery'' made it all the more difficult and painful for Burnham to grapple with having to eject Airiam into space when Airiam's corrupted-augmentation threatened the entire crew.
+
+[[File:Airiam memory of Rhys.jpg|thumb|Saving a memory of sparring with Gen Rhys]]
+In the week prior to her death, she also saved a fond memory of sparring with [[Lieutenant]] [[Gen Rhys]], where she was able to get the upper-hand on him. As Airiam was speaking her last words over the comm, Rhys stepped over to Detmer to put a hand on her shoulder as the two started to tear up. ({{DIS|Project Daedalus}})
+
+While addressing Airiam from [[2256]] in an [[alternate timeline]], a time traveling Burnham sadly told her friend that the crew missed her every day. While learning of Airiam's impending death, Detmer and Owosekun were particularly distraught by the idea that Airiam would die in such a manner. However, Airiam was the first one to believe Burnham because Airiam knew that she would do exactly what Burnham said if she was in such a situation where there was no other choice. ({{DIS|Face the Strange}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|Context Is for Kings}}
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+** {{e|Choose Your Pain}}
+** {{e|Lethe}}
+** {{e|Magic to Make the Sanest Man Go Mad}}
+** {{e|Si Vis Pacem, Para Bellum}}
+** {{e|Into the Forest I Go}}
+** {{e|Despite Yourself}}
+** {{e|What's Past Is Prologue}}
+** {{e|The War Without, The War Within}}
+** {{e|Will You Take My Hand?}}
+** {{e|Brother}}
+** {{e|New Eden}}
+** {{e|Point of Light}}
+** {{e|An Obol for Charon}}
+** {{e|Saints of Imperfection}}
+** {{e|The Sound of Thunder}}
+** {{e|Light and Shadows}}
+** {{e|If Memory Serves}}
+** {{e|Project Daedalus}}
+** {{e|The Red Angel}}
+** {{e|Such Sweet Sorrow, Part 2}} {{small|(archive footage)}}
+** {{e|Face the Strange}}
+</div>
+
+=== Background information ===
+Airiam was played by [[Sara Mitich]] in the first season and by [[Hannah Cheesman]] in the second and fifth season. Discounting occasions in which characters have been recast due to meaningful changes in the character's appearance, e.g. story lines set in alternate or earlier time frames, she is one of the few ongoing supporting [[roles with multiple performers|characters to have changed actors]]. Airiam is also a rare example of a ''Discovery'' bit part that became a supporting character, even though it happened in the very episode where she was killed.
+
+Airiam's nature was initially subject to a number of divergent background statements. [[StarTrek.com]] described Airiam as being a "synthetic-[[Human]] hybrid," {{st.com|bl=1|archivedate=20230000000000|database_article/airiam}} while Ted Sullivan tweeted that she was an alien. {{twitter|karterhol/status/915979841681289216}} Meanwhile, {{AT|The Butcher's Knife Cares Not for the Lamb's Cry}} described her species as "augmented alien," while {{AT|Lethe}}, involving [[Gretchen J. Berg]], [[Neville Page]], and [[Glenn Hetrick]], called her, instead, an "augmented Human." That term was also used by the second Airiam actor [[Hannah Cheesman]] and ultimately confirmed on screen. {{twitter|HannahCheesman/status/1098628850903183360}}
+
+While this was never shown, the possibility of her being modular so that her appearance might change depending on the mission was discussed behind the scenes. ({{AT|Lethe}})
+
+Critic Darren Franich referred to Airiam as "the greatest background character in ''Trek'' history since the [[Morn|glory days of the Deep Space 9 bar]]." {{el|ew.com/tv/2019/01/11/star-trek-discovery-canon}}
+
+=== External link ===
+* {{mbeta}}
+
+[[de:Airiam]]
+[[fr:Airiam]]
+
+[[Category:USS Discovery personnel]]
+[[Category:Starfleet sciences personnel]]
+[[Category:Humans]]
+[[Category:Hybrids]]

@@ -3,7 +3,7 @@
 id: import.memory-alpha-cardassian
 type: wiki-import
 title: 'Memory Alpha import: Cardassian'
-summary: Candidate facts from Memory Alpha "Cardassian" (revision 3492844), no matching record yet.
+summary: Candidate facts from Memory Alpha "Cardassian" (revision 3492844), matched to species.cardassian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Cardassian
   revision_id: 3492844
   source: source.memory-alpha-cardassian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.cardassian
+  match: source-link
+  state: merged
+  target: species.cardassian
   era:
     from: 2154
     to: 2375
@@ -46,8 +45,17 @@ data:
     raw: Alpha Quadrant
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
+    - planet.earth
+    - region.milky-way-galaxy
+    - species.bajoran
+    - species.borg
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
     unresolved:
     - Legate
     - Damar
@@ -69,7 +77,6 @@ data:
     - Ikat'ika
     - Species
     - Cardassian Union
-    - United Federation of Planets
     - Klingon Empire
     - Dominion
     - Xenophobia
@@ -79,7 +86,6 @@ data:
     - Occupation of Bajor
     - Planet
     - Bajor
-    - Bajoran
     - Evolve
     - Progenitor
     - Eye
@@ -91,7 +97,6 @@ data:
     - Odo
     - Cardassian neck trick
     - Michael Westmore
-    - Cardassian
     - Dukat
     - Mind meld
     - Rudellian plague
@@ -126,19 +131,16 @@ data:
     - Fusion reactor
     - Genetic engineering
     - Major power
-    - Federation
     - DNA
     - Worf
     - Klingon-Cardassian War
     - Leskit
     - Klingon Bird-of-Prey
     - Jem'Hadar
-    - Romulan
     - Luck
     - Breen
     - Torture
     - Obsidian Order
-    - Ferengi
     - Military occupation
     - School
     - Photograph
@@ -194,7 +196,6 @@ data:
     - McAllister Nebula
     - Captain
     - Jean-Luc Picard
-    - Klingon
     - Sensor ghost
     - Hologram
     - Archaeological
@@ -204,7 +205,6 @@ data:
     - Intelligence agency
     - Fascism
     - Totalitarianism
-    - Romulan Star Empire
     - Tal Shiar
     - Cloaking device
     - Lovok (Changeling)
@@ -249,3 +249,11 @@ data:
     - Photon torpedo
     - Admiral
     - Haden
+    - Second Battle of Deep Space 9
+    - Beritium
+    - Dolamide
+    - Kelindide
+    - Rhodinium
+    - Uridium
+    - Robert Legato
+    - Cinefantastique

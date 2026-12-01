@@ -3,7 +3,7 @@
 id: import.memory-alpha-paul-stamets
 type: wiki-import
 title: 'Memory Alpha import: Paul Stamets'
-summary: Candidate facts from Memory Alpha "Paul Stamets" (revision 3478495), no matching record yet.
+summary: Candidate facts from Memory Alpha "Paul Stamets" (revision 3478495), matched to person.paul-stamets.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Paul Stamets
   revision_id: 3478495
   source: source.memory-alpha-paul-stamets
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.paul-stamets
+  match: source-link
+  state: merged
+  target: person.paul-stamets
   era:
     from: 2256
     to: 2258
@@ -41,6 +40,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -75,16 +75,29 @@ data:
     raw: Active
   links:
     resolved:
+    - award.medal-of-honor
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
     - person.christopher-pike
+    - person.lrell
     - person.michael-burnham
+    - person.saru
+    - person.sylvia-tilly
+    - person.voq
+    - planet.andoria
+    - planet.earth
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
     - species.human
+    - species.klingon
     unresolved:
     - DNA
-    - Federation
     - Commander
     - Astromycologist
     - Stamets' father 001
@@ -118,12 +131,8 @@ data:
     - Mirror universe
     - Catatonia
     - Cadet
-    - Sylvia Tilly
     - Prime universe
     - Super-mycelial reactor
-    - Terran Empire
-    - Qo'noS
-    - Starfleet Medal of Honor
     - Lieutenant commander
     - Straal
     - Prototaxites stellaviatori
@@ -135,13 +144,10 @@ data:
     - Ripper
     - Spore chamber
     - Organic
-    - Klingon
     - Attack on Corvan II
     - Mining
     - Corvan II
-    - Earth
     - First officer
-    - Saru
     - Lieutenant
     - Temporal causality loop
     - Con man
@@ -149,10 +155,8 @@ data:
     - Time crystal
     - Cyborg
     - Pahvo
-    - Sarcophagus
     - Cloaking device
     - Battle at Pahvo
-    - L'Rell
     - Torture
     - Starbase 88
     - Starfleet Medical
@@ -160,7 +164,6 @@ data:
     - Eye
     - Delirious
     - ISS Charon
-    - Voq
     - Insane
     - Murder
     - Ash Tyler
@@ -205,8 +208,6 @@ data:
     - Chief engineer
     - Ted Sullivan
     - Star Trek Online
-    - Andoria
-    - Starfleet Command
     - Mobile emitter
     - Ca:Paul Stamets
     - De:Paul Stamets
@@ -216,7 +217,6 @@ data:
     - Pt:Paul Stamets
     - Ru:Пол Стамец
     - Sr:Пол Стемец
-    - USS Discovery
     - Crossfield class
     - USS Glenn
     - USS Stamets

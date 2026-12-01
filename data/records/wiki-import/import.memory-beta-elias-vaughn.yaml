@@ -3,7 +3,7 @@
 id: import.memory-beta-elias-vaughn
 type: wiki-import
 title: 'Memory Beta import: Elias Vaughn'
-summary: Candidate facts from Memory Beta "Elias Vaughn" (revision 973398), no matching record yet.
+summary: Candidate facts from Memory Beta "Elias Vaughn" (revision 973398), matched to person.elias-vaughn.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Elias Vaughn
   revision_id: 973398
   source: source.memory-beta-elias-vaughn
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.elias-vaughn
+  match: source-link
+  state: merged
+  target: person.elias-vaughn
   era:
     from: 2274
     to: 2383
@@ -61,6 +60,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -94,16 +94,24 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.nyota-uhura
+    - person.tprynn
+    - planet.betazed
+    - planet.earth
+    - species.bajoran
+    - species.borg
+    - species.cardassian
     - species.human
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
     - 24 October
     - September
     - First Splinter timeline
-    - Federation
     - Ruriko Tenmei
     - Prynn Tenmei
     - Officer
@@ -113,15 +121,12 @@ data:
     - Primary universe
     - Starfleet Special Operations
     - Starfleet Tactical
-    - Starfleet Command
     - Tomed Incident
     - Betreka Nebula Incident
     - Arvada III
     - Beta VI
-    - Betazed
     - Dominion
     - Borg Invasion of 2381
-    - Bajoran
     - Orb of Memory
     - Gamma Quadrant
     - Berengaria VII
@@ -136,7 +141,6 @@ data:
     - Technology
     - Linellian fluid effigy
     - Klingon Empire
-    - Romulan
     - Krios (Klingon Empire)
     - Valeris
     - Malla Tancreda
@@ -146,7 +150,6 @@ data:
     - Drysi Gravenor
     - Flagship
     - Renka Linavil
-    - T'Prynn
     - Cardassian Union
     - Raknal V
     - Betreka Nebula
@@ -211,7 +214,6 @@ data:
     - Benjamin Sisko
     - Uridi'si
     - Borg cube
-    - Borg
     - Jadzia Dax
     - Twelfth Fleet
     - Jem'Hadar
@@ -267,10 +269,8 @@ data:
     - Bluegill
     - Elias Vaughn's second orb experience
     - Prophet
-    - Earth
     - Prophets
     - Queen parasite
-    - United Federation of Planets
     - Taran'atar
     - Ro Laren
     - Runabout
@@ -278,7 +278,6 @@ data:
     - Grennokar
     - Intendant
     - Mirror universe
-    - Cardassian
     - Iliana Ghemor
     - Terran Rebellion
     - Bajor (mirror)
@@ -300,3 +299,13 @@ data:
     - Field operative
     - Uniform
     - Rank insignia
+    - First officer
+    - Tiris Jast
+    - Executive officer
+    - DS9 relaunch
+    - Avatar
+    - Marco Palmieri
+    - S.D. Perry
+    - James Swallow
+    - Cast No Shadow
+    - 'Star Trek: Corps of Engineers'

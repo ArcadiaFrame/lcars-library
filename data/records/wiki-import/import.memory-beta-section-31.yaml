@@ -19,7 +19,7 @@ data:
   page: Section 31
   revision_id: 981034
   source: source.memory-beta-section-31
-  match: title
+  match: source-link
   state: pending
   target: org.section-31
   era:
@@ -46,43 +46,65 @@ data:
   candidate_relations:
   - type: subordinate-to
     target: org.starfleet
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
     - event.klingon-war
     - event.red-angel-2257
+    - org.coalition-of-planets
+    - org.romulan-star-empire
     - org.starfleet
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.airiam
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.elias-vaughn
+    - person.gabrielle-burnham
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leland
+    - person.lrell
     - person.malcolm-reed
     - person.michael-burnham
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.phlox
     - person.spock
+    - person.tpol
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.qonos
+    - planet.rura-penthe
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.borg
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
+    - species.trill
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
     - 'Star Trek: Section 31'
-    - United Federation of Planets
     - Federation Embassy on Qo'noS
     - Io Facility
     - Kelvin timeline
     - Coup d'état
-    - Federation
     - Intelligence
     - Federation Security Service
-    - United Earth
-    - Starfleet Command
     - Galaxy
     - Homeworld
-    - Coalition of Planets
     - World
     - Xenophobia
     - Terra Prime
-    - Xindi
-    - Earth
     - Computer
     - Uraei
     - Dresden University of Technology
@@ -105,8 +127,6 @@ data:
     - Kellessar zh'Tarash
     - Alternate history
     - Commander
-    - Charles Tucker III
-    - Romulan Star Empire
     - Starfleet conspiracy
     - Luther Sloan
     - Bajoran Resistance
@@ -118,13 +138,10 @@ data:
     - Federation Ambassador to the Klingon Empire
     - Worf
     - Vasily Zeitsev
-    - Qo'noS
     - President of the United Federation of Planets
     - Tezwa
     - Io
-    - Klingon
     - Cloaking device
-    - Romulan
     - Starfleet Charter
     - Little Green Men
     - 7 November
@@ -136,10 +153,8 @@ data:
     - Matthew Harris
     - Denobulan
     - Chief medical officer
-    - Phlox
     - Qu'Vat virus
     - Captain
-    - Jonathan Archer
     - Verteron Array
     - Starfleet Headquarters
     - Earth Starfleet
@@ -160,13 +175,11 @@ data:
     - Valdore
     - Centurion
     - Terix
-    - T'Pol
     - Romulus
     - Romulan Bird-of-Prey
     - Gamma Hydra
     - Telecapture
     - Mirror universe
-    - Terran Empire
     - Tessera
     - Emperor of the Terran Empire
     - Hoshi Sato (mirror)
@@ -176,21 +189,16 @@ data:
     - Daedalus Project
     - Time travel
     - Time crystal
-    - Orion
     - Orion outpost
-    - Doctari Alpha
     - Mike Burnham
-    - Gabrielle Burnham
     - Cease fire
     - Cabaret
-    - L'Rell
     - Klingon High Council
     - Chancellor of the High Council of the Klingon Empire
     - Red burst
     - Starbase 5
     - Patar
     - Section 31 Headquarters
-    - Airiam
     - Arkonia 89
     - Lieutenant
     - René Lanier
@@ -211,12 +219,9 @@ data:
     - Aaron Stone
     - José Mendez
     - Kirk Cabal
-    - Elias Vaughn
     - Archenar IV
     - Orion Syndicate
     - Marikk Botar
-    - Montgomery Scott
-    - Hikaru Sulu
     - Gorkon, Son of Toq
     - Ra-ghoratreii
     - General
@@ -229,7 +234,6 @@ data:
     - Yeoman
     - Samno
     - Commandant
-    - Rura Penthe
     - Martia
     - Commander-in-Chief
     - Androvar Drake
@@ -264,3 +268,28 @@ data:
     - Chiaros
     - Geminus Gulf
     - Tal Shiar
+    - Subspace singularity
+    - Energy
+    - Vice-Admiral
+    - Marta Batanides
+    - Jean-Luc Picard
+    - Sean Hawk
+    - Connaught Rossa
+    - Roberta Luke
+    - Sciences division
+    - Badlands
+    - Maquis
+    - Delta Quadrant
+    - Nacene
+    - Kathryn Janeway
+    - Seven of Nine
+    - Bio-neural gel pack
+    - Chief engineer
+    - B'Elanna Torres
+    - Borg Collective
+    - Emergency Medical Hologram
+    - The Doctor
+    - Starbase
+    - Deep Space 9
+    - Holodeck
+    - Starship

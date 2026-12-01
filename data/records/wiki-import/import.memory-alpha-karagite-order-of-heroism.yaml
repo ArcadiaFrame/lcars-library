@@ -19,7 +19,7 @@ data:
   page: Karagite Order of Heroism
   revision_id: 3037962
   source: source.memory-alpha-karagite-order-of-heroism
-  match: title
+  match: source-link
   state: pending
   target: award.karagite-order-of-heroism
   era:
@@ -29,6 +29,7 @@ data:
     resolved:
     - org.starfleet
     - person.james-t-kirk
+    - species.romulan
     unresolved:
     - Medals and awards
     - Officer
@@ -42,7 +43,6 @@ data:
     - Brain
     - Holodeck simulation
     - Stardate
-    - Romulan
     - Warship
     - Quarters
     - Okudagram

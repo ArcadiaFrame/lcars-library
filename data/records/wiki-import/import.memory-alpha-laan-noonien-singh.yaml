@@ -3,7 +3,7 @@
 id: import.memory-alpha-laan-noonien-singh
 type: wiki-import
 title: 'Memory Alpha import: La''An Noonien-Singh'
-summary: Candidate facts from Memory Alpha "La'An Noonien-Singh" (revision 3516239), no matching record yet.
+summary: Candidate facts from Memory Alpha "La'An Noonien-Singh" (revision 3516239), matched to person.laan-noonien-singh.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: La'An Noonien-Singh
   revision_id: 3516239
   source: source.memory-alpha-laan-noonien-singh
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.laan-noonien-singh
+  match: source-link
+  state: merged
+  target: person.laan-noonien-singh
   era:
     from: 2022
     to: 2266
@@ -50,6 +49,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -82,21 +82,45 @@ data:
     claim: 'La''An Noonien-Singh: Active (as of 2262).'
     from: infobox:status
     raw: Active
+  candidate_relations:
+  - type: related-to
+    target: person.khan-noonien-singh
+    role: relative
+    note: 'wiki relative: Khan Noonien Singh (ancestor)'
   links:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.carol-marcus
     - person.christine-chapel
     - person.christopher-pike
+    - person.erica-ortegas
     - person.james-t-kirk
     - person.joseph-m-benga
+    - person.khan-noonien-singh
+    - person.montgomery-scott
+    - person.pelia
+    - person.robert-april
+    - person.roger-korby
     - person.sam-kirk
     - person.spock
+    - person.una-chin-riley
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.earth
+    - planet.mars
+    - planet.parnassus-beta
+    - planet.valeo-beta-v
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.illyrian
+    - species.rodaxian
+    - species.romulan
     unresolved:
-    - Federation
     - Lieutenant
     - Chief of security
     - December
@@ -105,16 +129,13 @@ data:
     - Sa'An Noonien-Singh
     - Manu Noonien-Singh
     - Brother
-    - Khan Noonien Singh
     - Ancestor
     - Christina Chong
     - Ava Cheung
     - Female
     - Officer
-    - Gorn
     - Noonien-Singh family
     - Augment
-    - Earth
     - Eugenics Wars
     - Bully
     - Monster
@@ -126,29 +147,24 @@ data:
     - Mark IV liferaft
     - Ritual
     - Ensign
-    - Una Chin-Riley
     - Amelia Moon
     - Acting first officer
     - Light virus
     - Warp core breach
     - Warp core
     - Commander
-    - Illyrian
     - Gas giant
     - Black hole
     - Mind meld
     - Starfleet Remembrance Day
     - Consciousness
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Thalia
-    - Valeo Beta V
     - Leave of absence
     - Oriana
     - Cajitar IV
     - Klingon Empire
-    - Robert April
     - Broken Circle
     - Distress call
     - Acting captain
@@ -161,9 +177,7 @@ data:
     - Photonic bomb
     - Sera
     - Romulan Bird-of-Prey
-    - Romulan
     - Cold fusion
-    - Pelia
     - Vermont
     - Tritium
     - Wristwatch
@@ -171,20 +185,16 @@ data:
     - DNA
     - Department of Temporal Investigations
     - Ymalay
-    - Parnassus Beta
     - Gorn destroyer
-    - Erica Ortegas
     - Gorn hunter ship
     - Hibernation
     - Ballet
     - Federation Day
-    - Roger Korby
     - Purmantree III
     - Tezaar
     - Tezaarian
     - Kerkhovian serum
     - Lanthanite
-    - Montgomery Scott
     - Tulaxar
     - Horse
     - Clothing
@@ -192,17 +202,13 @@ data:
     - Flirt
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Cretaceous
     - Dinosaur
     - Dol'drm colony ship
     - Future Federation Leaders
     - Rose Harper
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Class
     - Anbo-jyutsu
     - Bingo
@@ -220,8 +226,6 @@ data:
     - Rigelian tiger
     - Tricorder
     - Mugatan breathing stone
-    - Una
-    - Carol Marcus
     - Hand-to-hand combat
     - Starfleet special forces
     - James Swallow

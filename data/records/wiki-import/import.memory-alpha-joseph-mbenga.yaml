@@ -19,7 +19,7 @@ data:
   page: Joseph M'Benga
   revision_id: 3525532
   source: source.memory-alpha-joseph-mbenga
-  match: title
+  match: source-link
   state: pending
   target: person.joseph-m-benga
   era:
@@ -50,6 +50,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -84,28 +85,53 @@ data:
     raw: Active
   links:
     resolved:
+    - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.brad-boimler
     - person.christine-chapel
     - person.christopher-pike
+    - person.dakrah
+    - person.erica-ortegas
+    - person.hemmer
+    - person.laan-noonien-singh
     - person.leonard-mccoy
+    - person.marie-batel
     - person.mark-piper
     - person.nyota-uhura
+    - person.roger-korby
     - person.spock
     - person.t-pring
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.earth
+    - planet.hetemit-ix
+    - planet.kenfori
+    - planet.mars
+    - planet.rigel-vii
+    - region.klingon-space
     - ship.enterprise-ncc-1701
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.illyrian
+    - species.kalar
+    - species.kerkhovian
+    - species.klingon
+    - species.rodaxian
     - species.vulcan
     unresolved:
-    - Federation
     - Commander
     - Physician
     - Serial number
     - December
     - Nakuru
     - Kenya
-    - Earth
     - Gichinga M'Benga
     - Wangera M'Benga
     - Nicolas M'Benga
@@ -130,7 +156,6 @@ data:
     - Katric transfer
     - Annulment
     - Unnamed Sombra class starships
-    - Klingon War
     - Starfleet special forces
     - Protocol 12
     - Federation-Klingon cold war
@@ -144,8 +169,6 @@ data:
     - J'Gal
     - Battle of ChaKana
     - Battle of J'Gal
-    - Dak'Rah
-    - Klingon
     - Va'Al Trask
     - D'k tahg
     - Gra'val
@@ -161,10 +184,7 @@ data:
     - Book
     - The Kingdom of Elysian
     - Benny Russell
-    - Hetemit IX
     - Light virus
-    - Una Chin-Riley
-    - Illyrian
     - Virus
     - Nurse
     - Starfleet Remembrance Day
@@ -182,12 +202,10 @@ data:
     - Pirate
     - Crew
     - Serene Squall
-    - Jonisian Nebula
     - Mind
     - Sentient
     - Non-corporeal lifeform
     - Ridley
-    - Hemmer
     - Consciousness
     - Risk
     - Time
@@ -196,15 +214,10 @@ data:
     - Cajitar IV
     - NCC-1279
     - Mok'bara
-    - Rigel VII
-    - Kalar
     - Zacarias
     - Zac Nguyen
-    - Kerkhovian
-    - Bannon's Nebula
     - Deuterium
     - Saul Ramon
-    - Brad Boimler
     - Orion hurricane
     - Ambassador
     - Prospero system
@@ -213,16 +226,10 @@ data:
     - Fingerprint
     - Subspace fold
     - Quantum uncertainty field
-    - Gorn
-    - La'An Noonien-Singh
-    - Marie Batel
     - Gorn infection
     - Dana Gamble
     - Federation Day
-    - Roger Korby
-    - Trelane
     - Alanni rye
-    - Kenfori
     - Chimera blossom
     - Hybrid
     - Zombie
@@ -240,16 +247,11 @@ data:
     - Horse
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Division 12
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Bartender
     - Angelo-1
-    - Klingon space
     - Mat'Aar XII
     - Doppelgänger
     - Mat'Aaran resistance
@@ -284,7 +286,6 @@ data:
     - Alternate timeline
     - Delta radiation
     - Neutral Zone Incursion
-    - Erica Ortegas
     - Darlene Hartman
     - Shol
     - First officer
@@ -298,3 +299,26 @@ data:
     - David Mack
     - Starbase 47
     - Shattered Light
+    - The Vulcan Academy Murders
+    - The Klingon Gambit
+    - Robert E. Vardeman
+    - Great-granddaughter
+    - William Shatner
+    - Mirror universe
+    - The Sorrows of Empire
+    - Xenopolycythemia
+    - 'Star Trek: Fleet Command'
+    - Destruction of Vulcan
+    - Nero
+    - New Vulcan
+    - De:Joseph M'Benga
+    - Fr:Joseph M'Benga
+    - It:M'Benga
+    - USS Cuyahoga (23rd century)
+    - Sombra class
+    - USS Constitution
+    - USS Peregrine
+    - USS Griffin
+    - USS Athena
+    - ISS Enterprise (NCC-1701)
+    - USS Enterprise (NCC-1701 alternate reality)

@@ -3,7 +3,7 @@
 id: import.memory-beta-vger
 type: wiki-import
 title: 'Memory Beta import: V''Ger'
-summary: Candidate facts from Memory Beta "V'Ger" (revision 942413), no matching record yet.
+summary: Candidate facts from Memory Beta "V'Ger" (revision 942413), matched to species.vger.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: V'Ger
   revision_id: 942413
   source: source.memory-beta-vger
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.vger
+  match: source-link
+  state: merged
+  target: species.vger
   era:
     from: 2233
     to: 2411
@@ -30,14 +29,12 @@ data:
   - V'ger
   - Vejur
   candidate_facts:
-  - id: mb-class
-    claim: V'Ger is living machine., evolved probe..
-    from: infobox:class
-    raw: living machine., evolved probe.
-  - id: mb-launched
-    claim: V'Ger was launched 1999 ()..
-    from: infobox:launched
-    raw: 1999 ().
+  - id: mb-type
+    claim: 'V''Ger: ear.'
+    from: infobox:type
+    field: /classification
+    value: ear
+    raw: ear
   - id: mb-status
     claim: 'V''Ger: active (2411)..'
     from: infobox:status
@@ -45,8 +42,13 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - planet.earth
+    - planet.mestiko
+    - planet.rura-penthe
     - ship.enterprise-ncc-1701
+    - species.borg
     - species.human
     - species.vulcan
     - system.sol
@@ -55,10 +57,8 @@ data:
     - Living machine
     - Evolved probe
     - Gene Roddenberry
-    - Federation
     - Astronomical unit
     - Radiation
-    - Earth
     - Warp factor
     - Refit
     - Admiral
@@ -75,7 +75,6 @@ data:
     - Commander
     - Willard Decker
     - Andromeda Galaxy
-    - Borg
     - Central Node
     - Borg Collective
     - Assimilation
@@ -87,12 +86,16 @@ data:
     - Dovraku
     - Oracle of the People
     - Fabrini
-    - Mestiko
     - The Pulse
     - Payav
     - Kelvin timeline
     - Narada
     - Delta Quadrant
-    - Rura Penthe
     - Caeliar
     - SS TOS (To Wherever)
+  conflicts:
+  - field: /classification
+    ours: Artificial lifeform (until the 2270s); Non-corporeal lifeform (after the 2270s)
+    theirs: ear
+    note: 'mb-type vs record data: ours ''Artificial lifeform (until the 2270s); Non-corporeal lifeform (after the
+      2270s)'', wiki ''ear'''

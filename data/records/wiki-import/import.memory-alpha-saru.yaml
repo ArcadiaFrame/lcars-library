@@ -3,7 +3,7 @@
 id: import.memory-alpha-saru
 type: wiki-import
 title: 'Memory Alpha import: Saru'
-summary: Candidate facts from Memory Alpha "Saru" (revision 3514893), no matching record yet.
+summary: Candidate facts from Memory Alpha "Saru" (revision 3514893), matched to person.saru.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Saru
   revision_id: 3514893
   source: source.memory-alpha-saru
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.saru
+  match: source-link
+  state: merged
+  target: person.saru
   era:
     from: 2239
     to: 2258
@@ -40,6 +39,9 @@ data:
   - id: ma-affiliation
     claim: Saru is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'Saru''s occupation: Ambassador.'
@@ -77,17 +79,36 @@ data:
     raw: Active
   links:
     resolved:
+    - award.medal-of-honor
     - event.battle-of-the-binary-stars
     - event.red-angel-2257
     - org.section-31
     - org.starfleet
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.jonathan-archer
+    - person.lrell
     - person.michael-burnham
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.robert-april
+    - person.sarek
     - person.spock
+    - person.sylvia-tilly
+    - person.voq
+    - planet.earth
+    - planet.qonos
+    - planet.vulcan
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
     - Kelpien
-    - United Federation of Planets
     - Admiral
     - Ambassador
     - Kaminar
@@ -100,21 +121,16 @@ data:
     - T'Rina
     - Doug Jones
     - Death
-    - USS Discovery
     - No-win scenario
     - Male
     - Officer
     - Homeworld
-    - Federation
     - Starship
     - Acting captain
     - Captain
     - Gabriel Lorca
     - Mirror universe
     - Gabriel Lorca (mirror)
-    - Qo'noS
-    - Klingon
-    - Starfleet Medal of Honor
     - Agrarian society
     - Planet
     - Ba'ul
@@ -125,7 +141,6 @@ data:
     - Ba'ul ship
     - Communicator
     - Lieutenant
-    - Philippa Georgiou
     - Pre-warp civilization
     - Cultural contamination
     - Seed
@@ -135,7 +150,6 @@ data:
     - Lifeform
     - Language
     - First contact specialist
-    - Earth
     - Food chain
     - Breeder
     - Agriculture
@@ -148,30 +162,23 @@ data:
     - Commander
     - Command division
     - First officer
-    - Paul Stamets
     - Sister ship
     - Fear
     - Birth
     - Pahvo
     - General
-    - Sarcophagus
     - Parallel universe
     - Cadet
-    - Sylvia Tilly
     - Mycelium spore
-    - Voq
     - Tracy Pollard
-    - L'Rell
     - Mycelial network
     - Multiverse
     - Shukar
-    - Sarek
     - Mind meld
     - Starbase 1
     - House of D'Ghor
     - Mapping drone
     - Hydro bomb
-    - Starfleet Command
     - Cease fire
     - Distress call
     - CO
@@ -192,7 +199,6 @@ data:
     - Battle near Xahea
     - The Colony
     - Zareh
-    - United Earth
     - United Earth Defense Force
     - Titan
     - Wen
@@ -220,15 +226,12 @@ data:
     - Nhan
     - L'Tar Nebula
     - Insane
-    - Galactic barrier
     - English language
     - Mandarin Chinese
     - Wolof
     - Spanish
     - Russian
     - Kelpien language
-    - Robert April
-    - Jonathan Archer
     - Sun Tzu
     - Species 10-C
     - Telescope
@@ -239,7 +242,6 @@ data:
     - Great Balance
     - KSF Khi'eth
     - President
-    - Ni'Var
     - Desperate Hours
     - David Mack
     - Fear Itself
@@ -254,7 +256,6 @@ data:
     - Pt:Saru
     - Ru:Сару
     - Sr:Сару
-    - USS Shenzhou
     - USS Archimedes (23rd century)
     - USS Glenn
     - ISS Discovery

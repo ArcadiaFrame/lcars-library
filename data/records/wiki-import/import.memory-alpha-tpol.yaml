@@ -3,7 +3,7 @@
 id: import.memory-alpha-tpol
 type: wiki-import
 title: 'Memory Alpha import: T''Pol'
-summary: Candidate facts from Memory Alpha "T'Pol" (revision 3527541), no matching record yet.
+summary: Candidate facts from Memory Alpha "T'Pol" (revision 3527541), matched to person.tpol.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: T'Pol
   revision_id: 3527541
   source: source.memory-alpha-tpol
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.tpol
+  match: source-link
+  state: merged
+  target: person.tpol
   era:
     from: 2037
     to: 2198
@@ -49,6 +48,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-earth
     - org.starfleet
     raw: United Earth Starfleet
   - id: ma-occupation
@@ -87,23 +87,47 @@ data:
     from: infobox:status
     raw: Active
   candidate_relations:
+  - type: parent-of
+    target: person.charles-tucker-iii
+    note: 'wiki children: Elizabeth (binary clone with Charles Tucker III/"daughter"); Lorian (son, alternate timeline)'
   - type: related-to
     target: person.t-mir
     role: relative
     note: 'wiki relative: T''Mir, second foremother'
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.charles-tucker-iii
+    - person.jonathan-archer
     - person.malcolm-reed
+    - person.phlox
+    - person.soval
     - person.spock
+    - person.surak
     - person.t-mir
+    - planet.andoria
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.luna
+    - planet.mars
+    - planet.qonos
+    - planet.rura-penthe
     - species.andorian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
     - species.tellarite
+    - species.trill
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
-    - United Earth
     - Commander
     - Executive officer
     - Science officer
@@ -116,7 +140,6 @@ data:
     - Ex-husband
     - Elizabeth
     - Binary clone
-    - Charles Tucker III
     - Daughter
     - Lorian
     - Son
@@ -132,22 +155,17 @@ data:
     - Family
     - Second foremother
     - Officer
-    - Vulcan High Command
     - Carbon Creek
     - Pennsylvania
     - Vulcan survey ship 001
     - Crash landing
     - Purse
-    - Earth
     - Death
-    - Surak
     - Mount Seleya
     - Agent
     - Ministry of Security
-    - Klingon
     - Klingon Empire
     - Penal colony
-    - Rura Penthe
     - Jossen
     - Menos
     - Risa
@@ -168,7 +186,6 @@ data:
     - Ministry of Information
     - Ambassador
     - Government
-    - Soval
     - Vulcan Compound
     - Sausalito
     - Minshara class
@@ -192,8 +209,6 @@ data:
     - Linguistic database
     - Crew
     - Spy
-    - Qo'noS
-    - Jonathan Archer
     - Away team
     - Rigel X
     - Alien
@@ -216,7 +231,6 @@ data:
     - Cutler
     - Vulcan nerve pinch
     - Slave
-    - Ferengi
     - Pirate
     - Material
     - Stole
@@ -234,7 +248,6 @@ data:
     - Thy'lek Shran
     - Hostage
     - Sensor array
-    - Andoria
     - Prisoner
     - Firefight
     - Reliquary
@@ -277,7 +290,6 @@ data:
     - Yuris
     - Paan Mokar
     - Cease fire
-    - Xindi
     - Refit
     - Xindi incident
     - Delphic Expanse
@@ -292,7 +304,6 @@ data:
     - Loque'eque homeworld
     - Immune system
     - Denobulan
-    - Phlox
     - Antidote
     - Detroit
     - Temporal agent
@@ -303,3 +314,17 @@ data:
     - Sphere-Builder
     - Carbon monoxide
     - Ozone
+    - Prototype
+    - Xindi weapon
+    - Azati Prime
+    - Unnamed Alpha and Beta Quadrant planets
+    - Xindi-Insectoid starship
+    - Chemical
+    - Xindi-Insectoid
+    - Hatchery
+    - Mutiny
+    - Unnamed Alpha and Beta Quadrant star systems
+    - Suicide
+    - Battle of Azati Prime
+    - Fleet
+    - Xindi-Reptilian warship

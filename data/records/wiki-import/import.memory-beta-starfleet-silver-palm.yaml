@@ -19,7 +19,7 @@ data:
   page: Starfleet Silver Palm
   revision_id: 925791
   source: source.memory-beta-starfleet-silver-palm
-  match: alias
+  match: source-link
   state: pending
   target: award.silver-palm-with-cluster
   era:
@@ -32,11 +32,12 @@ data:
     resolved:
     - org.starfleet
     - person.james-t-kirk
+    - person.matt-decker
+    - person.pavel-chekov
     - species.vulcan
     unresolved:
     - Captain
     - Commodore
-    - Matthew Decker
     - Court martial
     - Glen Barton
     - Lieutenant
@@ -47,5 +48,4 @@ data:
     - Vice Admiral
     - Vaughan Rittenhouse
     - Merete AndrusTaurus
-    - Pavel Chekov
     - Michael Thomas Paris

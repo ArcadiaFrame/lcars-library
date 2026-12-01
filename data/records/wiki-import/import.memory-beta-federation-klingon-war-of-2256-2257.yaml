@@ -32,34 +32,42 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - person.dakrah
+    - person.jonathan-archer
     - person.joseph-m-benga
+    - person.katrina-cornwell
+    - person.lrell
     - person.michael-burnham
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
+    - person.sylvia-tilly
+    - person.tkuvma
+    - person.voq
+    - planet.doctari-alpha
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
-    - Katrina Cornwell
-    - L'Rell
-    - United Federation of Planets
     - Klingon Empire
     - Alpha Quadrant
     - Brett Anderson
     - Terral
-    - Philippa Georgiou
-    - T'Kuvma
     - Ujilli
     - Dennas
     - Bren
-    - Federation
     - Year
-    - Klingon
     - Decade
     - Century
     - Battle of Donatu V
     - Donatu V
-    - Doctari Alpha
     - Captain
-    - Jonathan Archer
     - Broken Bow Incident
-    - Qo'noS
     - House of T'Kuvma
     - Great house
     - Klingon High Council
@@ -77,7 +85,6 @@ data:
     - Gabriel Lorca
     - Mirror universe
     - Lieutenant
-    - Paul Stamets
     - Straal
     - Spore drive
     - Tardigrade
@@ -89,15 +96,12 @@ data:
     - Benzar
     - Ophiucus system
     - Starbase
-    - Sylvia Tilly
     - Commander
     - House of Kor
-    - Voq
     - General
     - House of D'Ghor
     - House of Mo'Kai
     - Ambassador
-    - Sarek
     - Logic extremists
     - Cancri IV
     - Pahvo
@@ -105,7 +109,6 @@ data:
     - Pahvan transmitter
     - Crew
     - Starbase 46
-    - Terran Empire
     - Kelfour VI
     - Starbase 22
     - Starbase 12
@@ -114,12 +117,8 @@ data:
     - Septra
     - Iridin
     - Starbase 1
-    - Saru
     - Hydro bomb
-    - Dak'Rah
-    - USS Shenzhou (NCC-1227)
     - USS Europa (NCC-1648)
     - USS Buran (NCC-1422)
-    - USS Discovery (NCC-1031)
     - USS Gagarin (NCC-1309)
     - ISS Discovery

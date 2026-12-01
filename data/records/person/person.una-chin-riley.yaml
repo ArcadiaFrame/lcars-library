@@ -1,0 +1,192 @@
+id: person.una-chin-riley
+type: person
+title: Una Chin-Riley
+aliases:
+- Morgan Robbins-Lefler
+- Noona
+- Number One
+- Number One (TOS)
+- Una
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-una-chin-riley
+    revision_id: 3528149
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Executive officer/Helmsman, USS Enterprise (NCC-1701)
+  name:
+    full: Una Chin-Riley
+  species:
+  - species.illyrian
+facts:
+- id: ma-species
+  claim: Una Chin-Riley is Illyrian.
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-born
+  claim: Una Chin-Riley was born Early 23rd century, Illyria.
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-rank
+  claim: 'Una Chin-Riley''s rank (latest shown on the wiki): Commander.'
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-father
+  claim: 'Una Chin-Riley, father: Una''s father.'
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-mother
+  claim: 'Una Chin-Riley, mother: Una''s mother.'
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-sibling
+  claim: 'Una Chin-Riley, sibling: Una''s brother.'
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: ma-status
+  claim: 'Una Chin-Riley: Active (as of 2262).'
+  tags:
+    sources:
+    - source: source.memory-alpha-una-chin-riley
+      revision_id: 3528149
+      section: infobox
+- id: mb-species
+  claim: Number One is Illyrian.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Number One was born 23rd century.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Number One is female.
+  field: /gender
+  value: female
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Number One is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Number One''s occupation: Starfleet officer.'
+  field: /occupation
+  value: Starfleet officer
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Number One''s rank (latest shown on the wiki): admiral.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Number One, sibling(s): Hudek, Leighton.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Number One, previous assignment: ensign, USS Martin Luther King Jr.; first officer, USS Enterprise (NCC-1701).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-assign
+  claim: 'Number One, assignment: commanding officer, USS Yorktown (Constitution class).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: served-aboard
+  target: ship.enterprise-ncc-1701
+  note: Previous assignment
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-number-one
+      revision_id: 976130
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-una-chin-riley, import.memory-beta-number-one (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

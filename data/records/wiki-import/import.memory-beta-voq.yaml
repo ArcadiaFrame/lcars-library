@@ -3,7 +3,7 @@
 id: import.memory-beta-voq
 type: wiki-import
 title: 'Memory Beta import: Voq'
-summary: Candidate facts from Memory Beta "Voq" (revision 945616), no matching record yet.
+summary: Candidate facts from Memory Beta "Voq" (revision 945616), matched to person.voq.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Voq
   revision_id: 945616
   source: source.memory-beta-voq
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.voq
+  match: source-link
+  state: merged
+  target: person.voq
   era:
     from: 2257
     to: 2257
@@ -30,6 +29,9 @@ data:
   - id: mb-species
     claim: Voq is Klingon (Albino).
     from: infobox:species
+    field: /species
+    value:
+    - species.klingon
     raw: Klingon (Albino)
   - id: mb-died
     claim: Voq died 2257.
@@ -60,46 +62,52 @@ data:
     claim: 'Voq, children: Tenavik.'
     from: infobox:children
     raw: Tenavik
+  candidate_relations:
+  - type: married
+    target: person.lrell
+    note: 'wiki spouse(s): L''Rell (lover)'
+  - type: parent-of
+    target: person.tenavik
+    note: 'wiki children: Tenavik'
   links:
     resolved:
     - event.battle-of-the-binary-stars
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.katrina-cornwell
+    - person.lrell
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.tenavik
+    - person.tkuvma
+    - planet.betazed
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
-    - Voq
-    - Klingon
     - Albinism
     - Ash Tyler
     - Klingon Empire
     - House of T'Kuvma
     - Torchbearer
     - Ash Tyler (Klingon)
-    - Tenavik
-    - L'Rell
-    - T'Kuvma
     - T'Sang
     - Bat'leth
     - Beacon of Kahless
     - Great House
     - High Council of the Klingon Empire
-    - United Federation of Planets
-    - Philippa Georgiou
     - XO
     - Klingon raider
     - House of Mo'Kai
     - Harry Mudd
-    - Betazed
     - Post-traumatic stress disorder
     - Gabriel Lorca (mirror)
     - Security Chief
     - Pahvo
-    - Katrina Cornwell
     - Mirror universe
     - Hugh Culber
     - Resistance (Terran Empire)
     - Harlak
     - Klingon death ritual
-    - USS Shenzhou (NCC-1227)
-    - USS Discovery (NCC-1031)
     - ISS Shenzhou
     - USS Defiant (NCC-1764)

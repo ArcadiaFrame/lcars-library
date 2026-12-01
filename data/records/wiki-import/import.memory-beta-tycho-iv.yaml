@@ -31,9 +31,12 @@ data:
     resolved:
     - class.constitution
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.garrovick
     - person.james-t-kirk
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.dikironium-cloud-creature
     unresolved:
     - Planet
     - Tycho
@@ -50,12 +53,9 @@ data:
     - Dilithium
     - Dioramium
     - Year
-    - Federation
     - Starship
     - Landing party
-    - Dikironium cloud creature
     - Captain
-    - Stephen Garrovick (I)
     - Phaser
     - Antimatter
     - Androvar Drake

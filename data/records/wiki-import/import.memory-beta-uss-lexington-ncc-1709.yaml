@@ -3,7 +3,7 @@
 id: import.memory-beta-uss-lexington-ncc-1709
 type: wiki-import
 title: 'Memory Beta import: USS Lexington (NCC-1709)'
-summary: Candidate facts from Memory Beta "USS Lexington (NCC-1709)" (revision 978670), no matching record yet.
+summary: Candidate facts from Memory Beta "USS Lexington (NCC-1709)" (revision 978670), matched to ship.uss-lexington-ncc-1709.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: USS Lexington (NCC-1709)
   revision_id: 978670
   source: source.memory-beta-uss-lexington-ncc-1709
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.uss-lexington-ncc-1709
+  match: source-link
+  state: merged
+  target: ship.uss-lexington-ncc-1709
   era:
     from: 2253
     to: 2282
@@ -58,17 +57,21 @@ data:
     - org.starfleet
     - org.starfleet-academy
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.bob-wesley
     - person.lee-kelso
     - person.nyota-uhura
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
+    - species.romulan
     unresolved:
     - Cruiser
     - Reference stardate
     - Reference stardate 2189
-    - Federation
     - Mark Rousseau
-    - Robert Wesley
     - William C. Perinal
     - Prototype
     - Stardate
@@ -76,7 +79,6 @@ data:
     - Registry
     - NCC-1703
     - NCC-1704
-    - NCC-1709
     - Starship
     - Heavy cruiser
     - Ship commissioning
@@ -124,7 +126,6 @@ data:
     - Slingshot
     - Star
     - Adrik Thorsen
-    - Romulan Neutral Zone
     - War game
     - M-5
     - Multitronic
@@ -153,7 +154,6 @@ data:
     - Banna Stoker
     - 51 Pegasi V
     - Long distance transporter
-    - The galaxy
     - Pasqual I
     - Distress call
     - Delta Triangle
@@ -169,7 +169,6 @@ data:
     - Sector 90.4
     - Planet
     - Guardian of Forever
-    - Romulan
     - Commander
     - Che'srik Tal
     - Beta Niobe
@@ -190,7 +189,6 @@ data:
     - Spacedock
     - William Perinal
     - Homeworld
-    - Klingon
     - Battlecruiser
     - Command cruiser
     - Technology
@@ -201,7 +199,6 @@ data:
     - Court martial
     - Kristine Reardon
     - Bram Harmonson
-    - United Federation of Planets
     - Rear-fire cruiser
     - Advanced cruiser
     - Advanced command cruiser

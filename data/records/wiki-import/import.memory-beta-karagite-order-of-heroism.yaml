@@ -19,7 +19,7 @@ data:
   page: Karagite Order of Heroism
   revision_id: 957778
   source: source.memory-beta-karagite-order-of-heroism
-  match: title
+  match: source-link
   state: pending
   target: award.karagite-order-of-heroism
   era:
@@ -30,18 +30,17 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - species.klingon
     unresolved:
     - Decoration
-    - United Federation of Planets
     - Reference stardate
     - 2196 SFC
-    - Federation
     - Executive Council
     - Humanoid
     - Starfleet Marines
     - Karag
-    - Klingon
     - Four Years War
     - Colonel
     - Anchar Ahab

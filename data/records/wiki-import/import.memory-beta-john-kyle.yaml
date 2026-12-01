@@ -19,7 +19,7 @@ data:
   page: John Kyle
   revision_id: 958339
   source: source.memory-beta-john-kyle
-  match: title
+  match: source-link
   state: pending
   target: person.john-kyle
   era:
@@ -77,9 +77,12 @@ data:
     - org.starfleet
     - org.starfleet-academy
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.leonard-mccoy
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     unresolved:
     - Mirror universe
     - Winston Kyle (mirror)
@@ -97,14 +100,12 @@ data:
     - Cadet
     - Sydney
     - Australia
-    - Earth
     - San Francisco
     - Ensign
     - Transporter chief
     - USS Bull Run
     - Starship pilot certificate
     - Lieutenant, junior grade
-    - Klingon
     - Archanis IV
     - Engineering
     - Helmsman
@@ -118,6 +119,5 @@ data:
     - Science officer
     - Agena
     - Stardate
-    - Khan Noonien Singh
     - Cadet's Orientation Sourcebook
     - Who's Who in Star Trek, Issue 1

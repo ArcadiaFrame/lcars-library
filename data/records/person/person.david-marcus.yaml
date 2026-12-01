@@ -1,0 +1,215 @@
+id: person.david-marcus
+type: person
+title: David Marcus
+aliases:
+- David Kirk
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-david-marcus
+    revision_id: 3515199
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2260
+  died:
+    year: 2285
+  occupation: Astrophysicist
+  name:
+    full: David Marcus
+  affiliations:
+  - org.united-federation-of-planets
+facts:
+- id: ma-affiliation
+  claim: David Marcus is affiliated with United Federation of Planets.
+  tags:
+    sources:
+    - source: source.memory-alpha-david-marcus
+      revision_id: 3515199
+      section: infobox
+- id: ma-father
+  claim: 'David Marcus, father: James T. Kirk.'
+  tags:
+    sources:
+    - source: source.memory-alpha-david-marcus
+      revision_id: 3515199
+      section: infobox
+- id: ma-mother
+  claim: 'David Marcus, mother: Carol Marcus.'
+  tags:
+    sources:
+    - source: source.memory-alpha-david-marcus
+      revision_id: 3515199
+      section: infobox
+- id: ma-relative
+  claim: 'David Marcus, relative: Tiberius Kirk (paternal great-grandfather); (paternal great-grandfather); George
+    Kirk (paternal grandfather); Winona Kirk (paternal grandmother); Alexander Marcus (maternal grandfather); Wallace
+    (maternal grandmother); George Samuel Kirk (paternal uncle); Aurelan Kirk (aunt); Peter Kirk (cousin); Tw.'
+  tags:
+    sources:
+    - source: source.memory-alpha-david-marcus
+      revision_id: 3515199
+      section: infobox
+- id: ma-status
+  claim: 'David Marcus: Deceased; murdered by a Klingon (as of 2285).'
+  tags:
+    sources:
+    - source: source.memory-alpha-david-marcus
+      revision_id: 3515199
+      section: infobox
+- id: mb-species
+  claim: David Marcus is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: David Marcus was born c.2260.
+  field: /born
+  value:
+    year: 2260
+    approximate: true
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: David Marcus died 2285.
+  field: /died
+  value:
+    year: 2285
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: David Marcus is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: David Marcus is affiliated with Federation.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'David Marcus''s occupation: scientist (geneticist).'
+  field: /occupation
+  value: scientist (geneticist)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'David Marcus, father: James T. Kirk.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'David Marcus, mother: Carol Marcus.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'David Marcus, sibling(s): Joseph Kirk (half-brother).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'David Marcus, other relatives: George Samuel Kirk, Sr. (paternal grandfather), Winona Kirk (paternal grandmother),
+    Alexander Marcus (maternal grandfather), George Samuel Kirk, Jr. (uncle), Peter Kirk (cousin), Alexander Kirk
+    (cousin), Julius Kirk (cousin).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'David Marcus, previous assignment: Project Genesis, Regula I.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'David Marcus, final assignment: Genesis Planet survey.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-david-marcus
+      revision_id: 935143
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: child-of
+  target: person.james-t-kirk
+  role: father
+  note: 'wiki father: James T. Kirk'
+- type: related-to
+  target: person.sam-kirk
+  role: relative
+  note: 'wiki relative: Tiberius Kirk (paternal great-grandfather); (paternal great-grandfather); George Kirk (paternal
+    grandfather); Winona Kir'
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-david-marcus, import.memory-beta-david-marcus (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

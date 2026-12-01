@@ -1,0 +1,90 @@
+id: source.memory-alpha-pavel-chekov
+type: source
+title: 'Memory Alpha: Pavel Chekov'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-pavel-chekov
+    revision_id: 3523097
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Pavel Chekov
+    url: https://memory-alpha.fandom.com/wiki/Pavel_Chekov
+    revision_id: 3523097
+    retrieved: '2026-12-01'
+    pageid: 3172
+    timestamp: '2026-10-26T21:40:35Z'
+    categories:
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Reliant personnel
+    redirects_from:
+    - Pavel A. Chekov
+    - Pavel Andreievich Chekov
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2293'
+        tab2: '2287'
+        tab3: 2270s
+        tab4: '2267'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Commander
+        occupation: Starfleet officer
+        serial number: 656-5827D
+        status: Deceased
+        datestatus: '2401'
+        born: 2245; Russia, Earth
+        died: Between 2293 and 2401
+        father: Andrei Chekov
+        children: Anton Chekov (son)
+        actor: Walter Koenig
+    sections:
+    - Early life
+    - Career
+    - Starfleet Academy
+    - USS Enterprise
+    - The five-year mission
+    - 2270s
+    - USS Reliant
+    - USS Enterprise, again
+    - HMS Bounty
+    - USS Enterprise-A
+    - Guest of honor
+    - Legacy
+    - Family
+    - Russian heritage
+    - Biographical timeline
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - Trivia
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Pavel Chekov", revision 3523097
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/pavel-chekov.wiki

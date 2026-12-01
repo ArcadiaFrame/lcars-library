@@ -19,7 +19,7 @@ data:
   page: Palm Leaf of Axanar Peace Mission
   revision_id: 3446964
   source: source.memory-alpha-palm-leaf-of-axanar-peace-mission
-  match: title
+  match: source-link
   state: pending
   target: award.palm-leaf-of-axanar-peace-mission
   era:

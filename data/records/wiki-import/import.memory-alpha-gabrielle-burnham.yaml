@@ -3,7 +3,7 @@
 id: import.memory-alpha-gabrielle-burnham
 type: wiki-import
 title: 'Memory Alpha import: Gabrielle Burnham'
-summary: Candidate facts from Memory Alpha "Gabrielle Burnham" (revision 3484604), no matching record yet.
+summary: Candidate facts from Memory Alpha "Gabrielle Burnham" (revision 3484604), matched to person.gabrielle-burnham.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Gabrielle Burnham
   revision_id: 3484604
   source: source.memory-alpha-gabrielle-burnham
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.gabrielle-burnham
+  match: source-link
+  state: merged
+  target: person.gabrielle-burnham
   era:
     from: 2257
     to: 2257
@@ -39,6 +38,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.section-31
     raw: Federation; Section 31 (formerly); Qowat Milat
   - id: ma-occupation
@@ -75,13 +75,21 @@ data:
     resolved:
     - event.red-angel-2257
     - org.section-31
+    - org.united-federation-of-planets
     - person.leland
     - person.michael-burnham
     - person.spock
+    - person.sylvia-tilly
+    - planet.doctari-alpha
+    - planet.essof-iv
+    - planet.mars
+    - planet.vulcan
+    - region.milky-way-galaxy
+    - ship.uss-discovery
     - species.human
+    - species.klingon
     - species.vulcan
     unresolved:
-    - Federation
     - Qowat Milat
     - Doctor
     - Astrophysicist
@@ -96,22 +104,17 @@ data:
     - Mother
     - Control
     - Starbase
-    - Doctari Alpha
     - Daedalus Project
     - Vacation
-    - Mars
     - Day
     - Star
     - Supernova
-    - Klingon
     - Kitchen
     - Door
     - Death
     - Family
     - Table
     - Dinner
-    - Milky Way Galaxy
-    - Essof IV
     - Terralysium
     - World War III
     - Dyslexia
@@ -120,7 +123,6 @@ data:
     - Containment field
     - Wormhole
     - J'Vini
-    - Ni'Var
     - Shalankhkai
     - T'Kal-in-ket
     - Dilithium
@@ -131,13 +133,10 @@ data:
     - Fleet Admiral
     - Charles Vance
     - Lieutenant
-    - Sylvia Tilly
     - Abronian ship
     - Abronian
     - Cryogenic stasis
     - Taglonen
     - Pijar
     - Fr:Gabrielle Burnham
-    - USS Discovery
     - USS Credence
-    - USS Discovery (NCC-1031-A)

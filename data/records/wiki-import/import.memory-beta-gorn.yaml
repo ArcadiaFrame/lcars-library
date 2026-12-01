@@ -3,7 +3,7 @@
 id: import.memory-beta-gorn
 type: wiki-import
 title: 'Memory Beta import: Gorn'
-summary: Candidate facts from Memory Beta "Gorn" (revision 961029), no matching record yet.
+summary: Candidate facts from Memory Beta "Gorn" (revision 961029), matched to species.gorn.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Gorn
   revision_id: 961029
   source: source.memory-beta-gorn
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.gorn
+  match: source-link
+  state: merged
+  target: species.gorn
   era:
     from: 2267
     to: 2409
@@ -41,10 +40,17 @@ data:
     raw: reptilian humanoid
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.andorian
     - species.human
+    - species.klingon
+    - species.kzinti
+    - species.orion
     - species.tellarite
     unresolved:
     - Reptilian
@@ -60,12 +66,10 @@ data:
     - Reptile
     - Homeworld
     - Language
-    - Federation
     - Xenobiologist
     - Ssessekh
     - Russth
     - Lath
-    - Earth
     - Laser scalpel
     - Biograft spray
     - Gorn history
@@ -82,7 +86,6 @@ data:
     - Jorel Quinn
     - Kassae
     - Paravian
-    - Romulan Star Empire
     - Cestus III
     - Metron
     - Helaspont Station
@@ -91,7 +94,6 @@ data:
     - Dominion War
     - Dominion
     - Species 8472
-    - Klingon
     - Chancellor of the High Council of the Klingon Empire
     - Martok
     - Klingon Defense Force
@@ -110,7 +112,6 @@ data:
     - Badgey
     - Hologram
     - Sherlock Holmes
-    - Brad Boimler
     - Sam Rutherford
     - D'Vana Tendi
     - T'Lyn
@@ -122,7 +123,6 @@ data:
     - Ussegssirr
     - Gessegrissgir
     - Mammal
-    - Orion
     - Harrad-Sar
     - King's Fleet Guard
     - Guardians Errant
@@ -216,7 +216,6 @@ data:
     - Zralluth
     - 'Star Trek: The Animated Series'
     - The Time Trap
-    - Kzinti
     - USS Enterprise (NCC-1701-E)
     - USS Cerritos
     - SS DS9 (Where I Fell Before My Enemy)

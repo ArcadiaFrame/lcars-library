@@ -19,7 +19,7 @@ data:
   page: Malcolm Reed
   revision_id: 3514888
   source: source.memory-alpha-malcolm-reed
-  match: title
+  match: source-link
   state: pending
   target: person.malcolm-reed
   era:
@@ -45,6 +45,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-earth
     - org.starfleet
     - org.section-31
     raw: United Earth Starfleet; Section 31
@@ -83,12 +84,23 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.jonathan-archer
+    - person.phlox
+    - person.tpol
+    - planet.earth
+    - planet.mars
     - species.andorian
+    - species.borg
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
     - species.vulcan
+    - species.xindi
     unresolved:
-    - United Earth
     - Lieutenant
     - Tactical officer
     - Serial number
@@ -103,7 +115,6 @@ data:
     - Dominic Keating
     - Armory officer
     - Captain
-    - Jonathan Archer
     - Naval tradition
     - Reed family
     - Ordnance officer
@@ -134,7 +145,6 @@ data:
     - Senior officer
     - Ensign
     - Starfleet Security
-    - Mars
     - Rigel X
     - Archer IV
     - Terra Nova
@@ -176,13 +186,11 @@ data:
     - Wall
     - Atrium
     - Listening post
-    - Vulcan High Command
     - Travis Mayweather
     - Comet
     - Tractor beam
     - Phase cannon
     - Hoshi Sato
-    - Klingon
     - Orbit
     - Gas giant
     - Toxin
@@ -196,7 +204,6 @@ data:
     - Tandaran
     - Grat
     - Silik
-    - Romulan
     - EV suit
     - Hull
     - Suicide
@@ -209,17 +216,12 @@ data:
     - Radiation
     - Trinary star system
     - Klaxon
-    - T'Pol
-    - Phlox
     - Year
-    - Borg
     - Arctic One
     - EPS manifold
     - Vissian
     - Cogenitor
     - Bounty hunter
-    - Xindi
-    - Earth
     - Away team
     - Delphic Expanse
     - Loque'eque
@@ -265,7 +267,6 @@ data:
     - Decommission
     - Talla
     - Federation Founding Ceremony
-    - United Federation of Planets
     - Jigsaw puzzle
     - Axanar
     - Spatial torpedo
@@ -288,3 +289,15 @@ data:
     - Alternate timeline
     - Beard
     - Intrepid
+    - Lieutenant commander
+    - Rick Berman
+    - Brannon Braga
+    - Paramount Pictures
+    - Audio commentary
+    - ENT Season 1 DVD
+    - ENT Season 1 Blu-ray
+    - ENT Season 1
+    - Red alert
+    - It's A Wrap! sale and auction
+    - Mark Jones
+    - Lance Parkin

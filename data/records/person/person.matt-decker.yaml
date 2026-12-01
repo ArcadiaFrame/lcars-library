@@ -1,0 +1,168 @@
+id: person.matt-decker
+type: person
+title: Matt Decker
+aliases:
+- Brand Decker
+- Matthew Decker
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-matt-decker
+    revision_id: 3503480
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  died:
+    year: 2267
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Commanding officer, USS Constellation (NCC-1017)
+  name:
+    full: Matt Decker
+facts:
+- id: ma-rank
+  claim: 'Matt Decker''s rank (latest shown on the wiki): Commodore.'
+  tags:
+    sources:
+    - source: source.memory-alpha-matt-decker
+      revision_id: 3503480
+      section: infobox
+- id: ma-status
+  claim: 'Matt Decker: Deceased (KIA) (as of 2267).'
+  tags:
+    sources:
+    - source: source.memory-alpha-matt-decker
+      revision_id: 3503480
+      section: infobox
+- id: mb-species
+  claim: Matthew Decker is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Matthew Decker was born 23rd century.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: Matthew Decker died 2267.
+  field: /died
+  value:
+    year: 2267
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Matthew Decker is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Matthew Decker is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Matthew Decker''s rank (latest shown on the wiki): commodore.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Matthew Decker, spouse(s): Jane Hopkins Decker.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Matthew Decker, children: Willard Decker, another son.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Matthew Decker, other relatives: Matthew D. Decker (great-grandson).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Matthew Decker, previous assignment: CO, USS Yorktown (Constitution class).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'Matthew Decker, final assignment: CO, USS Constellation (NCC-1017).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-matthew-decker
+      revision_id: 974681
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-matt-decker, import.memory-beta-matthew-decker (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

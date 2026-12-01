@@ -3,7 +3,7 @@
 id: import.memory-beta-gabrielle-burnham
 type: wiki-import
 title: 'Memory Beta import: Gabrielle Burnham'
-summary: Candidate facts from Memory Beta "Gabrielle Burnham" (revision 971066), no matching record yet.
+summary: Candidate facts from Memory Beta "Gabrielle Burnham" (revision 971066), matched to person.gabrielle-burnham.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Gabrielle Burnham
   revision_id: 971066
   source: source.memory-beta-gabrielle-burnham
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.gabrielle-burnham
+  match: source-link
+  state: merged
+  target: person.gabrielle-burnham
   era:
     from: 2236
     to: 2258
@@ -45,6 +44,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.section-31
     raw: Federation, Section 31; Qowat Milat
   - id: mb-occupation
@@ -73,12 +73,15 @@ data:
     resolved:
     - event.red-angel-2257
     - org.section-31
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.leland
     - person.michael-burnham
+    - planet.doctari-alpha
+    - planet.essof-iv
+    - ship.uss-discovery
     - species.human
     unresolved:
-    - Federation
     - Qowat Milat
     - Mike Burnham
     - Astrophysicist
@@ -88,13 +91,10 @@ data:
     - Agent
     - Decade
     - Daedalus Project
-    - Doctari Alpha
     - Time crystal
     - Terralysium
     - L'tak Terai
     - Forge
     - Red burst
-    - Essof IV
     - Asphyxiation
     - J'Vini
-    - USS Discovery (NCC-1031)

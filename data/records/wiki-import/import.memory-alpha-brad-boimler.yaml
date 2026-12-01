@@ -3,7 +3,7 @@
 id: import.memory-alpha-brad-boimler
 type: wiki-import
 title: 'Memory Alpha import: Brad Boimler'
-summary: Candidate facts from Memory Alpha "Brad Boimler" (revision 3506633), no matching record yet.
+summary: Candidate facts from Memory Alpha "Brad Boimler" (revision 3506633), matched to person.brad-boimler.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Brad Boimler
   revision_id: 3506633
   source: source.memory-alpha-brad-boimler
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.brad-boimler
+  match: source-link
+  state: merged
+  target: person.brad-boimler
   era:
     from: 2259
     to: 2382
@@ -60,6 +59,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -89,18 +89,29 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.pelia
     - person.spock
+    - person.una-chin-riley
+    - planet.earth
+    - planet.vulcan
+    - region.klingon-space
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - species.borg
+    - species.ferengi
     - species.human
+    - species.illyrian
+    - species.klingon
+    - species.orion
     unresolved:
-    - Federation
     - Lieutenant junior grade
     - First officer
     - Modesto
     - California
-    - Earth
     - Karzill IV
     - Corazonia
     - Resurrection
@@ -124,11 +135,8 @@ data:
     - Wine
     - Stardate
     - Planet
-    - Ni'Var
     - Recruitment
     - Poster
-    - Illyrian
-    - Una Chin-Riley
     - Idiom
     - Demerit
     - Bunk bed
@@ -155,12 +163,10 @@ data:
     - Jack Ransom
     - Dr.
     - Escort mission
-    - Klingon
     - General
     - K'orin
     - Tulgana IV
     - Little Qo'noS
-    - Ferengi
     - Buffer time
     - Gelrak V
     - Slip of the tongue
@@ -194,7 +200,6 @@ data:
     - Osler
     - Clicket ship
     - Tweerk
-    - Romulan Neutral Zone
     - Red alert
     - Clicket
     - Evasive maneuvers
@@ -220,16 +225,13 @@ data:
     - Depression
     - Wright Flyer
     - Dehydration
-    - Hikaru Sulu
     - Shaxs
     - Outburst
     - Krulmuth-B portal
     - Time portal
     - Krulmuth-B
-    - Orion
     - Setlik III
     - Horonium
-    - Pelia
     - Astrea Tendi
     - Museum ship
     - Macrovirus
@@ -238,7 +240,6 @@ data:
     - D'Erika Tendi
     - USS Cerritos
     - Quantum fissure
-    - Klingon space
     - Ma'ah
     - Bargh
     - Bloodwine
@@ -295,3 +296,15 @@ data:
     - Song
     - Essence
     - Requiem for a Hug
+    - Rapier
+    - Quarters
+    - Plaque
+    - Commemorative plate
+    - Autograph
+    - Cocktail
+    - Prune juice spritz
+    - Purple
+    - Lower decks
+    - Copulation
+    - Ship in a bottle
+    - The Infinite Vulcan (episode)

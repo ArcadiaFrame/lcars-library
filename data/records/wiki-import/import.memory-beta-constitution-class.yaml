@@ -19,7 +19,7 @@ data:
   page: Constitution class
   revision_id: 983675
   source: source.memory-beta-constitution-class
-  match: title
+  match: source-link
   state: pending
   target: class.constitution
   era:
@@ -36,16 +36,23 @@ data:
     resolved:
     - event.klingon-war
     - org.starfleet
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - person.richard-daystrom
+    - person.robert-april
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - ship.uss-lexington-ncc-1709
+    - ship.uss-republic-ncc-1371
+    - species.klingon
+    - species.romulan
     - system.sol
     unresolved:
     - Five-year mission
-    - Federation
     - Khitomer Alliance
-    - Terran Empire
     - Mirror universe
     - Heavy cruiser
     - Light cruiser
@@ -66,10 +73,8 @@ data:
     - Admiral
     - William Jefferies
     - Captain
-    - Robert April
     - Doctor
     - Lawrence Marvick
-    - Starfleet Command
     - San Francisco Fleet Yards
     - San Francisco
     - Newport News Orbital Complex
@@ -77,10 +82,7 @@ data:
     - Hull
     - Sensor
     - Battle of Donatu V
-    - Klingon
     - Duotronic
-    - Romulan
-    - Romulan Neutral Zone
     - Sector 006
     - Starbase 11
     - Federation-Klingon War of 2267
@@ -133,7 +135,6 @@ data:
     - USS Yorkshire
     - Crossfield class
     - USS Excalibur (NCC-1664)
-    - USS Lexington (NCC-1709)
     - USS New Jersey (NCC-1975)
     - Galaxy class
     - USS Cayuga
@@ -161,7 +162,6 @@ data:
     - USS Zimbabwe (Constitution class)
     - USS Endeavor (NCC-1001)
     - USS Constellation (NCC-1017)
-    - USS Republic (NCC-1371)
     - USS Exeter (NCC-1672)
     - USS Potemkin (NCC-1657)
     - USS Hood (NCC-1703)
@@ -242,3 +242,12 @@ data:
     - USS Rivoli
     - USS Kestral
     - USS Kep Salu
+    - USS Ketoi
+    - USS Kars
+    - USS Sinuiji
+    - USS Ekinus
+    - USS Oblik
+    - USS Mengen
+    - USS Salayna
+    - USS Qizan
+    - USS Qual'at

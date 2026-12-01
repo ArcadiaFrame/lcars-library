@@ -29,15 +29,26 @@ data:
   links:
     resolved:
     - org.starfleet-academy
+    - person.amanda-grayson
+    - person.carol-marcus
     - person.eddie-leslie
     - person.elizabeth-dehner
     - person.gary-mitchell
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.lee-kelso
     - person.mark-piper
+    - person.montgomery-scott
+    - person.q
+    - person.sarek
     - person.spock
+    - planet.delta-vega
+    - planet.earth
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.human
+    - species.romulan
     - species.vulcan
     unresolved:
     - Samuel A. Peeples
@@ -45,9 +56,7 @@ data:
     - Captain's log, USS Enterprise (NCC-1701), 2265
     - Stardate
     - Distress signal
-    - Earth
     - Ship
-    - Milky Way Galaxy
     - Briefing lounge
     - Captain
     - Lieutenant Commander
@@ -55,15 +64,12 @@ data:
     - Chess
     - Bridge
     - Emotion
-    - Sarek
-    - Amanda Grayson
     - Navigator
     - Lieutenant
     - Tractor beam
     - Meter
     - Escape pod
     - Transporter room
-    - Montgomery Scott
     - Transporter
     - Disaster recorder
     - Computer
@@ -72,7 +78,6 @@ data:
     - Helmsman
     - Department head
     - Yeoman
-    - Hikaru Sulu
     - Astrosciences
     - Engineering division
     - Chief Medical Officer
@@ -82,7 +87,6 @@ data:
     - Aldebaron Colony
     - ESP
     - Auto-destruct
-    - Galactic barrier
     - Scan
     - Deflector
     - Hull
@@ -90,12 +94,10 @@ data:
     - Emergency power
     - Starfleet Medical
     - Sickbay
-    - Carol Marcus
     - Database
     - Nightingale Woman
     - Tarbolde
     - Canopus III
-    - Delta Vega
     - Marooning
     - Telekinetic
     - Tranquilizer
@@ -143,7 +145,6 @@ data:
     - Main engineering
     - The Corbomite Maneuver (episode)
     - Veteran
-    - Romulan
     - Paul Fix
     - John Hoyt
     - DeForest Kelley
@@ -175,7 +176,6 @@ data:
     - Peter David
     - Q-Squared
     - Parallel universe
-    - Q
     - My Brother's Keeper
     - Star Trek Fotonovels
     - Where No Man Has Gone Before, Part 1
@@ -240,3 +240,14 @@ data:
     - Answer
     - Area
     - Argument
+    - Assignment
+    - Autonomic reflex
+    - Autopsy report
+    - Battery
+    - Blasphemy
+    - Blindness
+    - Blonde
+    - Blonde lab technician 001
+    - Blood
+    - Body
+    - Book

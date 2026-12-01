@@ -1,0 +1,57 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Roger Korby", revision 983814. https://memory-beta.fandom.com/wiki/Roger_Korby?oldid=983814
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoilers}}
+{{characterbox
+| Image = roger Korby.jpg
+| Caption = [[Doctor]] Roger Korby, in [[android]] form, in [[2266]].
+| Occupation = [[archaeologist]], [[biologist]], [[sociologist]], and [[engineer]]
+| Marital Status = engaged ([[Christine Chapel]])
+| Affiliation = [[Federation]] [[Federation Science Council|Science Council]]
+| Height = 5'8 1/2"
+| Weight = 149 lbs.
+| Eye Color = brown
+| Hair Color = reddish brown (graying)
+| Status = deceased
+| Born = [[2210s]]
+| Died = [[2261]]
+| Species = [[Human]]}}
+[[Doctor]] '''Roger Korby''' was a [[Human]] man who was one of the most celebrated scientists in the [[Federation]] in the [[23rd century]].
+
+:''In the German photocomic "[[Die Menschenfabrik]]", he was renamed '''John Corby.'''''
+
+==Biography==
+Roger Korby was born in the [[2210s]], and quickly rose to be an eminent scientist in the Federation.  During his scientific career, Korby conducted many archaeological expeditions to [[planet]]s all over the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s. In the [[2240s]], Korby was part of a team led by Dr. [[Phillip Boyce]] that was attempting to cure Dezzla's disease on [[Argelius II|Argelius]]. ({{ss|TOS|sub=The New Voyages 2|Snake Pit!}}; {{n|TOS|The Children of Kings}})
+
+During an archaeological expedition to [[Vestalan]] in [[2259]], Korby was able to study the remains of the long-lost [[Hualan]] civilization, and forwarded the Federation's knowledge of dead cultures.  Accompanying him on this expedition was the research biologist, [[Christine Chapel]].  Korby and Chapel became very close during the expedition, and soon after the two were engaged to be married.  ({{ss|TOS|sub=The New Voyages 2|Snake Pit!}})
+
+[[File:Chapel and Korby.jpg|thumb|left|Korby and his androids in 2266.]]
+In [[2261]], [[Dr.]] Korby and his associate, [[Dr.]] [[Aaron Brown]] were conducting a survey of the civilization on [[Exo III]], when their ship crashed into the wilderness.  Dr. Brown was killed instantly, but Korby survived long enough to be found by an [[android]] named [[Ruk]]. Korby begged Ruk to save him, and Ruk obliged by creating an android duplicate of Korby. The human Korby died shortly thereafter. ({{n|TNG|Immortal Coil}})
+
+The android Korby went on to create a duplicate of Dr. Brown and a female companion named [[Andrea]].  In [[2266]], the {{USS|Enterprise|NCC-1701}} arrived at Exo III to ascertain the location of Korby's expedition, along with Christine Chapel.  After an attempt to take over the ''Enterprise'' to spread the androids across the Federation, the Korby android was destroyed. [[James T. Kirk]] saw for himself how an android dangerously mimmicked his behavior. And  having seen another android, altogether ''replacing'' a [[human]], Kirk decided that the Roger Korby they sought was, "never here"."  ({{e|TOS|What Are Little Girls Made Of?}})
+
+==Appendices==
+===Background===
+For the purposes of this wiki, this article describes both Roger Korby and his android duplicate. The ending of the episode called into question the efficacy of Korby's process transferring mentality, which makes it unclear if the android was actually the conscious mind of Korby, or a separate being programmed to emulate Korby, in which case the android would be an entirely separate entity.
+
+===Appearances===
+;[[2261]]
+*{{e|SNW|Wedding Bell Blues}}
+*{{e|SNW|Through the Lens of Time}}
+*{{E|SNW|Four-and-a-Half Vulcans}}
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Korby, Roger}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:androids]]
+[[category:archaeologists]]
+[[category:biologists]]
+[[category:doctors]]
+[[category:engineers]]
+[[category:scientists]]
+[[category:sociologists]]
+[[category:2210s births]]
+[[category:2261 deaths]]
+[[category:2266 deaths]]

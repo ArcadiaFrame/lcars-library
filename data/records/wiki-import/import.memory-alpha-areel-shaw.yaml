@@ -19,7 +19,7 @@ data:
   page: Areel Shaw
   revision_id: 3441607
   source: source.memory-alpha-areel-shaw
-  match: title
+  match: source-link
   state: pending
   target: person.areel-shaw
   era:
@@ -38,6 +38,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -57,13 +58,14 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.benjamin-finney
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.spock
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Lieutenant
     - Attorney
     - JAG
@@ -79,7 +81,6 @@ data:
     - Perjury
     - Culpable negligence
     - Death
-    - Benjamin Finney
     - History
     - Lieutenant Commander
     - Framing

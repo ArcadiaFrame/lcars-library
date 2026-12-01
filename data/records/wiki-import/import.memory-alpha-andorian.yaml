@@ -19,7 +19,7 @@ data:
   page: Andorian
   revision_id: 3510977
   source: source.memory-alpha-andorian
-  match: title
+  match: source-link
   state: pending
   target: species.andorian
   era:
@@ -29,6 +29,8 @@ data:
   - id: ma-planet
     claim: The Andorian homeworld is Andoria, Andorian system.
     from: infobox:planet
+    field: /homeworld
+    value: planet.andoria
     raw: Andoria, Andorian system
   - id: ma-type
     claim: 'Andorian: Humanoid.'
@@ -42,7 +44,14 @@ data:
     raw: Beta Quadrant
   links:
     resolved:
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - person.charles-tucker-iii
+    - person.jonathan-archer
     - person.malcolm-reed
+    - planet.andoria
+    - species.bajoran
+    - species.ferengi
     - species.human
     - species.vulcan
     unresolved:
@@ -50,12 +59,10 @@ data:
     - Male
     - Humanoid
     - Andorian language
-    - Andoria
     - Andorian system
     - Beta Quadrant
     - Talas
     - Female
-    - Charles Tucker III
     - Thy'lek Shran
     - Warp-capable
     - Moon
@@ -63,7 +70,6 @@ data:
     - Alpha Quadrant
     - Homeworld
     - Federation members
-    - United Federation of Planets
     - Skin
     - Hair
     - Eyebrow
@@ -108,7 +114,6 @@ data:
     - Myth
     - Ice-cutter
     - Mirror universe
-    - Terran Empire
     - Terran Empire rebellion
     - Andorian battle cruiser
     - Military
@@ -123,7 +128,6 @@ data:
     - Family
     - Chirurgeon
     - Medical practitioner
-    - Jonathan Archer
     - Ushaan
     - Duel
     - Ushaan-tor
@@ -229,7 +233,6 @@ data:
     - Jeffrey Combs
     - Roxann Dawson
     - Cat
-    - Ferengi
     - Vince Deadrick, Jr.
     - Puppeteers
     - Glenn Hetrick
@@ -238,7 +241,6 @@ data:
     - DIS Season 1 Blu-ray
     - Denise Okuda
     - Michael Okuda
-    - Bajoran
     - Canon
     - Novels
     - Pocket Books
@@ -246,3 +248,10 @@ data:
     - Pocket DS9
     - Data
     - S. John Ross
+    - Among the Clans
+    - Last Unicorn Games
+    - Star Trek Roleplaying Game (Last Unicorn)
+    - DC Comics
+    - DC TOS volume 1
+    - Star Trek Online
+    - Ca:Andorians

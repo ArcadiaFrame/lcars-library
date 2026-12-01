@@ -19,7 +19,7 @@ data:
   page: California class
   revision_id: 3493851
   source: source.memory-alpha-california-class
-  match: title
+  match: source-link
   state: pending
   target: class.california
   era:
@@ -31,8 +31,10 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
     unresolved:
-    - Terran Empire
     - Support ship
     - Warp factor
     - Phaser array
@@ -40,10 +42,8 @@ data:
     - Deflector shield
     - William T. Riker
     - Carol Freeman
-    - Federation
     - Starship
     - Second contact
-    - Starfleet Command
     - Senior staff
     - Terraforming emulsion
     - Ancient generation ship
@@ -152,7 +152,6 @@ data:
     - Star Trek Online
     - De:California-Klasse
     - Ja:カリフォルニア級
-    - United Federation of Planets
     - USS Rubidoux
     - USS Merced
     - USS Solvang

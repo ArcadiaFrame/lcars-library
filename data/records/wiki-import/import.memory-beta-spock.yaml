@@ -19,7 +19,7 @@ data:
   page: Spock
   revision_id: 976569
   source: source.memory-beta-spock
-  match: title
+  match: source-link
   state: pending
   target: person.spock
   era:
@@ -65,6 +65,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     - org.starfleet-intelligence
     raw: United Federation of Planets, Starfleet, Starfleet Intelligence; Unification movement; Confederacy of Surak
@@ -115,9 +116,23 @@ data:
     from: infobox:assign
     raw: USS Enterprise (NCC-1701-A)
   candidate_relations:
+  - type: child-of
+    target: person.sarek
+    role: father
+    note: 'wiki father: Sarek'
+  - type: child-of
+    target: person.amanda-grayson
+    role: mother
+    note: 'wiki mother: Amanda Grayson'
+  - type: sibling-of
+    target: person.sybok
+    note: 'wiki sibling(s): Sybok, Michael Burnham (foster sister)'
   - type: sibling-of
     target: person.michael-burnham
     note: 'wiki sibling(s): Sybok, Michael Burnham (foster sister)'
+  - type: married
+    target: person.saavik
+    note: 'wiki spouse(s): Alexandra Tremontaine, Saavik'
   - type: served-aboard
     target: ship.enterprise-ncc-1701
     note: Previous assignment
@@ -126,21 +141,59 @@ data:
     - class.constitution
     - event.klingon-war
     - event.red-angel-2257
+    - org.federation-council
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.terran-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.carol-marcus
     - person.christopher-pike
+    - person.david-marcus
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.khan-noonien-singh
     - person.lee-kelso
     - person.leonard-mccoy
     - person.michael-burnham
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.saavik
+    - person.sarek
     - person.stonn
+    - person.surak
+    - person.sybok
     - person.t-pring
+    - planet.andoria
+    - planet.archernar-iv
+    - planet.babel
+    - planet.ceti-alpha-v
+    - planet.darien-224
+    - planet.earth
+    - planet.qonos
+    - planet.rigel-vii
+    - planet.rura-penthe
+    - planet.talos-iv
+    - planet.vulcan
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.andorian
+    - species.archernarian
+    - species.borg
+    - species.cardassian
     - species.human
+    - species.kalar
+    - species.klingon
+    - species.orion
+    - species.romulan
+    - species.talosian
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
@@ -148,9 +201,6 @@ data:
     - Hybrid
     - Stardate
     - Kelvin timeline
-    - Sarek
-    - Amanda Grayson
-    - Sybok
     - Jeremy Grayson
     - Dora Grayson
     - Solkar
@@ -161,10 +211,8 @@ data:
     - Perrin
     - Cleveland Booker
     - Alexandra Tremontaine
-    - Saavik
     - Zar
     - T'Amanda
-    - United Federation of Planets
     - Unification movement
     - Confederacy of Surak
     - Ambassador
@@ -173,7 +221,6 @@ data:
     - Inch
     - Pound
     - Officer
-    - Federation
     - TOS
     - EV
     - DSC season 2
@@ -182,16 +229,13 @@ data:
     - First officer
     - Captain
     - CO
-    - Romulan Star Empire
     - Romulus
     - Vulcan's Forge
     - 6 January
     - Month
     - Chemical
-    - Earth
     - The Teachings of Surak
     - Federation Standard
-    - Surak
     - First contact
     - T'Plana-Hath
     - Aaron Stemple
@@ -211,7 +255,6 @@ data:
     - ShiKahr
     - Diplomacy
     - History
-    - Klingon
     - Krenn sutai-Rustazh
     - Decade
     - Game
@@ -267,16 +310,12 @@ data:
     - Ngultor
     - Virus
     - Coup
-    - Rigel VII
     - Gabrielle Carlotti
-    - Kaylar
-    - Talos IV
     - Interspacial Rift
     - Galaxy
     - Gamma Quadrant
     - Calligar
     - Planetoid
-    - Darien 224
     - Last-of-all-Cities
     - Colony
     - Emotion
@@ -293,15 +332,11 @@ data:
     - Beard
     - Fleet Captain
     - Voyages of the USS Enterprise (NCC-1701) (2264 to 2270)
-    - Archernarian
-    - Archernar IV
     - Phaser
-    - Romulan
     - Delta radiation
     - General Order 7
     - Pon farr
     - Plak tow
-    - Babel
     - Dr.
     - Sickbay
     - Cloaking device
@@ -325,13 +360,10 @@ data:
     - Space
     - Vulcan master
     - Lifeform
-    - V'Ger
     - T'Pau
     - Telepathy
     - The Star Trek Fiction Timeline
     - Wynn
-    - Khan Noonien Singh
-    - Ceti Alpha V
     - Marla McGivers
     - Cat
     - Rodent
@@ -342,13 +374,35 @@ data:
     - Warp engine
     - Dilithium
     - Vulcan nerve pinch
-    - Jonathan Archer
-    - Montgomery Scott
+    - Radiation
+    - Kobayashi Maru scenario
+    - Poison
+    - Torpedo
+    - Photon torpedo
+    - Genesis Planet
+    - Atmosphere
+    - Animal
+    - Fal-tor-pan
+    - HMS Bounty
+    - Kruge
+    - Orbit
+    - Auto-destruct
+    - Maltz
+    - Mount Seleya
+    - Hall of Ancient Thought
+    - T'Lar
+    - Space station
+    - Mirror universe
+    - DNA
+    - Grand Admiral
+    - Stephen Turner
+    - Science vessel
   conflicts:
   - field: /affiliations
     ours:
     - org.starfleet
     theirs:
+    - org.united-federation-of-planets
     - org.starfleet
     - org.starfleet-intelligence
-    note: 'mb-affiliation vs record data: wiki adds org.starfleet-intelligence'
+    note: 'mb-affiliation vs record data: wiki adds org.united-federation-of-planets, org.starfleet-intelligence'

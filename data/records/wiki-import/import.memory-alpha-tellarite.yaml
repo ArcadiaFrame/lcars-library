@@ -19,7 +19,7 @@ data:
   page: Tellarite
   revision_id: 3506509
   source: source.memory-alpha-tellarite
-  match: title
+  match: source-link
   state: pending
   target: species.tellarite
   era:
@@ -44,11 +44,35 @@ data:
     raw: Alpha Quadrant
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.charles-tucker-iii
+    - person.jonathan-archer
+    - person.sarek
+    - person.tpol
+    - planet.andoria
+    - planet.babel
+    - planet.betazed
+    - planet.earth
+    - planet.vulcan
+    - region.federation-space
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.bajoran
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
     - species.vulcan
     - system.sol
     unresolved:
@@ -66,14 +90,11 @@ data:
     - Planet
     - Homeworld
     - Federation members
-    - United Federation of Planets
     - Civilization
     - Distress call
     - Crash land
-    - Earth
     - Carbon Creek
     - Pennsylvania
-    - Vulcan High Command
     - Sleeper ship
     - Orphan
     - Unnamed Tellarite cruisers
@@ -83,19 +104,15 @@ data:
     - Blue demon
     - Andorian territory
     - April
-    - Romulan
     - Minefield
     - Automated repair station
     - Sub-Commander
-    - T'Pol
     - Tellarite 22nd merchant 001
     - Akaali homeworld
     - Mining
     - Garos
     - Bounty hunter
     - Skalaar
-    - Klingon
-    - Jonathan Archer
     - Captain
     - Gaavrin
     - Space station
@@ -109,9 +126,6 @@ data:
     - Borderland
     - November
     - Planetoid
-    - Babel
-    - Romulan Star Empire
-    - Andoria
     - Babel Crisis
     - Romulan drone ship
     - Kumari
@@ -119,26 +133,21 @@ data:
     - Commander
     - Thylek Shran
     - Naarg
-    - Coalition of Planets
     - Minister
     - Nathan Samuels
     - Joke
     - Universal translator
     - Coridanite
-    - Orion
     - Slander
     - Terrorist
     - Terra Prime
     - Xenophobic
     - Earth-Romulan War
-    - United Earth
     - Battle of Cheron
-    - Romulan Neutral Zone
     - Shallash
     - Liberator
     - Federation history
     - San Francisco
-    - Federation Council
     - Flag officer
     - Admiral
     - Zus Tlaggul
@@ -156,7 +165,6 @@ data:
     - Gav
     - Thelev
     - Assassinate
-    - Sarek
     - Garth of Izar
     - Elba II asylum
     - Elysian Council
@@ -168,22 +176,17 @@ data:
     - Starbase
     - Deep Space 9
     - Battle of Betazed
-    - Betazed
     - Dominion War
     - Dominion
     - Delta Quadrant
     - Tellar sleeper ship
-    - Federation
     - The Burn
-    - Ni'Var
     - United Earth Defense Force personnel
     - Taahz Gorev
     - Cadet
-    - Federation space
     - Emerald Chain
     - Tellarite Exchange
     - Mirror universe
-    - Terran Empire
     - Terran Empire rebellion
     - Major
     - Doctor
@@ -193,7 +196,6 @@ data:
     - Maximilian Forrest
     - Away team
     - Stole
-    - Gorn
     - Slar
     - Luck
     - Beard
@@ -232,7 +234,6 @@ data:
     - Pair
     - Shoe
     - Old derelict freighter
-    - Bajoran
     - Auction
     - Quark's Bar, Grill, Gaming House and Holosuite Arcade
     - Quark
@@ -252,3 +253,26 @@ data:
     - Fred Phillips
     - Cinefantastique
     - 'Star Trek: Aliens & Artifacts'
+    - 'Star Trek: The Original Series Sketchbook'
+    - John Wheeler
+    - Desilu
+    - 'These Are the Voyages: TOS Season Two'
+    - Glove
+    - It's A Wrap! sale and auction
+    - William Blackburn
+    - Star Trek films
+    - Kirk Thatcher
+    - Star Trek
+    - Richard Snell
+    - Kazarite
+    - Ed French
+    - 'Charting the Undiscovered Country: The Making of Trek VI'
+    - Michael Westmore
+    - Brannon Braga
+    - Michael Sussman
+    - Glenn Hetrick
+    - Creature Comforts
+    - DIS Season 1 DVD
+    - DIS Season 1 Blu-ray
+    - 'Undeveloped Star Trek: The Animated Series episodes'
+    - Ghost story

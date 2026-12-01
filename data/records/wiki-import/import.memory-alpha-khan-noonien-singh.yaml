@@ -3,7 +3,7 @@
 id: import.memory-alpha-khan-noonien-singh
 type: wiki-import
 title: 'Memory Alpha import: Khan Noonien Singh'
-summary: Candidate facts from Memory Alpha "Khan Noonien Singh" (revision 3513906), no matching record yet.
+summary: Candidate facts from Memory Alpha "Khan Noonien Singh" (revision 3513906), matched to person.khan-noonien-singh.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Khan Noonien Singh
   revision_id: 3513906
   source: source.memory-alpha-khan-noonien-singh
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.khan-noonien-singh
+  match: source-link
+  state: merged
+  target: person.khan-noonien-singh
   era:
     from: 2022
     to: 2380
@@ -72,19 +71,35 @@ data:
     claim: 'Khan Noonien Singh: Deceased (as of 2285).'
     from: infobox:status
     raw: Deceased
+  candidate_relations:
+  - type: related-to
+    target: person.laan-noonien-singh
+    role: relative
+    note: 'wiki relative: Ronu Noonien-Singh (descendant); Manu Noonien-Singh (descendant); La''An Noonien-Singh
+      (descendant)'
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.laan-noonien-singh
     - person.leonard-mccoy
+    - person.pavel-chekov
     - person.spock
+    - planet.ceti-alpha-v
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.romulan
     - system.sol
     unresolved:
     - Augment
     - Dictator
-    - Earth
     - Asia
     - Middle East
     - Deceased
@@ -92,7 +107,6 @@ data:
     - Ronu Noonien-Singh
     - Descendant
     - Manu Noonien-Singh
-    - La'An Noonien-Singh
     - Widower
     - Khan Noonien Singh's wife 001
     - Ricardo Montalban
@@ -115,7 +129,6 @@ data:
     - Sublight
     - Timeline
     - Temporal Wars
-    - Romulan
     - Temporal agent
     - Sera
     - Toronto
@@ -129,7 +142,6 @@ data:
     - Alternate timeline
     - Department of Temporal Investigations
     - Department of Temporal Investigations personnel
-    - Romulan Star Empire
     - Landing party
     - Captain
     - Dr.
@@ -148,8 +160,6 @@ data:
     - Engineering
     - Colony
     - Warp core breach
-    - Federation
-    - Ceti Alpha V
     - Court martial
     - John Milton
     - Lucifer
@@ -158,7 +168,6 @@ data:
     - Project Genesis
     - Clark Terrell
     - Commander
-    - Pavel Chekov
     - Beam
     - Hijack
     - Research station
@@ -193,7 +202,6 @@ data:
     - B-4
     - Lore
     - Data
-    - Romulans
     - Klingon Empire
     - Major power
     - Khitomer Accords
@@ -203,7 +211,6 @@ data:
     - Adolf Hitler
     - Philosophy
     - Wormhole
-    - United Federation of Planets
     - Kingsley
     - Julian Bashir
     - Ensign
@@ -235,7 +242,6 @@ data:
     - Undeveloped Star Trek projects
     - John Logan
     - Brent Spiner
-    - Jonathan Archer
     - Stuart Baird
     - Alex Kurtzman
     - Damon Lindelof
@@ -260,11 +266,8 @@ data:
     - The Sorrows of Empire
     - West
     - Emperor
-    - Terran Empire
     - 'Star Trek: Khan - Ruling in Hell'
     - Star Trek Online
-    - Klingon
-    - Gorn
     - Female Changeling
     - Jenny Parks
     - Star Trek Cats

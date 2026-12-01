@@ -3,7 +3,7 @@
 id: import.memory-beta-robert-april
 type: wiki-import
 title: 'Memory Beta import: Robert April'
-summary: Candidate facts from Memory Beta "Robert April" (revision 974680), no matching record yet.
+summary: Candidate facts from Memory Beta "Robert April" (revision 974680), matched to person.robert-april.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Robert April
   revision_id: 974680
   source: source.memory-beta-robert-april
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.robert-april
+  match: source-link
+  state: merged
+  target: person.robert-april
   era:
     from: 2194
     to: 2269
@@ -57,6 +56,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: mb-rank
@@ -82,20 +82,32 @@ data:
   links:
     resolved:
     - class.constitution
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.matt-decker
+    - person.philippa-georgiou
     - person.richard-daystrom
     - person.spock
+    - person.una-chin-riley
+    - planet.babel
+    - planet.earth
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.talosian
     unresolved:
     - Coventry
     - England
-    - Earth
     - 14 October
-    - Federation
     - Sarah Poole-April
     - CO
     - Ambassador
@@ -108,7 +120,6 @@ data:
     - Beings
     - Wanderers Who Play
     - Negative universe
-    - Robert April
     - 'Star Trek: Strange New Worlds'
     - Ensign
     - Starfleet Logistics
@@ -118,8 +129,6 @@ data:
     - San Francisco Fleet Yards
     - Ion storm
     - George Samuel Kirk, Sr.
-    - Romulan Neutral Zone
-    - Romulan
     - Chief medical officer
     - April
     - President of the United Federation of Planets
@@ -132,22 +141,15 @@ data:
     - Governor
     - Kodos
     - Aurobindo Korrapati
-    - Philippa Georgiou
     - Gabriel Lorca
     - Ursa II
     - Signara
     - Coup
-    - Federation Council
     - Spacedock
     - Admiral
     - R. Mallory
-    - Starfleet Command
     - Mia Colt
     - Dermot Cusack
-    - Talosian
-    - Number One
-    - Jonathan Archer
-    - Matthew Decker
     - Year
     - Captain
     - Flag officer
@@ -155,15 +157,12 @@ data:
     - 2195 SFC
     - 'View From the Center Seat: An Autobiography'
     - Encyclopedia of Spaceflight
-    - Babel
     - Antimatter universe
-    - Klingon
     - USS Athena commemoration wall
     - USS Tiberius (23rd century)
     - USS Gates (Einstein class)
     - USS Los Angeles (NCC-1654)
     - SS TOS (Though Hell Should Bar the Way)
-    - USS Discovery
     - USS Narbonne
     - USS Yorktown (Constitution class)
     - USS Athena

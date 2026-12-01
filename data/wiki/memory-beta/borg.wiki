@@ -1,0 +1,95 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Borg", revision 982076. https://memory-beta.fandom.com/wiki/Borg?oldid=982076
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+:''For [[Benny Russell]]'s creations, see [[Borg (Incredible Tales)]]''.
+{{species
+| type = borg
+| Species Name = Borg
+| Image = 7of9.jpg
+| Caption = [[seven of Nine|Seven of Nine, Tertiary Adjunct of Unimatrix Zero One]], a Borg drone of [[human|Species 5618]].
+| Planet = [[Arehaz]], [[Havarrnus]], others
+| Affiliation = [[Borg Collective]]
+| Warp capable = [[46th century BC]]
+| Classification = [[cyborg]], typically [[humanoid]]
+| Environmental = Typically [[Class M]] conditions, can survive various
+| Sexes = Borg-created drones: neuter; assimilated: any of the assimilated species
+| Telepathy = None, connected technologically via the [[neural interlink frequency]]
+| Blood =
+| Distinctive Features = Cybernetic implants, Collective consciousness
+| Racial = Various original species, specialized drones
+| Icon1 = {{icon|borg.jpg|Borg}}
+}}
+The '''Borg''' were a [[race]] of cybernetically enhanced lifeforms who originated in the [[Delta Quadrant]] and spread, as the [[Borg Collective]], throughout [[the galaxy]], aiming to create a perfect race and bring order to the chaos of the galactic population by [[assimilation|assimilating]] them - transforming them into [[Borg drone|drones]] of the Collective. ({{m|TNG|{{st|First Contact}}}}, et al.)
+
+The Borg are mindless and relentless warriors, controlled by a central intelligence. Totally lacking in personal individuality, they are willing to sacrifice themselves without regret...so that the rest of the Collective can learn from their demise.
+
+==Overview==
+The Borg never create, they only assimilate. When a vessel or [[planet]] has caught the Borg's attention, they would sweep it with their [[sensor]]s and then [[beam]] drones over to investigate the technology up close. If they deemed the vessel and its occupants worthy of assimilation, they would announce "We are the Borg. You will be assimilated. Your biological and technological distinctiveness will be added to our own. Resistance is futile." They would then acquire the vessel by force and transform the occupants into drones, turning their bodies and minds entirely over to the Collective and its purposes. ({{e|TNG|Q Who?}})
+
+Using [[nanoprobe]]s, the Borg took control of their new drones at the cellular level, and later in the process, surgically attached larger, more complex cybernetic implants. Once fully assimilated, a drone would be devoid of its original persona, and function only at the will of the Collective. ({{m|TNG|{{st|First Contact}}}}, {{e|VOY|{{ed|Scorpion}}}}, et al.)
+:''See [[assimilation]] for greater detail on the assimilation processes.''
+
+===Outside the Collective===
+The majority of the trillions of Borg drones in the galaxy were part of the Collective, however there were a few occasions when small groups of Borg became separated from the Collective and developed their own organizations. These included the [[Independent Nation of Borg]], the [[Liberated]], the [[Borg Cooperative]], the Borg resistance movement of [[Unimatrix Zero]], and the [[Warden]]s. ({{ss|VOY|sub=Strange New Worlds II|Seventh Heaven}}; {{e|VOY|{{ed|Unity}}|Unimatrix Zero (episodes){{1}}Unimatrix Zero}}; {{g|TNG|Away Team}})
+
+Occasionally, individual drones have also been separated from the Collective, the most notable examples being [[Seven of Nine]] and [[Hugh]]. ({{e|VOY|{{ed|Scorpion}}}}; {{e|TNG|I, Borg}}) Other individuals to be freed include the three-part collective of [[Lansor]], [[P'Chan]], and [[Marika Wilkarah]], and the Borg children rescued by the {{USS|Voyager}}; [[Azan]], [[Rebi]], [[Mezoti]], and [[Icheb]]. ({{e|VOY|Survival Instinct|Collective}}) Additionally a futuristic Borg was once accidentally created outside the Collective: [[One (drone)|One]]. ({{e|VOY|{{ed|Drone}}}})
+
+==Borg species==
+:''See [[Borg species designations]]''
+
+Since the Borg began spreading out across the Delta Quadrant, they have encountered and assimilated members from over 10,000 civilizations. Each species encountered by the Borg is assigned a numerical designation, though not all are assimilated, the [[Kazon]] for example are not considered worthy of assimilation, they would detract from the Collective's perfection, whilst [[Species 8472]] have so far proved to be completely resistant to assimilation. ({{e|VOY|Mortal Coil|Relativity|{{ed|Scorpion}}}}) *In the events of the video game Star Trek: Online, the player encounters the first successfully assimilated "Undine" (Species 8472) and promptly defeat it.
+
+The following species have also been assimilated by the Borg but their designations are unknown: [[Bajoran]]s, [[Bolian]]s, [[Caatati]], [[Cardassian]]s, [[El-Aurian]]s, [[Farn]], [[Hirogen]], [[Klingon]]s, [[Krenim]], [[Norcadian]]s, [[Parein]]s, [[Rasiinian]]s, [[Romulan]]s, [[Sakari]], [[Tarkalean]]s, [[Vidiian]]s, [[Voth]], and [[Wysanti]].
+
+==History==
+:''See main article: '''[[Borg history]]'''.''
+
+==Members==
+{{categoried}}
+* [[Hugh]]
+* [[Icheb]]
+* [[Locutus]]
+* [[Seven of Nine]]
+* [[Mezoti]]
+* [[Azan]]
+* [[Rebi]]
+
+==Technology==
+Borg vessels came in a variety of forms, most commonly geometrically-symmetrical designs embodying their monolithic mentality and their philosophy of perfection. One of the most common, and earliest, Borg ships was the [[Borg cube]]. Borg design was highly decentralized, with no specific [[bridge]], [[engineering]], or [[quarters|living areas]]. Their ships could analyze an opponent's weapons systems and adapt defenses within seconds and were capable of repairing major damage, including direct [[phaser]] hits almost immediately. ({{ss|ST|sub=Strange New Worlds VI|The Beginning}}; {{e|TNG|Q Who?}}) The Borg have millions of ships (including millions of [[Borg cube|assimilation cubes]]) and tens of thousands of [[Borg tactical cube|tactical cubes]].<ref>{{rpg|Star Trek Adventures RPG|Delta Quadrant Sourcebook}}</ref>
+
+=== Borg weaponry, common ===
+* adaptive shielding (special)
+* [[antimatter]]-spreader (ranged)
+* arm-mounted molecular [[disruptor]] (ranged)
+* "assimilator" [[nanoprobe]]-injector (melee)
+* "cutter" kinetic [[plasma]]-projector (ranged)
+* heavy flamethrower (ranged)
+* holding-beam projector (special)
+* shoulder-mounted missile-launcher (ranged)
+* shoulder-mounted molecular disintegrator (ranged)
+* tachyon shield-neutralizer (special)
+
+==Vehicles==
+{{borg starship classes}}
+:''See also [[Borg starships]].''
+
+==Appendices==
+===Connections===
+{{delta Quadrant races and cultures}}
+
+===Background===
+The term "Borg" as a proper name for a [[cyborg]] [[civilization]] has been used previously in other [[science fiction]] [[literature]], such as the Borg mentioned in [[Marvel Comics]] ''[[Star Wars]]'' series, issue #7 from [[1978]].
+
+===References===
+<references />
+* {{e|TNG|Q-Who?}}
+* {{n2|VOY|sub=Myriad Universes|sub2=Infinity's Prism|Places of Exile}}
+* {{n|PIC|{{nd|Firewall}}}}
+
+===External links===
+* {{memoryalpha}}
+* {{stowikia}}
+[[category:races and cultures]]
+[[category:delta Quadrant races and cultures]]
+[[category:cyborg races and cultures]]

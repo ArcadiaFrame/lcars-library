@@ -19,7 +19,7 @@ data:
   page: USS Enterprise (NCC-1701)
   revision_id: 982293
   source: source.memory-beta-uss-enterprise-ncc-1701
-  match: title
+  match: source-link
   state: pending
   target: ship.enterprise-ncc-1701
   era:
@@ -58,31 +58,59 @@ data:
     resolved:
     - class.constitution
     - event.klingon-war
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.katrina-cornwell
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
     - person.lee-kelso
+    - person.montgomery-scott
     - person.richard-daystrom
+    - person.robert-april
     - person.spock
+    - person.trelane
+    - person.una-chin-riley
+    - planet.darien-224
+    - planet.delta-vega-i
+    - planet.earth
+    - planet.hetemit-ix
+    - planet.kiley-279
+    - planet.rigel-vii
+    - planet.talos-iv
+    - region.galactic-barrier
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
+    - ship.enterprise-nx-01
     - ship.farragut
+    - ship.uss-discovery
     - species.andorian
+    - species.gorn
     - species.human
+    - species.illyrian
+    - species.klingon
+    - species.romulan
+    - species.talosian
     - species.tellarite
+    - species.tholian
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - Kelvin timeline
-    - Federation
     - Charles Rasmussen
-    - Robert April
     - Willard Decker
     - Starship
-    - V'Ger
     - Genesis Planet
     - Races and cultures
     - Humanoid
@@ -99,11 +127,8 @@ data:
     - Gallamite
     - Deltan
     - Tanian
-    - Klingon
-    - Gorn
     - Horta
     - Enterprise history
-    - Earth
     - Horatio Nelson
     - Warp 5 engine
     - British
@@ -116,9 +141,6 @@ data:
     - Enterprise (OV-101)
     - Earth Starfleet
     - Warp factor
-    - Enterprise (NX-01)
-    - Jonathan Archer
-    - United Federation of Planets
     - The Early Voyages of the USS Enterprise (NCC-1701)
     - Starfleet Division
     - San Francisco Fleet Yards
@@ -129,13 +151,10 @@ data:
     - Lawrence Marvick
     - Franz Joseph IV
     - Bernice Hart
-    - Montgomery Scott
     - Utopia Plantia Yards
     - William Shatner
     - Duotronic
-    - Romulan Neutral Zone
     - SS Rosenberg
-    - Romulan
     - First officer
     - Commander
     - George Samuel Kirk, Sr.
@@ -149,7 +168,6 @@ data:
     - Cadet
     - Federation President
     - Samuel Solomon Qasr
-    - United Earth
     - January
     - Tarsus IV
     - October
@@ -174,26 +192,20 @@ data:
     - Starbase 13
     - Pharos siteworld
     - Project Pharos
-    - Rigel VII
     - Vega colony
-    - Talos IV
-    - Talosian
     - Planet
     - General Order 7
-    - Darien 224
     - Deep Space Station K-12
     - Kaaj
     - Neyda Prime
     - Liria
     - Chakuun Ghostship
     - Jubal
-    - Tholian
     - Chakuun
     - Theta Kalyb
     - Starbase 45
     - Temazi (planet)
     - D7 class
-    - Federation-Klingon War of 2256
     - Pergamum Nebula
     - Klingon Empire
     - Deathstrike (ship)
@@ -202,17 +214,12 @@ data:
     - Rengru
     - Saucer separation
     - Defoe
-    - Number One
     - Edrin II
-    - Kiley 279
     - General Order 1
-    - La'An Noonien-Singh
     - Security chief
     - Persephone system
     - Comet
     - Shepard
-    - Hetemit IX
-    - Illyrian
     - Colony
     - Warp core
     - Finibus III
@@ -234,7 +241,6 @@ data:
     - Aulacri
     - USS Enterprise Owners' Workshop Manual
     - Aldebaran III
-    - Galactic barrier
     - The Captain's Oath
     - Where No Man Has Gone Before
     - Five-year mission
@@ -245,12 +251,10 @@ data:
     - Species
     - First contact
     - Being
-    - Milky Way
     - Non-corporeal
     - First Federation
     - Thasian
     - Onlies
-    - Trelane
     - Metron
     - Kelvan
     - Melkotian
@@ -264,7 +268,6 @@ data:
     - Energy
     - ESP
     - Lieutenant
-    - Delta Vega I
     - Technology
     - Andromeda Galaxy
     - Time travel
@@ -276,3 +279,31 @@ data:
     - Warp engine
     - Matter-antimatter reaction
     - Gravity well
+    - Black star
+    - Warp speed
+    - Slingshot maneuver
+    - Forgotten History
+    - History
+    - Doomsday machine
+    - Antiproton beam
+    - Rigel
+    - Star system
+    - Space amoeba
+    - Negative energy
+    - Distress call
+    - Cell
+    - Antimatter
+    - Bridge
+    - Turbolift
+    - Holodeck
+    - Mantilles
+    - Pallas 14 system
+    - Alondra
+    - Mind-meld
+    - Balok
+    - Fesarius
+    - Corbomite
+    - Battlecruiser
+    - Klingon Imperial Fleet
+    - Kor
+    - First Federation-Klingon War

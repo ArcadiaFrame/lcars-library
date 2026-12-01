@@ -3,7 +3,7 @@
 id: import.memory-beta-orion
 type: wiki-import
 title: 'Memory Beta import: Orion'
-summary: Candidate facts from Memory Beta "Orion" (revision 967682), no matching record yet.
+summary: Candidate facts from Memory Beta "Orion" (revision 967682), matched to species.orion.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Orion
   revision_id: 967682
   source: source.memory-beta-orion
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.orion
+  match: source-link
+  state: merged
+  target: species.orion
   era:
     from: 2154
     to: 2359
@@ -33,6 +32,8 @@ data:
   - id: mb-planet
     claim: The Orion homeworld is Orion, Botchok or Kolar.
     from: infobox:planet
+    field: /homeworld
+    value: planet.rigel-vii
     raw: Orion, Botchok or Kolar
   - id: mb-classification
     claim: 'Orion: humanoid.'
@@ -42,16 +43,25 @@ data:
     raw: humanoid
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.phlox
+    - person.tpol
+    - planet.earth
+    - planet.rigel-vii
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
     - Orion (planet)
     - Rigel VIII
-    - Rigel VII
     - Humanoid
     - Class M
     - Orion Colonies
@@ -59,7 +69,6 @@ data:
     - Piracy
     - Orion slavery
     - Orion Syndicate
-    - United Federation of Planets
     - The Burn
     - Solara K'Sarsik
     - Emerald Chain
@@ -88,15 +97,12 @@ data:
     - Love potion
     - Race
     - Denobulan
-    - Klingon
     - Pheromonal shock
     - Hormone
     - Doctor
-    - Phlox
     - Leata
     - Orion slave girl
     - Decipher
-    - Orion (mirror)
     - Phaser
     - Phaser One
     - Carter Winston
@@ -122,16 +128,13 @@ data:
     - Privateer
     - Harrad-Sar
     - Captain
-    - Jonathan Archer
     - Bound
     - Something Borrowed, Something Green
-    - T'Pol
     - Alpha Quadrant
     - Beta Quadrant
     - Explorer Basic Training
     - Capitalism
     - Economy
-    - Ferengi
     - Tkon Empire
     - Debrune
     - Iconian
@@ -139,10 +142,8 @@ data:
     - Antimatter
     - Warp drive
     - Terraforming
-    - Federation
     - Klingon Neutral Zone
     - Klingon Empire
-    - Romulan Star Empire
     - Holo-movies
     - Book
     - Jewelry
@@ -153,7 +154,6 @@ data:
     - Aircar
     - Starship
     - Orion Dawn
-    - Romulan
     - RRV Queen Mary
     - Nuclear fission
     - First-stage matter
@@ -185,7 +185,6 @@ data:
     - Orion tea
     - Orion whiskey
     - Orion wine
-    - Earth
     - Ancient West
     - Pirate
     - Fast food

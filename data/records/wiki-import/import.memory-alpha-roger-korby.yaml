@@ -3,7 +3,7 @@
 id: import.memory-alpha-roger-korby
 type: wiki-import
 title: 'Memory Alpha import: Roger Korby'
-summary: Candidate facts from Memory Alpha "Roger Korby" (revision 3515293), no matching record yet.
+summary: Candidate facts from Memory Alpha "Roger Korby" (revision 3515293), matched to person.roger-korby.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Roger Korby
   revision_id: 3515293
   source: source.memory-alpha-roger-korby
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.roger-korby
+  match: source-link
+  state: merged
+  target: person.roger-korby
   era:
     from: 2260
     to: 2263
@@ -54,9 +53,12 @@ data:
   links:
     resolved:
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.joseph-m-benga
+    - person.q
     - person.spock
+    - person.trelane
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
@@ -82,13 +84,10 @@ data:
     - Science
     - Translation
     - Medical record
-    - Federation
     - Immunology
     - Reading
     - Soul
     - Federation Day
-    - Trelane
-    - Q
     - Vadia IX
     - M'Kroon
     - Civilization

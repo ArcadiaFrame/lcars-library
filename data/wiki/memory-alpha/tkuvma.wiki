@@ -1,0 +1,104 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "T'Kuvma", revision 3349834. https://memory-alpha.fandom.com/wiki/T'Kuvma?oldid=3349834
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = T'Kuvma.jpg
+|caption       = T'Kuvma (2256)
+|species       = [[Klingon]]
+|affiliation   = [[House of T'Kuvma]]
+|occupation    = [[Warrior]]<br>Leader of House T'Kuvma
+|status        = [[Deceased]]; killed by [[Michael Burnham]]
+|born          =
+|died          = 2256, ''[[Sarcophagus]]''
+|datestatus    = 2256
+|father        = [[T'Kuvma's father 001|T'Kuvma's father]]
+|mother        =
+|sibling       =
+|relative      = [[L'Rell]] (kinswoman)
+|mstatus       =
+|spouse        =
+|children      =
+|actor         = [[Chris Obi]] (primary)<br>[[Thamela Mpumlwana]]
+}}
+
+{{Disambiguation|the Federation starship with a similar name|USS T'Kumbra}}
+{{Aquote|T'Kuvma was a beacon, a [[messiah]] to unite us. Deliver our [[Klingon|race]] to dominance over a submissive galaxy.|[[Voq]]|2256|The Wolf Inside}}
+'''T'Kuvma''' ([[Klingonese]] spelling: ''tIquvma'') was a [[23rd century]] [[Klingon]] [[warrior]], leader of [[House of T'Kuvma|his house]] and a follower of the ancient teachings of [[Kahless]]. A staunch traditionalist and Klingon nationalist, he was deeply suspicious of the expanding [[United Federation of Planets]], which he regarded as a threat to Klingon culture and identity. He believed in unifying the feuding Klingon [[Great House]]s against the Federation. ({{DIS|The Vulcan Hello}})
+
+By [[2256]], T'Kuvma had assembled a like-minded group of Klingons and provoked a confrontation in a [[binary star system]] between several of the Great Houses and a fleet of [[Starfleet]] vessels. In the ensuing [[Battle of the Binary Stars]], T'Kuvma was killed by [[Commander]] [[Michael Burnham]], but he had succeeded in provoking the {{dis|Federation-Klingon War|2256-57}} and unifying the Great Houses against the Federation. ({{DIS|Battle at the Binary Stars}})
+
+== Early life ==
+[[File:Young T'Kuvma.jpg|thumb|T'Kuvma as a young Klingon]]
+When he was young, T'Kuvma rediscovered the ''[[Sarcophagus]]'', an old ship that had belonged to [[T'Kuvma's father 001|his father]] and been abandoned after his [[death]]. The derelict was used as a playground for other [[Klingon 23rd children|Klingon children]], who attacked T'Kuvma when he tried to chase them away. ({{DIS|Battle at the Binary Stars}})
+
+== Career ==
+=== Uniting the Klingon Empire ===
+[[File:Klingon eye.jpg|thumb|T'Kumva's eye, close up]]
+T'Kuvma repaired the ''Sarcophagus'' and used it as his base of operations. He also developed [[cloaking device]]s which he installed on his [[fleet]]. ({{DIS|The Vulcan Hello}})
+
+T'Kuvma believed the [[Federation]]'s claim that "''we come in peace''" to be a lie and saw it as a threat to Klingon identity and culture. He sought to use the threat of the Federation as a means to unify the twenty-four [[Great House]]s of the [[Klingon Empire]] by focusing their attention on a common enemy. T'Kuvma cast his movement as messianic and millenarist: he acquired the [[Beacon of Kahless]], an ancient artifact that, according to [[prophecy]], would unite the Great Houses when lit. He assembled a number of Klingons under his leadership. Unlike other Klingon Houses, T'Kuvma accepted outcasts such as the [[albino]] [[Voq]]. Another Klingon that chose to follow T'Kuvma was his kinswoman [[L'Rell]], who became one of his most faithful disciples, working alongside him for years. ({{DIS|The Vulcan Hello}})
+
+[[File:T'Kuvma mourns Torchbearer.jpg|thumb|left|T'Kuvma mourns the Torchbearer]]
+Seeking to provoke a general confrontation with the Federation, in [[2256]] he placed the Beacon of Kahless in a [[binary star system]] near the edge of Federation [[space]], and disabled the [[interstellar relay]] there to attract the attention of [[Starfleet]]. The {{USS|Shenzhou}} was dispatched to investigate, and the [[first officer]], [[Commander]] [[Michael Burnham]], made a [[space walk]] to investigate the Beacon. While there she was attacked by T'Kuvma's [[Torchbearer]], [[Rejac]], whom she killed in self-defense. T'Kuvma proclaimed Rejac a martyr and named Voq the new Torchbearer. ({{DIS|The Vulcan Hello}})
+
+=== Battle of the Binary Stars ===
+[[File:T'Kuvma and Voq address Klingon Council.jpg|thumb|T'Kuvma and Voq address the High Council]]
+Giving Voq the honor of activating the Beacon, T'Kuvma ignored an offer of negotiations from [[Captain]] [[Philippa Georgiou]] and declared it an example of Federation duplicity. Several members of the [[Klingon High Council]] arrived in the system with their ships in response to the signal from the Beacon, and T'Kuvma collectively addressed them as Starfleet reinforcements arrived to support the ''Shenzhou''. Rallying a number of the Great Houses to his cause, T'Kuvma launched an attack on the gathered Federation vessels, beginning the [[Battle of the Binary Stars]]. ({{DIS|Battle at the Binary Stars}})
+
+After a significant number of casualties on both sides, the senior Starfleet commander, [[Admiral]] [[Brett Anderson]], called for a ceasefire, T'Kuvma accepted, and asked the [[Human]] to prepare for the arrival of his [[envoy]]. However, T'Kuvma instead used the truce to ordered one of his cloaked vessels to [[Suicide run|ram]] the admiral's ship, the {{USS|Europa|NCC-1648}}, leading to its destruction. ({{DIS|Battle at the Binary Stars}})
+
+[[File:T'Kuvma surveys destruction.jpg|thumb|left|T'Kuvma surveys the destruction]]
+After declaring victory over the Starfleet vessels, T'Kuvma instructed the High Council members to return to [[Qo'noS]] to spread news of the united Empire, and was proclaimed to be "T'Kuvma the Unforgettable" by his supporters [[L'Rell]] and Voq. ({{DIS|Battle at the Binary Stars}}) "The Unforgettable" was the most common epithet used in reference to [[Kahless the Unforgettable|Kahless]]. ({{TOS|The Savage Curtain}})
+{{clear}}
+
+=== Death ===
+[[File:T'Kuvma dies.jpg|thumb|T'Kuvma dies with Voq at his side]]
+Remaining behind to collect and sanctify the Klingon dead, the ''Sarcophagus'' was suddenly disabled by the apparently-crippled {{USS|Shenzhou}}. Captain Georgiou and Commander Burnham beamed aboard, seeking to capture T'Kuvma and demoralize the Klingon war effort. Engaging Georgiou in hand-to-hand combat, T'Kuvma slew the Starfleet captain, before being shot in the back by a [[phaser]] blast from Burnham, set to kill. ({{DIS|Battle at the Binary Stars}})
+
+Burnham escaped the ''Sarcophagus'' and was subsequently [[court martial]]led for the events at the Binary Stars. The dying T'Kuvma was told by Voq that he would be remembered forever by all Klingons, and that his death would be the cause to unite the Empire. ({{DIS|Battle at the Binary Stars}})
+
+== Legacy ==
+T'Kuvma had indeed unified the Klingon Empire against the Federation, however his followers were largely abandoned by the rest of the empire. The crippled ''Sarcophagus'' was left adrift in the binary star system for several months after his death, with only Voq, [[L'Rell]] and a handful of other Klingons still aboard. Voq was subsequently overthrown by {{dis|Kol|Klingon}} of the [[House of Kor]], who repaired the vessel and took it for his own to lead the war against the Federation. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+Voq and L'Rell remained loyal to T'Kuvma's memory: Voq underwent [[choH'a'|extreme surgery]] to [[Ash Tyler (Klingon)|pass as]] the [[Starfleet]] [[Lieutenant]] [[Ash Tyler]] while L'Rell, despite her disillusionment with what the Klingon Empire had become under Kol, allowed herself to be captured, in order to infiltrate the {{USS|Discovery}} and find T'Kuvma's killer, Michael Burnham. However, after the emergence of Voq's personality went awry, L'Rell was forced to [[euthanize]] Voq by merging his and Tyler's personalities. However, despite beliefs that L'Rell and Voq had been left as only true believers to survive the brutal culling of their ranks, the presence of Klingons that followed the late T'Kuvma had enough substantial presence for Kol to seek to have Michael Burnham captured alive, believing that when he returned to Qo'noS with the woman that had killed their messiah, the last of his deceased rival's "torchbearing fools" would have no choice but to fall in line. ({{DIS|Choose Your Pain|Despite Yourself|The Wolf Inside|Vaulting Ambition}})
+
+After the [[Battle at Pahvo]], in which the ''Sarcophagus'' had been destroyed, the Empire became fractured once again and the [[Great House]]s began competing for and indiscriminately destroying Federation assets &ndash; precisely the opposite of what T'Kuvma had hoped to achieve, which Admiral [[Katrina Cornwell]] noted while speaking with the imprisoned L'Rell. For L'Rell's part, she remained steadfast to her beliefs about the validity of her late messiah's view for the Federation, but acknowledged that the courage she had seen from Humans proved that T'Kuvma had been wrong in his claims about their race, which he had taught was without courage. The infighting between the Klingon houses resulted in such devastating Federation losses that Starfleet resorted to accepting a proposal by the [[mirror universe]]'s {{mu|Philippa Georgiou}} to devastate [[Qo'noS]] using a [[hydro bomb]]. In order to end the [[Federation-Klingon War (2256-57)|war]] and prevent this act of genocide, Burnham prevented Georgiou from detonating the bomb and handed the detonator to L'Rell, who proceeded to assume leadership of the Klingon High Council, enact a [[cease fire]], and then continue T'Kuvma's work to unite the Empire. ({{DIS|The War Without, The War Within|Will You Take My Hand?}})
+
+== Appendices ==
+=== Appearances ===
+* {{DIS}}
+** {{e|The Vulcan Hello}}
+** {{e|Battle at the Binary Stars}}
+** {{e|The Wolf Inside}} {{small|(archive footage)}}
+{{bginfo|T'Kuvma also appeared in the story recap leading into the {{s|SNW}} episode {{e|Under the Cloak of War}}.}}
+
+=== Background information ===
+T'Kuvma was portrayed by [[Chris Obi]]. The young T'Kuvma in "Battle of the Binary Stars" was portrayed by [[Thamela Mpumlwana]].
+
+Obi compared his character to [[Moses]], noting, "''He's an outsider and he has a spiritual moment where he encounters Kahless ''[&hellip;]'' and he is given a message ''[&hellip;]'' He's like the runt of the litter, and he transforms into this leader, with a purpose.''" ({{AT|O Discovery, Where Art Thou?}})
+
+At first, Chris Obi was very worried about how he would manage to learn all of T'Kuvma's Klingon dialogue. However, he managed to overcome that fear with the help of Burnham actress [[Sonequa Martin-Green]], as well as a speaker of Klingonese who prepared a tape recording for the project, and two voice coaches who Obi described as "amazing." He recalled, "''I would go away and listen to the sounds and come back with my version of it.''" ({{AT|O Discovery, Where Art Thou?}})
+
+Chris Obi was highly pleased to be able to portray T'Kuvma, as he found the character to be very consistent. "''I'm beyond blessed to be given a character that you don't go, 'Ooh, [[God]]. He's going to say that, even in Klingon.' Know what I mean?''" he remarked. "''That's where the connection comes. Every time I speak a line, I believe the character is truly saying these lines, and it fits. You know?''" ({{AT|O Discovery, Where Art Thou?}})
+
+T'Kuvma was featured in a [[deleted scene]] extension from {{e|The Vulcan Hello}}, in which, after lighting his ''[[bat'leth]]'' on fire in an alcove on the bridge of his ship, he turned around, said something to L'Rell, then walked past her. ({{AT|O Discovery, Where Art Thou?}})
+
+The prayer that T'Kuvma and Voq recite shortly before T'Kuvma's death ({{e|Battle at the Binary Stars}}) is later used by [[L'Rell]] to attempt to reawaken Voq's memories ({{e|Despite Yourself}}).
+
+=== Apocrypha ===
+T'Kuvma's backstory is explored in the [[IDW Publishing|IDW]] [[comics]] series ''[[Star Trek: Discovery - The Light of Kahless]]''. T'Kuvma's sister, J'Ula, is the main antagonist of the "Age of Discovery" expansion to ''[[Star Trek Online]]''.
+
+=== External links ===
+* {{mbeta}}
+
+[[Category:Klingons]]
+{{DEFAULTSORT|TKumva}}
+
+[[ca:T’Kuvma]]
+[[de:T'Kuvma]]
+[[es:T'Kuvma]]
+[[fr:T'Kuvma]]
+[[pl:T'Kuvma]]
+[[pt:T'Kuvma]]
+[[ru:Т'Кувма]]
+[[uk:Т'Кувма Незабутній]]

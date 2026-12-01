@@ -3,7 +3,7 @@
 id: import.memory-beta-romulan
 type: wiki-import
 title: 'Memory Beta import: Romulan'
-summary: Candidate facts from Memory Beta "Romulan" (revision 972399), no matching record yet.
+summary: Candidate facts from Memory Beta "Romulan" (revision 972399), matched to species.romulan.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Romulan
   revision_id: 972399
   source: source.memory-beta-romulan
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.romulan
+  match: source-link
+  state: merged
+  target: species.romulan
   era:
     from: 2154
     to: 2409
@@ -33,6 +32,8 @@ data:
   - id: mb-planet
     claim: The Romulan homeworld is Romulus, originating from Vulcan.
     from: infobox:planet
+    field: /homeworld
+    value: planet.vulcan
     raw: Romulus, originating from Vulcan
   - id: mb-classification
     claim: 'Romulan: mammalian humanoid (Vulcanoid).'
@@ -42,18 +43,28 @@ data:
     raw: mammalian humanoid (Vulcanoid)
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.david-marcus
+    - person.saavik
     - person.spock
+    - person.surak
+    - planet.earth
+    - planet.rura-penthe
+    - planet.vulcan
+    - region.romulan-neutral-zone
     - species.human
+    - species.klingon
+    - species.vger
     - species.vulcan
     unresolved:
     - Mammal
     - Humanoid
     - Vulcanoid
     - Romulus
-    - Ni'Var
     - Class M planet
-    - Romulan Star Empire
     - Copper
     - Beta Quadrant
     - Rihannsu
@@ -70,19 +81,15 @@ data:
     - Pon farr
     - Kelassium
     - 'Star Trek III: The Search for Spock'
-    - David Marcus
-    - Saavik
     - Dr.
     - Terise Haleakala-LoBrutto
     - The Romulan Way (history book)
     - Sundering
     - Vulcan-Romulan War
     - Mind meld
-    - Vulcan High Command
     - Year
     - Empath
     - Tal Shiar
-    - Surak
     - Remus
     - Romii
     - Space
@@ -91,9 +98,7 @@ data:
     - Reman Viceroy
     - Vkruk
     - Star Trek Nemesis
-    - Rura Penthe
     - Narada
-    - V'Ger
     - LV-132
     - Myrruthesia
     - T'Shevat's Syndrome
@@ -114,7 +119,6 @@ data:
     - Romulan Imperial Fleet
     - Shinzon
     - Clone
-    - Federation
     - Captain
     - Jean-Luc Picard
     - Dilithium
@@ -137,7 +141,6 @@ data:
     - Red matter
     - Black hole
     - Subspace
-    - Klingon
     - Time travel
     - Kelvin timeline
     - Councillor
@@ -179,7 +182,6 @@ data:
     - Road to the Stars
     - Elements (religion)
     - Phoenix
-    - Earth
     - Alth'Indor
     - Bettatan'ru
     - DNA
@@ -191,7 +193,6 @@ data:
     - Galaxy
     - Alien
     - Senate
-    - Romulan Neutral Zone
     - Final Honor
     - Slave
     - Politics

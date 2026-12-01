@@ -3,7 +3,7 @@
 id: import.memory-beta-alpha-centauri
 type: wiki-import
 title: 'Memory Beta import: Alpha Centauri'
-summary: Candidate facts from Memory Beta "Alpha Centauri" (revision 958586), no matching record yet.
+summary: Candidate facts from Memory Beta "Alpha Centauri" (revision 958586), matched to system.alpha-centauri.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Alpha Centauri
   revision_id: 958586
   source: source.memory-beta-alpha-centauri
-  match: none
-  state: pending
-  proposed_type: star-system
-  proposed_id: system.alpha-centauri
+  match: source-link
+  state: merged
+  target: system.alpha-centauri
   era:
     from: 2000
     to: 2404
@@ -37,14 +36,23 @@ data:
     raw: Alpha Centauri sector, Beta Quadrant
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.montgomery-scott
+    - planet.andoria
+    - planet.betazed
+    - planet.earth
+    - planet.vulcan
+    - species.borg
+    - species.romulan
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
     - Rigil Kentaurus
-    - United Federation of Planets
     - Alpha Centauri Concordium of Planets
     - Alpha Centauri sector
     - Beta Quadrant
@@ -55,42 +63,32 @@ data:
     - Quindar
     - Proxima
     - Light-year
-    - Earth
     - Space station
     - Outpost
     - Civilization
     - Starship
     - Fal Chaya
     - Year
-    - Federation
     - Coordinates
     - Starfleet Intelligence sector 1
     - Dominion War
-    - Vulcan (planet)
     - Admiral
     - Sitak
     - Benjamin Sisko
     - Jem'Hadar
-    - Andor
     - Tellar Prime
-    - Betazed
     - Dominion
     - Transwarp
     - Chakotay
     - Alternate timeline
-    - Xindi
-    - Montgomery Scott
     - Nexus
     - Alliance
     - Interphase cloaking device
     - Photon torpedo
-    - Borg
     - Gabriel Bell
     - Bell Riots
     - Pre-warp civilization
     - Subspace bubble
-    - Romulan
-    - Romulan Star Empire
     - Literature
     - Captain Proton
     - Captain Proton's Adventure at Alpha Centauri
@@ -120,7 +118,6 @@ data:
     - Proxima Beta
     - Proxima Maintenance Yards
     - Toralon
-    - Alpha Centauri colony
     - Alpha Centauran
     - SS VAN (Hard News)
     - USS Defiant (NX-74205) (I)

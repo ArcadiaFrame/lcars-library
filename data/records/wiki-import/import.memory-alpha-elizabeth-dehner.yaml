@@ -19,7 +19,7 @@ data:
   page: Elizabeth Dehner
   revision_id: 3525927
   source: source.memory-alpha-elizabeth-dehner
-  match: title
+  match: source-link
   state: pending
   target: person.elizabeth-dehner
   era:
@@ -55,6 +55,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -74,8 +75,11 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.gary-mitchell
     - person.james-t-kirk
+    - planet.delta-vega
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
@@ -83,14 +87,12 @@ data:
     - Feet
     - Inch
     - Pound
-    - Federation
     - Psychiatrist
     - Life sciences
     - Author
     - Deceased
     - KIA
     - Delman
-    - Delta Vega
     - Gerald Dehner
     - Sally Kellerman
     - God
@@ -124,7 +126,6 @@ data:
     - USS Enterprise (NCC-1701) personnel
     - Crew
     - Fate
-    - Galactic barrier
     - Psionic energy
     - Death
     - Captain's log

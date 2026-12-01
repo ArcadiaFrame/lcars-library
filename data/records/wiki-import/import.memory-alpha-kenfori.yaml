@@ -3,7 +3,7 @@
 id: import.memory-alpha-kenfori
 type: wiki-import
 title: 'Memory Alpha import: Kenfori'
-summary: Candidate facts from Memory Alpha "Kenfori" (revision 3523719), no matching record yet.
+summary: Candidate facts from Memory Alpha "Kenfori" (revision 3523719), matched to planet.kenfori.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Kenfori
   revision_id: 3523719
   source: source.memory-alpha-kenfori
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.kenfori
+  match: source-link
+  state: merged
+  target: planet.kenfori
   era:
     from: 2261
     to: 2261
@@ -30,6 +29,8 @@ data:
   - id: ma-location
     claim: 'Kenfori location: Kenfori system; Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Kenfori system; Beta Quadrant
     raw: Kenfori system; Beta Quadrant
   - id: ma-status
     claim: 'Kenfori: Habitable (as of 2261).'
@@ -38,9 +39,17 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.erica-ortegas
     - person.joseph-m-benga
+    - person.marie-batel
+    - person.una-chin-riley
+    - region.federation-space
+    - region.klingon-space
     - ship.enterprise-ncc-1701
+    - species.gorn
+    - species.klingon
     unresolved:
     - Planet
     - Kenfori system
@@ -53,9 +62,6 @@ data:
     - Animal
     - Chimera blossom
     - Perennial moss
-    - Federation space
-    - Klingon space
-    - Federation
     - Kenfori Agricultural Research Facility
     - Crop
     - Chimera agent
@@ -65,7 +71,6 @@ data:
     - Environment
     - Klingon Empire
     - Safety protocol
-    - Klingon
     - Zombie
     - Chancellor
     - Lockdown
@@ -76,8 +81,6 @@ data:
     - Captain
     - Doctor
     - Mission
-    - Marie Batel
-    - Gorn
     - Egg
     - Bytha
     - Honor
@@ -87,9 +90,7 @@ data:
     - Ritual combat
     - Klingon battle cruiser
     - Commander
-    - Una Chin-Riley
     - Lieutenant
-    - Erica Ortegas
     - Warp
     - Thermosphere
     - Beam

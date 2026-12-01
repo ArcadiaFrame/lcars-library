@@ -19,7 +19,7 @@ data:
   page: Starfleet
   revision_id: 3526906
   source: source.memory-alpha-starfleet
-  match: title
+  match: source-link
   state: pending
   target: org.starfleet
   era:
@@ -50,25 +50,44 @@ data:
       incursion reality).'
     from: infobox:status
     raw: Active (33rd century, prime reality); Active
+  candidate_relations:
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
     - class.california
     - class.constitution
+    - org.federation-council
     - org.section-31
     - org.starfleet-academy
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.benjamin-finney
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.michael-burnham
+    - person.surak
+    - planet.andoria
+    - planet.earth
+    - planet.mars
+    - planet.vulcan
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.borg
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
     - Federation Headquarters
-    - Milky Way Galaxy
-    - United Earth
     - Starfleet personnel
     - Prime reality
     - Captain
@@ -91,9 +110,7 @@ data:
     - Ambassador
     - Mission
     - Starfleet Charter
-    - Earth
     - Space exploration
-    - Starfleet Command
     - Starfleet Headquarters
     - San Francisco
     - Order
@@ -102,7 +119,6 @@ data:
     - Flag officer
     - Maxwell Forrest
     - United Earth Space Probe Agency
-    - Jonathan Archer
     - Earth Cargo Service
     - Margaret Mullin
     - Widow
@@ -119,10 +135,7 @@ data:
     - Commanding officer
     - Treaty
     - Sphere-Builder
-    - Xindi
-    - Surak
     - Invasion
-    - Andoria
     - Cultural
     - Politics
     - Coup d'état
@@ -154,9 +167,7 @@ data:
     - World War III
     - Zefram Cochrane
     - Federation President
-    - Federation Council
     - Dedication plaque
-    - Romulan
     - Living construct
     - A500
     - Tal Shiar
@@ -175,13 +186,8 @@ data:
     - Liaison officer
     - Aditya Sahil
     - Acting communications chief
-    - Ni'Var
     - Dark Matter Anomaly
     - Pathway drive
-    - United Federation of Planets
-    - Klingon
-    - Romulans
-    - Borg
     - Starfleet species
     - President of the United Federation of Planets
     - Commander in chief
@@ -247,7 +253,6 @@ data:
     - Lieutenant junior grade
     - Ensign
     - Starfleet Technical Services Academy
-    - Mars
     - Crewman
     - Master chief petty officer
     - Senior chief petty officer
@@ -263,6 +268,22 @@ data:
     - Tal Celes
     - Sensor analyst
     - Miles O'Brien
-    - Benjamin Finney
     - Promotion list
     - Atomic matter pile
+    - William T. Riker
+    - Assistant astrophysics officer
+    - Mortimer Harren
+    - Operations officer
+    - Rank
+    - Starfleet uniform
+    - Impersonating a Starfleet officer
+    - Starbase 375
+    - Deep Space 9
+    - Alpha Quadrant
+    - Beta Quadrant
+    - Gamma Quadrant
+    - Federation shipyards
+    - Utopia Planitia Fleet Yards
+    - San Francisco Fleet Yards
+    - Beta Antares Ship Yards
+    - Antares sector

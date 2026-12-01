@@ -20,7 +20,7 @@ data:
   page: Starfleet Citation for Conspicuous Gallantry
   revision_id: 890159
   source: source.memory-beta-starfleet-citation-for-conspicuous-gallantry
-  match: title
+  match: source-link
   state: pending
   target: award.starfleet-citation-for-conspicuous-gallantry
   era:
@@ -31,6 +31,7 @@ data:
     - org.starfleet
     - person.james-t-kirk
     - ship.farragut
+    - species.orion
     unresolved:
     - Captain
     - Weapons officer
@@ -46,7 +47,6 @@ data:
     - Kell (Jon Anderson)
     - Luis Benitez
     - Leslie Parrish
-    - Orion
     - David McAllan
     - Crewperson
     - Stephen Drew

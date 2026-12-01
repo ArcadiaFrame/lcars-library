@@ -1,0 +1,81 @@
+id: ship.uss-lexington-ncc-1709
+type: ship
+title: USS Lexington (NCC-1709)
+aliases:
+- NCC-1709
+- USS Lexington (Constitution class)
+- USS Lexington (NCC-1703)
+- USS Lexington (NCC-1704)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-uss-lexington-ncc-1709
+    revision_id: 3526718
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  registry: NCC-1709
+  class: class.constitution
+  operator: org.starfleet
+  name: Lexington
+  prefix: USS
+facts:
+- id: ma-status
+  claim: 'USS Lexington (NCC-1709): Active (2268).'
+  tags:
+    sources:
+    - source: source.memory-alpha-uss-lexington-ncc-1709
+      revision_id: 3526718
+      section: infobox
+- id: mb-registry
+  claim: USS Lexington (NCC-1709)'s registry is NCC-1709 / NCC-1703 / NCC-1704.
+  field: /registry
+  value: NCC-1709/NCC-1703/NCC-1704
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-lexington-ncc-1709
+      revision_id: 978670
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-class
+  claim: USS Lexington (NCC-1709) is Constitution class cruiser.
+  field: /class
+  value: class.constitution
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-lexington-ncc-1709
+      revision_id: 978670
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-launched
+  claim: USS Lexington (NCC-1709) was launched reference stardate 1/8912.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-lexington-ncc-1709
+      revision_id: 978670
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-status
+  claim: 'USS Lexington (NCC-1709): active (2285); succeeded in name by prototype USS Lexington (NCC-3092) by stardate
+    2/2506).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-lexington-ncc-1709
+      revision_id: 978670
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-uss-lexington-ncc-1709, import.memory-beta-uss-lexington-ncc-1709
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise.

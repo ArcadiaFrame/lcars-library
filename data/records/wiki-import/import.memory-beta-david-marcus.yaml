@@ -3,7 +3,7 @@
 id: import.memory-beta-david-marcus
 type: wiki-import
 title: 'Memory Beta import: David Marcus'
-summary: Candidate facts from Memory Beta "David Marcus" (revision 935143), no matching record yet.
+summary: Candidate facts from Memory Beta "David Marcus" (revision 935143), matched to person.david-marcus.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: David Marcus
   revision_id: 935143
   source: source.memory-beta-david-marcus
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.david-marcus
+  match: source-link
+  state: merged
+  target: person.david-marcus
   era:
     from: 2155
     to: 2285
@@ -60,6 +59,9 @@ data:
   - id: mb-affiliation
     claim: David Marcus is affiliated with Federation.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: Federation
   - id: mb-occupation
     claim: 'David Marcus''s occupation: scientist (geneticist).'
@@ -99,27 +101,47 @@ data:
     target: person.james-t-kirk
     role: father
     note: 'wiki father: James T. Kirk'
+  - type: child-of
+    target: person.carol-marcus
+    role: mother
+    note: 'wiki mother: Carol Marcus'
+  - type: related-to
+    target: person.sam-kirk
+    role: relative
+    note: 'wiki other relatives: George Samuel Kirk, Sr. (paternal grandfather), Winona Kirk (paternal grandmother),
+      Alexander Marcus (maternal grandfath'
   links:
     resolved:
+    - org.coalition-of-planets
     - org.daystrom-institute
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.carol-marcus
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.pavel-chekov
+    - person.saavik
+    - person.sam-kirk
     - person.spock
+    - person.tprynn
+    - planet.earth
+    - planet.mars
+    - planet.qonos
     - ship.enterprise-ncc-1701
     - ship.farragut
     - species.human
+    - species.klingon
     - species.vulcan
     unresolved:
     - Doctor
-    - Earth
-    - Federation
-    - Carol Marcus
     - Joseph Kirk
     - George Samuel Kirk, Sr.
     - Winona Kirk
     - Alexander Marcus
-    - George Samuel Kirk, Jr.
     - Peter Kirk
     - Alexander Kirk
     - Julius Kirk
@@ -127,7 +149,6 @@ data:
     - Gene
     - Project Genesis
     - Regula I
-    - Saavik
     - Starbase 1
     - Jupiter
     - Lieutenant
@@ -135,23 +156,18 @@ data:
     - Five-year mission
     - Stardate
     - Year
-    - Klingon
     - Colony
     - Beta Canzandia
     - Terraforming
     - Commander
     - Vacation
     - Sojourner Ranch
-    - Mars
     - Genesis Device
-    - Khan Noonien Singh
     - Regula
     - Admiral
     - Captain
     - Clark Terrell
-    - Pavel Chekov
     - Ceti eel
-    - Hikaru Sulu
     - CPR
     - Genesis Planet
     - HMS Bounty
@@ -160,24 +176,18 @@ data:
     - Nexus
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
-    - Carol Kirk
     - Galileo (transport)
     - Interstellar Coalition
     - ICV Vanik
-    - T'Prynn
     - Alternate timeline
     - Mind-sifter
     - Praxis
     - Warp core
     - Klingon Empire
-    - Romulan Star Empire
     - Romulus
     - President of the United Federation of Planets
     - Ra-ghoratreii
     - Operation Olympius
-    - Qo'noS
     - SS TOS (Prodigal Father)
     - USS Reliant (NCC-1864)
     - USS Grissom (NCC-638)

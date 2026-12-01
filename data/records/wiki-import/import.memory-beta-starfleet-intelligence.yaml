@@ -19,7 +19,7 @@ data:
   page: Starfleet Intelligence
   revision_id: 974148
   source: source.memory-beta-starfleet-intelligence
-  match: title
+  match: source-link
   state: pending
   target: org.starfleet-intelligence
   era:
@@ -27,15 +27,25 @@ data:
     to: 2406
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.elias-vaughn
     - person.james-t-kirk
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.tprynn
+    - planet.mars
     - ship.enterprise-ncc-1701
+    - species.borg
+    - species.cardassian
+    - species.ferengi
+    - species.klingon
+    - species.orion
     unresolved:
     - Insignia
     - Intelligence
-    - Federation
     - Director of Covert Operations
     - Listeners
     - Six Branch
@@ -48,14 +58,11 @@ data:
     - Operation Vanguard
     - Vault
     - Lieutenant Commander
-    - T'Prynn
     - Federation News Service
     - Tim Pennington
-    - Romulan Star Empire
     - Captain
     - Cloaking device
     - Chief engineer
-    - Montgomery Scott
     - John Harriman
     - Tomed Incident
     - Planet
@@ -65,19 +72,15 @@ data:
     - Ambassador
     - Curzon Dax
     - Betreka Nebula Incident
-    - Elias Vaughn
-    - Klingon
     - Ch'gran
     - Chancellor of the High Council of the Klingon Empire
     - K'mpec
     - Ruriko Tenmei
-    - Cardassian
     - Cren Veruda
     - Artificial Intelligence
     - Cardassia
     - Admiral
     - Gnawing
-    - Ferengi
     - Starfleet Research and Development
     - Starfleet Corps of Engineers
     - Deep Space 9
@@ -95,17 +98,14 @@ data:
     - Brenna Covington
     - Borg virus
     - Assimilation
-    - Borg
     - Royal Protocol
     - Borg Queen
     - Nanietta Bacco
     - Typhon Pact
     - Slipstream
-    - Mars
     - Utopia Planitia
     - Ramius
     - Melani D'ian
-    - Orion
     - Chakotay
     - Undine
     - Ethan Burgess
@@ -233,3 +233,14 @@ data:
     - Holly Hostetler Richman
     - Javier Rodriquez
     - Tomas Roeder
+    - Rondon
+    - William Ross
+    - Caimar Rouhosa
+    - Haimul Roukaffan
+    - Kinrod Sainoth
+    - Salon
+    - Immalla Saneekad
+    - Ortees Sharad
+    - Alexander Soloviev
+    - Sotak (officer)
+    - David St. James

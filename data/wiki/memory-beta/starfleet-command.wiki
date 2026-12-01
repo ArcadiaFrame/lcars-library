@@ -1,0 +1,20 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Starfleet Command", revision 791400. https://memory-beta.fandom.com/wiki/Starfleet_Command?oldid=791400
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+:''For the game, see [[{{gd|Starfleet Command}}]].''
+{{mirror counterpart}}
+[[file:starfleet Command logo.jpg|thumb|Seal of Starfleet Command.]]
+'''Starfleet Command''' (or '''Starfleet Central''') is the organizational and head of the [[command division]] of the [[Federation]]'s [[Starfleet]]. It is based in [[San Francisco]] at [[Starfleet Headquarters]] (which is itself also sometimes referred to as "Starfleet Command"). Most of Starfleet Command is made up of the [[starfleet Admiralty|Admiralty]] and their support staff. Starfleet Command is headed by the [[Commanding Officer, Starfleet Command]].
+
+By the year [[12263]], in a possible future [[timeline]], Starfleet Command was called [[Unifleet Command]].  ({{ss|ST|sub=Strange New Worlds VI|Our Million-Year Mission}})
+
+{{stub-group}}
+
+==Appendices==
+===Connections===
+{{starfleet agencies}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:starfleet agencies]]

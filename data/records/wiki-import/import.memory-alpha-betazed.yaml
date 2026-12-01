@@ -3,7 +3,7 @@
 id: import.memory-alpha-betazed
 type: wiki-import
 title: 'Memory Alpha import: Betazed'
-summary: Candidate facts from Memory Alpha "Betazed" (revision 3513441), no matching record yet.
+summary: Candidate facts from Memory Alpha "Betazed" (revision 3513441), matched to planet.betazed.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Betazed
   revision_id: 3513441
   source: source.memory-alpha-betazed
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.betazed
+  match: source-link
+  state: merged
+  target: planet.betazed
   era:
     from: 2259
     to: 2399
@@ -30,7 +29,19 @@ data:
   - id: ma-location
     claim: 'Betazed location: Beta Zeta system; Betazoid space; Kiley Local sector; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Beta Zeta system; Betazoid space; Kiley Local sector; Alpha Quadrant
     raw: Beta Zeta system; Betazoid space; Kiley Local sector; Alpha Quadrant
+  - id: ma-class
+    claim: 'Betazed: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Betazed is home to Betazoid.
+    from: infobox:species
+    raw: Betazoid
   - id: ma-status
     claim: 'Betazed: Habitable (as of 3196).'
     from: infobox:status
@@ -40,7 +51,14 @@ data:
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.q
+    - planet.andoria
+    - planet.qonos
+    - region.federation-space
     - ship.enterprise-ncc-1701
+    - system.alpha-centauri
     unresolved:
     - Planet
     - Class M
@@ -59,7 +77,6 @@ data:
     - Warp-capable
     - Humanoid
     - Civilization
-    - Federation
     - Federation members
     - The Burn
     - Psionic wall
@@ -110,7 +127,6 @@ data:
     - Lwaxana Troi
     - Vash
     - Latin
-    - Q
     - Deep Space 9
     - Transport
     - Space station
@@ -122,15 +138,12 @@ data:
     - Colony
     - Planetary defense system
     - Tellar
-    - Alpha Centauri
-    - Andor
     - Second Fleet
     - Month
     - Surface
     - Script
     - Working title
     - Operative
-    - Qo'noS
     - Novel
     - The Battle of Betazed
     - Jem'Hadar
@@ -140,7 +153,6 @@ data:
     - Wedding
     - Honeymoon
     - Opal Sea
-    - Brad Boimler
     - Holonovel
     - 'Crisis Point II: Paradoxus'
     - Star map
@@ -159,7 +171,6 @@ data:
     - Negotiation
     - Isolationist
     - Capital
-    - Federation space
     - Cadet
     - Anisha Mir
     - Jett Reno
@@ -235,7 +246,6 @@ data:
     - Nl:Betazed
     - Pl:Betazed
     - Ru:Бетазед
-    - United Federation of Planets
     - USS Enterprise (NCC-1701-D)
     - USS Athena
     - USS Titan (NCC-80102-A)

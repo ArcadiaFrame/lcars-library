@@ -26,10 +26,10 @@ data:
     from: 2255
     to: 2366
   links:
-    resolved: []
+    resolved:
+    - org.united-federation-of-planets
     unresolved:
     - Sheliak Corporate
-    - United Federation of Planets
     - Class H
     - Sheliak
     - Tau Cygna V

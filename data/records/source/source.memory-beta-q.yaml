@@ -1,0 +1,108 @@
+id: source.memory-beta-q
+type: source
+title: 'Memory Beta: Q'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-q
+    revision_id: 944089
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Q
+    url: https://memory-beta.fandom.com/wiki/Q
+    revision_id: 944089
+    retrieved: '2026-12-01'
+    pageid: 473
+    timestamp: '2025-10-01T12:25:13Z'
+    categories:
+    - Memory Beta articles sourced from audiobooks
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Memory Beta good articles
+    - Q Continuum
+    - Time travellers
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        species: ''
+        gender: male
+        affiliation: Q Continuum
+        marital status: married
+        spouse(s): Q
+        children: Trelane
+    sections:
+    - Biography
+    - Personality
+    - '"Early" life'
+    - The trials of Humanity
+    - The Enterprise-D
+    - 2364-65
+    - '2366'
+    - '2367'
+    - '2368'
+    - '2369'
+    - '2370'
+    - The USS Voyager
+    - '2372'
+    - '2373'
+    - '2374'
+    - '2376'
+    - '2377'
+    - The Enterprise-E
+    - '2374'
+    - '2375'
+    - Other encounters
+    - '1999'
+    - '2369'
+    - '2375'
+    - '2376'
+    - '2377'
+    - '2378'
+    - '2379'
+    - '2380'
+    - '2381'
+    - '2382'
+    - '2401'
+    - '2402'
+    - Kelvin timeline
+    - Distant future
+    - Appendices
+    - Appearances and references
+    - Appearances
+    - Other images
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Q", revision 944089
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/q.wiki

@@ -3,7 +3,7 @@
 id: import.memory-alpha-andoria
 type: wiki-import
 title: 'Memory Alpha import: Andoria'
-summary: Candidate facts from Memory Alpha "Andoria" (revision 3505029), no matching record yet.
+summary: Candidate facts from Memory Alpha "Andoria" (revision 3505029), matched to planet.andoria.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Andoria
   revision_id: 3505029
   source: source.memory-alpha-andoria
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.andoria
+  match: source-link
+  state: merged
+  target: planet.andoria
   era:
     from: 2151
     to: 2399
@@ -41,21 +40,46 @@ data:
     claim: 'Andoria location: In orbit of a a gas giant; Andorian system; Andorian space; Andorian sector; Beta
       Quadrant; ~11 light years from Sol.'
     from: infobox:location
+    field: /location
+    value: In orbit of a a gas giant; Andorian system; Andorian space; Andorian sector; Beta Quadrant; ~11 light
+      years from Sol
     raw: In orbit of a a gas giant; Andorian system; Andorian space; Andorian sector; Beta Quadrant; ~11 light years
       from Sol
+  - id: ma-species
+    claim: Andoria is home to Andorians Aenar.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.andorian
+    raw: Andorians Aenar
   - id: ma-status
     claim: 'Andoria: Habitable (as of 3196).'
     from: infobox:status
     raw: Habitable
   links:
     resolved:
+    - org.coalition-of-planets
     - org.section-31
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.gabrielle-burnham
     - person.james-t-kirk
     - person.michael-burnham
+    - person.paul-stamets
+    - person.q
     - person.spock
+    - planet.babel
+    - planet.betazed
+    - planet.earth
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.borg
     - species.human
+    - species.romulan
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Moon
@@ -69,8 +93,6 @@ data:
     - Light year
     - Sol
     - Andorian Empire
-    - Coalition of Planets
-    - United Federation of Planets
     - Emerald Chain
     - Taste
     - Air
@@ -81,7 +103,6 @@ data:
     - Capital world
     - Andoria Prime
     - Dominion War
-    - Earth
     - Berengaria VII
     - Andorian history
     - Federation history
@@ -143,16 +164,12 @@ data:
     - Star chart
     - Venari Ral
     - Omega-47 mine
-    - Federation space
-    - Federation
     - Mirror universe
-    - Terran Empire
     - Terran emperor
     - Regina Andor
     - Eling
     - Governor
     - Alternate timeline
-    - Q
     - Confederation of Earth
     - Population
     - Andorian Rebellion
@@ -160,7 +177,6 @@ data:
     - Bomb
     - Building
     - Okinawa
-    - Gabrielle Burnham
     - Control
     - Ice
     - Breathing
@@ -195,20 +211,15 @@ data:
     - Ice-bore
     - Zabathu
     - Star
-    - United Earth
     - Quarters
     - Regulus
     - Space
-    - Babel
     - Tellar Prime
     - Cardassian border
-    - Betazed
-    - Alpha Centauri
     - Stellar cartography
     - Ready room
     - Color
     - Location
-    - Milky Way Galaxy
     - Okudagram
     - Stardate
     - Briefing
@@ -226,7 +237,6 @@ data:
     - Holographic
     - Federation Headquarters
     - Commander
-    - Paul Stamets
     - Dark Matter Anomaly
     - Main viewscreen
     - Omega-47
@@ -244,7 +254,6 @@ data:
     - Deleted scene
     - Undeveloped Star Trek projects
     - 'Star Trek: Final Frontier'
-    - Romulan
     - Crewman
     - Judith Reeves-Stevens
     - Garfield Reeves-Stevens
@@ -258,3 +267,18 @@ data:
     - Last Unicorn Games
     - 'Star Trek: The Role Playing Game'
     - 'The Andorians: Among the Clans'
+    - Michael Sussman
+    - Manny Coto
+    - Herman Zimmerman
+    - Dan Curry
+    - Matte painting
+    - Cinefantastique
+    - ENT Season 4 Blu-ray
+    - StarTrek.com
+    - Class M
+    - 'Star Trek: Star Charts'
+    - Eighth planets
+    - Warp-capable
+    - Zefram Cochrane
+    - 'Stellar Cartography: The Starfleet Reference Library'
+    - Gas giant

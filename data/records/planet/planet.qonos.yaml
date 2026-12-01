@@ -1,0 +1,102 @@
+id: planet.qonos
+type: planet
+title: Qo'noS
+aliases:
+- Kling
+- Kling (planet)
+- Klingon homeworld
+- Klinzhai
+- Kronos
+- Qo'Nos
+- Qo'nos
+- Qo'NoS
+- Qo'noS III
+- Qonos
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-qonos
+    revision_id: 3513962
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  designations:
+  - Kling
+  - Klingon homeworld
+  - Kronos
+  - Qo'noS III
+  location: Qo'noS system; Klingon space; Qo'noS sector; Omega Leonis sector block (); Klingon Zone (32nd century);
+    Beta Quadrant
+  class: M
+  kind: planet
+  native_species:
+  - species.klingon
+facts:
+- id: ma-species
+  claim: Qo'noS is home to Klingons.
+  tags:
+    sources:
+    - source: source.memory-alpha-qonos
+      revision_id: 3513962
+      section: infobox
+- id: ma-status
+  claim: 'Qo''noS: Devastated (as of 3069).'
+  tags:
+    sources:
+    - source: source.memory-alpha-qonos
+      revision_id: 3513962
+      section: infobox
+- id: mb-alternate-name
+  claim: Qo'noS is also called Kling.
+  field: /designations
+  value:
+  - Kling
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-qonos
+      revision_id: 971067
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Qo''noS location: Klinzhai star system, Qo''noS sector, Omega Leonis sector block, subquadrant 2, the
+    galaxy''s Beta Quadrant.'
+  field: /location
+  value: Klinzhai star system, Qo'noS sector, Omega Leonis sector block, subquadrant 2, the galaxy's Beta Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-qonos
+      revision_id: 971067
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Qo''noS: class class M planet.'
+  field: /class
+  value: class M planet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-qonos
+      revision_id: 971067
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Qo'noS is home to Klingons.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-qonos
+      revision_id: 971067
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-qonos, import.memory-beta-qonos (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

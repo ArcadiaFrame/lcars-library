@@ -32,31 +32,34 @@ data:
     - class.nimitz
     - org.section-31
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
+    - person.lrell
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.tkuvma
+    - person.voq
+    - planet.doctari-alpha
+    - planet.qonos
+    - region.federation-space
+    - ship.sarcophagus
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
     - May
     - Unnamed Alpha and Beta Quadrant star systems
-    - Federation space
     - Beta Quadrant
     - Great House
-    - United Federation of Planets
     - Captain
-    - Philippa Georgiou
     - Admiral
     - Brett Anderson
     - Klingon Empire
-    - T'Kuvma
-    - Sarcophagus
     - Klingon cleave ship
     - Klingon Bird-of-Prey (mid 23rd century)
-    - Federation
-    - Qo'noS
-    - Klingon
     - Empire
     - Stardate
     - Battle of Donatu V
     - Donatu V
-    - Doctari Alpha
     - Interstellar relay
     - Binary star system
     - Light year
@@ -95,15 +98,12 @@ data:
     - Prison ship
     - Casualty
     - House of Kor
-    - Voq
-    - L'Rell
     - House of Mo'Kai
     - Surgery
     - General
     - Klingon High Council
     - Mirror universe
     - Butcher
-    - Terran Empire
     - Briefing
     - Canon
     - John Eaves
@@ -119,7 +119,6 @@ data:
     - USS Europa (NCC-1648)
     - USS Kerala
     - USS Ride
-    - USS Shenzhou
     - USS Shran
     - USS Sioux
     - USS T'Plana-Hath

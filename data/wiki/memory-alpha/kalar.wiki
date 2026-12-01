@@ -1,0 +1,74 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Kalar", revision 3445258. https://memory-alpha.fandom.com/wiki/Kalar?oldid=3445258
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar species
+| image     = Luq.jpg
+| caption   = [[Luq]], a [[male]] Kalar ([[2259]])
+| image2    = Kalar females.jpg
+| caption2  = [[Female]] Kalars (2259)
+| type      = [[Humanoid]]
+| planet    = [[Rigel VII]]
+| quadrant  = [[Alpha Quadrant]]
+}}
+
+The '''Kalars''', or '''Kalarans''', were a [[species]] [[Homeworld|native]] to the [[planet]] [[Rigel VII]] in the [[Alpha Quadrant]]. Most were similar in build to average [[Human]]s, although some were notably larger. In the [[23rd century]], the Kalars were [[Bronze Age]] [[Pre-warp civilization|pre-warp]] [[warrior]]s who primarily relied on weapons such as [[armor]], [[sword]]s, [[spear]]s, {{dis|pike|weapon}}s, and [[mace]]s.
+
+In [[2254]], [[Captain]] [[Christopher Pike]] of the [[starship]] {{USS|Enterprise|NCC-1701}} had a violent encounter with a [[Kalar warrior 001|Kalar]] on Rigel VII, during which two of his own crew members were killed, seven were injured, and [[Zac Nguyen|one]] was presumed dead and left behind. ({{SNW|Among the Lotus Eaters}}; {{TOS|The Cage}})
+
+Captain Pike later blamed himself for this, claiming that his own complacency was the reason the Kalar had been able to successfully attack them. ({{TOS|The Cage|The Menagerie, Part I}})
+
+Until [[2259]], the civilization's growth was hampered by [[radiation]] from a crashed [[asteroid]] that was impeding memory development in the vast majority of the population. After returning to Rigel VII and becoming aware of the asteroid, the ''Enterprise'' lifted it off the planet, with Captain Pike dispelling any [[Prime Directive]] concerns by arguing that it was not part of the planet's natural development. ({{SNW|Among the Lotus Eaters}})
+
+== People ==
+;Named
+* [[Luq]]
+* [[Tiko]]
+* [[Rak]]
+
+;Unnamed
+{{see-list|Unnamed Kalars}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}} {{small|([[illusion]])}}
+** {{e|The Menagerie, Part I}} {{small|(illusion; archive footage)}}
+* {{SNW|Among the Lotus Eaters}}
+</div>
+
+=== Background information ===
+The story outline for "The Cage" (as reprinted in ''[[The Making of Star Trek]]'', pp. 47-65) includes an illusion similar to the one in which Pike is challenged with protecting Vina from this type of warrior. However, that early version of the scenario incorporates multiple such beings, described in the outline as "hairy manlike creatures," bipedal and armed with medieval weaponry that is not specifically described. (''The Making of Star Trek'', p. 50)
+
+In the second revised final draft script of "The Cage", the ''Enterprise''{{'}}s commanding officer (at that point known as Captain James Winter) mentions the Kalar by saying its species name, during a discussion with [[Doctor]] [[Phil Boyce]]. However, the name "Kalar" is said only once in that episode's final version (in footage that was reused in {{e|The Menagerie, Part II}}), spoken by [[Vina]], shortly before the reenacted battle scene. The conversation in which Pike talks about the Kalar with Dr. Boyce is still present in the final version of "The Cage" (as well as in {{e|The Menagerie, Part I}}), though he indirectly refers to it as "one of their warriors."
+
+In the script for "The Cage", the sound produced by the Kalar is initially described as "''a strange bellowing like a man-beast creature in a rage.''" When the Kalar first appears in the episode, it is physically characterized as "''a huge Neanderthal-like figure [....] It is humanoid, huge, hairy, with carnivore's fangs, clad in a strangely shaped armor breastplate and helmet, brandishing a deadly looking mace.''"
+
+In {{m|November|1964}}, the Standards and Practices Department of [[NBC]] sent a memo which, as well as commenting on various other aspects of the script for "The Cage", politely advised that the production team "avoid camera angles that would feature the lance protruding from the giant creature's back" and "exercise caution when the creature falls to the compound below." (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', pp. 207 & 208)
+
+The name of this species is spelled "Kaylar" in the official [[reference works|reference book]] {{ste}} and the closed captioning on the {{y|2005}} [[DVD]] set erroneously interprets Vina saying the name as "killer" rather than "Kalar." However, the name is spelled "Kalar" in the script of "The Cage". [[James Blish]], in his adaptation of "The Menagerie, Part I" and "The Menagerie, Part II" as "The Menagerie" in the book ''[[Star Trek 4]]'', also noted that the species was "Kalar." Blish worked from the actual scripts used in filming, noting that they were "''heavily revised in various handwritings (and in which Pike confusingly appears from time to time as 'Captain Spring' and 'Captain Winter').''"
+
+A Kalar was illustrated on the front cover of ''[[A Child's Garden of Lifeforms in Our Galaxy]]''. ({{ds9c|579}})
+
+The reference books ''[[Star Trek Maps]]'', ''[[The Worlds of the Federation]]'' and ''[[Star Trek: Star Charts]]'', which all used the "Kalar" spelling, describe the Kalar as pre-industrial. ''Star Trek Maps'' (p. 29) and ''The Worlds of the Federation'' describe the species as rated D-plus on the [[Richter scale of culture]], while ''Star Trek: Star Charts'' (p. 54) describes Pike's encounter as the [[first contact]] with the species, details the Kalar as being the dominant species of Rigel VII and characterizes the world as being quarantined without any aligned political system, pending development of [[warp drive]]. Whereas ''Star Trek: Star Charts'' (p. 54) gives Rigel VII a population of 725,000, ''Star Trek Maps'' (p. 29) cites a population of only 10,000 for the planet.
+
+=== Apocrypha ===
+The ''[[Star Trek: Early Voyages]]'' comic "[[Our Dearest Blood]]" greatly expands on Pike's original encounter with the Kalar, and Kalar culture in general. In the comic, the Kalar are shown to be a warrior caste in a humanoid Rigelian species. As Rigel VII aims to join the [[Federation]], the Kalar are threatened with being disbanded and conduct a coup. The attacks made by the Kalar in the coup are those which lead to the casualties and fatalities described in "The Cage".
+
+The novel ''[[Burning Dreams]]'' expands on Vina's point of view of the Talosian's illusory Kalar encounter. It describes her playing up to her role as damsel-in-distress to assist in the Talosians' plan to have Pike fall in love with her and stay on Talos. From her viewpoint, she screams melodramatically and purposefully knocks things over to attract the attention of the Kalar, to try and draw Pike into the illusion by being too distracted with defending her to rationalize the Kalar as not being real.
+
+The ''[[Star Trek: The Next Generation - Intelligence Gathering]]'' issue "[[A Matter of Dates]]" depicts a group of Kalar co-founding a new Federation colony with the [[Rigelian]]s in the [[2360s]]. In the comic, the Kalar work as laborers, building and servicing the infrastructure of the colony. Unfortunately, the cooperative venture is soured when the Rigelians try to renegotiate their contract with the Kalar workers, to give the Kalar less compensation for their work. This act provokes the Kalar into repossessing the dam they had built, which provided power to the colony, which in turn leads [[Starfleet]] to send in the {{USS|Enterprise|NCC-1701-D|-D}} to mediate the dispute.
+
+Both comics and the novel used the spelling "Kaylar" for the name of the species.
+
+According to the novel ''{{dis|Tower of Babel|novel}}'', the Kalar were a racial group of Zami (the Vulcanoid Rigelian species mentioned in {{e|Journey to Babel}} and "[[Inter Arma Enim Silent Leges]]") native to [[Rigel IV]] who terrorized and enslaved their neighbors in the pre-spaceflight era. After making first contact, the more technologically-advanced [[Rigelian|Jelna]] of [[Rigel V]] helped the Zami forcibly relocate the Kalar to Rigel VII.
+
+=== External link ===
+* {{mbeta|Kaylar}}
+
+[[de:Kaylar]]
+[[es:Kalar]]
+[[fr:Kalar]]
+[[ja:ケイラー]]
+
+[[Category:Species]]

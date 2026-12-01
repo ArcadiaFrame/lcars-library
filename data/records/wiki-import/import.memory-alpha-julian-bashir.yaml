@@ -48,6 +48,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -83,15 +84,25 @@ data:
     - org.starfleet
     - org.starfleet-academy
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.brad-boimler
     - person.james-t-kirk
+    - person.khan-noonien-singh
+    - person.q
     - person.spock
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.borg
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - Augment
-    - Federation
     - Lieutenant
     - Chief medical officer
     - Deep Space 9
@@ -103,7 +114,6 @@ data:
     - Alexander Siddig
     - Job
     - Research grant
-    - Milky Way Galaxy
     - Space station
     - Only child
     - Teddy bear
@@ -119,7 +129,6 @@ data:
     - House
     - Classmate
     - Disappointment
-    - Earth
     - Adigeon Prime
     - Hospital
     - Accelerated critical neural pathway formation
@@ -129,7 +138,6 @@ data:
     - IQ
     - Hand-eye coordination
     - Eugenics Wars
-    - Khan Noonien Singh
     - Invernia II
     - Ionic storm
     - Tennis
@@ -160,7 +168,6 @@ data:
     - Gul
     - Jasad
     - Cardassia
-    - Cardassian
     - Wormhole
     - Promenade
     - Benjamin Sisko
@@ -194,10 +201,8 @@ data:
     - Infirmary
     - Telepathy
     - Coma
-    - Romulan
     - Jem'Hadar
     - Turbolift
-    - Klingon
     - Changeling
     - Phaser
     - Merik III
@@ -272,7 +277,6 @@ data:
     - Romulan mind probe
     - Total recall
     - Tongo
-    - Ferengi
     - Parietal lobe
     - USS Athena commemoration wall
     - Great-grandmother
@@ -290,3 +294,11 @@ data:
     - Lunch
     - Cranial implant
     - Andrew Robinson
+    - Synthale
+    - Elaysian
+    - Leeta
+    - Risa
+    - Rite of Separation
+    - Sarina Douglas
+    - Battle of Cardassia
+    - Alternate timeline

@@ -1,0 +1,105 @@
+id: source.memory-beta-andor
+type: source
+title: 'Memory Beta: Andor'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-andor
+    revision_id: 975303
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Andor
+    url: https://memory-beta.fandom.com/wiki/Andor
+    revision_id: 975303
+    retrieved: '2026-12-01'
+    pageid: 586
+    timestamp: '2026-08-25T03:40:07Z'
+    categories:
+    - Andor system
+    - Andoria
+    - Andorian worlds
+    - Beta Quadrant moons
+    - Beta Quadrant planets
+    - Emerald Chain planets
+    - Federation worlds
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Moons
+    - Planets
+    - Planets attacked by the Borg (2381)
+    redirects_from:
+    - Andoria
+    - Fesoan (planet)
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        bodytype: moon
+        classification: arctic class M moon
+        affiliation: Andorian Empire; United Federation of Planets; Emerald Chain (32nd century)
+        location: Andorian system, Beta Quadrant
+        moons: '2'
+        species: Andorian, Aenar (formerly)
+        warp: 1154 AD, 2083
+        population: 1.8 billion (2385)
+        capital: Laikan
+        gravity: 1.0 G
+        diameter: 10,084 km
+        length of day: 30 hours
+    sections:
+    - Nomenclature
+    - Inhabitants
+    - History
+    - Ancient history
+    - Clan period
+    - Interstellar Andor
+    - Federation Andor
+    - After the Burn
+    - Alternate timelines
+    - First Splinter timeline
+    - Location
+    - Geography
+    - Provinces and cities
+    - Points of interest and other landmarks
+    - Bodies of water
+    - Natural history
+    - Flora
+    - Fauna
+    - Appendices
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Andor", revision 975303
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/andor.wiki

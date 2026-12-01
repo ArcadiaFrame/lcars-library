@@ -3,7 +3,7 @@
 id: import.memory-beta-surak
 type: wiki-import
 title: 'Memory Beta import: Surak'
-summary: Candidate facts from Memory Beta "Surak" (revision 954184), no matching record yet.
+summary: Candidate facts from Memory Beta "Surak" (revision 954184), matched to person.surak.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Surak
   revision_id: 954184
   source: source.memory-beta-surak
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.surak
+  match: source-link
+  state: merged
+  target: person.surak
   era:
     from: 2137
     to: 2293
@@ -76,9 +75,16 @@ data:
     raw: a nephew
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.romulan-star-empire
+    - org.vulcan-high-command
     - org.vulcan-science-academy
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - planet.vulcan
+    - species.borg
     - species.human
+    - species.vger
     - species.vulcan
     unresolved:
     - Century
@@ -88,7 +94,6 @@ data:
     - Surrel
     - Computer scientist
     - Philosopher
-    - Vulcan (planet)
     - The Way of Kolinahr
     - Time of Awakening
     - Da'Nikhirch
@@ -149,7 +154,6 @@ data:
     - Karatek
     - Vulcan Space Initiative
     - Sleeper ship
-    - Vulcan High Command
     - Te-Vikram Brotherhood
     - Surak's Reforms
     - Warrantors of Peace
@@ -163,12 +167,9 @@ data:
     - Katra
     - Syrran
     - Syrrannites
-    - Jonathan Archer
     - T'Pau
     - Kolinahr master
     - Earth-Romulan War
-    - Romulan Star Empire
-    - Coalition of Planets
     - Hall of Ancient Thought
     - Skamandros
     - Suraktic Method
@@ -181,8 +182,6 @@ data:
     - Skon
     - Federation Standard
     - First contact
-    - V'Ger
-    - Borg
     - T'Karik
     - Sessinek
     - Scrolls of Surak

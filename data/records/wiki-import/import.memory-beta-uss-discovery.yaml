@@ -3,7 +3,7 @@
 id: import.memory-beta-uss-discovery
 type: wiki-import
 title: 'Memory Beta import: USS Discovery'
-summary: Candidate facts from Memory Beta "USS Discovery" (revision 983082), no matching record yet.
+summary: Candidate facts from Memory Beta "USS Discovery" (revision 983082), matched to ship.uss-discovery.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: USS Discovery
   revision_id: 983082
   source: source.memory-beta-uss-discovery
-  match: none
-  state: pending
-  proposed_type: ship
-  proposed_id: ship.uss-discovery
+  match: source-link
+  state: merged
+  target: ship.uss-discovery
   era:
     from: 2256
     to: 2410
@@ -59,21 +58,28 @@ data:
     - award.medal-of-honor
     - event.klingon-war
     - org.starfleet
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.lrell
     - person.michael-burnham
+    - person.paul-stamets
+    - person.q
+    - person.sarek
+    - person.saru
+    - person.sylvia-tilly
+    - planet.earth
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - species.klingon
     unresolved:
-    - Federation
-    - Saru
     - Starship
     - Science vessel
     - Century
     - San Francisco Fleet Yards
     - CO
     - Captain
-    - Starfleet Command
     - Mirror universe
-    - United Federation of Planets
     - Klingon Empire
     - May
     - Faster-than-light
@@ -81,9 +87,7 @@ data:
     - Fungus
     - Prototaxites stellaviatori
     - Lieutenant
-    - Paul Stamets
     - Cadet
-    - Sylvia Tilly
     - November
     - Year
     - Prison
@@ -95,7 +99,6 @@ data:
     - Corvan II
     - Mining
     - Colony
-    - Klingon
     - Attack on Corvan II
     - Commander
     - Harry Mudd
@@ -106,11 +109,7 @@ data:
     - Pahvan
     - Prime universe
     - Emperor of the Terran Empire
-    - Qo'noS
-    - L'Rell
-    - Earth
     - Ambassador
-    - Sarek
     - Priority one
     - Jett Reno
     - New Eden
@@ -123,7 +122,6 @@ data:
     - Earth Spacedock
     - Shipyard
     - Temporal Anomaly crisis
-    - Q
     - Saturn
     - Katrina Cornwell (alternates)
     - Alcor IV

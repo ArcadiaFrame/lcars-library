@@ -20,7 +20,7 @@ data:
   page: Starfleet Citation for Conspicuous Gallantry
   revision_id: 3499448
   source: source.memory-alpha-starfleet-citation-for-conspicuous-gallantry
-  match: title
+  match: source-link
   state: pending
   target: award.starfleet-citation-for-conspicuous-gallantry
   era:
@@ -33,11 +33,12 @@ data:
     resolved:
     - org.starfleet
     - person.james-t-kirk
+    - person.una-chin-riley
     - ship.enterprise-ncc-1701
+    - species.romulan
     unresolved:
     - Award
     - Rose Harper
-    - Una Chin-Riley
     - Personnel file
     - Captain
     - Court martial
@@ -50,7 +51,6 @@ data:
     - Simulation
     - Stardate
     - Praetor Campaign
-    - Romulan
     - Gamma Hydra sector
     - Quarters
     - Okudagram

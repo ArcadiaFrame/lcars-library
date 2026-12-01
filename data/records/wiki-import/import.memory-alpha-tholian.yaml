@@ -3,7 +3,7 @@
 id: import.memory-alpha-tholian
 type: wiki-import
 title: 'Memory Alpha import: Tholian'
-summary: Candidate facts from Memory Alpha "Tholian" (revision 3514823), no matching record yet.
+summary: Candidate facts from Memory Alpha "Tholian" (revision 3514823), matched to species.tholian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Tholian
   revision_id: 3514823
   source: source.memory-alpha-tholian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.tholian
+  match: source-link
+  state: merged
+  target: species.tholian
   era:
     from: 2155
     to: 2381
@@ -43,10 +42,23 @@ data:
     raw: Alpha Quadrant
   links:
     resolved:
+    - org.romulan-star-empire
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
     - person.james-t-kirk
+    - person.laan-noonien-singh
     - person.spock
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.bajoran
+    - species.borg
+    - species.cardassian
     - species.human
+    - species.klingon
+    - species.orion
+    - species.romulan
     - species.vulcan
     unresolved:
     - Mirror universe
@@ -69,9 +81,6 @@ data:
     - Colony
     - Star Fleet Medical Reference Manual
     - Tholian Assembly
-    - Vulcan High Command
-    - United Federation of Planets
-    - United Earth
     - Starship
     - Combat cruiser
     - Tal'Kir
@@ -82,11 +91,8 @@ data:
     - Thira Sidhu
     - Starbase 28
     - Cadet
-    - La'An Noonien-Singh
     - Kerkhovian serum
     - War
-    - Klingon
-    - Orion
     - Gorn Hegemony
     - Puppet master
     - Tri-cobalt warhead
@@ -95,7 +101,6 @@ data:
     - Interphasic rift
     - Universe
     - Distress call
-    - Federation
     - Interphase
     - Landing party
     - First Officer
@@ -113,9 +118,6 @@ data:
     - Tactical advisor
     - Starbase Montgomery
     - Leyton
-    - Romulan
-    - Cardassian
-    - Borg
     - Simulation
     - William T. Riker
     - Blind spot
@@ -124,19 +126,16 @@ data:
     - Klingon Civil War
     - Tholian Republic
     - Tholian silk
-    - Bajoran
     - Razka Karn
     - Badlands
     - Tholian observer 001
     - Antwerp Conference
-    - Earth
     - Dominion
     - Non-aggression pact
     - Dominion War
     - Senator
     - Tal'aura
     - Tholian ambassador 002
-    - Romulan Star Empire
     - Romulan Senate chamber
     - Assassination
     - Romulan Senate
@@ -218,7 +217,6 @@ data:
     - Dyson sphere
     - A Singular Destiny
     - Star Trek Online
-    - Terran Empire
     - Klingon Defense Force
     - Azure Nebula
     - Federation-Klingon War (alternate timeline)

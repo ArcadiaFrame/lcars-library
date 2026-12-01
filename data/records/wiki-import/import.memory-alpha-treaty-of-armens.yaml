@@ -27,10 +27,10 @@ data:
     to: 2366
   links:
     resolved:
+    - org.united-federation-of-planets
     - species.human
     unresolved:
     - Sheliak Corporate
-    - United Federation of Planets
     - Class H
     - Planet
     - Sheliak

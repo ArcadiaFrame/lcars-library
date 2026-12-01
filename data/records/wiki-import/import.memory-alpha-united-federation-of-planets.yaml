@@ -3,8 +3,7 @@
 id: import.memory-alpha-united-federation-of-planets
 type: wiki-import
 title: 'Memory Alpha import: United Federation of Planets'
-summary: Candidate facts from Memory Alpha "United Federation of Planets" (revision 3524016), no matching record
-  yet.
+summary: Candidate facts from Memory Alpha "United Federation of Planets" (revision 3524016), matched to org.united-federation-of-planets.
 tags:
   status: canon
   sources:
@@ -20,10 +19,9 @@ data:
   page: United Federation of Planets
   revision_id: 3524016
   source: source.memory-alpha-united-federation-of-planets
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.united-federation-of-planets
+  match: source-link
+  state: merged
+  target: org.united-federation-of-planets
   era:
     from: 2156
     to: 2387
@@ -47,30 +45,45 @@ data:
   links:
     resolved:
     - event.klingon-war
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-earth
     - person.james-t-kirk
+    - person.jonathan-archer
+    - person.q
+    - planet.andoria
+    - planet.betazed
+    - planet.earth
+    - planet.qonos
+    - planet.vulcan
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.bajoran
+    - species.borg
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
     - species.tellarite
+    - species.tholian
     - species.vulcan
     unresolved:
-    - United Earth
     - Andorian Empire
     - Tellar
     - Alpha Quadrant
     - Beta Quadrant
     - Orion Arm
-    - Milky Way Galaxy
     - Paris
-    - Earth
     - San Francisco
     - Federation Headquarters
-    - Betazed
     - President of the United Federation of Planets
-    - Federation Council
     - Federation Supreme Court
     - Federation members
     - Starfleet Tactical
@@ -88,7 +101,6 @@ data:
     - Space
     - Light year
     - Klingon Empire
-    - Romulan Star Empire
     - Captain
     - Military
     - Humanitarian
@@ -103,31 +115,25 @@ data:
     - Denobulan
     - Rigelian
     - Coridanite
-    - Coalition of Planets
     - Earth-Romulan War
     - Michael Sussman
     - Brannon Braga
     - Ithenite
     - Canon
     - 'Star Trek: The Official Starships Collection'
-    - Romulan Empire
     - Organian
     - Khitomer Conference
     - Khitomer Accords
-    - Cardassian
     - Talarian
-    - Tholian
     - Tzenkethi
     - Alternate timeline
     - Temporal rift
     - Federation-Klingon War (alternate timeline)
-    - Borg
     - Dominion
     - Gamma Quadrant
     - Dominion War
     - Breen
     - Federation Alliance
-    - Klingon
     - Benzar
     - Starfleet Headquarters
     - Praetor
@@ -140,11 +146,9 @@ data:
     - Sphere-Builder
     - Charles Vance
     - Commander in chief
-    - Starfleet Command
     - Temporal Cold War
     - Temporal War
     - Dilithium
-    - Ni'Var
     - SB-19
     - The Burn
     - Warp core breach
@@ -152,8 +156,6 @@ data:
     - Theta Zeta
     - Klingon diaspora
     - Faan Alpha
-    - Qo'noS
-    - Federation space
     - Galactic core
     - VOY Season 7
     - :File:USS Voyager flight path, Rhode Island.jpg
@@ -161,7 +163,6 @@ data:
     - Health and safety inspection
     - Prime Directive
     - Romulan ale
-    - Andoria
     - Ferenginar
     - Bajor
     - Dark Matter Anomaly
@@ -216,7 +217,6 @@ data:
     - Faster-than-light
     - Ardana
     - Troglyte
-    - Bajoran
     - First Minister
     - Shakaar Edon
     - Dorvan V
@@ -237,14 +237,12 @@ data:
     - Capitalism
     - New World Economy
     - Tom Paris
-    - Q
     - Auction
     - Vash
     - Quark's
     - Deep Space 9
     - Commerce
     - Ethics
-    - Ferengi
     - Death camp
     - Mara
     - Kang
@@ -257,3 +255,23 @@ data:
     - Battle of the Omarion Nebula
     - Obsidian Order
     - Tal Shiar
+    - Changeling
+    - Colonel
+    - Dominion cold war
+    - Weyoun 4
+    - Dust
+    - Cardassian Union
+    - Dukat
+    - Vigilance
+    - Female Changeling
+    - Lokai
+    - Cheron native
+    - Cheron
+    - Federation shuttlecraft
+    - Starbase 4
+    - Starship
+    - Kesprytt III
+    - Bajoran Provisional Government
+    - First Battle of Deep Space 9
+    - Quark
+    - Root beer

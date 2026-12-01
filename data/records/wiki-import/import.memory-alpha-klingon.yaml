@@ -3,7 +3,7 @@
 id: import.memory-alpha-klingon
 type: wiki-import
 title: 'Memory Alpha import: Klingon'
-summary: Candidate facts from Memory Alpha "Klingon" (revision 3519861), no matching record yet.
+summary: Candidate facts from Memory Alpha "Klingon" (revision 3519861), matched to species.klingon.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Klingon
   revision_id: 3519861
   source: source.memory-alpha-klingon
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.klingon
+  match: source-link
+  state: merged
+  target: species.klingon
   era:
     from: 2152
     to: 2376
@@ -39,6 +38,8 @@ data:
   - id: ma-planet
     claim: The Klingon homeworld is Qo'noS, Qo'noS system.
     from: infobox:planet
+    field: /homeworld
+    value: planet.qonos
     raw: Qo'noS, Qo'noS system
   - id: ma-type
     claim: 'Klingon: Humanoid.'
@@ -53,18 +54,37 @@ data:
   links:
     resolved:
     - event.battle-of-the-binary-stars
+    - org.romulan-star-empire
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - person.lrell
+    - person.montgomery-scott
+    - person.phlox
     - person.spock
+    - person.tkuvma
+    - planet.boreth
+    - planet.earth
+    - planet.qonos
+    - region.milky-way-galaxy
+    - ship.sarcophagus
+    - species.borg
+    - species.cardassian
+    - species.ferengi
+    - species.gorn
     - species.human
+    - species.orion
+    - species.romulan
+    - species.vger
     - species.vulcan
     unresolved:
     - Antaak
     - K'Vagh
     - Humanoid
     - Klingonese
-    - Qo'noS
     - Qo'noS system
     - Beta Quadrant
     - Bu'kaH
@@ -74,7 +94,6 @@ data:
     - Planet
     - Class M
     - Major power
-    - Milky Way Galaxy
     - Honor
     - Culture
     - Military
@@ -87,22 +106,17 @@ data:
     - Klingon Empire
     - Molor
     - Data
-    - Earth
     - Year of Kahless
-    - Federation
     - First contact
     - Broken Bow Incident
     - Augment
     - Levodian flu
     - Klingon augment virus
     - Scientist
-    - Phlox
     - Captain
-    - Jonathan Archer
     - Kang
     - Koloth
     - Kor
-    - T'Kuvma
     - Battle of Donatu V
     - Sherman's Planet
     - Great House
@@ -113,8 +127,6 @@ data:
     - Federation-Klingon War (2372-73)
     - Dominion
     - 'Star Trek: Starfleet Academy (game)'
-    - Romulan
-    - Romulan Star Empire
     - Colony
     - Khitomer Massacre
     - Klingon Civil War
@@ -123,8 +135,6 @@ data:
     - Faan Alpha
     - Battle of Faan Alpha
     - Mirror universe
-    - Terran Empire
-    - Cardassian
     - Klingon-Cardassian Alliance
     - Lightning
     - Mining vessel
@@ -187,7 +197,6 @@ data:
     - Toilet
     - Michael Okuda
     - Audio commentary
-    - Montgomery Scott
     - Eye
     - Worf
     - Blood
@@ -223,7 +232,6 @@ data:
     - The Doctor
     - Klingon High Council
     - Emperor
-    - L'Rell
     - Dennas
     - Azetbur
     - Discommendation
@@ -237,7 +245,6 @@ data:
     - Darsek
     - Ricardo Delgado
     - Deep Space 9
-    - Ferengi
     - Promenade
     - 'The Making of Star Trek: Deep Space Nine'
     - Klingon religion
@@ -260,3 +267,17 @@ data:
     - Kahless
     - Sword of Kahless
     - Conquest
+    - Obel Wochak
+    - Charity
+    - Science
+    - Education
+    - Biology
+    - University
+    - Healer
+    - Metagenics
+    - Interspecies Medical Exchange
+    - Klaang
+    - Medicine
+    - Ventaxian
+    - Ventax II
+    - Science officer

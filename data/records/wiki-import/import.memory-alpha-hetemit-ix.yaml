@@ -3,7 +3,7 @@
 id: import.memory-alpha-hetemit-ix
 type: wiki-import
 title: 'Memory Alpha import: Hetemit IX'
-summary: Candidate facts from Memory Alpha "Hetemit IX" (revision 3522781), no matching record yet.
+summary: Candidate facts from Memory Alpha "Hetemit IX" (revision 3522781), matched to planet.hetemit-ix.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Hetemit IX
   revision_id: 3522781
   source: source.memory-alpha-hetemit-ix
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.hetemit-ix
+  match: source-link
+  state: merged
+  target: planet.hetemit-ix
   era:
     from: 2259
     to: 2259
@@ -30,7 +29,15 @@ data:
   - id: ma-location
     claim: 'Hetemit IX location: Hetemit system; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Hetemit system; Alpha Quadrant
     raw: Hetemit system; Alpha Quadrant
+  - id: ma-class
+    claim: 'Hetemit IX: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
   - id: ma-status
     claim: 'Hetemit IX: Habitable (as of 3196).'
     from: infobox:status
@@ -38,9 +45,12 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.spock
+    - person.una-chin-riley
     - ship.enterprise-ncc-1701
+    - species.illyrian
     unresolved:
     - Class M
     - Planet
@@ -74,9 +84,7 @@ data:
     - Surface temperature
     - Degree
     - Celsius
-    - Illyrian
     - Colony
-    - Federation
     - Genetic engineering
     - Population
     - Light virus
@@ -87,7 +95,6 @@ data:
     - Plasma
     - Away team
     - Lieutenant Commander
-    - Una Chin-Riley
     - Captain
     - Lieutenant
     - Neera Ketoul

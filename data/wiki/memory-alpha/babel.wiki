@@ -1,0 +1,88 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Babel", revision 3515739. https://memory-alpha.fandom.com/wiki/Babel?oldid=3515739
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{multiple}}
+{{ep disambiguation|DS9}}
+{{sidebar planet
+| name            = Babel
+| image           = Romulan Neutral Zone star chart, 2259.png
+| type            = [[Planet]]
+| location        = [[Wolf 424]]<br>[[Unnamed Alpha and Beta Quadrant sectors#Sector containing Babel|Unnamed sector]]<br> [[Beta Quadrant]]<br>~14 [[light year]]s from [[Sol]]
+| affiliation     = [[United Earth]]<br>{{Federation}} {{Small|([[3196]])}}
+| status          = Habitable
+| datestatus      = 3196
+}}
+
+'''Babel''' was the [[code name]] for an [[inhabited planets|inhabited]] neutral [[planet]] in the [[Wolf 424]] [[star system|system]].   Found in a [[Unnamed Alpha and Beta Quadrant sectors#Sector containing Babel|sector]] of the [[Beta Quadrant]], the planet was used by [[United Earth]], and later the {{Federation}}, as a venue for conferences, which were mediated in council chambers. ({{TOS|Journey to Babel}}; {{TAS|The Counter-Clock Incident}}; {{ENT|Babel One}})
+
+== History ==
+The planet was planned to host negotiations to settle trade disputes between the [[Andorian]]s and the [[Tellarite]]s and mediated by [[Starfleet]] on behalf of United Earth in [[2154]]. However, the meeting was postponed due to [[Babel Crisis|tensions between the two powers]] caused by a raiding [[Romulan]] [[Romulan drone ship|scout vessel]] in the area. ({{ENT|Babel One|United}})
+
+In [[2267]], on [[stardate]] 3850.3, the [[Babel Conference]] considered [[Coridan]]'s admission to the Federation. Two things came of this conference: the [[Babel Resolutions]] and Coridan's admission to the Federation. ({{TOS|Journey to Babel}}; {{TAS|The Pirates of Orion}}; {{TNG|Sarek}})
+
+In [[2270]], the {{USS|Enterprise|NCC-1701}} transported [[Commodore]] [[Robert April]] and his [[wife]] [[Sarah April|Sarah]] to Babel, where [[ambassador]]s from all [[Federation members|Federation worlds]] had converged to honor April as he had reached his [[mandatory retirement]] age. ({{TAS|The Counter-Clock Incident}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this system was within the enclosed region. ({{SA|300th Night|Rubincon}})
+
+== Stellar cartography ==
+Babel was approximately 14 [[light year]]s from [[Sol]].
+
+Relative to [[Tellar Prime]], Babel was located on the far side of [[Andorian Empire|Andorian space]]. ({{ENT|Babel One}})
+
+In the [[2150s]], this planet's position was labeled on an [[United Earth]] [[star chart]] which was displayed in several crew and guest [[quarters]] aboard the {{NX|Enterprise}}. ({{S|ENT}}, ''set decoration'')
+
+In [[2259]], the location of this planet was labeled on a [[stellar cartography]] chart that was seen on the {{USS|Enterprise|NCC-1701}}'s [[ready room]] [[viewscreen]]. This planet's symbol had a {{Dis|blue|color}} [[color]], indicating that it was affiliated with the {{Federation}}. ({{SNW|Strange New Worlds|Spock Amok|A Quality of Mercy}})
+
+In [[2262]], the location of Babel was displayed on a star chart showing the [[trajectory]] of an enemy vessel that had previously attacked the planet [[Vaardan]]. ({{SNW|Orders of Magnitude}})
+
+In [[2293]], the [[location]] of Babel in the [[Milky Way Galaxy]] was labeled in the [[star chart]] ''The Explored Galaxy'', which was on display in [[James T. Kirk]]'s [[quarters]] aboard the {{USS|Enterprise|NCC-1701-A|-A}}. ({{Film|6}}, ''[[okudagram]]'')
+
+On [[stardate]] 1292.4, the location of this planetoid was labeled in a chart used during a [[Section 31]] {{Dis|Alpha Team|Section 31}} [[briefing]]. ({{Film|14}})
+
+In [[2365]], the location of Babel was labeled in a Subspace Comm Net Ops star chart, which was seen in the [[courtroom]] on [[Starbase 173]]. This planet was connected to the [[Sol system]] and [[Kling]] by subspace lines. ({{TNG|The Measure Of A Man}})
+
+{{Bginfo|In August 2024, an annotated computer paste-up of this star chart was put up for auction in the Entertainment Memorabiliia Live Auction: Los Angeles Summer 2024 by Propstore Auction. {{EL|propstoreauction.com/lot-details/index/catalog/397/lot/139465?url{{=}}%2Fauctions%2Fcatalog%2Fid%2F397%3Fpage%3D5%26view%3Dgrid%26catm%3Dany%26order%3Dorder_num%26xclosed%3Dyes%26featured%3Dno%26key%3Dthe%2Bnext%2Bgeneration}}}}
+
+In [[2367]], the location of Babel was labeled on a [[tactical situation monitor]] in [[Captain]] [[Benjamin Maxwell]]'s [[ready room]] on the {{USS|Phoenix}}. ({{TNG|The Wounded}}, ''[[:de:Bild:Taktisches Statusdisplay.svg|okudagram]]'')
+
+''In [[2366]], in an [[alternate timeline]], during the {{Dis|Federation-Klingon War|alternate timeline}}, Babel's position was labeled on a tactical situation monitor on the [[bridge]] and in the [[ready room]] of the {{USS|Enterprise|NCC-1701-D|-D}}.'' ({{TNG|Yesterday's Enterprise}}, ''[[okudagram]]'')
+
+The planet's location was labeled in a [[Federation star charts#Commander-in-Chief's office, 2399|Federation star chart]] that was in [[Fleet Admiral]] [[Kirsten Clancy]]'s [[office]] at [[Starfleet Headquarters]] in [[2399]] and on the [[bridge]] of the {{USS|Titan|NCC-80102-A|-A}} in [[2401]]. Babel was in or near to [[Federation space]]. ({{PIC|Maps and Legends|The Next Generation|Disengage}})
+
+In 2401, the location of Babel was labeled on a star chart that was seen on the {{USS|Stargazer|NCC-82893}}'s [[bridge]] [[viewscreen]]. The chart was used to show the location of the combined Starfleet-Borg armada and where it needed to go to face a galactic-level threat. ({{PIC|Farewell}})
+
+Later that year, Babel's position was labeled on a [[star chart]] used by [[Captain]] [[William T. Riker]] during his attempt at finding the last known location of the {{SS|Eleos XII}}. ({{PIC|The Next Generation}})
+
+In [[3196]], this planet's position was labeled on a Federation star chart which was displayed on the [[main viewscreen]] of the {{USS|Athena}} [[bridge]]. ({{SA|Ko'Zeine}})
+
+In [[3196]], during the [[Omega-47]] crisis, the location of Babel (Wolf 424) was depicted on star charts and readouts used across several locations on the {{USS|Athena}} to locate, monitor, and respond to the Omega-47 mines laid by the Venari Ral. ({{SA|300th Night|Rubincon}})
+
+<gallery>
+File: United Earth star chart.jpg|The location of Babel on a United Earth star chart (2154)
+File:The Explored Galaxy.jpg|The location of Babel on "The Explored Galaxy" star chart
+File:Benjamin Maxwells tactical monitor.jpg|The location of Babel on a tactical situation monitor
+</gallery>
+
+== Appendices ==
+=== Background information ===
+Babel was described as a [[planetoid]] in its first mention in "Journey to Babel", but as a planet in "The Counter-Clock Incident" and "Babel One". [[StarTrek.com]] described Babel as a [[rogue planet]]. ''{{StarTrek.com|bl=1|archivedate=20230000000000|database_article/babel}}''
+
+Information on Babel was derived from the episodes, the [[reference work]]s ''[[Star Trek: Star Charts]]'' and ''[[Stellar Cartography: The Starfleet Reference Library]]'', and real-world sources. The reference works were used extensively in the creation of [[star chart]]s seen in {{S|DIS}}, {{S|PIC}}, {{S|SNW}}, {{S|PRO}}, {{S|LD}}, and {{S|SA}}. The real-world information added to the article was current as of 2026.
+
+The star chart seen in the series {{S|ENT}} made its first appearance in [[Crewman]] {{Dis|Daniels|Crewman}} quarters in {{E|Cold Front}}. It was also seen in several other episodes of the series, from [[2151]] to [[2154]]. (''For more information, see [[Federation star charts#United Earth Alpha/Beta star chart]]'')
+
+The current location of Babel in the Beta Quadrant was based on the most recent star charts seen in {{S|SNW}} and {{Film|14}}.
+
+=== Apocrypha ===
+In the ''[[Star Trek Maps]]'' (p. 24 and chart D), Babel was located in the Wolf 424 system. The Babel planetoid had three small [[moon]]s called Zion, Ba, and Ruim. Babel had a [[diameter]] of 4,200 [[kilometer]]s and orbited a [[red dwarf]] star.  [[FASA]]'s ''[[The Federation]]'' sourcebook identified Babel as the [[twelfth planets|twelfth]] planet in the Wolf 424 system.
+
+=== External links ===
+* {{Mbeta}}
+* {{Wikipedia|Wolf 424}}
+
+[[de:Babel (Planetoid)]]
+[[es:Babel (planeta)]]
+[[fr:Babel]]
+[[nl:Babel]]
+[[Category:Planets]]

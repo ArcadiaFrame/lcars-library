@@ -3,7 +3,7 @@
 id: import.memory-beta-delta-vega-i
 type: wiki-import
 title: 'Memory Beta import: Delta Vega I'
-summary: Candidate facts from Memory Beta "Delta Vega I" (revision 852805), no matching record yet.
+summary: Candidate facts from Memory Beta "Delta Vega I" (revision 852805), matched to planet.delta-vega-i.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Delta Vega I
   revision_id: 852805
   source: source.memory-beta-delta-vega-i
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.delta-vega-i
+  match: source-link
+  state: merged
+  target: planet.delta-vega-i
   era:
     from: 2249
     to: 2387
@@ -33,18 +32,36 @@ data:
   - id: mb-location
     claim: 'Delta Vega I location: Delta Vega system, Delta Vega sector, the galaxy''s Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Delta Vega system, Delta Vega sector, the galaxy's Alpha Quadrant
     raw: Delta Vega system, Delta Vega sector, the galaxy's Alpha Quadrant
+  - id: mb-classification
+    claim: 'Delta Vega I: class class M or class G geocrystalline/class FDelta Vega is described as a class M planet
+      in The Star Trek Encyclopedia, Star Trek Fact Files and Captain''s Glory. The and The Worlds of the Federation,
+      however, describe it as a class F planet. The more recent Star Charts make it a class G geocrystalline p.'
+    from: infobox:classification
+    field: /class
+    value: class M or class G geocrystalline/class FDelta Vega is descr
+    raw: class M or class G geocrystalline/class FDelta Vega is described as a class M planet in The Star Trek Encyclopedia,
+      Star Trek Fact Files and Captain's Glory. The and The Worlds of the Federation, however, describe it as a
+      class F planet. The more recent Star Charts make it a class G geocrystalline p
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
+    - org.united-federation-of-planets
     - person.elizabeth-dehner
     - person.gary-mitchell
     - person.james-t-kirk
     - person.lee-kelso
     - person.mark-piper
+    - planet.earth
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
     - ship.farragut
     - species.human
+    - species.romulan
     unresolved:
     - Class M planet
     - Class G geocrystalline planet
@@ -60,15 +77,11 @@ data:
     - Class N pelagic planet
     - Class O planet
     - Class P planet
-    - United Federation of Planets
     - Delta Vega system
     - Delta Vega sector
-    - The galaxy
     - Alpha Quadrant
     - Planet
     - Galaxy
-    - Galactic barrier
-    - Federation
     - Mineral Processing Facility DSE-Grissom
     - Kelvin timeline
     - Galactic core
@@ -80,7 +93,6 @@ data:
     - Taurus Reach
     - Starbase 33
     - The Fire and the Rose
-    - Earth
     - Lifeform
     - Atmosphere
     - Crystal
@@ -131,9 +143,7 @@ data:
     - Gambit
     - Lucas Bishop
     - Gateways Crisis
-    - Romulan
     - Iconian gateway
-    - Romulan Star Empire
     - Field
     - Miner
     - Romulus

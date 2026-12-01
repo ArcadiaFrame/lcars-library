@@ -3,7 +3,7 @@
 id: import.memory-beta-soval
 type: wiki-import
 title: 'Memory Beta import: Soval'
-summary: Candidate facts from Memory Beta "Soval" (revision 954897), no matching record yet.
+summary: Candidate facts from Memory Beta "Soval" (revision 954897), matched to person.soval.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Soval
   revision_id: 954897
   source: source.memory-beta-soval
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.soval
+  match: source-link
+  state: merged
+  target: person.soval
   era:
     from: 2032
     to: 2281
@@ -53,6 +52,10 @@ data:
   - id: mb-affiliation
     claim: Soval is affiliated with Confederacy of Vulcan, Coalition of Planets,. United Federation of Planets..
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.coalition-of-planets
+    - org.united-federation-of-planets
     raw: Confederacy of Vulcan, Coalition of Planets,. United Federation of Planets.
   - id: mb-occupation
     claim: 'Soval''s occupation: diplomat, politician.'
@@ -62,23 +65,32 @@ data:
     raw: diplomat, politician
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
+    - person.charles-tucker-iii
+    - person.jonathan-archer
+    - person.tpol
+    - planet.earth
+    - planet.qonos
+    - ship.enterprise-nx-01
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
+    - species.xindi
     - system.sol
     unresolved:
     - Confederacy of Vulcan
-    - Coalition of Planets
-    - United Federation of Planets
     - Diplomat
     - Politician
     - Federation Commissioner of Foreign Affairs
     - Vulcan Ambassador to United Earth
     - Foreign Minister of the Confederacy of Vulcan
-    - United Earth
     - Vulcan Foreign Minister
     - Articles of the Federation
-    - Earth
     - Year
     - Timeline
     - T'lingShar
@@ -88,24 +100,17 @@ data:
     - Paan Mokar
     - Andorian Empire
     - Territorial Compromise
-    - Vulcan High Command
     - Ambassador
     - Vulcan Compound
     - Sausalito
     - Vulcan-Romulan War
-    - Romulan
     - Warp 5 Project
     - Henry Archer
-    - Jonathan Archer
-    - Klingon
     - Shuttlecraft
     - Broken Bow (town)
     - Oklahoma
-    - Enterprise (NX-01)
     - Klingon Empire
     - Klaang
-    - Qo'noS
-    - T'Pol
     - United Earth Starfleet Command
     - February
     - Paraagan colony
@@ -114,7 +119,6 @@ data:
     - Hravishran th'Zoarhi
     - Muroc
     - Andorian ale
-    - Xindi
     - March
     - Suliban Cabal
     - Fer'at
@@ -132,7 +136,6 @@ data:
     - Stel
     - Administrator of the Vulcan High Command
     - V'Las
-    - Charles Tucker III
     - Battle of Andoria
     - Kir'Shara
     - ShiKahr
@@ -186,3 +189,11 @@ data:
     - USS Soval
     - D'Kyr class
     - Soval class
+  conflicts:
+  - field: /affiliations
+    ours:
+    - org.vulcan-high-command
+    theirs:
+    - org.coalition-of-planets
+    - org.united-federation-of-planets
+    note: 'mb-affiliation vs record data: wiki adds org.coalition-of-planets, org.united-federation-of-planets'

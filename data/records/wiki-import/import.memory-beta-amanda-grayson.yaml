@@ -3,7 +3,7 @@
 id: import.memory-beta-amanda-grayson
 type: wiki-import
 title: 'Memory Beta import: Amanda Grayson'
-summary: Candidate facts from Memory Beta "Amanda Grayson" (revision 962754), no matching record yet.
+summary: Candidate facts from Memory Beta "Amanda Grayson" (revision 962754), matched to person.amanda-grayson.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Amanda Grayson
   revision_id: 962754
   source: source.memory-beta-amanda-grayson
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.amanda-grayson
+  match: source-link
+  state: merged
+  target: person.amanda-grayson
   era:
     from: 2200
     to: 2311
@@ -60,6 +59,9 @@ data:
   - id: mb-affiliation
     claim: Amanda Grayson is affiliated with Federation.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: Federation
   - id: mb-occupation
     claim: 'Amanda Grayson''s occupation: school teacher.'
@@ -84,6 +86,9 @@ data:
     from: infobox:other relatives
     raw: Zar (grandson); Lester (nephews); Jeremy Grayson, Dora Grayson (ancestors)
   candidate_relations:
+  - type: married
+    target: person.sarek
+    note: 'wiki spouse(s): Sarek'
   - type: parent-of
     target: person.spock
     note: 'wiki children: Spock (son); Michael Burnham (Foster child)'
@@ -92,35 +97,41 @@ data:
     note: 'wiki children: Spock (son); Michael Burnham (Foster child)'
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
     - person.james-t-kirk
     - person.michael-burnham
+    - person.sarek
     - person.spock
+    - person.tpol
+    - planet.doctari-alpha
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - ship.enterprise-nx-01
+    - ship.uss-discovery
     - species.human
+    - species.klingon
+    - species.orion
     - species.vulcan
     unresolved:
     - Seattle
     - Washington
     - USA
-    - Earth
-    - Federation
     - Doris Grayson
-    - Sarek
     - Zar
     - Lester
     - Jeremy Grayson
     - Dora Grayson
     - Aaron Stemple
-    - Klingon
     - Assassin
     - Mark Lenard
     - Ambassador
     - ShiKahr
     - Sorel
     - Daniel Corrigan
-    - Doctari Alpha
     - Alice in Wonderland
     - The Vulcan Academy Murders
     - English language
@@ -134,7 +145,6 @@ data:
     - Babel Conferences
     - T-negative
     - Blood
-    - Orion
     - Sickbay
     - Katra
     - Genesis Planet
@@ -148,15 +158,10 @@ data:
     - Paris
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - Berkeley University
-    - T'Pol
-    - Enterprise (NX-01)
     - Shuttlecraft
     - Lunaport
     - Kahs-wan
     - Tasmeen
     - Star Trek (2009)
     - Kolinahr
-    - USS Discovery

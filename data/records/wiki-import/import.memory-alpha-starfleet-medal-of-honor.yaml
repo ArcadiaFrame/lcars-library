@@ -19,7 +19,7 @@ data:
   page: Starfleet Medal of Honor
   revision_id: 3237468
   source: source.memory-alpha-starfleet-medal-of-honor
-  match: title
+  match: wiki-title
   state: pending
   target: award.medal-of-honor
   era:
@@ -30,21 +30,23 @@ data:
   links:
     resolved:
     - org.starfleet
+    - person.airiam
     - person.james-t-kirk
     - person.michael-burnham
+    - person.paul-stamets
+    - person.saru
+    - person.sylvia-tilly
+    - ship.uss-discovery
+    - species.romulan
     unresolved:
     - Medal
     - Acting captain
     - Commander
-    - Saru
     - Kelpien
     - Ensign
-    - Sylvia Tilly
     - Lieutenant Commander
-    - Paul Stamets
     - Doctor
     - Hugh Culber
-    - Airiam
     - Lieutenant junior grade
     - Joann Owosekun
     - Lieutenant
@@ -66,12 +68,10 @@ data:
     - Holodeck simulation
     - Stardate
     - Praetor Campaign
-    - Romulan
     - Gamma Hydra sector
     - Personnel file
     - Quarters
     - Okudagram
     - Federation Citation of Honor
     - Fr:Médaille d'honneur de Starfleet
-    - USS Discovery
     - USS Titan (NCC-80102)

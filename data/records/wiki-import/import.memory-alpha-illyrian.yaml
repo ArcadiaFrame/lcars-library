@@ -3,7 +3,7 @@
 id: import.memory-alpha-illyrian
 type: wiki-import
 title: 'Memory Alpha import: Illyrian'
-summary: Candidate facts from Memory Alpha "Illyrian" (revision 3470546), no matching record yet.
+summary: Candidate facts from Memory Alpha "Illyrian" (revision 3470546), matched to species.illyrian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Illyrian
   revision_id: 3470546
   source: source.memory-alpha-illyrian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.illyrian
+  match: source-link
+  state: merged
+  target: species.illyrian
   era:
     from: 2154
     to: 2154
@@ -45,15 +44,22 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.jonathan-archer
+    - person.laan-noonien-singh
+    - person.marie-batel
+    - person.una-chin-riley
+    - planet.earth
+    - planet.hetemit-ix
+    - species.gorn
     - species.human
+    - species.xindi
     unresolved:
     - Male
     - Illyrian captain 001
-    - Una Chin-Riley
     - Female
     - Humanoid
     - Beta Quadrant
-    - La'An Noonien-Singh
     - Spacefaring
     - Species
     - Settlement
@@ -61,19 +67,14 @@ data:
     - Vaultera Nebula
     - Colonies
     - Space
-    - Hetemit IX
     - Delphic Expanse
     - Battle of Azati Prime
     - Illyrian starship
     - Warp coil
-    - Earth
-    - Xindi
     - Captain
-    - Jonathan Archer
     - MACO
     - Pirate
     - Augment
-    - United Federation of Planets
     - Directive
     - Blood
     - Genetic engineering
@@ -88,8 +89,6 @@ data:
     - Infection
     - Antibodies
     - Plasma
-    - Marie Batel
-    - Gorn
     - Hatchling
     - Tanugan
     - Script

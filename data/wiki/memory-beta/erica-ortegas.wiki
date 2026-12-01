@@ -1,0 +1,97 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Erica Ortegas", revision 975955. https://memory-beta.fandom.com/wiki/Erica_Ortegas?oldid=975955
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Erica}}{{surname|Ortegas}}
+{{spoiler}}{{characterbox
+| type = fed
+| Image = erica Ortegas.jpg
+| Caption = [[Lieutenant]] '''Erica Ortegas''' at the [[helm]] in the [[year]] [[2259]].
+| Affiliation = [[Federation]], [[Starfleet]]
+| Assign = [[helmsman]], {{uSS|Enterprise|NCC-1701}}
+| Rank = [[lieutenant]]
+| Icon1 = {{iconUFP|2250s}} {{icon|Enterprise ops insignia.jpg|Starfleet assignment badge}}|Homeworld=[[Earth]]|Other Relatives=[[Luciana Ortegas]] (great-grandaunt), [[Ernesto Ortegas]] (grandfather)|Birthplace=[[Barranquilla]], [[Colombia]]|Species=[[Human]]|Gender=Female|Hair Color=Black|Born=[[2233]]|Parents=[[M. Ortegas]], [[N. Ortegas]]|Sibling(s)=[[Beto Ortegas]] (brother), [[Fabola Ortegas]]}}
+'''Erica Ortegas''' was a [[23rd century]] [[Human]] woman, an [[officer]] in [[Starfleet]]'s [[operations division]] serving as [[helmsman]] aboard the [[Federation]] [[starship]] {{uSS|Enterprise|NCC-1701}} under the [[command]] of [[Captain]] [[Christopher Pike]] in the [[year]] [[2259]]. ({{e|SNW|{{ed|Strange New Worlds}}}})
+
+==Biography==
+[[file:ortegas.jpg|thumb|left|Ortegas in 2259.]]
+Erica Ortegas was born in [[Barranquilla]], [[Colombia]] in [[2233]]. ({{e|SNW|Among the Lotus Eaters}}) 
+
+The [[gym]] at her middle school was named after [[Travis Mayweather]], someone whom she came to admire. ({{e|SNW|Those Old Scientists}})
+
+At some point, Ortegas served on the {{uSS|Parlenque}}. ({{e|SNW|Memento Mori}})
+
+Ortegas fought in the [[Federation-Klingon War of 2256-2257]], being stationed in the {{dis|Prospero|system}} system. For her service, she was recognized as a war hero even into the [[24th century]]. ({{e|SNW|Those Old Scientists|Under the Cloak of War}})
+
+By [[2259]], Ortegas was the alpha shift pilot of the USS ''Enterprise''. Her status as such meant she was not often called upon for [[away team]]s. ({{e|SNW|Among the Lotus Eaters}})
+
+When Captain Pike and [[acting first officer]] [[Spock]] beamed to an [[Illyrian]] starship, Pike left the [[command|conn]] to [[Lieutenant]] Ortegas. ({{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 2|Issue 2}}}})
+{{clear}}
+===Alternates timelines===
+In an [[alternate timeline]] beset by the [[Q Continuum]]'s [[temporal anomaly crisis]], versions of Ortegas arrived in the [[2380s]] and joined Starfleet to help [[Q]] resolve the crisis. ({{stt}} event: "Boogeyman") 
+
+In an alternate future were Captain Pike averted a major accident and remained in command of the ''Enterprise'', [[Lieutenant Commander]] Ortegas remained at the helm during the [[Battle of Icarus IV]]. She displayed distrust towards [[Vulcan]]s after [[Romulan]]s revealed themselves to be an offshoot. ({{e|SNW|A Quality of Mercy}})
+
+In a timeline where [[Khan Noonien Singh]] was killed as a child, Ortegas served aboard the UEF ''Enterprise'' under the command of {{dis|James T. Kirk|alternates}}. ({{e|SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+{{stub-sfpersonnel}}
+
+==Appendices==
+===Connections===
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+
+===Appearances and references===
+====Appearances====
+;[[2259]]
+* {{e|SNW|{{ed|Strange New Worlds}}}}
+* {{e|SNW|Children of the Comet}}
+* {{e|SNW|Ghosts of Illyria}}
+* {{e|SNW|Memento Mori}}
+* {{e|SNW|Spock Amok}}
+* {{e|SNW|Lift Us Where Suffering Cannot Reach}}
+* {{e|SNW|The Serene Squall}}
+* {{e|SNW|The Elysian Kingdom}}
+* {{e|SNW|All Those Who Wander}}
+* {{e|SNW|A Quality of Mercy}}
+* {{stt}}
+* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 1|Issue 1}}}}
+* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 2|Issue 2}}}}
+* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 3|Issue 3}}}}
+* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 4|Issue 4}}}}
+* {{e|SNW|The Broken Circle}}
+* {{e|SNW|Ad Astra per Aspera}}
+* {{e|SNW|Tomorrow and Tomorrow and Tomorrow}}
+* {{e|SNW|Among the Lotus Eaters}}
+* {{e|SNW|{{ed|Charades}}}}
+* {{e|SNW|Lost in Translation}}
+* {{e|SNW|Those Old Scientists}}
+* {{e|SNW|Under the Cloak of War}}
+;[[2260]]
+* {{e|SNW|Subspace Rhapsody}}
+* {{e|SNW|Hegemony}}
+;[[2261]]
+* {{e|SNW|Wedding Bell Blues}}
+* {{e|SNW|Shuttle to Kenfori}}
+* {{e|SNW|A Space Adventure Hour}}
+* {{e|SNW|Through the Lens of Time}}
+* {{e|SNW|The Sehlat Who Ate Its Tail}}
+* {{e|SNW|What Is Starfleet?}}
+* {{e|SNW|Four-and-a-Half Vulcans}}
+* {{e|SNW|{{ed|Terrarium}}}}
+* {{e|SNW|New Life and New Civilizations}}
+
+===External links===
+* {{memoryalpha}}
+* [https://sttwiki.org/wiki/Lt._Commander_Ortegas Lt. Commander Ortegas] article at the [https://sttwiki.org/wiki/Main_Page ''Star Trek Timelines'' Wiki].
+
+{{DEFAULTSORT:Ortegas, Erica}}
+[[category:humans]]
+[[category:starfleet personnel]]
+[[category:humans (23rd century)]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet helmsmen and flight controllers]]
+[[category:starfleet lieutenants]]
+[[category:starfleet operations personnel]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:23rd century births]]
+[[Category:Time travellers]]
+[[Category:2233 births]]

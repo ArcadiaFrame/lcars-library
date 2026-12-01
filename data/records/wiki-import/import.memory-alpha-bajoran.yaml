@@ -3,7 +3,7 @@
 id: import.memory-alpha-bajoran
 type: wiki-import
 title: 'Memory Alpha import: Bajoran'
-summary: Candidate facts from Memory Alpha "Bajoran" (revision 3528551), no matching record yet.
+summary: Candidate facts from Memory Alpha "Bajoran" (revision 3528551), matched to species.bajoran.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Bajoran
   revision_id: 3528551
   source: source.memory-alpha-bajoran
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.bajoran
+  match: source-link
+  state: merged
+  target: species.bajoran
   era:
     from: 2269
     to: 2392
@@ -46,9 +45,15 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - species.cardassian
     - species.human
+    - species.klingon
     - species.vulcan
     unresolved:
     - Leeta
@@ -67,7 +72,6 @@ data:
     - Planet
     - Occupation of Bajor
     - Cardassian Union
-    - Cardassian
     - Bajoran wormhole
     - Nana Visitor
     - DS9 Season 1
@@ -126,11 +130,9 @@ data:
     - Akorem Laan
     - Bajoran Resistance
     - Guerrilla
-    - Milky Way Galaxy
     - Valo II
     - Terrorism
     - Bajoran Provisional Government
-    - Federation
     - Bajoran Militia
     - Terok Nor
     - Deep Space 9
@@ -158,7 +160,6 @@ data:
     - Surname
     - Major
     - Kira Nerys
-    - Earth
     - Bajoran emblem
     - Flag of Bajor
     - Combadge
@@ -201,7 +202,6 @@ data:
     - Tuwaly pie
     - Veklava
     - Mirror universe
-    - Terran Empire
     - Klingon-Cardassian Alliance
     - Terran Rebellion
     - David Livingston
@@ -233,7 +233,6 @@ data:
     - Star Trek
     - DS9 Season 2 DVD
     - Mysticism
-    - Klingon
     - Reference works
     - Star Trek - Where No One Has Gone Before
     - Jeanne M. Dillard
@@ -251,3 +250,9 @@ data:
     - DS9 Season 3
     - Paramount Pictures
     - Hilary J. Bader
+    - DS9 Season 4
+    - Duncan Regehr
+    - 'Star Trek: Deep Space Nine - The Official Poster Magazine'
+    - DS9 Season 5
+    - Furel
+    - Lupaza

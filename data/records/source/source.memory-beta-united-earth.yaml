@@ -1,0 +1,64 @@
+id: source.memory-beta-united-earth
+type: source
+title: 'Memory Beta: United Earth'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-united-earth
+    revision_id: 969768
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: United Earth
+    url: https://memory-beta.fandom.com/wiki/United_Earth
+    revision_id: 969768
+    retrieved: '2026-12-01'
+    pageid: 73706
+    timestamp: '2026-06-14T04:09:38Z'
+    categories:
+    - Alpha Quadrant states
+    - Earth
+    - Federation member states
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - States
+    - United Earth
+    redirects_from: []
+    sections:
+    - History and specifics
+    - High-Ranking United Earth Officials
+    - Territory
+    - Planets
+    - Stars and Star systems
+    - Military organizations
+    - Alternate timelines
+    - Background
+    - Connections
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "United Earth", revision 969768
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/united-earth.wiki

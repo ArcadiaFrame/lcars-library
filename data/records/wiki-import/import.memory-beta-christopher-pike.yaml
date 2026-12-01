@@ -19,7 +19,7 @@ data:
   page: Christopher Pike
   revision_id: 982974
   source: source.memory-beta-christopher-pike
-  match: title
+  match: source-link
   state: pending
   target: person.christopher-pike
   era:
@@ -61,6 +61,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -102,14 +103,43 @@ data:
   links:
     resolved:
     - event.red-angel-2257
+    - org.federation-council
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.airiam
+    - person.bob-wesley
+    - person.brad-boimler
+    - person.gabrielle-burnham
     - person.james-t-kirk
     - person.leland
+    - person.lrell
+    - person.robert-april
+    - person.saru
     - person.spock
+    - person.sylvia-tilly
+    - person.tenavik
+    - person.una-chin-riley
+    - person.voq
+    - planet.babel
+    - planet.boreth
+    - planet.darien-224
+    - planet.earth
+    - planet.rigel-vii
+    - planet.talos-iv
+    - planet.vulcan
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-republic-ncc-1371
     - species.human
+    - species.illyrian
+    - species.kalar
+    - species.klingon
+    - species.orion
+    - species.talosian
+    - species.tholian
+    - species.trill
     - species.vulcan
     unresolved:
     - Charlie Pike
@@ -119,7 +149,6 @@ data:
     - Hobelia Pike
     - Vina
     - Phillip Pike
-    - Federation
     - CO
     - Class J starship
     - Fleet captain
@@ -129,7 +158,6 @@ data:
     - Burning Dreams
     - Mojave
     - California
-    - Earth
     - Godfather
     - Mahirn
     - Elysium
@@ -145,7 +173,6 @@ data:
     - Glenn Pitcairn
     - Court-martial
     - Special instructor
-    - Number One
     - The Children of Kings
     - Lieutenant commander
     - First officer
@@ -154,19 +181,16 @@ data:
     - Relieved of command
     - Vestian
     - Commander
-    - Robert April
     - TOS
     - Novella
     - Crisis on Vulcan
     - Dermot Cusack
-    - Tholian
     - Gorengar Incident
     - Admiral
     - Noguchi
     - Ferdinand Magellan
     - Distress call
     - Starbase 18
-    - Federation Council
     - Commanding officer
     - Irish whiskey
     - Janeese Carlisle
@@ -182,30 +206,22 @@ data:
     - Starbase 13
     - Pharos siteworld
     - Project Pharos
-    - Klingon
     - Kaaj
     - Dilithium
     - Blood debt
-    - Rigel VII
     - Minister of Rigel VII
     - Talza
     - Zemtar fortress
-    - United Federation of Planets
     - Rigellian (humanoid)
-    - Kaylar
     - Vega colony
     - Mia Colt
     - Nano
-    - Talos IV
     - SS Columbia
     - Telepathy
-    - Talosian
     - IDW Publishing
     - 'Captain''s Log: Pike'
     - Corinthia VII
     - Hamesaad Dreen
-    - Darien 224
-    - Vulcan (planet)
     - Psionic weapon
     - Atmosphere
     - Deep Space Station K-12
@@ -216,25 +232,16 @@ data:
     - Skimmer
     - Corn
     - Orion Colonies
-    - Orion
     - Reference stardate
     - First Amendment
     - Articles of the Federation (document)
     - Terralysium
-    - Sylvia Tilly
     - Mycelial network
     - Control (program)
-    - Airiam
-    - Gabrielle Burnham
     - The Menagerie
-    - Boreth
-    - L'Rell
     - Boreth Monastery
     - Time crystal
-    - Voq
-    - Tenavik
     - Kelpien
-    - Illyrian
     - Da-Kil
     - Pryllia
     - Refit
@@ -246,15 +253,12 @@ data:
     - Mehran Egdor
     - Cavor
     - Commodore
-    - Robert Wesley
-    - Babel
     - Muso
     - Leata
     - Orion slave girl
     - Assassin
     - Bounty hunter
     - Pheromone
-    - Trill
     - Comet
     - Audrid Dax
     - Bluegill
@@ -274,7 +278,6 @@ data:
     - Christopher Pike Medal of Valor
     - Pike City
     - Cestus III
-    - Brad Boimler
     - Halloween
     - Officer
     - Cadet
@@ -282,7 +285,6 @@ data:
     - Lieutenant
     - Commanding Officers of the Ships Enterprise
     - Commanding Officers of the Ships Discovery
-    - Saru
     - USS Olympus (23rd century)
     - USS Aldrin (23rd century)
     - USS York
@@ -290,12 +292,10 @@ data:
     - USS Savannah (NCC-1622)
     - SS TOS (A Private Anecdote)
     - USS Cortez (NCC-1834)
-    - USS Discovery
     - USS Hiawatha (NCC-815)
     - USS Kongo (NCC-1710)
     - USS Tereshkova (23rd century)
     - SS DS9 (Sins of the Mother)
-    - USS Republic (NCC-1371)
     - USS Enterprise (NCC-1701-D)
     - USS Defiant (NX-74205) (II)
     - USS Aryabhatta

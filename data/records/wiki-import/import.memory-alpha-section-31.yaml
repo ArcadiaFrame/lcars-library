@@ -19,7 +19,7 @@ data:
   page: Section 31
   revision_id: 3493449
   source: source.memory-alpha-section-31
-  match: title
+  match: source-link
   state: pending
   target: org.section-31
   era:
@@ -45,36 +45,62 @@ data:
     raw: Active (2400s, prime reality); Active
   candidate_relations:
   - type: subordinate-to
+    target: org.united-earth
+  - type: subordinate-to
     target: org.starfleet
   - type: subordinate-to
     target: org.starfleet-intelligence
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
     - event.red-angel-2257
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.starfleet
+    - org.starfleet-command
     - org.starfleet-intelligence
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.brad-boimler
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.elias-vaughn
+    - person.gabrielle-burnham
+    - person.jonathan-archer
     - person.leland
+    - person.lrell
     - person.malcolm-reed
     - person.michael-burnham
+    - person.phlox
+    - person.robert-april
     - person.spock
+    - person.tenavik
+    - person.tpol
+    - person.voq
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.essof-iv
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.cardassian
     - species.human
+    - species.klingon
+    - species.romulan
+    - species.trill
     - species.vulcan
     - system.sol
     unresolved:
     - Section 31 Headquarters
     - Alpha Quadrant
     - Beta Quadrant
-    - United Earth
     - Section 31 personnel 000
     - Prime reality
-    - United Federation of Planets
     - Service branch
     - Starfleet Charter
-    - Romulan
     - Tal Shiar
-    - Cardassian
     - Obsidian Order
     - Department
     - Dominion War
@@ -82,33 +108,24 @@ data:
     - Starfleet Security
     - Kidnapping
     - Doctor
-    - Phlox
-    - Klingon
     - Fleet Admiral
     - Qu'Vat Colony
     - Klingon augment virus
     - Alliance
     - Captain
-    - Jonathan Archer
     - Commander
-    - T'Pol
     - Brig
     - Log
     - Klingon Empire
     - Commanding officer
-    - Earth
     - Terra Prime
-    - Coalition of Planets
     - The Good That Men Do
     - Time travel
     - Temporal arms race
     - Daedalus Project
     - Mike Burnham
-    - Gabrielle Burnham
-    - Doctari Alpha
     - Terrorism
     - Raid
-    - Qo'noS
     - Report
     - Control
     - Artificial intelligence
@@ -126,21 +143,15 @@ data:
     - Terran emperor
     - Bonus scene
     - Deleted scene
-    - Trill
     - Cease fire
     - Chancellor of the Klingon High Council
-    - L'Rell
     - Kol-Sha
-    - Tenavik
     - NCIA-93
     - Red burst
     - Starbase 5
-    - Essof IV
     - Battle near Xahea
     - Kelpien
     - Wormhole
-    - Starfleet Command
-    - Voq
     - Alias
     - Madame
     - Alok Sahar
@@ -175,7 +186,6 @@ data:
     - Treason
     - Continuing Committee
     - William Ross
-    - Romulan Star Empire
     - Gamma Quadrant
     - Cardassian Union
     - Klingon-Cardassian War
@@ -190,7 +200,6 @@ data:
     - Miles O'Brien
     - Multitronic engrammatic interpreter
     - Brain
-    - Federation Council
     - Female Changeling
     - Unnamed Changelings
     - Prisoner of war
@@ -204,7 +213,6 @@ data:
     - Species
     - Blood screening
     - Vadic
-    - Brad Boimler
     - Beckett Mariner
     - Speed walking
     - Lieutenant junior grade
@@ -263,3 +271,25 @@ data:
     - Jeffrey Combs
     - Babylon 5
     - J. Michael Straczynski
+    - Walter Koenig
+    - William Sadler
+    - Rick Berman
+    - ENT Season 4 DVD
+    - Audio commentary
+    - DIS Season 2
+    - Prime universe
+    - Military
+    - Wikiquote:A Few Good Men
+    - What We Left Behind
+    - Bajoran religion
+    - Bajor
+    - 'Star Trek: Deep Space Nine (DVD)'
+    - Elusive Salvation
+    - Pocket Books
+    - Cloaking device
+    - Omega molecule
+    - Subspace
+    - Lantaru sector
+    - Samuel T. Cogley
+    - Cartwright
+    - Khitomer conspiracy

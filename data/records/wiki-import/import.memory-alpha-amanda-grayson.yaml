@@ -3,7 +3,7 @@
 id: import.memory-alpha-amanda-grayson
 type: wiki-import
 title: 'Memory Alpha import: Amanda Grayson'
-summary: Candidate facts from Memory Alpha "Amanda Grayson" (revision 3482302), no matching record yet.
+summary: Candidate facts from Memory Alpha "Amanda Grayson" (revision 3482302), matched to person.amanda-grayson.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Amanda Grayson
   revision_id: 3482302
   source: source.memory-alpha-amanda-grayson
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.amanda-grayson
+  match: source-link
+  state: merged
+  target: person.amanda-grayson
   era:
     from: 2210
     to: 2367
@@ -64,8 +63,14 @@ data:
     from: infobox:status
     raw: Unknown
   candidate_relations:
+  - type: married
+    target: person.sarek
+    note: 'wiki spouse: Sarek (husband)'
   - type: parent-of
     target: person.spock
+    note: 'wiki children: Spock (son); Sybok (stepson); Michael Burnham (adopted daughter)'
+  - type: parent-of
+    target: person.sybok
     note: 'wiki children: Spock (son); Sybok (stepson); Michael Burnham (adopted daughter)'
   - type: parent-of
     target: person.michael-burnham
@@ -78,22 +83,29 @@ data:
   links:
     resolved:
     - event.red-angel-2257
+    - org.vulcan-high-command
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.james-t-kirk
     - person.michael-burnham
+    - person.pelia
+    - person.saavik
+    - person.sarek
     - person.spock
+    - person.sybok
     - person.t-pring
+    - planet.earth
+    - planet.essof-iv
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.human
     - species.vulcan
     unresolved:
     - Teacher
     - Married
     - Grayson's mother 001
-    - Sarek
     - Husband
     - Son
-    - Sybok
     - Arthur Conan Doyle
     - Skon
     - Father-in-law
@@ -102,7 +114,6 @@ data:
     - Majel Barrett
     - Cynthia Blaise
     - Mia Kirshner
-    - Earth
     - Fosterage
     - Dyslexia
     - StarTrek.com
@@ -123,7 +134,6 @@ data:
     - Alice's Adventures in Wonderland
     - Through the Looking-Glass
     - Logic extremist
-    - Vulcan High Command
     - Gift
     - Vulcan Expeditionary Group
     - Conviction
@@ -134,8 +144,6 @@ data:
     - Red burst
     - Encryption
     - Diego Vela
-    - Essof IV
-    - Gabrielle Burnham
     - Katra
     - Treason
     - Omicron spore
@@ -150,7 +158,6 @@ data:
     - Babel Conference
     - Captain
     - Fal-tor-pan
-    - Pelia
     - Lanthanite
     - Star Trek films
     - DIS Season 1
@@ -168,7 +175,6 @@ data:
     - Harve Bennett
     - The Making of the Trek Films
     - 'Trek: The Unauthorized Story of the Movies'
-    - Saavik
     - Robin Curtis
     - William Shatner
     - David Loughery
@@ -198,4 +204,3 @@ data:
     - Pl:Amanda Grayson
     - Ru:Аманда Грейсон
     - Sr:Аманда Грејсон
-    - USS Discovery

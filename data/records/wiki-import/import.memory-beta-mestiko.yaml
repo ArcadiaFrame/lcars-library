@@ -3,7 +3,7 @@
 id: import.memory-beta-mestiko
 type: wiki-import
 title: 'Memory Beta import: Mestiko'
-summary: Candidate facts from Memory Beta "Mestiko" (revision 868629), no matching record yet.
+summary: Candidate facts from Memory Beta "Mestiko" (revision 868629), matched to planet.mestiko.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Mestiko
   revision_id: 868629
   source: source.memory-beta-mestiko
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.mestiko
+  match: source-link
+  state: merged
+  target: planet.mestiko
   era:
     from: 2200
     to: 2372
@@ -30,11 +29,26 @@ data:
   - id: mb-location
     claim: 'Mestiko location: Hertex system, Sector 418-D.'
     from: infobox:location
+    field: /location
+    value: Hertex system, Sector 418-D
     raw: Hertex system, Sector 418-D
+  - id: mb-classification
+    claim: 'Mestiko: class class M (prior to 2265), class-L.'
+    from: infobox:classification
+    field: /class
+    value: class M (prior to 2265), class-L
+    raw: class M (prior to 2265), class-L
+  - id: mb-species
+    claim: Mestiko is home to Payav.
+    from: infobox:species
+    raw: Payav
   links:
     resolved:
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.klingon
     unresolved:
     - Planet
     - Class M planet
@@ -44,12 +58,9 @@ data:
     - Varnex
     - Kifau
     - Payav
-    - Space Central
     - VosTraal
     - Yabapmat
     - Class M
-    - Federation
-    - Klingon
     - Zamestaad
     - Things Fall Apart
     - Theena elMadej

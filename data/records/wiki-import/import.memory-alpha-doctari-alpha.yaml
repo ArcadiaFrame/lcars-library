@@ -3,7 +3,7 @@
 id: import.memory-alpha-doctari-alpha
 type: wiki-import
 title: 'Memory Alpha import: Doctari Alpha'
-summary: Candidate facts from Memory Alpha "Doctari Alpha" (revision 3526218), no matching record yet.
+summary: Candidate facts from Memory Alpha "Doctari Alpha" (revision 3526218), matched to planet.doctari-alpha.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Doctari Alpha
   revision_id: 3526218
   source: source.memory-alpha-doctari-alpha
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.doctari-alpha
+  match: source-link
+  state: merged
+  target: planet.doctari-alpha
   era:
     from: 2236
     to: 2401
@@ -30,6 +29,8 @@ data:
   - id: ma-location
     claim: 'Doctari Alpha location: Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Beta Quadrant
     raw: Beta Quadrant
   - id: ma-status
     claim: 'Doctari Alpha: Habitable (as of 3196).'
@@ -38,10 +39,17 @@ data:
   links:
     resolved:
     - org.section-31
+    - org.united-federation-of-planets
+    - person.gabrielle-burnham
     - person.leland
     - person.michael-burnham
+    - person.sarek
+    - planet.mars
+    - region.federation-space
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
+    - species.orion
     - species.vulcan
     unresolved:
     - Planet
@@ -51,18 +59,15 @@ data:
     - Natural satellite
     - Red
     - Color
-    - Mars
     - Doctari Alpha Research Outpost
     - Colony
     - Research facility
     - Alpha Lupi
     - Supernova
     - Day
-    - Klingon
     - Terrorism
     - Raid
     - Mike Burnham
-    - Gabrielle Burnham
     - Door
     - Family
     - Table
@@ -72,10 +77,8 @@ data:
     - Time travel
     - Daedalus Project
     - Time crystal
-    - Orion
     - Black market
     - Ambassador
-    - Sarek
     - Legal ward
     - School
     - Skill dome
@@ -83,7 +86,6 @@ data:
     - Survivor
     - Venari Ral
     - Omega-47 mine
-    - Federation space
     - Stellar cartography
     - Ready room
     - Viewscreen
@@ -102,6 +104,5 @@ data:
     - De:Doctari Alpha
     - Fr:Doctari Alpha
     - Ru:Доктари Альфа
-    - United Federation of Planets
     - USS Titan (NCC-80102-A)
     - USS Athena

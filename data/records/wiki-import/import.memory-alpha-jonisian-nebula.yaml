@@ -3,7 +3,7 @@
 id: import.memory-alpha-jonisian-nebula
 type: wiki-import
 title: 'Memory Alpha import: Jonisian Nebula'
-summary: Candidate facts from Memory Alpha "Jonisian Nebula" (revision 3463511), no matching record yet.
+summary: Candidate facts from Memory Alpha "Jonisian Nebula" (revision 3463511), matched to phenomenon.jonisian-nebula.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Jonisian Nebula
   revision_id: 3463511
   source: source.memory-alpha-jonisian-nebula
-  match: none
-  state: pending
-  proposed_type: phenomenon
-  proposed_id: phenomenon.jonisian-nebula
+  match: source-link
+  state: merged
+  target: phenomenon.jonisian-nebula
   era:
     from: 2259
     to: 2259
@@ -30,6 +29,8 @@ data:
   - id: ma-location
     claim: 'Jonisian Nebula location: Alpha or Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Alpha or Beta Quadrant
     raw: Alpha or Beta Quadrant
   - id: ma-status
     claim: 'Jonisian Nebula: Intact (as of 2259).'

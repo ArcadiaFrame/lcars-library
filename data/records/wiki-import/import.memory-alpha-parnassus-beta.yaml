@@ -3,7 +3,7 @@
 id: import.memory-alpha-parnassus-beta
 type: wiki-import
 title: 'Memory Alpha import: Parnassus Beta'
-summary: Candidate facts from Memory Alpha "Parnassus Beta" (revision 3510935), no matching record yet.
+summary: Candidate facts from Memory Alpha "Parnassus Beta" (revision 3510935), matched to planet.parnassus-beta.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Parnassus Beta
   revision_id: 3510935
   source: source.memory-alpha-parnassus-beta
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.parnassus-beta
+  match: source-link
+  state: merged
+  target: planet.parnassus-beta
   era:
     from: 2259
     to: 2259
@@ -30,7 +29,15 @@ data:
   - id: ma-location
     claim: 'Parnassus Beta location: Parnassus system; Alpha or Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Parnassus system; Alpha or Beta Quadrant
     raw: Parnassus system; Alpha or Beta Quadrant
+  - id: ma-class
+    claim: 'Parnassus Beta: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
   - id: ma-status
     claim: 'Parnassus Beta: Habitable (as of 2259).'
     from: infobox:status
@@ -38,10 +45,16 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
+    - person.marie-batel
+    - person.montgomery-scott
     - person.spock
+    - region.federation-space
     - ship.enterprise-ncc-1701
+    - species.gorn
     - species.human
     unresolved:
     - Planet
@@ -58,7 +71,6 @@ data:
     - Moon
     - Planetary body
     - Coordinates
-    - Federation space
     - Rotation period
     - Revolution period
     - Mass
@@ -84,24 +96,19 @@ data:
     - Midwest
     - United States
     - Parnassian
-    - United Federation of Planets
     - Agricultural
     - Vaccination
     - Mission
-    - Gorn
     - Interference field
     - Scan
     - Transporter
     - Communication
     - Hatchling
     - Captain
-    - Marie Batel
     - Diner
     - Shangdi system
     - Lieutenant jg
-    - Montgomery Scott
     - Shuttle
-    - Starfleet Command
     - War
     - Debris
     - Lieutenant

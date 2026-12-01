@@ -45,6 +45,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -65,10 +66,14 @@ data:
     resolved:
     - event.battle-of-the-binary-stars
     - org.starfleet
+    - org.united-federation-of-planets
     - person.michael-burnham
+    - person.philippa-georgiou
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.human
+    - species.klingon
     unresolved:
-    - Federation
     - Ensign
     - Ops officer
     - Deceased
@@ -80,12 +85,10 @@ data:
     - Male
     - Officer
     - Captain
-    - Philippa Georgiou
     - Sickbay
     - Brig
     - Commander
     - Explosive decompression
-    - Klingon
     - Hull breach
     - Space
     - Mirror universe
@@ -93,5 +96,3 @@ data:
     - Cs:Danby Connor
     - De:Danby Connor
     - Fr:Danby Connor
-    - USS Shenzhou
-    - USS Discovery

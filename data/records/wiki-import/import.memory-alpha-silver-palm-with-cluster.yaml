@@ -19,7 +19,7 @@ data:
   page: Silver Palm with Cluster
   revision_id: 3499449
   source: source.memory-alpha-silver-palm-with-cluster
-  match: title
+  match: source-link
   state: pending
   target: award.silver-palm-with-cluster
   era:
@@ -32,6 +32,7 @@ data:
     - org.starfleet
     - person.christopher-pike
     - person.james-t-kirk
+    - person.una-chin-riley
     - ship.enterprise-ncc-1701
     unresolved:
     - Medal
@@ -39,7 +40,6 @@ data:
     - Commendation
     - Personnel file
     - Rose Harper
-    - Una Chin-Riley
     - Captain
     - Court martial
     - Ja:宇宙艦隊銀勲章

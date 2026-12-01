@@ -3,7 +3,7 @@
 id: import.memory-beta-darien-224
 type: wiki-import
 title: 'Memory Beta import: Darien 224'
-summary: Candidate facts from Memory Beta "Darien 224" (revision 862839), no matching record yet.
+summary: Candidate facts from Memory Beta "Darien 224" (revision 862839), matched to planet.darien-224.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Darien 224
   revision_id: 862839
   source: source.memory-beta-darien-224
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.darien-224
+  match: source-link
+  state: merged
+  target: planet.darien-224
   era:
     from: 2254
     to: 2254
@@ -36,9 +35,25 @@ data:
     value:
     - Darrien-224
     raw: Darrien-224
+  - id: mb-classification
+    claim: 'Darien 224: class analogous to class M or similar.'
+    from: infobox:classification
+    field: /class
+    value: analogous to class M or similar
+    raw: analogous to class M or similar
+  - id: mb-species
+    claim: Darien 224 is home to Vulcan settlers.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.vulcan
+    raw: Vulcan settlers
   links:
     resolved:
     - person.christopher-pike
+    - person.surak
+    - planet.earth
+    - planet.vulcan
     - ship.enterprise-ncc-1701
     - species.vulcan
     unresolved:
@@ -46,14 +61,11 @@ data:
     - Last-of-all-Cities
     - Colony
     - Class M
-    - Earth
     - Space
     - Binary star
     - System
     - Desert
     - Transporter
-    - Surak
-    - Vulcan (planet)
     - Tol par-doj
     - Captain
     - Landing party

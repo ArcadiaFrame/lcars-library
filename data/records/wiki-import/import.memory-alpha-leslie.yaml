@@ -49,6 +49,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -70,19 +71,36 @@ data:
     - class.constitution
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
+    - person.bob-wesley
     - person.gary-mitchell
     - person.giotto
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.khan-noonien-singh
     - person.leonard-mccoy
+    - person.matt-decker
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.pavel-chekov
     - person.richard-daystrom
     - person.spock
+    - person.trelane
     - person.vinci-desalle
+    - planet.delta-vega
+    - planet.earth
+    - region.galactic-barrier
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - ship.uss-lexington-ncc-1709
+    - species.dikironium-cloud-creature
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
-    - Federation
     - Lieutenant
     - Security officer
     - Eddie Paskey
@@ -95,7 +113,6 @@ data:
     - Crewman
     - Operations division
     - Engineer
-    - Galactic barrier
     - Stardate
     - Bar
     - Mutiny
@@ -103,7 +120,6 @@ data:
     - Transporter room
     - Colonist
     - Omicron Ceti III
-    - Dikironium cloud creature
     - Planetary survey
     - Argus X
     - Blood
@@ -111,7 +127,6 @@ data:
     - Death
     - Autopsy report
     - Alien
-    - Trelane
     - Bridge
     - Kidnapping
     - Command chair
@@ -171,13 +186,11 @@ data:
     - Taurus II
     - Cestus III
     - Outpost
-    - Gorn
     - Gorn starship
     - Star system
     - Warp factor
     - Space vessel
     - Lieutenant Commander
-    - Montgomery Scott
     - Warp speed
     - Main viewscreen
     - Metron
@@ -190,7 +203,6 @@ data:
     - Slingshot effect
     - Time travel
     - Year
-    - Earth
     - Impulse power
     - Sensor
     - Gary Seven
@@ -204,7 +216,6 @@ data:
     - Marla McGivers
     - Suspended animation
     - Augment
-    - Khan Noonien Singh
     - Life support system
     - Hijacking
     - Space Seed (episode)
@@ -224,12 +235,9 @@ data:
     - Commodore
     - Stocker
     - Starbase 10
-    - Romulan Neutral Zone
-    - Romulan
     - Bird-of-Prey
     - Radiation exposure protocol
     - System L-374
-    - Matt Decker
     - General Order 104
     - Planet killer
     - Starbase 6
@@ -245,7 +253,6 @@ data:
     - Dohlman
     - Elas
     - Troyius
-    - Klingon
     - D7 class
     - Tellun star system
     - Federation-Klingon border
@@ -260,7 +267,6 @@ data:
     - Polywater intoxication
     - Psi 2000
     - Helm
-    - Hikaru Sulu
     - Sword
     - Planet Q
     - Benecia
@@ -282,3 +288,16 @@ data:
     - Pon farr
     - Navigation console
     - Malurian
+    - Probe
+    - Chief engineer
+    - Technician
+    - Survey team
+    - Alfa 177
+    - Exposure
+    - Frost
+    - Transporter accident
+    - Frostbite
+    - Science station
+    - Ensign
+    - Kidnap
+    - Provider

@@ -32,14 +32,15 @@ data:
     raw: Habitable
   links:
     resolved:
+    - org.united-federation-of-planets
     - person.garrovick
     - person.james-t-kirk
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.dikironium-cloud-creature
     unresolved:
     - Planet
     - Class M
-    - Dikironium cloud creature
     - Tycho system
     - Alpha Quadrant
     - Beta Quadrant
@@ -49,7 +50,6 @@ data:
     - Fourth planets
     - Star system
     - Homeworld
-    - Federation
     - Starship
     - Mission
     - Commanding officer

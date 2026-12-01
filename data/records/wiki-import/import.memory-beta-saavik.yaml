@@ -3,7 +3,7 @@
 id: import.memory-beta-saavik
 type: wiki-import
 title: 'Memory Beta import: Saavik'
-summary: Candidate facts from Memory Beta "Saavik" (revision 983503), no matching record yet.
+summary: Candidate facts from Memory Beta "Saavik" (revision 983503), matched to person.saavik.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Saavik
   revision_id: 983503
   source: source.memory-beta-saavik
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.saavik
+  match: source-link
+  state: merged
+  target: person.saavik
   era:
     from: 2264
     to: 2377
@@ -35,6 +34,7 @@ data:
     from: infobox:species
     field: /species
     value:
+    - species.romulan
     - species.vulcan
     raw: half-Romulan/half-Vulcan
   - id: mb-born
@@ -55,6 +55,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -92,6 +93,14 @@ data:
     from: infobox:assign
     raw: chief engineer, USS Endeavour
   candidate_relations:
+  - type: child-of
+    target: person.sarek
+    role: father
+    note: 'wiki father: Sivak (biological), Sarek (adoptive)'
+  - type: child-of
+    target: person.amanda-grayson
+    role: mother
+    note: 'wiki mother: T''Pala (biological), Amanda Grayson (adoptive)'
   - type: married
     target: person.spock
     note: 'wiki spouse(s): Spock'
@@ -101,25 +110,33 @@ data:
     note: 'wiki other relatives: Michael Burnham (adoptive sister-in-law)'
   links:
     resolved:
+    - org.romulan-star-empire
     - org.starfleet
     - org.starfleet-academy
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
+    - person.amanda-grayson
+    - person.david-marcus
     - person.gary-mitchell
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.michael-burnham
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.sarek
     - person.spock
+    - planet.mestiko
+    - planet.vulcan
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
     - ship.farragut
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
-    - Romulan
     - Sivak
-    - Sarek
     - T'Pala
-    - Amanda Grayson
-    - Federation
     - CO
     - Chief engineer
     - Space
@@ -134,7 +151,6 @@ data:
     - Symmetry
     - Commander
     - Dantria IV
-    - Vulcan (planet)
     - Xon
     - Residence Complex Three
     - Peter Preston
@@ -146,13 +162,9 @@ data:
     - Organia
     - Organian
     - Pon farr
-    - Romulan Star Empire
-    - Galactic barrier
     - God
     - Doctor
-    - David Marcus
     - Genesis Planet
-    - Klingon
     - Katra
     - 'Star Trek II: The Wrath of Khan'
     - 'Star Trek III: The Search for Spock'
@@ -163,10 +175,8 @@ data:
     - Kor
     - Klingon Empire
     - Extragalactic races and cultures
-    - Hikaru Sulu
     - Mardelva
     - David Erikson
-    - Mestiko
     - Torye
     - Valeris
     - 'Star Trek VI: The Undiscovered Country'
@@ -183,7 +193,6 @@ data:
     - Raffaela Musiker
     - Dominion
     - Watraii
-    - Pavel Chekov
     - Transporter
     - Alternate timeline
     - Yeoman

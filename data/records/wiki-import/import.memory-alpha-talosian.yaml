@@ -3,7 +3,7 @@
 id: import.memory-alpha-talosian
 type: wiki-import
 title: 'Memory Alpha import: Talosian'
-summary: Candidate facts from Memory Alpha "Talosian" (revision 3500904), no matching record yet.
+summary: Candidate facts from Memory Alpha "Talosian" (revision 3500904), matched to species.talosian.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Talosian
   revision_id: 3500904
   source: source.memory-alpha-talosian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.talosian
+  match: source-link
+  state: merged
+  target: species.talosian
   era:
     from: 2236
     to: 2378
@@ -32,6 +31,8 @@ data:
   - id: ma-planet
     claim: The Talosian homeworld is Talos IV, Talos system.
     from: infobox:planet
+    field: /homeworld
+    value: planet.talos-iv
     raw: Talos IV, Talos system
   - id: ma-type
     claim: 'Talosian: Humanoid.'
@@ -48,16 +49,21 @@ data:
     - event.red-angel-2257
     - org.section-31
     - org.starfleet
+    - org.terran-empire
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
     - person.leland
     - person.michael-burnham
+    - person.robert-april
     - person.spock
+    - planet.earth
+    - planet.talos-iv
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
     unresolved:
     - Humanoid
-    - Talos IV
     - Talos system
     - Alpha Quadrant
     - Sentient
@@ -71,7 +77,6 @@ data:
     - Mental power
     - Narcotic
     - American Continent Institute
-    - Earth
     - Crash
     - Vina
     - Anatomy
@@ -92,7 +97,6 @@ data:
     - Gene Roddenberry
     - 'These Are the Voyages: TOS Season One'
     - The Making of Star Trek
-    - Robert April
     - Communicator
     - Universal translator
     - Text commentary
@@ -108,7 +112,6 @@ data:
     - Robert H. Justman
     - Sandra Gimpel
     - Surgery
-    - Federation
     - Commodore
     - José I. Mendez
     - Parasite
@@ -139,11 +142,9 @@ data:
     - Burning Dreams
     - Star Trek (DC volume 1)
     - The Final Voyage
-    - Klingon
     - Koloth
     - Margaret Wander Bonanno
     - Shards and Shadows
-    - Terran Empire
     - De:Talosianer
     - Es:Talosianos
     - Fr:Talosien

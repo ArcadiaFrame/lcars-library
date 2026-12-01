@@ -1,0 +1,22 @@
+id: planet.delta-vega-i
+type: planet
+title: Delta Vega I
+aliases:
+- Delta Vega (Delta Vega sector)
+- Delta Vega X
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-delta-vega-i
+    revision_id: 852805
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Delta Vega system, Delta Vega sector, the galaxy's Alpha Quadrant
+  class: class M or class G geocrystalline/class FDelta Vega is descr
+  kind: planet
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-delta-vega-i (Arcadia approved creating the proposals).
+  No Memory Alpha page: apocrypha only.'

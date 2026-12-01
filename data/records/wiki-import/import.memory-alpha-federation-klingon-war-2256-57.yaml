@@ -31,32 +31,42 @@ data:
   links:
     resolved:
     - event.battle-of-the-binary-stars
+    - org.federation-council
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.dakrah
     - person.joseph-m-benga
+    - person.katrina-cornwell
+    - person.lrell
+    - person.marie-batel
     - person.michael-burnham
+    - person.paul-stamets
+    - person.philippa-georgiou
+    - person.sarek
+    - person.saru
+    - person.tkuvma
+    - planet.earth
+    - planet.kenfori
+    - planet.qonos
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
+    - ship.sarcophagus
+    - ship.uss-discovery
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - Alpha Quadrant
     - Cease fire
-    - L'Rell
-    - United Federation of Planets
     - Brett Anderson
-    - Katrina Cornwell
     - Terral
-    - Philippa Georgiou
-    - Saru
     - Klingon Empire
-    - T'Kuvma
     - Ujilli
     - Dennas
-    - Dak'Rah
     - Stardate
-    - Klingon
     - House of T'Kuvma
     - Captain
     - War
-    - Paul Stamets
     - Straal
     - Spore drive
     - Alien
@@ -71,21 +81,18 @@ data:
     - Shields
     - Benzar
     - Ophiucus system
-    - Earth
     - Starbase
     - General
     - House of D'Ghor
     - House of Mo'Kai
     - Alliance
     - Admiral
-    - Sarek
     - Cloaking technology
     - Pahvan transmitter
     - Planet
     - Pahvo
     - Pahvan
     - Flagship
-    - Sarcophagus
     - Starbase 46
     - Mirror universe
     - Hospital
@@ -128,9 +135,7 @@ data:
     - Mycelial network
     - Starbase 1
     - House D'Ghor
-    - Federation Council
     - Terran emperor
-    - Qo'noS
     - Hydro bomb
     - Volcano
     - Great House
@@ -149,13 +154,10 @@ data:
     - Federation-Klingon border
     - Federation outposts
     - Starbase 234
-    - Romulan Neutral Zone
     - Remy
     - Slave labor
     - Broken Circle
     - Prospero system
-    - Marie Batel
-    - Kenfori
     - Bytha
     - Organia
     - Organian
@@ -163,7 +165,6 @@ data:
     - Praxis
     - Khitomer Accords
     - Narendra III
-    - Romulan
     - Battle of Caleb IV
     - Kor
     - D5 class
@@ -177,7 +178,6 @@ data:
     - De:Föderal-Klingonischer Krieg (2256/57)
     - Pl:Wojna federacyjno-klingońska (2256-2257)
     - Pt:Guerra entre a Federação e os klingons do 2256
-    - USS Discovery
     - USS Gagarin (NCC-1309)
     - ISS Discovery
     - USS Hiawatha

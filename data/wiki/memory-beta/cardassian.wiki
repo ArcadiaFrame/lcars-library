@@ -1,0 +1,254 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Cardassian", revision 983740. https://memory-beta.fandom.com/wiki/Cardassian?oldid=983740
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{species
+| type = card
+| Species Name = Cardassian
+| Image = cardassians.jpg
+| Planet = [[Cardassia Prime]]
+| Affiliation = [[Cardassian Union]], [[Dominion]] ([[2373]]-[[2375]])
+| Warp capable = [[1925]]
+| Borg = Species 2000
+| Classification = [[reptile|reptilian]] [[humanoid]]
+| Environmental = [[class M planet]] conditions
+| Lifespan = 109 years (male), 120 years (female) {{minicite}}
+| Sexes = male and female
+| Distinctive Features = head and shoulder ridges
+| altimage = ocett.jpg
+}}
+The '''Cardassians''' were a quasi-reptilian [[humanoid]] species native to [[Cardassia]] in the [[Alpha Quadrant]]. The name means in their native language ''"People of Discipline"''. ({{ss|ST|sub=New Worlds, New Civilizations|The Glories of the Hebitians}})
+
+==History and specifics==
+Several billion years ago an ancient race seeded a number of worlds with their DNA, hoping that intelligent races would evolve from the DNA strands they left behind.  Cardassia was one of the worlds seeded, and the Cardassians had evolved in part from the DNA strands left behind. ({{e|TNG|The Chase}})
+
+They were a generally militaristic race. The Cardassian state, the [[Cardassian Union]] once occupied [[Bajor]] and later allied themselves with the [[Dominion]] before a crushing defeat that devastated their civilization. The democratic [[Reunion Project]] political group arose to power during the reconstruction process, with the authoritarian [[Directorate]] deciding for the time to play a part in the political process as an opposition party. ({{n|DS9|A Stitch in Time}})
+
+===Biology===
+The Cardassian appear to have evolved from a creature with both reptilian and mammalian traits, perhaps similar to Earth's prehistorical Therapsids. Standing roughly 1.8 meters tall, Cardassians tend to possess gray or grayish-green skin tones with shiny, black hair, although some members of the species have skin tones more similar to those of humans. ({{e|TNG|The Wounded}}; {{g|ST|Infinite}})
+
+<gallery caption="A variety of Cardassian skin tones">
+Gul Amark.jpg|[[Amark]] ({{c|DS9|Sole Asylum}})
+Orm Trelar.jpg|[[Orm Trelar]] ({{c|DS9|{{cd|Old Wounds}}}})
+Ghemik Telur.png|[[Ghemik Telur]] ({{STO|sub=Klingon War|Welcome to Earth Spacedock}})
+Akha Malibu Comics.jpg|[[Akha]] ({{c|DS9|sub=Genesis Denied|{{a|Genesis Denied, Part I|Part I}}}})
+Cardassians malibu comics.jpg|Unnamed Cardassians ({{c|DS9|For the Glory of the Empire}})
+Dark-skinned Cardassian man.png|Unnamed Cardassian ({{g|ST|Infinite}})
+</gallery>
+
+Members of the race are barrel-chested and slightly heavier than [[Human]]s, a result of [[Cardassia]]'s thicker atmosphere and slightly higher gravity. Elongated vertebrae covered in scaly plate sections extend along their necks. Segmented brow ridges extend down from the forehead and circle the eyes, giving them a slightly "hooded" look reminiscent of a Terran cobra. An unsegmented ridge known as ''chufa'' extends upward from the tip of the nose to a spoon-shaped protrusion in the center of the forehead. Their thick skins and tough bodies allow Cardassians to tolerate pain better than most other species which meant that they possessed a higher pain threshold. ({{rpg|Decipher RPG|Aliens}})
+
+The head and torso has an array of prominent ridges which are of cartilage construction and evolved as a defense against predatory attack. These ridges grow more prominent as young Cardassians develop through adolescence. Cardassians are a species which have many features common to both mammals and reptiles, their skin is only scaled around their ridges and females have breasts or breast like protrusions on their chests. Cardassians have straight hair that varies in color from jet black to the less common dark brown. Males typically slick their hair back, while the females have more varying hairstyles. Unbetrothed Cardassian females have a cosmetic blue coloration in the dip of skin between ridges on their foreheads. ({{n|DS9|A Stitch in Time}}, et al.)
+
+The Cardassians possessed a unique enzyme which made them immune to infestation by the [[Bluegill|Bluegill parasite]]s. However, this did not prove to be a method of making other species immune from possession as the enzyme had the side effect of dissolving the membranes present within other species bodies. As such, only the Cardassian race has proven to be immune to the Parasites infection. ({{n|DS9|{{nd|Unity}}}})
+
+It was revealed in the [[24th century]] that the Cardassians were genetically similar to an advanced alien race known as the [[Varahat]] with the two being cousin species. ({{c|DS9|Genesis Denied, Part II}})
+
+====Medical conditions====
+* [[Calebrian plague]]
+* [[Kalla-Nohra Syndrome]]
+* [[Pottrik Syndrome]]
+* [[Rudellian plague]]
+* [[Tzeka fever]]
+* [[Viper's eye]]
+* [[Sethik's disease]]
+* [[Yarim Fel Syndrome]]
+
+===Culture===
+====Beliefs====
+The early [[Hebitian]] people were deeply religious but the ages of hardship on Cardassia would shift the Cardassian people to more militaristic and expansionist views in order to survive. As such, the concept of religious beliefs were replaced with a patriotic duty in the state itself which results in many Cardassians being very loyal to their government which is seen as being omniscient, omnipotent and benevolent. ({{e|DS9|The Wire|Second Skin}})
+
+According to Cardassian beliefs, their race was raised to sentience from the swamps of Cardassia by their creators who watched over [[Ailam]] and [[Neeron]]; the first Cardassians. The Cardassians were gifted with both sentience and a soul by the creators who gave the race the umbilicus which marked their foreheads. ({{n|DS9|Inferno|sub=Millennium}}) Post-Oralian [[religion]] practiced the worship of the helmeted [[Galor]], a type of demonic deity that symbolized power. This mythological, warrior [[being]] also inspired [[Cardassia Prime]] to launch the vessel class with the same name. Its shape, depicted in the hull form, with the insignia
+carrying the likeness, as well. (''[[DS9]]'' [[omnibus]]: ''[[Millennium]]'') 
+
+Religion was a rare thing with the Cardassian government with suppression of certain groups such as the [[Oralian Way]]. After [[first contact]] with the Bajoran race, the Oralian Way was exterminated, though fragments of it continued to exist secretly in their society, even though the warlords on Cardassia Prime continued to focus significant energies on crushing such beliefs. Despite this, surviving elements of these religions would begin to acquire believers with a certain level of stature inside their civilisation including secretive followers of the Oralian Way inside the armed forces, like [[Thrax Sa'kat]], and [[Rana Trelar]], who belonged to a small religious sect on Cardassia Prime that aimed to restore its spiritual practices. The rites which this order taught its members included a number of techniques which the practitioner might use to calm a restless mind through meditation, though Rana claimed that the methods would be irrelevant on a space station like [[Deep Space 9]] because of the significant amount of technology around. In addition, her organisation also followed a specific death ritual where, after losing a close relative (a parent, for example), an individual would burn a candle that represented the life of the deceased. In [[2400s|2409]], some Cardassians used the phrase "by the spirits" to add emphasis to their statements ({{n|TLE|sub={{st|Terok Nor}}|Day of the Vipers|Night of the Wolves}}; {{c|DS9|{{cd|Old Wounds}}}}; {{STO|Standoff}}) 
+
+Following the collapse of the [[Cardassian Union]] in [[2376]], such suppression began to be lifted and the Oralian way began to grow in popularity. The [[Mogrund]] was a creature in Cardassian mythology. ({{n|DS9|A Stitch in Time}})
+
+====Family life====
+A Cardassian's family is considered one of their greatest assets, with two or three generations living within the same household. Though this is an admirable trait, the Cardassians see orphans as outcasts and are often forgotten. ({{e|DS9|Cardassians}})
+
+This meant that females were considered too important among their people to be allowed within the military due to the capability of carrying young. Marriage ceremonies were known as [[enjoinment]]s, which typically required the woman to return to relative safety while the male continued to serve. As such, females that had lost the ability to give birth were considered outcasts among their people. In such circumstances, the enjoinment ceremony was typically canceled as part of tradition. When faced with such a fate, certain Cardassian women were known to have taken their own lives rather then continue such an existence though this was not always the case. ({{n|TLE|sub={{st|Terok Nor}}|Night of the Wolves}})
+
+:''This is seemingly contradicted by the presence of female military officers such as [[Malyn Ocett]] in Star Trek TNG; however ''Night of the Wolves'' states that Gul Ocett joined the military in part due to her infertility.''
+
+All Cardassians receive intense mental training during childhood which helps them improve their memory and meant that they possessed an eidetic memory. ({{rpg|Decipher RPG|Aliens}})
+
+Unlike [[Human]]s, Cardassians did not fear old age and in fact respected the wisdom and dignity such a position granted to the Cardassian in question. ({{e|DS9|Distant Voices}}) 
+
+Advanced age is a sign of great dignity. Cardassians respect authority and age, usually equating the two. A junior will attach himself to an up-and-coming superior or already successful elder, assisting his chosen mentor in any number of tasks intended to further their career, and presumably furthering his own, as well. This can be dangerous, however, should the mentor's fortunes turn, as the apprentice makes a convenient patsy on which to blame everything.
+
+The older a Cardassian, the more feared he is because he is likely to know many secrets and maintains an extensive, and hidden, web of connections. When a Cardassian dies, he [[Shri-tal|leaves his secrets to his relatives]] so they can gain the benefit of his knowledge, use the information to preserve the family's fortunes, and exact revenge on his rivals. Family is very important to Cardassians, with several generations living under one roof. ({{rpg|Decipher RPG|Aliens}})
+
+====Society====
+Cardassians were noted for their love of trickery and pranks that they played on both enemies as well as allies. They often did such jokes in order to gloat upon the misfortunes of others. ({{n|DS9|Vengeance}})
+
+Within Cardassian society, men and women are treated equally and both are allowed to participate within the military. However, only men were drafted into service while women were given the optional choice to enter the military or not. Women often opted to enter the field of science working for the [[Cardassian Science Ministry]]. ({{e|TNG|Journey's End}}; {{e|DS9|{{ed|Destiny}}}})
+
+The Cardassian people tended to favor the triumvirate and tended to arrange things in groups of three. ({{n|TOS|Captain's Blood}})
+
+A typical Cardassian is xenophobic, arrogant and paranoid. They believe theirs is the greatest civilization in the universe; other, lesser species are intent on preventing Cardassia from taking its rightful place as the most powerful empire in the quadrant. ({{rpg|Decipher RPG|Aliens}})
+
+Certain Cardassians tended to think their species were superior to other races. This was particularly the case with the [[Bajoran]]s with many Cardassians claiming that they were victims to terrorist attacks while they were attempting to ''"uplight"'' the Bajoran people. This went as far as certain Cardassians claiming that the Bajoran race was genetically inferior, with studies claiming that their brains were not very advanced. ({{n|DS9|The Fall of Terok Nor|sub=Millennium}})
+
+The Cardassians valued efficiency, Cardassian [[mining|mines]] were almost always on [[class M]] worlds, as the expense of excavating in other non-native environments was not cost effective. ({{n|DS9|Devil in the Sky}})
+
+====Sayings====
+*''"There are ways to die....and there are ways to die."'' quoted by [[Garak]] ({{g|DS9|{{gd|The Fallen}}}})
+
+*''"Anger is a tool. Use it; do not let it use you."'' quoted by [[Gul]] [[Verden]]. ({{n|TNG|Debtors' Planet}})
+
+*''"The truth is usually just an excuse for a lack of imagination."'' quoted by [[Garak]] ({{e|DS9|Improbable Cause}})
+
+====Rituals====
+* [[Shri-tal]]
+
+====Foods and drink====
+:''See [[:Category:Cardassian foods|Cardassian cuisine]].''
+
+===History===
+:''See main article: '''[[Cardassian history]]'''.''
+The [[Cardassian First Republic]] existed during the latter part of the [[21st century]]. ({{e|DS9|{{ed|Destiny}}}})
+
+The Cardassians had entered space relatively near to future [[Federation]] space as early as the [[2150s]]. At least one Cardassian resided on [[Vulcan (planet)|Vulcan]] as early as the [[2240s]]; the Starfleet admiralty was secretly aware of the existence of the Cardassian Union in the mid-2260s, due to hostile encounters with long-range Federation scouts. As far back as the [[2280s]], the Federation had settled colony worlds close to the Cardassian border (such as the [[Iadara Colony]]), which created a number of political tensions on both sides, and resulted in the UFP colonists of that region growing tough, resourceful, and not easily rattled. ({{e|ENT|Dead Stop|Observer Effect}}; {{n|VAN|Storming Heaven}}; {{n|TOS|Unspoken Truth}}; {{e|DS9|{{ed|Destiny}}}})
+
+Nevertheless, by the early [[24th century]], the Cardassians were still largely an unknown entity when initial moves were made to form diplomatic relations with the species. Within the next 20 years of the opening of official diplomacy, peace talks would fail, leading to the [[Federation-Cardassian War]]. ({{c|TOS|Enter the Wolves}}; {{n|Star Trek|Articles of the Federation}})
+
+The Cardassians later allied themselves with the Dominion, an act which would eventually cause disaster as the Dominion attempted genocide in the final hours of the [[Dominion War]]. On the wreck of Dominion-devastated Cardassia, a new democratic government arose. ({{e|DS9|What You Leave Behind}}; {{n|DS9|A Stitch in Time}})
+
+Later on, the Cardassians had revolted under Gul {{dis|Kentar|Cardassian}}, who attacked the Federation's Reserve fleet while the Federation was counterattacking the [[Borg]], built a technology that allowed [[Species 8472]] to enter "our" realm. The Klingon Battle Fleet then brutally put down the rebellion, and Chancellor Martok personally killed Gul Kentar. ({{g|TNG|Armada II}})
+
+===Alien perception===
+Cardassian cuisine was something of a unique taste; following the Cardassian withdrawal from Bajor, [[Quark]] had a great deal of foods and drinks, such as [[Kamoy syrup]], which he found impossible to sell. ({{n|DS9|Devil in the Sky}})
+
+A common slur used when referring to Cardassians is "[[Spoonhead]]s". ({{n|DS9|A Stitch in Time}}, et al.)
+
+==Appendices==
+===Appearances and references===
+====Appearances====
+*{{e|TNG|The Wounded}}
+*{{e|TNG|Ensign Ro}}
+*{{e|TNG|Chain of Command, Part I}}
+*{{e|TNG|Chain of Command, Part II}}
+*{{e|TNG|The Chase}}
+*{{e|TNG|Lower Decks}}
+*{{e|TNG|Journey's End}}
+* {{e|TNG|Preemptive Strike}}
+* {{e|DS9|Emissary}}
+* {{e|DS9|{{ed|Past Prologue}}}}
+* {{e|DS9|Duet}}
+* {{e|DS9|The Homecoming}}
+* {{e|DS9|The Circle}}
+* {{e|DS9|{{ed|Necessary Evil}}}}
+* {{e|DS9|Playing God}}
+*{{e|DS9|The Maquis, Part I}}
+* {{e|DS9|The Maquis, Part II}}
+* {{e|DS9|The Wire}}
+* {{e|DS9|{{ed|Crossover}}}}
+* {{e|DS9|Tribunal}}
+* {{en|DS9|The Search}}
+* {{n|DS9|Proud Helios}}
+* {{e|DS9|Second Skin}}
+* {{e|DS9|Civil Defense}}
+* {{e|DS9|{{ed|Defiant}}}}
+* {{e|DS9|Life Support}}
+* {{e|DS9|{{ed|Destiny}}}}
+* {{e|DS9|{{ed|Through the Looking Glass}}}}
+* {{e|DS9|Improbable Cause}}
+* {{e|DS9|The Die is Cast}}
+* {{e|DS9|Explorers}}
+* {{n|DS9|Station Rage}}
+* {{e|DS9|Indiscretion}}
+* {{e|DS9|Our Man Bashir}}
+* {{e|DS9|Return to Grace}}
+* {{e|DS9|Shattered Mirror}}
+* {{e|DS9|For the Cause}}
+* {{e|DS9|Body Parts}}
+* {{e|DS9|Broken Link}}
+* {{e|DS9|Apocalypse Rising}}
+* {{e|DS9|Things Past}}
+* {{e|DS9|In Purgatory's Shadow}}
+* {{e|DS9|By Inferno's Light}}
+* {{n|DS9|The Conquered}}
+* {{n|DS9|The Courageous}}
+* {{n|DS9|The Liberated}}
+* {{e|DS9|Ties of Blood and Water}}
+* {{e|DS9|{{ed|Empok Nor}}}}
+* {{e|DS9|{{ed|Call to Arms}}}}
+* {{e|DS9|A Time to Stand}}
+* {{e|DS9|Rocks and Shoals}}
+* {{e|DS9|Sons and Daughters}}
+* {{e|DS9|Behind the Lines}}
+* {{e|DS9|Favor the Bold}}
+* {{e|DS9|{{ed|Sacrifice of Angels}}}}
+* {{n|DS9|...Sacrifice of Angels}}
+* {{e|DS9|Statistical Probabilities}}
+* {{e|DS9|Waltz}}
+* {{e|DS9|Far Beyond the Stars}}
+* {{e|DS9|{{ed|Change of Heart}}}}
+* {{e|DS9|Wrongs Darker Than Death or Night}}
+* {{e|DS9|Inquisition}}
+* {{e|DS9|In the Pale Moonlight}}
+* {{n|DS9|Hollow Men}}
+* {{g|DS9|{{gd|The Fallen}}}}
+* {{n|DS9|The Fall of Terok Nor}}
+* {{n|DS9|The War of the Prophets}}
+* {{n|DS9|Inferno}}
+* {{e|DS9|Tears of the Prophets}}
+* {{e|DS9|Image in the Sand}}
+* {{e|DS9|Shadows and Symbols}}
+* {{e|DS9|Afterimage}}
+* {{e|DS9|Treachery, Faith, and the Great River}}
+* {{e|DS9|Covenant}}
+* {{e|DS9|The Emperor's New Cloak}}
+* {{e|DS9|Penumbra}}
+* {{e|DS9|'Til Death Do Us Part}}
+* {{e|DS9|{{ed|Strange Bedfellows}}}}
+* {{e|DS9|The Changing Face of Evil}}
+* {{e|DS9|When It Rains...}}
+* {{e|DS9|Tacking Into the Wind}}
+* {{e|DS9|{{ed|The Dogs of War}}}}
+* {{en|DS9|What You Leave Behind}}
+* {{ss|DS9|The Orb of Opportunity}}
+*{{ss|DS9|The Dreamer and the Dream}}
+*{{c|DS9|Rats in a Maze}}
+*{{c|DS9|Victims of Deceit}}
+* {{c|DS9|The Looking Glass War}}
+*{{e|VOY|Caretaker}}
+* {{e|VOY|Parallax}}
+* {{e|VOY|{{ed|Phage}}}}
+* {{e|VOY|Emanations}}
+* {{e|VOY|Prime Factors}}
+* {{e|VOY|State of Flux}}
+* {{e|VOY|Maneuvers}}
+* {{e|VOY|Alliances}}
+* {{e|VOY|{{ed|Lifesigns}}}}
+* {{e|VOY|Investigations}}
+* {{e|VOY|Basics, Part I}}
+* {{e|VOY|Basics, Part II}}
+*{{e|VOY|Nothing Human}}
+* {{e|VOY|Shattered}}
+* {{e|VOY|Worst Case Scenario}}
+*{{n|TTN|Taking Wing}}
+*{{n|TTN|The Red King}}
+*{{n|TTN|Orion's Hounds}}
+*{{n|TTN|Sword of Damocles}}
+*{{n|TTN|Over a Torrent Sea}}
+*{{n|TTN|Absent Enemies}}
+*{{n|TTN|Synthesis}}
+*{{n|TTN|Fallen Gods}}
+*{{n|TTN|Sight Unseen}}
+*{{n|PIC|Second Self}}
+* {{n|PIC|{{nd|Firewall}}}}
+* {{e|LDs|The Inner Fight}}
+* {{e|LDs|Old Friends, New Planets}}
+* {{e|LDs|Fissure Quest}}
+===External link===
+* {{memoryalpha}}
+*{{Wikipedia}}
+[[category:cardassians| ]]
+[[category:humanoid species]]
+[[category:races and cultures]]
+[[category:alpha Quadrant races and cultures]]
+[[category:alpha and Beta Quadrant races and cultures]]
+[[category:dominion races and cultures]]
+[[category:reptilian races and cultures]]

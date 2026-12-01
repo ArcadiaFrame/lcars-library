@@ -3,7 +3,7 @@
 id: import.memory-alpha-mars
 type: wiki-import
 title: 'Memory Alpha import: Mars'
-summary: Candidate facts from Memory Alpha "Mars" (revision 3528330), no matching record yet.
+summary: Candidate facts from Memory Alpha "Mars" (revision 3528330), matched to planet.mars.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Mars
   revision_id: 3528330
   source: source.memory-alpha-mars
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.mars
+  match: source-link
+  state: merged
+  target: planet.mars
   era:
     from: 2030
     to: 2378
@@ -39,7 +38,19 @@ data:
   - id: ma-location
     claim: 'Mars location: Sol system; Sector 001; Alpha Quadrant.'
     from: infobox:location
+    field: /location
+    value: Sol system; Sector 001; Alpha Quadrant
     raw: Sol system; Sector 001; Alpha Quadrant
+  - id: ma-class
+    claim: 'Mars: class M (distant past); K (following orbital shift due to destruction of ).'
+    from: infobox:class
+    field: /class
+    value: M (distant past); K (following orbital shift due to destruct
+    raw: M (distant past); K (following orbital shift due to destruction of )
+  - id: ma-species
+    claim: Mars is home to Martian insects (both extinct).
+    from: infobox:species
+    raw: Martian insects (both extinct)
   - id: ma-status
     claim: 'Mars: Inhabited (as of 3196).'
     from: infobox:status
@@ -48,12 +59,27 @@ data:
     resolved:
     - org.daystrom-institute
     - org.starfleet
+    - org.united-federation-of-planets
+    - person.cassell
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.erica-ortegas
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.michael-burnham
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.robert-april
+    - planet.earth
+    - planet.luna
+    - region.federation-space
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - species.doldrm
     - species.human
+    - species.talosian
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Class M
@@ -76,12 +102,9 @@ data:
     - Fourth planets
     - Species
     - Dol'drm (planet)
-    - Cassell
     - Habitable zone
-    - Earth
     - Colony
     - Utopia Planitia Fleet Yards
-    - Federation
     - Starship
     - Attack on Mars
     - Synth
@@ -116,7 +139,6 @@ data:
     - Water
     - Mount Everest
     - Humanoid
-    - Dol'drm
     - Arachnid
     - Valles Marineris
     - Antimatter
@@ -207,30 +229,23 @@ data:
     - Polar cap
     - Terraform
     - Captain
-    - Jonathan Archer
     - Daniels' database
     - Interspatial parasite
-    - Alpha Centauri
     - Vega colony
     - Terra Prime
     - John Frederick Paxton
     - Orpheus Mining Complex
-    - Luna
     - Hijacking
     - Device
     - Starfleet Headquarters
     - Commander
-    - Charles Tucker III
     - San Francisco Bay
     - Lowland
     - Environmental suit
     - Vacation
     - Supernova
     - Admiral
-    - Robert April
-    - Montgomery Scott
     - Pilot
-    - Erica Ortegas
     - Sargon
     - Body
     - Wing
@@ -256,3 +271,14 @@ data:
     - Benjamin Sisko
     - Constable
     - Odo
+    - Joseph Sisko
+    - Jake Sisko
+    - Leyton
+    - Coup d'état
+    - Romulus system
+    - Rogue
+    - Planetary defense system
+    - Agnes Jurati
+    - Raffaela Musiker
+    - Kyrian
+    - The Doctor

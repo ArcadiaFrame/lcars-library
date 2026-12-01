@@ -19,7 +19,7 @@ data:
   page: Richard Daystrom
   revision_id: 3522314
   source: source.memory-alpha-richard-daystrom
-  match: title
+  match: source-link
   state: pending
   target: person.richard-daystrom
   era:
@@ -43,6 +43,9 @@ data:
   - id: ma-affiliation
     claim: Richard Daystrom is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'Richard Daystrom''s occupation: Doctor of Computer Science; Inventor.'
@@ -58,10 +61,10 @@ data:
     resolved:
     - org.daystrom-institute
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - United Federation of Planets
     - Doctorate
     - Computer science
     - Inventor
@@ -93,7 +96,6 @@ data:
     - Nervous breakdown
     - Death
     - Suicide
-    - Federation
     - Daystrom Award
     - Daystrom Station
     - Biography

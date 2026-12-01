@@ -3,7 +3,7 @@
 id: import.memory-beta-katrina-cornwell
 type: wiki-import
 title: 'Memory Beta import: Katrina Cornwell'
-summary: Candidate facts from Memory Beta "Katrina Cornwell" (revision 942673), no matching record yet.
+summary: Candidate facts from Memory Beta "Katrina Cornwell" (revision 942673), matched to person.katrina-cornwell.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Katrina Cornwell
   revision_id: 942673
   source: source.memory-beta-katrina-cornwell
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.katrina-cornwell
+  match: source-link
+  state: merged
+  target: person.katrina-cornwell
   era:
     from: 2256
     to: 2258
@@ -54,6 +53,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     - org.section-31
     raw: Federation, Starfleet, Section 31
@@ -79,12 +79,12 @@ data:
     resolved:
     - org.section-31
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.leland
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Flag officer
     - Doctor
     - Vice admiral

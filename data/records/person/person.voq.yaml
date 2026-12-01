@@ -1,0 +1,137 @@
+id: person.voq
+type: person
+title: Voq
+aliases:
+- VoQ
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-voq
+    revision_id: 3451214
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  died:
+    year: 2257
+  occupation: Warrior
+  name:
+    full: Voq
+  species:
+  - species.klingon
+facts:
+- id: ma-species
+  claim: Voq is Klingon.
+  tags:
+    sources:
+    - source: source.memory-alpha-voq
+      revision_id: 3451214
+      section: infobox
+- id: ma-affiliation
+  claim: Voq is affiliated with House of T'Kuvma.
+  tags:
+    sources:
+    - source: source.memory-alpha-voq
+      revision_id: 3451214
+      section: infobox
+- id: ma-rank
+  claim: 'Voq''s rank (latest shown on the wiki): Torchbearer.'
+  tags:
+    sources:
+    - source: source.memory-alpha-voq
+      revision_id: 3451214
+      section: infobox
+- id: ma-children
+  claim: 'Voq, children: Tenavik.'
+  tags:
+    sources:
+    - source: source.memory-alpha-voq
+      revision_id: 3451214
+      section: infobox
+- id: ma-status
+  claim: 'Voq: Deceased (as of 2257).'
+  tags:
+    sources:
+    - source: source.memory-alpha-voq
+      revision_id: 3451214
+      section: infobox
+- id: mb-species
+  claim: Voq is Klingon (Albino).
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: Voq died 2257.
+  field: /died
+  value:
+    year: 2257
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Voq is Male.
+  field: /gender
+  value: Male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Voq is affiliated with Klingon Empire, House of T'Kuvma.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Voq''s rank (latest shown on the wiki): Torchbearer.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Voq, spouse(s): L''Rell (lover).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Voq, children: Tenavik.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-voq
+      revision_id: 945616
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-voq, import.memory-beta-voq (Arcadia approved creating
+  the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

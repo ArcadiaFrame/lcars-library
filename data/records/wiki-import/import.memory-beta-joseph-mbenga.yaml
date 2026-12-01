@@ -19,7 +19,7 @@ data:
   page: Joseph M'Benga
   revision_id: 976441
   source: source.memory-beta-joseph-mbenga
-  match: title
+  match: source-link
   state: pending
   target: person.joseph-m-benga
   era:
@@ -58,6 +58,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-rank
@@ -100,18 +101,25 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christine-chapel
     - person.christopher-pike
     - person.james-t-kirk
     - person.leonard-mccoy
     - person.mark-piper
+    - person.pavel-chekov
+    - person.sarek
+    - person.tprynn
+    - planet.earth
+    - region.galactic-barrier
     - ship.enterprise-ncc-1701
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - Nakuru
     - Kenya
-    - Earth
     - Gichinga M'Benga
     - Wangera M'Benga
     - Nicolas M'Benga
@@ -119,7 +127,6 @@ data:
     - Sikudhani M'Benga
     - Rukiya
     - Andrea M'Benga
-    - Federation
     - Medical officer
     - Doctor
     - Pathologist
@@ -144,21 +151,17 @@ data:
     - Ezekiel Fisher
     - Rugby
     - Space station
-    - Galactic barrier
     - Chief medical officer
     - Lieutenant Commander
-    - T'Prynn
     - Val'reth
     - Tim Pennington
     - Sobon
     - Shi'Kahr
     - Modala
     - Ensign
-    - Pavel Chekov
     - Modalan
     - Nisus
     - Blood
-    - Klingon
     - Neural
     - Kalandan outpost
     - Autopsy
@@ -167,10 +170,8 @@ data:
     - Delta Gamma IV
     - Space
     - Ambassador
-    - Sarek
     - Starbase 7
     - Detente Station 1
-    - Romulan
     - 'Star Trek III: The Search for Spock'
     - USS Enterprise (NCC-1701-A)
     - Voroth Sea

@@ -19,7 +19,7 @@ data:
   page: Mark Piper
   revision_id: 927915
   source: source.memory-beta-mark-piper
-  match: title
+  match: source-link
   state: pending
   target: person.mark-piper
   era:
@@ -95,27 +95,30 @@ data:
     - org.starfleet
     - org.starfleet-academy
     - person.leonard-mccoy
+    - person.pavel-chekov
+    - planet.archernar-iv
+    - planet.delta-vega-i
+    - planet.earth
+    - planet.mestiko
     - ship.enterprise-ncc-1701
+    - species.archernarian
     - species.human
+    - species.klingon
+    - species.romulan
     unresolved:
     - Chief Medical Officer
     - Commander
     - New England
     - North America
-    - Earth
     - 'Star Trek: The Original Series'
     - Novel
     - Traitor Winds
     - My Brother's Keeper
     - Captain's Peril
     - First contact
-    - Archernarian
-    - Archernar IV
     - X-ray
     - Pulsar
     - Planet
-    - Mestiko
-    - Delta Vega I
     - Baliba'an fertility goddess
     - Oritixx
     - Latinum honor medallion
@@ -125,6 +128,3 @@ data:
     - John Hopkins University
     - Baltimore
     - Jim Leong
-    - Pavel Chekov
-    - Klingon
-    - Romulan

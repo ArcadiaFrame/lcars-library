@@ -59,14 +59,22 @@ data:
     - event.tycho-iv-2257
     - org.starfleet
     - org.starfleet-intelligence
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.james-t-kirk
+    - person.laan-noonien-singh
+    - person.montgomery-scott
+    - person.robert-april
+    - person.una-chin-riley
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.dikironium-cloud-creature
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - Mirror universe
-    - Federation
     - Captain
     - Nechama Rabin
     - Kelly Bogle
@@ -80,13 +88,11 @@ data:
     - Registry number
     - USS
     - Stardate
-    - Robert April
     - Reference book
     - Star Fleet Technical Manual
     - FASA RPG
     - San Francisco Fleet Yards
     - California
-    - Earth
     - Dedication plaque
     - Bridge
     - CO
@@ -112,7 +118,6 @@ data:
     - Tred Kegin
     - Victoria Leigh
     - Secondary hull
-    - Dikironium cloud creature
     - Phaser
     - Lieutenant
     - Acting captain
@@ -121,7 +126,6 @@ data:
     - Winston Driveon
     - Cadet cruise
     - Rimbor Engagement
-    - Klingon
     - Rimbor
     - Civilian
     - Scientist
@@ -137,14 +141,12 @@ data:
     - Primary hull
     - 2209 SFC
     - Assistant chief engineer
-    - Montgomery Scott
     - Starfleet Remembrance Day
     - Remembrance Day pin
     - Saucer section
     - Warp nacelle
     - Promoted
     - Lieutenant Commander
-    - Una Chin-Riley
     - Subspace fissure
     - V'Rel
     - Federation Day
@@ -178,8 +180,6 @@ data:
     - Alternate timeline
     - Future
     - Commander
-    - La'An Noonien-Singh
-    - Romulan
     - Plasma torpedo
     - Timeline
     - Second Romulan War

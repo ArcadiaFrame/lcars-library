@@ -1,0 +1,49 @@
+id: species.kzinti
+type: species
+title: Kzinti
+aliases:
+- Berikazin
+- Kzin
+- Kzinti (mirror)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-kzinti
+    revision_id: 3523776
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+facts:
+- id: ma-planet
+  claim: The Kzinti homeworld is Kzin.
+  tags:
+    sources:
+    - source: source.memory-alpha-kzinti
+      revision_id: 3523776
+      section: infobox
+- id: ma-quadrant
+  claim: Kzinti space is in the Alpha or Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-kzinti
+      revision_id: 3523776
+      section: infobox
+- id: mb-classification
+  claim: 'Kzinti: feline humanoid.'
+  field: /classification
+  value: feline humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-kzinti
+      revision_id: 949778
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-kzinti, import.memory-beta-kzinti (Arcadia approved
+  creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

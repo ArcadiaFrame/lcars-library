@@ -1,0 +1,30 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Valeo Beta V", revision 847548. https://memory-beta.fandom.com/wiki/Valeo_Beta_V?oldid=847548
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{planetInfobox
+| Planet Name = Valeo Beta V
+| Bodytype = [[planet]]
+| Icon1 = {{quadrantAB-icon}}
+| Location = [[Valeo Beta]] [[star]] [[system]], {{quadrantAB}}
+| altimage = enterprise tows Peregrine.jpg
+| altcaption = [[Planet]] image.
+| Image = peregrineCrash.jpg
+}}
+'''Valeo Beta V''' was a [[planet]] located somewhere in the [[space]] of {{quadrantAB}}s, the [[fifth planet]] in [[orbit]] of the [[Valeo Beta]] [[star]] [[system]]. ({{e|SNW|All Those Who Wander}})
+
+{{stub-planet}}
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2243-2264)}}
+
+===References===
+* {{e|SNW|All Those Who Wander}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Valeo Beta 05}}
+[[category:planets]]
+[[category:alpha and Beta Quadrant planets]]
+[[category:fifth planets]]

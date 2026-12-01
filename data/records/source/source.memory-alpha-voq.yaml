@@ -1,0 +1,67 @@
+id: source.memory-alpha-voq
+type: source
+title: 'Memory Alpha: Voq'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-voq
+    revision_id: 3451214
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Voq
+    url: https://memory-alpha.fandom.com/wiki/Voq
+    revision_id: 3451214
+    retrieved: '2026-12-01'
+    pageid: 233187
+    timestamp: '2026-02-23T23:00:14Z'
+    categories:
+    - Klingons
+    redirects_from:
+    - VoQ
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Klingon
+        affiliation: House of T'Kuvma
+        rank: Torchbearer
+        occupation: Warrior
+        status: Deceased
+        datestatus: '2257'
+        died: '2257'
+        mstatus: Single
+        children: Tenavik
+        actor: Shazad Latif
+        partner: L'Rell (lover)
+    sections:
+    - Biography
+    - Torchbearer
+    - Marooned
+    - Transformation
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Voq", revision 3451214
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/voq.wiki

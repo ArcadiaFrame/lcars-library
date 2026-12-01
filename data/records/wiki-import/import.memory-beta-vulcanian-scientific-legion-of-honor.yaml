@@ -19,7 +19,7 @@ data:
   page: Vulcanian Scientific Legion of Honor
   revision_id: 972623
   source: source.memory-beta-vulcanian-scientific-legion-of-honor
-  match: title
+  match: source-link
   state: pending
   target: award.vulcanian-scientific-legion-of-honor
   era:

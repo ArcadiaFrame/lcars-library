@@ -3,7 +3,7 @@
 id: import.memory-beta-ferengi
 type: wiki-import
 title: 'Memory Beta import: Ferengi'
-summary: Candidate facts from Memory Beta "Ferengi" (revision 967589), no matching record yet.
+summary: Candidate facts from Memory Beta "Ferengi" (revision 967589), matched to species.ferengi.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Ferengi
   revision_id: 967589
   source: source.memory-beta-ferengi
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.ferengi
+  match: source-link
+  state: merged
+  target: species.ferengi
   era:
     from: 2151
     to: 2375

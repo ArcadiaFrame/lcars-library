@@ -19,7 +19,7 @@ data:
   page: Starfleet Academy
   revision_id: 3521940
   source: source.memory-alpha-starfleet-academy
-  match: title
+  match: source-link
   state: pending
   target: org.starfleet-academy
   era:
@@ -32,14 +32,22 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.leonard-mccoy
     - person.michael-burnham
+    - planet.andoria
+    - planet.betazed
+    - planet.earth
+    - planet.mars
+    - planet.vulcan
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - species.orion
     - system.sol
     unresolved:
     - Campus
     - Academy
-    - Earth
     - Star system
     - Sector 001
     - Alpha Quadrant
@@ -49,8 +57,6 @@ data:
     - Commandant
     - Chancellor of Starfleet Academy
     - War College
-    - United Earth
-    - Federation
     - Latin language
     - Officer
     - :File:Starfleet Academy logo 2368.png
@@ -66,14 +72,10 @@ data:
     - Stardate
     - Attack on Mars
     - Beta Quadrant
-    - Andoria
-    - Ni'Var
     - Ferenginar
-    - Betazed
     - Klingon Empire
     - Romulan Free State
     - Denobula
-    - Orion
     - Admiral
     - Dave Blass
     - The Burn
@@ -130,7 +132,6 @@ data:
     - Chain of Command (Blu-ray)
     - Enlisted
     - Starfleet Technical Services Academy
-    - Mars
     - Temporal mechanics
     - Ronald D. Moore
     - Enrique Muniz
@@ -177,14 +178,12 @@ data:
     - Nl:Starfleet academie
     - Pl:Akademia Gwiezdnej Floty
     - Sv:Stjärnflottans akademi
-    - United Federation of Planets
     - USS Athena
     - Miranda class
     - Nebula class
     - USS Brattain
     - USS Phoenix
     - USS Sutherland (NCC-72015)
-    - USS Discovery
     - USS Leondegrance
     - USS Prodigy
     - USS Republic

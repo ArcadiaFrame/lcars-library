@@ -3,7 +3,7 @@
 id: import.memory-beta-sarek
 type: wiki-import
 title: 'Memory Beta import: Sarek'
-summary: Candidate facts from Memory Beta "Sarek" (revision 976214), no matching record yet.
+summary: Candidate facts from Memory Beta "Sarek" (revision 976214), matched to person.sarek.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Sarek
   revision_id: 976214
   source: source.memory-beta-sarek
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.sarek
+  match: source-link
+  state: merged
+  target: person.sarek
   era:
     from: 2165
     to: 2368
@@ -57,6 +56,9 @@ data:
   - id: mb-affiliation
     claim: Sarek is affiliated with Confederacy of Vulcan; House Sekir; United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: Confederacy of Vulcan; House Sekir; United Federation of Planets
   - id: mb-occupation
     claim: 'Sarek''s occupation: diplomat.'
@@ -89,8 +91,14 @@ data:
     from: infobox:other relatives
     raw: Zar (grandson)
   candidate_relations:
+  - type: married
+    target: person.amanda-grayson
+    note: 'wiki spouse(s): T''Rea, Amanda Grayson, Perrin'
   - type: parent-of
     target: person.spock
+    note: 'wiki children: Spock, Sybok, Michael Burnham'
+  - type: parent-of
+    target: person.sybok
     note: 'wiki children: Spock, Sybok, Michael Burnham'
   - type: parent-of
     target: person.michael-burnham
@@ -99,17 +107,37 @@ data:
     resolved:
     - event.battle-of-the-binary-stars
     - event.klingon-war
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.david-marcus
     - person.james-t-kirk
+    - person.katrina-cornwell
     - person.leonard-mccoy
     - person.michael-burnham
+    - person.montgomery-scott
+    - person.philippa-georgiou
+    - person.saavik
+    - person.saru
     - person.spock
+    - person.surak
+    - person.sybok
+    - planet.andoria
+    - planet.earth
+    - planet.vulcan
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
     - species.andorian
+    - species.borg
+    - species.cardassian
     - species.human
+    - species.romulan
     - species.tellarite
+    - species.trill
     - species.vulcan
     unresolved:
     - TNG
@@ -121,23 +149,16 @@ data:
     - Silek
     - Zar
     - T'Rea
-    - Amanda Grayson
     - Perrin
-    - Sybok
     - Confederacy of Vulcan
     - House Sekir
-    - United Federation of Planets
     - Diplomacy
-    - Ni'Var
     - Ambassador
-    - Federation
     - Bendii Syndrome
     - Year
     - ShiKahr
     - Sas-a-Shar
     - 18 June
-    - Surak
-    - Earth
     - World Series
     - Interstellar Comprehensive Trade Act
     - Vulcan Embassy
@@ -167,12 +188,9 @@ data:
       Diplomatic Relations
     - XO
     - Vulcan Hello
-    - Philippa Georgiou
     - Cancri IV
     - Klingon Houses
     - V'Latak
-    - Katrina Cornwell
-    - Saru
     - Gabriel Lorca
     - Coridan III
     - Gav
@@ -189,7 +207,6 @@ data:
     - Sonak
     - Transporter
     - Legaran
-    - Federation Council
     - Genesis Planet
     - Federation President
     - Cetacean Probe
@@ -201,7 +218,6 @@ data:
     - Thelianaresth th'Vorothishria
     - Cardassian Union
     - Curzon Dax
-    - Trill
     - Trill symbiont
     - Symmetrists
     - Sakkath
@@ -214,23 +230,16 @@ data:
     - Tasmeen
     - Shuttlecraft
     - Lunaport
-    - Saavik
     - Hellguard
-    - Romulan
     - Thelin th'Valrass
-    - David Marcus
     - Andorian Science Institute
-    - Andoria
     - Starfleet Headquarters
-    - Montgomery Scott
     - Nexus
     - Supreme Arbiter of the Alliance
     - Alliance
     - Borg Collective
-    - Cardassian
     - Alliance Council
     - Zarcot
-    - Borg
     - Scientist
     - Kasok
     - Alliance Outpost Number 3
@@ -246,8 +255,5 @@ data:
     - Photon torpedo
     - Borg cube
     - Mark Lenard
-    - USS Shenzhou (NCC-1227)
-    - USS Shenzhou
-    - USS Discovery
     - USS Enterprise (NCC-1701-D)
     - USS Sarek

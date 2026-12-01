@@ -28,26 +28,29 @@ data:
   links:
     resolved:
     - class.nimitz
+    - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.michael-burnham
+    - person.philippa-georgiou
+    - person.sarek
+    - person.tkuvma
+    - person.voq
+    - ship.sarcophagus
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
-    - Federation-Klingon War of 2256
     - May
     - The Binaries
     - Great House
-    - T'Kuvma
-    - United Federation of Planets
     - Klingon Empire
     - Captain
-    - Philippa Georgiou
     - Admiral
     - Brett Anderson
-    - Sarcophagus
     - Klingon cleave ship
     - Warship
     - Birds-of-Prey
-    - Klingon
     - Year
     - Battle of Donatu V
     - Donatu V
@@ -64,7 +67,6 @@ data:
     - Klingon High Council
     - Time
     - Ambassador
-    - Sarek
     - Crew
     - Brig
     - Mutiny
@@ -73,7 +75,6 @@ data:
     - Cloaking device
     - Ash Tyler
     - House of Kor
-    - Voq
     - House of Mo'Kai
     - Cadet
     - J'Ula
@@ -91,7 +92,6 @@ data:
     - USS Gagarin (NCC-1309)
     - USS Kerala (NCC-1255)
     - USS Ride
-    - USS Shenzhou (NCC-1227)
     - USS Shran (NCC-1413)
     - USS Sioux
     - USS T'Plana-Hath
@@ -109,7 +109,6 @@ data:
     - USS Europa (NCC-1648) (II)
     - Europa class
     - Shepard class
-    - USS Shenzhou
     - Walker class
     - Shenzhou class
     - Magee class

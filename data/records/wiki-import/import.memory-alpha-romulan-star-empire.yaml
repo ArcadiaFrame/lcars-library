@@ -3,7 +3,7 @@
 id: import.memory-alpha-romulan-star-empire
 type: wiki-import
 title: 'Memory Alpha import: Romulan Star Empire'
-summary: Candidate facts from Memory Alpha "Romulan Star Empire" (revision 3405834), no matching record yet.
+summary: Candidate facts from Memory Alpha "Romulan Star Empire" (revision 3405834), matched to org.romulan-star-empire.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Romulan Star Empire
   revision_id: 3405834
   source: source.memory-alpha-romulan-star-empire
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.romulan-star-empire
+  match: source-link
+  state: merged
+  target: org.romulan-star-empire
   era:
     from: 2154
     to: 2387
@@ -31,11 +30,23 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-earth
+    - org.united-federation-of-planets
+    - org.vulcan-high-command
     - person.james-t-kirk
+    - person.q
+    - person.surak
+    - planet.earth
+    - region.romulan-neutral-zone
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.cardassian
+    - species.ferengi
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
+    - species.tholian
     - species.vulcan
     unresolved:
     - Beta Quadrant
@@ -46,28 +57,21 @@ data:
     - Imperial Senate
     - Romulan military
     - Tal Shiar
-    - Romulan
     - Reman
     - Romulan language
     - Reman language
     - Planet
     - Intelligence
     - Diplomacy
-    - United Federation of Planets
     - Romulan Free State
     - Romulan history
-    - Surak
     - Time of Awakening
     - Remus
     - Warp drive
     - Starship
-    - United Earth
-    - Vulcan High Command
-    - Earth
     - Romulan drone ship
     - Earth-Romulan War
     - Battle of Cheron
-    - Romulan Neutral Zone
     - Neutral Zone Incursion
     - Romulan Bird-of-Prey
     - Outpost
@@ -103,7 +107,6 @@ data:
     - Province
     - Proconsul
     - Vice-proconsul
-    - Q
     - Emperor
     - Ambassador
     - Caithlin Dar
@@ -136,18 +139,14 @@ data:
     - Monte Thrasher
     - Paul Schneider
     - Roman Empire
-    - Cardassian
-    - Klingon
     - Battle of the Omarion Nebula
     - Miradorn
-    - Tholian
     - Odo
     - Cardassian-Romulan border
     - Dust
     - Captain
     - Kathryn Janeway
     - Tom Paris
-    - Ferengi
     - Chakotay
     - Disruptor
     - Planetoid
@@ -168,7 +167,6 @@ data:
     - Rihannsu
     - 'Star Trek: Encounters'
     - Alternate timeline
-    - Federation
     - Star Trek Online
     - Sela
     - Bg:Ромуланска звездна империя

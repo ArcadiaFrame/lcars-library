@@ -1,0 +1,26 @@
+id: planet.essof-iv
+type: planet
+title: Essof IV
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-essof-iv
+    revision_id: 3443648
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Essof IV: Habitable (as of 32nd century).'
+  tags:
+    sources:
+    - source: source.memory-alpha-essof-iv
+      revision_id: 3443648
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-essof-iv (Arcadia approved creating the proposals).
+  [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

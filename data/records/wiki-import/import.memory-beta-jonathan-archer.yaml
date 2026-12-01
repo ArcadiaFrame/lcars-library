@@ -3,7 +3,7 @@
 id: import.memory-beta-jonathan-archer
 type: wiki-import
 title: 'Memory Beta import: Jonathan Archer'
-summary: Candidate facts from Memory Beta "Jonathan Archer" (revision 971858), no matching record yet.
+summary: Candidate facts from Memory Beta "Jonathan Archer" (revision 971858), matched to person.jonathan-archer.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Jonathan Archer
   revision_id: 971858
   source: source.memory-beta-jonathan-archer
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.jonathan-archer
+  match: source-link
+  state: merged
+  target: person.jonathan-archer
   era:
     from: 2112
     to: 2255
@@ -55,7 +54,10 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-earth
     - org.starfleet
+    - org.coalition-of-planets
+    - org.united-federation-of-planets
     - org.starfleet
     raw: United Earth Starfleet; Coalition of Planets; Federation Starfleet; Andorian Imperial Guard
   - id: mb-rank
@@ -76,34 +78,50 @@ data:
     raw: Starfleet Chief of Staff
   links:
     resolved:
+    - org.coalition-of-planets
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.charles-tucker-iii
     - person.christopher-pike
+    - person.elias-vaughn
     - person.james-t-kirk
+    - person.matt-decker
+    - person.philippa-georgiou
+    - person.robert-april
+    - person.soval
+    - person.tpol
+    - planet.andoria
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.qonos
     - ship.enterprise-ncc-1701
+    - ship.enterprise-nx-01
+    - species.bajoran
     - species.human
+    - species.romulan
     - species.vulcan
+    - species.xindi
     unresolved:
     - Scott Bakula
     - President of the United Federation of Planets
-    - United Earth
     - Avaranthi sh'Rothress
     - Gralless
     - New York
     - United States of America
-    - Earth
     - Meter
     - Kilogram
     - Henry Archer
     - Sally Archer
     - Federation Councillor
     - Ambassador
-    - Andoria
     - Chief of Staff for the Federation Starfleet
     - Admiral
-    - Coalition of Planets
-    - United Federation of Planets
     - Andorian Imperial Guard
     - 9 October
     - John Gill
@@ -128,13 +146,10 @@ data:
     - Apartment
     - Commander
     - A.G. Robinson
-    - Charles Tucker III
     - NX-Alpha
     - NX-Beta
-    - Starfleet Command
     - Warp five engine
     - Klaang
-    - Qo'noS
     - Temporal Cold War
     - Civil War
     - Class M
@@ -144,18 +159,15 @@ data:
     - Xindi superweapon
     - Florida
     - Venezuela
-    - Enterprise (NX-01)
     - Suliban
     - Future Guy
     - Delphic Expanse
     - Sphere Builder
     - Earth-Romulan War
     - Second Battle of Berengaria
-    - Romulan Star Empire
     - Klingon Empire
     - May
     - T'Uerell
-    - Romulan
     - Battle of Cheron
     - September
     - Tandaran
@@ -165,7 +177,6 @@ data:
     - Min glasch Noar
     - Raldul alignment
     - Federation Commissioner of Foreign Affairs
-    - Soval
     - Rigel V
     - Rigelian Trade Commission
     - Babel Station
@@ -179,13 +190,11 @@ data:
     - Danica Erickson
     - Samuel Gardner
     - January
-    - Federation Council
     - Mike Sussman
     - Kelvin timeline
     - Lieutenant Commander
     - Transwarp beaming
     - Wall of Heroes
-    - Elias Vaughn
     - Leif Eriksson
     - Ferdinand Magellan
     - Meriwether Lewis
@@ -194,13 +203,9 @@ data:
     - Planet
     - Archer's Planet
     - Gamma Trianguli sector
-    - Robert April
-    - Matthew Decker
-    - Philippa Georgiou
     - Cadet
     - Ro Laren
     - Altek Dans
-    - Bajoran
     - Flight School
     - Omega training mission
     - Commanding officer
@@ -214,9 +219,6 @@ data:
     - Alternate reality
     - Brain
     - Memory
-    - Xindi
-    - T'Pol
-    - Ceti Alpha V
     - John Frederick Paxton
     - Tellar
     - Isolationist Party

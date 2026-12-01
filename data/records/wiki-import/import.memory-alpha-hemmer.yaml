@@ -3,7 +3,7 @@
 id: import.memory-alpha-hemmer
 type: wiki-import
 title: 'Memory Alpha import: Hemmer'
-summary: Candidate facts from Memory Alpha "Hemmer" (revision 3510080), no matching record yet.
+summary: Candidate facts from Memory Alpha "Hemmer" (revision 3510080), matched to person.hemmer.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Hemmer
   revision_id: 3510080
   source: source.memory-alpha-hemmer
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.hemmer
+  match: source-link
+  state: merged
+  target: person.hemmer
   era:
     from: 2259
     to: 2259
@@ -47,6 +46,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -67,34 +67,41 @@ data:
     resolved:
     - org.starfleet
     - org.starfleet-academy
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.john-kyle
     - person.joseph-m-benga
+    - person.laan-noonien-singh
+    - person.marie-batel
     - person.nyota-uhura
+    - person.pelia
     - person.spock
+    - person.una-chin-riley
+    - phenomenon.bannons-nebula
+    - phenomenon.jonisian-nebula
+    - planet.hetemit-ix
+    - planet.parnassus-beta
+    - planet.valeo-beta-v
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.gorn
     - species.human
     - species.vulcan
     unresolved:
     - Aenar
-    - Federation
     - Lieutenant
     - Chief engineer
     - Deceased
-    - Valeo Beta V
     - Bruce Horak
     - Male
     - Officer
-    - Gorn
     - Botanist
     - Flora
     - Pacifist
     - Death
     - Hatchling
-    - La'An Noonien-Singh
     - Commander
-    - Pelia
     - Starship Maintenance 307
     - Louvier
     - Cadet
@@ -105,18 +112,15 @@ data:
     - Photon torpedo
     - Comet
     - C/2260-Quentin
-    - Hetemit IX
     - Transporter chief
     - Transporter
     - Landing party
     - Light virus
-    - Una Chin-Riley
     - Medical transporter
     - Rukiya
     - Pattern buffer
     - Cargo bay
     - Consciousness
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Egg
@@ -125,12 +129,8 @@ data:
     - Ravine
     - Broken Circle
     - Extradimensional lifeform
-    - Bannon's Nebula
-    - Number One
     - Lanthanite
     - Sadness
-    - Marie Batel
-    - Parnassus Beta
     - Ushaan
     - Lieutenant junior grade
     - USS Athena commemoration wall
@@ -174,4 +174,3 @@ data:
     - USS Peregrine
     - USS Angelou
     - USS Athena
-    - USS Discovery

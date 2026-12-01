@@ -1,0 +1,27 @@
+id: planet.doctari-alpha
+type: planet
+title: Doctari Alpha
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-doctari-alpha
+    revision_id: 3526218
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Beta Quadrant
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Doctari Alpha: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-doctari-alpha
+      revision_id: 3526218
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-doctari-alpha (Arcadia approved creating the proposals).
+  [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says otherwise.

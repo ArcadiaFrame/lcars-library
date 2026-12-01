@@ -19,7 +19,7 @@ data:
   page: Spock
   revision_id: 3525075
   source: source.memory-alpha-spock
-  match: title
+  match: source-link
   state: pending
   target: person.spock
   era:
@@ -61,6 +61,9 @@ data:
   - id: ma-affiliation
     claim: Spock is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'Spock''s occupation: Federation ambassador.'
@@ -101,6 +104,17 @@ data:
     from: infobox:status
     raw: MIA (prime universe); Deceased (alternate reality)
   candidate_relations:
+  - type: child-of
+    target: person.sarek
+    role: father
+    note: 'wiki father: Sarek'
+  - type: child-of
+    target: person.amanda-grayson
+    role: mother
+    note: 'wiki mother: Amanda Grayson (biological); Perrin (stepmother)'
+  - type: sibling-of
+    target: person.sybok
+    note: 'wiki sibling: Sybok (paternal half-brother); Michael Burnham (foster sister)'
   - type: sibling-of
     target: person.michael-burnham
     note: 'wiki sibling: Sybok (paternal half-brother); Michael Burnham (foster sister)'
@@ -111,31 +125,81 @@ data:
     resolved:
     - award.vulcanian-scientific-legion-of-honor
     - event.red-angel-2257
+    - org.federation-council
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.terran-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.benjamin-finney
+    - person.brad-boimler
+    - person.charles-tucker-iii
     - person.christine-chapel
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.gary-mitchell
+    - person.hemmer
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.joseph-m-benga
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
     - person.leland
     - person.leonard-mccoy
+    - person.marie-batel
     - person.michael-burnham
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.roger-korby
+    - person.saavik
+    - person.sarek
     - person.stonn
+    - person.surak
+    - person.sybok
     - person.t-pring
+    - person.tpol
+    - person.trelane
+    - person.una-chin-riley
+    - phenomenon.jonisian-nebula
+    - planet.andoria
+    - planet.babel
+    - planet.boreth
+    - planet.cesnar
+    - planet.delta-vega
+    - planet.doctari-alpha
+    - planet.earth
+    - planet.essof-iv
+    - planet.mars
+    - planet.rigel-vii
+    - planet.rura-penthe
+    - planet.talos-iv
+    - planet.valeo-beta-v
+    - planet.vulcan
+    - region.galactic-barrier
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - ship.nomad
+    - ship.uss-discovery
+    - species.borg
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.orion
+    - species.rodaxian
+    - species.romulan
+    - species.talosian
+    - species.tholian
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - Hybrid
-    - United Federation of Planets
     - Captain
     - Retired
-    - Federation
     - Ambassador
     - Serial number
     - MIA
@@ -146,11 +210,8 @@ data:
     - Resurrection
     - Engine room
     - New Vulcan
-    - Sarek
-    - Amanda Grayson
     - Perrin
     - Stepmother
-    - Sybok
     - Paternal
     - Half-brother
     - Fosterage
@@ -217,13 +278,10 @@ data:
     - Alice Through the Looking Glass
     - Kahs-wan
     - Le-matya
-    - Surak
     - Alternate timeline
     - Guardian of Forever
     - Death
-    - Gabrielle Burnham
     - Mike Burnham
-    - Doctari Alpha
     - Art
     - Dragon
     - Monster
@@ -247,15 +305,11 @@ data:
     - ENT Season 4
     - Ensign
     - Lieutenant
-    - Una Chin-Riley
     - Turbolift
     - Landing party
-    - Rigel VII
     - Vega colony
     - Radio
     - Distress call
-    - Talos IV
-    - Talosian
     - General Order 7
     - Gene Roddenberry
     - 'Undeveloped Star Trek: The Original Series episodes'
@@ -268,8 +322,6 @@ data:
     - Red burst
     - Unnamed Alpha and Beta Quadrant planets
     - Mind meld
-    - Earth
-    - Andor
     - Tellar Prime
     - Starbase 5
     - Vulcan nerve pinch
@@ -280,24 +332,18 @@ data:
     - NCIA-93
     - Vina
     - Control
-    - Essof IV
     - Red Angel suit
     - Time crystal
     - Battle near Xahea
     - Wormhole
-    - USS Discovery
     - Terralysium
     - Ankeshtan K'til
     - Consciousness
-    - Jonisian Nebula
     - Fairy tale
     - The Kingdom of Elysian
     - Pollux
-    - Valeo Beta V
     - Federation Day
     - Saltavantur
-    - Roger Korby
-    - Trelane
     - Wedding
     - Wedding rehearsal
     - Chimera blossom
@@ -308,26 +354,53 @@ data:
     - Omicron Ceti III
     - Interstellar squall
     - 65 million years ago
-    - Mars
-    - Dol'drm
     - Chicxulub asteroid
     - Dol'drm (planet)
     - Future Federation Leaders
-    - Rodaxian
     - Civil war
-    - Cesnar
     - Photosynthetic technology
     - Angelo-1
     - Kal Rekk
     - Transporter
     - Second officer
     - Fleet captain
-    - Galactic barrier
-    - Milky Way Galaxy
-    - Delta Vega
     - Neutral Zone Incursion
     - Bridge
-    - Romulan
     - Commodore
     - Jose I. Mendez
     - Away mission
+    - Taurus II
+    - Metron
+    - US Air Force
+    - Landru
+    - Beta III
+    - Augment
+    - Stasis
+    - Eminiar VII
+    - Vendikar
+    - Tricobalt
+    - Janus VI
+    - Miner
+    - Horta
+    - Silicon nodule
+    - Organia
+    - Klingon Empire
+    - Organian
+    - Merchant
+    - Dr.
+    - Edith Keeler
+    - Pacifism
+    - United States of America
+    - World War II
+    - Adolf Hitler
+    - Denevan neural parasite
+    - Deneva
+    - Inner eyelid
+    - Probe
+  conflicts:
+  - field: /affiliations
+    ours:
+    - org.starfleet
+    theirs:
+    - org.united-federation-of-planets
+    note: 'ma-affiliation vs record data: wiki adds org.united-federation-of-planets'

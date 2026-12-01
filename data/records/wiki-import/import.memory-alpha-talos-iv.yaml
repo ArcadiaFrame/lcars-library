@@ -3,7 +3,7 @@
 id: import.memory-alpha-talos-iv
 type: wiki-import
 title: 'Memory Alpha import: Talos IV'
-summary: Candidate facts from Memory Alpha "Talos IV" (revision 3373469), no matching record yet.
+summary: Candidate facts from Memory Alpha "Talos IV" (revision 3373469), matched to planet.talos-iv.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Talos IV
   revision_id: 3373469
   source: source.memory-alpha-talos-iv
-  match: none
-  state: pending
-  proposed_type: planet
-  proposed_id: planet.talos-iv
+  match: source-link
+  state: merged
+  target: planet.talos-iv
   era:
     from: 2236
     to: 2369
@@ -30,7 +29,22 @@ data:
   - id: ma-location
     claim: 'Talos IV location: Talos system; Talos star group; Alpha Quadrant; ~2 light years from Starbase 11.'
     from: infobox:location
+    field: /location
+    value: Talos system; Talos star group; Alpha Quadrant; ~2 light years from Starbase 11
     raw: Talos system; Talos star group; Alpha Quadrant; ~2 light years from Starbase 11
+  - id: ma-class
+    claim: 'Talos IV: class M.'
+    from: infobox:class
+    field: /class
+    value: M
+    raw: M
+  - id: ma-species
+    claim: Talos IV is home to Talosians; Talosian singing plant.
+    from: infobox:species
+    field: /native_species
+    value:
+    - species.talosian
+    raw: Talosians; Talosian singing plant
   - id: ma-status
     claim: 'Talos IV: Habitable (as of 2328).'
     from: infobox:status
@@ -38,15 +52,18 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.michael-burnham
+    - person.robert-april
     - person.spock
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.human
+    - species.talosian
     unresolved:
     - Class M
     - Planet
-    - Talosian
     - Talosian singing plant
     - Talos system
     - Talos star group
@@ -64,13 +81,11 @@ data:
     - Oxygen
     - Nitrogen
     - Gravity
-    - Earth
     - Warp drive
     - Distant past
     - Nuclear war
     - Extinction-level event
     - Evolve
-    - Federation
     - Starship
     - Captain
     - Distress call
@@ -100,7 +115,6 @@ data:
     - Reference works
     - The Making of Star Trek
     - Crab
-    - Robert April
     - Jim Paisley
     - 'Star Trek Creator: The Authorized Biography of Gene Roddenberry'
     - Desilu Culver Stage 16

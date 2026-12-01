@@ -3,7 +3,7 @@
 id: import.memory-beta-khan-noonien-singh
 type: wiki-import
 title: 'Memory Beta import: Khan Noonien Singh'
-summary: Candidate facts from Memory Beta "Khan Noonien Singh" (revision 969496), no matching record yet.
+summary: Candidate facts from Memory Beta "Khan Noonien Singh" (revision 969496), matched to person.khan-noonien-singh.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Khan Noonien Singh
   revision_id: 969496
   source: source.memory-beta-khan-noonien-singh
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.khan-noonien-singh
+  match: source-link
+  state: merged
+  target: person.khan-noonien-singh
   era:
     from: 2254
     to: 2374
@@ -76,19 +75,30 @@ data:
       (descendants).'
     from: infobox:other relatives
     raw: Sa'an Noonien-Singh, Manu Noonien-Singh, La'An Noonien-Singh (descendants)
+  candidate_relations:
+  - type: related-to
+    target: person.laan-noonien-singh
+    role: relative
+    note: 'wiki other relatives: Sa''an Noonien-Singh, Manu Noonien-Singh, La''An Noonien-Singh (descendants)'
   links:
     resolved:
     - org.section-31
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - person.laan-noonien-singh
     - person.leonard-mccoy
     - person.spock
+    - planet.ceti-alpha-v
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - species.gorn
     - species.human
+    - species.klingon
+    - species.romulan
     unresolved:
     - Augment
     - Cm
     - Kg
-    - Earth
     - India
     - Temporal Wars
     - Cryogenics
@@ -99,7 +109,6 @@ data:
     - Commander in chief
     - Sa'an Noonien-Singh
     - Manu Noonien-Singh
-    - La'An Noonien-Singh
     - Genetic engineering
     - Eugenics Wars
     - Novelization
@@ -135,7 +144,6 @@ data:
     - Toronto
     - Canada
     - Sera
-    - Romulan
     - Temporal agent
     - Federation Department of Temporal Investigations
     - Chrysalis Island
@@ -164,7 +172,6 @@ data:
     - Joaquin Weiss
     - Captain
     - Lieutenant
-    - Ceti Alpha V
     - Ceti Alpha VI
     - Orbit
     - Class M
@@ -185,15 +192,12 @@ data:
     - Subspace communication
     - Regula I
     - Library computer
-    - Klingon
     - Admiral
     - Mutara Sector
     - Nebula
     - Noonien-Singh family
     - Surname
     - Colony
-    - United Federation of Planets
-    - Gorn
     - Bully
     - Last-of-all-Cities
     - Paragon Colony

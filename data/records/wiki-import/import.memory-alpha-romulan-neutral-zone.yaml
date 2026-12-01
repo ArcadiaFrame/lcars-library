@@ -3,7 +3,7 @@
 id: import.memory-alpha-romulan-neutral-zone
 type: wiki-import
 title: 'Memory Alpha import: Romulan Neutral Zone'
-summary: Candidate facts from Memory Alpha "Romulan Neutral Zone" (revision 3511680), no matching record yet.
+summary: Candidate facts from Memory Alpha "Romulan Neutral Zone" (revision 3511680), matched to region.romulan-neutral-zone.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Romulan Neutral Zone
   revision_id: 3511680
   source: source.memory-alpha-romulan-neutral-zone
-  match: none
-  state: pending
-  proposed_type: region
-  proposed_id: region.romulan-neutral-zone
+  match: source-link
+  state: merged
+  target: region.romulan-neutral-zone
   era:
     from: 2262
     to: 2387
@@ -32,6 +31,8 @@ data:
   - id: ma-location
     claim: 'Romulan Neutral Zone location: Beta Quadrant.'
     from: infobox:location
+    field: /location
+    value: Beta Quadrant
     raw: Beta Quadrant
   - id: ma-status
     claim: 'Romulan Neutral Zone: Abolished in the wake of the Romulan supernova (as of 2387).'
@@ -39,14 +40,19 @@ data:
     raw: Abolished in the wake of the Romulan supernova
   links:
     resolved:
+    - org.romulan-star-empire
     - org.section-31
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.james-t-kirk
+    - planet.earth
+    - region.milky-way-galaxy
     - ship.enterprise-ncc-1701
+    - species.borg
+    - species.klingon
     unresolved:
     - Romulan supernova
     - Beta Quadrant
-    - United Federation of Planets
-    - Romulan Star Empire
     - Neutral zone
     - Treaty
     - Earth-Romulan War
@@ -65,7 +71,6 @@ data:
     - Treaty of Algeron
     - Deanna Troi
     - William T. Riker
-    - Borg
     - Worf
     - Borg cube
     - Population
@@ -74,7 +79,6 @@ data:
     - Iconia
     - Defector
     - Nelvana III
-    - Starfleet Command
     - Sector
     - Starship mission status
     - Main bridge
@@ -94,7 +98,6 @@ data:
     - Deep Space 9
     - Battle of Sector 001
     - Jean-Luc Picard
-    - Earth
     - Month
     - Data
     - The Doctor
@@ -140,7 +143,6 @@ data:
     - Seven of Nine
     - Fenris Rangers
     - Anti-time future
-    - Klingon
     - Stellar cartography
     - Ready room
     - Viewscreen
@@ -148,7 +150,6 @@ data:
     - Sector Z-6
     - Trajectory
     - Vaardan
-    - Milky Way Galaxy
     - Star chart
     - Captain
     - Quarters

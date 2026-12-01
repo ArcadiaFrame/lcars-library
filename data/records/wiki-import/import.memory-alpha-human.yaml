@@ -19,7 +19,7 @@ data:
   page: Human
   revision_id: 3482048
   source: source.memory-alpha-human
-  match: title
+  match: source-link
   state: pending
   target: species.human
   era:
@@ -40,7 +40,7 @@ data:
     claim: The Human homeworld is Earth, Sol system.
     from: infobox:planet
     field: /homeworld
-    value: system.sol
+    value: planet.earth
     raw: Earth, Sol system
   - id: ma-type
     claim: 'Human: Humanoid.'
@@ -56,19 +56,35 @@ data:
     resolved:
     - event.red-angel-2257
     - org.starfleet
+    - org.terran-empire
+    - org.united-earth
+    - org.united-federation-of-planets
     - person.christopher-pike
+    - person.gabrielle-burnham
     - person.james-t-kirk
+    - person.jonathan-archer
     - person.leonard-mccoy
+    - person.q
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.luna
+    - planet.mars
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
     - species.andorian
+    - species.bajoran
+    - species.borg
+    - species.cardassian
+    - species.klingon
     - species.vulcan
+    - species.xindi
+    - system.alpha-centauri
     - system.sol
     unresolved:
     - Aditya Sahil
     - Male
     - Humanoid
     - Human language
-    - Earth
     - Alpha Quadrant
     - Edith Keeler
     - Female
@@ -79,7 +95,6 @@ data:
     - William Shakespeare
     - Desire
     - Knowledge
-    - Q
     - Data
     - Belly
     - Holosuite
@@ -108,9 +123,7 @@ data:
     - Moon
     - Human foods and beverages
     - Arts and music
-    - Borg
     - Federation members
-    - United Federation of Planets
     - First Contact
     - Alien
     - April
@@ -122,28 +135,23 @@ data:
     - Replicator
     - Gold
     - Latinum
-    - Bajoran
     - Lita
     - Credit
     - Quark's
     - Human philosophy
     - Turkana IV
-    - United Earth
     - Alpha Eridani II
     - Colony Alpha 5
     - Deneva colony
     - Deneva
     - Earth Colony II
     - Lunar Colonies
-    - Luna
     - Lunar One Colony
     - Orpheus Mining Complex
     - Martian colonies
-    - Mars
     - Martian Colony 3
     - Utopia Colony
     - Proxima colony
-    - Alpha Centauri system
     - Terra Nova colony
     - Terra Nova
     - Abandon
@@ -152,7 +160,6 @@ data:
     - Starship
     - Commanding officer
     - Captain
-    - Jonathan Archer
     - Skagaran colony
     - Delphic Expanse
     - Ancient West
@@ -161,7 +168,6 @@ data:
     - Beta Quadrant
     - Terralysium
     - World War III
-    - Gabrielle Burnham
     - Red angel suit
     - Class M
     - Pre-warp civilization
@@ -206,13 +212,11 @@ data:
     - DNA
     - Hybrid
     - Betazoid
-    - Klingon
     - Lung
     - Kidney
     - Day
     - Water
     - Week
-    - Cardassian
     - 'Star Trek: Enterprise'
     - Iron
     - Blood
@@ -264,8 +268,16 @@ data:
     - James Moriarty
     - Lewis Zimmerman
     - Emergency Medical Hologram
-  conflicts:
-  - field: /homeworld
-    ours: planet.earth
-    theirs: system.sol
-    note: 'ma-planet vs record data: ours ''planet.earth'', wiki ''system.sol'''
+    - The Doctor
+    - Photonic lifeform
+    - Alternate timeline
+    - Assimilate
+    - Interspatial parasite
+    - Brain
+    - Xindi weapon
+    - Terran (mirror)
+    - Klingon-Cardassian Alliance
+    - Odo
+    - Founder
+    - Q Continuum
+    - Quinn

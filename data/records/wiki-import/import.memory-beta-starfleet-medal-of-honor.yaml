@@ -27,30 +27,31 @@ data:
     to: 2365
   links:
     resolved:
+    - event.klingon-war
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-earth
+    - org.united-federation-of-planets
+    - person.airiam
+    - person.elias-vaughn
     - person.james-t-kirk
     - person.michael-burnham
+    - person.paul-stamets
+    - person.saru
+    - person.sylvia-tilly
     - ship.farragut
     unresolved:
     - Award
     - Officer
     - Stardate
-    - United Earth
     - Earth Alliance
     - United Earth Alliance Parliament
-    - Starfleet Command
-    - United Federation of Planets
     - Decoration
     - Captain
     - Delrin Toval
     - Klingon Empire
-    - Federation-Klingon War of 2256
-    - Saru
-    - Sylvia Tilly
-    - Paul Stamets
     - Hugh Culber
-    - Airiam
     - Joann Owosekun
     - Keyla Detmer
     - Pirate
@@ -62,7 +63,6 @@ data:
     - Lieutenant Commander
     - Data
     - Benjamin Sisko
-    - Elias Vaughn
     - Borg Invasion of 2381
     - Gen Rhys
     - R.A. Bryce

@@ -1,0 +1,167 @@
+id: person.joanna-mccoy
+type: person
+title: Joanna McCoy
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-joanna-mccoy
+    revision_id: 3445021
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  name:
+    full: Joanna McCoy
+facts:
+- id: ma-father
+  claim: 'Joanna McCoy, father: Leonard McCoy.'
+  tags:
+    sources:
+    - source: source.memory-alpha-joanna-mccoy
+      revision_id: 3445021
+      section: infobox
+- id: ma-mother
+  claim: 'Joanna McCoy, mother: Unnamed; Natira (stepmother).'
+  tags:
+    sources:
+    - source: source.memory-alpha-joanna-mccoy
+      revision_id: 3445021
+      section: infobox
+- id: ma-relative
+  claim: 'Joanna McCoy, relative: Joanna''s great-great-great-grandfather; David McCoy (paternal grandfather).'
+  tags:
+    sources:
+    - source: source.memory-alpha-joanna-mccoy
+      revision_id: 3445021
+      section: infobox
+- id: ma-status
+  claim: 'Joanna McCoy: Active (as of 2259).'
+  tags:
+    sources:
+    - source: source.memory-alpha-joanna-mccoy
+      revision_id: 3445021
+      section: infobox
+- id: mb-species
+  claim: Joanna McCoy is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Joanna McCoy was born 7 January 2249.
+  field: /born
+  value:
+    year: 2249
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Joanna McCoy is female.
+  field: /gender
+  value: female
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Joanna McCoy is affiliated with Federation.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Joanna McCoy''s occupation: nurse, Ravent General Hospital, Mantilles (c. 2282-2288).'
+  field: /occupation
+  value: nurse, Ravent General Hospital, Mantilles (c. 2282-2288)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Joanna McCoy, father: Leonard McCoy.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Joanna McCoy, mother: Jocelyn Treadway.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Joanna McCoy, sibling(s): Barbara McCoy.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Joanna McCoy, children: Conner.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Joanna McCoy, other relatives: Thomas Jackson McCoy (great grandfather), David Andrew McCoy (grandfather),
+    Eleanora McCoy (grandmother), David McCoy (cousin), several great great grandchildren.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-joanna-mccoy
+      revision_id: 982813
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: child-of
+  target: person.leonard-mccoy
+  role: father
+  note: 'wiki father: Leonard McCoy'
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-joanna-mccoy, import.memory-beta-joanna-mccoy (Arcadia
+  approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling says
+  otherwise.

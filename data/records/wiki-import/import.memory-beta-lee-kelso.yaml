@@ -19,7 +19,7 @@ data:
   page: Lee Kelso
   revision_id: 906946
   source: source.memory-beta-lee-kelso
-  match: title
+  match: source-link
   state: pending
   target: person.lee-kelso
   era:
@@ -61,6 +61,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation, Starfleet
   - id: mb-occupation
@@ -87,23 +88,29 @@ data:
     note: Final assignment
   links:
     resolved:
+    - org.coalition-of-planets
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
     - person.christopher-pike
     - person.gary-mitchell
     - person.james-t-kirk
+    - person.montgomery-scott
     - person.spock
+    - planet.archernar-iv
+    - planet.delta-vega-i
+    - planet.earth
     - ship.enterprise-ncc-1701
+    - ship.uss-lexington-ncc-1709
+    - species.archernarian
     - species.human
     unresolved:
     - Foot
     - Inch
-    - Federation
     - Officer
-    - Earth
     - San Francisco
     - California
-    - Delta Vega I
     - Helmsman
     - Navigator
     - Lieutenant
@@ -121,7 +128,6 @@ data:
     - Senior staff
     - Transporter
     - Lieutenant Commander
-    - Montgomery Scott
     - Deuterium injector
     - Chief engineer
     - Month
@@ -131,9 +137,7 @@ data:
     - Alpha Ortelina VII
     - Helm
     - Turbolift
-    - Archernar IV
     - First contact
-    - Archernarian
     - Bug
     - Lobster
     - Week
@@ -145,8 +149,6 @@ data:
     - Dezago
     - Alternate reality
     - John Frederick Paxton
-    - Starfleet Command
-    - Coalition of Planets
     - Distress call
     - First officer
     - Commander
@@ -163,4 +165,3 @@ data:
     - Where No Man Has Gone Before
     - Alternate timeline
     - USS Potemkin (NCC-1657)
-    - USS Lexington (NCC-1709)

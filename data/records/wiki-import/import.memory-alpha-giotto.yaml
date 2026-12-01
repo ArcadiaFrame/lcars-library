@@ -19,7 +19,7 @@ data:
   page: Giotto
   revision_id: 3444142
   source: source.memory-alpha-giotto
-  match: title
+  match: source-link
   state: pending
   target: person.giotto
   era:
@@ -40,6 +40,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -59,12 +60,12 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - person.spock
     - ship.enterprise-ncc-1701
     - species.human
     unresolved:
-    - Federation
     - Lieutenant commander
     - Security chief
     - Barry Russo

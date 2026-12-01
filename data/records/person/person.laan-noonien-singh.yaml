@@ -1,0 +1,197 @@
+id: person.laan-noonien-singh
+type: person
+title: La'An Noonien-Singh
+aliases:
+- La'an Noonien-Singh
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-laan-noonien-singh
+    revision_id: 3516239
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2228
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Chief of security, USS Enterprise (NCC-1701)
+  name:
+    full: La'An Noonien-Singh
+facts:
+- id: ma-rank
+  claim: 'La''An Noonien-Singh''s rank (latest shown on the wiki): Lieutenant.'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: ma-father
+  claim: 'La''An Noonien-Singh, father: Ronu Noonien-Singh.'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: ma-mother
+  claim: 'La''An Noonien-Singh, mother: Sa''An Noonien-Singh.'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: ma-sibling
+  claim: 'La''An Noonien-Singh, sibling: Manu Noonien-Singh (brother).'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: ma-relative
+  claim: 'La''An Noonien-Singh, relative: Khan Noonien Singh (ancestor).'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: ma-status
+  claim: 'La''An Noonien-Singh: Active (as of 2262).'
+  tags:
+    sources:
+    - source: source.memory-alpha-laan-noonien-singh
+      revision_id: 3516239
+      section: infobox
+- id: mb-species
+  claim: La'An Noonien-Singh is Human (with inert Augment genes).
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: La'An Noonien-Singh was born 8 December, 2228.
+  field: /born
+  value:
+    year: 2228
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: La'An Noonien-Singh is female.
+  field: /gender
+  value: female
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: La'An Noonien-Singh is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'La''An Noonien-Singh''s rank (latest shown on the wiki): Lieutenant.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'La''An Noonien-Singh, father: Sa''an Noonien-Singh.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'La''An Noonien-Singh, mother: Ronu Noonien-Singh.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'La''An Noonien-Singh, sibling(s): Manu Noonien-Singh.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'La''An Noonien-Singh, other relatives: Khan Noonien Singh (paternal ancestor), Runa (pet).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-assign
+  claim: 'La''An Noonien-Singh, assignment: Chief of security, USS Enterprise (NCC-1701).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: served-aboard
+  target: ship.enterprise-ncc-1701
+  note: Assignment
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-laan-noonien-singh
+      revision_id: 978574
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-laan-noonien-singh, import.memory-beta-laan-noonien-singh
+  (Arcadia approved creating the proposals). [Guess] Canon is assumed true in Carrington (omega-001) until a ruling
+  says otherwise.

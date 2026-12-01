@@ -3,7 +3,7 @@
 id: import.memory-alpha-sarek
 type: wiki-import
 title: 'Memory Alpha import: Sarek'
-summary: Candidate facts from Memory Alpha "Sarek" (revision 3513988), no matching record yet.
+summary: Candidate facts from Memory Alpha "Sarek" (revision 3513988), matched to person.sarek.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Sarek
   revision_id: 3513988
   source: source.memory-alpha-sarek
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.sarek
+  match: source-link
+  state: merged
+  target: person.sarek
   era:
     from: 2165
     to: 2370
@@ -53,6 +52,9 @@ data:
   - id: ma-affiliation
     claim: Sarek is affiliated with United Federation of Planets.
     from: infobox:affiliation
+    field: /affiliations
+    value:
+    - org.united-federation-of-planets
     raw: United Federation of Planets
   - id: ma-occupation
     claim: 'Sarek''s occupation: ambassador to Earth.'
@@ -84,6 +86,12 @@ data:
     from: infobox:status
     raw: Deceased
   candidate_relations:
+  - type: married
+    target: person.amanda-grayson
+    note: 'wiki spouse: Amanda Grayson (deceased); Perrin (widowed)'
+  - type: parent-of
+    target: person.sybok
+    note: 'wiki children: Sybok (with Vulcan princess); Spock (with Amanda Grayson); Michael Burnham (foster daughter)'
   - type: parent-of
     target: person.spock
     note: 'wiki children: Sybok (with Vulcan princess); Spock (with Amanda Grayson); Michael Burnham (foster daughter)'
@@ -93,30 +101,48 @@ data:
   links:
     resolved:
     - event.battle-of-the-binary-stars
+    - org.federation-council
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.terran-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.david-marcus
     - person.james-t-kirk
+    - person.katrina-cornwell
     - person.leland
     - person.leonard-mccoy
     - person.michael-burnham
+    - person.montgomery-scott
+    - person.philippa-georgiou
+    - person.q
+    - person.soval
     - person.spock
+    - person.surak
+    - person.sybok
     - person.t-pring
+    - person.trelane
+    - planet.babel
+    - planet.earth
+    - planet.rura-penthe
     - ship.enterprise-ncc-1701
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.borg
     - species.human
+    - species.klingon
+    - species.romulan
     - species.tellarite
     - species.vulcan
     unresolved:
-    - United Federation of Planets
     - Ambassador
-    - Earth
     - Deceased
     - Skon
     - Widower
     - Remarriage
-    - Amanda Grayson
     - Perrin
-    - Sybok
     - Vulcan 23rd century princess
     - Fosterage
     - Solkar
@@ -131,7 +157,6 @@ data:
     - James Frain
     - Male
     - Planet
-    - Federation Council
     - Father
     - Officer
     - Diplomat
@@ -148,7 +173,6 @@ data:
     - Alternate timeline
     - Death
     - Parent
-    - Klingon
     - Legal ward
     - Vulcan Learning Center
     - Logic extremist
@@ -156,7 +180,6 @@ data:
     - Katra
     - Vulcan Expeditionary Group
     - Captain
-    - Philippa Georgiou
     - Transporter
     - Transporter room
     - Subspace communication
@@ -167,7 +190,6 @@ data:
     - Assassinate
     - Yridia Nebula
     - Admiral
-    - Katrina Cornwell
     - General
     - Mirror universe
     - Paris
@@ -183,9 +205,7 @@ data:
     - Blood
     - T'Pau
     - Kal-if-fee
-    - Federation
     - Coridanite
-    - Babel
     - Heart attack
     - Benjisidrine
     - Babel Conference
@@ -202,7 +222,6 @@ data:
     - Extradite
     - Klingon 23rd ambassador 001
     - Kruge
-    - David Marcus
     - Legaran
     - Treaty
     - Klingon Empire
@@ -216,11 +235,9 @@ data:
     - Doctor
     - Murder
     - President of the United Federation of Planets
-    - Rura Penthe
     - Khitomer Conference
     - Khitomer Accords
     - Federation-Cardassian War
-    - Romulan
     - Senator
     - Pardek
     - Jean-Luc Picard
@@ -234,10 +251,8 @@ data:
     - Starship
     - Sutra
     - Resistance (Terran Empire)
-    - Terran Empire
     - Confederation of Earth
     - Director
-    - Q
     - Decapitate
     - Skull
     - Château Picard
@@ -247,7 +262,6 @@ data:
     - TOS Season 1
     - NBC
     - 'Inside Star Trek: The Real Story'
-    - Trelane
     - D.C. Fontana
     - Robert H. Justman
     - Gene Roddenberry
@@ -295,11 +309,9 @@ data:
     - Eric A. Stillwell
     - Time planet
     - Guardian of Forever
-    - Surak
     - Time of Awakening
     - The Making of Yesterday's Enterprise
     - Michael Piller
-    - Starfleet Command
     - 'Captains'' Logs: The Unauthorized Complete Trek Voyages'
     - Peter S. Beagle
     - 'Star Trek: The Next Generation - The Continuing Mission'
@@ -307,3 +319,21 @@ data:
     - 'Star Trek: Aliens & Artifacts'
     - Ronald D. Moore
     - Jerry Quist
+    - Michael J. Mills
+    - Cinefex
+    - Cinefantastique
+    - King Lear
+    - Judith Reeves-Stevens
+    - 'Star Trek: The Official Starships Collection'
+    - Paramount Pictures
+    - Nero
+    - Star Trek Magazine Discovery Collector's Edition
+    - Thirteenth UK Story Arc
+    - 'Star Trek: The Next Generation - Perchance to Dream'
+    - Telepathic
+    - Multiple personality disorder
+    - Kamin
+    - Locutus of Borg
+    - Avenger
+    - Engines of Destiny
+    - Alpha Quadrant

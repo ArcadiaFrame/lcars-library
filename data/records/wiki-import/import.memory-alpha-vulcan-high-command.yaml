@@ -3,7 +3,7 @@
 id: import.memory-alpha-vulcan-high-command
 type: wiki-import
 title: 'Memory Alpha import: Vulcan High Command'
-summary: Candidate facts from Memory Alpha "Vulcan High Command" (revision 3480068), no matching record yet.
+summary: Candidate facts from Memory Alpha "Vulcan High Command" (revision 3480068), matched to org.vulcan-high-command.
 tags:
   status: canon
   sources:
@@ -19,10 +19,9 @@ data:
   page: Vulcan High Command
   revision_id: 3480068
   source: source.memory-alpha-vulcan-high-command
-  match: none
-  state: pending
-  proposed_type: organization
-  proposed_id: org.vulcan-high-command
+  match: source-link
+  state: merged
+  target: org.vulcan-high-command
   era:
     from: 2097
     to: 2258
@@ -35,13 +34,29 @@ data:
     claim: Vulcan High Command answers to United Federation of Planets.
     from: infobox:affiliation
     raw: United Federation of Planets
+  candidate_relations:
+  - type: subordinate-to
+    target: org.united-federation-of-planets
   links:
     resolved:
+    - org.romulan-star-empire
+    - org.united-federation-of-planets
     - org.vulcan-science-academy
+    - person.amanda-grayson
+    - person.jonathan-archer
     - person.michael-burnham
+    - person.sarek
+    - person.soval
+    - person.surak
+    - person.tpol
+    - planet.andoria
+    - planet.earth
     - ship.enterprise-ncc-1701
     - species.andorian
+    - species.borg
     - species.human
+    - species.klingon
+    - species.romulan
     - species.vulcan
     unresolved:
     - Vulcan space
@@ -52,7 +67,6 @@ data:
     - V'Shar
     - Vulcan language
     - Syrran
-    - Jonathan Archer
     - Military
     - Government
     - Civilian
@@ -64,31 +78,24 @@ data:
     - Year
     - Distress call
     - Research team
-    - Earth
     - Annex
     - Weytahn
-    - T'Pol
     - Sub-commander
     - Vulcan star charts
-    - Klingon
     - Linguistic database
     - Thy'lek Shran
     - Order
     - May
     - Ambassador
-    - Soval
     - Xindi incident
     - Delphic Expanse
     - Commission
     - Vulcan capital city
     - V'Las
-    - Andoria
     - Vulcan High Council
     - Xindi weapon
-    - Romulan
     - Talok
     - Collaborator
-    - Romulan Star Empire
     - Minister
     - T'Pau
     - Ship
@@ -97,13 +104,9 @@ data:
     - Bomb
     - Vulcan Learning Center
     - Logic extremist
-    - Sarek
-    - Amanda Grayson
-    - Federation
     - Nero
     - Lorot
     - Assimilate
-    - Borg
     - Ministry of Information
     - Security Directorate
     - Ministry of Security
@@ -127,7 +130,6 @@ data:
     - Maxwell Forrest
     - Vulcan's Soul
     - Exodus
-    - Surak
     - 'Star Trek: Deep Space Nine - Too Long a Sacrifice'
     - Kelvin timeline
     - Cs:Vulkánské vrchní velení
@@ -137,4 +139,3 @@ data:
     - Ja:ヴァルカン最高司令部
     - Nl:Vulcan hoge commando
     - Sr:Вулканска врховна команда
-    - United Federation of Planets

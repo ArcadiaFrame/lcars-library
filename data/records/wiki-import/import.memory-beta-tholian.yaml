@@ -3,7 +3,7 @@
 id: import.memory-beta-tholian
 type: wiki-import
 title: 'Memory Beta import: Tholian'
-summary: Candidate facts from Memory Beta "Tholian" (revision 981118), no matching record yet.
+summary: Candidate facts from Memory Beta "Tholian" (revision 981118), matched to species.tholian.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Tholian
   revision_id: 981118
   source: source.memory-beta-tholian
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.tholian
+  match: source-link
+  state: merged
+  target: species.tholian
   era:
     from: 2262
     to: 2383
@@ -43,6 +42,7 @@ data:
   links:
     resolved:
     - org.starfleet
+    - org.united-federation-of-planets
     - person.spock
     - ship.enterprise-ncc-1701
     unresolved:
@@ -59,8 +59,6 @@ data:
     - Alpha Quadrant
     - Nation-state
     - Klingon Empire
-    - United Federation of Planets
-    - Federation
     - Viewscreen
     - War
     - Diplomacy

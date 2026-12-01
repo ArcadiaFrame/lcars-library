@@ -55,6 +55,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: mb-occupation
@@ -85,6 +86,9 @@ data:
     raw: CO, USS Farragut (NCC-1647)
   candidate_relations:
   - type: served-aboard
+    target: ship.uss-republic-ncc-1371
+    note: Previous assignment
+  - type: served-aboard
     target: ship.farragut
     note: Final assignment
   links:
@@ -92,12 +96,14 @@ data:
     - class.constitution
     - event.tycho-iv-2257
     - org.starfleet
+    - org.united-federation-of-planets
     - person.james-t-kirk
     - ship.farragut
+    - ship.uss-republic-ncc-1371
+    - species.dikironium-cloud-creature
     - species.human
     unresolved:
     - Captain
-    - Federation
     - Anne Garrovick
     - Stephen Garrovick (II)
     - Officer
@@ -109,9 +115,7 @@ data:
     - Ronald Tracey
     - L.T. Stone
     - Year
-    - Dikironium cloud creature
     - Who's Who in Star Trek, Issue 2
     - 'Federation: The First 150 Years'
     - 'Star Trek: The Original Series Core Game Book'
     - Debt of Honor
-    - USS Republic (NCC-1371)

@@ -3,7 +3,7 @@
 id: import.memory-beta-lrell
 type: wiki-import
 title: 'Memory Beta import: L''Rell'
-summary: Candidate facts from Memory Beta "L'Rell" (revision 982462), no matching record yet.
+summary: Candidate facts from Memory Beta "L'Rell" (revision 982462), matched to person.lrell.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: L'Rell
   revision_id: 982462
   source: source.memory-beta-lrell
-  match: none
-  state: pending
-  proposed_type: person
-  proposed_id: person.lrell
+  match: source-link
+  state: merged
+  target: person.lrell
   era:
     from: 2256
     to: 2257
@@ -32,6 +31,9 @@ data:
   - id: mb-species
     claim: L'Rell is Klingon.
     from: infobox:species
+    field: /species
+    value:
+    - species.klingon
     raw: Klingon
   - id: mb-gender
     claim: L'Rell is female.
@@ -55,34 +57,42 @@ data:
     claim: 'L''Rell, previous assignment: Battle deck officer.'
     from: infobox:prevassign
     raw: Battle deck officer
+  candidate_relations:
+  - type: parent-of
+    target: person.tenavik
+    note: 'wiki children: Tenavik'
+  - type: related-to
+    target: person.tkuvma
+    role: relative
+    note: 'wiki other relatives: T''Kuvma (kinsman) Ujilli (Uncle)'
   links:
     resolved:
     - event.battle-of-the-binary-stars
     - event.klingon-war
     - org.section-31
+    - org.united-federation-of-planets
+    - person.tenavik
+    - person.tkuvma
+    - person.voq
+    - planet.boreth
+    - planet.qonos
+    - ship.uss-shenzhou
+    - species.klingon
     unresolved:
-    - Klingon
     - Klingon Empire
     - House of T'Kuvma
     - House of Mo'Kai
     - Leghbe'lu'wI'
-    - T'Kuvma
     - Ujilli
     - Chancellor of the High Council of the Klingon Empire
-    - Tenavik
-    - Voq
     - Beacon of Kahless
     - Klingon High Council
     - House of Kor
     - ChoH'a'
     - Hydro bomb
-    - Qo'noS
-    - United Federation of Planets
     - Red burst
     - Kol-Sha
     - Emperor of the Terran Empire
-    - Boreth
     - Monk
     - Boreth Monastery
-    - USS Shenzhou
     - D7 class

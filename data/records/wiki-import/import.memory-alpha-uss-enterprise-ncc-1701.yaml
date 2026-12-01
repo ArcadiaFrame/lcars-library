@@ -59,35 +59,92 @@ data:
     resolved:
     - class.constitution
     - event.klingon-war
+    - org.romulan-star-empire
     - org.section-31
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.amanda-grayson
+    - person.brad-boimler
+    - person.cassell
     - person.christine-chapel
     - person.christopher-pike
+    - person.dakrah
     - person.eddie-leslie
     - person.elizabeth-dehner
+    - person.erica-ortegas
     - person.gary-mitchell
     - person.giotto
+    - person.hemmer
+    - person.hikaru-sulu
     - person.james-t-kirk
     - person.john-kyle
+    - person.jonathan-archer
     - person.joseph-m-benga
+    - person.katrina-cornwell
+    - person.khan-noonien-singh
+    - person.laan-noonien-singh
     - person.lee-kelso
     - person.leonard-mccoy
+    - person.marie-batel
     - person.michael-burnham
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.pelia
+    - person.q
     - person.richard-daystrom
+    - person.robert-april
+    - person.roger-korby
+    - person.saavik
+    - person.sam-kirk
     - person.spock
+    - person.sylvia-tilly
     - person.t-pring
+    - person.trelane
+    - person.una-chin-riley
     - person.vinci-desalle
+    - phenomenon.bannons-nebula
+    - phenomenon.jonisian-nebula
+    - planet.cesnar
+    - planet.ceti-alpha-v
+    - planet.delta-vega
+    - planet.hetemit-ix
+    - planet.kenfori
+    - planet.kiley-279
+    - planet.mars
+    - planet.parnassus-beta
+    - planet.rigel-vii
+    - planet.talos-iv
+    - planet.valeo-beta-v
+    - region.galactic-barrier
+    - region.klingon-space
+    - region.milky-way-galaxy
+    - region.romulan-neutral-zone
     - ship.farragut
+    - ship.nomad
+    - ship.uss-discovery
+    - ship.uss-shenzhou
+    - species.dikironium-cloud-creature
+    - species.doldrm
+    - species.gorn
     - species.human
+    - species.illyrian
+    - species.kalar
+    - species.kerkhovian
+    - species.klingon
+    - species.orion
+    - species.rodaxian
+    - species.romulan
+    - species.talosian
+    - species.vger
     - species.vulcan
     - system.sol
     unresolved:
     - NCC
     - Genesis (planet)
     - Beta Quadrant
-    - Federation
     - Starship
     - Enterprise history
     - Flagship
@@ -97,7 +154,6 @@ data:
     - California
     - Registry
     - Captain
-    - Robert April
     - Sarah April
     - Sickbay
     - Larry Marvick
@@ -106,7 +162,6 @@ data:
     - April
     - Chief medical officer
     - First officer
-    - Jonathan Archer
     - Warp drive
     - Warp-capable
     - Novel
@@ -117,7 +172,6 @@ data:
     - Perrican
     - Unnamed USS Enterprise (NCC-1701) sciences personnel
     - Na'rel
-    - Una Chin-Riley
     - Science officer
     - 99 Pegasi
     - Man-us II
@@ -127,28 +181,20 @@ data:
     - Starbase 40
     - Hybrid
     - Stardate
-    - Rigel VII
     - Class M
     - Yeoman
     - Zac Nguyen
     - Ensign
     - C. Plummer
     - M. Aberth
-    - Kalar
     - Vega colony
-    - Talos IV
     - Trap
-    - Talosian
     - Desperate Hours
     - Fleet Admiral
     - Brett Anderson
     - Cadet
-    - Sylvia Tilly
     - Five-year mission
-    - Starfleet Command
     - Admiral
-    - Katrina Cornwell
-    - Milky Way Galaxy
     - Priority 1 distress call
     - Spacedock
     - Diagnostic
@@ -162,21 +208,16 @@ data:
     - Evacuation corridor
     - Battle near Xahea
     - Photon torpedo
-    - Klingon
     - Kelpien
     - Section 31 drone ship
     - Shakedown
     - Moon
     - Edrin II
     - First contact
-    - Kiley 279
     - Kiley
     - Starbase 1
     - Persephone system
     - Shepherd (species)
-    - Illyrian
-    - Hetemit IX
-    - Hemmer
     - AP 350
     - Atmospheric processor
     - Finibus III
@@ -184,7 +225,6 @@ data:
     - Gorn hunter ship
     - Brown dwarf
     - Black hole
-    - Erica Ortegas
     - Pike Maneuver
     - R'ongovian Protectorate
     - Cartographic survey
@@ -193,7 +233,6 @@ data:
     - Majalis
     - Aspen
     - T'Pring's cruiser
-    - Jonisian Nebula
     - Sentient
     - Non-corporeal lifeform
     - Boltzmann brain
@@ -201,23 +240,18 @@ data:
     - Priority one
     - Vidium power cell
     - Deep Space Station K-7
-    - Valeo Beta V
     - Tractor beam
     - Earth Outpost Station
-    - Romulan Neutral Zone
     - Alternate timeline
     - Neutral Zone Incursion
-    - Pelia
     - Operational Support Services
     - Distress call
-    - La'An Noonien-Singh
     - Cajitar IV
     - Warp core breach
     - Cajitar system
     - False flag
     - Broken Circle
     - NCC-1279
-    - Gorn
     - Court martial
     - Binary star system
     - Cultural contamination
@@ -228,22 +262,16 @@ data:
     - Shield harmonic
     - Vulcan system
     - Kerkhovian moon
-    - Kerkhovian
     - Energy being
-    - Amanda Grayson
-    - Bannon's Nebula
     - Fleet Captain
     - Bavali Station
     - Setlik II
     - Krulmuth-B
     - Krulmuth-B portal
-    - Brad Boimler
-    - Orion
     - Triticale
     - Beckett Mariner
     - Horonium
     - Prospero system
-    - Dak'Rah
     - Starbase 12
     - Chantico Nebula
     - Alpha Quadrant
@@ -251,15 +279,11 @@ data:
     - Music
     - Quantum uncertainty field
     - Zipper
-    - Parnassus Beta
     - Parnassus system
     - CME
-    - Marie Batel
     - Gorn infection
-    - Montgomery Scott
     - Chimera blossom
     - Clandestine operation
-    - Kenfori
     - Acting captain
     - Thermosphere
     - Medical leave
@@ -269,7 +293,6 @@ data:
     - Gamma ray burst
     - Vadia IX
     - M'Kroon
-    - Roger Korby
     - Navigational deflector
     - Dana Gamble
     - Vezda
@@ -284,3 +307,38 @@ data:
     - Euthanasia
     - Star
     - Documentary
+    - Tezaar
+    - Vaccines
+    - Epsilon Indi III
+    - Judge Advocate General
+    - Pattern buffer
+    - Skygowan
+    - V'Rel
+    - Mind meld
+    - Tulaxar
+    - Interstellar squall
+    - Iridium
+    - Dinosaur
+    - Arachnid
+    - Antimatter
+    - Genocide
+    - Chicxulub asteroid
+    - Asteroid
+    - Promotion
+    - Commodore
+    - Commander
+    - Civil war
+    - Formal Rite of Peace
+    - Angelo-1
+    - Cervantes
+    - Rizonian space
+    - Slipstream wormhole
+    - Warp threshold
+    - Deuterium
+    - Fuel
+    - Strong force neutrino
+    - Phil Boyce
+    - Kiriaki mission
+    - Soap opera
+    - White hole
+    - Quantum entanglement

@@ -1,0 +1,27 @@
+id: planet.mestiko
+type: planet
+title: Mestiko
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-mestiko
+    revision_id: 868629
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Hertex system, Sector 418-D
+  class: class M (prior to 2265), class-L
+  kind: planet
+facts:
+- id: mb-species
+  claim: Mestiko is home to Payav.
+  tags:
+    sources:
+    - source: source.memory-beta-mestiko
+      revision_id: 868629
+      section: infobox
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-mestiko (Arcadia approved creating the proposals).
+  No Memory Alpha page: apocrypha only.'

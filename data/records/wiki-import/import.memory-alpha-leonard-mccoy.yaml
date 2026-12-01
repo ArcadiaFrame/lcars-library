@@ -19,7 +19,7 @@ data:
   page: Leonard McCoy
   revision_id: 3528452
   source: source.memory-alpha-leonard-mccoy
-  match: title
+  match: source-link
   state: pending
   target: person.leonard-mccoy
   era:
@@ -57,6 +57,7 @@ data:
     from: infobox:affiliation
     field: /affiliations
     value:
+    - org.united-federation-of-planets
     - org.starfleet
     raw: Federation Starfleet
   - id: ma-occupation
@@ -89,31 +90,55 @@ data:
     claim: 'Leonard McCoy: Retired (as of 2364).'
     from: infobox:status
     raw: Retired
+  candidate_relations:
+  - type: parent-of
+    target: person.joanna-mccoy
+    note: 'wiki children: Joanna McCoy (daughter)'
   links:
     resolved:
     - award.legion-of-honor
     - award.starfleet-surgeons-decoration
     - org.starfleet
     - org.starfleet-academy
+    - org.starfleet-command
+    - org.united-federation-of-planets
+    - person.bob-wesley
+    - person.carol-marcus
     - person.christopher-pike
+    - person.hikaru-sulu
     - person.james-t-kirk
+    - person.joanna-mccoy
     - person.joseph-m-benga
+    - person.khan-noonien-singh
     - person.mark-piper
+    - person.matt-decker
+    - person.montgomery-scott
     - person.nyota-uhura
+    - person.pavel-chekov
+    - person.saavik
+    - person.sarek
     - person.spock
+    - person.sybok
+    - planet.ceti-alpha-v
+    - planet.earth
+    - planet.rura-penthe
+    - planet.talos-iv
     - publication.comparative-alien-physiology
     - ship.enterprise-ncc-1701
+    - species.borg
     - species.human
+    - species.klingon
+    - species.orion
+    - species.trill
+    - species.vger
     - species.vulcan
     unresolved:
-    - Federation
     - Admiral
     - Doctor
     - Flag officer
     - Retire
     - Georgia
     - United States of America
-    - Earth
     - Shore Leave Planet
     - Resurrect
     - David McCoy
@@ -121,7 +146,6 @@ data:
     - Remarriage
     - Natira
     - Wife
-    - Joanna McCoy
     - Daughter
     - McCoy's great-great-granddaddy 001
     - McCoy's great-great-great-great-grandfather 001
@@ -137,7 +161,6 @@ data:
     - Doc Holliday
     - Atlanta
     - University of Mississippi
-    - Trill
     - Emony Dax
     - Gymnastics
     - Jadzia Dax
@@ -145,7 +168,6 @@ data:
     - Commission
     - Dunsel
     - Commodore
-    - Bob Wesley
     - Practical joke
     - Planet
     - Dramia II
@@ -186,11 +208,9 @@ data:
     - Rigel II
     - Virus
     - Biobed
-    - Montgomery Scott
     - Historian
     - Marla McGivers
     - Landing party
-    - Khan Noonien Singh
     - Stasis
     - Heart flutter
     - Scalpel
@@ -200,7 +220,6 @@ data:
     - Augment
     - Anesthesia gas
     - Dress uniform
-    - Ceti Alpha V
     - Tonsil
     - Omicron spore
     - Cordrazine
@@ -214,27 +233,22 @@ data:
     - Thermal concrete
     - Flying parasite
     - Star system
-    - Matt Decker
     - Dilithium
     - Teer
-    - Klingon
     - Eleen
     - Tribe
     - Leonard James Akaar
     - Anatomy
     - Physiology
     - Ambassador
-    - Sarek
     - Heart
     - Blood
-    - Orion
     - Sigma Draconis system
     - Eymorg starship
     - Sigma Draconis VI
     - Great Teacher
     - Minara II
     - Vian
-    - Hikaru Sulu
     - Kalandan outpost
     - Interphase
     - Theragen
@@ -268,17 +282,13 @@ data:
     - Fleet Admiral
     - Nogura
     - Reserve activation clause
-    - V'ger
-    - Saavik
     - Kobayashi Maru
     - Kobayashi Maru scenario
     - Starfleet Training Command
     - Regula I
-    - Starfleet Command
     - Project Genesis
     - Genesis Device
     - Scientist
-    - Carol Marcus
     - Regula
     - Battle of the Mutara Nebula
     - Engineering
@@ -291,14 +301,11 @@ data:
     - Fal-tor-pan
     - Humpback whale
     - Whale
-    - Pavel Chekov
     - Whale Probe
     - Nimbus III
-    - Sybok
     - Chancellor
     - Gorkon
     - Klingon Empire
-    - Rura Penthe
     - Khitomer conspiracy
     - Khitomer
     - Photon torpedo
@@ -306,7 +313,34 @@ data:
     - Enterprise-D shuttle unnamed 001
     - Data
     - Android
+    - Starfleet Medical Surgeon General
+    - 'Star Trek: The Next Generation Officer''s Manual'
+    - Worf
+    - USS Athena commemoration wall
+    - Argument
+    - Arex
+    - M'Ress
+    - Holodeck
+    - D'Vana Tendi
+    - Rec room
+    - Snowstorm
+    - Song
+    - Singing
+    - Post Mainframe Acid-Cardassian Ten Forwardcore
+    - Band
+    - Bridge
+    - Clip
+    - Main viewer
+    - Playback
+    - Beaming
   conflicts:
+  - field: /affiliations
+    ours:
+    - org.starfleet
+    theirs:
+    - org.united-federation-of-planets
+    - org.starfleet
+    note: 'ma-affiliation vs record data: wiki adds org.united-federation-of-planets'
   - field: /occupation
     ours: Physician
     theirs: Doctor; Flag officer

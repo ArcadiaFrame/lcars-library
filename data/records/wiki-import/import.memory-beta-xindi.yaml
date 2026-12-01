@@ -3,7 +3,7 @@
 id: import.memory-beta-xindi
 type: wiki-import
 title: 'Memory Beta import: Xindi'
-summary: Candidate facts from Memory Beta "Xindi" (revision 815349), no matching record yet.
+summary: Candidate facts from Memory Beta "Xindi" (revision 815349), matched to species.xindi.
 tags:
   status: apocrypha
   sources:
@@ -19,10 +19,9 @@ data:
   page: Xindi
   revision_id: 815349
   source: source.memory-beta-xindi
-  match: none
-  state: pending
-  proposed_type: species
-  proposed_id: species.xindi
+  match: source-link
+  state: merged
+  target: species.xindi
   era:
     from: 2004
     to: 2410
@@ -39,11 +38,12 @@ data:
     raw: Aquatic non-humanoid, Humanoid, Reptilian humanoid, Insectoid humanoid, Avian non-humanoid(extinct)
   links:
     resolved:
+    - org.united-federation-of-planets
+    - planet.earth
     - species.human
     unresolved:
     - Xindus
     - Xindi Council
-    - United Federation of Planets
     - Non-humanoid
     - Humanoid
     - Reptilian
@@ -55,7 +55,6 @@ data:
     - Decade
     - 22 March
     - Xindi incident
-    - Earth
     - Xindi-Aquatic
     - Xindi-Arboreal
     - Xindi-Avian

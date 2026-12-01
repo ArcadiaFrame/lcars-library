@@ -1,0 +1,24 @@
+id: planet.darien-224
+type: planet
+title: Darien 224
+aliases:
+- Darrien 224
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-darien-224
+    revision_id: 862839
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  designations:
+  - Darrien-224
+  class: analogous to class M or similar
+  native_species:
+  - species.vulcan
+  kind: planet
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-darien-224 (Arcadia approved creating the proposals).
+  No Memory Alpha page: apocrypha only.'
