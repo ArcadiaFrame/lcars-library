@@ -1,6 +1,6 @@
 # 04 · Framework and database recommendation
 
-**For Arcadia's decision.** Nothing here is built yet; Phase 2 starts from whatever is picked.
+**[Decided 2026-12-01]: SvelteKit + SQLite**, as recommended below. Nothing is built yet; Phase 2 starts from this.
 
 ## Recommendation
 

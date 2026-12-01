@@ -19,7 +19,7 @@ python tools/build_tokens.py          # design/tokens.css + contrast checks
 | [docs/spec/01-fact-model.md](docs/spec/01-fact-model.md) | Record shape, the five tags and how they inherit, facts, relations, the 11 types, source handling, validator rules |
 | [docs/spec/02-status-and-adjudication.md](docs/spec/02-status-and-adjudication.md) | Status values and tag rules, continuity branches, the adjudication queue |
 | [docs/spec/03-design-system.md](docs/spec/03-design-system.md) | LCARS tokens, free fonts, TNG/TOS eras, contrast |
-| [docs/spec/04-stack-recommendation.md](docs/spec/04-stack-recommendation.md) | Framework/DB recommendation **for Arcadia's decision** |
+| [docs/spec/04-stack-recommendation.md](docs/spec/04-stack-recommendation.md) | Framework/DB: **SvelteKit + SQLite [Decided]** |
 
 ## Layout
 
@@ -46,7 +46,6 @@ Values marked **[Guess]** in the files (STA attribute bonuses and ship scale fro
 
 - **Memory Alpha licence**: the outline says CC BY-NC 4.0; confirm on its copyright page, then set `verified: true` on the wiki sources.
 - **Memory Beta licence**: check before any import (Phase 3).
-- **Stack**: see doc 04.
 - Carrington's earliest divergence point from Prime.
 - One LCARS era style or several; TOS palette.
 - Whether `apocrypha-general` should be split into per-line branches.
