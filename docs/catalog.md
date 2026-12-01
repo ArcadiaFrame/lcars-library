@@ -230,30 +230,222 @@ Visibility **gm** marks spoilers and plans for unwritten chapters.
 |---|---|---|---|---|
 | [Enterprise (disambiguation)](../data/records/disambiguation/disambig.enterprise.yaml) | proposed | prime, omega-001 | players | Searching "Enterprise" offers a chooser. Sample; Kelvin and later ships are stubs until imported. |
 
-## Wiki Import (18)
+## Wiki Import (210)
 
 | Record | Status | Continuity | Vis. | Summary |
 |---|---|---|---|---|
+| [Memory Alpha import: Amanda Grayson](../data/records/wiki-import/import.memory-alpha-amanda-grayson.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Amanda Grayson" (revision 3482302), no matching record yet. |
+| [Memory Alpha import: Andorian](../data/records/wiki-import/import.memory-alpha-andorian.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Andorian" (revision 3510977), matched to species.andorian. |
+| [Memory Alpha import: Areel Shaw](../data/records/wiki-import/import.memory-alpha-areel-shaw.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Areel Shaw" (revision 3441607), matched to person.areel-shaw. |
+| [Memory Alpha import: Bannon's Nebula](../data/records/wiki-import/import.memory-alpha-bannons-nebula.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Bannon's Nebula" (revision 3524571), no matching record yet. |
 | [Memory Alpha import: Battle of the Binary Stars](../data/records/wiki-import/import.memory-alpha-battle-of-the-binary-stars.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Battle of the Binary Stars" (revision 3473189), matched to event.battle-of-the-binary-stars. |
+| [Memory Alpha import: Borg](../data/records/wiki-import/import.memory-alpha-borg.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Borg" (revision 3506712), no matching record yet. |
+| [Memory Alpha import: Brad Boimler](../data/records/wiki-import/import.memory-alpha-brad-boimler.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Brad Boimler" (revision 3506633), no matching record yet. |
+| [Memory Alpha import: California class](../data/records/wiki-import/import.memory-alpha-california-class.yaml) | canon | prime | players | Candidate facts from Memory Alpha "California class" (revision 3493851), matched to class.california. |
+| [Memory Alpha import: Cesnar](../data/records/wiki-import/import.memory-alpha-cesnar.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Cesnar" (revision 3517583), no matching record yet. |
+| [Memory Alpha import: Christine Chapel](../data/records/wiki-import/import.memory-alpha-christine-chapel.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Christine Chapel" (revision 3515291), matched to person.christine-chapel. |
 | [Memory Alpha import: Christopher Pike](../data/records/wiki-import/import.memory-alpha-christopher-pike.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Christopher Pike" (revision 3518539), matched to person.christopher-pike. |
+| [Memory Alpha import: Comparative Alien Physiology](../data/records/wiki-import/import.memory-alpha-comparative-alien-physiology.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Comparative Alien Physiology" (revision 2479892), matched to publication.comparative-alien-physiology. |
 | [Memory Alpha import: Constitution class](../data/records/wiki-import/import.memory-alpha-constitution-class.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Constitution class" (revision 3522979), matched to class.constitution. |
+| [Memory Alpha import: Dak'Rah](../data/records/wiki-import/import.memory-alpha-dakrah.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Dak'Rah" (revision 3442895), no matching record yet. |
+| [Memory Alpha import: Danby Connor](../data/records/wiki-import/import.memory-alpha-danby-connor.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Danby Connor" (revision 3442921), matched to person.connor. |
+| [Memory Alpha import: Daystrom Institute](../data/records/wiki-import/import.memory-alpha-daystrom-institute.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Daystrom Institute" (revision 3522680), matched to org.daystrom-institute. |
+| [Memory Alpha import: Decoration for Valor](../data/records/wiki-import/import.memory-alpha-decoration-for-valor.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Decoration for Valor" (revision 3237479), matched to award.starfleet-decoration-for-valor. |
+| [Memory Alpha import: Delta Vega](../data/records/wiki-import/import.memory-alpha-delta-vega.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Delta Vega" (revision 3364109), no matching record yet. |
+| [Memory Alpha import: DeSalle](../data/records/wiki-import/import.memory-alpha-desalle.yaml) | canon | prime | players | Candidate facts from Memory Alpha "DeSalle" (revision 3443167), matched to person.vinci-desalle. |
+| [Memory Alpha import: Dikironium cloud creature](../data/records/wiki-import/import.memory-alpha-dikironium-cloud-creature.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Dikironium cloud creature" (revision 3443212), no matching record yet. |
+| [Memory Alpha import: Doctari Alpha](../data/records/wiki-import/import.memory-alpha-doctari-alpha.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Doctari Alpha" (revision 3526218), no matching record yet. |
+| [Memory Alpha import: Dol'drm](../data/records/wiki-import/import.memory-alpha-doldrm.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Dol'drm" (revision 3496391), no matching record yet. |
+| [Memory Alpha import: Earth](../data/records/wiki-import/import.memory-alpha-earth.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Earth" (revision 3528292), no matching record yet. |
+| [Memory Alpha import: Elizabeth Dehner](../data/records/wiki-import/import.memory-alpha-elizabeth-dehner.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Elizabeth Dehner" (revision 3525927), matched to person.elizabeth-dehner. |
+| [Memory Alpha import: Erica Ortegas](../data/records/wiki-import/import.memory-alpha-erica-ortegas.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Erica Ortegas" (revision 3525660), no matching record yet. |
+| [Memory Alpha import: Federation Council](../data/records/wiki-import/import.memory-alpha-federation-council.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Federation Council" (revision 3416631), no matching record yet. |
+| [Memory Alpha import: Federation-Klingon War (2256-57)](../data/records/wiki-import/import.memory-alpha-federation-klingon-war-2256-57.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Federation-Klingon War (2256-57)" (revision 3443751), matched to event.klingon-war. |
+| [Memory Alpha import: Galactic barrier](../data/records/wiki-import/import.memory-alpha-galactic-barrier.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Galactic barrier" (revision 3514156), no matching record yet. |
+| [Memory Alpha import: Garrovick](../data/records/wiki-import/import.memory-alpha-garrovick.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Garrovick" (revision 3444012), matched to person.garrovick. |
 | [Memory Alpha import: Gary Mitchell](../data/records/wiki-import/import.memory-alpha-gary-mitchell.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Gary Mitchell" (revision 3515058), matched to person.gary-mitchell. |
+| [Memory Alpha import: George Samuel Kirk](../data/records/wiki-import/import.memory-alpha-george-samuel-kirk.yaml) | canon | prime | players | Candidate facts from Memory Alpha "George Samuel Kirk" (revision 3511111), matched to person.sam-kirk. |
+| [Memory Alpha import: Giotto](../data/records/wiki-import/import.memory-alpha-giotto.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Giotto" (revision 3444142), matched to person.giotto. |
+| [Memory Alpha import: Gorn](../data/records/wiki-import/import.memory-alpha-gorn.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Gorn" (revision 3513235), no matching record yet. |
+| [Memory Alpha import: Grankite Order of Tactics](../data/records/wiki-import/import.memory-alpha-grankite-order-of-tactics.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Grankite Order of Tactics" (revision 3235379), matched to award.grankite-order-of-tactics. |
+| [Memory Alpha import: Hemmer](../data/records/wiki-import/import.memory-alpha-hemmer.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Hemmer" (revision 3510080), no matching record yet. |
+| [Memory Alpha import: Hetemit IX](../data/records/wiki-import/import.memory-alpha-hetemit-ix.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Hetemit IX" (revision 3522781), no matching record yet. |
+| [Memory Alpha import: Hikaru Sulu](../data/records/wiki-import/import.memory-alpha-hikaru-sulu.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Hikaru Sulu" (revision 3528453), no matching record yet. |
+| [Memory Alpha import: Human](../data/records/wiki-import/import.memory-alpha-human.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Human" (revision 3482048), matched to species.human. |
 | [Memory Alpha import: James T. Kirk](../data/records/wiki-import/import.memory-alpha-james-t-kirk.yaml) | canon | prime | players | Candidate facts from Memory Alpha "James T. Kirk" (revision 3528451), matched to person.james-t-kirk. |
+| [Memory Alpha import: Jonathan Archer](../data/records/wiki-import/import.memory-alpha-jonathan-archer.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Jonathan Archer" (revision 3526867), no matching record yet. |
+| [Memory Alpha import: Jonisian Nebula](../data/records/wiki-import/import.memory-alpha-jonisian-nebula.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Jonisian Nebula" (revision 3463511), no matching record yet. |
+| [Memory Alpha import: Joseph M'Benga](../data/records/wiki-import/import.memory-alpha-joseph-mbenga.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Joseph M'Benga" (revision 3525532), matched to person.joseph-m-benga. |
+| [Memory Alpha import: Karagite Order of Heroism](../data/records/wiki-import/import.memory-alpha-karagite-order-of-heroism.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Karagite Order of Heroism" (revision 3037962), matched to award.karagite-order-of-heroism. |
+| [Memory Alpha import: Kenfori](../data/records/wiki-import/import.memory-alpha-kenfori.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Kenfori" (revision 3523719), no matching record yet. |
+| [Memory Alpha import: Kerkhovian](../data/records/wiki-import/import.memory-alpha-kerkhovian.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Kerkhovian" (revision 3513887), no matching record yet. |
+| [Memory Alpha import: Khan Noonien Singh](../data/records/wiki-import/import.memory-alpha-khan-noonien-singh.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Khan Noonien Singh" (revision 3513906), no matching record yet. |
+| [Memory Alpha import: Kiley 279](../data/records/wiki-import/import.memory-alpha-kiley-279.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Kiley 279" (revision 3524044), no matching record yet. |
+| [Memory Alpha import: Klingon](../data/records/wiki-import/import.memory-alpha-klingon.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Klingon" (revision 3519861), no matching record yet. |
+| [Memory Alpha import: Kyle](../data/records/wiki-import/import.memory-alpha-kyle.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Kyle" (revision 3514284), matched to person.john-kyle. |
+| [Memory Alpha import: La'An Noonien-Singh](../data/records/wiki-import/import.memory-alpha-laan-noonien-singh.yaml) | canon | prime | players | Candidate facts from Memory Alpha "La'An Noonien-Singh" (revision 3516239), no matching record yet. |
+| [Memory Alpha import: Lee Kelso](../data/records/wiki-import/import.memory-alpha-lee-kelso.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Lee Kelso" (revision 3480133), matched to person.lee-kelso. |
+| [Memory Alpha import: Legion of Honor](../data/records/wiki-import/import.memory-alpha-legion-of-honor.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Legion of Honor" (revision 3521387), matched to award.legion-of-honor. |
+| [Memory Alpha import: Leland](../data/records/wiki-import/import.memory-alpha-leland.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Leland" (revision 3494148), matched to person.leland. |
+| [Memory Alpha import: Leonard McCoy](../data/records/wiki-import/import.memory-alpha-leonard-mccoy.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Leonard McCoy" (revision 3528452), matched to person.leonard-mccoy. |
+| [Memory Alpha import: Leslie](../data/records/wiki-import/import.memory-alpha-leslie.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Leslie" (revision 3481820), matched to person.eddie-leslie. |
+| [Memory Alpha import: L'Rell](../data/records/wiki-import/import.memory-alpha-lrell.yaml) | canon | prime | players | Candidate facts from Memory Alpha "L'Rell" (revision 3420466), no matching record yet. |
+| [Memory Alpha import: Malcolm Reed](../data/records/wiki-import/import.memory-alpha-malcolm-reed.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Malcolm Reed" (revision 3514888), matched to person.malcolm-reed. |
+| [Memory Alpha import: Marie Batel](../data/records/wiki-import/import.memory-alpha-marie-batel.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Marie Batel" (revision 3511960), no matching record yet. |
+| [Memory Alpha import: Mark Piper](../data/records/wiki-import/import.memory-alpha-mark-piper.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Mark Piper" (revision 3154910), matched to person.mark-piper. |
+| [Memory Alpha import: Mars](../data/records/wiki-import/import.memory-alpha-mars.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Mars" (revision 3528330), no matching record yet. |
+| [Memory Alpha import: Michael Burnham](../data/records/wiki-import/import.memory-alpha-michael-burnham.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Michael Burnham" (revision 3514892), matched to person.michael-burnham. |
+| [Memory Alpha import: Milky Way Galaxy](../data/records/wiki-import/import.memory-alpha-milky-way-galaxy.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Milky Way Galaxy" (revision 3384782), no matching record yet. |
+| [Memory Alpha import: Montgomery Scott](../data/records/wiki-import/import.memory-alpha-montgomery-scott.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Montgomery Scott" (revision 3515298), no matching record yet. |
+| [Memory Alpha import: Ni'Var Science Institute](../data/records/wiki-import/import.memory-alpha-nivar-science-institute.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Ni'Var Science Institute" (revision 3481963), matched to org.vulcan-science-academy. |
+| [Memory Alpha import: Ni'Var](../data/records/wiki-import/import.memory-alpha-nivar.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Ni'Var" (revision 3485725), no matching record yet. |
+| [Memory Alpha import: Nyota Uhura](../data/records/wiki-import/import.memory-alpha-nyota-uhura.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Nyota Uhura" (revision 3520888), matched to person.nyota-uhura. |
+| [Memory Alpha import: Orion](../data/records/wiki-import/import.memory-alpha-orion.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Orion" (revision 3514171), no matching record yet. |
+| [Memory Alpha import: Palm Leaf of Axanar Peace Mission](../data/records/wiki-import/import.memory-alpha-palm-leaf-of-axanar-peace-mission.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Palm Leaf of Axanar Peace Mission" (revision 3446964), matched to award.palm-leaf-of-axanar-peace-mission |
+| [Memory Alpha import: Paul Stamets](../data/records/wiki-import/import.memory-alpha-paul-stamets.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Paul Stamets" (revision 3478495), no matching record yet. |
+| [Memory Alpha import: Philippa Georgiou](../data/records/wiki-import/import.memory-alpha-philippa-georgiou.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Philippa Georgiou" (revision 3477962), no matching record yet. |
+| [Memory Alpha import: Preantares Ribbon of Commendation](../data/records/wiki-import/import.memory-alpha-preantares-ribbon-of-commendation.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Preantares Ribbon of Commendation" (revision 3353786), matched to award.prantares-ribbon-of-commendation. |
+| [Memory Alpha import: Qo'noS](../data/records/wiki-import/import.memory-alpha-qonos.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Qo'noS" (revision 3513962), no matching record yet. |
+| [Memory Alpha import: Red Angel](../data/records/wiki-import/import.memory-alpha-red-angel.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Red Angel" (revision 3447470), matched to event.red-angel-2257. |
+| [Memory Alpha import: Richard Daystrom](../data/records/wiki-import/import.memory-alpha-richard-daystrom.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Richard Daystrom" (revision 3522314), matched to person.richard-daystrom. |
+| [Memory Alpha import: Rigel VII](../data/records/wiki-import/import.memory-alpha-rigel-vii.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Rigel VII" (revision 3527093), no matching record yet. |
+| [Memory Alpha import: Roger Korby](../data/records/wiki-import/import.memory-alpha-roger-korby.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Roger Korby" (revision 3515293), no matching record yet. |
+| [Memory Alpha import: Romulan Neutral Zone](../data/records/wiki-import/import.memory-alpha-romulan-neutral-zone.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Romulan Neutral Zone" (revision 3511680), no matching record yet. |
+| [Memory Alpha import: Romulan](../data/records/wiki-import/import.memory-alpha-romulan.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Romulan" (revision 3522815), no matching record yet. |
+| [Memory Alpha import: Sarek](../data/records/wiki-import/import.memory-alpha-sarek.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Sarek" (revision 3513988), no matching record yet. |
 | [Memory Alpha import: Section 31](../data/records/wiki-import/import.memory-alpha-section-31.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Section 31" (revision 3493449), matched to org.section-31. |
+| [Memory Alpha import: Silver Palm with Cluster](../data/records/wiki-import/import.memory-alpha-silver-palm-with-cluster.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Silver Palm with Cluster" (revision 3499449), matched to award.silver-palm-with-cluster. |
+| [Memory Alpha import: Sol system](../data/records/wiki-import/import.memory-alpha-sol-system.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Sol system" (revision 3519723), matched to system.sol. |
 | [Memory Alpha import: Spock](../data/records/wiki-import/import.memory-alpha-spock.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Spock" (revision 3525075), matched to person.spock. |
+| [Memory Alpha import: Starfleet Academy](../data/records/wiki-import/import.memory-alpha-starfleet-academy.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Academy" (revision 3521940), matched to org.starfleet-academy. |
+| [Memory Alpha import: Starfleet Citation for Conspicuous Gallantry](../data/records/wiki-import/import.memory-alpha-starfleet-citation-for-conspicuous-gallantry.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Citation for Conspicuous Gallantry" (revision 3499448), matched to award.starfleet-citation-for |
+| [Memory Alpha import: Starfleet Command](../data/records/wiki-import/import.memory-alpha-starfleet-command.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Command" (revision 3514007), no matching record yet. |
+| [Memory Alpha import: Starfleet Intelligence](../data/records/wiki-import/import.memory-alpha-starfleet-intelligence.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Intelligence" (revision 3480123), matched to org.starfleet-intelligence. |
+| [Memory Alpha import: Starfleet Medal of Honor](../data/records/wiki-import/import.memory-alpha-starfleet-medal-of-honor.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Medal of Honor" (revision 3237468), matched to award.medal-of-honor. |
+| [Memory Alpha import: Starfleet Surgeons](../data/records/wiki-import/import.memory-alpha-starfleet-surgeons.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet Surgeons" (revision 2881649), matched to award.starfleet-surgeons-decoration. |
+| [Memory Alpha import: Starfleet](../data/records/wiki-import/import.memory-alpha-starfleet.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Starfleet" (revision 3526906), matched to org.starfleet. |
+| [Memory Alpha import: Stonn](../data/records/wiki-import/import.memory-alpha-stonn.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Stonn" (revision 3503555), matched to person.stonn. |
+| [Memory Alpha import: Sybok](../data/records/wiki-import/import.memory-alpha-sybok.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Sybok" (revision 3511177), no matching record yet. |
+| [Memory Alpha import: Talos IV](../data/records/wiki-import/import.memory-alpha-talos-iv.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Talos IV" (revision 3373469), no matching record yet. |
+| [Memory Alpha import: Talosian](../data/records/wiki-import/import.memory-alpha-talosian.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Talosian" (revision 3500904), no matching record yet. |
+| [Memory Alpha import: Tellarite](../data/records/wiki-import/import.memory-alpha-tellarite.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Tellarite" (revision 3506509), matched to species.tellarite. |
+| [Memory Alpha import: Terran Empire](../data/records/wiki-import/import.memory-alpha-terran-empire.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Terran Empire" (revision 3528775), no matching record yet. |
+| [Memory Alpha import: T'Pring](../data/records/wiki-import/import.memory-alpha-tpring.yaml) | canon | prime | players | Candidate facts from Memory Alpha "T'Pring" (revision 3504659), matched to person.t-pring. |
+| [Memory Alpha import: Treaty of Armens](../data/records/wiki-import/import.memory-alpha-treaty-of-armens.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Treaty of Armens" (revision 3450515), matched to event.treaty-of-armens-2255. |
+| [Memory Alpha import: Trelane](../data/records/wiki-import/import.memory-alpha-trelane.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Trelane" (revision 3521984), no matching record yet. |
+| [Memory Alpha import: Tycho IV](../data/records/wiki-import/import.memory-alpha-tycho-iv.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Tycho IV" (revision 3450631), matched to event.tycho-iv-2257. |
+| [Memory Alpha import: Una Chin-Riley](../data/records/wiki-import/import.memory-alpha-una-chin-riley.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Una Chin-Riley" (revision 3528149), no matching record yet. |
+| [Memory Alpha import: United Earth](../data/records/wiki-import/import.memory-alpha-united-earth.yaml) | canon | prime | players | Candidate facts from Memory Alpha "United Earth" (revision 3527784), no matching record yet. |
+| [Memory Alpha import: United Federation of Planets](../data/records/wiki-import/import.memory-alpha-united-federation-of-planets.yaml) | canon | prime | players | Candidate facts from Memory Alpha "United Federation of Planets" (revision 3524016), no matching record yet. |
+| [Memory Alpha import: USS Discovery](../data/records/wiki-import/import.memory-alpha-uss-discovery.yaml) | canon | prime | players | Candidate facts from Memory Alpha "USS Discovery" (revision 3514142), no matching record yet. |
 | [Memory Alpha import: USS Enterprise (NCC-1701)](../data/records/wiki-import/import.memory-alpha-uss-enterprise-ncc-1701.yaml) | canon | prime | players | Candidate facts from Memory Alpha "USS Enterprise (NCC-1701)" (revision 3525590), matched to ship.enterprise-ncc-1701. |
+| [Memory Alpha import: USS Farragut (NCC-1647)](../data/records/wiki-import/import.memory-alpha-uss-farragut-ncc-1647.yaml) | canon | prime | players | Candidate facts from Memory Alpha "USS Farragut (NCC-1647)" (revision 3520369), matched to ship.farragut. |
+| [Memory Alpha import: Valeo Beta V](../data/records/wiki-import/import.memory-alpha-valeo-beta-v.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Valeo Beta V" (revision 3170056), no matching record yet. |
 | [Memory Alpha import: Vulcan](../data/records/wiki-import/import.memory-alpha-vulcan.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Vulcan" (revision 3517429), matched to species.vulcan. |
+| [Memory Alpha import: Vulcanian Scientific Legion of Honor](../data/records/wiki-import/import.memory-alpha-vulcanian-scientific-legion-of-honor.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Vulcanian Scientific Legion of Honor" (revision 3468038), matched to award.vulcanian-scientific-legion-of |
+| [Memory Alpha import: Where No Man Has Gone Before (episode)](../data/records/wiki-import/import.memory-alpha-where-no-man-has-gone-before-episode.yaml) | canon | prime | players | Candidate facts from Memory Alpha "Where No Man Has Gone Before (episode)" (revision 3479993), matched to event.galactic-barrier-crossing-22 |
+| [Memory Beta import: Airiam](../data/records/wiki-import/import.memory-beta-airiam.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Airiam" (revision 983697), no matching record yet. |
+| [Memory Beta import: Andorian](../data/records/wiki-import/import.memory-beta-andorian.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Andorian" (revision 975191), matched to species.andorian. |
+| [Memory Beta import: Archernar IV](../data/records/wiki-import/import.memory-beta-archernar-iv.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Archernar IV" (revision 906942), no matching record yet. |
+| [Memory Beta import: Archernarian](../data/records/wiki-import/import.memory-beta-archernarian.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Archernarian" (revision 909744), no matching record yet. |
+| [Memory Beta import: Areel Shaw](../data/records/wiki-import/import.memory-beta-areel-shaw.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Areel Shaw" (revision 875006), matched to person.areel-shaw. |
+| [Memory Beta import: Babel](../data/records/wiki-import/import.memory-beta-babel.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Babel" (revision 929181), no matching record yet. |
+| [Memory Beta import: Barry Giotto](../data/records/wiki-import/import.memory-beta-barry-giotto.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Barry Giotto" (revision 981041), matched to person.giotto. |
 | [Memory Beta import: Battle of the Binary Stars](../data/records/wiki-import/import.memory-beta-battle-of-the-binary-stars.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Battle of the Binary Stars" (revision 941408), matched to event.battle-of-the-binary-stars. |
+| [Memory Beta import: Benjamin Finney](../data/records/wiki-import/import.memory-beta-benjamin-finney.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Benjamin Finney" (revision 920317), no matching record yet. |
+| [Memory Beta import: California class](../data/records/wiki-import/import.memory-beta-california-class.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "California class" (revision 982385), matched to class.california. |
+| [Memory Beta import: Carol Marcus](../data/records/wiki-import/import.memory-beta-carol-marcus.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Carol Marcus" (revision 800241), no matching record yet. |
+| [Memory Beta import: Christine Chapel](../data/records/wiki-import/import.memory-beta-christine-chapel.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Christine Chapel" (revision 975449), matched to person.christine-chapel. |
 | [Memory Beta import: Christopher Pike](../data/records/wiki-import/import.memory-beta-christopher-pike.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Christopher Pike" (revision 982974), matched to person.christopher-pike. |
+| [Memory Beta import: Comparative Alien Physiology](../data/records/wiki-import/import.memory-beta-comparative-alien-physiology.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Comparative Alien Physiology" (revision 708694), matched to publication.comparative-alien-physiology. |
 | [Memory Beta import: Constitution class](../data/records/wiki-import/import.memory-beta-constitution-class.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Constitution class" (revision 983675), matched to class.constitution. |
+| [Memory Beta import: Danby Connor](../data/records/wiki-import/import.memory-beta-danby-connor.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Danby Connor" (revision 709356), matched to person.connor. |
+| [Memory Beta import: Darien 224](../data/records/wiki-import/import.memory-beta-darien-224.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Darien 224" (revision 862839), no matching record yet. |
+| [Memory Beta import: Daystrom Institute](../data/records/wiki-import/import.memory-beta-daystrom-institute.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Daystrom Institute" (revision 971889), matched to org.daystrom-institute. |
+| [Memory Beta import: Delta Vega I](../data/records/wiki-import/import.memory-beta-delta-vega-i.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Delta Vega I" (revision 852805), no matching record yet. |
+| [Memory Beta import: Earth](../data/records/wiki-import/import.memory-beta-earth.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Earth" (revision 973240), no matching record yet. |
+| [Memory Beta import: Elias Vaughn](../data/records/wiki-import/import.memory-beta-elias-vaughn.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Elias Vaughn" (revision 973398), no matching record yet. |
+| [Memory Beta import: Elizabeth Cassady](../data/records/wiki-import/import.memory-beta-elizabeth-cassady.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Elizabeth Cassady" (revision 980249), no matching record yet. |
+| [Memory Beta import: Elizabeth Dehner](../data/records/wiki-import/import.memory-beta-elizabeth-dehner.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Elizabeth Dehner" (revision 778456), matched to person.elizabeth-dehner. |
+| [Memory Beta import: Federation-Klingon War of 2256-2257](../data/records/wiki-import/import.memory-beta-federation-klingon-war-of-2256-2257.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Federation-Klingon War of 2256-2257" (revision 936067), matched to event.klingon-war. |
+| [Memory Beta import: Federation Starfleet](../data/records/wiki-import/import.memory-beta-federation-starfleet.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Federation Starfleet" (revision 975839), matched to org.starfleet. |
+| [Memory Beta import: Gabrielle Burnham](../data/records/wiki-import/import.memory-beta-gabrielle-burnham.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Gabrielle Burnham" (revision 971066), no matching record yet. |
 | [Memory Beta import: Gary Mitchell](../data/records/wiki-import/import.memory-beta-gary-mitchell.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Gary Mitchell" (revision 982976), matched to person.gary-mitchell. |
+| [Memory Beta import: George Samuel Kirk, Jr.](../data/records/wiki-import/import.memory-beta-george-samuel-kirk-jr.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "George Samuel Kirk, Jr." (revision 978680), matched to person.sam-kirk. |
+| [Memory Beta import: Gorn](../data/records/wiki-import/import.memory-beta-gorn.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Gorn" (revision 961029), no matching record yet. |
+| [Memory Beta import: Grankite Order of Tactics](../data/records/wiki-import/import.memory-beta-grankite-order-of-tactics.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Grankite Order of Tactics" (revision 834055), matched to award.grankite-order-of-tactics. |
+| [Memory Beta import: Hikaru Sulu](../data/records/wiki-import/import.memory-beta-hikaru-sulu.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Hikaru Sulu" (revision 976086), no matching record yet. |
+| [Memory Beta import: Human](../data/records/wiki-import/import.memory-beta-human.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Human" (revision 970900), matched to species.human. |
 | [Memory Beta import: James T. Kirk](../data/records/wiki-import/import.memory-beta-james-t-kirk.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "James T. Kirk" (revision 980861), matched to person.james-t-kirk. |
+| [Memory Beta import: Joanna McCoy](../data/records/wiki-import/import.memory-beta-joanna-mccoy.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Joanna McCoy" (revision 982813), no matching record yet. |
+| [Memory Beta import: John Kyle](../data/records/wiki-import/import.memory-beta-john-kyle.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "John Kyle" (revision 958339), matched to person.john-kyle. |
+| [Memory Beta import: Jonathan Archer](../data/records/wiki-import/import.memory-beta-jonathan-archer.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Jonathan Archer" (revision 971858), no matching record yet. |
+| [Memory Beta import: Joseph M'Benga](../data/records/wiki-import/import.memory-beta-joseph-mbenga.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Joseph M'Benga" (revision 976441), matched to person.joseph-m-benga. |
+| [Memory Beta import: Karagite Order of Heroism](../data/records/wiki-import/import.memory-beta-karagite-order-of-heroism.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Karagite Order of Heroism" (revision 957778), matched to award.karagite-order-of-heroism. |
+| [Memory Beta import: Kaylar](../data/records/wiki-import/import.memory-beta-kaylar.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Kaylar" (revision 972405), no matching record yet. |
+| [Memory Beta import: Klingon](../data/records/wiki-import/import.memory-beta-klingon.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Klingon" (revision 955280), no matching record yet. |
+| [Memory Beta import: Lee Kelso](../data/records/wiki-import/import.memory-beta-lee-kelso.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Lee Kelso" (revision 906946), matched to person.lee-kelso. |
+| [Memory Beta import: Leland](../data/records/wiki-import/import.memory-beta-leland.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Leland" (revision 951824), matched to person.leland. |
+| [Memory Beta import: Leonard McCoy](../data/records/wiki-import/import.memory-beta-leonard-mccoy.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Leonard McCoy" (revision 980917), matched to person.leonard-mccoy. |
+| [Memory Beta import: L'Rell](../data/records/wiki-import/import.memory-beta-lrell.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "L'Rell" (revision 982462), no matching record yet. |
+| [Memory Beta import: Malcolm Reed](../data/records/wiki-import/import.memory-beta-malcolm-reed.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Malcolm Reed" (revision 920577), matched to person.malcolm-reed. |
+| [Memory Beta import: Mark Piper](../data/records/wiki-import/import.memory-beta-mark-piper.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Mark Piper" (revision 927915), matched to person.mark-piper. |
+| [Memory Beta import: Mars](../data/records/wiki-import/import.memory-beta-mars.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Mars" (revision 978566), no matching record yet. |
+| [Memory Beta import: Michael Burnham](../data/records/wiki-import/import.memory-beta-michael-burnham.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Michael Burnham" (revision 972097), matched to person.michael-burnham. |
+| [Memory Beta import: Montgomery Scott](../data/records/wiki-import/import.memory-beta-montgomery-scott.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Montgomery Scott" (revision 976568), no matching record yet. |
+| [Memory Beta import: Ni'Var Science Institute](../data/records/wiki-import/import.memory-beta-nivar-science-institute.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Ni'Var Science Institute" (revision 982545), matched to org.vulcan-science-academy. |
+| [Memory Beta import: Number One](../data/records/wiki-import/import.memory-beta-number-one.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Number One" (revision 976130), no matching record yet. |
+| [Memory Beta import: Nyota Uhura](../data/records/wiki-import/import.memory-beta-nyota-uhura.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Nyota Uhura" (revision 976570), matched to person.nyota-uhura. |
+| [Memory Beta import: Orion](../data/records/wiki-import/import.memory-beta-orion.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Orion" (revision 967682), no matching record yet. |
+| [Memory Beta import: Palm Leaf of Axanar](../data/records/wiki-import/import.memory-beta-palm-leaf-of-axanar.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Palm Leaf of Axanar" (revision 565533), matched to award.palm-leaf-of-axanar-peace-mission. |
+| [Memory Beta import: Pavel Chekov](../data/records/wiki-import/import.memory-beta-pavel-chekov.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Pavel Chekov" (revision 967708), no matching record yet. |
+| [Memory Beta import: Philippa Georgiou](../data/records/wiki-import/import.memory-beta-philippa-georgiou.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Philippa Georgiou" (revision 974683), no matching record yet. |
+| [Memory Beta import: Phlox](../data/records/wiki-import/import.memory-beta-phlox.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Phlox" (revision 951686), no matching record yet. |
+| [Memory Beta import: Prantares Ribbon](../data/records/wiki-import/import.memory-beta-prantares-ribbon.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Prantares Ribbon" (revision 898351), matched to award.prantares-ribbon-of-commendation. |
+| [Memory Beta import: Qo'noS](../data/records/wiki-import/import.memory-beta-qonos.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Qo'noS" (revision 971067), no matching record yet. |
+| [Memory Beta import: Red Angel](../data/records/wiki-import/import.memory-beta-red-angel.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Red Angel" (revision 968214), matched to event.red-angel-2257. |
+| [Memory Beta import: Richard Daystrom](../data/records/wiki-import/import.memory-beta-richard-daystrom.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Richard Daystrom" (revision 789649), matched to person.richard-daystrom. |
+| [Memory Beta import: Rigel VII](../data/records/wiki-import/import.memory-beta-rigel-vii.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Rigel VII" (revision 834812), no matching record yet. |
+| [Memory Beta import: Robert April](../data/records/wiki-import/import.memory-beta-robert-april.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Robert April" (revision 974680), no matching record yet. |
+| [Memory Beta import: Robert Wesley](../data/records/wiki-import/import.memory-beta-robert-wesley.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Robert Wesley" (revision 974409), no matching record yet. |
+| [Memory Beta import: Romulan](../data/records/wiki-import/import.memory-beta-romulan.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Romulan" (revision 972399), no matching record yet. |
+| [Memory Beta import: Saavik](../data/records/wiki-import/import.memory-beta-saavik.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Saavik" (revision 983503), no matching record yet. |
+| [Memory Beta import: Sarek](../data/records/wiki-import/import.memory-beta-sarek.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Sarek" (revision 976214), no matching record yet. |
+| [Memory Beta import: Saru](../data/records/wiki-import/import.memory-beta-saru.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Saru" (revision 980877), no matching record yet. |
 | [Memory Beta import: Section 31](../data/records/wiki-import/import.memory-beta-section-31.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Section 31" (revision 981034), matched to org.section-31. |
+| [Memory Beta import: Sol](../data/records/wiki-import/import.memory-beta-sol.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Sol" (revision 948476), matched to system.sol. |
 | [Memory Beta import: Spock](../data/records/wiki-import/import.memory-beta-spock.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Spock" (revision 976569), matched to person.spock. |
+| [Memory Beta import: Starfleet Academy](../data/records/wiki-import/import.memory-beta-starfleet-academy.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Starfleet Academy" (revision 971137), matched to org.starfleet-academy. |
+| [Memory Beta import: Starfleet Citation for Conspicuous Gallantry](../data/records/wiki-import/import.memory-beta-starfleet-citation-for-conspicuous-gallantry.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Starfleet Citation for Conspicuous Gallantry" (revision 890159), matched to award.starfleet-citation-for-c |
+| [Memory Beta import: Starfleet Intelligence](../data/records/wiki-import/import.memory-beta-starfleet-intelligence.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Starfleet Intelligence" (revision 974148), matched to org.starfleet-intelligence. |
+| [Memory Beta import: Starfleet Medal of Honor](../data/records/wiki-import/import.memory-beta-starfleet-medal-of-honor.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Starfleet Medal of Honor" (revision 761854), matched to award.medal-of-honor. |
+| [Memory Beta import: Starfleet Silver Palm](../data/records/wiki-import/import.memory-beta-starfleet-silver-palm.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Starfleet Silver Palm" (revision 925791), matched to award.silver-palm-with-cluster. |
+| [Memory Beta import: Stephen Garrovick (I)](../data/records/wiki-import/import.memory-beta-stephen-garrovick-i.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Stephen Garrovick (I)" (revision 974733), matched to person.garrovick. |
+| [Memory Beta import: Stonn](../data/records/wiki-import/import.memory-beta-stonn.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Stonn" (revision 974055), matched to person.stonn. |
+| [Memory Beta import: Sybok](../data/records/wiki-import/import.memory-beta-sybok.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Sybok" (revision 973964), no matching record yet. |
+| [Memory Beta import: Sylvia Tilly](../data/records/wiki-import/import.memory-beta-sylvia-tilly.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Sylvia Tilly" (revision 969090), no matching record yet. |
+| [Memory Beta import: Talos IV](../data/records/wiki-import/import.memory-beta-talos-iv.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Talos IV" (revision 951719), no matching record yet. |
+| [Memory Beta import: Tellarite](../data/records/wiki-import/import.memory-beta-tellarite.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Tellarite" (revision 896482), matched to species.tellarite. |
+| [Memory Beta import: Tenavik](../data/records/wiki-import/import.memory-beta-tenavik.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Tenavik" (revision 975984), no matching record yet. |
+| [Memory Beta import: Tholian](../data/records/wiki-import/import.memory-beta-tholian.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Tholian" (revision 981118), no matching record yet. |
+| [Memory Beta import: T'Kuvma](../data/records/wiki-import/import.memory-beta-tkuvma.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "T'Kuvma" (revision 950179), no matching record yet. |
+| [Memory Beta import: T'Pol](../data/records/wiki-import/import.memory-beta-tpol.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "T'Pol" (revision 981056), no matching record yet. |
+| [Memory Beta import: T'Pring](../data/records/wiki-import/import.memory-beta-tpring.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "T'Pring" (revision 956276), matched to person.t-pring. |
+| [Memory Beta import: Treaty of Armens](../data/records/wiki-import/import.memory-beta-treaty-of-armens.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Treaty of Armens" (revision 562502), matched to event.treaty-of-armens-2255. |
+| [Memory Beta import: Trill](../data/records/wiki-import/import.memory-beta-trill.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Trill" (revision 981328), no matching record yet. |
+| [Memory Beta import: Tycho IV](../data/records/wiki-import/import.memory-beta-tycho-iv.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Tycho IV" (revision 863083), matched to event.tycho-iv-2257. |
+| [Memory Beta import: USS Discovery](../data/records/wiki-import/import.memory-beta-uss-discovery.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Discovery" (revision 983082), no matching record yet. |
 | [Memory Beta import: USS Enterprise (NCC-1701)](../data/records/wiki-import/import.memory-beta-uss-enterprise-ncc-1701.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Enterprise (NCC-1701)" (revision 982293), matched to ship.enterprise-ncc-1701. |
+| [Memory Beta import: USS Farragut (NCC-1647)](../data/records/wiki-import/import.memory-beta-uss-farragut-ncc-1647.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Farragut (NCC-1647)" (revision 962603), matched to ship.farragut. |
+| [Memory Beta import: USS Republic (NCC-1371)](../data/records/wiki-import/import.memory-beta-uss-republic-ncc-1371.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Republic (NCC-1371)" (revision 977135), no matching record yet. |
+| [Memory Beta import: USS Shenzhou](../data/records/wiki-import/import.memory-beta-uss-shenzhou.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "USS Shenzhou" (revision 959506), no matching record yet. |
+| [Memory Beta import: V'Ger](../data/records/wiki-import/import.memory-beta-vger.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "V'Ger" (revision 942413), no matching record yet. |
+| [Memory Beta import: Vincent DeSalle](../data/records/wiki-import/import.memory-beta-vincent-desalle.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Vincent DeSalle" (revision 861561), matched to person.vinci-desalle. |
+| [Memory Beta import: Voq](../data/records/wiki-import/import.memory-beta-voq.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Voq" (revision 945616), no matching record yet. |
 | [Memory Beta import: Vulcan](../data/records/wiki-import/import.memory-beta-vulcan.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Vulcan" (revision 964781), matched to species.vulcan. |
+| [Memory Beta import: Vulcanian Scientific Legion of Honor](../data/records/wiki-import/import.memory-beta-vulcanian-scientific-legion-of-honor.yaml) | apocrypha | apocrypha-general | players | Candidate facts from Memory Beta "Vulcanian Scientific Legion of Honor" (revision 972623), matched to award.vulcanian-scientific-legion-of-h |
 
-## Source (43)
+## Source (234)
 
 | Record | Status | Continuity | Vis. | Summary |
 |---|---|---|---|---|
@@ -263,26 +455,217 @@ Visibility **gm** marks spoilers and plans for unwritten chapters.
 | [Star Trek: Discovery, season 2](../data/records/source/source.dsc-season-2.yaml) | canon | prime | players |  |
 | ["The Vulcan Hello" / "Battle at the Binary Stars"](../data/records/source/source.dsc-the-vulcan-hello.yaml) | canon | prime | players |  |
 | [IAU 2015 Resolution B3 (nominal solar values)](../data/records/source/source.iau-2015-nominal-solar-values.yaml) | canon | prime, kelvin, omega-001, prime-02, mirror | players | Real-physics anchor for stellar data. |
+| [Memory Alpha: Amanda Grayson](../data/records/source/source.memory-alpha-amanda-grayson.yaml) | canon | prime | players |  |
+| [Memory Alpha: Andorian](../data/records/source/source.memory-alpha-andorian.yaml) | canon | prime | players |  |
+| [Memory Alpha: Areel Shaw](../data/records/source/source.memory-alpha-areel-shaw.yaml) | canon | prime | players |  |
+| [Memory Alpha: Bannon's Nebula](../data/records/source/source.memory-alpha-bannons-nebula.yaml) | canon | prime | players |  |
 | [Memory Alpha: Battle of the Binary Stars](../data/records/source/source.memory-alpha-battle-of-the-binary-stars.yaml) | canon | prime | players |  |
+| [Memory Alpha: Borg](../data/records/source/source.memory-alpha-borg.yaml) | canon | prime | players |  |
+| [Memory Alpha: Brad Boimler](../data/records/source/source.memory-alpha-brad-boimler.yaml) | canon | prime | players |  |
+| [Memory Alpha: California class](../data/records/source/source.memory-alpha-california-class.yaml) | canon | prime | players |  |
+| [Memory Alpha: Cesnar](../data/records/source/source.memory-alpha-cesnar.yaml) | canon | prime | players |  |
+| [Memory Alpha: Christine Chapel](../data/records/source/source.memory-alpha-christine-chapel.yaml) | canon | prime | players |  |
 | [Memory Alpha: Christopher Pike](../data/records/source/source.memory-alpha-christopher-pike.yaml) | canon | prime | players |  |
+| [Memory Alpha: Comparative Alien Physiology](../data/records/source/source.memory-alpha-comparative-alien-physiology.yaml) | canon | prime | players |  |
 | [Memory Alpha: Constitution class](../data/records/source/source.memory-alpha-constitution-class.yaml) | canon | prime | players |  |
+| [Memory Alpha: Dak'Rah](../data/records/source/source.memory-alpha-dakrah.yaml) | canon | prime | players |  |
+| [Memory Alpha: Danby Connor](../data/records/source/source.memory-alpha-danby-connor.yaml) | canon | prime | players |  |
+| [Memory Alpha: Daystrom Institute](../data/records/source/source.memory-alpha-daystrom-institute.yaml) | canon | prime | players |  |
+| [Memory Alpha: Decoration for Valor](../data/records/source/source.memory-alpha-decoration-for-valor.yaml) | canon | prime | players |  |
+| [Memory Alpha: Delta Vega](../data/records/source/source.memory-alpha-delta-vega.yaml) | canon | prime | players |  |
+| [Memory Alpha: DeSalle](../data/records/source/source.memory-alpha-desalle.yaml) | canon | prime | players |  |
+| [Memory Alpha: Dikironium cloud creature](../data/records/source/source.memory-alpha-dikironium-cloud-creature.yaml) | canon | prime | players |  |
+| [Memory Alpha: Doctari Alpha](../data/records/source/source.memory-alpha-doctari-alpha.yaml) | canon | prime | players |  |
+| [Memory Alpha: Dol'drm](../data/records/source/source.memory-alpha-doldrm.yaml) | canon | prime | players |  |
+| [Memory Alpha: Earth](../data/records/source/source.memory-alpha-earth.yaml) | canon | prime | players |  |
+| [Memory Alpha: Elizabeth Dehner](../data/records/source/source.memory-alpha-elizabeth-dehner.yaml) | canon | prime | players |  |
+| [Memory Alpha: Erica Ortegas](../data/records/source/source.memory-alpha-erica-ortegas.yaml) | canon | prime | players |  |
+| [Memory Alpha: Federation Council](../data/records/source/source.memory-alpha-federation-council.yaml) | canon | prime | players |  |
+| [Memory Alpha: Federation-Klingon War (2256-57)](../data/records/source/source.memory-alpha-federation-klingon-war-2256-57.yaml) | canon | prime | players |  |
+| [Memory Alpha: Galactic barrier](../data/records/source/source.memory-alpha-galactic-barrier.yaml) | canon | prime | players |  |
+| [Memory Alpha: Garrovick](../data/records/source/source.memory-alpha-garrovick.yaml) | canon | prime | players |  |
 | [Memory Alpha: Gary Mitchell](../data/records/source/source.memory-alpha-gary-mitchell.yaml) | canon | prime | players |  |
+| [Memory Alpha: George Samuel Kirk](../data/records/source/source.memory-alpha-george-samuel-kirk.yaml) | canon | prime | players |  |
+| [Memory Alpha: Giotto](../data/records/source/source.memory-alpha-giotto.yaml) | canon | prime | players |  |
+| [Memory Alpha: Gorn](../data/records/source/source.memory-alpha-gorn.yaml) | canon | prime | players |  |
+| [Memory Alpha: Grankite Order of Tactics](../data/records/source/source.memory-alpha-grankite-order-of-tactics.yaml) | canon | prime | players |  |
+| [Memory Alpha: Hemmer](../data/records/source/source.memory-alpha-hemmer.yaml) | canon | prime | players |  |
+| [Memory Alpha: Hetemit IX](../data/records/source/source.memory-alpha-hetemit-ix.yaml) | canon | prime | players |  |
+| [Memory Alpha: Hikaru Sulu](../data/records/source/source.memory-alpha-hikaru-sulu.yaml) | canon | prime | players |  |
+| [Memory Alpha: Human](../data/records/source/source.memory-alpha-human.yaml) | canon | prime | players |  |
 | [Memory Alpha: James T. Kirk](../data/records/source/source.memory-alpha-james-t-kirk.yaml) | canon | prime | players |  |
+| [Memory Alpha: Jonathan Archer](../data/records/source/source.memory-alpha-jonathan-archer.yaml) | canon | prime | players |  |
+| [Memory Alpha: Jonisian Nebula](../data/records/source/source.memory-alpha-jonisian-nebula.yaml) | canon | prime | players |  |
+| [Memory Alpha: Joseph M'Benga](../data/records/source/source.memory-alpha-joseph-mbenga.yaml) | canon | prime | players |  |
+| [Memory Alpha: Karagite Order of Heroism](../data/records/source/source.memory-alpha-karagite-order-of-heroism.yaml) | canon | prime | players |  |
+| [Memory Alpha: Kenfori](../data/records/source/source.memory-alpha-kenfori.yaml) | canon | prime | players |  |
+| [Memory Alpha: Kerkhovian](../data/records/source/source.memory-alpha-kerkhovian.yaml) | canon | prime | players |  |
+| [Memory Alpha: Khan Noonien Singh](../data/records/source/source.memory-alpha-khan-noonien-singh.yaml) | canon | prime | players |  |
+| [Memory Alpha: Kiley 279](../data/records/source/source.memory-alpha-kiley-279.yaml) | canon | prime | players |  |
+| [Memory Alpha: Klingon](../data/records/source/source.memory-alpha-klingon.yaml) | canon | prime | players |  |
+| [Memory Alpha: Kyle](../data/records/source/source.memory-alpha-kyle.yaml) | canon | prime | players |  |
+| [Memory Alpha: La'An Noonien-Singh](../data/records/source/source.memory-alpha-laan-noonien-singh.yaml) | canon | prime | players |  |
+| [Memory Alpha: Lee Kelso](../data/records/source/source.memory-alpha-lee-kelso.yaml) | canon | prime | players |  |
+| [Memory Alpha: Legion of Honor](../data/records/source/source.memory-alpha-legion-of-honor.yaml) | canon | prime | players |  |
+| [Memory Alpha: Leland](../data/records/source/source.memory-alpha-leland.yaml) | canon | prime | players |  |
+| [Memory Alpha: Leonard McCoy](../data/records/source/source.memory-alpha-leonard-mccoy.yaml) | canon | prime | players |  |
+| [Memory Alpha: Leslie](../data/records/source/source.memory-alpha-leslie.yaml) | canon | prime | players |  |
+| [Memory Alpha: L'Rell](../data/records/source/source.memory-alpha-lrell.yaml) | canon | prime | players |  |
+| [Memory Alpha: Malcolm Reed](../data/records/source/source.memory-alpha-malcolm-reed.yaml) | canon | prime | players |  |
+| [Memory Alpha: Marie Batel](../data/records/source/source.memory-alpha-marie-batel.yaml) | canon | prime | players |  |
+| [Memory Alpha: Mark Piper](../data/records/source/source.memory-alpha-mark-piper.yaml) | canon | prime | players |  |
+| [Memory Alpha: Mars](../data/records/source/source.memory-alpha-mars.yaml) | canon | prime | players |  |
+| [Memory Alpha: Michael Burnham](../data/records/source/source.memory-alpha-michael-burnham.yaml) | canon | prime | players |  |
+| [Memory Alpha: Milky Way Galaxy](../data/records/source/source.memory-alpha-milky-way-galaxy.yaml) | canon | prime | players |  |
+| [Memory Alpha: Montgomery Scott](../data/records/source/source.memory-alpha-montgomery-scott.yaml) | canon | prime | players |  |
+| [Memory Alpha: Ni'Var Science Institute](../data/records/source/source.memory-alpha-nivar-science-institute.yaml) | canon | prime | players |  |
+| [Memory Alpha: Ni'Var](../data/records/source/source.memory-alpha-nivar.yaml) | canon | prime | players |  |
+| [Memory Alpha: Nyota Uhura](../data/records/source/source.memory-alpha-nyota-uhura.yaml) | canon | prime | players |  |
+| [Memory Alpha: Orion](../data/records/source/source.memory-alpha-orion.yaml) | canon | prime | players |  |
+| [Memory Alpha: Palm Leaf of Axanar Peace Mission](../data/records/source/source.memory-alpha-palm-leaf-of-axanar-peace-mission.yaml) | canon | prime | players |  |
+| [Memory Alpha: Paul Stamets](../data/records/source/source.memory-alpha-paul-stamets.yaml) | canon | prime | players |  |
+| [Memory Alpha: Philippa Georgiou](../data/records/source/source.memory-alpha-philippa-georgiou.yaml) | canon | prime | players |  |
+| [Memory Alpha: Preantares Ribbon of Commendation](../data/records/source/source.memory-alpha-preantares-ribbon-of-commendation.yaml) | canon | prime | players |  |
+| [Memory Alpha: Qo'noS](../data/records/source/source.memory-alpha-qonos.yaml) | canon | prime | players |  |
+| [Memory Alpha: Red Angel](../data/records/source/source.memory-alpha-red-angel.yaml) | canon | prime | players |  |
+| [Memory Alpha: Richard Daystrom](../data/records/source/source.memory-alpha-richard-daystrom.yaml) | canon | prime | players |  |
+| [Memory Alpha: Rigel VII](../data/records/source/source.memory-alpha-rigel-vii.yaml) | canon | prime | players |  |
+| [Memory Alpha: Roger Korby](../data/records/source/source.memory-alpha-roger-korby.yaml) | canon | prime | players |  |
+| [Memory Alpha: Romulan Neutral Zone](../data/records/source/source.memory-alpha-romulan-neutral-zone.yaml) | canon | prime | players |  |
+| [Memory Alpha: Romulan](../data/records/source/source.memory-alpha-romulan.yaml) | canon | prime | players |  |
+| [Memory Alpha: Sarek](../data/records/source/source.memory-alpha-sarek.yaml) | canon | prime | players |  |
 | [Memory Alpha: Section 31](../data/records/source/source.memory-alpha-section-31.yaml) | canon | prime | players |  |
+| [Memory Alpha: Silver Palm with Cluster](../data/records/source/source.memory-alpha-silver-palm-with-cluster.yaml) | canon | prime | players |  |
 | [Memory Alpha: Sol system](../data/records/source/source.memory-alpha-sol-system.yaml) | canon | prime | players |  |
 | [Memory Alpha: Spock](../data/records/source/source.memory-alpha-spock.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Academy](../data/records/source/source.memory-alpha-starfleet-academy.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Citation for Conspicuous Gallantry](../data/records/source/source.memory-alpha-starfleet-citation-for-conspicuous-gallantry.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Command](../data/records/source/source.memory-alpha-starfleet-command.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Intelligence](../data/records/source/source.memory-alpha-starfleet-intelligence.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Medal of Honor](../data/records/source/source.memory-alpha-starfleet-medal-of-honor.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet Surgeons](../data/records/source/source.memory-alpha-starfleet-surgeons.yaml) | canon | prime | players |  |
+| [Memory Alpha: Starfleet](../data/records/source/source.memory-alpha-starfleet.yaml) | canon | prime | players |  |
+| [Memory Alpha: Stonn](../data/records/source/source.memory-alpha-stonn.yaml) | canon | prime | players |  |
+| [Memory Alpha: Sybok](../data/records/source/source.memory-alpha-sybok.yaml) | canon | prime | players |  |
+| [Memory Alpha: Talos IV](../data/records/source/source.memory-alpha-talos-iv.yaml) | canon | prime | players |  |
+| [Memory Alpha: Talosian](../data/records/source/source.memory-alpha-talosian.yaml) | canon | prime | players |  |
+| [Memory Alpha: Tellarite](../data/records/source/source.memory-alpha-tellarite.yaml) | canon | prime | players |  |
+| [Memory Alpha: Terran Empire](../data/records/source/source.memory-alpha-terran-empire.yaml) | canon | prime | players |  |
+| [Memory Alpha: T'Pring](../data/records/source/source.memory-alpha-tpring.yaml) | canon | prime | players |  |
+| [Memory Alpha: Treaty of Armens](../data/records/source/source.memory-alpha-treaty-of-armens.yaml) | canon | prime | players |  |
+| [Memory Alpha: Trelane](../data/records/source/source.memory-alpha-trelane.yaml) | canon | prime | players |  |
+| [Memory Alpha: Tycho IV](../data/records/source/source.memory-alpha-tycho-iv.yaml) | canon | prime | players |  |
+| [Memory Alpha: Una Chin-Riley](../data/records/source/source.memory-alpha-una-chin-riley.yaml) | canon | prime | players |  |
+| [Memory Alpha: United Earth](../data/records/source/source.memory-alpha-united-earth.yaml) | canon | prime | players |  |
+| [Memory Alpha: United Federation of Planets](../data/records/source/source.memory-alpha-united-federation-of-planets.yaml) | canon | prime | players |  |
+| [Memory Alpha: USS Discovery](../data/records/source/source.memory-alpha-uss-discovery.yaml) | canon | prime | players |  |
 | [Memory Alpha: USS Enterprise (NCC-1701)](../data/records/source/source.memory-alpha-uss-enterprise-ncc-1701.yaml) | canon | prime | players |  |
+| [Memory Alpha: USS Farragut (NCC-1647)](../data/records/source/source.memory-alpha-uss-farragut-ncc-1647.yaml) | canon | prime | players |  |
+| [Memory Alpha: Valeo Beta V](../data/records/source/source.memory-alpha-valeo-beta-v.yaml) | canon | prime | players |  |
 | [Memory Alpha: Vulcan](../data/records/source/source.memory-alpha-vulcan.yaml) | canon | prime | players |  |
+| [Memory Alpha: Vulcanian Scientific Legion of Honor](../data/records/source/source.memory-alpha-vulcanian-scientific-legion-of-honor.yaml) | canon | prime | players |  |
+| [Memory Alpha: Where No Man Has Gone Before (episode)](../data/records/source/source.memory-alpha-where-no-man-has-gone-before-episode.yaml) | canon | prime | players |  |
 | [Memory Alpha: Where No Man Has Gone Before](../data/records/source/source.memory-alpha-where-no-man-has-gone-before.yaml) | canon | prime | players |  |
+| [Memory Beta: Airiam](../data/records/source/source.memory-beta-airiam.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Andorian](../data/records/source/source.memory-beta-andorian.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Archernar IV](../data/records/source/source.memory-beta-archernar-iv.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Archernarian](../data/records/source/source.memory-beta-archernarian.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Areel Shaw](../data/records/source/source.memory-beta-areel-shaw.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Babel](../data/records/source/source.memory-beta-babel.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Barry Giotto](../data/records/source/source.memory-beta-barry-giotto.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Battle of the Binary Stars](../data/records/source/source.memory-beta-battle-of-the-binary-stars.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Benjamin Finney](../data/records/source/source.memory-beta-benjamin-finney.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: California class](../data/records/source/source.memory-beta-california-class.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Carol Marcus](../data/records/source/source.memory-beta-carol-marcus.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Christine Chapel](../data/records/source/source.memory-beta-christine-chapel.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Christopher Pike](../data/records/source/source.memory-beta-christopher-pike.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Comparative Alien Physiology](../data/records/source/source.memory-beta-comparative-alien-physiology.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Constitution class](../data/records/source/source.memory-beta-constitution-class.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Danby Connor](../data/records/source/source.memory-beta-danby-connor.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Darien 224](../data/records/source/source.memory-beta-darien-224.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Daystrom Institute](../data/records/source/source.memory-beta-daystrom-institute.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Delta Vega I](../data/records/source/source.memory-beta-delta-vega-i.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Earth](../data/records/source/source.memory-beta-earth.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Elias Vaughn](../data/records/source/source.memory-beta-elias-vaughn.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Elizabeth Cassady](../data/records/source/source.memory-beta-elizabeth-cassady.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Elizabeth Dehner](../data/records/source/source.memory-beta-elizabeth-dehner.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Federation-Klingon War of 2256-2257](../data/records/source/source.memory-beta-federation-klingon-war-of-2256-2257.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Federation Starfleet](../data/records/source/source.memory-beta-federation-starfleet.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Gabrielle Burnham](../data/records/source/source.memory-beta-gabrielle-burnham.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Gary Mitchell](../data/records/source/source.memory-beta-gary-mitchell.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: George Samuel Kirk, Jr.](../data/records/source/source.memory-beta-george-samuel-kirk-jr.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Gorn](../data/records/source/source.memory-beta-gorn.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Grankite Order of Tactics](../data/records/source/source.memory-beta-grankite-order-of-tactics.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Hikaru Sulu](../data/records/source/source.memory-beta-hikaru-sulu.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Human](../data/records/source/source.memory-beta-human.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: James T. Kirk](../data/records/source/source.memory-beta-james-t-kirk.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Joanna McCoy](../data/records/source/source.memory-beta-joanna-mccoy.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: John Kyle](../data/records/source/source.memory-beta-john-kyle.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Jonathan Archer](../data/records/source/source.memory-beta-jonathan-archer.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Joseph M'Benga](../data/records/source/source.memory-beta-joseph-mbenga.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Karagite Order of Heroism](../data/records/source/source.memory-beta-karagite-order-of-heroism.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Kaylar](../data/records/source/source.memory-beta-kaylar.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Klingon](../data/records/source/source.memory-beta-klingon.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Lee Kelso](../data/records/source/source.memory-beta-lee-kelso.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Leland](../data/records/source/source.memory-beta-leland.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Leonard McCoy](../data/records/source/source.memory-beta-leonard-mccoy.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: L'Rell](../data/records/source/source.memory-beta-lrell.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Malcolm Reed](../data/records/source/source.memory-beta-malcolm-reed.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Mark Piper](../data/records/source/source.memory-beta-mark-piper.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Mars](../data/records/source/source.memory-beta-mars.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Michael Burnham](../data/records/source/source.memory-beta-michael-burnham.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Montgomery Scott](../data/records/source/source.memory-beta-montgomery-scott.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Ni'Var Science Institute](../data/records/source/source.memory-beta-nivar-science-institute.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Number One](../data/records/source/source.memory-beta-number-one.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Nyota Uhura](../data/records/source/source.memory-beta-nyota-uhura.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Orion](../data/records/source/source.memory-beta-orion.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Palm Leaf of Axanar](../data/records/source/source.memory-beta-palm-leaf-of-axanar.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Pavel Chekov](../data/records/source/source.memory-beta-pavel-chekov.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Philippa Georgiou](../data/records/source/source.memory-beta-philippa-georgiou.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Phlox](../data/records/source/source.memory-beta-phlox.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Prantares Ribbon](../data/records/source/source.memory-beta-prantares-ribbon.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Qo'noS](../data/records/source/source.memory-beta-qonos.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Red Angel](../data/records/source/source.memory-beta-red-angel.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Richard Daystrom](../data/records/source/source.memory-beta-richard-daystrom.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Rigel VII](../data/records/source/source.memory-beta-rigel-vii.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Robert April](../data/records/source/source.memory-beta-robert-april.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Robert Wesley](../data/records/source/source.memory-beta-robert-wesley.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Romulan](../data/records/source/source.memory-beta-romulan.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Saavik](../data/records/source/source.memory-beta-saavik.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Sarek](../data/records/source/source.memory-beta-sarek.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Saru](../data/records/source/source.memory-beta-saru.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Section 31](../data/records/source/source.memory-beta-section-31.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Sol](../data/records/source/source.memory-beta-sol.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Spock](../data/records/source/source.memory-beta-spock.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Starfleet Academy](../data/records/source/source.memory-beta-starfleet-academy.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Starfleet Citation for Conspicuous Gallantry](../data/records/source/source.memory-beta-starfleet-citation-for-conspicuous-gallantry.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Starfleet Intelligence](../data/records/source/source.memory-beta-starfleet-intelligence.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Starfleet Medal of Honor](../data/records/source/source.memory-beta-starfleet-medal-of-honor.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Starfleet Silver Palm](../data/records/source/source.memory-beta-starfleet-silver-palm.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Stephen Garrovick (I)](../data/records/source/source.memory-beta-stephen-garrovick-i.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Stonn](../data/records/source/source.memory-beta-stonn.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Sybok](../data/records/source/source.memory-beta-sybok.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Sylvia Tilly](../data/records/source/source.memory-beta-sylvia-tilly.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Talos IV](../data/records/source/source.memory-beta-talos-iv.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Tellarite](../data/records/source/source.memory-beta-tellarite.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Tenavik](../data/records/source/source.memory-beta-tenavik.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Tholian](../data/records/source/source.memory-beta-tholian.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: T'Kuvma](../data/records/source/source.memory-beta-tkuvma.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: T'Pol](../data/records/source/source.memory-beta-tpol.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: T'Pring](../data/records/source/source.memory-beta-tpring.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Treaty of Armens](../data/records/source/source.memory-beta-treaty-of-armens.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Trill](../data/records/source/source.memory-beta-trill.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Tycho IV](../data/records/source/source.memory-beta-tycho-iv.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: USS Discovery](../data/records/source/source.memory-beta-uss-discovery.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: USS Enterprise (NCC-1701)](../data/records/source/source.memory-beta-uss-enterprise-ncc-1701.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: USS Farragut (NCC-1647)](../data/records/source/source.memory-beta-uss-farragut-ncc-1647.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: USS Republic (NCC-1371)](../data/records/source/source.memory-beta-uss-republic-ncc-1371.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: USS Shenzhou](../data/records/source/source.memory-beta-uss-shenzhou.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: V'Ger](../data/records/source/source.memory-beta-vger.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Vincent DeSalle](../data/records/source/source.memory-beta-vincent-desalle.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Voq](../data/records/source/source.memory-beta-voq.yaml) | apocrypha | apocrypha-general | players |  |
 | [Memory Beta: Vulcan](../data/records/source/source.memory-beta-vulcan.yaml) | apocrypha | apocrypha-general | players |  |
+| [Memory Beta: Vulcanian Scientific Legion of Honor](../data/records/source/source.memory-beta-vulcanian-scientific-legion-of-honor.yaml) | apocrypha | apocrypha-general | players |  |
 | ["Under the Cloak of War"](../data/records/source/source.snw-under-the-cloak-of-war.yaml) | canon | prime | players |  |
 | [Star Trek Adventures: The 23rd Century Campaign Guide](../data/records/source/source.sta-23rd-century-campaign-guide.yaml) | apocrypha | prime | gm |  |
 | [STA Mission Briefs: Ancient Civilizations](../data/records/source/source.sta-briefs-ancient-civilizations.yaml) | apocrypha | prime | gm |  |

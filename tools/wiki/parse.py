@@ -104,9 +104,8 @@ class Page:
                 break
         self.sections = [plain(h.title) for h in self.code.filter_headings()]
         self.links = links_in(self.code)
-        # The API's pageprops.disambiguation is the main signal; this catches pages without it.
-        self.is_disambig = any(_norm(t.name) in ("disambiguation", "disambig")
-                               for t in self.code.filter_templates(recursive=False))
+        # Disambiguation comes from the API page prop only: both wikis use templates named
+        # "Disambiguation" as hatnotes on ordinary pages.
 
     def year_links(self) -> list[int]:
         return [int(m) for m in (YEAR_RE.fullmatch(l) and l for l in self.links) if m]

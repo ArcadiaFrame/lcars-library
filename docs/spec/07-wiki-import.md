@@ -72,6 +72,14 @@ Conflicts found (step 2 of the queue):
 * **Vulcan classification:** ours "Humanoid (Vulcanoid)", MA "Humanoid", MB "Mammalian humanoid" (wording only).
 * **Spock's affiliations:** Memory Beta adds Starfleet Intelligence.
 
+## Wider import (2026-12-01, Arcadia: "go wider")
+
+* **Full default scope:** all 58 records from both wikis. Fourteen titles needed a hand match in `wiki-titles.yaml` (for example Connor = "Danby Connor", Kyle, DeSalle, the Farragut NCC-1647 and Garrovick, whose Memory Beta page is a disambiguation). Records with no page on a wiki are mapped to `null`.
+* **One expand round:** `expand --limit 60` added 99 linked entity pages from the 2150s–2270s (UFP, Earth, Klingons, Romulans, Scotty, Archer, Sarek, Una, La'An, Talos IV, Delta Vega and others) as **new-record proposals**. No records were created.
+* **Totals:** 210 imports (110 MA, 100 MB). 111 match existing records and 99 are proposals (45 people, 22 planets, 17 species, 5 ships, 5 organisations, 3 phenomena, 2 regions). 1,006 candidate facts and 48 candidate relations in all. About 5 MB of wikitext. 9 API requests.
+* **Conflicts:** Kirk's birth year (already ruled, nothing to decide); Spock's affiliations (MB adds Starfleet Intelligence); McCoy's occupation and Vulcan's classification (wording only); Sol system aka "Terran system"; Human homeworld (MA links the Sol system; ours says Earth, a mapping artifact).
+* Hatnote templates called "Disambiguation" no longer mark pages as disambiguation pages; only the API page property does.
+
 ## Known limits [Guess]
 
 * Infobox mapping covers person, species, ship, ship class, organization, star system and planet. Events have no infobox mapping yet (their pages import with links only).

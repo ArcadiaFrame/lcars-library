@@ -70,6 +70,16 @@ class _NoAliases(yaml.SafeDumper):
         return True
 
 
+def refine_type(pt: str, title: str) -> str:
+    """Memory Alpha uses its planet sidebar for regions and phenomena too. [Guess] keyword rule."""
+    if pt in ("planet", "star-system", "unknown"):
+        if re.search(r"\b(galaxy|zone|expanse|sector|quadrant|space|territory)\b", title, re.I):
+            return "region"
+        if re.search(r"\b(nebula|barrier|cloud|rift|anomaly|storm|field)\b", title, re.I):
+            return "phenomenon"
+    return pt
+
+
 def dump(path: Path, rec: dict, header: str = ""):
     path.parent.mkdir(parents=True, exist_ok=True)
     text = yaml.dump(rec, Dumper=_NoAliases, sort_keys=False, allow_unicode=True, width=110)
@@ -399,7 +409,7 @@ def import_page(lib: Library, site: str, info: dict, target: str | None, how: st
     url = page_url(site, title)
     lic = licence_for(site)
     attribution = f"{SITES[site]['name']} ({url.split('/wiki/')[0].split('//')[1]}), page \"{title}\", revision {revid}"
-    is_disambig = "disambiguation" in info["pageprops"] or page.is_disambig
+    is_disambig = "disambiguation" in info["pageprops"]  # API page prop; hatnote templates mislead
 
     # 1. Wikitext, verbatim, with an attribution header (an HTML comment, so it stays valid wikitext).
     header = (f"<!-- {attribution}. {url}?oldid={revid}\n"
@@ -465,10 +475,11 @@ def import_page(lib: Library, site: str, info: dict, target: str | None, how: st
     if target:
         d["target"] = target
     else:
-        pt = page.infobox_type or "unknown"
+        pt = refine_type(page.infobox_type or "unknown", title)
         d["proposed_type"] = pt
         prefix = {"person": "person", "species": "species", "ship": "ship", "ship-class": "class",
-                  "organization": "org", "star-system": "system", "planet": "planet", "event": "event"}.get(pt)
+                  "organization": "org", "star-system": "system", "planet": "planet", "event": "event",
+                  "region": "region", "phenomenon": "phenomenon"}.get(pt)
         if prefix:
             d["proposed_id"] = f"{prefix}.{s}"
     if era:
