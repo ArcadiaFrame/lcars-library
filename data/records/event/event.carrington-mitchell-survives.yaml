@@ -1,21 +1,33 @@
 id: event.carrington-mitchell-survives
 type: event
-title: "Divergence: Gary Mitchell survives Delta Vega"
-summary: Sample divergence record. Carrington splits from Prime here.
-placeholder: true
+title: 'Divergence: Gary Mitchell survives Delta Vega'
+summary: Gary is saved and reversed instead of killed.
 tags:
   status: adapted
+  sources:
+  - source: source.doc-carrington-arc-2265-barrier-esper
+    section: '1'
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2265
+  visibility:
+    level: gm
   ruling: ruling.gary-mitchell-survives
-  sources: [{ source: source.carrington-chapter-sample }]
-  continuity: [omega-001]
-  date_range: { from: { year: 2265 } }
-  visibility: { level: gm }
 data:
   kind: divergence
-  when: { from: { year: 2265 }, to: { year: 2265 } }
-  where: [planet.delta-vega]
-  participants: [{ who: person.gary-mitchell }]
+  when:
+    from:
+      year: 2265
+    to:
+      year: 2265
+  where:
+  - planet.delta-vega
+  participants:
+  - who: person.gary-mitchell
+  - who: person.james-t-kirk
   divergence:
     from_continuity: prime
     to_continuity: omega-001
-    description: Mitchell is saved rather than killed.
+    description: Mitchell is saved rather than killed; he goes to the Daystrom Institute.

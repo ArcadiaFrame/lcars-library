@@ -175,6 +175,16 @@
         },
         "default_status": {
           "$ref": "../common/status.schema.json"
+        },
+        "authority": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Carrington order of authority (1 = chapters and Arcadia's corrections ... 5 = screen). From 00-OVERVIEW.md."
+        },
+        "doc_date": {
+          "type": "string",
+          "format": "date"
         }
       },
       "additionalProperties": false,

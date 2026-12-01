@@ -1,0 +1,74 @@
+id: person.john-kyle
+type: person
+title: John Kyle
+summary: Lieutenant (junior grade), transporter chief, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: John
+    family: Kyle
+    full: John Kyle
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Lieutenant (junior grade)
+    post: Transporter chief
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supporting
+    attributes:
+      control: 11
+      daring: 8
+      fitness: 9
+      insight: 8
+      presence: 8
+      reason: 10
+    disciplines:
+      command: 1
+      conn: 2
+      engineering: 4
+      security: 1
+      science: 3
+      medicine: 2
+    focuses:
+    - Transporters
+    - Mass Transport Arrays
+    - Pattern Buffers
+    traits:
+    - Human
+    - Pattern-Buffer Obsessive
+    notes:
+    - Has read Alan's 2250 pattern-loop file. Wants to ask him everything.
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: Enterprise transporter chief (TOS, 2266 onward).
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

@@ -1,0 +1,18 @@
+id: person.t-mir
+type: person
+title: T'Mir
+summary: Vulcan healer, a student of T'Pau; dissolves Spock's betrothal.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-craft-notes
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: T'Mir
+  species:
+  - species.vulcan

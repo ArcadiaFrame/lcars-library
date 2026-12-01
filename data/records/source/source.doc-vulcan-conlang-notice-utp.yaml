@@ -1,0 +1,21 @@
+id: source.doc-vulcan-conlang-notice-utp
+type: source
+title: 'Doc: vulcan-conlang/NOTICE-UTP.txt'
+summary: UTP license notice (Apache 2.0; Star Trek terms belong to Paramount)
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-vulcan-conlang-notice-utp
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: NOTICE-UTP.txt
+  path: archive/st-fanfiction/vulcan-conlang/NOTICE-UTP.txt
+  handling: own-work
+  default_status: carrington
+  authority: 4
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

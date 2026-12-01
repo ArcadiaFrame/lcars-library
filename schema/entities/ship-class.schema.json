@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/ship-class.schema.json",
+  "title": "Ship class",
+  "description": "A starship class or spaceframe.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "ship-class"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^class\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "operator": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "based_on": {
+          "type": "object",
+          "properties": {
+            "class": {
+              "$ref": "../common/id.schema.json"
+            },
+            "note": {
+              "type": "string"
+            },
+            "tags": {
+              "$ref": "../common/tags.schema.json#/$defs/partial"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "class"
+          ]
+        },
+        "in_service": {
+          "$ref": "../common/date-range.schema.json"
+        },
+        "role": {
+          "type": "string"
+        },
+        "mission_parameters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "lead_ship": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "successor_role": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sta": {
+          "$ref": "../common/sta-attributes.schema.json#/$defs/ship_block"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

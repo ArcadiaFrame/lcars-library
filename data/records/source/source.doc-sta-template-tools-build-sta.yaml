@@ -1,0 +1,21 @@
+id: source.doc-sta-template-tools-build-sta
+type: source
+title: 'Doc: sta-template/tools/build_sta.py'
+summary: Template build script
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-sta-template-tools-build-sta
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: build_sta.py
+  path: archive/st-fanfiction/sta-template/tools/build_sta.py
+  handling: own-work
+  default_status: proposed
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

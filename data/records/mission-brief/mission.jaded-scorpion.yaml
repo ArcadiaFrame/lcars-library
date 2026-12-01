@@ -1,0 +1,33 @@
+id: mission.jaded-scorpion
+type: mission-brief
+title: Jaded Scorpion
+summary: Crete mission 6.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: 'Reframed: distress call from a destroyed survey ship.'
+  fit: 'Reframed: distress call from a destroyed survey ship.'
+  threads:
+  - The Gilded Hold and Tessaly payoff
+  - Varro released
+  ship: ship.crete-ncc-1692
+  status: planned
+  order: 6
+  book:
+    source: source.sta-briefs-first-contacts
+    note: Page in reference/sta-library-index.md.

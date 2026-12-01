@@ -1,0 +1,21 @@
+id: source.doc-reference-vulcans-biology-history-culture
+type: source
+title: 'Doc: reference/vulcans-biology-history-culture.md'
+summary: Older condensed Vulcan reference (flagged; the bible controls where they differ)
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-vulcans-biology-history-culture
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Vulcans — Biology, Mind, History & Culture (Condensed Reference)
+  path: archive/st-fanfiction/reference/vulcans-biology-history-culture.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

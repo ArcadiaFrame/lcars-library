@@ -1,0 +1,25 @@
+id: publication.klingon-house-culture-and-honor-for-negotiators
+type: publication
+title: Klingon House Culture and Honor for Negotiators
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-klingon-war-record
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2256
+    approximate: true
+    note: 2256-2257
+  occasion: Prisoner exchanges and surrenders after T'Kuvma
+  availability: published
+  advances: Used by the diplomatic corps
+notes: Working title [Proposed]; venue is a placeholder.

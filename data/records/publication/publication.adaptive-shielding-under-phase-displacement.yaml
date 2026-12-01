@@ -1,0 +1,26 @@
+id: publication.adaptive-shielding-under-phase-displacement
+type: publication
+title: Adaptive Shielding Under Phase Displacement
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  - person.spock
+  kind: paper
+  published:
+    year: 2258
+    approximate: true
+    note: 2258-2264
+  occasion: Kaleidoscope (engineering)
+  availability: public-with-sealed-annex
+  advances: Phase variance; the Forge's location (sealed)
+notes: Working title [Proposed]; venue is a placeholder.

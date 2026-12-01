@@ -1,0 +1,24 @@
+id: publication.reintroduced-earth-pathogens-in-an-isolated-colony
+type: publication
+title: Reintroduced Earth Pathogens in an Isolated Colony
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.leonard-mccoy
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2254
+  occasion: '"The Pioneers"'
+  availability: published
+  advances: Epidemiology
+notes: Working title [Proposed]; venue is a placeholder.

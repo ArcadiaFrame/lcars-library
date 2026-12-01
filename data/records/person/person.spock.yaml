@@ -1,0 +1,114 @@
+id: person.spock
+type: person
+title: Spock
+summary: Human-Vulcan science officer. In Carrington his graduating thesis is the algorithm that rebuilt Alan.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-reference-vulcan-telepathy-and-spock-hybridism
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Spock
+  species:
+  - species.vulcan
+  - species.human
+  origin: Canon.
+  affiliations:
+  - org.starfleet
+  service_record:
+  - post: Science officer under Pike
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2254
+        approximate: true
+      to:
+        year: 2265
+facts:
+- id: thesis
+  claim: His graduating thesis, a heuristic pattern-repair algorithm, recovers Alan at the pad.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '3'
+    - source: source.carrington-ch-01
+    continuity:
+    - omega-001
+- id: telepathy
+  claim: Tier 3 contact telepath.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '2'
+    continuity:
+    - omega-001
+- id: betrothal-canon
+  claim: Betrothed to T'Pring until 2267 ("Amok Time").
+  tags:
+    status: canon
+    sources:
+    - source: source.tos-amok-time
+    continuity:
+    - prime
+- id: betrothal-dissolved
+  claim: Healer T'Mir hears the T'Pring petition at the Embassy and dissolves the betrothal before the Enterprise
+    leaves (Ch51).
+  supersedes: person.spock#betrothal-canon
+  tags:
+    status: adapted
+    sources:
+    - source: source.carrington-ch-51
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 0
+    continuity:
+    - omega-001
+    date_range:
+      from:
+        year: 2254
+    ruling: ruling.spock-betrothal-dissolved
+- id: held-out-of-war
+  claim: Held out of the Klingon War on Pike's Enterprise; the mission is cut short after the red bursts.
+  tags:
+    status: canon
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '2'
+    date_range:
+      from:
+        year: 2256
+      to:
+        year: 2257
+- id: red-angel
+  claim: Travels with Alan and Michael during the Red Angel; Alan calls in Leland's favor to be there.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 3
+    continuity:
+    - omega-001
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257
+    visibility:
+      level: gm
+relations:
+- type: bonded
+  target: person.alan-rada
+  note: The firepot bond, Ch13.
+  tags:
+    status: carrington
+    sources:
+    - source: source.carrington-ch-13
+    continuity:
+    - omega-001

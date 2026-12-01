@@ -1,0 +1,64 @@
+id: person.kwabena-mensah
+type: person
+title: Kwabena Mensah
+summary: Lieutenant, communications officer, USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Kwabena
+    family: Mensah
+    full: Kwabena Mensah
+  species:
+  - species.human
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Lieutenant
+    post: Communications officer
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 10
+      daring: 8
+      fitness: 8
+      insight: 10
+      presence: 11
+      reason: 10
+    disciplines:
+      command: 4
+      conn: 2
+      engineering: 3
+      security: 2
+      science: 4
+      medicine: 1
+    values:
+    - If they're talking, we're not shooting.
+    focuses:
+    - Communications
+    - Linguistics
+    - Signal Analysis
+    - Diplomacy
+    traits:
+    - Human
+    - Polyglot
+    notes:
+    - Alan is his backup at Ops and Comms.
+    - '"Unacceptable in every respect except the result."'
+    source:
+      source: source.doc-carrington-crete-manifest

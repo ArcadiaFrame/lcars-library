@@ -1,0 +1,21 @@
+id: source.doc-alan-rada-carrington-oc-kelvin
+type: source
+title: 'Doc: alan-rada/carrington-oc-kelvin.md'
+summary: 'KELVIN fic: the original OC sheet (origin mechanics, dials, arc)'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-alan-rada-carrington-oc-kelvin
+  continuity:
+  - kelvin
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Alan Rada — The Carrington Recruit (Kelvin Timeline OC)
+  path: archive/st-fanfiction/alan-rada/carrington-oc-kelvin.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

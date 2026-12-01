@@ -1,0 +1,22 @@
+id: source.sta-discovery-campaign-guide
+type: source
+title: 'Star Trek Adventures: Discovery 2256-2258 Campaign Guide (v2.0)'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.sta-discovery-campaign-guide
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: sta-book
+  work_title: 'Star Trek Adventures: Discovery 2256-2258 Campaign Guide (v2.0)'
+  abbrev: DSC / DCG
+  publisher: Modiphius Entertainment
+  edition: 2e
+  handling: group-private
+  default_status: apocrypha
+notes: In Arcadia's library (reference/sta-library-index.md). Page numbers there are PDF pages, a few above the
+  printed ones.

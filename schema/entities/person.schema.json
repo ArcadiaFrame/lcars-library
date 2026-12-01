@@ -121,11 +121,25 @@
             "edition": {
               "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
             },
+            "character_type": {
+              "enum": [
+                "main",
+                "featured",
+                "supervisory",
+                "supporting",
+                "npc-minor",
+                "npc-notable",
+                "npc-major"
+              ]
+            },
             "attributes": {
               "$ref": "../common/sta-attributes.schema.json#/$defs/attribute_block"
             },
             "disciplines": {
               "$ref": "../common/sta-attributes.schema.json#/$defs/department_block"
+            },
+            "stress": {
+              "type": "integer"
             },
             "values": {
               "type": "array",
@@ -139,11 +153,26 @@
                 "type": "string"
               }
             },
+            "traits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
             "talents": {
               "type": "array",
               "items": {
                 "$ref": "../common/sta-attributes.schema.json#/$defs/named_rule"
               }
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "source": {
+              "$ref": "../common/source-ref.schema.json"
             }
           },
           "additionalProperties": false,
@@ -151,6 +180,13 @@
             "edition"
           ],
           "description": "STA character/NPC block."
+        },
+        "occupation": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string",
+          "description": "Out-of-universe origin: canon, apocrypha, or invented for Carrington."
         }
       },
       "additionalProperties": false,

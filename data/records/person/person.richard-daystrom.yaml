@@ -1,0 +1,41 @@
+id: person.richard-daystrom
+type: person
+title: Richard Daystrom
+summary: Scientist. In Carrington a rival who now owes Alan a debt; still a scientific predator.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Contacts by tier
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Richard
+    family: Daystrom
+    full: Richard Daystrom
+  species:
+  - species.human
+facts:
+- id: km-designer
+  claim: One of the Kobayashi Maru designers, with Spock and possibly Malcolm Reed.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-threads-and-contacts
+      section: Long-arc decisions
+    continuity:
+    - omega-001
+- id: core-2252
+  claim: His duotronic core was recovered in 2252 (Term 4).
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '4'
+    continuity:
+    - omega-001

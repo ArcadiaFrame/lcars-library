@@ -1,0 +1,63 @@
+id: event.red-angel-2257
+type: event
+title: The Red Angel (2257)
+summary: Section 31, Project Daedalus and the Red Angel time suit.
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-season-2
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2257
+    to:
+      year: 2257
+  visibility:
+    level: players
+data:
+  kind: other
+  when:
+    from:
+      year: 2257
+    to:
+      year: 2257
+  participants:
+  - who: person.spock
+  - who: person.michael-burnham
+  - who: person.christopher-pike
+facts:
+- id: alan-goes
+  claim: Alan calls in Leland's favor and travels with Spock and Michael.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 3
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: crete-retired
+  claim: The Crete is damaged and retired in late 2257.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 3
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: temporal-investigations
+  claim: Makes Temporal Investigations too big to stay a Section 31 subsection.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-investigations-divisions
+      section: '3'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

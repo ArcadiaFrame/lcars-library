@@ -1,0 +1,134 @@
+id: person.leonard-mccoy
+type: person
+title: Leonard McCoy
+summary: Doctor first, officer second. In Carrington he is at the Academy with Kirk and Rada.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '1'
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Leonard
+    family: McCoy
+    full: Leonard McCoy
+  species:
+  - species.human
+  origin: Canon.
+  affiliations:
+  - org.starfleet
+  occupation: Physician
+  service_record:
+  - rank: Cadet
+    post: Accelerated medical graduate
+    unit: org.starfleet-academy
+    date_range:
+      from:
+        year: 2250
+      to:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  - rank: Ensign
+    post: Medical; two-year shipboard residency under Piper
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2256
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-crete-manifest
+      continuity:
+      - omega-001
+  - post: Temporary, under Dr. Piper
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2265
+      to:
+        year: 2265
+    tags:
+      status: adapted
+      sources:
+      - source: source.doc-carrington-arc-2265-barrier-esper
+        section: '1'
+      continuity:
+      - omega-001
+      visibility:
+        level: gm
+      ruling: ruling.mccoy-aboard-for-the-barrier
+  - rank: Lieutenant Commander
+    post: Chief medical officer
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2266
+    tags:
+      status: canon
+  sta:
+    edition: 2e
+    character_type: featured
+    attributes:
+      control: 10
+      daring: 8
+      fitness: 9
+      insight: 10
+      presence: 10
+      reason: 10
+    disciplines:
+      command: 3
+      conn: 2
+      engineering: 1
+      security: 2
+      science: 4
+      medicine: 4
+    values:
+    - I'm a doctor, and somebody has to be.
+    focuses:
+    - Emergency Medicine
+    - Xenobiology
+    - Surgery
+    - Bedside Manner (Gruff)
+    traits:
+    - Human
+    - Divorced Father (Joanna)
+    source:
+      source: source.doc-carrington-crete-manifest
+      section: Ensign Leonard McCoy
+facts:
+- id: joins-2266
+  claim: Joins the Enterprise in 2266; Piper is CMO in 2265.
+  tags:
+    status: canon
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '1'
+    continuity:
+    - prime
+- id: front
+  claim: Works alongside M'Benga and Chapel at the front in the Klingon War.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '4'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+relations:
+- type: friend-of
+  target: person.james-t-kirk
+- type: friend-of
+  target: person.alan-rada

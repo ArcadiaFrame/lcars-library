@@ -1,0 +1,23 @@
+id: publication.field-coupling-under-sustained-load-a-rescue-after-action
+type: publication
+title: 'Field-Coupling Under Sustained Load: A Rescue After-Action'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '4'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.james-t-kirk
+  kind: after-action
+  published:
+    year: 2253
+  occasion: 'The Republic (Ch39-40): the sled field held 6 hours'
+  availability: published
+  advances: Engineering under pressure
+notes: Working title [Proposed]; venue is a placeholder.

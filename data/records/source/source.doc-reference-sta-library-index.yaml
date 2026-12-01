@@ -1,0 +1,22 @@
+id: source.doc-reference-sta-library-index
+type: source
+title: 'Doc: reference/sta-library-index.md'
+summary: Page index to Arcadia's STA books, by topic and campaign phase
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-sta-library-index
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: STA Library Index (Cretean timeline / Alan Rada)
+  path: archive/st-fanfiction/reference/sta-library-index.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-11-05'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

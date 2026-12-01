@@ -1,0 +1,39 @@
+id: event.treaty-of-armens-2255
+type: event
+title: Treaty of Armens (2255)
+summary: Federation-Sheliak treaty.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2255
+    to:
+      year: 2255
+  visibility:
+    level: players
+data:
+  kind: treaty
+  when:
+    from:
+      year: 2255
+    to:
+      year: 2255
+  participants:
+  - who: ship.crete-ncc-1692
+  depicted_in:
+  - source.carrington-ch-54
+facts:
+- id: crete
+  claim: The Crete carries the treaty team; Kessik Relay is saved by the definition of 'access'; signed on day 71.
+  tags:
+    status: carrington
+    sources:
+    - source: source.carrington-ch-54
+    continuity:
+    - omega-001

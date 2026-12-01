@@ -1,0 +1,73 @@
+id: person.kel-th-zoral
+type: person
+title: Kel th'Zoral
+summary: Ensign, engineering, USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Kel
+    family: th'Zoral
+    full: Kel th'Zoral
+  species:
+  - species.andorian
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Ensign
+    post: Engineering
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: featured
+    attributes:
+      control: 10
+      daring: 10
+      fitness: 9
+      insight: 9
+      presence: 10
+      reason: 8
+    disciplines:
+      command: 2
+      conn: 3
+      engineering: 4
+      security: 2
+      science: 4
+      medicine: 1
+    values:
+    - Say it to my face, and say it loud.
+    focuses:
+    - Warp Field Mechanics
+    - Structural Engineering
+    - Parrises Squares
+    - Loud Opinions
+    traits:
+    - Andorian
+    - Died in Ninety Seconds (still outraged)
+    notes:
+    - Shouts at Brev with great affection.
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: roommate
+  claim: Rooms with Alan until the first washout (~month 3) under the early-chapters retcon.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-rehaul-ledger
+      section: A1.1
+    visibility:
+      level: gm

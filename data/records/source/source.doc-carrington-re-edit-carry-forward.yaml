@@ -1,0 +1,22 @@
+id: source.doc-carrington-re-edit-carry-forward
+type: source
+title: 'Doc: carrington/re-edit-carry-forward.md'
+summary: Chapter-by-chapter log of what each re-edit put on the page
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-re-edit-carry-forward
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington re-edit: carry-forward log'
+  path: archive/st-fanfiction/carrington/re-edit-carry-forward.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-19'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

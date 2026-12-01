@@ -3,35 +3,177 @@
   "$id": "https://lcars-library.invalid/schema/common/sta-attributes.schema.json",
   "title": "STA rules blocks",
   "$defs": {
-    "edition": { "enum": ["1e", "2e"] },
-    "attribute": { "enum": ["control", "daring", "fitness", "insight", "presence", "reason"] },
-    "department": { "enum": ["command", "conn", "engineering", "security", "medicine", "science"] },
-    "system": { "enum": ["communications", "computers", "engines", "sensors", "structure", "weapons"] },
+    "edition": {
+      "enum": [
+        "1e",
+        "2e"
+      ]
+    },
+    "attribute": {
+      "enum": [
+        "control",
+        "daring",
+        "fitness",
+        "insight",
+        "presence",
+        "reason"
+      ]
+    },
+    "department": {
+      "enum": [
+        "command",
+        "conn",
+        "engineering",
+        "security",
+        "medicine",
+        "science"
+      ]
+    },
+    "system": {
+      "enum": [
+        "communications",
+        "computers",
+        "engines",
+        "sensors",
+        "structure",
+        "weapons"
+      ]
+    },
     "attribute_block": {
       "type": "object",
-      "propertyNames": { "$ref": "#/$defs/attribute" },
-      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 14 }
+      "propertyNames": {
+        "$ref": "#/$defs/attribute"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 14
+      }
     },
     "department_block": {
       "type": "object",
-      "propertyNames": { "$ref": "#/$defs/department" },
-      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 6 }
+      "propertyNames": {
+        "$ref": "#/$defs/department"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 6
+      }
     },
     "system_block": {
       "type": "object",
-      "propertyNames": { "$ref": "#/$defs/system" },
-      "additionalProperties": { "type": "integer", "minimum": 0, "maximum": 14 }
+      "propertyNames": {
+        "$ref": "#/$defs/system"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 14
+      }
     },
     "named_rule": {
       "type": "object",
       "description": "A talent, trait or special rule. Store the name and a page reference; summarise rules text in your own words.",
       "properties": {
-        "name": { "type": "string" },
-        "summary": { "type": "string" },
-        "source": { "$ref": "source-ref.schema.json" }
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "source-ref.schema.json"
+        }
       },
-      "required": ["name"],
+      "required": [
+        "name"
+      ],
       "additionalProperties": false
+    },
+    "ship_block": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "$ref": "sta-attributes.schema.json#/$defs/edition"
+        },
+        "scale": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "service_entry_year": {
+          "type": "integer"
+        },
+        "mission_profile": {
+          "type": "string"
+        },
+        "service_record": {
+          "type": "string"
+        },
+        "systems": {
+          "$ref": "sta-attributes.schema.json#/$defs/system_block"
+        },
+        "departments": {
+          "$ref": "sta-attributes.schema.json#/$defs/department_block"
+        },
+        "resistance": {
+          "type": "integer"
+        },
+        "shields": {
+          "type": "integer"
+        },
+        "crew_support": {
+          "type": "integer"
+        },
+        "weapons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "traits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "talents": {
+          "type": "array",
+          "items": {
+            "$ref": "sta-attributes.schema.json#/$defs/named_rule"
+          }
+        },
+        "special_rules": {
+          "type": "array",
+          "items": {
+            "$ref": "sta-attributes.schema.json#/$defs/named_rule"
+          }
+        },
+        "source": {
+          "$ref": "source-ref.schema.json"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "edition"
+      ],
+      "description": "STA starship block. Store numbers and rule names; summarise rules text in your own words."
     }
   }
 }

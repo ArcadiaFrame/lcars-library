@@ -1,0 +1,23 @@
+id: source.cox-q-continuum-trilogy
+type: source
+title: The Q Continuum trilogy (Greg Cox)
+summary: Novels in which the Q built the galactic barrier to keep 0 out.
+tags:
+  status: apocrypha
+  sources:
+  - source: source.cox-q-continuum-trilogy
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: novel
+  work_title: The Q Continuum (Q-Space, Q-Zone, Q-Strike)
+  authors:
+  - Greg Cox
+  publisher: Pocket Books
+  released: '1998'
+  handling: citation-only
+  default_status: apocrypha
+notes: '[Guess] publication details from general knowledge; check before relying on them.'

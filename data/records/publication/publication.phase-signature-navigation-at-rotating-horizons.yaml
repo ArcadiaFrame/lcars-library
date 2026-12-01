@@ -1,0 +1,24 @@
+id: publication.phase-signature-navigation-at-rotating-horizons
+type: publication
+title: Phase-Signature Navigation at Rotating Horizons
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2265
+    note: 2265 onward
+  occasion: Gravimetrics
+  availability: partly-classified
+  advances: 'The paradigm shift: transit, wormhole theory'
+notes: Working title [Proposed]; venue is a placeholder.

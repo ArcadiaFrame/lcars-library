@@ -29,13 +29,14 @@ INVALID_DIR = ROOT / "tests" / "invalid"
 # id prefix -> record type, for types that have a schema in Phase 0.
 PREFIX_TO_TYPE = {
     "person": "person", "species": "species", "ship": "ship", "system": "star-system",
+    "org": "organization", "class": "ship-class",
     "event": "event", "mission": "mission-brief", "theory": "theory",
     "publication": "publication", "award": "award", "source": "source", "ruling": "ruling",
 }
 # Prefixes reserved for entity types that get schemas in later phases (spec §5.1).
 # References to these may dangle for now: they become stubs, reported as warnings.
 FUTURE_PREFIXES = {
-    "org", "family", "region", "planet", "station", "site", "class", "registry", "era",
+    "family", "region", "planet", "station", "site", "registry", "era",
     "timeline", "episode", "work", "chapter", "session", "tech", "phenomenon", "language",
     "assignment",
 }
@@ -189,6 +190,11 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
                 top = f["field"].split("/")[1]
                 if top not in data_props:
                     report.error(rel, f"/facts/{f['id']}/field: '{top}' is not a {rec['type']} data field")
+
+        # Sources that point at a file in the repo must point at a real one.
+        if rec["type"] == "source" and rec["data"].get("path", "").startswith("archive/"):
+            if not (ROOT / rec["data"]["path"]).exists():
+                report.error(rel, f"/data/path: {rec['data']['path']} does not exist")
 
         # Rulings: every subject must exist; record status should agree with the decision.
         if rec["type"] == "ruling":

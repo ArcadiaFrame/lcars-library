@@ -1,0 +1,63 @@
+id: person.t-vessa
+type: person
+title: T'Vessa
+summary: Lieutenant Commander, science officer (alan's division head), USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: T'Vessa
+  species:
+  - species.vulcan
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Lieutenant Commander
+    post: Science officer (Alan's division head)
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 11
+      daring: 8
+      fitness: 9
+      insight: 9
+      presence: 9
+      reason: 11
+    disciplines:
+      command: 3
+      conn: 2
+      engineering: 4
+      security: 1
+      science: 4
+      medicine: 2
+    values:
+    - Precision is a courtesy to those who come after.
+    focuses:
+    - Stellar Cartography
+    - Comparative Biochemistry
+    - Sensor Analysis
+    - Logic
+    traits:
+    - Vulcan
+    - Standard-Speaking Purist
+    notes:
+    - Speaks only Standard Vulcan; Alan's Ceremonial accent unsettles her.
+    - Respects Spock and disapproves of his choices, in that order.
+    - Keeps a record of Alan's deliberate errors ("Again.").
+    source:
+      source: source.doc-carrington-crete-manifest

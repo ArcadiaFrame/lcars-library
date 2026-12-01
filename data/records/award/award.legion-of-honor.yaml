@@ -1,0 +1,30 @@
+id: award.legion-of-honor
+type: award
+title: Legion of Honor
+tags:
+  status: canon
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: order
+  awarded_by: org.starfleet
+  recipients:
+  - person: person.leonard-mccoy
+facts:
+- id: carrington
+  claim: For the barrier treatment work.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '5'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

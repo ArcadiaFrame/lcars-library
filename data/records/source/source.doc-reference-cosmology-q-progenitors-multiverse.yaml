@@ -1,0 +1,22 @@
+id: source.doc-reference-cosmology-q-progenitors-multiverse
+type: source
+title: 'Doc: reference/cosmology-q-progenitors-multiverse.md'
+summary: 'Nov 30: Q, Progenitors, Preservers, the Forge, prehistory gods, Yggdrasil, phase cohesion'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-cosmology-q-progenitors-multiverse
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Cosmology: the Q, the Progenitors, the Forge, phase and the multiverse (Arcadia''s model)'
+  path: archive/st-fanfiction/reference/cosmology-q-progenitors-multiverse.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-11-30'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

@@ -1,0 +1,36 @@
+id: person.areel-shaw
+type: person
+title: Areel Shaw
+summary: JAG officer and Jim's girlfriend in the Academy years.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Term 5 plan
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Areel
+    family: Shaw
+    full: Areel Shaw
+  species:
+  - species.human
+facts:
+- id: treaty
+  claim: Legal co-author of the Treaty of Armens field notes; the treaty case of her career.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '4'
+    - source: source.doc-carrington-rehaul-ledger
+      section: D
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

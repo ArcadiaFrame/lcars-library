@@ -1,0 +1,24 @@
+id: publication.second-contact-as-hospitality
+type: publication
+title: Second Contact as Hospitality
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '4'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.james-t-kirk
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2255
+  occasion: Halkan dinner (Ch56-57)
+  availability: published
+  advances: Second-contact practice
+notes: Working title [Proposed]; venue is a placeholder.

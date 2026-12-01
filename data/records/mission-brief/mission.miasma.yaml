@@ -1,0 +1,32 @@
+id: mission.miasma
+type: mission-brief
+title: Miasma
+summary: Crete mission 8.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: Era-adapted from the 2270s (assumes an earlier off-screen first contact).
+  fit: Era-adapted from the 2270s (assumes an earlier off-screen first contact).
+  threads:
+  - The pollen triggers the early 2256 fever
+  ship: ship.crete-ncc-1692
+  status: planned
+  order: 8
+  book:
+    source: source.sta-briefs-second-contacts
+    note: Page in reference/sta-library-index.md.

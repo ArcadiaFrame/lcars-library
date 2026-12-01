@@ -1,0 +1,34 @@
+id: event.intake-pad-2250
+type: event
+title: Alan rebuilt at the Academy intake pad (2250)
+summary: Spock's heuristic pattern-repair algorithm rebuilds Alan, biologically 18-19. The bond with Jim forms on
+  the pad.
+tags:
+  status: carrington
+  sources:
+  - source: source.carrington-ch-01
+  - source: source.doc-02-guides-carrington-canon
+    section: '4'
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2250
+    to:
+      year: 2250
+  visibility:
+    level: players
+data:
+  kind: arrival
+  when:
+    from:
+      year: 2250
+    to:
+      year: 2250
+  where:
+  - org.starfleet-academy
+  participants:
+  - who: person.alan-rada
+  - who: person.james-t-kirk
+  depicted_in:
+  - source.carrington-ch-01

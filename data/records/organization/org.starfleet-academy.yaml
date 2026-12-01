@@ -1,0 +1,37 @@
+id: org.starfleet-academy
+type: organization
+title: Starfleet Academy
+summary: Starfleet's officer school in San Francisco.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  parent:
+    org: org.starfleet
+  purpose: Officer training.
+  history:
+  - what: 'Stacked bachelor''s-master''s-doctorate program by specialty: Terms 1-4 bachelor''s (Term 4 is the Crete
+      cruise), Terms 5-8 master''s, doctorate earned in service.'
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-reference-scholarship-and-reputation
+        section: '0'
+      continuity:
+      - omega-001
+  - what: Esper screening at intake for every recruit; a full profile only when something unusual triggers it.
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-reference-esper-studies-and-barrier
+        section: '1.3'
+      continuity:
+      - omega-001
+  kind: school

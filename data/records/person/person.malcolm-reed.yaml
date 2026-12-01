@@ -1,0 +1,35 @@
+id: person.malcolm-reed
+type: person
+title: Malcolm Reed
+summary: NX-01 tactical officer recruited by Section 31.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '2'
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Malcolm
+    family: Reed
+    full: Malcolm Reed
+  species:
+  - species.human
+facts:
+- id: link
+  claim: The living link between the 2150s Temporal Investigations subsection and the 2250s; possibly a Kobayashi
+    Maru designer.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-investigations-divisions
+      section: '2'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

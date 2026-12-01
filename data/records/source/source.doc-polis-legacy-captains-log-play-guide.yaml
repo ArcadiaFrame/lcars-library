@@ -1,0 +1,21 @@
+id: source.doc-polis-legacy-captains-log-play-guide
+type: source
+title: 'Doc: polis-legacy/captains-log-play-guide.md'
+summary: Hybrid Captain's Log / 2e solo rules, interventions table, stardates
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-polis-legacy-captains-log-play-guide
+  continuity:
+  - polis-legacy
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Captain's Log play guide — Polis Legacy
+  path: archive/st-fanfiction/polis-legacy/captains-log-play-guide.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

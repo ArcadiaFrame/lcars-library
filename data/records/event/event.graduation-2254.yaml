@@ -1,0 +1,36 @@
+id: event.graduation-2254
+type: event
+title: Class of 2254 graduation
+summary: Pike gives the address; Orion and Romulan proxies attack while Kestrel Flight is in the air. Commissioned
+  as ensigns.
+tags:
+  status: carrington
+  sources:
+  - source: source.carrington-ch-50
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 0
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2254
+  visibility:
+    level: players
+data:
+  kind: graduation
+  when:
+    from:
+      year: 2254
+    to:
+      year: 2254
+  where:
+  - org.starfleet-academy
+  participants:
+  - who: person.alan-rada
+  - who: person.james-t-kirk
+  - who: person.leonard-mccoy
+  - who: person.christopher-pike
+  depicted_in:
+  - source.carrington-ch-50

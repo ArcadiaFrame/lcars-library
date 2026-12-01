@@ -1,0 +1,21 @@
+id: source.doc-polis-legacy-species-registry
+type: source
+title: 'Doc: polis-legacy/species-registry.md'
+summary: Open first/second contacts by era and ship
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-polis-legacy-species-registry
+  continuity:
+  - polis-legacy
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Species registry — Polis Legacy
+  path: archive/st-fanfiction/polis-legacy/species-registry.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

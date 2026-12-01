@@ -1,0 +1,22 @@
+id: source.doc-sta-template-sta-rules-quick-reference
+type: source
+title: 'Doc: sta-template/sta-rules-quick-reference.md'
+summary: STA rules quick reference with errata and solo hints
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-sta-template-sta-rules-quick-reference
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: STA rules quick reference (with errata and solo hints)
+  path: archive/st-fanfiction/sta-template/sta-rules-quick-reference.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-11-25'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

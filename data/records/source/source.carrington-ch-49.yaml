@@ -1,0 +1,21 @@
+id: source.carrington-ch-49
+type: source
+title: Carrington, Chapter 49
+tags:
+  status: carrington
+  sources:
+  - source: source.carrington-ch-49
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: carrington-chapter
+  work_title: 'Star Trek: Carrington'
+  number: 49
+  handling: own-work
+  default_status: carrington
+  authority: 1
+notes: Chapter prose is not in the repo yet (being rehauled). Cite by number; the ledgers already do. Title not
+  recorded in the archive.

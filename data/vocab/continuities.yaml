@@ -42,3 +42,14 @@
     Holding branch for Memory Beta facts whose own continuity (novel line,
     game line) has not been mapped yet. [Guess] Added so imports have
     somewhere to land; Arcadia may prefer per-line branches instead.
+
+- id: polis-legacy
+  name: Polis Legacy (campaign)
+  description: >-
+    The multi-generation STA campaign (2254-2420). The roadmap says
+    "Carrington is its own continuity, inspired by the campaign bible and
+    changed as the story needs" (e.g. the Crete serves to 2264 here but is
+    retired in late 2257 in Carrington). [Guess] modelled as its own branch;
+    Arcadia to confirm.
+  diverges_from: omega-001
+  divergence_point: null   # [Open]

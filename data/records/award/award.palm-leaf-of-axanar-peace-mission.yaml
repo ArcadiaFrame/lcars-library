@@ -1,0 +1,30 @@
+id: award.palm-leaf-of-axanar-peace-mission
+type: award
+title: Palm Leaf of Axanar Peace Mission
+tags:
+  status: canon
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: other
+  awarded_by: org.starfleet
+  recipients:
+  - person: person.james-t-kirk
+facts:
+- id: when
+  claim: When Kirk's cadet Axanar peace mission happens.
+  tags:
+    status: open
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '4'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

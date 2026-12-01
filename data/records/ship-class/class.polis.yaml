@@ -1,0 +1,42 @@
+id: class.polis
+type: ship-class
+title: Polis class
+summary: Carrington's 2250s teaching and crisis-response class; ancestor of the California class's mission, not
+  its hull.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+    section: The ship
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name: Polis
+  operator: org.starfleet
+  based_on:
+    class: class.nimitz
+    note: 'Modified Nimitz spaceframe: four working nacelles, augmented deflector, extensive comms, modular labs,
+      enlarged bays, crisis transporter bays.'
+  in_service:
+    from:
+      year: 2251
+  role: 'Ensigns'' support and teaching ship: emergency response, triage, reconstruction, second contact, training.'
+  mission_parameters:
+  - emergency response
+  - triage
+  - reconstruction
+  - second contact
+  - training
+  lead_ship: ship.polis-ncc-1680
+  successor_role: class.california
+  features:
+  - Four working warp nacelles
+  - Augmented main deflector
+  - 80-bed hospital deck
+  - Crisis Coordination Center in the old flag bridge
+  - Cargo/crisis transporter bays rated for living patterns

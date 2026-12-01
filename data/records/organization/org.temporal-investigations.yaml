@@ -1,0 +1,40 @@
+id: org.temporal-investigations
+type: organization
+title: Temporal Investigations
+summary: Born from Section 31 in Carrington. Time travel, incursions, causality, bifurcations.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '1'
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: division
+  parent:
+    org: org.section-31
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '1'
+  purpose: Time travel, incursions, causality, bifurcations.
+  history:
+  - what: Begins in the 2150s as a Section 31 subsection formed around the Temporal Cold War and the Delphic Expanse
+      (Arcadia's decision).
+    tags:
+      status: carrington
+      date_range:
+        from:
+          year: 2151
+  - what: The Red Angel (2257) makes it too big to stay a subsection; it becomes its own division.
+    tags:
+      status: proposed
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '3'

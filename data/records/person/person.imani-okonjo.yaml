@@ -1,0 +1,29 @@
+id: person.imani-okonjo
+type: person
+title: Imani Okonjo
+summary: The Crete's first rotating captain; politician-historian who champions the Polis program and sees Alan
+  as 'a story'.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Contacts by tier
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Imani
+    family: Okonjo
+    full: Imani Okonjo
+  species:
+  - species.human
+facts:
+- id: twelve-minutes
+  claim: Gives Alan a commendation and a reprimand for the same twelve minutes.
+  tags:
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '6'

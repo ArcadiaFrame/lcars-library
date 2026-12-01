@@ -1,0 +1,23 @@
+id: ruling.sam-kirk-lives
+type: ruling
+title: 'Ruling: Sam Kirk survives'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Long-arc decisions
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  subjects:
+  - person.sam-kirk#lives
+  conflict: 'Canon: Sam Kirk dies on Deneva ("Operation: Annihilate!").'
+  decision: adapt
+  reasons:
+  - Arcadia's long-arc decision (Nov 8).
+  ruled_by: Arcadia
+  ruled_on: '2026-11-08'
+  change: Sam lives and ends up back on Earth (Iowa or the Daystrom Institute).

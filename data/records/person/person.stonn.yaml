@@ -1,0 +1,39 @@
+id: person.stonn
+type: person
+title: Stonn
+summary: Vulcan; T'Pring's later mate in canon.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Contacts by tier
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Stonn
+  species:
+  - species.vulcan
+facts:
+- id: vsa-exchange
+  claim: VSA exchange cadet; his House keeps an archive. Alan extends a shared shield around him in an overload
+    (Ch27).
+  tags:
+    status: carrington
+    sources:
+    - source: source.carrington-ch-27
+    continuity:
+    - omega-001
+- id: free-to-bond
+  claim: Free to bond with T'Pring after Ch51.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Loose threads
+    continuity:
+    - omega-001

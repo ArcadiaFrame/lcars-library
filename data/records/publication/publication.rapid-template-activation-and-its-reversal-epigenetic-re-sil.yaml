@@ -1,0 +1,25 @@
+id: publication.rapid-template-activation-and-its-reversal-epigenetic-re-sil
+type: publication
+title: 'Rapid Template Activation and Its Reversal: Epigenetic Re-Silencing After Barrier Exposure'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.leonard-mccoy
+  - person.alan-rada
+  - person.gary-mitchell
+  kind: paper
+  published:
+    year: 2265
+  occasion: The barrier
+  availability: public-with-sealed-annex
+  advances: Genetic-epigenetic esper; backlash
+notes: Working title [Proposed]; venue is a placeholder.

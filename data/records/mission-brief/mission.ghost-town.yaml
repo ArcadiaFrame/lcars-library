@@ -1,0 +1,32 @@
+id: mission.ghost-town
+type: mission-brief
+title: Ghost Town
+summary: Crete mission 4.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: Distress call, empty colony, star pulses.
+  fit: Distress call, empty colony, star pulses.
+  threads:
+  - Alan hears the star (a t'sai-vel flicker)
+  ship: ship.crete-ncc-1692
+  status: planned
+  order: 4
+  book:
+    source: source.sta-briefs-mysteries
+    note: Page in reference/sta-library-index.md.

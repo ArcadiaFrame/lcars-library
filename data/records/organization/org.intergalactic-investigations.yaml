@@ -1,0 +1,40 @@
+id: org.intergalactic-investigations
+type: organization
+title: Intergalactic Investigations
+summary: Born from Section 31 in Carrington. The barrier, transit networks, black-hole and wormhole routes, extragalactic
+  contact.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '1'
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: division
+  parent:
+    org: org.section-31
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '1'
+  purpose: The barrier, transit networks, black-hole and wormhole routes, extragalactic contact.
+  history:
+  - what: A later expansion of Section 31 (Arcadia's decision).
+    tags:
+      status: carrington
+      date_range:
+        from:
+          year: 2265
+  - what: Grows through the 2265 barrier and G1. [Proposed] Field HQ at Narendra Station.
+    tags:
+      status: proposed
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '3'

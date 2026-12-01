@@ -1,0 +1,28 @@
+id: org.section-31
+type: organization
+title: Section 31
+summary: Covert Starfleet organization. In Carrington, the seed of the three Investigations divisions.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-reference-investigations-divisions
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  history:
+  - what: Recruits and uses Malcolm Reed in the 2150s.
+    tags:
+      status: canon
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '2'
+  - what: Project Daedalus and the Red Angel time suit (2250s).
+    tags:
+      status: canon
+      sources:
+      - source: source.dsc-season-2
+  kind: agency

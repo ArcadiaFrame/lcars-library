@@ -1,0 +1,33 @@
+id: person.christine-chapel
+type: person
+title: Christine Chapel
+summary: Nurse; served at J'Gal in the Klingon War.
+tags:
+  status: canon
+  sources:
+  - source: source.snw-under-the-cloak-of-war
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Christine
+    family: Chapel
+    full: Christine Chapel
+  species:
+  - species.human
+facts:
+- id: meets-alan
+  claim: Meets Alan at the front; reunited with him on the Enterprise.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '4'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

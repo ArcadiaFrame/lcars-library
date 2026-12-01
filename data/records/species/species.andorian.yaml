@@ -1,0 +1,20 @@
+id: species.andorian
+type: species
+title: Andorian
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - kelvin
+  - omega-001
+  - prime-02
+  - mirror
+  date_range: {}
+  visibility:
+    level: players
+data:
+  telepathy: none
+notes: Minimal record so crew can link a species. Fill from Memory Alpha in Phase 3.
+placeholder: true

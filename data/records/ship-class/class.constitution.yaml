@@ -1,0 +1,18 @@
+id: class.constitution
+type: ship-class
+title: Constitution class
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-uss-enterprise-ncc-1701
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name: Constitution
+  operator: org.starfleet
+notes: Minimal; fill in Phase 3.
+placeholder: true

@@ -1,0 +1,19 @@
+id: class.california
+type: ship-class
+title: California class
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name: California
+  operator: org.starfleet
+  role: Second-contact and support ships (24th century).
+notes: Minimal; fill in Phase 3.
+placeholder: true

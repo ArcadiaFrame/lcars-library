@@ -1,0 +1,28 @@
+id: ship.ross
+type: ship
+title: USS Ross
+summary: Alan's later ship.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+    section: '1'
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 4
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  name: Ross
+  prefix: USS
+  operator: org.starfleet
+  commanding_officers:
+  - person: person.alan-rada
+  role: Support and sibling ship to Kirk's five-year mission; later the G1 transit.
+facts:
+- id: admiralty
+  claim: Section 31 and the Romulans push to isolate him; the Admiralty pushes back against the ship being used.
+  tags:
+    status: carrington

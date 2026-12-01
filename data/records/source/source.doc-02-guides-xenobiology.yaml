@@ -1,0 +1,22 @@
+id: source.doc-02-guides-xenobiology
+type: source
+title: 'Doc: 02-GUIDES/xenobiology.md'
+summary: 'Topic guide: xenobiology reference stack, precedence, core model, open questions'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-xenobiology
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Guide: xenobiology — what''s settled and where it lives'
+  path: archive/st-fanfiction/02-GUIDES/xenobiology.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+  doc_date: '2026-11-19'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

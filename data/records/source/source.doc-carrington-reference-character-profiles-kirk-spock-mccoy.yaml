@@ -1,0 +1,22 @@
+id: source.doc-carrington-reference-character-profiles-kirk-spock-mccoy
+type: source
+title: 'Doc: carrington/reference/character-profiles-kirk-spock-mccoy.md'
+summary: Expanded 2254-baseline profiles for Kirk, Spock, McCoy
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-character-profiles-kirk-spock-mccoy
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington: expanded character profiles for Kirk, Spock and McCoy (2254 baseline)'
+  path: archive/st-fanfiction/carrington/reference/character-profiles-kirk-spock-mccoy.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-18'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

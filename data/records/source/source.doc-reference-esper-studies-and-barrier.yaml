@@ -1,0 +1,22 @@
+id: source.doc-reference-esper-studies-and-barrier
+type: source
+title: 'Doc: reference/esper-studies-and-barrier.md'
+summary: 'Nov 30: esper as coupling, assessment axes, intake screening, barrier theories'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-esper-studies-and-barrier
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Esper studies and the galactic barrier: foundations and theories'
+  path: archive/st-fanfiction/reference/esper-studies-and-barrier.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-11-30'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

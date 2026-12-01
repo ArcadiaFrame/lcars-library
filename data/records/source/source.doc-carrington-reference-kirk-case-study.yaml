@@ -1,0 +1,22 @@
+id: source.doc-carrington-reference-kirk-case-study
+type: source
+title: 'Doc: carrington/reference/kirk-case-study.md'
+summary: James T. Kirk case study
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-kirk-case-study
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'James T. Kirk: case study for Carrington'
+  path: archive/st-fanfiction/carrington/reference/kirk-case-study.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-19'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

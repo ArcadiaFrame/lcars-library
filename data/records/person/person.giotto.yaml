@@ -1,0 +1,75 @@
+id: person.giotto
+type: person
+title: Giotto
+summary: Lieutenant, chief of security, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Giotto
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Lieutenant
+    post: Chief of security
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 10
+      daring: 10
+      fitness: 10
+      insight: 10
+      presence: 9
+      reason: 8
+    disciplines:
+      command: 4
+      conn: 3
+      engineering: 2
+      security: 4
+      science: 1
+      medicine: 2
+    values:
+    - Clear the room, count the heads, then ask questions.
+    focuses:
+    - Hand Phasers
+    - Small Unit Tactics
+    - Evacuation Procedures
+    - Investigation
+    traits:
+    - Human
+    - Steady Under Fire
+    notes:
+    - Runs evacuation drills like a choirmaster.
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: Lt. Cmdr. Giotto, Enterprise security ("The Devil in the Dark", 2267).
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

@@ -1,0 +1,30 @@
+id: theory.barrier-built-by-the-q
+type: theory
+title: The Q built the galactic barrier to keep 0 out
+tags:
+  status: adopted
+  sources:
+  - source: source.cox-q-continuum-trilogy
+  - source: source.doc-reference-esper-studies-and-barrier
+    section: '2.1'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+  ruling: ruling.cox-barrier-origin
+data:
+  statement: The barrier was built by the Q to keep 0 out (the Cox novels). It doesn't keep the Q in; it only keeps
+    other beings out.
+  lifecycle: adopted
+  checks:
+    canon_fit:
+      result: pass
+      note: Canon never names the builder.
+    costs_and_limits:
+      result: untested
+      note: Not assessed in the source doc.
+  history:
+  - date_real: '2026-11-30'
+    lifecycle: adopted
+    note: Migrated from the Nov 30 reference doc.

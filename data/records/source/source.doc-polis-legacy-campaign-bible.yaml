@@ -1,0 +1,21 @@
+id: source.doc-polis-legacy-campaign-bible
+type: source
+title: 'Doc: polis-legacy/campaign-bible.md'
+summary: 'Multi-generation STA campaign bible (2254–2420): ships, Narendra, Section 31, tracks'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-polis-legacy-campaign-bible
+  continuity:
+  - polis-legacy
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Polis Legacy — STA Campaign Bible
+  path: archive/st-fanfiction/polis-legacy/campaign-bible.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

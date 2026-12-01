@@ -1,0 +1,21 @@
+id: source.doc-02-guides-minshara-history
+type: source
+title: 'Doc: 02-GUIDES/minshara-history.md'
+summary: 'Topic guide: Minshara deep history, Sol undertaking, Sundering, Surak, what is open'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-minshara-history
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Guide: Minshara (Vulcan) history in the Carrington setting'
+  path: archive/st-fanfiction/02-GUIDES/minshara-history.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

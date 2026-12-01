@@ -1,0 +1,21 @@
+id: source.doc-vulcan-conlang-lexicon-lexicon
+type: source
+title: 'Doc: vulcan-conlang/lexicon/lexicon.csv'
+summary: 'The built lexicon (3,800 rows): forms per branch, IPA, gloss, era, register, source, status'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-vulcan-conlang-lexicon-lexicon
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: lexicon.csv
+  path: archive/st-fanfiction/vulcan-conlang/lexicon/lexicon.csv
+  handling: own-work
+  default_status: carrington
+  authority: 4
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

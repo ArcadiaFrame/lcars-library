@@ -1,0 +1,21 @@
+id: source.doc-carrington-ledger-ch55-onward
+type: source
+title: 'Doc: carrington/ledger-ch55-onward.md'
+summary: Threads and contacts ledger from Chapter 55 on
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-ledger-ch55-onward
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Threads and contacts ledger: Chapter 55 onward'
+  path: archive/st-fanfiction/carrington/ledger-ch55-onward.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

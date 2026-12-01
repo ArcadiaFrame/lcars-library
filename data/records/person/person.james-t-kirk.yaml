@@ -1,22 +1,210 @@
 id: person.james-t-kirk
 type: person
 title: James T. Kirk
-summary: Captain of the USS Enterprise. Minimal sample record.
-placeholder: true
+summary: Tarsus IV survivor; Alan's friend from the intake pad; later captain of the Enterprise.
 tags:
   status: canon
-  sources: [{ source: source.tos-where-no-man-has-gone-before }]
-  continuity: [prime, omega-001]
+  sources:
+  - source: source.tos-where-no-man-has-gone-before
+  continuity:
+  - prime
+  - omega-001
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
-  name: { given: James, family: Kirk, full: James Tiberius Kirk }
-  species: [species.human]
-  born: { year: 2233 }
+  name:
+    given: James
+    family: Kirk
+    full: James Tiberius Kirk
+  species:
+  - species.human
+  origin: Canon.
+  born:
+    year: 2233
   birthplace: planet.earth
+  affiliations:
+  - org.starfleet
   service_record:
-    - rank: Captain
-      post: Commanding officer
-      unit: ship.enterprise-ncc-1701
-      date_range: { from: { year: 2265, approximate: true } }
-notes: Born 2233 per Memory Alpha; source to be added at import. Command start year marked approximate.
+  - rank: Cadet
+    post: Command + Engineering dual program
+    unit: org.starfleet-academy
+    date_range:
+      from:
+        year: 2250
+      to:
+        year: 2254
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-reference-scholarship-and-reputation
+        section: '4'
+      continuity:
+      - omega-001
+  - rank: Ensign
+    post: Operations, command track
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2256
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-crete-manifest
+      continuity:
+      - omega-001
+  - rank: Lieutenant
+    post: Under Captain Garrovick
+    unit: ship.farragut
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257
+    tags:
+      status: canon
+      sources:
+      - source: source.tos-obsession
+  - post: Offered the Farragut mid-war; joins her
+    unit: ship.farragut
+    date_range:
+      from:
+        year: 2256
+      to:
+        year: 2257
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-reference-klingon-war-record
+        section: '3'
+      continuity:
+      - omega-001
+      visibility:
+        level: gm
+  - rank: Captain
+    post: Commanding officer
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2265
+        approximate: true
+  sta:
+    edition: 2e
+    character_type: featured
+    attributes:
+      control: 9
+      daring: 11
+      fitness: 9
+      insight: 9
+      presence: 10
+      reason: 9
+    disciplines:
+      command: 4
+      conn: 3
+      engineering: 2
+      security: 4
+      science: 2
+      medicine: 1
+    values:
+    - I don't believe in no-win scenarios.
+    focuses:
+    - Leadership
+    - Tactics
+    - Unarmed Combat
+    - Improvisation
+    traits:
+    - Human
+    - Tarsus IV Survivor
+    - Letter in File (Kobayashi Maru)
+    source:
+      source: source.doc-carrington-crete-manifest
+      section: Ensign James T. Kirk
+facts:
+- id: born-canon
+  claim: Born in 2233.
+  field: /born
+  value:
+    year: 2233
+  tags:
+    status: canon
+    sources:
+    - source: source.doc-carrington-reference-character-profiles-kirk-spock-mccoy
+    continuity:
+    - prime
+- id: born-carrington
+  claim: 'Carrington''s docs disagree: the topic guide and campaign bible say born 2232; the character profile uses
+    canon 2233.'
+  field: /born
+  value:
+    year: 2232
+  tags:
+    status: open
+    sources:
+    - source: source.doc-02-guides-carrington-canon
+      section: '1'
+    - source: source.doc-polis-legacy-campaign-bible
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: tarsus
+  claim: 'On Tarsus IV at fourteen: a root cellar, nine kids, seven lived.'
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-rehaul-ledger
+      section: C
+    - source: source.carrington-ch-23
+    continuity:
+    - omega-001
+- id: stack-of-books
+  claim: '"A stack of books with legs" at the Academy (Gary Mitchell).'
+  tags:
+    status: canon
+    sources:
+    - source: source.tos-where-no-man-has-gone-before
+- id: ta-gary
+  claim: TAs a course Gary Mitchell is in.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-rehaul-ledger
+      section: A2.2
+    continuity:
+    - omega-001
+- id: kobayashi-maru
+  claim: Reprogrammed the Kobayashi Maru (Term 7); commended for original thinking.
+  tags:
+    status: canon
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '1'
+- id: tycho-iv
+  claim: At Tycho IV he believes he hesitated, and carries it for eleven years.
+  tags:
+    status: canon
+    sources:
+    - source: source.tos-obsession
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257
+relations:
+- type: bonded
+  target: person.alan-rada
+  note: The pad bond, Ch1.
+  tags:
+    status: carrington
+    sources:
+    - source: source.carrington-ch-01
+    continuity:
+    - omega-001
+- type: friend-of
+  target: person.leonard-mccoy
+- type: friend-of
+  target: person.gary-mitchell
+- type: sibling-of
+  target: person.sam-kirk

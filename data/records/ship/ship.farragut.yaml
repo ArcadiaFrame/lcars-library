@@ -1,0 +1,34 @@
+id: ship.farragut
+type: ship
+title: USS Farragut
+tags:
+  status: canon
+  sources:
+  - source: source.tos-obsession
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name: Farragut
+  prefix: USS
+  operator: org.starfleet
+  commanding_officers:
+  - person: person.garrovick
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257
+facts:
+- id: tycho-iv
+  claim: At Tycho IV a dikironium cloud creature kills about half the crew, Garrovick included.
+  tags:
+    status: canon
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257

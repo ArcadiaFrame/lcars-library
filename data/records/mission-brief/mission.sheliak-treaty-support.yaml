@@ -1,0 +1,30 @@
+id: mission.sheliak-treaty-support
+type: mission-brief
+title: Sheliak treaty support
+summary: Crete mission 2.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: players
+data:
+  edition: 2e
+  origin: campaign
+  era: 2250s
+  synopsis: The Crete carries the treaty team; every clause is a culture test. Canon Treaty of Armens (2255).
+  fit: The Crete carries the treaty team; every clause is a culture test. Canon Treaty of Armens (2255).
+  threads:
+  - Alan as backup comms officer
+  - Comedy of legalese
+  ship: ship.crete-ncc-1692
+  status: written
+  order: 2

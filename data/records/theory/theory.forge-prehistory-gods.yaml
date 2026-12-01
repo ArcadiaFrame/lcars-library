@@ -1,0 +1,36 @@
+id: theory.forge-prehistory-gods
+type: theory
+title: The prehistory gods used the Forge
+tags:
+  status: theory
+  sources:
+  - source: source.doc-reference-cosmology-q-progenitors-multiverse
+    section: '3.6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  statement: Earlier users modified themselves with the Forge, became gods to other worlds, and interbred, sometimes
+    editing themselves for compatibility; some died of it. Mythic demigods are their hybrid lines.
+  lifecycle: adopted
+  checks:
+    canon_fit:
+      result: partial
+      note: Candidates (Tkon, Sargon's people, Iconians, Apollo, Kukulkan) are canon; their Forge use is Proposed.
+    costs_and_limits:
+      result: untested
+      note: Not assessed in the source doc.
+  history:
+  - date_real: '2026-11-30'
+    lifecycle: adopted
+    note: Migrated from the Nov 30 reference doc.
+facts:
+- id: which-gods
+  claim: Which prehistory gods used the Forge, and which died of it.
+  tags:
+    status: open
+    sources:
+    - source: source.doc-reference-cosmology-q-progenitors-multiverse
+      section: '6'

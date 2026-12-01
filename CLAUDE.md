@@ -9,3 +9,6 @@
 - Mark guesses `[Guess]` in notes and set `placeholder: true` on sample content.
 - Edit `design/tokens.json`, then rebuild `design/tokens.css`; never hand-edit the CSS.
 - Arcadia uses she/her.
+- `archive/st-fanfiction/` is Arcadia's source material, verbatim: never edit it. Cite it through `source.doc-*` records (with a `section`).
+- Visibility rule [Guess, pending Arcadia]: on the page in written chapters = players; plans for unwritten chapters = gm.
+- After adding records, run `python tools/build_catalog.py`.

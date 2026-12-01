@@ -1,0 +1,18 @@
+id: award.medal-of-honor
+type: award
+title: Medal of Honor
+tags:
+  status: canon
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: medal
+  awarded_by: org.starfleet
+  recipients:
+  - person: person.james-t-kirk

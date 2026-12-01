@@ -1,0 +1,26 @@
+id: publication.coupling-an-esper-model-of-neural-subspace-interaction
+type: publication
+title: 'Coupling: An Esper Model of Neural-Subspace Interaction'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  - person.leonard-mccoy
+  - person.spock
+  - person.gary-mitchell
+  kind: paper
+  published:
+    year: 2265
+  occasion: The barrier, Gary
+  availability: public-with-sealed-annex
+  advances: The foundation of esper studies; barrier theories
+notes: Working title [Proposed]; venue is a placeholder.

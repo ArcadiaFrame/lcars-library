@@ -1,0 +1,61 @@
+id: person.brev
+type: person
+title: Brev
+summary: Lieutenant Commander, chief engineer, USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Brev
+  species:
+  - species.tellarite
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Lieutenant Commander
+    post: Chief engineer
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 10
+      daring: 8
+      fitness: 10
+      insight: 10
+      presence: 8
+      reason: 10
+    disciplines:
+      command: 3
+      conn: 2
+      engineering: 4
+      security: 2
+      science: 4
+      medicine: 1
+    values:
+    - If it's worth building, it's worth arguing about.
+    focuses:
+    - Warp Field Mechanics
+    - Mass Transport Arrays
+    - Jury-Rigging
+    - Argument
+    traits:
+    - Tellarite
+    - Argues as a Form of Respect
+    notes:
+    - Kel's department head. They shout at each other happily.
+    source:
+      source: source.doc-carrington-crete-manifest

@@ -1,0 +1,18 @@
+id: org.starfleet-intelligence
+type: organization
+title: Starfleet Intelligence
+summary: Starfleet's intelligence arm.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  parent:
+    org: org.starfleet
+  kind: agency

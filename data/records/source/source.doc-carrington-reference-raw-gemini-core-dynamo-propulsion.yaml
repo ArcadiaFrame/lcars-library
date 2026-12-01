@@ -1,0 +1,21 @@
+id: source.doc-carrington-reference-raw-gemini-core-dynamo-propulsion
+type: source
+title: 'Doc: carrington/reference/raw/gemini-core-dynamo-propulsion.txt'
+summary: 'Raw source: core-dynamo propulsion conversation (Gemini)'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-raw-gemini-core-dynamo-propulsion
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: gemini-core-dynamo-propulsion.txt
+  path: archive/st-fanfiction/carrington/reference/raw/gemini-core-dynamo-propulsion.txt
+  handling: own-work
+  default_status: carrington
+  authority: 2
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

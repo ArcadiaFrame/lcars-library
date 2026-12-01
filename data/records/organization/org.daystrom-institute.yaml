@@ -1,0 +1,16 @@
+id: org.daystrom-institute
+type: organization
+title: Daystrom Institute
+summary: Research institute. In Carrington, Gary Mitchell's home after 2265.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-arc-2265-barrier-esper
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: institute

@@ -1,0 +1,25 @@
+id: ruling.connor-survives
+type: ruling
+title: 'Ruling: Ensign Connor survives the Binary Stars'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-alan-abilities
+    section: The liminal state
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  subjects:
+  - person.connor#survives
+  - event.battle-of-the-binary-stars
+  conflict: 'Canon: Connor is blown into space in front of Burnham and dies.'
+  decision: adapt
+  reasons:
+  - 'The Crete''s mass-recovery locks, plotted by Alan in t''sai-vel, pull him out alive: a deliberate divergence.'
+  ruled_by: Arcadia
+  ruled_on: '2026-12-01'
+  change: Connor lives.
+notes: '[Guess] ruled_on is the archive export date; the doc doesn''t date this decision.'

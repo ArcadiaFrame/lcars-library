@@ -1,0 +1,22 @@
+id: source.dsc-the-vulcan-hello
+type: source
+title: '"The Vulcan Hello" / "Battle at the Binary Stars"'
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-the-vulcan-hello
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: episode
+  work_title: The Vulcan Hello" / "Battle at the Binary Stars
+  abbrev: DSC
+  season: 1
+  released: '2017-09-24'
+  handling: citation-only
+  default_status: canon
+  number: 1-2
+notes: '[Guess] episode numbers and air dates from general knowledge.'

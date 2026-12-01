@@ -4,14 +4,17 @@ Private LCARS library computer for Star Trek Adventures and *Star Trek: Carringt
 
 **Private.** For Arcadia and her TTRPG group only. Homelab only, never public. Book content and Carrington spoilers stay in this repo.
 
-## Phase 0: Spec (this commit)
+## Status
 
-Done when the schemas validate the sample records.
+- **Phase 0 (Spec):** done. Schemas validate the sample records.
+- **Phase 1 (Migrate):** first pass done Dec 1, 2026. Carrington facts are browsable as files: start at [docs/catalog.md](docs/catalog.md). See [05-phase-1-migration.md](docs/spec/05-phase-1-migration.md).
 
 ```sh
 pip install -r requirements.txt
-python tools/validate.py --selftest   # 24 sample records valid, 13 bad records rejected
+python tools/validate.py --selftest   # every record valid, 13 bad records rejected
 python tools/build_tokens.py          # design/tokens.css + contrast checks
+python tools/build_catalog.py         # docs/catalog.md
+python tools/import_project_docs.py   # refresh source records after a new archive export
 ```
 
 | Read | What |
@@ -20,27 +23,26 @@ python tools/build_tokens.py          # design/tokens.css + contrast checks
 | [docs/spec/02-status-and-adjudication.md](docs/spec/02-status-and-adjudication.md) | Status values and tag rules, continuity branches, the adjudication queue |
 | [docs/spec/03-design-system.md](docs/spec/03-design-system.md) | LCARS tokens, free fonts, TNG/TOS eras, contrast |
 | [docs/spec/04-stack-recommendation.md](docs/spec/04-stack-recommendation.md) | Framework/DB: **SvelteKit + SQLite [Decided]** |
+| [docs/spec/05-phase-1-migration.md](docs/spec/05-phase-1-migration.md) | What Phase 1 migrated, the rulings, conventions, open questions |
+| [docs/catalog.md](docs/catalog.md) | Every record, browsable |
 
 ## Layout
 
 ```
 schema/common/      shared schemas: tags, status, source ref, date range, visibility, fact, relation, STA blocks
-schema/entities/    one schema per type: person, species, ship, star-system, event, mission-brief,
-                    theory, publication, award, source, ruling
+schema/entities/    one schema per type: person, species, organization, ship, ship-class, star-system,
+                    event, mission-brief, theory, publication, award, source, ruling
 data/vocab/         continuities.yaml, statuses.yaml
 data/records/       the library itself: <type>/<id>.yaml (+ optional <id>.md article)
 tests/invalid/      records that must fail validation
 design/             tokens.json (source), tokens.css (built), preview.html
-tools/              validate.py, build_tokens.py
+archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
+tools/              validate.py, build_tokens.py, build_catalog.py, import_project_docs.py
 ```
 
-## Sample records
+## What's in the library
 
-Real canon samples: Gary Mitchell, James T. Kirk, Human, Vulcan, USS Enterprise, Sol system, the 2265 barrier crossing, the Starfleet Citation for Conspicuous Gallantry, and their sources.
-
-Shape-only samples, marked `placeholder: true`: the Carrington divergence and ruling for Gary Mitchell, a mission brief, a theory and a publication. They show the structure; the real content migrates from the Star Trek Fanfiction project in Phase 1.
-
-Values marked **[Guess]** in the files (STA attribute bonuses and ship scale from memory, licence names, the ruling date) must be checked before anything relies on them.
+Phase 0 samples (Vulcan, Human, Sol, the barrier crossing) plus the Phase 1 migration: the Crete and her crew with STA 2e stats, the leads and supporting cast, the timeline spine, every titled paper, the decorations, the theories, the Crete mission plan and the rulings where Carrington departs from canon. Values marked **[Guess]** must be checked before anything relies on them.
 
 ## Open questions
 

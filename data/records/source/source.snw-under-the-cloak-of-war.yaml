@@ -1,0 +1,22 @@
+id: source.snw-under-the-cloak-of-war
+type: source
+title: '"Under the Cloak of War"'
+tags:
+  status: canon
+  sources:
+  - source: source.snw-under-the-cloak-of-war
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: episode
+  work_title: Under the Cloak of War
+  abbrev: SNW
+  season: 2
+  released: '2023-07-27'
+  handling: citation-only
+  default_status: canon
+  number: 8
+notes: '[Guess] episode numbers and air dates from general knowledge.'

@@ -1,0 +1,22 @@
+id: source.sta-core-rulebook-2e
+type: source
+title: Star Trek Adventures Core Rulebook (2nd edition)
+tags:
+  status: apocrypha
+  sources:
+  - source: source.sta-core-rulebook-2e
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: sta-book
+  work_title: Star Trek Adventures Core Rulebook (2nd edition)
+  abbrev: Core
+  publisher: Modiphius Entertainment
+  edition: 2e
+  handling: group-private
+  default_status: apocrypha
+notes: In Arcadia's library (reference/sta-library-index.md). Page numbers there are PDF pages, a few above the
+  printed ones.

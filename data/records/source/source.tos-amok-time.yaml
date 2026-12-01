@@ -1,0 +1,22 @@
+id: source.tos-amok-time
+type: source
+title: '"Amok Time"'
+tags:
+  status: canon
+  sources:
+  - source: source.tos-amok-time
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: episode
+  work_title: Amok Time
+  abbrev: TOS
+  season: 2
+  released: '1967-09-15'
+  handling: citation-only
+  default_status: canon
+  number: 1
+notes: '[Guess] episode numbers and air dates from general knowledge.'

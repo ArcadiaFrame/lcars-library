@@ -1,0 +1,22 @@
+id: publication.heuristic-pattern-repair-for-degraded-transporter-buffers
+type: publication
+title: Heuristic Pattern Repair for Degraded Transporter Buffers
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  authors:
+  - person.spock
+  kind: thesis
+  published:
+    year: 2250
+  occasion: Graduating thesis
+  availability: published
+  advances: Pattern integrity; becomes a transporter-safety standard

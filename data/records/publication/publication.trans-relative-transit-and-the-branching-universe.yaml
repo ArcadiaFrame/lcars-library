@@ -1,0 +1,21 @@
+id: publication.trans-relative-transit-and-the-branching-universe
+type: publication
+title: Trans-Relative Transit and the Branching Universe
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  kind: essay
+  occasion: Corpus synthesis
+  availability: published
+  advances: Yggdrasil; phase and cohesion (published as speculation)
+notes: Working title [Proposed]; venue is a placeholder.

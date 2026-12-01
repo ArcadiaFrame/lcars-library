@@ -1,0 +1,25 @@
+id: ruling.mccoy-aboard-for-the-barrier
+type: ruling
+title: 'Ruling: McCoy and Rada aboard the Enterprise in 2265'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-arc-2265-barrier-esper
+    section: '1'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  subjects:
+  - person.leonard-mccoy
+  - event.galactic-barrier-crossing-2265#alan-mccoy-aboard
+  conflict: 'Canon: Piper is CMO in 2265 and McCoy joins in 2266.'
+  decision: adapt
+  reasons:
+  - Both are temporarily assigned to the Enterprise before their next postings, so both are aboard for the barrier.
+  - McCoy serves temporarily under Dr. Piper.
+  ruled_by: Arcadia
+  ruled_on: '2026-11-30'
+  change: McCoy is aboard in 2265 under Piper, temporarily; he still becomes CMO in 2266.

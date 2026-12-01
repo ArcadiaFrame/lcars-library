@@ -54,7 +54,13 @@
             "political",
             "personal",
             "divergence",
-            "other"
+            "other",
+            "war",
+            "arrival",
+            "graduation",
+            "diplomatic",
+            "rescue",
+            "assignment"
           ]
         },
         "when": {

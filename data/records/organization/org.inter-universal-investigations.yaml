@@ -1,0 +1,39 @@
+id: org.inter-universal-investigations
+type: organization
+title: Inter-universal Investigations
+summary: Born from Section 31 in Carrington. Parallel universes, phase variance, crossings, attunement.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '1'
+  - source: source.doc-carrington-reference-investigations-divisions
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: division
+  parent:
+    org: org.section-31
+    tags:
+      status: proposed
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '1'
+  purpose: Parallel universes, phase variance, crossings, attunement.
+  history:
+  - what: '[Proposed] Also seeded in the Delphic Expanse (the Sphere Builders came from another realm).'
+    tags:
+      status: proposed
+      date_range:
+        from:
+          year: 2151
+  - what: Grows through Kaleidoscope (2258-64).
+    tags:
+      status: proposed
+      sources:
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '3'

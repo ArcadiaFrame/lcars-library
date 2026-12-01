@@ -1,0 +1,22 @@
+id: source.sta-shackleton-expanse-campaign-guide
+type: source
+title: 'Star Trek Adventures: Shackleton Expanse Campaign Guide'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.sta-shackleton-expanse-campaign-guide
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: sta-book
+  work_title: 'Star Trek Adventures: Shackleton Expanse Campaign Guide'
+  abbrev: Shack
+  publisher: Modiphius Entertainment
+  edition: 2e
+  handling: group-private
+  default_status: apocrypha
+notes: In Arcadia's library (reference/sta-library-index.md). Page numbers there are PDF pages, a few above the
+  printed ones.

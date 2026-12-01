@@ -1,56 +1,188 @@
 id: person.gary-mitchell
 type: person
 title: Gary Mitchell
-summary: Starfleet helmsman and Kirk's friend. Dies on Delta Vega in Prime; survives in Carrington.
+summary: Kirk's oldest friend and helmsman. Killed in 2265 in Prime; saved in Carrington.
 article: person.gary-mitchell.md
-tags:                         # record defaults; facts below override them
+tags:
   status: canon
   sources:
-    - { source: source.tos-where-no-man-has-gone-before }
-    - { source: source.memory-alpha-gary-mitchell }
-  continuity: [prime, omega-001]
+  - source: source.tos-where-no-man-has-gone-before
+  - source: source.memory-alpha-gary-mitchell
+  continuity:
+  - prime
+  - omega-001
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
-  name: { given: Gary, family: Mitchell, full: Gary Mitchell }
-  species: [species.human]
-  died: { year: 2265, note: Prime only; see facts }
+  name:
+    given: Gary
+    family: Mitchell
+    full: Gary Mitchell
+  species:
+  - species.human
+  origin: Canon.
+  died:
+    year: 2265
+    note: Prime only; see facts
   service_record:
-    - rank: Lieutenant Commander
-      post: Helmsman
-      unit: ship.enterprise-ncc-1701
-      date_range: { from: { year: 2265, approximate: true }, to: { year: 2265 } }
-      tags: { continuity: [prime] }
-  abilities:
-    - name: Esper powers (after barrier exposure)
-      description: Telekinesis, telepathy and rapidly growing power after crossing the galactic barrier.
-facts:
-  - id: dies-delta-vega
-    claim: Mitchell is killed on Delta Vega in 2265 after the barrier crossing.
-    field: /died
-    value: { year: 2265 }
+  - rank: Cadet
+    unit: org.starfleet-academy
+    date_range:
+      from:
+        year: 2250
+      to:
+        year: 2254
     tags:
-      status: canon
-      continuity: [prime]
-      sources: [{ source: source.tos-where-no-man-has-gone-before }]
-  - id: survives-delta-vega
-    claim: In Carrington, Mitchell is saved instead of killed.
-    field: /died
-    value: null
-    supersedes: person.gary-mitchell#dies-delta-vega
+      status: carrington
+      continuity:
+      - omega-001
+  - rank: Ensign
+    post: Helm
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-crete-manifest
+      continuity:
+      - omega-001
+  - rank: Lieutenant Commander
+    post: Helmsman
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2265
+        approximate: true
+      to:
+        year: 2265
+    tags:
+      continuity:
+      - prime
+      - omega-001
+  - post: Researcher on his own case and on esper coupling
+    unit: org.daystrom-institute
+    date_range:
+      from:
+        year: 2265
+        approximate: true
     tags:
       status: adapted
+      sources:
+      - source: source.doc-carrington-arc-2265-barrier-esper
+        section: '1'
+      continuity:
+      - omega-001
+      visibility:
+        level: gm
       ruling: ruling.gary-mitchell-survives
-      continuity: [omega-001]
-      sources: [{ source: source.carrington-chapter-sample }]
-      date_range: { from: { year: 2265 } }
-      visibility: { level: gm, reveal_note: Spoiler until the relevant chapter is out. }
+  abilities:
+  - name: Latent esper (high, unamplified)
+    description: Shows unconsciously as uncanny hunches; never used on purpose. Highest rating the Academy has recorded
+      (Ch6).
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-crete-manifest
+      - source: source.carrington-ch-06
+      continuity:
+      - omega-001
+  - name: Esper powers after barrier exposure
+    description: Silvered eyes, telekinesis, rapidly growing power.
+    tags:
+      status: canon
+  sta:
+    edition: 2e
+    character_type: featured
+    attributes:
+      control: 8
+      daring: 11
+      fitness: 10
+      insight: 10
+      presence: 10
+      reason: 8
+    disciplines:
+      command: 3
+      conn: 4
+      engineering: 2
+      security: 4
+      science: 2
+      medicine: 1
+    values:
+    - Fly it like you stole it.
+    focuses:
+    - Helm Operations
+    - Evasive Maneuvers
+    - Charm
+    - Hunches
+    traits:
+    - Human
+    - Latent Esper (high, unamplified)
+    source:
+      source: source.doc-carrington-crete-manifest
+      section: Ensign Gary Mitchell
+facts:
+- id: dies-delta-vega
+  claim: Mitchell is killed on Delta Vega in 2265 after the barrier crossing.
+  field: /died
+  value:
+    year: 2265
+  tags:
+    status: canon
+    sources:
+    - source: source.tos-where-no-man-has-gone-before
+    continuity:
+    - prime
+- id: survives-delta-vega
+  claim: 'In Carrington, Gary is not killed: he is saved and reversed, with lasting effects, and goes to the Daystrom
+    Institute as a researcher.'
+  field: /died
+  value: null
+  supersedes: person.gary-mitchell#dies-delta-vega
+  tags:
+    status: adapted
+    sources:
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '1'
+    continuity:
+    - omega-001
+    date_range:
+      from:
+        year: 2265
+    visibility:
+      level: gm
+      reveal_note: Spoiler until the 2265 chapters.
+    ruling: ruling.gary-mitchell-survives
+- id: machiavellian
+  claim: His manipulative, Machiavellian streak shows lightly from Ch6; quieter after 2265, not gone.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-rehaul-ledger
+      section: A2.3
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '7'
+    continuity:
+    - omega-001
+- id: how-saved
+  claim: How Gary is brought back, and what his lasting effects are.
+  tags:
+    status: open
+    sources:
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '8'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
 relations:
-  - type: served-aboard
-    target: ship.enterprise-ncc-1701
-    role: Lieutenant Commander, helmsman
-    tags: { date_range: { to: { year: 2265 } } }
-  - type: friend-of
-    target: person.james-t-kirk
-  - type: participant-in
-    target: event.galactic-barrier-crossing-2265
+- type: friend-of
+  target: person.james-t-kirk
+  note: Oldest friend.
+- type: friend-of
+  target: person.lee-kelso
+  note: Partner in crime at the helm.
+- type: participant-in
+  target: event.galactic-barrier-crossing-2265

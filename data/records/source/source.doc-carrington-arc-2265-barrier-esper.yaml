@@ -1,0 +1,22 @@
+id: source.doc-carrington-arc-2265-barrier-esper
+type: source
+title: 'Doc: carrington/arc-2265-barrier-esper.md'
+summary: 'Nov 30: the 2265 barrier, Gary saved, esper research as the bridge to G1'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-arc-2265-barrier-esper
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington: the 2265 barrier, Gary, and the esper research (bridge to the G1 arc)'
+  path: archive/st-fanfiction/carrington/arc-2265-barrier-esper.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-30'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

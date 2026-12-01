@@ -1,0 +1,320 @@
+id: person.alan-rada
+type: person
+title: Alan Rada
+summary: A man from 2026, held as a pattern after a Carrington-class solar storm and rebuilt at the Academy intake
+  pad in 2250, biologically 18-19.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+    section: '1'
+  - source: source.doc-carrington-alan-abilities
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Alan
+    family: Rada
+    full: Alan Rada
+  species:
+  - species.human
+  origin: Invented for Carrington (Arcadia's original character).
+  born:
+    year: 1996
+    approximate: true
+    note: '[Guess] derived: 30 years old in 2026.'
+  occupation: Starfleet officer; xenogeneticist, xenoanthropologist, xenolinguist
+  affiliations:
+  - org.starfleet
+  service_record:
+  - rank: Cadet
+    post: Sciences major (xenogenetics, xenoanthropology); Medical concentration; Command minor
+    unit: org.starfleet-academy
+    date_range:
+      from:
+        year: 2250
+      to:
+        year: 2254
+    tags:
+      sources:
+      - source: source.doc-carrington-reference-scholarship-and-reputation
+        section: '6'
+  - rank: Ensign
+    post: Sciences; cross-rotation Medical and Conn; backup Communications
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2257
+    tags:
+      sources:
+      - source: source.doc-carrington-crete-manifest
+        section: Ensign Alan Rada
+  - rank: Lieutenant (junior grade)
+    post: Crete; acting captain at the crisis that ends her service
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2256
+      to:
+        year: 2257
+    tags:
+      sources:
+      - source: source.doc-carrington-reference-klingon-war-record
+        section: '5'
+      - source: source.doc-carrington-reference-rada-uhura-correspondence
+        section: '3'
+      visibility:
+        level: gm
+  - rank: Lieutenant
+    post: Science and medical
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2258
+      to:
+        year: 2264
+    tags:
+      sources:
+      - source: source.doc-carrington-roadmap-2254-2266
+        section: Phase 4
+      visibility:
+        level: gm
+  - rank: Lieutenant
+    post: Temporary assignment for the barrier
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2265
+      to:
+        year: 2265
+    tags:
+      sources:
+      - source: source.doc-carrington-arc-2265-barrier-esper
+        section: '1'
+      visibility:
+        level: gm
+  - post: Commanding officer
+    unit: ship.ross
+    date_range:
+      from:
+        year: 2265
+        approximate: true
+        note: after 2265
+    tags:
+      sources:
+      - source: source.doc-02-guides-carrington-canon
+        section: '1'
+      visibility:
+        level: gm
+  - rank: Admiral
+    post: Narendra Station, Shackleton Expanse
+    date_range: {}
+    tags:
+      sources:
+      - source: source.doc-02-guides-carrington-canon
+        section: '1'
+      - source: source.doc-carrington-reference-investigations-divisions
+        section: '4'
+      visibility:
+        level: gm
+  abilities:
+  - name: Passive empathy
+    description: 'Background emotional sense, always on, mostly ignorable. Never a crutch: he reads by eye first.'
+  - name: Focused skim
+    description: Skims the conscious stream of thought of one person he concentrates on; needs line of sight.
+  - name: Isolation
+    description: Picks out specific cognitive patterns without touch; heavy concentration.
+  - name: Touch
+    description: Isolates and amplifies neural feedback; anything deep needs it; can form bonds.
+  - name: Influence
+    description: 'Redirects someone''s neural responses: at range only under rage or extreme stress, otherwise touch.'
+  - name: Writing
+    description: Writes patterns into neural tissue by touch (Talmadge, Ch8; it cost him the Neural Burn).
+    tags:
+      sources:
+      - source: source.carrington-ch-08
+  - name: Liminal state (t'sai-vel, 'the still river')
+    description: 'Flow under extreme strain: speech reduces to single words, the whole problem seen spatially. Rebound
+      is metabolic and cortical.'
+    tags:
+      sources:
+      - source: source.carrington-ch-26
+      - source: source.doc-carrington-alan-abilities
+        section: The liminal state
+  - name: Bonding fever
+    description: Vulcan endocrine segments switched on (first episode late 2252, Ch30); recurs about every 3-4 years;
+      not aggressive like pon farr.
+    tags:
+      sources:
+      - source: source.carrington-ch-30
+      - source: source.doc-carrington-alan-abilities
+        section: Stress-driven Vulcan expression
+  - name: Stress-driven Vulcan expression
+    description: 'Latent Vulcan genes express in small increments under stress: nictitating membrane, copper traces,
+      silver scars, parietal growth, bonding fever.'
+  - name: Human esper
+    description: Mild-to-high Human esper rating alongside Minsharan telepathy (timing and luck).
+    tags:
+      status: proposed
+      sources:
+      - source: source.doc-carrington-rehaul-ledger
+        section: A4.9
+      - source: source.doc-carrington-reference-scholarship-and-reputation
+        section: '2'
+  sta:
+    edition: 2e
+    character_type: main
+    attributes:
+      control: 10
+      daring: 10
+      fitness: 8
+      insight: 11
+      presence: 9
+      reason: 9
+    disciplines:
+      command: 3
+      conn: 2
+      engineering: 3
+      security: 2
+      science: 5
+      medicine: 3
+    stress: 8
+    traits:
+    - Starfleet Officer
+    - Seen Reading the Beacon
+    - Healing Palm Burns
+    talents:
+    - name: Xenolinguist (homebrew)
+      summary: Backup Communications Officer without penalty; reroll 1d20 or -1 Difficulty translating or decoding
+        unfamiliar or degraded languages.
+      source:
+        source: source.doc-carrington-crete-manifest
+        section: Ensign Alan Rada
+    notes:
+    - 'Graduation 2254: Fitness 7 to 8, Command 2 to 3; Untapped Potential replaced by Xenolinguist.'
+    - Science 5 (cadet cap waived by Arcadia).
+    - Pattern progress 4 of 6 (bonding fever, Ch30).
+    source:
+      source: source.doc-carrington-crete-manifest
+      section: Ensign Alan Rada
+facts:
+- id: arrival
+  claim: Struck by a Carrington-class solar storm in 2026, held as a pattern, and rebuilt at the Starfleet Academy
+    intake pad in 2250 by Spock's heuristic pattern-repair algorithm.
+  tags:
+    sources:
+    - source: source.doc-02-guides-carrington-canon
+      section: '1'
+    - source: source.carrington-ch-01
+    date_range:
+      from:
+        year: 2250
+      to:
+        year: 2250
+- id: aptitude
+  claim: Tests high across the board; top in security/tactics and psychology, level with Kirk. Science and Medical
+    is what he chose.
+  tags:
+    sources:
+    - source: source.doc-carrington-reference-scholarship-and-reputation
+      section: '2'
+- id: no-technopathy
+  claim: 'No technopathy and no psychometry: his edge is perception, memory and calculation; tools do the sensing.'
+  tags:
+    sources:
+    - source: source.doc-carrington-alan-abilities
+      section: No technopathy, no psychometry
+- id: tsaivel-is-katra
+  claim: 'T''sai-vel is his katra: a quantum awakened state that exceeds corporeal, linear time. Revealed in Kaleidoscope;
+    the Q notice him only then.'
+  tags:
+    sources:
+    - source: source.doc-carrington-alan-abilities
+      section: The liminal state
+    - source: source.doc-carrington-threads-and-contacts
+      section: Long-arc decisions
+    visibility:
+      level: gm
+      reveal_note: 'Future reveal: don''t show early (Arcadia, Ch43).'
+- id: binary-stars
+  claim: At the Crete's conn in full t'sai-vel at the Battle of the Binary Stars, plotting mass-recovery transporter
+    locks.
+  tags:
+    sources:
+    - source: source.doc-carrington-alan-abilities
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '5'
+    date_range:
+      from:
+        year: 2256
+        month: 5
+      to:
+        year: 2256
+        month: 5
+    visibility:
+      level: gm
+- id: spouse
+  claim: His 2026 spouse is never named or dwelt on.
+  tags:
+    sources:
+    - source: source.doc-carrington-threads-and-contacts
+      section: Long-arc decisions
+    visibility:
+      level: gm
+- id: lineage
+  claim: 'His bonding-fever expression is probably heritable: he could found a hybridized lineage.'
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-alan-abilities
+    visibility:
+      level: gm
+relations:
+- type: bonded
+  target: person.james-t-kirk
+  note: The pad bond, Ch1.
+  tags:
+    sources:
+    - source: source.carrington-ch-01
+    date_range:
+      from:
+        year: 2250
+- type: bonded
+  target: person.spock
+  note: The firepot bond, Ch13.
+  tags:
+    sources:
+    - source: source.carrington-ch-13
+    date_range:
+      from:
+        year: 2250
+- type: friend-of
+  target: person.leonard-mccoy
+  note: Familial bond.
+- type: friend-of
+  target: person.nyota-uhura
+  note: 'Correspondence from late 2256: professional, then mentor, then friend and colleague.'
+  tags:
+    sources:
+    - source: source.doc-carrington-reference-rada-uhura-correspondence
+    date_range:
+      from:
+        year: 2256
+    visibility:
+      level: gm
+- type: served-aboard
+  target: ship.crete-ncc-1692
+  role: Ensign, sciences
+  tags:
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2257
+notes: 'Visibility rule used in Phase 1 [Guess]: what is on the page in Ch1-57 is ''players''; plans for unwritten
+  chapters are ''gm''.'

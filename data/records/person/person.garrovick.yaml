@@ -1,0 +1,21 @@
+id: person.garrovick
+type: person
+title: Garrovick
+summary: Captain of the USS Farragut; killed at Tycho IV in 2257.
+tags:
+  status: canon
+  sources:
+  - source: source.tos-obsession
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Garrovick
+  species:
+  - species.human
+  died:
+    year: 2257

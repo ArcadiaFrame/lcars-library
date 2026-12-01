@@ -1,18 +1,65 @@
 id: event.galactic-barrier-crossing-2265
 type: event
 title: Enterprise crosses the galactic barrier (2265)
+summary: Crew die; the two highest esper ratings aboard (Mitchell, Dehner) are transformed.
 tags:
   status: canon
-  sources: [{ source: source.tos-where-no-man-has-gone-before }]
-  continuity: [prime, omega-001]
-  date_range: { from: { year: 2265 }, to: { year: 2265 } }
-  visibility: { level: players }
+  sources:
+  - source: source.tos-where-no-man-has-gone-before
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2265
+    to:
+      year: 2265
+  visibility:
+    level: players
 data:
   kind: mission
-  when: { from: { year: 2265 }, to: { year: 2265 } }
-  where: [region.galactic-barrier]
+  when:
+    from:
+      year: 2265
+    to:
+      year: 2265
+  where:
+  - region.galactic-barrier
   participants:
-    - { who: ship.enterprise-ncc-1701, role: vessel }
-    - { who: person.james-t-kirk, role: commanding officer }
-    - { who: person.gary-mitchell, role: helmsman }
-  depicted_in: [source.tos-where-no-man-has-gone-before]
+  - who: ship.enterprise-ncc-1701
+    role: vessel
+  - who: person.james-t-kirk
+    role: commanding officer
+  - who: person.gary-mitchell
+    role: helmsman
+  - who: person.elizabeth-dehner
+  - who: person.mark-piper
+    role: CMO
+  depicted_in:
+  - source.tos-where-no-man-has-gone-before
+facts:
+- id: alan-mccoy-aboard
+  claim: Alan and McCoy are aboard on temporary assignment.
+  tags:
+    status: adapted
+    sources:
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '1'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+    ruling: ruling.mccoy-aboard-for-the-barrier
+- id: range-of-reactions
+  claim: Esper-sensitive crew show a range of reactions, not just Gary's and Dehner's extreme case.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '1'
+    - source: source.doc-carrington-arc-2265-barrier-esper
+      section: '4'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

@@ -1,0 +1,33 @@
+id: mission.the-pioneers
+type: mission-brief
+title: The Pioneers
+summary: Crete mission 1.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: Lost Earth colony; natives dying of Earth diseases. Second contact plus medical triage.
+  fit: Lost Earth colony; natives dying of Earth diseases. Second contact plus medical triage.
+  threads:
+  - Shipboard life
+  - Bones and Alan as the medical team
+  ship: ship.crete-ncc-1692
+  status: planned
+  order: 1
+  book:
+    source: source.sta-briefs-five-year-missions
+    note: Page in reference/sta-library-index.md.

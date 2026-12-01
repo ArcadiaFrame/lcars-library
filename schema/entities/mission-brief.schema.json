@@ -128,6 +128,32 @@
               "session"
             ]
           }
+        },
+        "book": {
+          "$ref": "../common/source-ref.schema.json"
+        },
+        "fit": {
+          "type": "string",
+          "description": "How the brief fits the campaign or ship, and any era adaptation."
+        },
+        "threads": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "order": {
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "reserve",
+            "optional",
+            "written",
+            "played",
+            "cut"
+          ]
         }
       },
       "additionalProperties": false,

@@ -1,0 +1,33 @@
+id: person.joseph-m-benga
+type: person
+title: Joseph M'Benga
+summary: Doctor; served at the J'Gal field hospital in the Klingon War.
+tags:
+  status: canon
+  sources:
+  - source: source.snw-under-the-cloak-of-war
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Joseph
+    family: M'Benga
+    full: Joseph M'Benga
+  species:
+  - species.human
+facts:
+- id: meets-alan
+  claim: Meets Alan at the front; corresponds after the war; enjoys McCoy's company.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '4'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

@@ -1,0 +1,22 @@
+id: source.doc-reference-snw-s1-s4-in-depth
+type: source
+title: 'Doc: reference/snw-s1-s4-in-depth.md'
+summary: Strange New Worlds S1–S4 episode-by-episode canon reference
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-snw-s1-s4-in-depth
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Star Trek: Strange New Worlds — In-Depth Canon Reference (Seasons 1–4)'
+  path: archive/st-fanfiction/reference/snw-s1-s4-in-depth.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-09-24'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

@@ -1,0 +1,38 @@
+id: event.kaleidoscope
+type: event
+title: 'Kaleidoscope: the Carrington binary (2258-64)'
+summary: Alan is shunted through multiple realities at a quantum-entangled binary; he learns t'sai-vel is his katra
+  and the Q notice him.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Future canon event
+  - source: source.doc-carrington-alan-abilities
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2258
+    to:
+      year: 2264
+  visibility:
+    level: gm
+data:
+  kind: mission
+  when:
+    from:
+      year: 2258
+    to:
+      year: 2264
+  participants:
+  - who: person.alan-rada
+  - who: person.spock
+facts:
+- id: forge-link
+  claim: 'Option: the Carrington binary is entangled with the Forge''s black-hole binary.'
+  tags:
+    status: open
+    sources:
+    - source: source.doc-reference-cosmology-q-progenitors-multiverse
+      section: '3.9'

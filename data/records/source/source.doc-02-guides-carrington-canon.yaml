@@ -1,0 +1,21 @@
+id: source.doc-02-guides-carrington-canon
+type: source
+title: 'Doc: 02-GUIDES/carrington-canon.md'
+summary: 'Topic guide: Carrington premise, where each fact lives, timeline spine, standing rules'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Guide: Star Trek: Carrington — the canon spine (Omega-001)'
+  path: archive/st-fanfiction/02-GUIDES/carrington-canon.md
+  handling: own-work
+  default_status: carrington
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

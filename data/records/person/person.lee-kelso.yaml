@@ -1,0 +1,72 @@
+id: person.lee-kelso
+type: person
+title: Lee Kelso
+summary: Lieutenant (junior grade), helm, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Lee
+    family: Kelso
+    full: Lee Kelso
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Lieutenant (junior grade)
+    post: Helm
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supporting
+    attributes:
+      control: 9
+      daring: 11
+      fitness: 10
+      insight: 8
+      presence: 9
+      reason: 7
+    disciplines:
+      command: 2
+      conn: 4
+      engineering: 3
+      security: 2
+      science: 1
+      medicine: 1
+    focuses:
+    - Helm Operations
+    - Small Craft
+    - Practical Jokes
+    traits:
+    - Human
+    - Gary Mitchell's Friend
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: Enterprise helmsman, killed in 2265 ("Where No Man Has Gone Before").
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

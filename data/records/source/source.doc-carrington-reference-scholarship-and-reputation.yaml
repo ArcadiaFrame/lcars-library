@@ -1,0 +1,23 @@
+id: source.doc-carrington-reference-scholarship-and-reputation
+type: source
+title: 'Doc: carrington/reference/scholarship-and-reputation.md'
+summary: 'Nov 30: academic dossiers, papers, honors, reputation by audience (Spock, Kirk, McCoy, Rada)'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington: academic dossiers — aptitude, studies, publications and reputation (Spock,
+    Kirk, McCoy, Rada)'
+  path: archive/st-fanfiction/carrington/reference/scholarship-and-reputation.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-30'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

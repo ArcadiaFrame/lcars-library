@@ -1,0 +1,41 @@
+id: class.nimitz
+type: ship-class
+title: Nimitz class
+summary: STA Discovery-era spaceframe; the base of the Polis class.
+tags:
+  status: adopted
+  sources:
+  - source: source.sta-discovery-campaign-guide
+    page: 123
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+  ruling: ruling.nimitz-class-adopted
+data:
+  name: Nimitz
+  operator: org.starfleet
+  in_service:
+    from:
+      year: 2235
+  sta:
+    edition: 2e
+    systems:
+      communications: 8
+      computers: 7
+      engines: 7
+      sensors: 7
+      structure: 7
+      weapons: 7
+    source:
+      source: source.sta-discovery-campaign-guide
+      page: 123
+      note: As quoted in the Crete manifest.
+facts:
+- id: in-apocrypha
+  claim: The Nimitz class is an STA Discovery Campaign Guide design.
+  tags:
+    status: apocrypha
+    continuity:
+    - apocrypha-general

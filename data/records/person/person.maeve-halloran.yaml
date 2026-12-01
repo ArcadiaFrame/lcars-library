@@ -1,0 +1,65 @@
+id: person.maeve-halloran
+type: person
+title: Maeve Halloran
+summary: Captain, Commanding officer (rotating, 2254-55), USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Maeve
+    family: Halloran
+    full: Maeve Halloran
+  species:
+  - species.human
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Captain
+    post: Commanding officer (rotating, 2254-55)
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 8
+      daring: 10
+      fitness: 9
+      insight: 10
+      presence: 10
+      reason: 10
+    disciplines:
+      command: 4
+      conn: 3
+      engineering: 2
+      security: 2
+      science: 4
+      medicine: 1
+    values:
+    - Every distress call is somebody's whole world.
+    focuses:
+    - Second Contact Protocol
+    - Stellar Phenomena
+    - Leadership
+    - Improvisation
+    traits:
+    - Human
+    - Rotating Captain
+    - Scientist First
+    notes:
+    - Janeway's curiosity and stubbornness, Archer's frontier warmth.
+    - Her three-legged Irish setter, Biscuit, has the run of the bridge.
+    source:
+      source: source.doc-carrington-crete-manifest

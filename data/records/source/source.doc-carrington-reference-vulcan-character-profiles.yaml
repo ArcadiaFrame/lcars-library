@@ -1,0 +1,22 @@
+id: source.doc-carrington-reference-vulcan-character-profiles
+type: source
+title: 'Doc: carrington/reference/vulcan-character-profiles.md'
+summary: Vulcanoid and hybrid character profiles (Spock, Alan, Jim, McCoy, T'Mir…), updated Nov 18–19
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-vulcan-character-profiles
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Vulcanoid and hybrid character profiles (*Star Trek: Carrington*)'
+  path: archive/st-fanfiction/carrington/reference/vulcan-character-profiles.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-18'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

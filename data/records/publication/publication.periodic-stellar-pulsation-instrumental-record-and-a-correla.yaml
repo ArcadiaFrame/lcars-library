@@ -1,0 +1,24 @@
+id: publication.periodic-stellar-pulsation-instrumental-record-and-a-correla
+type: publication
+title: 'Periodic Stellar Pulsation: Instrumental Record and a Correlated Observer Report'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.spock
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2255
+  occasion: '"Ghost Town": Alan hears the star'
+  availability: published
+  advances: First phenomena entry; esper data on record
+notes: Working title [Proposed]; venue is a placeholder.

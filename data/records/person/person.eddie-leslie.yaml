@@ -1,0 +1,72 @@
+id: person.eddie-leslie
+type: person
+title: Eddie Leslie
+summary: Crewman, security and operations, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Eddie
+    family: Leslie
+    full: Eddie Leslie
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Crewman
+    post: Security and operations
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supporting
+    attributes:
+      control: 10
+      daring: 9
+      fitness: 10
+      insight: 9
+      presence: 7
+      reason: 8
+    disciplines:
+      command: 2
+      conn: 3
+      engineering: 2
+      security: 4
+      science: 1
+      medicine: 1
+    focuses:
+    - Hand Phasers
+    - Search and Rescue
+    - Saying Nothing
+    traits:
+    - Human
+    - Everywhere at Once
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: '''Mr. Leslie'', Enterprise crewman (TOS).'
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

@@ -1,0 +1,32 @@
+id: mission.runaway-brain
+type: mission-brief
+title: Runaway Brain
+summary: Crete mission 7.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: 'Comms-officer spotlight: reasoning with an ancient intelligence.'
+  fit: 'Comms-officer spotlight: reasoning with an ancient intelligence.'
+  threads:
+  - The xenolinguist talent
+  ship: ship.crete-ncc-1692
+  status: optional
+  order: 7
+  book:
+    source: source.sta-briefs-ancient-civilizations
+    note: Page in reference/sta-library-index.md.

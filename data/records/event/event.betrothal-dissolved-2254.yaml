@@ -1,0 +1,33 @@
+id: event.betrothal-dissolved-2254
+type: event
+title: 'Divergence: Spock''s betrothal dissolved (2254)'
+summary: T'Mir dissolves the T'Pring betrothal; Spock tells Alan and Jim he is no longer betrothed.
+tags:
+  status: adapted
+  sources:
+  - source: source.carrington-ch-51
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+  visibility:
+    level: players
+  ruling: ruling.spock-betrothal-dissolved
+data:
+  kind: divergence
+  when:
+    from:
+      year: 2254
+    to:
+      year: 2254
+  participants:
+  - who: person.spock
+  - who: person.t-mir
+  - who: person.t-pring
+  depicted_in:
+  - source.carrington-ch-51
+  divergence:
+    from_continuity: prime
+    to_continuity: omega-001
+    description: The betrothal ends in 2254 instead of at "Amok Time" in 2267.

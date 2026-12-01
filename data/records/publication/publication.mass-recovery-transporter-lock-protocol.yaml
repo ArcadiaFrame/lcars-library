@@ -1,0 +1,23 @@
+id: publication.mass-recovery-transporter-lock-protocol
+type: publication
+title: Mass-Recovery Transporter Lock Protocol
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-klingon-war-record
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  kind: protocol
+  published:
+    year: 2256
+  occasion: Binary Stars
+  availability: partly-classified
+  advances: Published scrubbed; the t'sai-vel part is classified
+notes: Working title [Proposed]; venue is a placeholder.

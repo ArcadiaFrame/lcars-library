@@ -1,0 +1,22 @@
+id: source.doc-00-overview
+type: source
+title: 'Doc: 00-OVERVIEW.md'
+summary: 'Start here: contents, continuity mapping, tag→status table, authority order'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-00-overview
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Star Trek Fanfiction archive — overview for the LCARS Library Computer
+  path: archive/st-fanfiction/00-OVERVIEW.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-12-01'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

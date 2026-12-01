@@ -84,7 +84,7 @@ In the Carrington reality he was saved.
 
 `{ type, target, role?, note?, tags? }`. Types: served-aboard, commanded, assigned-to, member-of, bonded, married, parent-of, sibling-of, friend-of, rival-of, authored, awarded, located-in, orbits, homeworld, native-to, participant-in, occurred-at, instance-of, part-of, appears-in, cites, related-to. Add more in `schema/common/relation.schema.json` as needed.
 
-## The 11 Phase 0 types
+## Types (11 from Phase 0, 2 added in Phase 1)
 
 | Type | id prefix | Notes |
 |---|---|---|
@@ -98,9 +98,11 @@ In the Carrington reality he was saved.
 | Publication | `publication.` | In-universe papers and books: authors, field, venue, date, abstract, citations, reception. |
 | Award | `award.` | Kind, awarding body, criteria, dated recipients with citations. |
 | Source | `source.` | What facts cite: episode, film, novel, STA book, wiki page (+ revision id), Carrington chapter, campaign session, chat session. Holds **licence** and **handling**. |
+| Organization | `org.` | Kind, parent (tagged, so Section 31 → Temporal Investigations can change over time), founded, leaders, dated history. *Added in Phase 1.* |
+| Ship class | `class.` | Based-on class, role, mission parameters, lead ship, features, STA block. *Added in Phase 1.* |
 | Ruling | `ruling.` | Arcadia's adjudication: subjects, conflict, decision, required `change` for adapt, reasons, the AI suggestion, date, and which source revisions to watch. |
 
-References to types that get schemas later (org, region, planet, station, class, era, timeline, chapter, session, tech, phenomenon, language...) are allowed now as **stubs**: the validator warns but doesn't fail. They become errors once that type has a schema.
+References to types that get schemas later (region, planet, station, era, timeline, session, tech, phenomenon, language...) are allowed now as **stubs**: the validator warns but doesn't fail. They become errors once that type has a schema.
 
 ## Source handling
 

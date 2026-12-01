@@ -1,0 +1,37 @@
+id: person.connor
+type: person
+title: Connor
+summary: Shenzhou ensign blown into space at the Binary Stars in canon.
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-the-vulcan-hello
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Connor
+  species:
+  - species.human
+  died:
+    year: 2256
+    note: Prime only
+facts:
+- id: survives
+  claim: 'Pulled out alive by the Crete''s mass-recovery locks: a deliberate divergence.'
+  field: /died
+  value: null
+  tags:
+    status: adapted
+    sources:
+    - source: source.doc-carrington-alan-abilities
+      section: The liminal state
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+    ruling: ruling.connor-survives

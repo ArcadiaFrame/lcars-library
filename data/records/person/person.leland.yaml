@@ -1,0 +1,30 @@
+id: person.leland
+type: person
+title: Leland
+summary: Starfleet Intelligence; later Section 31's director.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Term 5 plan
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Leland
+  species:
+  - species.human
+facts:
+- id: chip
+  claim: 'As Cmdr. Leland he leaves Alan a data chip: a standing favor that doesn''t expire. Alan calls it in for
+    the Red Angel.'
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-threads-and-contacts
+    continuity:
+    - omega-001

@@ -1,0 +1,19 @@
+id: person.t-pring
+type: person
+title: T'Pring
+summary: Spock's betrothed in canon.
+tags:
+  status: canon
+  sources:
+  - source: source.tos-amok-time
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: T'Pring
+  species:
+  - species.vulcan

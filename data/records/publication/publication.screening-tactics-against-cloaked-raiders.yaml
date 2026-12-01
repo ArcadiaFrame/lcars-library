@@ -1,0 +1,25 @@
+id: publication.screening-tactics-against-cloaked-raiders
+type: publication
+title: Screening Tactics Against Cloaked Raiders
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-klingon-war-record
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.james-t-kirk
+  kind: protocol
+  published:
+    year: 2256
+    approximate: true
+    note: 2256-2257
+  occasion: The Farragut; Spock's detection work by letter
+  availability: partly-classified
+  advances: Grankite case
+notes: Working title [Proposed]; venue is a placeholder.

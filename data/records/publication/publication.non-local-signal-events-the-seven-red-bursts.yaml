@@ -1,0 +1,23 @@
+id: publication.non-local-signal-events-the-seven-red-bursts
+type: publication
+title: 'Non-Local Signal Events: The Seven Red Bursts'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-klingon-war-record
+    section: '2'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.spock
+  kind: report
+  published:
+    year: 2257
+  occasion: The red bursts
+  availability: classified
+  advances: Temporal Investigations; the Red Angel
+notes: Working title [Proposed]; venue is a placeholder.

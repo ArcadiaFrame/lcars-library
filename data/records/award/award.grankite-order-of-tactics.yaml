@@ -1,0 +1,30 @@
+id: award.grankite-order-of-tactics
+type: award
+title: Grankite Order of Tactics (Class of Excellence)
+tags:
+  status: canon
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: order
+  awarded_by: org.starfleet
+  recipients:
+  - person: person.james-t-kirk
+facts:
+- id: carrington
+  claim: Earned through his Klingon War tactical analyses and anti-cloak screening tactics.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '3'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

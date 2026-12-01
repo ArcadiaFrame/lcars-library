@@ -101,45 +101,77 @@
           }
         },
         "sta": {
+          "$ref": "../common/sta-attributes.schema.json#/$defs/ship_block"
+        },
+        "complement": {
           "type": "object",
           "properties": {
-            "edition": {
-              "$ref": "../common/sta-attributes.schema.json#/$defs/edition"
-            },
-            "scale": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 8
-            },
-            "service_entry_year": {
+            "total": {
               "type": "integer"
             },
-            "systems": {
-              "$ref": "../common/sta-attributes.schema.json#/$defs/system_block"
+            "officers": {
+              "type": "integer"
             },
-            "departments": {
-              "$ref": "../common/sta-attributes.schema.json#/$defs/department_block"
+            "trainees": {
+              "type": "integer"
             },
-            "traits": {
-              "type": "array",
-              "items": {
+            "enlisted": {
+              "type": "integer"
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "small_craft": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer"
+              },
+              "kind": {
                 "type": "string"
               }
             },
-            "talents": {
-              "type": "array",
-              "items": {
-                "$ref": "../common/sta-attributes.schema.json#/$defs/named_rule"
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ]
+          }
+        },
+        "layout": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "service": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "what": {
+                "type": "string"
+              },
+              "date_range": {
+                "$ref": "../common/date-range.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
               }
             },
-            "source": {
-              "$ref": "../common/source-ref.schema.json"
-            }
+            "additionalProperties": false,
+            "required": [
+              "what"
+            ]
           },
-          "additionalProperties": false,
-          "required": [
-            "edition"
-          ]
+          "description": "Commissioning, service periods, retirement; tag per continuity where they differ."
         }
       },
       "additionalProperties": false,

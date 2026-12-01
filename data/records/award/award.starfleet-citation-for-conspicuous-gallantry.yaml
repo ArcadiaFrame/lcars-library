@@ -3,13 +3,28 @@ type: award
 title: Starfleet Citation for Conspicuous Gallantry
 tags:
   status: canon
-  sources: [{ source: source.tos-court-martial }]
-  continuity: [prime, omega-001]
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   kind: citation
   awarded_by: org.starfleet
   recipients:
-    - person: person.james-t-kirk
-      tags: { sources: [{ source: source.tos-court-martial, note: Listed in Kirk's service record. }] }
+  - person: person.james-t-kirk
+facts:
+- id: carrington
+  claim: Could come from a Crete rescue or the Farragut.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '3'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

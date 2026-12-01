@@ -1,0 +1,26 @@
+id: publication.non-lexical-languages-music-scent-and-pulsation-as-grammar
+type: publication
+title: 'Non-Lexical Languages: Music, Scent and Pulsation as Grammar'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-rada-uhura-correspondence
+    section: '4'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.nyota-uhura
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2259
+    approximate: true
+    note: 2259-2260
+  occasion: Correspondence
+  availability: published
+  advances: Language beyond words
+notes: Working title [Proposed]; venue is a placeholder.

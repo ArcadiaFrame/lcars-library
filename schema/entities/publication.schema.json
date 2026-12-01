@@ -34,7 +34,14 @@
             "report",
             "thesis",
             "lecture",
-            "other"
+            "other",
+            "case-report",
+            "after-action",
+            "protocol",
+            "essay",
+            "field-notes",
+            "textbook",
+            "compendium"
           ]
         },
         "field": {
@@ -69,6 +76,29 @@
           "required": [
             "summary"
           ]
+        },
+        "availability": {
+          "enum": [
+            "published",
+            "academy",
+            "internal",
+            "restricted",
+            "limited",
+            "sealed",
+            "classified",
+            "partly-classified",
+            "public-with-sealed-annex",
+            "unpublished",
+            "undecided"
+          ],
+          "description": "In-universe availability. Not the same as tag 5 (who at the table may see the record)."
+        },
+        "occasion": {
+          "type": "string",
+          "description": "Mission or event that produced it."
+        },
+        "advances": {
+          "type": "string"
         }
       },
       "additionalProperties": false,

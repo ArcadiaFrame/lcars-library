@@ -1,0 +1,32 @@
+id: person.sam-kirk
+type: person
+title: Sam Kirk
+summary: Jim's brother.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Long-arc decisions
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Sam
+    family: Kirk
+    full: Sam Kirk
+  species:
+  - species.human
+facts:
+- id: lives
+  claim: Does not die on Deneva; ends up back on Earth (Iowa or the Daystrom Institute).
+  tags:
+    status: adapted
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+    ruling: ruling.sam-kirk-lives

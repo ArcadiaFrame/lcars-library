@@ -1,0 +1,27 @@
+id: event.carrington-storm-2026
+type: event
+title: The Carrington storm (2026)
+summary: A Carrington-class solar storm strikes Alan Rada; he is held as a pattern until 2250.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+    section: '1'
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2026
+    to:
+      year: 2026
+  visibility:
+    level: players
+data:
+  kind: arrival
+  when:
+    from:
+      year: 2026
+    to:
+      year: 2026
+  participants:
+  - who: person.alan-rada

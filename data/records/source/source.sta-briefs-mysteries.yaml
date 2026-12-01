@@ -1,0 +1,21 @@
+id: source.sta-briefs-mysteries
+type: source
+title: 'STA Mission Briefs: Mysteries'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.sta-briefs-mysteries
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: sta-book
+  work_title: 'STA Mission Briefs: Mysteries'
+  abbrev: MY
+  publisher: Modiphius Entertainment
+  handling: group-private
+  default_status: apocrypha
+notes: In Arcadia's library (reference/sta-library-index.md). Page numbers there are PDF pages, a few above the
+  printed ones.

@@ -1,0 +1,21 @@
+id: source.doc-vulcan-conlang-docs-dictionary-romulan
+type: source
+title: 'Doc: vulcan-conlang/docs/dictionary-romulan.md'
+summary: Romulan dictionary (Romulan-only words)
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-vulcan-conlang-docs-dictionary-romulan
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Romulan dictionary (Romulan-only words)
+  path: archive/st-fanfiction/vulcan-conlang/docs/dictionary-romulan.md
+  handling: own-work
+  default_status: carrington
+  authority: 4
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

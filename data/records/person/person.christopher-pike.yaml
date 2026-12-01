@@ -1,0 +1,48 @@
+id: person.christopher-pike
+type: person
+title: Christopher Pike
+summary: Captain of the Enterprise before Kirk.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Christopher
+    family: Pike
+    full: Christopher Pike
+  species:
+  - species.human
+facts:
+- id: graduation
+  claim: Gives the address at the class of 2254's graduation (Ch50).
+  tags:
+    status: carrington
+    sources:
+    - source: source.carrington-ch-50
+    continuity:
+    - omega-001
+- id: saved-2266
+  claim: 'Saved in 2266: maimed, not completely disabled.'
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 4
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: boreth
+  claim: Takes the time crystal on Boreth (stays canon in Carrington).
+  tags:
+    status: canon
+    sources:
+    - source: source.doc-carrington-threads-and-contacts
+      section: Long-arc decisions

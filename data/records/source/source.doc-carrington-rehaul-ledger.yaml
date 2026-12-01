@@ -1,0 +1,22 @@
+id: source.doc-carrington-rehaul-ledger
+type: source
+title: 'Doc: carrington/rehaul-ledger.md'
+summary: 'Dec 1: master tracker of every planned change, seed, standing rule and background thread'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-rehaul-ledger
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Star Trek: Carrington — rehaul ledger'
+  path: archive/st-fanfiction/carrington/rehaul-ledger.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-12-01'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

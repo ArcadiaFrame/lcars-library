@@ -1,0 +1,22 @@
+id: source.sta-23rd-century-campaign-guide
+type: source
+title: 'Star Trek Adventures: The 23rd Century Campaign Guide'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.sta-23rd-century-campaign-guide
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: sta-book
+  work_title: 'Star Trek Adventures: The 23rd Century Campaign Guide'
+  abbrev: 23rd
+  publisher: Modiphius Entertainment
+  edition: 2e
+  handling: group-private
+  default_status: apocrypha
+notes: In Arcadia's library (reference/sta-library-index.md). Page numbers there are PDF pages, a few above the
+  printed ones.

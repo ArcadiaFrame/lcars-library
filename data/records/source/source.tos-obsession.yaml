@@ -1,0 +1,22 @@
+id: source.tos-obsession
+type: source
+title: '"Obsession"'
+tags:
+  status: canon
+  sources:
+  - source: source.tos-obsession
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: episode
+  work_title: Obsession
+  abbrev: TOS
+  season: 2
+  released: '1967-12-15'
+  handling: citation-only
+  default_status: canon
+  number: 13
+notes: '[Guess] episode numbers and air dates from general knowledge.'

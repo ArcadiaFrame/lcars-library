@@ -1,0 +1,22 @@
+id: source.doc-sta-oracle-next-session-plan
+type: source
+title: 'Doc: sta-oracle/NEXT-SESSION-PLAN.md'
+summary: Oracle next-session plan (Nov 26)
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-sta-oracle-next-session-plan
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'STA GM Oracle: next session plan (updated 2026-11-26)'
+  path: archive/st-fanfiction/sta-oracle/NEXT-SESSION-PLAN.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+  doc_date: '2026-11-26'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

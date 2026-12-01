@@ -4,21 +4,49 @@ title: USS Enterprise (NCC-1701)
 summary: Constitution-class starship.
 tags:
   status: canon
-  sources: [{ source: source.memory-alpha-uss-enterprise-ncc-1701 }]
-  continuity: [prime, omega-001]
+  sources:
+  - source: source.memory-alpha-uss-enterprise-ncc-1701
+  continuity:
+  - prime
+  - omega-001
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   name: Enterprise
   prefix: USS
   registry: NCC-1701
   class: class.constitution
   operator: org.starfleet
-  launched: { year: 2245 }
+  launched:
+    year: 2245
   commanding_officers:
-    - person: person.james-t-kirk
-      date_range: { from: { year: 2265, approximate: true } }
+  - person: person.christopher-pike
+    date_range:
+      to:
+        year: 2265
+        approximate: true
+  - person: person.james-t-kirk
+    date_range:
+      from:
+        year: 2265
+        approximate: true
   sta:
     edition: 1e
     scale: 4
-    source: { source: source.sta-core-rulebook-1e, note: "[Guess] scale from memory; systems and departments to fill from the book" }
+    source:
+      source: source.sta-core-rulebook-1e
+      note: '[Guess] scale from memory; systems and departments to fill from the book'
+facts:
+- id: interrupted
+  claim: Ordered to stay out of the Klingon War; a catastrophic systems failure after the red bursts cuts the five-year
+    mission short.
+  tags:
+    status: canon
+    sources:
+    - source: source.dsc-season-2
+    date_range:
+      from:
+        year: 2257
+      to:
+        year: 2257

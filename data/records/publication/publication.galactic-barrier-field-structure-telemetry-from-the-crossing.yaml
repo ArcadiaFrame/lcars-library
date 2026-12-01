@@ -1,0 +1,25 @@
+id: publication.galactic-barrier-field-structure-telemetry-from-the-crossing
+type: publication
+title: 'Galactic Barrier Field Structure: Telemetry from the Crossing'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.spock
+  - person.alan-rada
+  - person.james-t-kirk
+  kind: paper
+  published:
+    year: 2265
+  occasion: The barrier
+  availability: partly-classified
+  advances: Barrier theory (harmonic entrainment)
+notes: Working title [Proposed]; venue is a placeholder.

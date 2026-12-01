@@ -1,0 +1,24 @@
+id: publication.a-graded-clinical-scale-of-esper-sensitive-reactions
+type: publication
+title: A Graded Clinical Scale of Esper-Sensitive Reactions
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.leonard-mccoy
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2265
+  occasion: The barrier series
+  availability: published
+  advances: The esper reaction table
+notes: Working title [Proposed]; venue is a placeholder.

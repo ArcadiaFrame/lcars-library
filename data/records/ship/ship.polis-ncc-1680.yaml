@@ -1,0 +1,22 @@
+id: ship.polis-ncc-1680
+type: ship
+title: USS Polis (NCC-1680)
+summary: Proposed lead ship of the Polis class. Name and registry are Arcadia's open choice.
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-crete-manifest
+    section: Open choices
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  name: Polis
+  prefix: USS
+  registry: NCC-1680
+  class: class.polis
+  launched:
+    year: 2251
+    approximate: true

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/organization.schema.json",
+  "title": "Organization",
+  "description": "Starfleet, divisions, agencies, Houses, institutes.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "organization"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^org\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "government",
+            "military",
+            "agency",
+            "division",
+            "school",
+            "institute",
+            "house",
+            "company",
+            "criminal",
+            "religious",
+            "other"
+          ]
+        },
+        "parent": {
+          "type": "object",
+          "properties": {
+            "org": {
+              "$ref": "../common/id.schema.json"
+            },
+            "date_range": {
+              "$ref": "../common/date-range.schema.json"
+            },
+            "tags": {
+              "$ref": "../common/tags.schema.json#/$defs/partial"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "org"
+          ]
+        },
+        "founded": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "dissolved": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "headquarters": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "leaders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "person": {
+                "$ref": "../common/id.schema.json"
+              },
+              "role": {
+                "type": "string"
+              },
+              "date_range": {
+                "$ref": "../common/date-range.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "person"
+            ]
+          }
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "what": {
+                "type": "string"
+              },
+              "date_range": {
+                "$ref": "../common/date-range.schema.json"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "what"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

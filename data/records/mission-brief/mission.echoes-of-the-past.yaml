@@ -1,0 +1,29 @@
+id: mission.echoes-of-the-past
+type: mission-brief
+title: Echoes of the Past
+summary: Crete reserve mission.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: gm
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: Combat-heavy boarding by an Earth-Romulan War relic.
+  fit: Combat-heavy boarding by an Earth-Romulan War relic.
+  ship: ship.crete-ncc-1692
+  status: reserve
+  book:
+    source: source.sta-briefs-first-contacts
+    note: Page in reference/sta-library-index.md.

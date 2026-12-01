@@ -1,0 +1,21 @@
+id: source.dsc-season-2
+type: source
+title: 'Star Trek: Discovery, season 2'
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-season-2
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: episode
+  work_title: 'Star Trek: Discovery, season 2'
+  abbrev: DSC
+  season: 2
+  released: '2019'
+  handling: citation-only
+  default_status: canon
+notes: '[Guess] episode numbers and air dates from general knowledge.'

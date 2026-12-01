@@ -1,0 +1,30 @@
+id: award.prantares-ribbon-of-commendation
+type: award
+title: Prantares Ribbon of Commendation
+tags:
+  status: canon
+  sources:
+  - source: source.tos-court-martial
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: ribbon
+  awarded_by: org.starfleet
+  recipients:
+  - person: person.james-t-kirk
+facts:
+- id: carrington
+  claim: Earned for the rescue-under-fire doctrine from the Crete years.
+  tags:
+    status: proposed
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '3'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

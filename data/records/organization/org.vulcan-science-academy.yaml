@@ -1,0 +1,16 @@
+id: org.vulcan-science-academy
+type: organization
+title: Vulcan Science Academy
+summary: Vulcan's premier scientific institution.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: institute

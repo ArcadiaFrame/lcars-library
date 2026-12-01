@@ -1,0 +1,21 @@
+id: source.doc-reference-xenology-ledger-2026-11-18
+type: source
+title: 'Doc: reference/xenology-ledger-2026-11-18.md'
+summary: Locked xenology decisions (TEMP/REP/AND/CRISIS/HEAL/GEN/GEO/LANG) and conflict report
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-xenology-ledger-2026-11-18
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Xenology decision ledger and conflict report (18 Nov 2026)
+  path: archive/st-fanfiction/reference/xenology-ledger-2026-11-18.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

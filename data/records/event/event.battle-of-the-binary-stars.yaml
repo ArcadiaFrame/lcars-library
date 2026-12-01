@@ -1,0 +1,51 @@
+id: event.battle-of-the-binary-stars
+type: event
+title: Battle of the Binary Stars (May 2256)
+summary: The Klingon War begins.
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-the-vulcan-hello
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2256
+      month: 5
+    to:
+      year: 2256
+      month: 5
+  visibility:
+    level: players
+data:
+  kind: battle
+  when:
+    from:
+      year: 2256
+      month: 5
+    to:
+      year: 2256
+      month: 5
+facts:
+- id: crete-at-the-battle
+  claim: Alan is at the Crete's conn in full t'sai-vel, plotting mass-recovery transporter locks; Jim is on shore
+    leave and gets back just after.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-reference-klingon-war-record
+      section: '1'
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: connor
+  claim: Ensign Connor is pulled out alive.
+  tags:
+    status: adapted
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+    ruling: ruling.connor-survives

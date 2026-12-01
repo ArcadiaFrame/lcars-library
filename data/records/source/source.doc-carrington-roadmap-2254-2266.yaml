@@ -1,0 +1,21 @@
+id: source.doc-carrington-roadmap-2254-2266
+type: source
+title: 'Doc: carrington/roadmap-2254-2266.md'
+summary: Roadmap from graduation to 2266, phases and missions
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Star Trek: Carrington: Roadmap, Graduation to 2266'
+  path: archive/st-fanfiction/carrington/roadmap-2254-2266.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

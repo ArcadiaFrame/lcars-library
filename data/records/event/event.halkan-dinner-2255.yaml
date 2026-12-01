@@ -1,0 +1,36 @@
+id: event.halkan-dinner-2255
+type: event
+title: The Halkan Council dinner (2255)
+summary: Second contact with the Halkans aboard the Crete; the Orion and Klingon offers turn out to be the Gilded
+  Hold's. The Halkans sell to no one and invite the Federation back.
+tags:
+  status: carrington
+  sources:
+  - source: source.carrington-ch-56
+  - source: source.carrington-ch-57
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2255
+    to:
+      year: 2255
+  visibility:
+    level: players
+data:
+  kind: diplomatic
+  when:
+    from:
+      year: 2255
+    to:
+      year: 2255
+  participants:
+  - who: ship.crete-ncc-1692
+  - who: person.kel-th-zoral
+  - who: person.james-t-kirk
+  - who: person.alan-rada
+  depicted_in:
+  - source.carrington-ch-56
+  - source.carrington-ch-57

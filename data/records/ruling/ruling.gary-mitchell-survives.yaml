@@ -1,23 +1,29 @@
 id: ruling.gary-mitchell-survives
 type: ruling
-title: "Ruling: Gary Mitchell survives in Carrington"
-placeholder: true
+title: 'Ruling: Gary Mitchell survives in Carrington'
 tags:
   status: carrington
-  sources: [{ source: source.chat-2026-12-01-phase-0 }]
-  continuity: [omega-001]
+  sources:
+  - source: source.doc-carrington-arc-2265-barrier-esper
+    section: '1'
+  continuity:
+  - omega-001
   date_range: {}
-  visibility: { level: gm }
+  visibility:
+    level: gm
 data:
   subjects:
-    - person.gary-mitchell#survives-delta-vega
-    - event.carrington-mitchell-survives
-  conflict: Canon kills Mitchell on Delta Vega; Carrington needs him alive.
+  - person.gary-mitchell#survives-delta-vega
+  - person.gary-mitchell
+  - event.carrington-mitchell-survives
+  conflict: Canon kills Mitchell on Delta Vega in 2265.
   decision: adapt
-  change: Gary is saved instead of killed.
   reasons:
-    - "[Placeholder] Arcadia's reasoning goes here. The outline names this as the example of an Adapted ruling."
+  - Gary is saved and reversed, with lasting effects, and goes to the Daystrom Institute as a researcher rather
+    than only a patient.
+  - The 2265 esper research (McCoy and Rada) bridges to the G1 arc; Gary is a contributor to it.
   ruled_by: Arcadia
-  ruled_on: "2026-12-01"   # [Guess] date of the outline, not of the real ruling
+  ruled_on: '2026-11-30'
   watch:
-    - { source: source.memory-alpha-gary-mitchell, revision_id: null }
+  - source: source.memory-alpha-gary-mitchell
+  change: Gary is not killed. How Kirk brings him back is still open.

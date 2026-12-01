@@ -1,0 +1,40 @@
+id: event.klingon-war
+type: event
+title: The Federation-Klingon War (2256-57)
+summary: War from the Binary Stars to early 2257.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-reference-klingon-war-record
+    section: '1'
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2256
+      month: 5
+    to:
+      year: 2257
+      note: early 2257
+  visibility:
+    level: players
+data:
+  kind: war
+  when:
+    from:
+      year: 2256
+      month: 5
+    to:
+      year: 2257
+      note: early 2257
+facts:
+- id: crete-on-the-line
+  claim: The Crete and her sisters go from teaching and support to triage and mass rescue on the line; the rotation
+    model ends a couple of months in.
+  tags:
+    status: carrington
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

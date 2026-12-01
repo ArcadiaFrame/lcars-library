@@ -1,0 +1,59 @@
+id: person.abernathy
+type: person
+title: Abernathy
+summary: Chief Petty Officer, flight deck chief, USS Crete (2254).
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Abernathy
+  species:
+  - species.human
+  origin: Invented for Carrington.
+  service_record:
+  - rank: Chief Petty Officer
+    post: Flight deck chief
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supporting
+    attributes:
+      control: 10
+      daring: 9
+      fitness: 9
+      insight: 10
+      presence: 8
+      reason: 7
+    disciplines:
+      command: 3
+      conn: 4
+      engineering: 2
+      security: 2
+      science: 1
+      medicine: 1
+    focuses:
+    - Shuttle Operations
+    - Training Recruits
+    - Flight Safety
+    traits:
+    - Human
+    - Crete Plank-Owner
+    notes:
+    - Served on the 2252 cadet cruise (Term 4).
+    - 'His note on Alan''s file: ''Put him at a conn.'''
+    source:
+      source: source.doc-carrington-crete-manifest

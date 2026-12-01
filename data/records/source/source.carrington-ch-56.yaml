@@ -1,0 +1,20 @@
+id: source.carrington-ch-56
+type: source
+title: 'Carrington, Chapter 56: Place Settings'
+tags:
+  status: carrington
+  sources:
+  - source: source.carrington-ch-56
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: carrington-chapter
+  work_title: 'Star Trek: Carrington'
+  number: 56
+  handling: own-work
+  default_status: carrington
+  authority: 1
+notes: Chapter prose is not in the repo yet (being rehauled). Cite by number; the ledgers already do.

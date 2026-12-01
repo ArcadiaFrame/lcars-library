@@ -1,0 +1,183 @@
+id: ship.crete-ncc-1692
+type: ship
+title: USS Crete (NCC-1692)
+summary: Polis-class teaching ship. Alan, Jim, Gary, Kel and McCoy serve aboard as ensigns from 2254.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name: Crete
+  prefix: USS
+  registry: NCC-1692
+  class: class.polis
+  operator: org.starfleet
+  launched:
+    year: 2252
+    note: commissioned
+  role: 'Teaching vessel: second contact and emergency response. Captains and ensigns rotate.'
+  complement:
+    total: 320
+    officers: 38
+    trainees: 110
+    enlisted: 170
+    note: About; trainees are ensigns and senior cadets on two-year rotations.
+  small_craft:
+  - name: Class F shuttlecraft
+    count: 10
+  - name: Asclepius
+    kind: medical shuttle
+  - name: Hygeia
+    kind: medical shuttle
+  - name: Cargo/rescue work pod
+    count: 4
+  layout: Single large hull on the Nimitz pattern; four nacelles; 80-bed hospital deck; Crisis Coordination Center
+    in the old flag bridge; three transporter rooms plus crisis transporter bays.
+  fate:
+    what: Damaged and retired at the end of the Red Angel.
+    date:
+      year: 2257
+      note: late 2257
+    tags:
+      status: carrington
+      sources:
+      - source: source.doc-carrington-roadmap-2254-2266
+        section: Phase 3
+      visibility:
+        level: gm
+  service:
+  - what: Term 4 cadet cruise (shakedown with a cadet contingent).
+    date_range:
+      from:
+        year: 2252
+      to:
+        year: 2252
+    tags:
+      sources:
+      - source: source.doc-carrington-threads-and-contacts
+        section: The USS Crete's role
+  - what: Teaching ship for the class of 2254; Halloran rotating CO 2254-55.
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2256
+  - what: Triage and mass rescue on the line in the Klingon War.
+    date_range:
+      from:
+        year: 2256
+      to:
+        year: 2257
+    tags:
+      sources:
+      - source: source.doc-carrington-reference-klingon-war-record
+        section: '1'
+      visibility:
+        level: gm
+  - what: Crewed 2254-2264, then the Pierce (campaign bible).
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2264
+    tags:
+      sources:
+      - source: source.doc-carrington-roadmap-2254-2266
+        section: Continuity flag
+      continuity:
+      - polis-legacy
+      visibility:
+        level: gm
+  commanding_officers:
+  - person: person.imani-okonjo
+    date_range:
+      from:
+        year: 2252
+      to:
+        year: 2252
+    tags:
+      sources:
+      - source: source.doc-carrington-threads-and-contacts
+        section: The USS Crete's role
+  - person: person.maeve-halloran
+    date_range:
+      from:
+        year: 2254
+      to:
+        year: 2255
+  sta:
+    edition: 2e
+    scale: 4
+    mission_profile: Crisis and Emergency Response
+    service_record: Teaching Vessel (homebrew)
+    systems:
+      communications: 9
+      computers: 7
+      engines: 7
+      sensors: 8
+      structure: 8
+      weapons: 5
+    departments:
+      command: 3
+      conn: 2
+      engineering: 1
+      security: 2
+      science: 4
+      medicine: 3
+    resistance: 3
+    shields: 14
+    crew_support: 5
+    weapons:
+    - name: Phaser Banks
+      kind: Energy
+    - name: Tractor Beam
+      kind: Strength 4
+      note: Rescue-rated
+    traits:
+    - Federation Starship
+    - Polis Class (modified Nimitz)
+    - Teaching Vessel
+    - Rotating Command
+    - Built for Second Contact
+    talents:
+    - name: Improved Warp Drive
+    - name: Extensive Shuttlebays
+      source:
+        source: source.sta-core-rulebook-2e
+        page: 223
+    - name: Advanced Sickbay
+      source:
+        source: source.sta-core-rulebook-2e
+        page: 218
+    - name: Modular Laboratories
+      source:
+        source: source.sta-core-rulebook-2e
+        page: 224
+    special_rules:
+    - name: Cargo/Crisis Transporter Bays (homebrew)
+      summary: One transporter task through the crisis bays moves up to Scale x 10 people; complications can cause
+        pattern stress.
+    - name: Augmented Deflector Array
+      summary: Once per scene, -1 Difficulty when the ship assists sweeping a disaster zone, finding survivors or
+        pushing through a debris or particle field.
+    - name: School of Hard Knocks (homebrew)
+      summary: Crew Support +1; GM may spend 1 Threat to raise an assisting ensign's complication range. May become
+        Hope Ship at the 2256 milestone.
+    source:
+      source: source.doc-carrington-crete-manifest
+      section: The ship
+facts:
+- id: hope-ship
+  claim: Whether Hope Ship replaces Teaching Vessel at the 2256 war milestone.
+  tags:
+    status: open
+    visibility:
+      level: gm
+relations:
+- type: instance-of
+  target: class.polis

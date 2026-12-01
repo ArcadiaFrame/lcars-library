@@ -1,0 +1,26 @@
+id: publication.quantum-entangled-binaries-and-multi-reality-phase-displacem
+type: publication
+title: Quantum-Entangled Binaries and Multi-Reality Phase Displacement at a Single Spatial Point
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.spock
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2258
+    approximate: true
+    note: 2258-2264
+  occasion: Kaleidoscope
+  availability: public-with-sealed-annex
+  advances: Phase variance; inter-universal crossing
+notes: Working title [Proposed]; venue is a placeholder.

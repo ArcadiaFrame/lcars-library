@@ -1,0 +1,29 @@
+id: event.tycho-iv-2257
+type: event
+title: Tycho IV (2257)
+summary: A dikironium cloud creature kills about half the Farragut's crew, Captain Garrovick included.
+tags:
+  status: canon
+  sources:
+  - source: source.tos-obsession
+  continuity:
+  - prime
+  - omega-001
+  date_range:
+    from:
+      year: 2257
+    to:
+      year: 2257
+  visibility:
+    level: players
+data:
+  kind: disaster
+  when:
+    from:
+      year: 2257
+    to:
+      year: 2257
+  participants:
+  - who: ship.farragut
+  - who: person.garrovick
+  - who: person.james-t-kirk

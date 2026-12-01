@@ -1,0 +1,16 @@
+id: org.starfleet
+type: organization
+title: Starfleet
+summary: The Federation's deep-space exploration, defense and diplomatic service.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-02-guides-carrington-canon
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: military

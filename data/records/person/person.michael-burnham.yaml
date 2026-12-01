@@ -1,0 +1,33 @@
+id: person.michael-burnham
+type: person
+title: Michael Burnham
+summary: Spock's adoptive sister.
+tags:
+  status: canon
+  sources:
+  - source: source.dsc-season-2
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Michael
+    family: Burnham
+    full: Michael Burnham
+  species:
+  - species.human
+facts:
+- id: red-angel
+  claim: Wary of Alan's bond with Spock and fascinated by his biology during the Red Angel.
+  tags:
+    status: carrington
+    sources:
+    - source: source.doc-carrington-roadmap-2254-2266
+      section: Phase 3
+    continuity:
+    - omega-001
+    visibility:
+      level: gm

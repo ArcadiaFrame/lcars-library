@@ -1,0 +1,27 @@
+id: theory.barrier-epigenetic-trigger
+type: theory
+title: 'Barrier theory 4: an epigenetic trigger'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-esper-studies-and-barrier
+    section: '2.2'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  statement: 'Biologically, all routes end the same way: the barrier switches on latent template sequences at once.'
+  lifecycle: proposed
+  checks:
+    canon_fit:
+      result: untested
+      note: Theories can combine; which leads is open.
+    costs_and_limits:
+      result: untested
+      note: Not assessed in the source doc.
+  history:
+  - date_real: '2026-11-30'
+    lifecycle: proposed
+    note: Migrated from the Nov 30 reference doc.

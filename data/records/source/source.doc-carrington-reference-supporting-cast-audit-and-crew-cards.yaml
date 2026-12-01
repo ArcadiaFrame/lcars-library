@@ -1,0 +1,23 @@
+id: source.doc-carrington-reference-supporting-cast-audit-and-crew-cards
+type: source
+title: 'Doc: carrington/reference/supporting-cast-audit-and-crew-cards.md'
+summary: Supporting cast audit and crew cards (Crete, SNW Enterprise, Discovery)
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-reference-supporting-cast-audit-and-crew-cards
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington: supporting cast audit and crew cards (Crete, SNW *Enterprise*, *Discovery*
+    for the Red Angel)'
+  path: archive/st-fanfiction/carrington/reference/supporting-cast-audit-and-crew-cards.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+  doc_date: '2026-11-18'
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

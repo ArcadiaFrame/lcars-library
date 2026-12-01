@@ -1,0 +1,21 @@
+id: source.doc-reference-sta-shackleton-expanse
+type: source
+title: 'Doc: reference/sta-shackleton-expanse.md'
+summary: Paraphrased summary of the Shackleton Expanse Campaign Guide (partial)
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-reference-sta-shackleton-expanse
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: Star Trek Adventures — Shackleton Expanse Reference
+  path: archive/st-fanfiction/reference/sta-shackleton-expanse.md
+  handling: own-work
+  default_status: proposed
+  authority: 3
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

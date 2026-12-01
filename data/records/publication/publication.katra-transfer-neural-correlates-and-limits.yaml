@@ -1,0 +1,26 @@
+id: publication.katra-transfer-neural-correlates-and-limits
+type: publication
+title: 'Katra Transfer: Neural Correlates and Limits'
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '3'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.spock
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2258
+    approximate: true
+    note: 2258-2264
+  occasion: '"Gralen"'
+  availability: limited
+  advances: Pattern stages (Vulcan privacy limits it)
+notes: Working title [Proposed]; venue is a placeholder.

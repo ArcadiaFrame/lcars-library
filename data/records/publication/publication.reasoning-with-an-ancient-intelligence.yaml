@@ -1,0 +1,23 @@
+id: publication.reasoning-with-an-ancient-intelligence
+type: publication
+title: Reasoning with an Ancient Intelligence
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '6'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.alan-rada
+  kind: paper
+  published:
+    year: 2255
+  occasion: '"Runaway Brain" (optional)'
+  availability: published
+  advances: Xenolinguistics
+notes: Working title [Proposed]; venue is a placeholder.

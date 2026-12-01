@@ -1,0 +1,77 @@
+id: person.mark-piper
+type: person
+title: Mark Piper
+summary: Lieutenant Commander, chief medical officer, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Mark
+    family: Piper
+    full: Mark Piper
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Lieutenant Commander
+    post: Chief medical officer
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supervisory
+    attributes:
+      control: 10
+      daring: 8
+      fitness: 9
+      insight: 10
+      presence: 10
+      reason: 10
+    disciplines:
+      command: 3
+      conn: 1
+      engineering: 2
+      security: 2
+      science: 4
+      medicine: 4
+    values:
+    - A good doctor teaches the next one, or he's just a good doctor.
+    focuses:
+    - Emergency Medicine
+    - Triage
+    - Xenobiology
+    - Teaching
+    traits:
+    - Human
+    - Old School Physician
+    notes:
+    - Supervises McCoy's two-year residency.
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: The Enterprise's CMO in 2265, whom McCoy later replaces.
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

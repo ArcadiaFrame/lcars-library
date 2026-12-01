@@ -1,0 +1,23 @@
+id: ruling.nimitz-class-adopted
+type: ruling
+title: 'Ruling: the STA Nimitz class is the Polis spaceframe'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-crete-manifest
+    section: The ship
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  subjects:
+  - class.nimitz
+  conflict: The Nimitz class is an STA Discovery Campaign Guide design, not on screen.
+  decision: adopt
+  reasons:
+  - The Crete manifest builds the Polis class as a modified Nimitz spaceframe (DSC Campaign Guide p.123).
+  ruled_by: Arcadia
+  ruled_on: '2026-12-01'
+notes: '[Guess] that this counts as a ruling, and its date (archive export date).'

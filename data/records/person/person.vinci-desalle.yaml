@@ -1,0 +1,74 @@
+id: person.vinci-desalle
+type: person
+title: Vinci DeSalle
+summary: Lieutenant (junior grade), engineering and navigation, USS Crete (2254).
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-crete-manifest
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Vinci
+    family: DeSalle
+    full: Vinci DeSalle
+  species:
+  - species.human
+  origin: Canon name; Carrington role.
+  service_record:
+  - rank: Lieutenant (junior grade)
+    post: Engineering and navigation
+    unit: ship.crete-ncc-1692
+    date_range:
+      from:
+        year: 2254
+    tags:
+      status: carrington
+      continuity:
+      - omega-001
+  sta:
+    edition: 2e
+    character_type: supporting
+    attributes:
+      control: 9
+      daring: 10
+      fitness: 9
+      insight: 8
+      presence: 7
+      reason: 10
+    disciplines:
+      command: 1
+      conn: 3
+      engineering: 4
+      security: 2
+      science: 2
+      medicine: 1
+    focuses:
+    - Impulse Engines
+    - Navigation
+    - Damage Control
+    traits:
+    - Human
+    - Ambitious
+    notes:
+    - Brev's deputy.
+    source:
+      source: source.doc-carrington-crete-manifest
+facts:
+- id: canon-career
+  claim: Enterprise navigator and assistant chief engineer (TOS, 2267).
+  tags:
+    status: canon
+    continuity:
+    - prime
+- id: later-enterprise
+  claim: A plausible later Enterprise transfer.
+  tags:
+    status: proposed
+    visibility:
+      level: gm

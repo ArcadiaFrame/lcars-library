@@ -1,0 +1,33 @@
+id: mission.dinner-and-a-show
+type: mission-brief
+title: Dinner and a Show
+summary: Crete mission 5.
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-roadmap-2254-2266
+    section: Phase 1
+  continuity:
+  - omega-001
+  date_range:
+    from:
+      year: 2254
+    to:
+      year: 2256
+  visibility:
+    level: players
+data:
+  edition: 2e
+  origin: published
+  era: 2250s
+  synopsis: 'Reframed as a second contact: the Crete hosts the Halkan follow-up delegation.'
+  fit: 'Reframed as a second contact: the Crete hosts the Halkan follow-up delegation.'
+  threads:
+  - Lower Decks-style comedy
+  - A crewman is challenged to a duel
+  ship: ship.crete-ncc-1692
+  status: written
+  order: 5
+  book:
+    source: source.sta-briefs-first-contacts
+    note: Page in reference/sta-library-index.md.

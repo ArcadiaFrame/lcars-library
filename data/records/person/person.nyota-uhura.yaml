@@ -1,0 +1,50 @@
+id: person.nyota-uhura
+type: person
+title: Nyota Uhura
+summary: Linguistic genius; joins Pike's Enterprise as a cadet in 2259.
+tags:
+  status: canon
+  sources:
+  - source: source.doc-carrington-reference-rada-uhura-correspondence
+    section: '1'
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    given: Nyota
+    family: Uhura
+    full: Nyota Uhura
+  species:
+  - species.human
+  service_record:
+  - rank: Cadet
+    post: Rotations incl. science and comms
+    unit: ship.enterprise-ncc-1701
+    date_range:
+      from:
+        year: 2259
+facts:
+- id: carrington-path
+  claim: A civilian who loses her family; enters the Academy around 2256; joins the Enterprise as a cadet in 2259.
+  tags:
+    status: carrington
+    continuity:
+    - omega-001
+    visibility:
+      level: gm
+- id: correspondence
+  claim: 'Writes to Rada from late 2256 about his research: professional, then mentor, then friend and colleague
+    (confirmed Dec 1).'
+  tags:
+    status: carrington
+    continuity:
+    - omega-001
+    date_range:
+      from:
+        year: 2256
+    visibility:
+      level: gm

@@ -1,0 +1,28 @@
+id: publication.cross-species-battlefield-triage-protocols
+type: publication
+title: Cross-Species Battlefield Triage Protocols
+tags:
+  status: proposed
+  sources:
+  - source: source.doc-carrington-reference-scholarship-and-reputation
+    section: '5'
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  authors:
+  - person.leonard-mccoy
+  - person.alan-rada
+  - person.joseph-m-benga
+  - person.christine-chapel
+  kind: protocol
+  published:
+    year: 2256
+    approximate: true
+    note: 2256-2257
+  occasion: Triage on the line
+  availability: published
+  advances: Battlefield xenomedicine; widely cited
+notes: Working title [Proposed]; venue is a placeholder.

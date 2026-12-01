@@ -1,0 +1,21 @@
+id: source.doc-carrington-writing-rules
+type: source
+title: 'Doc: carrington/writing-rules.md'
+summary: House writing rules (length, header, log style, banned refrains, Vulcan contractions)
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-writing-rules
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  kind: project-doc
+  work_title: 'Carrington: writing rules'
+  path: archive/st-fanfiction/carrington/writing-rules.md
+  handling: own-work
+  default_status: carrington
+  authority: 2
+notes: 'generated: import_project_docs (from the Star Trek Fanfiction archive export of 2026-12-01)'

@@ -1,0 +1,27 @@
+id: ruling.spock-betrothal-dissolved
+type: ruling
+title: 'Ruling: Spock''s betrothal to T''Pring dissolved in 2254'
+tags:
+  status: carrington
+  sources:
+  - source: source.doc-carrington-threads-and-contacts
+    section: Open threads and payoff windows
+  - source: source.carrington-ch-51
+  continuity:
+  - omega-001
+  date_range: {}
+  visibility:
+    level: gm
+data:
+  subjects:
+  - person.spock#betrothal-dissolved
+  - event.betrothal-dissolved-2254
+  conflict: 'Canon: the betrothal stands until "Amok Time" (2267).'
+  decision: adapt
+  reasons:
+  - 'Arcadia''s directive after Ch49: dissolved before the Enterprise leaves, heard at the Embassy by Healer T''Mir.'
+  - Frees Stonn and T'Pring to bond.
+  ruled_by: Arcadia
+  ruled_on: '2026-12-01'
+  change: T'Mir dissolves the betrothal in 2254 (Ch51).
+notes: '[Guess] ruled_on is the archive export date; the directive is undated in the ledger.'
