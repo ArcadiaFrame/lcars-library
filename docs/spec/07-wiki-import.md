@@ -81,6 +81,21 @@ Conflicts found (step 2 of the queue):
 * **Second expand round** (Arcadia: "one more step out"): `expand --limit 75` checked the 225 most-linked pages not yet imported and kept the 56 that are entity pages in the 2150s–2270s (Robert April, T'Pol, Tucker, Saru, Tilly, Pelia, Surak, Soval, Khan, Matthew Decker, the Shenzhou, Discovery, the NX-01 and Lexington, Andoria, Ceti Alpha V, Rura Penthe, Alpha Centauri, the Romulan Star Empire, the Vulcan High Command and others). The import now holds **263 pages** (140 MA, 123 MB): 111 match records and 152 are proposals (67 people, 32 planets, 27 species, 10 ships, 8 organisations, 4 regions, 3 phenomena, 1 system). That is 1,254 candidate facts in about 6.5 MB of text, from 2 more requests. [Guess] The era heuristic lets in a few later-era pages through time-travel episodes (Bashir, the Borg Queen, the humpback whale); reject those at review.
 * Hatnote templates called "Disambiguation" no longer mark pages as disambiguation pages; only the API page property does.
 
+## Creating records from proposals (2026-12-01, Arcadia: "yes go ahead")
+
+`tools/create_from_imports.py` turns pending, unmatched imports into records. It never touches an existing record.
+
+1. **Pair the wikis.** Memory Alpha and Memory Beta pages for the same thing are paired by title or redirect (e.g. MB "Number One" → MA "Una Chin-Riley"). Before creating, every MB-only proposal was looked up on MA and every MA-only one on MB, so each record gets both sides where they exist.
+2. **Type and id.** Type comes from the MA infobox (else MB), and the id from the proposed id. `data/vocab/wiki-create-ids.yaml` overrides it where our records already used another id (Ni'Var → `planet.vulcan`, titled "Vulcan" for the era; Galactic barrier → `region.galactic-barrier`).
+3. **Status.** With an MA page: `canon`, continuity `prime, omega-001` ([Guess]: canon holds in Carrington until a ruling says otherwise). MB only: `apocrypha`, `apocrypha-general`.
+4. **Content.** `data` comes from the main page's candidate facts. Its other claims become `facts`. Memory Beta's claims become `facts` tagged `apocrypha` with their own source, so canon and apocrypha sit side by side. The importer then counts a candidate that matches one of these facts as already recorded, not as a conflict. Candidate relations are copied. Schema-required fields the wiki doesn't give are filled and noted as [Guess] in `notes` (an organisation's `kind`, a star system's placeholder star).
+5. **Close the loop.** Each import becomes `state: merged` with its `target`. Re-imports keep that state, and if the wiki page changed they set `partly-merged` with a note to check it.
+6. **`--refresh`.** After re-running the importer, re-sync created records with their imports. Links between new records (e.g. to the United Federation of Planets) only resolve once they all exist.
+
+**Result:** 118 new records: 48 people, 21 species, 8 organisations, 7 ships, 26 planets, 5 regions, 2 phenomena and 1 star system. 108 are canon and 10 are Memory Beta-only apocrypha (Vanguard-era characters such as T'Prynn and Rollin Bannock, and a few places), from 152 proposal pages plus the backfill. Three proposals were left out as later-era pages that came in through time travel: Julian Bashir, the Borg Queen and the humpback whale. New schemas `planet`, `region` and `phenomenon` were added so places have a home (spec 06 §8). All 210 imports behind the new records are merged; the 114 pending ones are the original records' own pages, waiting for a hand merge.
+
+**Conflicts left for review (13):** Spock (MB adds Starfleet Intelligence), Soval (MB adds the Coalition of Planets), and the McCoy and Vulcan wording differences. Several records don't yet list the UFP among their affiliations. Also V'Ger's classification and Sol's alias "Terran system".
+
 ## Known limits [Guess]
 
 * Infobox mapping covers person, species, ship, ship class, organization, star system and planet. Events have no infobox mapping yet (their pages import with links only).

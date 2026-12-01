@@ -33,12 +33,13 @@ PREFIX_TO_TYPE = {
     "event": "event", "mission": "mission-brief", "theory": "theory",
     "publication": "publication", "award": "award", "source": "source", "ruling": "ruling",
     "category": "category", "disambig": "disambiguation", "import": "wiki-import",
+    "planet": "planet", "region": "region", "phenomenon": "phenomenon",
 }
 # Prefixes reserved for entity types that get schemas in later phases (spec §5.1).
 # References to these may dangle for now: they become stubs, reported as warnings.
 FUTURE_PREFIXES = {
-    "family", "region", "planet", "station", "site", "registry", "era",
-    "timeline", "episode", "work", "chapter", "session", "tech", "phenomenon", "language",
+    "family", "station", "site", "registry", "era",
+    "timeline", "episode", "work", "chapter", "session", "tech", "language",
     "assignment",
 }
 ALL_PREFIXES = set(PREFIX_TO_TYPE) | FUTURE_PREFIXES

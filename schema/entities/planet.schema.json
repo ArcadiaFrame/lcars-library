@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/planet.schema.json",
+  "title": "Planet",
+  "description": "A planet, moon or planetoid. Nests in a star system and region (Kanka-style place tree, spec 06). Added for the wiki import.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "planet"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^planet\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "designations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other names and catalogue designations."
+        },
+        "system": {
+          "$ref": "../common/ref.schema.json",
+          "description": "Star system it belongs to (system.*)."
+        },
+        "located_in": {
+          "$ref": "../common/ref.schema.json",
+          "description": "Region it lies in (region.*)."
+        },
+        "location": {
+          "type": "string",
+          "description": "Location as the source words it, until the place is a record (then use located_in)."
+        },
+        "class": {
+          "type": "string",
+          "description": "Planetary classification, e.g. 'M'."
+        },
+        "kind": {
+          "enum": [
+            "planet",
+            "moon",
+            "planetoid",
+            "artificial",
+            "other"
+          ]
+        },
+        "native_species": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "affiliations": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

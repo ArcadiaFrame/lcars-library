@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/phenomenon.schema.json",
+  "title": "Phenomenon",
+  "description": "A spatial phenomenon: nebula, cloud, rift, storm, anomaly. Added for the wiki import.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "phenomenon"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^phenomenon\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "designations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other names and catalogue designations."
+        },
+        "kind": {
+          "enum": [
+            "nebula",
+            "cloud",
+            "rift",
+            "storm",
+            "anomaly",
+            "barrier",
+            "other"
+          ]
+        },
+        "located_in": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "location": {
+          "type": "string",
+          "description": "Location as the source words it, until the place is a record (then use located_in)."
+        },
+        "effects": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

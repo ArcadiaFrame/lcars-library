@@ -72,7 +72,7 @@ class _NoAliases(yaml.SafeDumper):
 
 def refine_type(pt: str, title: str) -> str:
     """Memory Alpha uses its planet sidebar for regions and phenomena too. [Guess] keyword rule."""
-    if pt in ("planet", "star-system", "unknown"):
+    if pt in ("planet", "star-system", "unknown", "region", "phenomenon"):
         if re.search(r"\b(galaxy|zone|expanse|sector|quadrant|space|territory)\b", title, re.I):
             return "region"
         if re.search(r"\b(nebula|barrier|cloud|rift|anomaly|storm|field)\b", title, re.I):
@@ -107,11 +107,17 @@ class Library:
                 continue
             for n in [r["title"], *r.get("aliases", [])]:
                 self.by_name.setdefault(self.key(n), set()).add(rid)
-            for s in r["tags"]["sources"]:
-                src = self.records.get(s["source"], {})
+            cited = [s["source"] for s in r["tags"]["sources"]]
+            cited += [s["source"] for f in r.get("facts", []) for s in f.get("tags", {}).get("sources", [])]
+            for sid in cited:
+                src = self.records.get(sid, {})
                 w = src.get("data", {}).get("wiki")
                 if w:
                     self.by_wiki.setdefault((w["site"], w["page"]), rid)
+        # An earlier import of the same page that found (or created) its record keeps that match.
+        for rid, r in self.records.items():
+            if r["type"] == "wiki-import" and r["data"].get("target") in self.records:
+                self.by_wiki.setdefault((r["data"]["site"], r["data"]["page"]), r["data"]["target"])
         # Redirect titles recorded on earlier imports resolve too.
         for rid, r in self.records.items():
             if r["type"] == "wiki-import" and r["data"].get("target"):
@@ -332,7 +338,30 @@ class Mapper:
             self.fact(k, f"{n} location: {v}.")
 
     def map_planet(self):
-        self.map_star_system()
+        n = self.page.title
+        k, v = self.get("aka", "alternate name")
+        if v:
+            self.fact(k, f"{n} is also called {v}.", "/designations", [x.strip() for x in re.split(r"[;,]", v) if x.strip()])
+        k, v = self.get("location")
+        if v:
+            self.fact(k, f"{n} location: {v}.", "/location", v)
+        k, v = self.get("class", "classification")
+        if v:
+            self.fact(k, f"{n}: class {v}.", "/class", v[:60])
+        k, v = self.get("species", "native species")
+        if v:
+            self.fact(k, f"{n} is home to {v}.", "/native_species", self.refs(k, ("species",)) or None)
+
+    def map_region(self):
+        n = self.page.title
+        k, v = self.get("aka", "alternate name")
+        if v:
+            self.fact(k, f"{n} is also called {v}.", "/designations", [x.strip() for x in re.split(r"[;,]", v) if x.strip()])
+        k, v = self.get("location")
+        if v:
+            self.fact(k, f"{n} location: {v}.", "/location", v)
+
+    map_phenomenon = map_region
 
 
 # ---------------------------------------------------------------- conflicts
@@ -371,12 +400,18 @@ def conflicts_for(lib: Library, target: str | None, facts: list[dict]) -> list[d
     for f in facts:
         if "field" not in f:
             continue
+        if any(x.get("field") == f["field"] and x.get("value") == f["value"] for x in rec.get("facts", [])):
+            continue  # already recorded as its own fact (e.g. the apocrypha value beside the canon one)
         ours = get_pointer(rec.get("data", {}), f["field"])
         if ours is not None:
             note = _differs(ours, f["value"])
             if note:
                 out.append({"field": f["field"], "ours": ours, "theirs": f["value"], "note": f"{f['id']} vs record data: {note}"})
         for x in rec.get("facts", []):
+            # Only facts from our side (Carrington, rulings, theories) count: canon vs apocrypha
+            # differences are already visible as separate wiki facts.
+            if x.get("tags", {}).get("status", rec["tags"]["status"]) in ("canon", "apocrypha"):
+                continue
             if x.get("field") == f["field"] and "value" in x and x["value"] is not None:
                 note = _differs(x["value"], f["value"])
                 if note:
@@ -438,7 +473,7 @@ def import_page(lib: Library, site: str, info: dict, target: str | None, how: st
 
     # 3. Candidate facts.
     tgt_type = lib.records[target]["type"] if target else None
-    rtype = tgt_type or page.infobox_type
+    rtype = tgt_type or (refine_type(page.infobox_type, title) if page.infobox_type else None)
     mapper = Mapper(lib, site, page, target)
     if rtype:
         mapper.run(rtype)
@@ -499,6 +534,16 @@ def import_page(lib: Library, site: str, info: dict, target: str | None, how: st
         d["conflicts"] = conf
     if is_disambig:
         d["review_notes"] = "Wiki disambiguation page: make a disambig.* record rather than merging."
+    # Re-import: keep review state. A merged import at a new revision needs another look.
+    prev = lib.records.get(imp_id)
+    if prev and prev["data"]["state"] != "pending":
+        same_rev = prev["data"]["revision_id"] == revid
+        d["state"] = prev["data"]["state"] if same_rev else "partly-merged"
+        if prev["data"].get("review_notes"):
+            d["review_notes"] = prev["data"]["review_notes"]
+        if not same_rev:
+            d["review_notes"] = (d.get("review_notes", "") + f" Re-imported at revision {revid} "
+                                 f"(was {prev['data']['revision_id']}): check what changed.").strip()
 
     if not dry:
         (WIKI_DIR / site).mkdir(parents=True, exist_ok=True)

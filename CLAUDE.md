@@ -14,3 +14,4 @@
 - After adding records, run `python tools/build_catalog.py`.
 - Wiki imports (`tools/import_wiki.py`) write only `data/wiki/`, `source.*` and `import.*` files; never let them edit entity records. Merge candidates by hand or in Phase 3. No full-wiki import without asking Arcadia. Never download wiki images.
 - Wrong wiki match? Fix `data/vocab/wiki-titles.yaml`, not the import file.
+- New records from wiki proposals come only from `tools/create_from_imports.py`, and only once Arcadia approves. Run `--refresh` after re-importing.

@@ -1,0 +1,7 @@
+# Used by tools/create_from_imports.py: wiki page title -> record id (and optional
+# "<title>#title" -> our display title) when the default would be wrong, e.g. when
+# records already point at an id, or the in-era name differs from the wiki's.
+
+"Ni'Var": planet.vulcan            # records already cite planet.vulcan; "Vulcan" in the 2250s
+"Ni'Var#title": Vulcan
+"Galactic barrier": region.galactic-barrier   # event.galactic-barrier-crossing-2265 cites this id

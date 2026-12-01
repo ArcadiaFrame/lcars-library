@@ -90,6 +90,7 @@ Imported pages never edit records directly: each one is a `wiki-import` record o
 | `data/vocab/views.yaml` | Infobox, compendium columns, filters, cards, trees per type |
 | `data/vocab/eras.yaml` | Eras and decades |
 | `tools/build_links.py` | Backlinks, categories, eras, aliases, disambiguation → `build/links.json` |
+| `schema/entities/planet.schema.json`, `region.schema.json`, `phenomenon.schema.json` | Places for the Kanka tree (planet › system › region), added with the wiki import |
 | `data/records/category/`, `data/records/disambiguation/` | Samples (placeholders) |
 
 ## Open for Arcadia

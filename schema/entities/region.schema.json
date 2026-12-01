@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/region.schema.json",
+  "title": "Region",
+  "description": "A region of space: galaxy, quadrant, territory, zone, sector or expanse. Nests by 'parent'. Added for the wiki import.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "region"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^region\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "designations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other names and catalogue designations."
+        },
+        "kind": {
+          "enum": [
+            "galaxy",
+            "quadrant",
+            "territory",
+            "zone",
+            "sector",
+            "expanse",
+            "nebula",
+            "barrier",
+            "other"
+          ]
+        },
+        "parent": {
+          "$ref": "../common/ref.schema.json",
+          "description": "The region this one lies in (region.*)."
+        },
+        "location": {
+          "type": "string",
+          "description": "Location as the source words it, until the place is a record (then use located_in)."
+        },
+        "controlled_by": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}
