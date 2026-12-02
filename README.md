@@ -15,7 +15,10 @@ python tools/validate.py --selftest   # every record valid, 13 bad records rejec
 python tools/build_tokens.py          # design/tokens.css + contrast checks
 python tools/build_catalog.py         # docs/catalog.md
 python tools/import_project_docs.py   # refresh source records after a new archive export
+python tools/build_obsidian.py --out "<vault>/LCARS Library"   # read-only Obsidian notes, one per record
 ```
+
+**Obsidian:** `tools/build_obsidian.py` writes every record as a markdown note with `[[links]]` between records (default `build/obsidian/`, git-ignored). The Carrington Codex vault keeps a generated `LCARS Library` folder; its own notes link in with `lcars_id`. Notes are never edited: change the YAML and regenerate. The script only replaces files listed in its own manifest and refuses any folder it didn't create.
 
 | Read | What |
 |---|---|
@@ -37,7 +40,7 @@ data/records/       the library itself: <type>/<id>.yaml (+ optional <id>.md art
 tests/invalid/      records that must fail validation
 design/             tokens.json (source), tokens.css (built), preview.html
 archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
-tools/              validate.py, build_tokens.py, build_catalog.py, import_project_docs.py
+tools/              validate.py, build_tokens.py, build_catalog.py, import_project_docs.py, build_obsidian.py
 ```
 
 ## What's in the library
