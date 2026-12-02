@@ -8,7 +8,7 @@ Private LCARS library computer for Star Trek Adventures and *Star Trek: Carringt
 
 - **Phase 0 (Spec):** done. Schemas validate the sample records.
 - **Wiki structure + importer:** first sample batch Dec 1, 2026 (9 records from Memory Alpha and Memory Beta, as candidate facts). See [06-wiki-structure.md](docs/spec/06-wiki-structure.md) and [07-wiki-import.md](docs/spec/07-wiki-import.md).
-- **Phase 2 (LCARS shell + Library):** first pass Dec 2, 2026: a SvelteKit app in [app/](app/README.md) over a SQLite index built from the files. See [08-library-app.md](docs/spec/08-library-app.md).
+- **Phase 2 (LCARS shell + Library):** first pass Dec 2, 2026: a SvelteKit app over a SQLite index built from the files, with a JSON API (`/api/v1`), Docker hosting and an Electron desktop app. **How to run it: [app/README.md](app/README.md).** See [08](docs/spec/08-library-app.md) and [09](docs/spec/09-api-and-clients.md).
 - **Phase 1 (Migrate):** first pass done Dec 1, 2026. Carrington facts are browsable as files: start at [docs/catalog.md](docs/catalog.md). See [05-phase-1-migration.md](docs/spec/05-phase-1-migration.md).
 
 ```sh
@@ -35,6 +35,7 @@ The tools read and write UTF-8 themselves, so on Windows `PYTHONUTF8=1` is no lo
 | [docs/spec/06-wiki-structure.md](docs/spec/06-wiki-structure.md) | Wiki + Kanka + 5e.tools structure: infoboxes, links and backlinks, categories, redirects, disambiguation, eras, compendium views |
 | [docs/spec/07-wiki-import.md](docs/spec/07-wiki-import.md) | Memory Alpha / Beta importer, licences, scope, first sample |
 | [docs/spec/08-library-app.md](docs/spec/08-library-app.md) | Phase 2 app: build step, GM/players visibility, what the Library does, data gaps |
+| [docs/spec/09-api-and-clients.md](docs/spec/09-api-and-clients.md) | API v1 as the contract for the browser, the desktop app and a later Foundry module; Docker |
 | [docs/catalog.md](docs/catalog.md) | Every record, browsable |
 
 ## Layout
@@ -52,7 +53,9 @@ design/             tokens.json (source), tokens.css (built), preview.html
 archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
 tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py, build_index.py,
                     import_project_docs.py, import_wiki.py (+ wiki/)
-app/                SvelteKit LCARS shell + Library (reads build/library.sqlite)
+app/                SvelteKit LCARS shell + Library + /api/v1 (reads build/library.sqlite)
+desktop/            Electron desktop app (local server or network server)
+Dockerfile, docker-compose.yml, docker/   home-network hosting
 ```
 
 ## What's in the library

@@ -64,20 +64,20 @@
   <div class="elbow bottom" aria-hidden="true"></div>
   <footer class="bottombar">
     {#if !prefs.viewLocked}
-      <form method="post" action="/prefs" class="ctl">
+      <form method="get" action="/prefs" data-sveltekit-reload class="ctl">
         <input type="hidden" name="back" value={back} />
         <span class="ctl-label">View</span>
         <button class="pill" name="view" value="gm" aria-pressed={prefs.view === 'gm'}>GM</button>
         <button class="pill" name="view" value="players" aria-pressed={prefs.view === 'players'}>Players</button>
       </form>
     {/if}
-    <form method="post" action="/prefs" class="ctl">
+    <form method="get" action="/prefs" data-sveltekit-reload class="ctl">
       <input type="hidden" name="back" value={back} />
       <span class="ctl-label">Style</span>
       <button class="pill" name="era" value="tng" aria-pressed={prefs.era === 'tng'}>TNG</button>
       <button class="pill" name="era" value="tos" aria-pressed={prefs.era === 'tos'}>TOS</button>
     </form>
-    <form method="post" action="/prefs" class="ctl lens">
+    <form method="get" action="/prefs" data-sveltekit-reload class="ctl lens">
       <input type="hidden" name="back" value={back} />
       <label class="ctl-label" for="lens">Read as</label>
       <select id="lens" name="lens" onchange={(e) => (e.currentTarget as HTMLSelectElement).form?.requestSubmit()}>

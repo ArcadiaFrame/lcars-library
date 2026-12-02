@@ -1,32 +1,54 @@
-# Library app (Phase 2)
+# LCARS Library: running it
 
-SvelteKit app for the LCARS shell and Library. It only reads `build/library.sqlite`, built from the record files. See [docs/spec/08-library-app.md](../docs/spec/08-library-app.md).
+Three ways to run the same Library, all reading the same index built from the record files. How they fit together, and the API: [docs/spec/09-api-and-clients.md](../docs/spec/09-api-and-clients.md). What the Library shows: [docs/spec/08-library-app.md](../docs/spec/08-library-app.md).
+
+| Way | For | Start |
+|---|---|---|
+| **Desktop app** | Your Surface: double-click, runs everything itself, or opens the homelab server | [desktop/README.md](../desktop/README.md) |
+| **Docker** | Hosting on the home network for the group (browsers, iPads, desktop app, Foundry) | below |
+| **From source** | Working on the app | below |
+
+## Docker (home network)
+
+Needs Docker with Compose. From the repo folder:
+
+```sh
+docker compose up -d --build                     # GM view on http://<server>:3000
+docker compose --profile players up -d --build   # also a players-only copy on :3001
+```
+
+* The repo is mounted read-only; nothing from it is baked into the image. After a `git pull`, the index rebuilds by itself within a minute (`REINDEX_SECONDS`).
+* Give the group **port 3001** (players-only: no GM switch, and GM-only content never leaves the server). Port 3000 shows GM content to anyone who can reach it; `LCARS_GM_BIND=127.0.0.1` keeps it on the server machine only.
+* Ports and binds: `LCARS_GM_PORT`, `LCARS_PLAYERS_PORT`, `LCARS_GM_BIND`, `LCARS_PLAYERS_BIND` (in a `.env` file next to `docker-compose.yml`, or the shell).
+* For a Foundry module on another machine, add `LCARS_CORS_ORIGINS: "http://<foundry-host>:30000"` under the service's `environment`.
+* Homelab only: never forward these ports on the router.
+
+## From source
 
 Needs Node 22.13+ (Node 26 is fine; `node:sqlite` is built in, nothing native to compile) and Python 3.12 with `pip install -r requirements.txt`.
 
 ```sh
 cd app
 npm install
-npm run index          # python ../tools/build_index.py  → ../build/library.sqlite
+npm run index          # python ../tools/build_index.py  -> ../build/library.sqlite
 npm run dev            # http://localhost:5173
+npm run build && node build/index.js            # production, PORT=3000 by default
 ```
 
-Run it for the group (homelab only):
+Windows PowerShell, players-only copy: `$env:LCARS_VIEW='players'; $env:PORT='3001'; node build/index.js`.
 
-```sh
-npm run build
-node build/index.js                              # PORT=3000 by default; HOST=127.0.0.1 to keep it on this machine
-LCARS_VIEW=players PORT=3001 node build/index.js # players-only copy: no GM switch, GM-only content never sent
-```
+## API
 
-On Windows PowerShell: `$env:LCARS_VIEW='players'; $env:PORT='3001'; node build/index.js`.
+`/api/v1` (JSON, read-only): `/api/v1/records`, `/api/v1/records/{id}`, `/api/v1/search?q=`, `/api/v1/resolve?title=`, `/api/v1/tree`, `/api/v1/vocab`. Ask for the players view with `?view=players` or the `X-LCARS-View: players` header; a players-locked server ignores both. Details in spec 09.
 
-After `git pull` or editing records: `python tools/validate.py`, then `npm run index`. The running app picks up the new index by itself.
+## Checks
 
-| Script | What |
+| Command | What |
 |---|---|
+| `python tools/build_index.py --selftest` | Builds the index, then proves the players copy holds nothing GM-only (values, facts, article blocks, and the ids of GM-only records) |
 | `npm run check` | svelte-check (types) |
-| `npm run check:players` | With the app running: fetches every page that has GM-only content as a player and fails on any leak |
-| `python tools/build_index.py --selftest` | Builds, then proves the players copy in the database holds nothing GM-only |
+| `npm run check:players` | With the app running: fetches every page and API record that has GM-only content as a player, and fails on any leak |
 
-Settings: `LIBRARY_DB` (path to the index), `LCARS_ROOT` (repo root, if not run from `app/`), `LCARS_VIEW=players`, `PORT`, `HOST`.
+## Settings
+
+`LIBRARY_DB` (index path), `LCARS_ROOT` (repo root, if not run from `app/`), `LCARS_VIEW=players`, `LCARS_CORS_ORIGINS`, `PORT`, `HOST` (`127.0.0.1` = this machine only).
