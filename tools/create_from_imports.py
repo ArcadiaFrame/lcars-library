@@ -17,6 +17,7 @@ Usage:
 """
 from __future__ import annotations
 
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import argparse
 import json
 import re
@@ -36,7 +37,7 @@ TODAY = date.today().isoformat()
 
 
 def schema_props(rtype: str) -> dict:
-    return json.loads((ROOT / "schema/entities" / f"{rtype}.schema.json").read_text())["properties"]["data"]["properties"]
+    return json.loads((ROOT / "schema/entities" / f"{rtype}.schema.json").read_text(encoding="utf-8"))["properties"]["data"]["properties"]
 
 
 def required_data(rtype: str, title: str, data: dict) -> list[str]:
@@ -108,11 +109,11 @@ def main():
     ap.add_argument("--refresh", action="store_true", help="only re-sync created records with their imports")
     args = ap.parse_args()
     exclude = {x.strip() for x in args.exclude.split("|") if x.strip()}
-    overrides = yaml.safe_load((VOCAB / "wiki-create-ids.yaml").read_text()) or {}
+    overrides = yaml.safe_load((VOCAB / "wiki-create-ids.yaml").read_text(encoding="utf-8")) or {}
 
     records, paths = {}, {}
     for f in sorted(REC.rglob("*.yaml")):
-        r = yaml.safe_load(f.read_text())
+        r = yaml.safe_load(f.read_text(encoding="utf-8"))
         records[r["id"]], paths[r["id"]] = r, f
 
     if args.refresh:
@@ -224,7 +225,7 @@ def main():
         for i in (g["ma"], g["mb"]):
             if i:
                 i["data"]["state"], i["data"]["target"] = "merged", rid
-                txt = paths[i["id"]].read_text()
+                txt = paths[i["id"]].read_text(encoding="utf-8")
                 header = "".join(l for l in txt.splitlines(True) if l.startswith("#"))
                 dump(paths[i["id"]], i, header)
 

@@ -1,0 +1,42 @@
+name: desktop
+# Builds the Windows desktop app (installer + portable .exe) on a Windows runner and
+# smoke-tests it: the packaged app builds the index, starts the Library server and
+# answers the API. Run by hand (Actions > desktop > Run workflow), on a desktop-v* tag,
+# or when desktop/ changes. Download the .exe files from the run's artifacts.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['**']
+    tags: ['desktop-v*']
+    paths: ['desktop/**', '.github/workflows/desktop.yml']
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Build the app
+        working-directory: desktop
+        run: |
+          npm ci
+          npm run dist:win
+      - name: Smoke test the packaged app
+        shell: pwsh
+        run: |
+          $exe = Join-Path $PWD "desktop/dist/win-unpacked/LCARS Library.exe"
+          $p = Start-Process -FilePath $exe -ArgumentList "--smoke","--repo","`"$PWD`"" -Wait -PassThru -RedirectStandardOutput smoke.log -RedirectStandardError smoke.err
+          Get-Content smoke.log, smoke.err | Select-String -Pattern "\[(lcars|smoke|server)\]"
+          if ($p.ExitCode -ne 0) { throw "smoke test failed ($($p.ExitCode))" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lcars-library-windows
+          path: |
+            desktop/dist/*.exe
+          retention-days: 14

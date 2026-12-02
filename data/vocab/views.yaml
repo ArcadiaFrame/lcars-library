@@ -128,3 +128,48 @@ category:
 
 disambiguation:
   note: Shown as a chooser when a search or [[link]] matches its term.
+
+# GM workspace types (spec 10)
+note:
+  infobox:
+    - { label: Kind,    path: /kind }
+    - { label: Written, path: /written }
+    - { label: About,   path: /about }
+  compendium:
+    columns: [title, /kind, status]
+
+session:
+  infobox:
+    - { label: Campaign,   path: /campaign }
+    - { label: Session,    path: /number }
+    - { label: Played,     path: /played }
+    - { label: In-universe, path: /when }
+    - { label: Players,    path: /players }
+    - { label: Characters, path: /characters }
+    - { label: Where,      path: /where }
+    - { label: Quests,     path: /quests }
+  compendium:
+    columns: [title, /number, /played, status]
+
+quest:
+  infobox:
+    - { label: State,    path: /state }
+    - { label: Given by, path: /given_by }
+    - { label: Where,    path: /where }
+    - { label: Part of,  path: /parent }
+  tree: { parent: /parent }
+  compendium:
+    columns: [title, /state, status]
+    filters:
+      - { key: state, label: State, kind: enum, path: /state }
+
+site:
+  infobox:
+    - { label: Kind,       path: /kind }
+    - { label: Located in, path: /located_in }
+    - { label: Location,   path: /location }
+    - { label: Controlled by, path: /controlled_by }
+    - { label: Population, path: /population }
+  tree: { parent: /located_in, note: "Below planet level: station, city, building, room" }
+  compendium:
+    columns: [title, /kind, /located_in, status]

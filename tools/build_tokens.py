@@ -6,6 +6,7 @@ Targets: "obsidian" -> design/obsidian/lcars-eras.css, one body.<class> block pe
 for the Carrington Codex snippet.
 Exit 1 if any contrast check fails, or (with --check) if a built file is stale.
 """
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import json, sys
 from pathlib import Path
 
@@ -66,7 +67,7 @@ def vals_plain(group):
 
 
 def main():
-    t = json.loads(SRC.read_text())
+    t = json.loads(SRC.read_text(encoding="utf-8"))
     ok = True
     for era, spec in t["eras"].items():
         c = vals(spec["color"])

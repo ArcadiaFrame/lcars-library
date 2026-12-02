@@ -2,6 +2,7 @@
 """Write docs/catalog.md: every record (except archived-doc sources) grouped by type,
 with status, continuity and summary, linked to its file. A plain way to browse the
 library on GitHub until the LCARS app exists (Phase 2). Run after adding records."""
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 from collections import defaultdict
 from pathlib import Path
 import yaml
@@ -11,7 +12,7 @@ ORDER = ["person", "species", "organization", "ship", "ship-class", "star-system
          "theory", "publication", "award", "ruling", "category", "disambiguation", "wiki-import", "source"]
 groups = defaultdict(list)
 for f in sorted((ROOT / "data/records").rglob("*.yaml")):
-    r = yaml.safe_load(f.read_text())
+    r = yaml.safe_load(f.read_text(encoding="utf-8"))
     if r["type"] == "source" and r["data"].get("kind") in ("project-doc", "carrington-chapter"):
         continue
     groups[r["type"]].append((f, r))
@@ -28,5 +29,5 @@ for t in ORDER:
         summ = (r.get("summary") or r["data"].get("statement") or r["data"].get("occasion") or "").replace("|", "/").replace("\n", " ")
         out.append(f"| [{r['title']}](../{f.relative_to(ROOT).as_posix()}) | {tg['status']} | {', '.join(tg['continuity'])} | {tg['visibility']['level']} | {summ[:140]} |")
     out.append("")
-(ROOT / "docs/catalog.md").write_text("\n".join(out))
+(ROOT / "docs/catalog.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
 print(f"wrote docs/catalog.md ({sum(len(v) for v in groups.values())} records)")

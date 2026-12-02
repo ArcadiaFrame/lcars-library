@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'" />
+<title>LCARS Library · Connect</title>
+<style>
+  /* Fonts: SIL Open Font License, copied from @fontsource so nothing loads from the internet. */
+  @font-face { font-family: 'Antonio'; src: url(fonts/antonio-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Atkinson Hyperlegible'; src: url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; src: url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2'); }
+  /* Colours from design/tokens.json (TNG). */
+  :root { --bg:#000; --panel:#0B0B12; --text:#F3E9DC; --muted:#B8AFA4; --f1:#FF9C00; --f2:#CC99CC; --f3:#9999FF; --f4:#FFCC99; --accent:#99CCFF; --red:#FF3B30; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.5 'Atkinson Hyperlegible', system-ui, sans-serif; }
+  .d { font-family: 'Antonio', 'Oswald', 'Arial Narrow', sans-serif; text-transform: uppercase; letter-spacing: .05em; }
+  .frame { display: grid; grid-template-columns: 150px 1fr; grid-template-rows: auto 1fr; min-height: 100vh; padding: 8px; }
+  .elbow { background: var(--f1); border-top-left-radius: 64px; height: 90px; position: relative; }
+  .elbow::after { content: ''; position: absolute; left: 100%; top: 28px; width: 28px; height: 28px;
+    background: radial-gradient(circle at 100% 100%, transparent 27.5px, var(--f1) 28px); }
+  .top { display: flex; gap: 6px; align-items: flex-start; }
+  .top .bar { flex: 1; height: 28px; background: var(--f1); }
+  .top h1 { margin: -6px 0 0; font-size: 2.6rem; line-height: 1; color: var(--f1); font-weight: 400; }
+  .side { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+  .side span { background: var(--f3); height: 60px; } .side span:nth-child(2) { background: var(--f4); } .side span.fill { flex: 1; background: var(--f2); }
+  main { padding: 40px 32px; max-width: 900px; }
+  @media (max-width: 640px) { .frame { grid-template-columns: 1fr; } .elbow, .side { display: none; } main { padding: 20px 8px; } }
+  h2 { color: var(--f2); font-weight: 400; margin: 0 0 8px; font-size: 1.6rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 20px; }
+  .card { background: var(--panel); border-left: 6px solid var(--f3); padding: 16px 18px; }
+  .card.remote { border-left-color: var(--f2); }
+  .card h3 { margin: 0 0 6px; color: var(--f4); font-weight: 400; font-size: 1.3rem; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+  input[type=text] { width: 100%; font: inherit; color: var(--text); background: #000; border: 2px solid var(--f3); border-radius: 999px; padding: 6px 14px; }
+  .row { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+  button { font-family: 'Antonio', 'Oswald', 'Arial Narrow', sans-serif; text-transform: uppercase; letter-spacing: .06em; font-size: .95rem;
+    border: 0; border-radius: 999px; padding: 7px 16px 6px; background: var(--f3); color: #000; cursor: pointer; }
+  button.go { background: var(--f1); }
+  button:disabled { opacity: .5; cursor: wait; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  label { display: flex; gap: 8px; align-items: center; font-size: .95rem; }
+  .path { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .85rem; color: var(--accent); word-break: break-all; min-height: 1.3em; }
+  #status { margin-top: 20px; min-height: 1.5em; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .9rem; white-space: pre-wrap; color: var(--f4); }
+  #status.error { color: var(--red); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="elbow"></div>
+  <div class="top"><div class="bar"></div><h1 class="d">LCARS Library</h1></div>
+  <div class="side"><span></span><span></span><span class="fill"></span></div>
+  <main>
+    <h2 class="d">Choose a connection</h2>
+    <p>The app can run the Library itself from your copy of the records, or show a Library server already running on your network.</p>
+    <div class="cards">
+      <section class="card">
+        <h3 class="d">This computer</h3>
+        <p>Uses your lcars-library folder. Needs Python 3 with <code>pip install -r requirements.txt</code>. Only this computer can reach it.</p>
+        <div class="row"><button id="pick">Choose folder</button></div>
+        <div class="path" id="repo"></div>
+        <label><input type="checkbox" id="players" /> Players view only (no GM switch)</label>
+        <div class="row"><button class="go" id="local" disabled>Start</button></div>
+      </section>
+      <section class="card remote">
+        <h3 class="d">Network server</h3>
+        <p>A Library on your home network, for example the Docker one. Use its players port for player devices.</p>
+        <input type="text" id="url" placeholder="http://192.168.1.111:3000" spellcheck="false" aria-label="Server address" />
+        <div class="row"><button class="go" id="remote">Connect</button></div>
+      </section>
+    </div>
+    <div id="status" role="status" aria-live="polite"></div>
+  </main>
+</div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  let repo = '';
+  const say = (text, kind) => { $('status').textContent = text; $('status').className = kind === 'error' ? 'error' : ''; };
+  const busy = (on) => ['pick', 'local', 'remote'].forEach((id) => ($(id).disabled = on || (id === 'local' && !repo)));
+  const setRepo = (p) => { repo = p || ''; $('repo').textContent = repo; $('local').disabled = !repo; };
+
+  window.lcars.onStatus((m) => say(m.text, m.kind));
+  const msg = new URLSearchParams(location.search).get('message');
+  if (msg) say(msg, 'error');
+
+  window.lcars.getSettings().then((s) => {
+    setRepo(s.repo || s.defaults?.repo);
+    $('url').value = s.url || '';
+    $('players').checked = !!s.players;
+  });
+  $('pick').onclick = async () => {
+    const r = await window.lcars.chooseFolder();
+    if (!r) return;
+    if (!r.ok) { say(`That folder has no data/records and tools/build_index.py. Pick the lcars-library folder itself.`, 'error'); return; }
+    setRepo(r.path); say('');
+  };
+  async function go(s) {
+    busy(true);
+    const r = await window.lcars.connect(s);
+    if (!r.ok) { say(r.error, 'error'); busy(false); }
+  }
+  $('local').onclick = () => go({ mode: 'local', repo, players: $('players').checked, url: $('url').value });
+  $('remote').onclick = () => go({ mode: 'remote', url: $('url').value, repo, players: $('players').checked });
+  $('url').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('remote').click(); });
+</script>
+</body>
+</html>

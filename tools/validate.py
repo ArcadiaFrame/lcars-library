@@ -10,6 +10,7 @@ Exit code 0 = all good. Warnings never fail the run.
 """
 from __future__ import annotations
 
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import argparse
 import json
 import re
@@ -23,6 +24,35 @@ from referencing import Registry, Resource
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_DIR = ROOT / "schema"
 RECORDS_DIR = ROOT / "data" / "records"
+
+
+def workspace_dir() -> Path:
+    """The GM workspace (spec 10): campaign/ in this repo, or LCARS_WORKSPACE."""
+    import os
+    return Path(os.environ["LCARS_WORKSPACE"]).resolve() if os.environ.get("LCARS_WORKSPACE") else ROOT / "campaign"
+
+
+def record_roots() -> list[Path]:
+    """Library records first, then the workspace's (they share one id space)."""
+    return [RECORDS_DIR, workspace_dir() / "records"]
+
+
+def media_dir_for(record_path: Path) -> Path:
+    """data/media for library records, <workspace>/media for workspace records."""
+    for root in record_roots():
+        if Path(record_path).resolve().is_relative_to(root.resolve()):
+            return root.parent / "media"
+    return RECORDS_DIR.parent / "media"
+
+
+def record_files() -> list[Path]:
+    return [f for root in record_roots() if root.exists() for f in sorted(root.rglob("*.yaml"))]
+
+
+def relpath(path: Path) -> str:
+    """Path for messages: relative to the repo when inside it."""
+    path = Path(path).resolve()
+    return path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else path.as_posix()
 VOCAB_DIR = ROOT / "data" / "vocab"
 INVALID_DIR = ROOT / "tests" / "invalid"
 
@@ -34,32 +64,40 @@ PREFIX_TO_TYPE = {
     "publication": "publication", "award": "award", "source": "source", "ruling": "ruling",
     "category": "category", "disambig": "disambiguation", "import": "wiki-import",
     "planet": "planet", "region": "region", "phenomenon": "phenomenon",
+    # GM workspace types (spec 10)
+    "note": "note", "session": "session", "quest": "quest", "site": "site",
 }
 # Prefixes reserved for entity types that get schemas in later phases (spec §5.1).
 # References to these may dangle for now: they become stubs, reported as warnings.
 FUTURE_PREFIXES = {
-    "family", "station", "site", "registry", "era",
-    "timeline", "episode", "work", "chapter", "session", "tech", "language",
+    "family", "station", "registry", "era",
+    "timeline", "episode", "work", "chapter", "tech", "language",
     "assignment",
 }
 ALL_PREFIXES = set(PREFIX_TO_TYPE) | FUTURE_PREFIXES
 REF_RE = re.compile(r"^(%s)\.[a-z0-9][a-z0-9-]*(#[a-z0-9][a-z0-9-]*)?$" % "|".join(sorted(ALL_PREFIXES)))
+# Picture file names ("system.png") look like ids; they are never references.
+FILE_LOC_RE = re.compile(r"/images/\d+/file$")
 NEEDS_RULING = {"adopted", "adapted", "not-in-carrington"}
 
 
 def load_registry() -> tuple[Registry, dict[str, dict]]:
     resources, entities = [], {}
     for path in sorted(SCHEMA_DIR.rglob("*.schema.json")):
-        schema = json.loads(path.read_text())
+        schema = json.loads(path.read_text(encoding="utf-8"))
         resources.append((schema["$id"], Resource.from_contents(schema)))
         if path.parent.name == "entities":
             entities[path.name.removesuffix(".schema.json")] = schema
     return Registry().with_resources(resources), entities
 
 
+# libyaml's loader is ~10x faster (PyYAML wheels ship it, Windows included); same results.
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
 def load_yaml(path: Path):
-    with path.open() as f:
-        return yaml.safe_load(f)
+    with path.open(encoding="utf-8") as f:
+        return yaml.load(f, Loader=YAML_LOADER)
 
 
 def walk_strings(node, path=""):
@@ -107,7 +145,7 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
 
     # Pass 1: schema validation.
     for path in files:
-        rel = path.relative_to(ROOT)
+        rel = relpath(path)
         try:
             rec = load_yaml(path)
         except yaml.YAMLError as e:
@@ -135,7 +173,7 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
         if path.stem != rid:
             report.error(rel, f"file name must be '{rid}.yaml'")
         if rid in records:
-            report.error(rel, f"duplicate id '{rid}' (also in {records[rid][0].relative_to(ROOT)})")
+            report.error(rel, f"duplicate id '{rid}' (also in {relpath(records[rid][0])})")
         records[rid] = (path, rec)
 
     if not crosscheck:
@@ -143,15 +181,20 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
 
     # Pass 2: cross-record checks.
     for rid, (path, rec) in records.items():
-        rel = path.relative_to(ROOT)
+        rel = relpath(path)
         fact_ids = [f["id"] for f in rec.get("facts", [])]
         for dup in {x for x in fact_ids if fact_ids.count(x) > 1}:
             report.error(rel, f"duplicate fact id '{dup}'")
 
+        # Images live in media/<record id>/ beside the records folder they belong to (spec 10).
+        for i, img in enumerate(rec.get("images", [])):
+            if not (media_dir_for(path) / rid / img["file"]).exists():
+                report.error(rel, f"/images/{i}: missing file media/{rid}/{img['file']}")
+
         # Every string that looks like a record id must resolve.
         for loc, s in walk_strings(rec):
             # proposed_id names a record that doesn't exist yet, by design.
-            if loc in ("/id", "/data/proposed_id") or not REF_RE.match(s):
+            if loc in ("/id", "/data/proposed_id") or FILE_LOC_RE.search(loc) or not REF_RE.match(s):
                 continue
             target, _, fact = s.partition("#")
             prefix = target.split(".", 1)[0]
@@ -247,7 +290,7 @@ def main():
     continuities = {c["id"] for c in load_yaml(VOCAB_DIR / "continuities.yaml")}
 
     report = Report()
-    files = sorted(RECORDS_DIR.rglob("*.yaml"))
+    files = record_files()
     records = validate_files(files, registry, entities, continuities, report)
 
     if not args.quiet:
@@ -265,8 +308,8 @@ def main():
             r = Report()
             # Validate the bad file alongside the good records, so cross-record checks can fire.
             validate_files(valid_paths + [bad], registry, entities, continuities, r)
-            hits = [e for e in r.errors if e.startswith(str(bad.relative_to(ROOT)))]
-            expect = (bad.read_text().splitlines() or [""])[0].removeprefix("# expect:").strip()
+            hits = [e for e in r.errors if e.startswith(relpath(bad))]
+            expect = (bad.read_text(encoding="utf-8").splitlines() or [""])[0].removeprefix("# expect:").strip()
             matched = bool(hits) and (not expect or any(expect in h for h in hits))
             print(f"  {'pass' if matched else 'FAIL'}  {bad.name}: {hits[0] if hits else 'accepted (should have been rejected)'}")
             ok &= matched

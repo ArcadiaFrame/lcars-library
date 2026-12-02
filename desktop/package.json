@@ -1,0 +1,57 @@
+{
+  "name": "lcars-library-desktop",
+  "version": "0.2.0",
+  "description": "LCARS Library desktop app: runs the Library locally or connects to a server on the home network.",
+  "main": "main.cjs",
+  "scripts": {
+    "server": "npm --prefix ../app ci && npm --prefix ../app run build",
+    "start": "electron .",
+    "smoke": "electron . --smoke",
+    "dist:win": "npm run server && electron-builder --win nsis portable",
+    "dist:linux": "npm run server && electron-builder --linux dir"
+  },
+  "author": "Arcadia",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "45.3.4",
+    "electron-builder": "26.17.0"
+  },
+  "private": true,
+  "build": {
+    "appId": "local.lcars-library.desktop",
+    "productName": "LCARS Library",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "ui/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../app/build",
+        "to": "server/build"
+      },
+      {
+        "from": "../app/package.json",
+        "to": "server/package.json"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "portable": {
+      "artifactName": "LCARS-Library-${version}-portable.exe"
+    },
+    "publish": null
+  }
+}

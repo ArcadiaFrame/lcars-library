@@ -8,6 +8,7 @@ Private LCARS library computer for Star Trek Adventures and *Star Trek: Carringt
 
 - **Phase 0 (Spec):** done. Schemas validate the sample records.
 - **Wiki structure + importer:** first sample batch Dec 1, 2026 (9 records from Memory Alpha and Memory Beta, as candidate facts). See [06-wiki-structure.md](docs/spec/06-wiki-structure.md) and [07-wiki-import.md](docs/spec/07-wiki-import.md).
+- **Phase 2 (LCARS shell + Library):** first pass Dec 2, 2026: a SvelteKit app over a SQLite index built from the files, with a JSON API (`/api/v1`), Docker hosting and an Electron desktop app. **How to run it: [app/README.md](app/README.md).** See [08](docs/spec/08-library-app.md) and [09](docs/spec/09-api-and-clients.md).
 - **Phase 1 (Migrate):** first pass done Dec 1, 2026. Carrington facts are browsable as files: start at [docs/catalog.md](docs/catalog.md). See [05-phase-1-migration.md](docs/spec/05-phase-1-migration.md).
 
 ```sh
@@ -18,8 +19,12 @@ python tools/build_catalog.py         # docs/catalog.md
 python tools/import_project_docs.py   # refresh source records after a new archive export
 python tools/import_wiki.py plan      # Memory Alpha / Beta import (spec 07)
 python tools/build_links.py           # backlinks, categories, eras -> build/links.json
+python tools/build_index.py --selftest  # build/library.sqlite for the app; proves the players copy has no GM-only content
 python tools/build_obsidian.py --out "<vault>/LCARS Library"   # read-only Obsidian notes, one per record
+cd app && npm install && npm run dev  # the Library at http://localhost:5173 (see app/README.md)
 ```
+
+The tools read and write UTF-8 themselves, so on Windows `PYTHONUTF8=1` is no longer needed.
 
 **Obsidian:** `tools/build_obsidian.py` writes every record as a markdown note with `[[links]]` between records (default `build/obsidian/`, git-ignored). The Carrington Codex vault keeps a generated `LCARS Library` folder; its own notes link in with `lcars_id`. Notes are never edited: change the YAML and regenerate. The script only replaces files listed in its own manifest and refuses any folder it didn't create.
 
@@ -32,6 +37,8 @@ python tools/build_obsidian.py --out "<vault>/LCARS Library"   # read-only Obsid
 | [docs/spec/05-phase-1-migration.md](docs/spec/05-phase-1-migration.md) | What Phase 1 migrated, the rulings, conventions, open questions |
 | [docs/spec/06-wiki-structure.md](docs/spec/06-wiki-structure.md) | Wiki + Kanka + 5e.tools structure: infoboxes, links and backlinks, categories, redirects, disambiguation, eras, compendium views |
 | [docs/spec/07-wiki-import.md](docs/spec/07-wiki-import.md) | Memory Alpha / Beta importer, licences, scope, first sample |
+| [docs/spec/08-library-app.md](docs/spec/08-library-app.md) | Phase 2 app: build step, GM/players visibility, what the Library does, data gaps |
+| [docs/spec/09-api-and-clients.md](docs/spec/09-api-and-clients.md) | API v1 as the contract for the browser, the desktop app and a later Foundry module; Docker |
 | [docs/catalog.md](docs/catalog.md) | Every record, browsable |
 
 ## Layout
@@ -47,8 +54,14 @@ data/records/       the library itself: <type>/<id>.yaml (+ optional <id>.md art
 tests/invalid/      records that must fail validation
 design/             tokens.json (source), tokens.css (built), preview.html
 archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
-tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py, build_obsidian.py,
-                    import_project_docs.py, import_wiki.py (+ wiki/), create_from_imports.py
+tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py, build_index.py,
+                    build_obsidian.py, import_project_docs.py, import_wiki.py (+ wiki/), create_from_imports.py,
+                    workspace.py (GM workspace saves)
+app/                SvelteKit LCARS shell + Library + GM screen + /api/v1 (reads build/library.sqlite)
+campaign/           GM workspace: records made on the GM screen, their pictures, defaults
+mcp/                MCP server (search, research, workspace notes) over the API
+desktop/            Electron desktop app (local server or network server)
+Dockerfile, docker-compose.yml, docker/   home-network hosting
 ```
 
 ## What's in the library

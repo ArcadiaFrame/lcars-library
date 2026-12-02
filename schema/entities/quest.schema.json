@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/quest.schema.json",
+  "title": "Quest",
+  "description": "A campaign quest, mission thread or plot hook, with its steps.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "quest"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^quest\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "hook",
+            "active",
+            "on-hold",
+            "done",
+            "failed",
+            "abandoned"
+          ]
+        },
+        "given_by": {
+          "$ref": "../common/ref.schema.json"
+        },
+        "where": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "parent": {
+          "$ref": "../common/ref.schema.json",
+          "description": "Parent quest (quest.*) for sub-quests."
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "done": {
+                "type": "boolean"
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "required": [
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

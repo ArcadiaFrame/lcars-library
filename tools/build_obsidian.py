@@ -12,6 +12,7 @@ appear in a host vault's own tables.
 Safety: the output folder must be empty, missing, or made by this script (it keeps a manifest,
 .lcars-library-generated.json). Only files listed in that manifest are ever replaced or removed.
 """
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import argparse, json, re, sys
 from collections import defaultdict
 from pathlib import Path

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/site.schema.json",
+  "title": "Site",
+  "description": "A place below planet level: a station, city, base, building or room (Kanka 'location'). Nests by located_in.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "site"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^site\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "station",
+            "starbase",
+            "city",
+            "settlement",
+            "base",
+            "building",
+            "room",
+            "ship-area",
+            "landmark",
+            "other"
+          ]
+        },
+        "located_in": {
+          "$ref": "../common/ref.schema.json",
+          "description": "Planet, system, region or another site it is in."
+        },
+        "location": {
+          "type": "string",
+          "description": "Location in words, until the parent is a record."
+        },
+        "controlled_by": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          }
+        },
+        "population": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

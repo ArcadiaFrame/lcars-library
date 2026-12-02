@@ -1,0 +1,17 @@
+{
+  "name": "lcars-library-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server for the LCARS library: search, read, research, and write GM workspace notes over the library's HTTP API.",
+  "type": "module",
+  "bin": { "lcars-library-mcp": "server.mjs" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

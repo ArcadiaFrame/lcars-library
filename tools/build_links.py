@@ -12,6 +12,7 @@ Usage:
 """
 from __future__ import annotations
 
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import argparse
 import json
 import re
@@ -22,7 +23,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import REF_RE, walk_strings  # noqa: E402
+from validate import FILE_LOC_RE, REF_RE, load_yaml, record_files, walk_strings  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "data" / "records"
@@ -33,8 +34,8 @@ NOT_PAGES = {"source", "wiki-import"}  # citations and import staging don't coun
 
 def load():
     recs = {}
-    for f in sorted(REC.rglob("*.yaml")):
-        r = yaml.safe_load(f.read_text())
+    for f in record_files():
+        r = load_yaml(f)
         recs[r["id"]] = (f, r)
     return recs
 
@@ -69,25 +70,21 @@ def pointer(data, ptr):
     return cur
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--show")
-    args = ap.parse_args()
-    recs = load()
-    eras = yaml.safe_load((VOCAB / "eras.yaml").read_text())
+def compute(recs: dict, eras: list) -> dict:
+    """Everything a wiki computes, from the loaded records. Also used by build_index.py."""
 
     backlinks = defaultdict(set)
     for rid, (f, r) in recs.items():
         if r["type"] in NOT_PAGES:
             continue
         for loc, s in walk_strings(r):
-            if loc == "/id" or not REF_RE.match(s) or "/sources/" in loc or loc.endswith("/source"):
+            if loc == "/id" or FILE_LOC_RE.search(loc) or not REF_RE.match(s) or "/sources/" in loc or loc.endswith("/source"):
                 continue
             if s.split("#")[0] != rid:
                 backlinks[s.split("#")[0]].add(rid)
         art = f.parent / r["article"] if r.get("article") else None
         if art and art.exists():
-            for m in ARTICLE_LINK.finditer(art.read_text()):
+            for m in ARTICLE_LINK.finditer(art.read_text(encoding="utf-8")):
                 backlinks[m.group(1)].add(rid)
 
     # Categories: hand-assigned + computed rules, then closed over parents.
@@ -165,20 +162,31 @@ def main():
         "ambiguous_titles": ambiguous,
         "pending_imports": dict(pending),
     }
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--show")
+    args = ap.parse_args()
+    recs = load()
+    eras = yaml.safe_load((VOCAB / "eras.yaml").read_text(encoding="utf-8"))
+    out = compute(recs, eras)
+    members = out["category_members"]
     (ROOT / "build").mkdir(exist_ok=True)
-    (ROOT / "build" / "links.json").write_text(json.dumps(out, indent=1, sort_keys=True))
+    (ROOT / "build" / "links.json").write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf-8", newline="\n")
     print(f"wrote build/links.json: {len(out['backlinks'])} linked records, {len(members)} categories, "
-          f"{len(record_eras)} dated records, {len(ambiguous)} ambiguous titles without a disambiguation page")
+          f"{len(out['eras'])} dated records, {len(out['ambiguous_titles'])} ambiguous titles without a disambiguation page")
 
     if args.show:
         i = args.show
         f, r = recs[i]
         print(f"\n{r['title']}  [{r['tags']['status']}; {', '.join(r['tags']['continuity'])}]")
-        print("  Eras:        ", ", ".join(record_eras.get(i, [])) or "-")
-        print("  Categories:  ", ", ".join(sorted(record_cats.get(i, []))) or "-")
+        print("  Eras:        ", ", ".join(out["eras"].get(i, [])) or "-")
+        print("  Categories:  ", ", ".join(out["categories"].get(i, [])) or "-")
         print("  See also:    ", ", ".join(x if isinstance(x, str) else x["ref"] for x in r.get("see_also", [])) or "-")
-        print("  Links here:  ", ", ".join(sorted(backlinks.get(i, []))) or "-")
-        print("  Pending wiki imports:", ", ".join(pending.get(i, [])) or "-")
+        print("  Links here:  ", ", ".join(out["backlinks"].get(i, [])) or "-")
+        print("  Pending wiki imports:", ", ".join(out["pending_imports"].get(i, [])) or "-")
 
 
 if __name__ == "__main__":
