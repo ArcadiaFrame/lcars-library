@@ -51,7 +51,7 @@
       <span class="chip" style="background:var(--status-proposed)">Proposed</span>
       <span class="chip" style="background:var(--status-open)">Open</span>
     </p>
-    <p><button class="era" onclick="const h=document.documentElement;h.dataset.era=h.dataset.era==='tng'?'tos':'tng'">Toggle era (TNG / TOS)</button></p>
+    <p><button class="era" onclick="const e=['tng','tos','voyager','cerritos','titan','redalert'],h=document.documentElement;h.dataset.era=e[(e.indexOf(h.dataset.era)+1)%e.length];this.textContent='Era: '+h.dataset.era.toUpperCase()+' (next)'">Era: TNG (next)</button></p>
   </main>
 </div>
 </body>
