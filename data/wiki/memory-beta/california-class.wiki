@@ -1,0 +1,117 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "California class", revision 982385. https://memory-beta.fandom.com/wiki/California_class?oldid=982385
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|California}}
+{{starship class
+| type = fed
+| Class Name = ''California'' class
+| Image = cerritos.jpg
+| Affiliation = [[Federation]], [[Starfleet]]; [[Khitomer Alliance]]; [[Grand Eternal Matrix of Lore]] {{small|([[Lore Universe]])}}
+| icon1 = {{iconUFP|25th}} {{icon|starfleet badge.jpg|Starfleet}}
+| Service period = [[2346]]<ref name="Infinite">{{g|ST|Infinite}}</ref>-[[2410s]]<ref name="Shadow's Advance">{{web|STO|sub=Shadow's Advance|The California and More From Lower Decks!}}.</ref>
+| Type = [[support ship]] ([[2380s]])<ref name="MtMM">{{e|LD|Mining the Mind's Mines}}.</ref>; [[miracle worker utility cruiser]] ([[2410]]s)<ref name="Shadow's Advance"/>
+| Length = 794 [[meter]]s<ref name="Shipyards">{{r|Shipyards|Starfleet Ships 2294 - The Future}}.</ref>
+| Auxiliary Craft = [[Type-6A shuttlecraft]], [[argo (buggy)|''Argo''-type buggies]]<ref name="Second Contact">{{e|LD|{{ed|Second Contact}}}}.</ref>
+| altimage = california class schematic.jpg
+|Maxspeed=[[Warp factor|warp 8]]<ref>{{e|LD|The Stars At Night}}</ref>}}
+The '''''California'' class''', also informally referred to as '''''Cali''-class''', a [[24th century]] [[Federation]] [[starship]] class, a workhorse-type vessel<ref name="Shipyards"/> specialised in different mission profiles<ref name="Moist Vessel">{{e|LD|Moist Vessel}}</ref>, including [[second contact]], in [[Starfleet]] service in the [[2360s]] [[decade]]. ({{ss|TNG|sub=Star Trek: Explorer|The Expert}})
+
+==History and specifications==
+[[file:california class MSD.jpg|thumb|[[Master systems display]], [[2380]].]]
+[[file:california class ortho.jpg|thumb|The ''California'' class in [[2411]].]]
+Ships of this class were typically named for locations and other namesakes associated with the [[Human]] [[state]] of [[California]] on the [[planet]] [[Earth]]. ({{web|StarTrek.com|Below Deck With Lower Decks: California Class Ships}})
+
+The [[hull]] of this class consisted of a round [[saucer section]], with a pair of [[nacelle pylon]]s suspended below. The [[warp nacelle]]s were attached to the nacelle pylons but also held a compact [[engineering]] section with the forward-facing [[navigational deflector]] between them. The [[bridge]] was located on Deck 1 atop the vessel. The [[shuttlebay]] typically held [[Type-6A shuttlecraft]]. They were also equipped with [[argo (buggy)|''Argo''-type buggies]] for [[groundcar]]-based surface operations. ({{e|LD|{{ed|Second Contact}}}})
+
+In total, a ''California''-class ship was 794 [[meter]]s long. ({{r|Shipyards|Starfleet Ships 2294 - The Future}})
+
+Personnel aboard these ships were dressed in the colorful [[Starfleet uniform]] of the early [[2380s]].
+
+The {{uSS|Cerritos}} was specialised in [[second contact]] missions. Its [[material (hull)|livery]] included [[operations]]-department yellow piping. ({{e|LD|{{ed|Second Contact}}}}) 
+
+The {{uSS|Merced|NCC-87075}}, which cooperated with the ''Cerritos'' on recovering an [[ancient generation ship]], featured [[science]]-blue stripe on its hull. ({{e|LD|Moist Vessel}})
+
+The {{uSS|Rubidoux}} and its replacement, the {{uSS|Solvang}}, were painted in [[command]] red. ({{e|LD|Much Ado About Boimler|No Small Parts}})
+
+In [[2380]], three ''California''-class starships were destroyed on individual missions, the ''Merced'', ''Rubidoux'' and ''Solvang''. The ''Cerritos'' suffered extreme structural damage and underwent a [[refit]] and repairs at [[Douglas Station]]. ({{e|LD|Moist Vessel|Much Ado About Boimler|No Small Parts}})
+
+[[Lieutenant]] [[Tom Paris]] visited the ''Cerritos'' in [[2381]] and affectionately referred to its type as the ''Cali''-class. ({{e|LD|We'll Always Have Tom Paris}})
+
+''California''-class ships have a larger and more powerful [[warp engine]] then even ships of the {{class|Galaxy}} because they are designed to tow much larger vessels at [[high warp]]. ({{n|TNG|Pliable Truths}})
+
+==Known vessels==
+{{categoried|California class starships}}
+[[file:cerritos and Merced.jpg|thumb|The {{ship|USS|Cerritos}} and {{ship|USS|Merced|NCC-87075}} in [[2380]].]]
+* {{uSS|Alhambra}}<ref name="Shipyards"/>
+* [[USS Anaheim|USS ''Anaheim'']]<ref name=":0">[[Star Trek: Lower Decks|''LD'' episode]]: "[[The Stars at Night]]"</ref>
+* [[USS Bakersfield|USS ''Bakersfield'']]<ref name=":1">''[[Star Trek|ST]]'' [[video game]]: ''[[Star Trek: Infinite|Infinite]]''</ref>
+* [[USS Burbank|USS ''Burbank'']]<ref name=":0" />
+* [[USS Carlsbad|USS ''Carlsbad'']]<ref>''[[Star Trek: Lower Decks|LD]]'' [[episode]]: "[[Mining the Mind's Mines]]"</ref>
+* [[iSS Cerritos|ISS ''Cerritos'' (NCC-75567)]]<ref name="I, Excretus">{{e|LD|I, Excretus}}.</ref>
+* [[LSS Cerritos|LSS ''Cerritos'']]
+* [[uSS Cerritos|USS ''Cerritos'' (NCC-75567)]]<ref name="Second Contact" />
+* [[USS Culver City|USS ''Culver City'']]<ref name=":0" />
+* [[USS Eschscholzia|USS ''Eschscholzia'']]
+* [[USS Eureka (NCC-74543)|USS ''Eureka'' (NCC-74543)]]<ref name=":0" />
+* [[USS Fresno|USS ''Fresno'']]<ref name=":1" />
+* [[USS Inglewood|USS ''Inglewood'']]<ref name=":1" />
+* [[USS Kennedy (NCC-75567)|USS ''Kennedy'' (NCC-75567)]]<ref name=":2">''[[Star Trek Online (series)|STO]]'' - ''[[The Iconian War]]'' [[mission]]: "[[Broken Circle]]"</ref>
+* [[USS McKinley (NCC-75567)|USS ''McKinley'' (NCC-75567)]]<ref name=":2" />
+* {{uSS|Merced|NCC-87075| (NCC-87075)}}<ref name="Moist Vessel" />
+* [[USS Mojave|USS ''Mojave'']]
+* [[USS Mount Shasta|USS ''Mount Shasta'']]<ref name=":1" />
+* [[USS Northridge|USS ''Northridge'']]<ref name=":1" />
+* [[USS Oakland (NCC-75012)|USS ''Oakland'' (NCC-75012)]]<ref name="Much Ado About Boimler" />
+* {{uSS|Oceanside}}<ref>''[[Star Trek: The Next Generation|TNG]]'' [[novel]]: ''[[Pliable Truths]]''</ref>
+* [[USS Pacific Palisades|USS ''Pacific Palisades'']]<ref name=":1" />
+* [[USS Redding|USS ''Redding'']]<ref name=":1" />
+* [[USS Riverside|USS ''Riverside'']]<ref name=":1" />
+* [[uSS Rubidoux|USS ''Rubidoux'' (NCC-12109)]]<ref name="Much Ado About Boimler">{{e|LD|Much Ado About Boimler}}.</ref>
+* [[USS San Andreas|USS ''San Andreas'']]
+* {{uSS|San Clemente}}<ref name="Shipyards" />
+* [[USS San Diego (California class)|USS ''San Diego'']]<ref name=":1" />
+* [[USS San Jose (California class)|USS ''San Jose'']]<ref name=":1" />
+* [[USS Santa Monica|USS ''Santa Monica'']]<ref name=":1" />
+* {{uSS|Saticoy}}<ref name="Coda2">{{n|ST|sub=Coda|The Ashes of Tomorrow}}.</ref>
+* [[USS Sherman Oaks|USS ''Sherman Oaks'']]<ref name=":1" />
+* [[uSS Solvang|USS ''Solvang'' (NCC-12101)]]<ref name="No Small Parts">{{e|LD|No Small Parts}}.</ref>
+* [[USS Vacaville|USS ''Vacaville'']]<ref name=":1" />
+* [[USS Vallejo|USS ''Vallejo'']]<ref name=":1" />
+* [[USS West Covina|USS ''West Covina'']]<ref name=":1" />
+* [[Unnamed California class starships|unnamed]]
+==Appendices==
+===Connections===
+{{federation starship classes}}
+
+===Appearances and references===
+====Appearances====
+* ''[[Star Trek: Lower Decks]]'' (USS ''Cerritos'', every episode)
+* {{e|LD|{{ed|Second Contact}}}} (first appearance outside promo material)
+* {{e|LD|Moist Vessel}} (USS ''Merced'')
+* {{e|LD|{{ed|Veritas}}}} (USS ''Alhambra'')
+* {{e|LD|Much Ado About Boimler}} (USS ''Rubidoux'')
+* {{e|LD|No Small Parts}} (USS ''Solvang'')
+* {{web|StarTrek.com|Below Deck With Lower Decks: California Class Ships}}
+* {{r|Shipyards|Starfleet Ships 2294 - The Future}}
+* {{n|ST|sub=Coda|The Ashes of Tomorrow}} (USS ''Saticoy'', first appearance in a novel)
+* {{web|STO|sub=Shadow's Advance|The California and More From Lower Decks!}}
+* {{n|TNG|Pliable Truths}}
+
+====References====
+<references />
+
+===Background===
+{{realworldsection}}
+* ''Lower Decks'' co-producer [[Brad Winters]] gave the ''California''-class ship length as 535.2 meters, and height at 121.3 meters, in a [https://twitter.com/BradinLA/status/1425271561821429760 Tweet]. Producer [[Mike McMahan]] confirmed these figures in a [https://twitter.com/MikeMcMahanTM/status/1428522706505326593 reply tweet].
+
+===External links===
+* {{memoryalpha}}
+* {{web|StarTrek.com}} blog: [https://intl.startrek.com/news/below-deck-with-lower-decks-california-class-ships Below Deck With Lower Decks: California Class Ships]
+
+{{DEFAULTSORT:California class}}
+[[category:24th century starship classes]]
+[[category:federation starship classes]]
+[[category:24th century Federation starship classes]]
+[[category:california class starships| ]]
+
+[[de:California-Klasse]]

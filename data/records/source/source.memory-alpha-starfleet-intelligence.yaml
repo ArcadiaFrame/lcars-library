@@ -1,0 +1,69 @@
+id: source.memory-alpha-starfleet-intelligence
+type: source
+title: 'Memory Alpha: Starfleet Intelligence'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-starfleet-intelligence
+    revision_id: 3480123
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Starfleet Intelligence
+    url: https://memory-alpha.fandom.com/wiki/Starfleet_Intelligence
+    revision_id: 3480123
+    retrieved: '2026-12-01'
+    pageid: 7197
+    timestamp: '2026-06-09T21:43:30Z'
+    categories:
+    - Federation Starfleet agencies
+    - Intelligence agencies
+    - United Earth Starfleet agencies
+    redirects_from: []
+    infobox:
+      template: Sidebar organization
+      fields:
+        name: Starfleet Intelligence
+        founded: c. 2140s
+        headquarters: Starfleet Headquarters
+        affiliation: United Earth Starfleet; Federation Starfleet
+        members: Starfleet Intelligence personnel
+        mission: Espionage
+        status: Active
+        datestatus: '2401'
+    sections:
+    - Organization
+    - History
+    - 22nd century
+    - 23rd century
+    - 24th century
+    - Dominion War
+    - Later events
+    - Positions
+    - Personnel
+    - See also
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Starfleet Intelligence", revision 3480123
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/starfleet-intelligence.wiki

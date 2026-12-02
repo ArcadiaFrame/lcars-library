@@ -1,0 +1,93 @@
+id: source.memory-beta-cardassian
+type: source
+title: 'Memory Beta: Cardassian'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-cardassian
+    revision_id: 983740
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Cardassian
+    url: https://memory-beta.fandom.com/wiki/Cardassian
+    revision_id: 983740
+    retrieved: '2026-12-01'
+    pageid: 358
+    timestamp: '2026-11-29T13:50:19Z'
+    categories:
+    - Alpha Quadrant races and cultures
+    - Alpha and Beta Quadrant races and cultures
+    - Cardassians
+    - Dominion races and cultures
+    - Humanoid species
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta pages needing citation
+    - Races and cultures
+    - Reptilian races and cultures
+    redirects_from:
+    - Cardie
+    infobox:
+      template: species
+      fields:
+        type: card
+        species name: Cardassian
+        planet: Cardassia Prime
+        affiliation: Cardassian Union, Dominion (2373-2375)
+        warp capable: '1925'
+        borg: Species 2000
+        classification: reptilian humanoid
+        environmental: class M planet conditions
+        lifespan: 109 years (male), 120 years (female)
+        sexes: male and female
+        distinctive features: head and shoulder ridges
+    sections:
+    - History and specifics
+    - Biology
+    - Medical conditions
+    - Culture
+    - Beliefs
+    - Family life
+    - Society
+    - Sayings
+    - Rituals
+    - Foods and drink
+    - History
+    - Alien perception
+    - Appendices
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Cardassian", revision 983740
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/cardassian.wiki

@@ -1,0 +1,60 @@
+id: source.memory-alpha-tenavik
+type: source
+title: 'Memory Alpha: Tenavik'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tenavik
+    revision_id: 3484611
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Tenavik
+    url: https://memory-alpha.fandom.com/wiki/Tenavik
+    revision_id: 3484611
+    retrieved: '2026-12-01'
+    pageid: 245181
+    timestamp: '2026-06-10T22:34:03Z'
+    categories:
+    - Klingons
+    - Religious leaders
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Klingon
+        affiliation: Timekeepers
+        occupation: ''
+        status: Active
+        datestatus: '2257'
+        father: Voq
+        mother: L'Rell
+        relative: Ujilli (Great Uncle)
+        actor: Kenneth Mitchell
+    sections:
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Tenavik", revision 3484611
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tenavik.wiki

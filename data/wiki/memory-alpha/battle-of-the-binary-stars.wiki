@@ -1,0 +1,137 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Battle of the Binary Stars", revision 3473189. https://memory-alpha.fandom.com/wiki/Battle_of_the_Binary_Stars?oldid=3473189
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar military conflict
+| conflict name          = Battle of the Binary Stars
+| part of                = {{dis|Federation-Klingon War|2256-57}}
+| image                  = Battle of the Binary Stars Fleets.jpg
+| size             = 
+| caption                = The Federation and Klingon fleets face off
+| date                   = [[May|May 11]], [[2256]]
+| location               = [[Unnamed Alpha and Beta Quadrant star systems#Binary system at edge of Federation space|A binary star system]] at the edge of [[Federation space]] in the [[Beta Quadrant]]
+| result                 = Klingon victory
+*Unification of Klingon [[Great House]]s
+*T'Kuvma martyred
+*Beginning of the {{dis|Federation-Klingon War|2256-57}}
+<!-- combatant 1 --> 
+| combatant1             = [[File:United Federation of Planets logo 2256.svg|22px]] [[United Federation of Planets]]
+| commander1             = [[Captain]] [[Philippa Georgiou]]&dagger;<br>
+[[Admiral]] [[Brett Anderson]]
+| strength1              ={{USS|Clarke}}<br>
+{{USS|Dana}}<br>
+{{USS|Earhart}}<br>
+{{USS|Edison}}<br>
+{{USS|Europa|NCC-1648}}<br>
+{{USS|Kerala}}<br>
+{{USS|Ride}}<br>
+{{USS|Shenzhou}}<br>
+{{USS|Shran}}<br>
+{{USS|Sioux}}<br>
+{{USS|T'Plana-Hath}}<br>
+{{USS|Yeager|NCC-1437}}
+| losses1                = Heavy, with thousands of casualties, and at least eight starships destroyed or abandoned
+<!-- combatant 2 --> 
+| combatant2             = [[File:Klingon logo 2256.svg|22px]] [[Klingon Empire]]
+| commander2             = [[T'Kuvma]]&dagger;
+| strength2              ='' [[Sarcophagus]]''<br>
+[[Klingon cleave ship]]<br>
+24+ Klingon warships, including:<br>
+At least one {{class|'etlh}}<br>
+At least one {{class|batlh}}<br>
+At least one {{class|bortaS bir}}<br>
+At least two {{class|chargh}}<br>
+At least one {{dis|D7 class|2256}}<br>
+At least four {{class|DaSpu'}}<br>
+At least two {{class|jach}}<br>
+At least two {{class|Qaw'}}<br>
+At least one {{class|Qoj}}<br>
+At least two {{class|Qugh}}<br>
+At least one {{class|veqlargh}}<br>
+Several [[Klingon Bird-of-Prey (mid 23rd century)|Birds-of-Prey]]
+| losses2                = Moderate
+}}
+
+{{ep disambiguation|DIS|Battle at the Binary Stars}}
+
+{{Aquote|We have suffered losses&hellip; but the [[Federation]] has suffered far more. Leaders, return to [[Qo'noS]]. Declare far and wide that the [[Klingon]] race fights as a united [[empire]] once again!|[[T'Kuvma]]|2256|Battle at the Binary Stars}}
+The '''Battle of the Binary Stars''', also referred to as the '''Battle of the Binaries''', was the opening battle in the {{dis|Federation-Klingon War|2256-57}} between the United Federation of Planets and the [[Klingon Empire]]. The battle took place in [[2256]], on [[stardate]] 1207.3. ({{DIS|Context Is for Kings|Choose Your Pain}})
+
+== Prelude ==
+The Battle of the Binary Stars was the first time the [[Federation]] and [[Klingon]]s had engaged each other since the [[Battle of Donatu V]] in [[2245]]. Prior to the battle, the two powers had barely interacted with each other &ndash; barring a few inconclusive skirmishes such as at [[Donatu V]] and [[Doctari Alpha]] &ndash; in a full century. ({{DIS|The Vulcan Hello|Battle at the Binary Stars}})
+
+The Klingon leader [[T'Kuvma]] ordered his ship, the ''[[Sarcophagus]]'', to disable an [[interstellar relay]] on the edge of [[Federation space]], in an uninhabited [[binary star system]] six [[light year]]s from [[Gamma Hydra]]. He wanted to disable the relay in order to lure a [[Starfleet]] vessel to investigate, so he could provoke a confrontation. The {{USS|Shenzhou}} responded, and, on investigation, [[Commander]] [[Michael Burnham]] was attacked by the Klingon [[Rejac]] but killed him in self-defense.
+
+Upon her recovery, the ''Shenzhou'' sent out [[distress call]]s to any nearby Starfleet vessels to warn them of the Klingon incursion into Federation space. Meanwhile, T'Kuvma activated the [[Beacon of Kahless]] to call on the twenty-four Klingon [[Great House]]s to unify and send their own ships to aid him. Soon, twenty-four ships dropped out of [[warp]], one from each of the Great Houses, but while the Klingons were debating whether or not to unify into a single [[fleet]], ten Starfleet ships, responding to the distress call, dropped out of warp behind the ''Shenzhou''. Both newly arrived fleets then faced each other down in a tense confrontation. ({{DIS|Battle at the Binary Stars}})
+
+== The battle ==
+The battle began after T'Kuvma ordered his ship to open fire on the ''Shenzhou'', forcing it to take [[evasive maneuvers]] and fire in retaliation. To cover the ''Shenzhou'', the starship {{USS|Sioux}}, along with others, moved up and opened fire, inflicting considerable damage to the smaller Klingon ships. However, Starfleet began to take considerable losses early on in the battle, with the {{USS|Clarke}} and {{USS|Yeager|NCC-1437}} destroyed, and the ''Shenzhou'' heavily damaged and unable to fight. ({{DIS|Battle at the Binary Stars}})
+
+At this point, the ''Shenzhou'' began drifting toward the [[debris field]] and was left by the Klingons to be destroyed by a collision with a large [[asteroid]]. Moments from impact, the {{USS|Europa|NCC-1648}} arrived at the battle and saved the ''Shenzhou'' with a [[tractor beam]]. ({{DIS|Battle at the Binary Stars}})
+
+Following this, [[Admiral]] [[Brett Anderson]] made contact with the Klingons and managed to negotiate a brief [[cease fire]]. But, while communicating with [[Captain]] [[Philippa Georgiou]] on the ''Shenzhou'', the ''Europa'' was deliberately [[Suicide run|rammed]] by a [[cloak]]ed [[Klingon cleave ship]]. The low-speed collision began tearing through the ''Europa''{{'}}s [[saucer section]], ripping it apart like paper. With this happening, the ''Europa'' deliberately collapsed its [[anti-matter]] [[containment field]], which overloaded the [[warp core]]. The resulting [[warp core breach|breach]] destroyed both vessels. The cease fire was broken, the Klingons resumed shooting, and a wave of new Klingon reinforcements warped into the [[star system|system]] as well. Several other Starfleet vessels were destroyed, until only the Klingons remained. T'Kuvma told the other Klingon leaders that they should return home and declare far and wide that the Klingons fought as a united [[empire]] again, and they departed &ndash; but T'Kuvma stayed behind on his [[flagship]], the ''Sarcophagus'', to recover their [[death|fallen]] comrades for proper [[funeral]] rites. ({{DIS|Battle at the Binary Stars}})
+
+As the Klingons collected their dead, [[USS Shenzhou personnel|the crew of the ''Shenzhou'']] transported an explosive [[photon torpedo]] [[warhead]] onto the body of a Klingon warrior adrift in space. As the body was tractored into the Klingon flagship, it detonated, severing the "head" of the ship, and inflicting considerable damage. Captain Georgiou and Commander Burnham took this opportunity to board the ship in order to [[arrest|take]] T'Kuvma [[prisoner of war|prisoner]]. While searching the ship, the [[officer]]s were [[ambush]]ed, and a brief fight ensued. Commander Burnham was knocked down but was able to overcome her attacker. However, Captain Georgiou was stabbed through the chest by T'Kuvma and killed. Burnham then shot T'Kuvma in the back, killing him. She was then beamed back before she could recover Captain Georgiou's body, and the ''Shenzhou'' was abandoned. ({{DIS|Battle at the Binary Stars}})
+
+== Aftermath ==
+Ultimately, the battle was a massacre for the Federation, with thousands killed and a number of ships destroyed. The Klingons also took [[Lieutenant]] [[Ash Tyler]] prisoner and kept him aboard a [[prison ship]]. ({{DIS|Into the Forest I Go|Battle at the Binary Stars}}) While the Klingons also took [[casualty|casualties]], T'Kuvma achieved his goal: using a war against the Federation to reunite the Great Houses. However, with T'Kuvma dead, the Klingons were left without a living leader, and T'Kuvma's vessel and its surviving crew, as well as the only extant Klingon cloaking device, were left to drift for months in the debris field of the battle. {{dis|Kol|Klingon}}, of the [[House of Kor]], managed to take command of the ''Sarcophagus'', however, after he bribed the remaining crew to follow him instead of T'Kuvma's protégé [[Voq]], and then to abandon Voq aboard the derelict ''Shenzhou''. ({{DIS|The Vulcan Hello|Battle at the Binary Stars|The Butcher's Knife Cares Not for the Lamb's Cry|Choose Your Pain}})
+
+After that, [[L'Rell]] had Voq taken to the Matriarchs of the [[House of Mo'Kai]], where he underwent [[surgery]] to pose as Ash Tyler in order to infiltrate Starfleet. Kol later became a [[general]] and consolidated his power over the [[Klingon High Council]]. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry|Choose Your Pain|Lethe|The Wolf Inside}})
+
+==Participants==
+;Starfleet Ships
+{|class="gray sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+! Name !! Registry !! Class !! Status !! Notes
+|-
+| {{USS|T'Plana-Hath}} || NCC-1004 || {{class|Engle}} || destroyed || ||
+|-
+| {{USS|Clarke}} || NCC-1661 || {{class|Malachowski}} || destroyed || ||
+|-
+| {{USS|Earhart}} || || {{class|Engle}} || unknown || ||
+|-
+| {{USS|Dana}} || || {{class|Hoover}} || unknown || ||
+|-
+| {{USS|Edison}} || NCC-1683 || {{class|Hoover}} || destroyed || ||
+|-
+| {{USS|Europa}} || NCC-1648 || {{class|Nimitz}} || destroyed || ||
+|-
+| {{USS|Kerala}} || NCC-1225 || {{class|Shepard}} || unknown || ||
+|-
+| {{USS|Ride}} || || {{class|Shepard}} || unknown || ||
+|-
+| {{USS|Shenzhou}} || NCC-1227 || {{class|Walker}} || abandoned || ||
+|-
+| {{USS|Shran}} || NCC-1413 || {{class|Magee}} || destroyed || ||
+|-
+| {{USS|Sioux}} || || {{class|Malachowski}} || unknown || ||
+|-
+| {{USS|Yeager}} || NCC-1437 || {{class|Cardenas}} || destroyed || ||
+|}
+
+== Mirror universe ==
+In the [[mirror universe]], [[Captain]] {{mu|Michael Burnham}} made a name for herself as "the [[Butcher]] of the Binary Stars" after directing an [[Terran Empire|Imperial]] assault in the system. According to {{mu|Voq}}, she killed thousands of Klingons with a single command. ({{DIS|The Wolf Inside}})
+
+== Stellar cartography == 
+On [[stardate]] 1292.4, the location of this battle was labeled in a chart used during a [[Section 31]] {{dis|Alpha Team|Section 31}} [[briefing]]. ({{film|14}})
+
+{{Federation-Klingon War (2256-57)}}
+
+== Appendices ==
+=== Background information ===
+{{AT|Into the Forest I Go}} erroneously referred to this conflict as the "Battle at the Binary Stars", though it is [[canon]]ically called "Battle of the Binary Stars" (in {{e|Context Is for Kings}}, {{e|Into the Forest I Go}} and {{e|Despite Yourself}}) and "Battle of the Binaries" (in {{e|Choose Your Pain}}).
+
+While the {{USS|Shenzhou}} was being designed, it was intended that the fleet of Starfleet ships in this battle would deliberately be in the shapes of various discarded ''Shenzhou'' design concepts. Recalled concept illustrator [[John Eaves]], "''I talked it over with [[Todd Cherniawsky]], who was the production designer by that point, and we eventually came up with the theory to explain why these new ships didn't have round nacelles and looked a bit out of place.''" Eaves and Cherniawsky conceived of the ships in the fleet as being similar to experimental X-planes from actual history, which had radically varying configurations even though they were all designed for the same purpose. The pair of designers conceived of this experimental phase as the result of a scenario they imagined, in which the Humans in Starfleet had decided they no longer wanted the Vulcans to be influential on matters of ship design. (''[[Star Trek: Discovery Designing Starships]]'', pp. 47, 55, 58)
+
+=== Apocrypha ===
+The novel ''[[Dead Endless]]'' depicts a parallel universe where Michael Burnham decided to trust her captain instead of firing on the Klingons. As a result, the Battle of the Binary Stars and the subsequent Federation-Klingon War never happened. The incident was instead called the Standoff at the Binary Stars.
+
+=== External link ===
+*{{mbeta}}
+
+{{DEFAULTSORT|Binary Stars, Battle of the}}
+
+[[de:Schlacht am Doppelstern]]
+[[fr:Bataille des étoiles binaires]]
+
+[[Category:Conflicts]]

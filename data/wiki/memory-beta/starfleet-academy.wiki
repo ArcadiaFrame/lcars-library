@@ -1,0 +1,157 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Starfleet Academy", revision 971137. https://memory-beta.fandom.com/wiki/Starfleet_Academy?oldid=971137
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses}}{{mirror counterpart}}{{spoilers}}{{categoried}}
+[[file:starfleetAcademy.jpg|thumb|'''Starfleet Academy''' logo. "Ex astris, scientia": "From the stars, knowledge".]]
+'''Starfleet Academy''' was a four-year institution of higher learning, the primary training facility for [[Starfleet]] [[officer]]s. Located at the [[San Francisco]] [[Presidio]], it was flanked between two overwhelming vistas: the [[Starfleet Command]], and the [[Point Bonita Lighthouse]]. It was approved and founded on [[13 December]] [[2161]]. Admission to the Academy was intensely competitive. ({{r|ST|Star Trek: The Next Generation Companion}}, {{rpg|Last Unicorn RPG|Starfleet Academy Handbook}}, {{r|ST|Federation: The First 150 Years}})
+
+==History and specifics==
+===History===
+[[file:starfleet Academy seal.jpg|thumb|Seal of Starfleet Academy.]]
+In the [[2140s]], the academy started as [[Starfleet training|training]] program for [[United Earth]]'s [[United Earth Starfleet|Starfleet]] personnel. ({{e|ENT|Storm Front, Part II}})
+
+Following the disappearance of the ''Slayton'' in [[2159]], Starfleet Admiral [[Somers]] proposed to establish the Academy to train all the future Starfleet officers. It was to ensure that they would not share the same fate as his son, the ''Slayton''{{'}}s chief engineer, [[Jack Somers]]. ({{c|SA|sub={{dis1|Starfleet Academy|IDW}}|{{a|IDW Starfleet Academy, Issue 3|Issue 3}}}})
+
+====24th century====
+In [[2368]], the {{USS|Enterprise|NCC-1701-D|-D}}'s captain, [[Jean-Luc Picard]], was asked to give a commencement speech for that year's graduating class. However, there was an incident with the [[Nova Squadron]] in which cadet [[Joshua Albert]] was killed when they attempted the [[Kolvoord Starburst]]. In [[2372]], [[Red Squad]] took part in Admiral [[James Leyton]]'s [[Leyton Affair|attempted coup]]. ({{e|TNG|The First Duty}}; {{e|DS9|Homefront|{{ed|Paradise Lost}}}})
+
+The campus was destroyed by the [[Breen]] during the [[Dominion War]]. ({{ss|TNG|sub=Strange New Worlds 9|{{ssd|Home Soil}}}})
+
+====32nd century====
+Following [[The Burn]] and Earth's departure from the Federation around [[3089]], Starfleet Academy's campus on Earh was no longer in use. However, it still stood when several members of the {{USS|Discovery}}'s crew were granted permission to beam down to the Campus in [[3189]]. ({{e|DSC|People of Earth}})
+
+A year later, in [[3190]], Starfleet Academy was reopened for the [[class of 3190]] aboard the [[Federation Headquarters]]. ({{e|DSC|{{ed|Kobayashi Maru}}}})
+
+Later, the Academy was moved aboard the {{USS|Athena}} and moved back to it's original location on Earth in San Francisco. ({{e|SA|Kids These Days}})
+
+===Requirements===
+[[file:academy EV.jpg|thumb|Starfleet Academy in the mid-[[23rd century]].]]
+Traditionally, when a person who wished to join Starfleet reached adulthood, they submitted an application and underwent a series of tests. If accepted, they trained at an Academy facility, such as the primary one at the [[San Francisco]] [[Presidio]] on [[Earth]]. A usual course of study for [[officer]]s is a four-year education, although accelerated programs and graduate training are available. [[Enlisted]] service requires a much shorter training course, sometimes at a satellite facility of the Academy or at another Starfleet installation. ({{r|ST|The Star Trek Encyclopedia}}, {{minicite}})
+
+[[file:starfleet Academy.jpg|thumb|Starfleet Academy grounds, circa [[2379]].]]
+The [[Starfleet Academy Preparatory Program]] was a course of testing for application to Starfleet Academy. ({{e|DS9|Facets}})
+
+The Academy's motto is "''Ex Astris, Scientia''", or "From the Stars, Knowledge." ({{n|TNG|The First Duty}})
+
+The facilities include [[holodeck]]s, located in [[Archer Hall]]. ({{ss|DS9|sub=Strange New Worlds VI|Best Tools Available}})
+
+In the mid-22nd century, all cadets were required to study the worlds that had been destroyed by their dominant species through wars and environmental mismanagement. ({{n|TOS|{{nd|Prime Directive}}}})
+
+In [[2371]], the entrance exam's final question was worth fifty points. ({{n|DS9|The Long Night}})
+
+===Required reading===
+* The [[Prime Directive]]
+* [[Starfleet General Orders and Regulations]]
+
+===Curriculum===
+:''see [[Starfleet Academy courses]].''
+
+===Personnel===
+====Senior personnel====
+* [[Chancellor of Starfleet Academy]]
+* [[Commandant of Starfleet Academy]]
+* [[Superintendent of Starfleet Academy]]
+
+''The nature of the division of responsibilities between the Commandant of Starfleet Academy and the Superintendent of Starfleet Academy has not been established. At the modern {{w|United States Naval Academy}}, the Superintendent is the officer in charge of the Academy and the Commandant oversees discipline and day-to-day operations involving midshipmen.''
+
+====Instructors====
+* [[Aaronson]]<ref name="Republic">{{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}}.</ref> ([[2250s]])
+* [[Professor]] [[Adara]]<ref name="A Time to Heal">{{n|TNG|sub=A Time to...|A Time to Heal}}.</ref> ([[24th century]])
+* Professor [[James Atheling]]<ref name="Planet of Judgment">{{n|TOS|Planet of Judgment}}.</ref> ([[23rd century]])
+* Professor [[Joen B'ton]]<ref name="The best and the brightest">{{n|TNG|sub={{dis1|Starfleet Academy|1990s book series}}|The Best and the Brightest}}.</ref> (24th century)
+* Professor [[Leo Brownell]]<ref name="Final Frontier">{{n|TOS|Final Frontier}}.</ref> (mid-[[23rd century]])
+* {{dis|Chan|Rear Admiral}}<ref name="PD">{{n|TOS|{{nd|Prime Directive}}}}.</ref> (2250s)
+* [[Pavel Chekov]]<ref name="exodus">{{n|TOS|{{nd|Exodus}}|sub=Vulcan's Soul}}.</ref> ([[2370s]])
+* [[Margaret C. Clark]]<ref name="Secret of the Lizard People">{{n|TNG|sub={{st|Starfleet Academy}}|Secret of the Lizard People}}.</ref> ([[2340s]])
+* [[Crown]]<ref name="S&A">{{n|NF|Stone and Anvil}}.</ref> (mid-24th century)
+* [[Howard Delapore]]<ref name="Captain's Honor">{{n|TNG|The Captains' Honor}}.</ref> (24th century)
+* [[Doctor]] [[Janice Eardman]]<ref name="Forgotten War">{{n|TNG|The Forgotten War}}.</ref> ([[2360s]])
+* [[Erdman]]<ref name="Survivors">{{n|TNG|Survivors}}.</ref> ([[2350s]])
+* Professor {{dis|Eufinger|Professor}}<ref name="Battlestations!">{{n|TOS|sub=Fortunes of War|Battlestations!}}.</ref> ([[2260s]])
+* [[Doctor]] [[Forbus]]<ref name="Survivors" /> (2350s)
+* [[Richard Galen]]<ref name="The best and the brightest" /> (24th century)
+* Professor [[John Gill]]<ref name="Strangers from the sky">{{n|TOS|Strangers from the Sky}}.</ref> (2250s)
+* {{dis|Graves|instructor}}<ref name="Galactic whirlpool">{{n|TOS|The Galactic Whirlpool}}.</ref> (23rd century)
+* [[Commander]] {{dis|Graves|Commander}}<ref name="Ancient Blood">{{n|TNG|Ancient Blood}}.</ref> (24th century)
+* [[Lieutenant commander]] [[Walker Keel]]<ref name="Losing the peace">{{n|TNG|Losing the Peace}}.</ref> (2340s)
+* Professor [[David Kincaid]]<ref name="Cloak">{{n|TOS|sub=S31|{{nd|Cloak}}}}.</ref> (mid-23rd century)
+* [[Lieutenant]] [[James T. Kirk]]<ref name="Republic" /> (2250s)
+* {{dis|Lynch|Professor}}<ref name="Worf's first adventure">{{n|TNG|sub={{dis1|Starfleet Academy|1990s book series}}|Worf's First Adventure}}.</ref> (24th century)
+* [[Mlikk]]<ref name="Articles of the Federation">{{n|ST|Articles of the Federation}}.</ref> (24th century)
+* [[Mayhar-Perth]]<ref name="Republic" /> (2250s)
+* Professor [[Naharodny]]<ref name="Many Splendors">{{eb|SCE|Many Splendors}}.</ref> (2360s)
+* [[Miles O'Brien]]<ref name="WYLB">{{e|DS9|What You Leave Behind}}.</ref> (2370s)
+* Professor [[Pembleton]]<ref name="Satisfaction isn't guaranteed">{{n2|DS9|sub=Worlds of DS9|sub2={{a|Worlds of Star Trek: Deep Space Nine, Volume Three|Volume Three}}|Ferenginar: Satisfaction is Not Guaranteed}}.</ref> (2350s-2370s)
+* Professor [[Pritchard]]<ref name="Secret of the Lizard People" /> (2340s)
+* [[Setheleyis th'Rasdeth]]<ref name="The Devil You Know">{{ss|DS9|sub=Prophecy and Change|The Devil You Know}}.</ref> (24th century)
+* [[Katrine Schönhertz]]<ref name="Many Splendors" /> (2350s)
+* Instructor {{kt|Ku}}<ref>{{c|TOS|sub={{cd|Reunion}}|{{a|Reunion, Part 2|Part 2}}}}.</ref> (2250s, [[Kelvin timeline]])
+* [[Captain]] [[Friedl Segfrunsdóttir]]<ref name="Harbinger">{{n|VAN|{{nd|Harbinger}}}}.</ref> (mid-23rd century)
+* [[Commander]] [[Juan Sierra]]<ref name="Secret of the Lizard People" /> (2340s)
+* [[Doctor]] {{dis|Steinberg|Doctor}}<ref name="Secret of the Lizard People" /> (2340s)
+* [[Stell]]<ref name="PA">{{ss|NF|Performance Appraisal}}.</ref> (24th century)
+* [[Doctor]] [[Dorian Schweitzer]]<ref name="Arbuk">{{n|VOY|Incident at Arbuk}}.</ref> (24th century)
+* [[Professor]] [[Alexander Trump]]<ref name="line-of-fire">{{n|TNG|sub={{dis1|Starfleet Academy|1990s book series}}|Line of Fire}}.</ref> (24th century)
+* [[Tho]]<ref name="The best and the brightest" /> (24th century)
+* [[T'Pelak]]<ref name="Survivors" /> (2350s)
+* Professor [[Richard Temore]]<ref name="The triangle">{{rpg|FASA RPG|The Triangle}}.</ref> (23rd century)
+* Professor [[Trumble]]<ref name="IDW SA">{{c|SA|sub={{dis1|Starfleet Academy|IDW}}|{{a|IDW Starfleet Academy, Issue 1|Issue 1}}}}.</ref> (2250s, [[Kelvin timeline]])
+* {{dis|Webb|Professor}}<ref name="Star Trek Adventures (RPG)">{{rpg|{{a|Star Trek Adventures (RPG)|Star Trek Adventures}}|Core Rulebook}}.</ref> (24th century)
+* [[Leslie Wong]]<ref name="In the Pale Moonlight">{{e|DS9|In the Pale Moonlight}}.</ref> (2360s)
+* [[Commander]] [[Zakarian]]<ref name="Caretaker">{{e|VOY|Caretaker}}.</ref> (2360s)
+* [[Commander]] [[Zarsh]]<ref name="Survivors" /> (2350s)
+* [[Lieutenant Commander]] {{kt|Montgomery Scott}}<ref name="Boldly Go 1">{{c|TOS|sub=Boldly Go|{{a|Boldly Go, Issue 1|Issue 1}}}}.</ref> ([[2260s]], [[Kelvin timeline]])
+* [[Jovar Tal]]<ref name="All Is Possible">{{e|DSC|All Is Possible}}.</ref>
+* Lieutenant [[Sylvia Tilly]] ([[3190]])<ref name="All Is Possible"/>
+
+===Groups===
+* [[Dream Team]]
+* [[Falcon Squadron]]
+* [[Forester's bridge simulation group]]
+* [[Nebula Squad]]
+* [[Nova Squadron]]
+* [[Omega Squad]]
+* [[Red Squad]]
+* [[Team Alpha]]
+* [[Team Delta]]
+* [[Zeta Squadron]]
+
+===Annex campuses/locations===
+* [[Sol system]]
+** Presidio Campus, [[San Francisco]], [[Earth]]
+** [[Starfleet Academy Phobos Campus|The Phobos Campus]], [[Mars]]<ref name="Starfleet Academy Handbook">{{rpg|Last Unicorn RPG|Starfleet Academy Handbook}}.</ref>
+** [[Starfleet Academy Venusian Campus|The Venusian Campus]], [[Venus]]<ref name="Starfleet Academy Handbook" />
+** [[Starfleet Academy Flight Range|The Academy Flight Range]], [[Saturn]]
+* [[Beta Aquilae II]], [[Beta Aquilae]] [[star]] [[system]]
+* [[Psi Upsilon III]], [[Psi Upsilon]] star system
+* [[Beta Ursae Minor II]], [[Beta Ursae Minor]] star system
+* [[College of Science]], {{planet|Academy}} [[planet]]<ref name="Planet of Judgment" />
+* [[Deneb V]], [[Deneb Kaitos]] [[system]]<ref name="The Kobayashi Alternative">{{g|TOS|The Kobayashi Alternative}}.</ref>
+* {{dis|Federation Headquarters|station}}<ref>{{e|DSC|{{ed|Kobayashi Maru}}}}.</ref>
+
+====Campus locations====
+<gallery>
+long range sensor lab.jpg|[[Long range sensor lab]] ([[Kelvin timeline]])
+</gallery>
+
+==See also==
+* [[Starfleet Academy graduating classes]], for list of Starfleet Academy students by year of graduation.
+
+{{incomplete}}
+
+==Appendices==
+===Connections===
+{{starfleet agencies}}
+
+===References===
+<references />
+* {{n1|TAS|The Ambergris Element}}
+* {{n|SA|The Best and the Brightest}}
+* {{n1|SA|{{nd|Starfleet Academy}}}}
+* {{c|PIC|sub=SA|sub2=Picard's Academy|{{a|Picard's Academy, Issue 1|Issue 1}}}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:federation Institutes of Higher Learning]]
+[[category:starfleet agencies]]

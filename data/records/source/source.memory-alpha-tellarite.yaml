@@ -1,0 +1,67 @@
+id: source.memory-alpha-tellarite
+type: source
+title: 'Memory Alpha: Tellarite'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tellarite
+    revision_id: 3506509
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Tellarite
+    url: https://memory-alpha.fandom.com/wiki/Tellarite
+    revision_id: 3506509
+    retrieved: '2026-12-01'
+    pageid: 6268
+    timestamp: '2026-08-30T05:51:20Z'
+    categories:
+    - Species
+    redirects_from:
+    - Tellarite (mirror)
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Tellarite language
+        planet: Tellar Prime, 61 Cygni system
+        quadrant: Alpha Quadrant
+    sections:
+    - History
+    - Pre-Federation
+    - Federation member
+    - After the Burn
+    - Mirror universe
+    - Biology
+    - Society and culture
+    - Technology
+    - Starship classes
+    - Individuals
+    - Appendices
+    - Appearances
+    - Background information
+    - Design
+    - Trivia and unused material
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Tellarite", revision 3506509
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tellarite.wiki

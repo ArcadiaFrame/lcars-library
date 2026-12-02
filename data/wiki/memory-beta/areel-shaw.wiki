@@ -1,0 +1,83 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Areel Shaw", revision 875006. https://memory-beta.fandom.com/wiki/Areel_Shaw?oldid=875006
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{characterbox
+| type = fed
+| Character Name = Areel Shaw
+| Image = areel Shaw.jpg
+| Caption = Areel Shaw in [[2267]].
+| Occupation = [[attorney]]
+| Marital Status = married
+| Spouse(s) = [[Samuel Cogley]]
+| Affiliation = [[Federation]], [[Starfleet]] ([[JAG]])
+| Height = 5'5"
+| Weight = 125 lbs.
+| Eye Color = blue
+| Hair Color = blonde
+| Assignment = chief prosecutor, Starfleet
+| altimage = a. Shaw-Cogley, 2280s.jpg
+| altcaption = Areel Shaw-Cogley in [[2287]].
+| PreviousOffices = [[Attorney General of the United Federation of Planets]]
+| Office = [[President of the United Federation of Planets]]
+| InOffice = from [[2270]]
+| Icon1 = {{icon|sealoftheFedPresident.jpg|Federation President}}
+}}
+'''Areel Shaw''' was a [[Human]] female who served in [[Starfleet]] as a [[Lieutenant]] and [[JAG]] [[officer]] before settling into private practice as a [[lawyer]].
+
+==Biography==
+In [[2262]], Shaw and [[James T. Kirk]] had a brief romance. [[2267|Five years later]], [[Lieutenant]] Shaw arrived at [[Starbase 11]] and was assigned as the prosecutor in the [[court martial]] hearing that was convened against Kirk, following the alleged death of [[Benjamin Finney]]. Despite her previous personal involvement with Captain Kirk, Shaw carried out her obligations fully and impartially, and presented a strong case against Kirk. Kirk was cleared when [[Commander]] [[Spock]] was able to reveal that Finney was still alive and trying to frame the captain. ({{e|TOS|Court Martial}})
+
+:''[http://www.startrek.com/database_article/shawa Startrek.com] indicates that Shaw and Kirk's relationship was in [[2263]] and thus only a four year difference between that event and the Finney case.''
+
+Following the completion of the court martial, Shaw struck a friendship with Kirk's defense attorney, [[Samuel Cogley]]. ({{c|TOS|The First Thing We Do...|... Let's Kill All the Lawyers!|Trial and Error!}})
+
+When the {{uSS|Enterprise|NCC-1701}} finished its [[five-year mission]], Shaw had been promoted to [[Attorney General of the United Federation of Planets]], greeting Kirk aboard the {{uSS|Theseus|NX-1987}}. Growing increasingly concerned of the threat posed by the [[Originalist]] faction, Shaw tried to convinced Kirk to run for the position of [[President of the United Federation of Planets]] in the upcoming election before the {{IKS|Gauntlet}} arrived, Kirk surrendering himself to its crew as means of keeping the peace. Furious, Shaw tried to convince [[Admiral]] [[Koraxi]] to no avail. Shaw was soon approached by Spock and [[Leonard McCoy]] with evidence of Koraxi being an Originalist who had allowed the [[Klingon]]s in. Taking command of the fleet, Shaw rescued Kirk before the Klingons fled. When the ''Enterprise'' took its leave, Kirk suggested that Shaw run for the presidency. ({{c|TOS|sub=Year Five|sub2=Weaker Than Man|{{a|Year Five, Issue 13|Issue 13}}|{{a|Year Five, Issue 14|Issue 14}}}})
+
+Still worried about the Originalists, Shaw asked Kirk to perform a "threat assessment" of their campaign strength and candidate on [[Andor|Andoria]]. ({{c|TOS|sub=Year Five|sub2=Weaker Than Man|{{a|Year Five, Issue 15|Issue 15}}}})
+
+By the time that the ''Enterprise'' returned to Earth, Shaw, now an official candidate for the presidency was present for the crew's final debrief, clashing with her opponent [[Renei]] with her biases against non-Federation races before the [[Tholian Assembly]], manipulated by [[Aegis]] attacked. When Renei proposed a nuclear holocaust to drive the Tholians off, Shaw and McCoy managed to argue against this long enough for the ''Enterprise'' to find a solution. In the aftermath, Shaw engaged in one last debate against Renei. ({{c|TOS|sub=Year Five|sub2=Experienced in Loss|{{a|Year Five, Issue 23|Issue 23}}|{{a|Year Five, Issue 24|Issue 24}}}})
+
+Shaw subsequently emerged victorious, being elected as [[President of the United Federation of Planets]]. As a personal favour to Kirk, she allowed him to oversee the development of the [[Enterprise colony]] on [[Lloyd-Zeta 9]], though just long enough for the colony to become self-sustaining. ({{c|TOS|sub=Year Five|sub2=Experienced in Loss|{{a|Year Five, Issue 25|Issue 25}}}})
+
+By [[2287]], Shaw and Cogley were [[marriage|married]] and had established a [[Cogley and Cogley|joint legal practice]] together on [[Earth]]. In that [[year]], Cogley and Shaw both defended Captain Kirk at a number of hearings at the [[Federation Council]] over his involvement with the [[Klingon]]s and the [[Nasgul]]. ({{c|TOS|The First Thing We Do...|... Let's Kill All the Lawyers!|Trial and Error!}})
+
+In [[2293]], Shaw attended Kirk's [[memorial service]] that was held on the grounds of [[Starfleet Academy]]. Also in attendance were former crewmembers of the {{USS|Enterprise|NCC-1701}} and some of his other old "acquaintances". ({{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+==Images==
+<gallery>
+areel Shaw.jpg
+a. Shaw-Cogley, 2280s.jpg
+areelY5-13.jpg
+iKS Gauntlet.jpg
+</gallery>
+
+==Appendices==
+===Connections===
+{{starbase 11 personnel}}
+{{federation presidents}}
+
+===Appearances and references===
+====Appearances====
+;[[2267]]:
+* {{e|TOS|Court Martial}}
+;[[2270]]:
+* {{c|TOS|sub=Year Five|{{a|Year Five, Issue 13|Issue 13}}|{{a|Year Five, Issue 14|Issue 14}}|{{a|Year Five, Issue 15|Issue 15}}|sub2=Weaker Than Man}}
+* {{c|TOS|{{a|Year Five, Issue 25|Issue 25}}|sub=Year Five|sub2=Experienced in Loss}}
+;[[2288]]:
+* {{c|TOS|sub=The Trial of James T. Kirk|The First Thing We Do...|... Let's Kill All the Lawyers!|Trial and Error!}}
+;[[2293]]:
+* {{n|TOS|sub=Crucible|The Fire and the Rose}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Shaw, Areel}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:lawyers]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet JAG personnel]]
+[[category:starfleet lieutenants]]
+[[category:starbase 11 personnel]]
+[[category:23rd century births]]

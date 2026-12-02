@@ -1,0 +1,60 @@
+id: source.memory-alpha-milky-way-galaxy
+type: source
+title: 'Memory Alpha: Milky Way Galaxy'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-milky-way-galaxy
+    revision_id: 3384782
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Milky Way Galaxy
+    url: https://memory-alpha.fandom.com/wiki/Milky_Way_Galaxy
+    revision_id: 3384782
+    retrieved: '2026-12-01'
+    pageid: 2775
+    timestamp: '2025-10-19T22:58:14Z'
+    categories:
+    - Galaxies
+    - Mirror universe
+    redirects_from:
+    - Milky Way
+    - The Milky Way
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Milky Way Galaxy
+        aka: The Galaxy
+        type: Galaxy
+        class: Spiral galaxy
+        location: Local Group; Universe
+        satellites: Large Magellanic Cloud; Small Magellanic Cloud
+    sections:
+    - Characteristics
+    - History
+    - Depictions
+    - Appendices
+    - Related topics
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Milky Way Galaxy", revision 3384782
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/milky-way-galaxy.wiki

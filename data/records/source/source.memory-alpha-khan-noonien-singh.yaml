@@ -1,0 +1,73 @@
+id: source.memory-alpha-khan-noonien-singh
+type: source
+title: 'Memory Alpha: Khan Noonien Singh'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-khan-noonien-singh
+    revision_id: 3513906
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Khan Noonien Singh
+    url: https://memory-alpha.fandom.com/wiki/Khan_Noonien_Singh
+    revision_id: 3513906
+    retrieved: '2026-12-01'
+    pageid: 84420
+    timestamp: '2026-09-25T08:06:29Z'
+    categories:
+    - Augments
+    - Earth government officials
+    - Humans
+    - SS Botany Bay personnel
+    redirects_from:
+    - Khan Singh
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human Augment
+        rank: Dictator
+        occupation: Former absolute ruler of more than one-quarter of Earth, from Asia to the Middle East
+        status: Deceased
+        datestatus: '2285'
+        born: Mid-20th century, Earth (original timeline); Early 21st century, Earth (temporal altered timeline)
+        died: 2285; USS Reliant (NCC-1864) bridge
+        relative: Ronu Noonien-Singh (descendant); Manu Noonien-Singh (descendant); La'An Noonien-Singh (descendant)
+        mstatus: Widower
+        spouse: Khan's wife
+        actor: Ricardo Montalban (primary); Desmond Sivan; Naveen Andrews (voice)
+    sections:
+    - Biography
+    - 20th century origins
+    - 21st century temporal changes
+    - 23rd century return
+    - Second exile
+    - The beginning of vengeance
+    - Legacy
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Khan Noonien Singh", revision 3513906
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/khan-noonien-singh.wiki

@@ -1,0 +1,111 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "USS Shenzhou", revision 3450992. https://memory-alpha.fandom.com/wiki/USS_Shenzhou?oldid=3450992
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar starship
+|image       = USS Shenzhou.jpg
+|caption    = The Shenzhou in 2256
+|name        = USS ''Shenzhou''
+|dt          = USS ''Shenzhou''
+|class       = {{class|Walker}}
+|registry    = [[NCC]]-1227
+|owner       = {{Federation}}
+|operator    = [[Starfleet]]
+|status      = Abandoned
+|datestatus  = 2256
+| image2     = USS Shenzhou, ventral.jpg
+|caption2 = Ventral view
+}}
+{{mirror disambiguation|ISS Shenzhou}}
+{{aquote|''Shenzhou'' is old, but she gets us where we need to go.|Philippa Georgiou''' to [[Michael Burnham]]'''<nowiki/>|2249|Battle at the Binary Stars}}
+The '''USS ''Shenzhou'' (NCC-1227)''' was a [[23rd century]] [[Federation]] {{class|Walker}} [[starship]] operated by [[Starfleet]], under the command of [[Captain]] [[Philippa Georgiou]]. ({{DIS|The Vulcan Hello}})
+
+== Service history ==
+The ''Shenzhou'' was launched into service from the [[San Francisco Fleet Yards]], [[Earth]]. The ship's motto was, "''All existing things are really one.''" ({{DIS|The Vulcan Hello|Battle at the Binary Stars}})
+{{bginfo|This is a quote from {{w|Zhuang Zhou|Zhuangzi}}, a Chinese philosopher. ''{{el|brainyquote.com/quotes/quotes/z/zhuangzi394403.html}}''}}
+[[File:USS Shenzhou at warp.jpg|thumb|The USS ''Shenzhou'' at warp]]
+
+Under the command of Captain Georgiou, ''Shenzhou'' visited {{dis|Vulcan|planet}} in [[2249]] where it received its [[first officer]] &ndash; recent graduate of the [[Vulcan Science Academy]], [[Michael Burnham]]. ({{DIS|Battle at the Binary Stars}})
+
+In [[2256]], the ''Shenzhou'' conducted a mission to the [[Crepusculan homeworld]], where a [[landing party]] revived a dry [[water]] [[well]]. Due to [[communication]]s interference from a fast-moving [[storm]], Captain Georgiou and Commander Burnham contacted the ship by making a [[Starfleet insignia]] in the [[desert]] [[sand]], signaling the ''Shenzhou'' to fly into the planet's lower atmosphere and [[transport]] the officers from close range. ({{DIS|The Vulcan Hello}})
+
+===The Battle of the Binary Stars===
+[[File:USS Shenzhou versus Klingons.jpg|thumb|left|''Shenzhou'' faces the Klingon armada]]
+Following that mission, the ''Shenzhou'' was dispatched to a [[binary star system]] on the outer edge of [[Federation space]] to investigate damage to an [[interstellar relay]]. After encountering [[Sarcophagus|a Klingon vessel]], and ultimately a [[fleet]], the ''Shenzhou'' was the first ship to be attacked in the [[Battle of the Binary Stars]]. ({{DIS|The Vulcan Hello|Battle at the Binary Stars}})
+
+During the battle, the ''Shenzhou'' took fire from multiple attackers, defending the crippled {{USS|T'Plana-Hath}} before herself suffering heavy damage, losing [[shields]] and [[impulse engine]]s. Adrift in the [[star system|system]]'s [[asteroid belt|debris ring]], the ''Shenzhou'' was rescued by the {{USS|Europa|NCC-1648}}, which used its [[tractor beam]] to prevent the ''Shenzhou'' from colliding with an [[asteroid]]. ({{DIS|The Vulcan Hello|Battle at the Binary Stars}}) 
+
+[[File:Escape pods abandon Shenzhou.jpg|thumb|Escape pods evacuate the crew of the ''Shenzhou'']]
+Despite their ship being disabled, Captain Georgiou and the crew of the ''Shenzhou'' mounted an offensive against the Klingon [[Sarcophagus|capital ship]], resulting in the crippling of its defenses and the death of its commander, [[T'Kuvma]]. Although Georgiou herself also was killed in the attack, the surviving members of the ''Shenzhou'' [[crew]] were able to escape, leaving the ship abandoned. ({{DIS|The Vulcan Hello|Battle at the Binary Stars}})
+
+===Legacy===
+[[File:USS Shenzhou bridge wrecked.jpg|thumb|left|The wrecked bridge of the ''Shenzhou'' exposed to space]]
+The wrecked ''Shenzhou'' remained adrift for six months following the battle, at which point Klingons [[Voq]] and [[L'Rell]] boarded the ship in order to loot its [[dilithium processing unit]] with which to repair their own ship. Voq was later marooned aboard the ''Shenzhou'' by {{dis|Kol|Klingon}} and left to die, though Voq was rescued shortly afterward by L'Rell. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+A drawing of the ''Shenzhou'' was among several images of starships on display in the [[mess hall]] aboard the {{USS|Discovery}} when ''Shenzhou'' survivor Michael Burnham joined that ship some months later. ({{DIS|Context Is for Kings}})
+
+[[File:USS Shenzhou pin.jpg|thumb|Chief Kyle's ''Shenzhou'' pin]]
+For [[Starfleet Remembrance Day]] on the {{USS|Enterprise|NCC-1701}} in [[2259]], [[Chief]] [[Kyle]] wore a pin memorializing the crewmates he had lost from the ''Shenzhou''. ({{SNW|Memento Mori}})
+{{clear}}
+
+== Command crew ==
+[[File:USS Shenzhou bridge.jpg|thumb|Captain Georgiou on the bridge of the ''Shenzhou'']]
+*[[Commanding officer]]
+**[[Philippa Georgiou]] ([[2240s]]&ndash;[[2256]])
+*[[First officer]]
+**[[Michael Burnham]] (2250s&ndash;2256)
+*[[Chief medical officer]]
+**[[Nambue]] (2240s&ndash;2256)
+*[[Operations officer]]
+**[[Danby Connor]] (2250s&ndash;2256)
+*[[Science officer]]
+**[[Saru]] (2240s&ndash;2256)
+*[[Communications officer]]
+**[[Troy Januzzi]] (2250s&ndash;2256)
+*[[Helm officer]]
+**[[Keyla Detmer]] (2250s&ndash;2256)
+*[[Tactical officer]]
+**[[Kamran Gant]] (2250s&ndash;2256)
+'''See also:''' [[Shenzhou crewmember 001|USS ''Shenzhou'' personnel]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{e|The Vulcan Hello}}
+** {{e|Battle at the Binary Stars}}
+** {{e|Context Is for Kings}} (image only)
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+</div>
+
+=== Background information ===
+Although it first appeared in "The Vulcan Hello", the ''Shenzhou''{{'}}s interior was shown in a chronologically earlier {{dis|flashback|story device}} sequence (in addition to later-set footage) in "Battle of the Binary Stars".
+
+The set used as the ''Shenzhou'' bridge was one of the first sets which the {{s|DIS}} production crew filmed on. ("[[Designing Discovery|Designing ''Discovery'']]", [[DIS Season 1 DVD]] & [[DIS Season 1 Blu-ray|Blu-ray]] special features) The set of the ship's interior was later reused as the interiors of the {{USS|Glenn}} and {{USS|Discovery}}, with just a few changes. ({{AT|Context Is for Kings}}) The bridge set was used as the bridge of the {{USS|Gagarin|NCC-1309}} in the episode {{e|Si Vis Pacem, Para Bellum}}, which also featured the ''Gagarin'' represented by a graphic of a ''Walker''-class starship on monitors aboard ''Discovery''. {{trekcore|s=blog|wp-content/uploads/2017/11/ryhs-battle-scans.jpg}}
+
+[[David Mack]], who wrote the [[Gallery DIS]] novel ''[[Desperate Hours]]'', developed the characters and even the names of a number of the ''Shenzhou'' background crew. He noted that "''Most of them I developed on my own, along with detailed character bios, backstories, quirks, interests, etc. Those were then submitted to the show via [[Kirsten Beyer]] for approval. Some, such as Gant, Detmer, and Jannuzzi [sic], ended up being used on the show. (A few, like Connor and Britch Weeton, were established by the show's writers.) Also, Kirsten tells me that the ''Shenzhou'' bridge crew actors were given my bios of their characters to provide a foundation for their performances.''" {{el|http://www.trekbbs.com/threads/discovery-desperate-hours-by-david-mack-review-thread.289779/page-6#post-12191134}}
+
+The voice for the [[Shenzhou Computer]] was provided by [[Tasia Valenza]], who previously appeared in {{TNG|Coming of Age}} as [[T'Shanik]]. Valenza is the first actor from previous ''[[Star Trek]]'' installments to appear on ''Star Trek: Discovery''.
+
+The ship appears to be named after the [[20th century]] {{w|Shenzhou (spacecraft)|Chinese spacecraft}}, or the {{w|China Manned Space Program|Chinese space program}} in the 20th and 21st centuries of that same name. The name can be somewhat translated as "Divine Vessel".
+
+According to a fact sheet shown at a mirror universe exhibition running concurrent with San Diego Comic Con 2018, [[ISS Shenzhou|its mirror universe counterpart]] had a maximum speed of warp six. {{trekcore|s=blog|2018/07/inside-star-trek-discovery-mirror-universe-at-sdcc/}}
+
+=== Apocrypha ===
+The [[Gallery DIS]] [[novel]] ''[[Desperate Hours]]'' establishes that Burnham's predecessor as first officer was an [[Andorian]] named {{mb|Sonnisar ch'Theloh}}, who served in that role from [[2251]] to [[2255]] before accepting a post as commanding officer of the {{mb|USS Tereshkova (23rd century)|USS ''Tereshkova''}}, with the ''Shenzhou''{{'}}s [[second officer]] Lieutenant Commander {{mb|Itzel Garcia}} joining ch'Theloh as his first officer. It also establishes that both the ''Shenzhou'' and the {{USS|Enterprise|NCC-1701}} fell under Admiral Anderson's jurisdiction.
+
+In [[2020 (production)|2020]], ''[[Star Trek Online]]'' introduced the {{mb|Shenzhou class|''Shenzhou'' class}}, an unlockable cosmetic skin as a 25th century successor to the 23rd century ''Walker'' class, {{el|playstartrekonline.com/en/news/article/11480873}} named in honor of the ''Walker''-class USS ''Shenzhou''.
+
+=== External link ===
+*{{mbeta||USS ''Shenzhou''}}
+
+[[ca:USS Shenzhou (NCC-1227)]]
+[[cs:USS Shenzhou]]
+[[de:USS Shenzhou]]
+[[fr:USS Shenzhou (NCC-1227)]]
+[[ja:USSシェンジョウ]]
+[[pl:USS Shenzhou (NCC-1227)]]
+[[pt:USS Shenzhou (NCC-1227)]]
+[[ru:USS Шэньчжоу]]
+[[sr:УСБ Шензоу]]
+
+[[Category:Federation starships|Shenzhou]]

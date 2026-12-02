@@ -1,0 +1,63 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Sarcophagus", revision 3447990. https://memory-alpha.fandom.com/wiki/Sarcophagus?oldid=3447990
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar starship
+| image       = Klingon ship of the dead forward view.jpg
+| name        = ''Sarcophagus''
+| dt          = ''Sarcophagus''
+| owner       = [[House of T'Kuvma]]<br>[[House of Kor]]
+| status      = Destroyed
+| datestatus  = 2256
+}}
+{{Aquote|This ship belonged to [[T'Kuvma's father 001|my father]]. Upon his [[death]], it lay abandoned until&hellip; I discovered it and vowed to restore [[honor]] to [[House of T'Kuvma|my House]].|[[T'Kuvma]]|2256|Battle at the Binary Stars}}
+The '''''Sarcophagus''''', or '''''Ship of the Dead''''', was a [[Klingon]] [[starship]] that originally served as the [[command vessel]] of the [[House of T'Kuvma]].
+
+== History ==
+[[File:Sarcophagus ship derelict.jpg|thumb|The wreck of the ''Ship of the Dead'']]
+The [[ship]], which was considered holy, belonged to [[T'Kuvma's father 001|T'Kuvma's father]]. Upon his [[death]], when [[T'Kuvma]] was a [[child]], it lay abandoned for [[Klingon 23rd children|children]] to play in until T'Kuvma rediscovered it and [[vow]]ed to restore the [[honor]] of [[House of T'Kuvma|his House]].
+
+In [[2256]], the ''Sarcophagus'' was encountered by the {{USS|Shenzhou}} at the edge of [[Federation space]], six [[light year]]s from [[Gamma Hydra]]. The vessel later instigated the [[Battle of the Binary Stars]], by firing on the ''Shenzhou'', but was disabled by a [[bomb]] afterward, and T'Kuvma was killed by a [[Starfleet]] [[boarding party]]. ({{DIS|The Vulcan Hello|Battle at the Binary Stars}})
+
+The vessel was left stranded in the [[binary star system|binary system]] for six [[month]]s afterwards, with dwindling [[food]] supplies and no way to repair or replace its [[dilithium processing unit]]. {{dis|Kol|Klingon}} of the [[House of Kor]] eventually arrived and bought the allegiance of the ''Sarcophagus''{{'}} [[crew]] by [[bribery|bribing]] them with food, before claiming the vessel as his own and leaving [[Voq]] to die on the derelict ''Shenzhou''. ({{DIS|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+The ''Sarcophagus'' was used by Kol as his personal [[flagship]], directing {{dis|Federation-Klingon War|2256-57|the war effort}} from its [[bridge]]. When an invitation was received from the [[planet]] [[Pahvo]] in [[2257]], Kol ordered the ship to set a [[course]] to that destination. ({{DIS|Si Vis Pacem, Para Bellum}})
+
+[[File:Battle at Pahvo.jpg|thumb|The ''Sarcophagus'' and ''Discovery'' battle over Pahvo]]
+The ''Sarcophagus'' arrived at Pahvo in a [[cloak]]ed state, and Kol prepared to destroy the planet but was forced to [[Battle at Pahvo|engage]] the {{USS|Discovery}} when the [[Federation]] [[starship]] appeared in [[orbit]]. The [[Klingon]] vessel decloaked, allowing the ''Discovery'' to use the ship's momentary vulnerability to [[beam]] a boarding party aboard. When the ''Discovery'' then utilized its [[spore drive]] to outmaneuver the Klingon vessel, the ''Sarcophagus'' was recloaked, under Kol's orders. However, this was exactly what the [[USS Discovery personnel|crew of the Starfleet ship]] wanted, as it enabled them to use [[sensor]]s covertly planted aboard to develop an [[algorithm]] to detect the imperfections in the Klingon cloaking [[technology]]. With the algorithm completed, the ''Discovery'' was able to easily locate and destroy the Ship of the Dead. ({{DIS|Into the Forest I Go}})
+
+''Inside the [[mycelial network]] in 2257 of the [[mirror universe]], [[Paul Stamets]] and {{mu|Paul Stamets|his mirror-universe counterpart}} briefly viewed a [[holographic]] display of the ''Sarcophagus'' while attempting to map their way out of the network. The display was overlaid with the [[coordinates]] of [[spore jump]]s the ''Discovery'' had made, but the graphic of the ship soon disappeared, leaving only the view of the coordinates, which the prime-[[universe]] Stamets then deactivated.'' ({{DIS|Vaulting Ambition}})
+
+== Technical data ==
+[[File:The Sarcophagus.jpg|thumb|''Sarcophagus'' ship with tractor beam activated]]
+The vessel was significantly larger than a [[Federation]] {{class|Walker}} [[starship]] and was covered with thousands of hollow, ornamental, metallic pods that were tightly interlocked to form a symbolic [[armor]]. These [[casket]]s contained a "[[Black Fleet]]" of remains of [[warrior]]s, dating back as far as [[distant past|thousands of years]]. T'Kuvma had also devised a way to emit a form of [[stealth]] mode described as a [[cloaking screen]]. The ship could generate a multitude of [[tractor beam]]s from its "neck" section. It was armed with [[directed energy weapon]]s and [[torpedo]]es, and possessed enough firepower to destroy the surface of a habitable [[planet]]. ({{DIS|The Vulcan Hello}})
+
+The ship's [[bridge]] was multi-leveled, and roughly four times the size of any Federation ship's. It was also well over six hundred [[meter]]s in length. ({{DIS|Into the Forest I Go}})
+
+== Personnel ==
+{{see-list|Sarcophagus personnel}}
+
+== Appendices ==
+=== Background information ===
+The [[viewscreen]] display of the vessel aboard {{USS|Shenzhou}} identified this vessel as an "Unknown Klingon Command Vessel". 
+The series' press kit identified it as "The Sarcophagus Ship", while other background sources identified it under the similarly titled "Klingon 'sarcophagus ship'". {{TrekMovie.com|2017/07/20/sdcc17-star-trek-discovery-concept-art-details-klingon-and-federation-ships/}} {{trekcore|s=blog|2017/09/klingon-sarcophagus-ship-secrets-revealed-in-new-star-trek-discovery-producer-interview/}}
+
+A feature on the ship in ''[[SFX]]'' magazine (issue 292, p. 83) described the ship as two hundred years old, and three times the size of its Federation counterparts. It was said to have no consoles, because its crew interfaced with their computers directly via their ornate [[silver]] masks.
+
+The steps of the ''Sarcophagus''{{'}} bridge were etched (in [[Klingonese]]) with lines from the [[Pocket TOS]] {{novel}} ''[[The Final Reflection]]'' by [[John M. Ford]]. ({{AT|Into the Forest I Go}})
+
+Flooring from the ''Sarcophagus''{{'}} bridge was synthetically aged and then reused, combined with various other repurposed set pieces, in the creation of {{mu|Sarek}}'s camp in {{e|The Wolf Inside}}. ({{AT|The Wolf Inside}}) The set of the ''Sarcophagus''{{'}} graveyard chamber was likewise reused for production on {{e|Will You Take My Hand?}}, to create the set of a [[cabaret]] in an [[Orion outpost]] on [[Qo'noS]]. On that occasion, the graveyard chamber set was combined with a reuse of a set that had served, earlier in the show's [[DIS Season 1|first season]], to represent the {{ISS|Charon}}'s [[throne room]]. ("[[Designing Discovery|Designing ''Discovery'']]", [[DIS Season 1 DVD]] & [[DIS Season 1 Blu-ray|Blu-ray]] special features)
+
+=== Apocrypha ===
+In the ''[[Star Trek Online]]'' short story "Step Right Up", a disreputable Klingon [[archaeologist]] named Tortoth claimed to have recovered the ship's schematics from the wreckage of its final battle at [[Pahvo]], and revealed a rebuilt ''Sarcophagus'' &ndash; equipped with modern ([[25th century]]) technology &ndash; at a press conference on [[Risa]], where he invited viewers to place orders for a ''Sarcophagus'' of their own. {{el|arcgames.com/en/games/star-trek-online/news/detail/10775424-%22step-right-up%22}} The blog post coincided the ship's release in the "Discovery Lock Box" in {{m|January|2018}}, designated as the "Sarcophagus Dreadnought Carrier". The ''Sarcophagus'' also appears in a "Task Force Operation" &ndash; a multi-player mission &ndash; that recreates the [[Battle of the Binary Stars]].
+
+The ''Sarcophagus'' is featured in ''[[Star Trek: Fleet Command]]'' as an epic 3* ship, designed for PVP on "takeover nodes".
+
+=== External link ===
+* {{mbeta-title|Sarcophagus (starship)|Sarcophagus}}
+
+[[de:Sarcophagus]]
+[[fr:Sarcophagus]]
+[[pl:Sarkofag]]
+
+[[Category:Klingon starships]]

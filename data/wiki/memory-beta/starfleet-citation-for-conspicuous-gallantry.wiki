@@ -1,0 +1,24 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Starfleet Citation for Conspicuous Gallantry", revision 890159. https://memory-beta.fandom.com/wiki/Starfleet_Citation_for_Conspicuous_Gallantry?oldid=890159
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Starfleet Citation for Conspicuous Gallantry''' was an award honoring an act of special heroism by a member of [[Starfleet]]. 
+
+==History and specifics==
+[[Captain]] [[James T. Kirk]] received this citation from [[weapons officer|Chief Weapons Officer]] [[Aldous Kramer]] during his [[2250s]] service aboard {{USS|Farragut|NCC-1647}}, when Kirk saved nine people (including Kramer) after a premature [[weapon]] detonation took out most of ''Farragut''{{'}}s starboard pod. This citation was among the abbreviated list of Kirk's decorations read at his [[court martial]] in [[2267]]. ({{n|TOS|The Kobayashi Maru}}; {{e|TOS|Court Martial}})
+
+Starfleet awarded [[Dr.]] [[Doris Evanofski]] this award for her contribution to a harrowing rescue mission in [[space]]. ({{rpg|FASA RPG|sub=Adventure Book|Again, Troublesome Tribbles}})
+
+[[Lieutenant]] [[Sam Fuller]], [[Ensign|Ensigns]] [[Kell (Jon Anderson)|Jon Anderson]], [[Luis Benitez]], [[Leslie Parrish]], and the rest of their security squad received this citation for their actions in System 1324 against the [[Orion]]s. ({{n|TOS|sub=Errand of Vengeance|The Edge of the Sword}})
+
+[[Lieutenant]] [[David McAllan]] and [[Crewperson]]s [[Stephen Drew]] and [[Claire Eddy]], all of the [[USS da Vinci|USS ''da Vinci'']], were posthumously awarded this citation for their self-sacrificing actions during the crisis at [[Galvan VI]].  ({{eb|SCE|Wildfire, Book 2}})
+
+After she took command of the {{USS|Defiant|NX-74205) (II}} in the midst of battling a trio of rogue [[Jem'Hadar fighter]]s [[Ezri Dax]] was nominated to receive the award. ({{n|DS9|Avatar, Book One}})
+
+The medal itself consisted of a gold pin and purple ribbon. ({{eb|SCE|Breakdowns}})
+
+==Appendices==
+===External link===
+* {{memoryalpha}}
+
+[[Category:Awards]]
+[[Category:Starfleet]]

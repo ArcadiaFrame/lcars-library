@@ -1,0 +1,49 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Danby Connor", revision 709356. https://memory-beta.fandom.com/wiki/Danby_Connor?oldid=709356
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}{{Quote|Why are we fighting? We're Starfleet. We're explorers, not soldiers.|Danby Connor, 2256|Battle at the Binary Stars}}
+
+{{Characterbox
+|type = fed
+|Image = D. Connor.jpg
+|Species = [[Human]]
+|Gender = Male
+|Died = [[May]] 11, [[2256]]
+|Affiliation = [[Federation]] [[Starfleet]]
+|Occupation = [[officer]], [[Federation Starfleet]]
+|PrevAssign = [[yeoman]], {{USS|Shenzhou}}
+|FinalAssign = [[operations officer]], {{USS|Shenzhou}}
+|Rank = [[ensign]]
+|Insignia = [[file:DIS ops ens insignia.png|110px]]}}
+
+'''Danby Connor''' was a male [[human]] [[Starfleet]] [[officer]] in the [[2250s]]. Connor served aboard the {{USS|Shenzhou}} under the command of [[Captain]] [[Philippa Georgiou]]. He was killed in action during the [[Battle of the Binary Stars]]. ({{e|DSC|The Vulcan Hello}})
+
+==Biography==
+In [[2255]], [[Ensign]] Connor served on the {{USS|Shenzhou}} as [[Captain]] [[Philippa Georgiou]]'s [[yeoman]]. ({{n|DSC|Desperate Hours}})
+
+By [[May]], [[2256]] he became [[operations manager]], and served in that capacity during the [[Battle of the Binary Stars]]. In the opening part of the engagement he was injured by an overload in his [[console]]. Captain Georgiou ordered him to [[sickbay]], but the disorientated went to the [[brig]] instead. He was killed, when the ''Shenzhou''{{'}} [[hull]] was breached and he was sucked out into [[space]]. ({{e|DSC|Battle at the Binary Stars}})
+
+==Appendices==
+===Connections===
+{{USS Shenzhou personnel}}
+
+===Appearances===
+* {{n|DSC|Desperate Hours}}
+* {{e|DSC|The Vulcan Hello}} {{1st}}
+* {{e|DSC|Battle at the Binary Stars}}
+* {{e|DSC|Despite Yourself}} ({{small|flashback}})
+
+===External link===
+* {{Memoryalpha}}
+
+{{DEFAULTSORT:Connor, Danby}}
+[[Category:Humans]]
+[[Category:Humans (23rd century)]]
+[[Category:Starfleet personnel]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starfleet ensigns]]
+[[Category:Starfleet yeomen]]
+[[Category:Starfleet operations personnel]]
+[[Category:USS Shenzhou personnel]]
+[[Category:Starfleet casualties]]
+[[Category:2256 deaths]]

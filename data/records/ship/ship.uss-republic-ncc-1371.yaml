@@ -1,0 +1,25 @@
+id: ship.uss-republic-ncc-1371
+type: ship
+title: USS Republic (NCC-1371)
+aliases:
+- NCC-1371
+- USS Republic (Constitution class)
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-uss-republic-ncc-1371
+    revision_id: 977135
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  registry: NCC-1371
+  class: class.constitution
+  fate:
+    what: decommission (2268)
+  name: Republic
+  prefix: USS
+notes: 'Created 2026-12-01 from wiki imports import.memory-beta-uss-republic-ncc-1371 (Arcadia approved creating
+  the proposals). No Memory Alpha page: apocrypha only.'

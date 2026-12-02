@@ -1,0 +1,78 @@
+id: source.memory-beta-elizabeth-dehner
+type: source
+title: 'Memory Beta: Elizabeth Dehner'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-elizabeth-dehner
+    revision_id: 778456
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Elizabeth Dehner
+    url: https://memory-beta.fandom.com/wiki/Elizabeth_Dehner
+    revision_id: 778456
+    retrieved: '2026-12-01'
+    pageid: 5426
+    timestamp: '2021-08-26T12:45:31Z'
+    categories:
+    - 2265 deaths
+    - Doctors
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Starfleet casualties
+    - Starfleet medical personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Elizabeth Dehner
+        gender: female
+        species: Human
+        died: '2265'
+        father: Gerald Dehner
+        marital status: single
+        height: 5'10"
+        weight: 141 lbs.
+        eye color: Blue
+        hair color: Blonde
+        affiliation: Federation, Starfleet
+        finalassign: psychiatry, USS Enterprise (NCC-1701)
+        insignia: 25px|Assignment image. Sleeve image.
+    sections:
+    - Biography
+    - Connections
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Elizabeth Dehner", revision 778456
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/elizabeth-dehner.wiki

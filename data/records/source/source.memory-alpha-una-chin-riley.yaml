@@ -1,0 +1,100 @@
+id: source.memory-alpha-una-chin-riley
+type: source
+title: 'Memory Alpha: Una Chin-Riley'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-una-chin-riley
+    revision_id: 3528149
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Una Chin-Riley
+    url: https://memory-alpha.fandom.com/wiki/Una_Chin-Riley
+    revision_id: 3528149
+    retrieved: '2026-12-01'
+    pageid: 97044
+    timestamp: '2026-11-24T10:21:42Z'
+    categories:
+    - Illyrians
+    - Starfleet command personnel
+    - USS Archer personnel
+    - USS Aryabhatta personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Martin Luther King Jr. personnel
+    redirects_from:
+    - Noona
+    - Number One
+    - Una
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2259'
+        tab2: '2254'
+        tab3: '2253'
+        tab4: 2220s
+        species: Illyrian
+        affiliation: Federation Starfleet
+        rank: Commander
+        occupation: Executive officer/Helmsman, USS Enterprise (NCC-1701)
+        serial number: SHO426-0523CMS
+        status: Active
+        datestatus: '2262'
+        born: Early 23rd century, Illyria
+        father: Una's father
+        mother: Una's mother
+        sibling: Una's brother
+        actor: Majel Barrett; Rebecca Romijn (primary); Anna Claire Beitel
+    sections:
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - Early postings and assignments
+    - Service aboard the Enterprise
+    - '2248'
+    - '2250'
+    - '2253'
+    - '2254'
+    - '2256'
+    - '2257'
+    - '2258'
+    - '2259'
+    - '2260'
+    - '2261'
+    - '2262'
+    - Legacy
+    - Personal interests
+    - Hobbies
+    - Relationships
+    - Friendships
+    - La'An Noonien-Singh
+    - Christopher Pike
+    - Alternate timelines
+    - Awards and honors
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Una Chin-Riley", revision 3528149
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/una-chin-riley.wiki

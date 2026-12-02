@@ -1,0 +1,77 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Benjamin Finney", revision 3441927. https://memory-alpha.fandom.com/wiki/Benjamin_Finney?oldid=3441927
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Benjamin Finney.jpg
+|caption       = Lieutenant Commander Benjamin Finney
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant commander]]
+|occupation    = [[Records officer]], {{USS|Enterprise|NCC-1701}}
+|status        = [[Arrest]]ed
+|datestatus    = 2267
+|mstatus       = [[Married]]
+|spouse        = [[Finney's mother 001|Finney's wife]]
+|children      = [[Jame Finney]] (daughter)
+|actor         = [[Richard Webb]]
+}}
+ 	
+{{aquote|Officers and gentleman&hellip; captains all! Except for Finney, and his one mistake.|Ben Finney|2267|Court Martial}}
+
+[[Lieutenant Commander]] '''Benjamin "Ben" Finney''' was a [[male]] [[Human]] [[Starfleet]] [[officer]] in the [[23rd century]]. He served in the [[command division]] aboard the {{USS|Enterprise|NCC-1701}} in [[2267]] under the [[commanding officer|command]] of [[Captain]] [[James T. Kirk]], during a [[Enterprise history|historic]] [[five-year mission]] that [[starship]] undertook. He served as the ship's [[records officer]].
+
+== Starfleet career ==
+=== Starfleet Academy ===
+As a young officer, Finney spent an unusually long period as an [[instructor]] at [[Starfleet Academy]], a circumstance that frustrated his ambitions. Finney [[love]]d the service, and hoped to command his own starship in the future. In [[2252]], he met and befriended a young [[midshipman]], James Kirk. The two became such close friends that Finney [[name]]d his [[daughter]] [[Jame Finney]] after Kirk. Letters sent home to [[Finney's mother 001|his wife]] and [[child]] described their friendship and his esteem for the junior officer. 
+
+=== USS ''Republic''===
+When Finney was finally assigned to a starship, aboard the {{USS|Republic}}, [[Ensign]] Kirk joined him.
+
+Some [[year]]s later, the friends shared the same [[engineering]] [[duty|duties]]. On one occasion, when Kirk relieved Finney from his watch, he noticed a [[circuit]] left open to the [[atomic matter pile]]s when it should have been closed. If left unattended another few [[minute]]s, the error could have destroyed the ''Republic''. Ensign Kirk closed the circuit, but was bound by [[Starfleet regulations]] to report the incident in his [[log]]. As a result, Finney was [[reprimand]]ed and fell to the bottom of the [[promotion list]]. His career, already lagging from his extended tenure at the Academy, was dealt a crushing blow that made a chance for starship command highly unlikely.
+
+=== USS ''Enterprise'' ===
+In the following decade as Kirk became a rising star in the Fleet, Finney nursed his grudge into a growing (but concealed) [[paranoia|paranoid]] madness. Though their friendship was effectively over, Finney eventually served aboard the ''Enterprise'' in 2267 as [[records officer]], now subordinate to the young Captain Kirk. The embittered officer prepared to [[sabotage]] Kirk's career.
+
+==== A failed attempt at revenge ====
+Finney's opportunity came when a powerful [[ion storm]] was encountered by the ''Enterprise'' on [[stardate]] 2945.7. The storm coincided with his turn in the [[ion pod]] duty rotation; an exposed, potentially hazardous, duty. After the ship hit the leading edge of the [[storm]], Kirk ordered a [[yellow alert]] from his panel on the [[captain's chair]]. As the storm increased in intensity, Kirk warned Finney of the possibility of [[red alert]], meaning he'd have [[second]]s to extricate himself from the pod before it was jettisoned. When the storm reached force 7 and the ship was at risk, Kirk declared the new alert status. After the appropriate pause, the pod was jettisoned, but Finney did not report in.
+
+Kirk ordered a [[phase 1 search]] of the starship that turned up nothing. Finney managed to keep himself hidden from the search parties, a challenge made easier by the crew's assumption that Finney wanted to be found. By the time the ''Enterprise'' pulled in to [[Starbase 11]] for repairs and to report the officer's [[death]], the logs reflected a different version of Kirk's actions during the storm, contradicting a [[oath|sworn]] [[deposition]] Kirk submitted to the [[portmaster]], [[Commodore]] {{dis|Stone|Commodore}}.
+
+The [[court martial]] of James T. Kirk proceeded while Finney lurked in the bowels of the ''Enterprise''. The [[court]]'s sudden change of venue, followed by the departure of all but a handful of ship's personnel, alerted Finney that the court had become aware of his plotting and his continued presence on board the ''Enterprise''. Meanwhile, in an effort to call Finney's [[bluff]], Kirk had ordered the [[impulse engine]]s shut down, so that the ship's [[orbit]] would begin to decay. Unbeknownst to Kirk, however, Finney had made a final attempt to avenge himself against Kirk and the officer corps that had left him behind. Echoing his "one mistake" of the previous [[decade]], Finney tapped out the ship's [[primary energy circuit]]s, making it impossible to restart the [[engine]]s and halt the ''Enterprise''{{'}}s decaying orbit.
+
+Finney jumped out from his hiding place, holding a [[phaser]] to Kirk's back, and the two former friends confronted each other in [[main engineering]]. Finney had lost any pretense of sanity, and his demeanor quickly shifted from menacing threat to pathetic melancholy. He ranted about the injustices in his life and [[jealousy]] of Kirk in detail, while the court monitored every word from the [[bridge]]. Kirk revealed that Jame Finney had recently boarded, part of a plan to help calm him down. The realization that he had endangered his daughter sent Finney into hysterics, and Kirk took the opportunity to relieve Finney of his weapon. Beaten and sobbing, Finney revealed the details of his sabotage, allowing Kirk to make the necessary repairs.
+
+Without objection from [[Areel Shaw|the prosecution]], Stone dismissed the court and the accusations against Kirk. Charges were brought against Finney for his [[crime|criminal]] actions, but he quickly found an able defender in [[Samuel T. Cogley]], [[lawyer|attorney-at-law]] &ndash; having seen Cogley's skill firsthand, Kirk expected Finney to win the case. ({{TOS|Court Martial}})
+
+== Memorable quotes ==
+"''Oh, I wouldn't kill you, Captain. Your own death would mean too little to you. But your ship&hellip;''"<br>
+"''What about my ship?''"<br>
+"''It's ''dead''. I've ''killed'' it!''"
+: - '''Finney''' and '''Kirk'''
+
+== Appendices ==
+=== Background information ===
+Finney was played by actor [[Richard Webb]], and [[stunt double]] [[Troy Melton]].
+
+The Ben Finney backstory is one of only a few substantial [[canon]] sources (along with [[Gary Mitchell]], [[Kodos]], and Captain [[Garrovick]]) for [[James T. Kirk]]'s [[James T. Kirk#Early History|early history]].
+
+In the final confrontation between Kirk and Finney in engineering, Finney is shown wearing a [[command division]] [[Starfleet uniform|uniform]] with [[commander]]'s stripes, although dialogue throughout {{e|Court Martial}} identifies him as a [[lieutenant commander]], and no full commander besides [[Spock]] and [[Leonard McCoy]] (the latter promoted in [[2269]]) served on the ''Enterprise'' during its five-year mission. In {{e|The Devil in the Dark}}, [[Security Chief]] [[Giotto]] was also shown wearing full commander's stripes and was also referred to as a [[lieutenant commander]]. Finney did spend several days in hiding, however, and appeared a little gamey in his climactic appearance. In lieu of a shower, helping himself to an extra shirt might have been his best option. Whether he sewed himself into a promotion was another matter, but not inconsistent with his mental state of the time.
+
+=== Apocrypha ===
+Finney was a major supporting character in the {{novel}} ''{{dis|Renegade|novel}}'' by [[Gene DeWeese]]. After the events of the series, Finney was sent to a [[rehabilitation]] [[colony]], but later recruited by another renegade Starfleet officer, working with the [[Klingon]]s. With their encouragement, he created a complex computer virus to infect the ''Enterprise''{{'}}s computers, believing he was aiding a plot to frame Kirk for the massacre of a ship of unarmed refugees. When he realized that the Klingons planned to infect every computer in Starfleet and then conquer the Federation, he balked and his superiors tried to have him killed. 
+
+Escaping, he found himself among the very refugees which the ''Enterprise'' was about to fire on. Finney hallucinated that his daughter was among them, and the experience brought home to him, in a way his years of rehabilitation therapy never quite had, how his hatred of Kirk had driven him to endanger innocent people. He was also badly shaken by a [[mind meld]] with Spock, which caused him to see himself (and Kirk) from a more objective view, seeing Kirk as a loyal friend and commander, and himself as a tragically unbalanced paranoiac. After the plot was foiled, with his help, Finney willingly turned himself over to Federation authorities, ready to give therapy another chance, and to assist Starfleet in creating countermeasures for his program.
+
+=== External links ===
+* {{mbeta}}
+
+{{DEFAULTSORT|Finney, Ben}}
+
+[[de:Benjamin Finney]]
+[[es:Benjamin Finney]]
+[[fr:Benjamin Finney]]
+
+[[Category:Humans]]
+[[Category:Starfleet Academy personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:Starfleet command personnel]]

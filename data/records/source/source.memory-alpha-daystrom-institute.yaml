@@ -1,0 +1,60 @@
+id: source.memory-alpha-daystrom-institute
+type: source
+title: 'Memory Alpha: Daystrom Institute'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-daystrom-institute
+    revision_id: 3522680
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Daystrom Institute
+    url: https://memory-alpha.fandom.com/wiki/Daystrom_Institute
+    revision_id: 3522680
+    retrieved: '2026-12-01'
+    pageid: 190404
+    timestamp: '2026-10-23T23:51:01Z'
+    categories:
+    - Federation Starfleet agencies
+    - Prisons and penal colonies
+    - Research organizations
+    - Starfleet schools
+    redirects_from:
+    - Daystrom Institute of Advanced Robotics
+    - Daystrom Institute of Technology
+    - Daystrom Research Institute
+    - Daystrom Technological Institute
+    sections:
+    - History
+    - Personnel
+    - Locations
+    - Divisions
+    - Publications
+    - Awards
+    - Appendices
+    - Appearances
+    - See also
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Daystrom Institute", revision 3522680
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/daystrom-institute.wiki

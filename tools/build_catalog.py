@@ -7,8 +7,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-ORDER = ["person", "species", "organization", "ship", "ship-class", "star-system", "event", "mission-brief",
-         "theory", "publication", "award", "ruling", "source"]
+ORDER = ["person", "species", "organization", "ship", "ship-class", "star-system", "planet", "region", "phenomenon", "event", "mission-brief",
+         "theory", "publication", "award", "ruling", "category", "disambiguation", "wiki-import", "source"]
 groups = defaultdict(list)
 for f in sorted((ROOT / "data/records").rglob("*.yaml")):
     r = yaml.safe_load(f.read_text())

@@ -1,0 +1,123 @@
+id: source.memory-beta-nivar
+type: source
+title: 'Memory Beta: Ni''Var'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-nivar
+    revision_id: 982078
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Ni'Var
+    url: https://memory-beta.fandom.com/wiki/Ni'Var
+    revision_id: 982078
+    retrieved: '2026-12-01'
+    pageid: 508
+    timestamp: '2026-11-08T23:11:59Z'
+    categories:
+    - Beta Quadrant planets
+    - Confederacy of Vulcan
+    - Federation worlds
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta pages needing citation
+    - Planets
+    - Planets attacked by the Borg (2381)
+    - Second planets
+    - Vulcan
+    - Vulcan sector planets
+    - Vulcan system
+    - Vulcan worlds
+    redirects_from:
+    - 40 Eridani A II
+    - 40 Eridani II
+    - Keid II
+    - Ko'vel II
+    - Minshara
+    - Nevasa II
+    - Ni'Var (planet)
+    - Omicron-2 Eridani A II
+    - Omicron-2 Eridani II
+    - Planet Vulcan
+    - Planet Vulcanis
+    - T'Khasi
+    - Ti-Valka'ain
+    - Vulcan (planet)
+    - Vulcan A II
+    - Vulcan II
+    - Vulcanis (planet)
+    - Vulcanis A II
+    - Vulcanis II
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        planet name: VulcanNi'Var
+        alternate name: Minshara, Vulcan II, Vulcanis A II, T'Khasi, Ti'Valka'ain, 40 Eridani A II, Nevasa II, Ni'Var
+        classification: arid world, class M planet
+        affiliation: Federation, Confederacy of Vulcan
+        location: Vulcan system, Vulcan sector, the galaxy's Beta Quadrant
+        moons: none, locked in double orbit with T'Khut
+        gravity: 1.4 G
+        length of day: 24 hours
+        species: Vulcans, Romulans, Romulo-Vulcans, underliers
+        warp: 'yes'
+        population: 7 billion (2285); 4.9 billion (2370s); 0 (Kelvin timeline)
+        capital: ShiKahr
+    sections:
+    - History and specifics
+    - Astrometrics
+    - Environment
+    - History
+    - Geography
+    - Continents and provinces
+    - Bodies of water
+    - Mountains and volcanos
+    - Other regions
+    - Vulcan settlements
+    - Cities
+    - Other locations
+    - Natural history
+    - Flora
+    - Fauna
+    - Alternate realities
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Ni'Var", revision 982078
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/nivar.wiki

@@ -1,0 +1,103 @@
+id: source.memory-beta-joseph-mbenga
+type: source
+title: 'Memory Beta: Joseph M''Benga'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-joseph-mbenga
+    revision_id: 976441
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Joseph M'Benga
+    url: https://memory-beta.fandom.com/wiki/Joseph_M'Benga
+    revision_id: 976441
+    retrieved: '2026-12-01'
+    pageid: 3331
+    timestamp: '2026-09-05T20:45:01Z'
+    categories:
+    - 23rd century births
+    - Farmers
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Starbase 47 personnel
+    - Starfleet commanders
+    - Starfleet medical personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    - USS Excelsior personnel
+    - Vanguard residents
+    redirects_from:
+    - Geoffrey M'Benga
+    - Jabilo M'Benga
+    - M'Benga
+    infobox:
+      template: characterbox
+      fields:
+        species: Human
+        gender: male
+        birthplace: Nakuru, Kenya, Earth
+        born: December 29, 2223
+        father: Gichinga M'Benga
+        mother: Wangera M'Benga
+        sibling(s): Nicolas M'Benga, Nyawira Ochambo, Sikudhani M'Benga
+        children: Rukiya
+        other relatives: Andrea M'Benga (granddaughter)
+        affiliation: Federation, Starfleet
+        rank: medical officer/doctor
+        prevassign: medical officer, USS Enterprise (NCC-1701)/USS Excelsior (NCC-2000)
+        finalassign: pathologist, Stanford Medical Center
+        alias: Jabilo M'Benga, The Ghost
+        type: fed
+    sections:
+    - Biography
+    - Early career
+    - Aboard the Enterprise under Captain Pike
+    - 2260s Starfleet service
+    - Aboard the Enterprise under Captain Kirk
+    - The Modala Imperative
+    - The Vulcan Science Academy murders and the IDIC epidemic
+    - Re-Assignment to the Enterprise
+    - Death's Angel
+    - Later life
+    - Alternate timelines
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Joseph M'Benga", revision 976441
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/joseph-mbenga.wiki

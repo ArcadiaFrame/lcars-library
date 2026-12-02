@@ -1,0 +1,67 @@
+id: species.klingon
+type: species
+title: Klingon
+aliases:
+- Klingon custom
+- Klingon design
+- Klingon philosophy
+- Klingon tradition
+- Klingon way
+- Klingons
+- Klingot
+- Rufflefur
+- Species 5008
+- TlhIngan
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-klingon
+    revision_id: 3519861
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+  homeworld: planet.qonos
+facts:
+- id: ma-planet
+  claim: The Klingon homeworld is Qo'noS, Qo'noS system.
+  tags:
+    sources:
+    - source: source.memory-alpha-klingon
+      revision_id: 3519861
+      section: infobox
+- id: ma-quadrant
+  claim: Klingon space is in the Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-klingon
+      revision_id: 3519861
+      section: infobox
+- id: mb-planet
+  claim: The Klingon homeworld is Qo'noS.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-klingon
+      revision_id: 955280
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Klingon: Humanoid.'
+  field: /classification
+  value: Humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-klingon
+      revision_id: 955280
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-klingon, import.memory-beta-klingon (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

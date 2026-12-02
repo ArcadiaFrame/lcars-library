@@ -1,0 +1,65 @@
+id: source.memory-alpha-ceti-alpha-v
+type: source
+title: 'Memory Alpha: Ceti Alpha V'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-ceti-alpha-v
+    revision_id: 3517737
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Ceti Alpha V
+    url: https://memory-alpha.fandom.com/wiki/Ceti_Alpha_V
+    revision_id: 3517737
+    retrieved: '2026-12-01'
+    pageid: 1114
+    timestamp: '2026-10-08T08:51:53Z'
+    categories:
+    - Colonies
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Ceti Alpha V
+        orbital: Ceti Alpha V, 2156.jpg
+        ocaption: Ceti Alpha V in 2156
+        surface: Ceti Alpha V surface, 2156.jpg
+        scaption: A Human colony on Ceti Alpha V in an alternate timeline in 2156
+        class: M (2156)
+        type: Planet
+        species: Ceti eel
+        location: Ceti Alpha system; Sector 25712; Alpha Quadrant
+        status: Intact
+        datestatus: '3196'
+    sections:
+    - History
+    - Ceti Alpha V inhabitants
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Ceti Alpha V", revision 3517737
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/ceti-alpha-v.wiki

@@ -1,0 +1,165 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "USS Discovery", revision 983082. https://memory-beta.fandom.com/wiki/USS_Discovery?oldid=983082
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Discovery}}
+:''For the mirror universe counterpart, see {{iSS|Discovery}}.''
+{{starship
+| type = fed
+| name = USS ''Discovery''
+| image = discoANN1.jpg
+| class = {{class|Crossfield}}
+| registry = NCC-1031, NCC-1031-A
+| affiliation = [[Federation]], [[Starfleet]]
+| icon1 = {{iconUFP|32nd}} {{icon|starfleet 32nd combadge.png|Starfleet}}
+| commander = {{mu|Gabriel Lorca}}; [[Saru]]; {{mu|Philippa Georgiou}}; [[Christopher Pike]]; [[Michael Burnham]]
+| launched = [[2256]]<ref name="DiscRPG">{{rpg|{{rpgd|Star Trek Adventures}}|Discovery (2256-2258) Campaign Guide}}.</ref>
+| status = reported destroyed ([[2257]]); active ([[3191]]); abandoned ([[43rd century]])
+| altimage = discoANN1a.jpg}}
+The '''USS ''Discovery''''' ('''{{dislk|NCC-1031}}'''<ref>{{e|DSC|The Vulcan Hello}}.</ref>, later '''NCC-1031-A'''<ref>{{e|DSC|{{ed|Scavengers}}}}.</ref>) was a [[Federation]] [[starship]], a {{class|Crossfield}} [[science vessel]] in [[Starfleet]] service in the mid-[[23rd century|23rd]] [[century]] and late [[32nd century]].
+
+==Service history and disposition==
+===23rd century===
+''Discovery'' was launched from the [[San Francisco Fleet Yards]]. [[CO|Command]] was given to [[Captain]] {{mu|Gabriel Lorca}} who, unbeknownst to [[Starfleet Command]], was in fact a {{mu|Terran}} from the [[mirror universe]] and sought to use the ship to return to his universe. ({{e|DSC|Context Is for Kings|Vaulting Ambition}}) 
+
+After [[Federation-Klingon War of 2256|war]] broke out between the [[United Federation of Planets|Federation]] and the [[Klingon Empire]] in [[May]] [[2256]], the ''Discovery'' and her sister ship, the {{USS|Glenn|NCC-1030}}, were tasked by Starfleet with a top secret mission to develop a new kind of [[faster-than-light]] drive utilizing [[spore]]s from the [[fungus]] [[Prototaxites stellaviatori]]. ''Discovery'' was assigned to work with [[Lieutenant]] [[Paul Stamets]] who managed to have Lorca pull some strings and take on [[Cadet]] [[Sylvia Tilly]]. ({{c|DSC|Discovery Annual 2018}}) 
+
+In [[November]] of the same [[year]], Lorca puppeted events so that the ''Discovery'' would cross paths with the [[prison]] [[shuttle]] of former [[officer]] [[Michael Burnham]]. Lorca assigned her to work with Stamets' team in developing the new [[spore drive]], and after joining the [[away team|boarding party]] to the disabled USS ''Glenn'', Burnham accepted Lorca's offer of parole to work aboard the ''Discovery''. ({{e|DSC|Context Is for Kings}})
+
+With the help of the captured creature named [[Ripper]] and the tech salvaged from the ''Glenn'', the ''Discovery'' was able to make a significant jump to [[Corvan II]] and saved the [[mining]] [[colony]] from a [[Klingon]] [[attack on Corvan II|attack]]. ({{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}})
+
+When Lorca went off for a meeting at Starfleet Command, his shuttle was ambushed by Klingons and he was taken prisoner. Left in command, [[Commander]] [[Saru]] launched a rescue mission where it was revealed that using Ripper to navigate the ship was killing the creature. After Lorca had been retrieved, Ripper was set free with {{dis|Ash Tyler|Klingon}} joining the ship as its new security chief. Stamets meanwhile had injected himself with a sample of Ripper's DNA allowing him to substitute for the creature. ({{e|DSC|Choose Your Pain}})
+
+In escaping prison, Lorca had made an enemy of [[Harry Mudd]] who somehow escaped and tracked down Lorca, trapping ''Discovery'' in a time loop and intending to sell the ship and its technology off to the Klingons. As a result of Stamets now existing outside the normal time/space continuum, the crew was able to anticipate Mudd's plans and returned him to [[stella Mudd|Stella]] and her, father [[Baron]] {{dis|Grimes|Baron}}. ({{e|DSC|Magic to Make the Sanest Man Go Mad}})
+
+''Discovery'' was later dispatched to [[Pahvo]] to try and take advantage of the planet's natural crystalline transmitter in cracking the Klingon [[cloaking device]]s. The mission hit a snag when it was discovered that Pahvo was inhabited, with the native [[Pahvan]]s inviting both Starfleet and the Klingons to their world to try and attain peace. ({{e|DSC|Si Vis Pacem, Para Bellum}})
+
+Though ''Discovery'' was ordered to return to Federation space, Lorca rallied his crew to find a way to break through the cloak so they could defend Pahvo. After an away team had planted sensors aboard the ''{{dis|Sarcophagus|starship}}'', ''Discovery'' performed 133 micro-jumps and collected the data needed to penetrate the cloaking device, destroying its foe. Before returning home, Stamets told Lorca he would resign after performing one last spore jump. His hand forced, Lorca overrode the navigational protocols and had ''Discovery'' jump to the mirror universe, her arrival sending the {{ISS|Discovery}} across to the [[prime universe]]. ({{e|DSC|Into the Forest I Go|Despite Yourself|Vaulting Ambition}})
+
+After disguising the ''Discovery'' as her Terran counterpart, Lorca baited the crew with information on the {{USS|Defiant|NCC-1764}}, having Burnham pose as {{mu|Michael Burnham|her Terran self}} and take them both to the {{ISS|Shenzhou}}. ({{e|DSC|Despite Yourself}})
+
+[[Emperor of the Terran Empire|Emperor]] {{mu|Philippa Georgiou}} eventually discovered Burnham's true identity and offered her all the data on the ''Defiant'' in exchange for the blueprints to ''Discovery''{{'}}s spore drive. Reluctantly, Burnham and Saru agreed to make the trade. ({{e|DSC|Vaulting Ambition}})
+
+As ''Discovery'' warped to the {{ISS|Charon}}, Burnham contacted them about Lorca's true identity and plan. Saru in turn warned her of the danger the Terran abuse of mycelium was posing. When Burnham managed to lower the ''Charon''{{'}}s shields, ''Discovery'' destroyed her, using the mycelium explosion to jump back to their own universe, albeit nine months after they'd left. ({{e|DSC|What's Past Is Prologue}})
+
+''Discovery'' arrived back to a grim site, with the Klingons being on the verge of victory. To cripple their foes in one fell swoop, Starfleet Command assigned Emperor Georgiou, having unwillingly been brought aboard ''Discovery'' as it jumped between universes, command of ''Discovery'' and have her lead a genocidal attack on [[Qo'noS]]. ({{e|DSC|The War Without, The War Within}})
+
+Georgiou's away team soon discovered her orders with Burnham rallying the crew to rebel against orders so blatantly contrary to everything the Federation stood for. Instead, they opted to have [[L'Rell]] assume control of the Klingon Empire, with her forcing her people to stand down and instead focus on reunifying their race.
+
+Back on [[Earth]], the senior staff were each awarded the [[Starfleet Medal of Honor]] for their heroism. For her first post-war mission, ''Discovery'' was assigned to transport [[Ambassador]] [[Sarek]] back to {{dis|Vulcan|planet}} where she would receive a new captain, only to receive a [[priority one]] distress call from the {{USS|Enterprise|NCC-1701}}, dropping out of warp to meet the other ship. ({{e|DSC|Will You Take My Hand?}})
+
+''Discovery'' was placed under the command of the ''Enterprise''<nowiki/>'s captain, [[Christopher Pike]] in order to continue the ''Enterprise''<nowiki/>'s mission; investigating seven red bursts that had appeared across the galaxy. During the first part of the investigation, ''Discovery'' discovered the wreckage of the {{USS|Hiawatha|NCC-815}}, rescued Commander [[Jett Reno]] and her patients. Following this part of the investigation, ''Discovery'' discovered the Earth colony of [[New Eden]] on [[Terralysium]] in the [[Beta Quadrant]]. ({{E|DSC|Brother|{{ed|New Eden}}}})
+
+===32nd century===
+[[file:discovery-A Shipyards 2294.jpg|thumb|''Discovery''-A in [[3189]].]]
+Upon reestablishing contact with the Federation and Starfleet in the 32nd century ''Discovery'' was refitted with 32nd century technology at {{dis|Federation Headquarters|station}}. These included integration of programmable matter into controls for improved performance and detached warp nacelles for improved maneuverability. In addition the reaction cube for the spore drive was also upgraded so that it no longer needed to physically attach to the navigator, with nanogel replacing the physical shunts. Following refitting the ''Discovery'' was recommissioned with the [[registry number]] NCC-1031-A. To avert a violation of the [[Temporal Accords]], a cover story was devised which claimed the crew were descendants of its original complement that had travelled back to the Federation after a generations-long expedition. ({{e|DSC|{{ed|Scavengers}}}})
+
+Eventually, Commander [[Jett Reno]], one of ''Discovery''<nowiki/>'s engineers, was able to give the ship's computer a voice. The computer, which had assimilated the data from the Sphere that had required the ship's time travel 930 years into the future, chose to call itself {{Dis|Zora|artificial intelligence}}. ({{R|ST|The Star Trek Book}})
+
+With the name Zora, which means "dawn" or "new day" in several languages, Zora identified herself as female, developed a fondness for old movies and songs, and also began to experience emotions and empathy for the human crew, whom she viewed as her family. These developments were unprecedented for a ship's computer and made the captain uneasy, though all diagnostic tests run on the computer showed no irregularities. Zora explained that her emotional development was an "organic evolution." She saw herself as distinct from the ship and described herself to Captain [[Michael Burnham]] as "a sentient organism living inside of a super computer capable of running countless probabilistic scenarios." ({{e|DSC|Stormy Weather}})
+
+===Later service===
+Following the opening of a front in the [[Temporal Cold War]], a replica ''{{dis|Discovery|alternates}}'' was returned to service in [[2410]]. The ship represented its class during interactions with a [[ship requisition officer]] at [[Earth Spacedock]] [[shipyard]]s. ({{sTO|sub=Victory Is Life|Welcome to Earth Spacedock}})
+
+At some point, the crew abandoned the ship, and programmed it to stay put. ({{e|Short Treks|{{ed|Calypso}}}})
+
+During the [[Temporal Anomaly crisis]] [[Q]] tried to solve, one version of the ''Discovery'' appearing at [[Saturn]] circa the year [[2380]] was Zora's ''Discovery''. [[Katrina Cornwell (alternates)|"Prisoner" Katrina Cornwell]] ordered [[Starfleet]] to investigate. ''Discovery'' behaved aggressively until was bested in combat, then opened its shuttlebay. An away team boarded ''Discovery'' via shuttle. They found the ship had been deserted. When they tried to commandeer the ship, Zora appeared. A member of the away team charmed Zora, and convinced her to leave [[Alcor IV]] and a man named [[Craft]] in this timeline alone. ({{stt}} mission: "Infinity")
+
+Zora welcomed the [[Alcorian]] Human [[Craft]] onboard when he was stranded in a [[V'draysh]] [[escape pod]]. She desired his company but allowed him to leave with a [[Class C shuttlecraft]], which she dubbed ''{{dis|Funny Face|shuttle}}''. ({{e|Short Treks|{{ed|Calypso}}}})
+
+==Personnel==
+:''See [[USS Discovery (NCC-1031) personnel|USS ''Discovery'' (NCC-1031) personnel]].''
+
+==Appendices==
+===Connections===
+{{ships named Discovery}}
+{{crossfield class}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+;[[2256]]
+:* {{c|DSC|sub=Discovery Annual|Discovery Annual 2018}}
+:* {{e|DSC|Context Is for Kings}} {{1st}}
+:* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}
+:* {{e|DSC|Choose Your Pain}}
+:* {{e|DSC|{{ed|Lethe}}}}
+:* {{e|DSC|Magic to Make the Sanest Man Go Mad}}
+:* {{e|DSC|Si Vis Pacem, Para Bellum}}
+:* {{e|DSC|Into the Forest I Go}}
+;[[2257]]
+:* {{e|DSC|Despite Yourself}}
+:* {{e|DSC|The Wolf Inside}}
+:* {{e|DSC|Vaulting Ambition}}
+:* {{e|DSC|What's Past Is Prologue}}
+:* {{e|DSC|The War Without, The War Within}}
+:* {{e|DSC|Will You Take My Hand?}}
+:* {{c|DSC|sub=Discovery Annual|Captain Saru}}
+:* {{sTO|sub={{stod|Age of Discovery}}|Impossibility of Reason}}
+:* {{e|DSC|Brother}}
+:* {{e|DSC|{{ed|New Eden}}}}
+:* {{e|DSC|Point of Light}}
+:* {{e|DSC|An Obol for Charon}}
+:* {{e|DSC|Saints of Imperfection}}
+:* {{e|DSC|The Sound of Thunder}}
+:* {{e|DSC|Light and Shadows}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|Project Daedalus}}
+:* {{e|DSC|The Red Angel}}
+:* {{e|DSC|Perpetual Infinity}}
+:* {{e|DSC|Through the Valley of Shadows}}
+;[[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[3188]]
+:* {{e|DSC|That Hope Is You, Part 1}}
+;[[3189]]
+:* {{e|DSC|Far From Home}}
+:* {{e|DSC|People of Earth}}
+:* {{e|DSC|Forget Me Not}}
+;* {{e|DSC|Die Trying}}
+:* {{e|DSC|{{ed|Scavengers}}}}
+:* {{e|DSC|Unification III}}
+:* {{e|DSC|The Sanctuary}}
+:* {{e|DSC|Terra Firma}}
+:* {{e|DSC|{{ed|Su'Kal}}}}
+:* {{e|DSC|There Is A Tide...}}
+:* {{e|DSC|That Hope Is You, Part 2}}
+;[[3190]]
+;* {{e|DSC|{{ed|Kobayashi Maru}}}}
+;* {{e|DSC|{{dis1|Anomaly|DSC episode}}}}
+;* {{e|DSC|Choose to Live}}
+;* {{e|DSC|All Is Possible}}
+;* {{e|DSC|The Examples}}
+;* {{e|DSC|Stormy Weather}}
+;* {{e|DSC|...But to Connect}}
+;* {{e|DSC|All In}}
+;* {{e|DSC|Rubicon}}
+;* {{e|DSC|The Galactic Barrier}}
+;* {{e|DSC|Rosetta}}
+;* {{e|DSC|Species Ten-C}}
+;* {{e|DSC|Coming Home}}
+; [[3191]]
+;* {{e|DSC|{{ed|Red Directive}}}}
+;* {{e|DSC|Under the Twin Moons}}
+;* {{e|DSC|{{ed|Jinaal}}}}
+;* {{e|DSC|Face the Strange}}
+;* {{e|DSC|Mirrors}}
+;* {{e|DSC|Whistlespeak}}
+;* {{e|DSC|{{ed|Erigah}}}}
+;* {{e|DSC|Labyrinths}}
+;* {{e|DSC|Lagrange Point}}
+;* {{e|DSC|Life, Itself}}}}
+
+===References===
+<references />
+
+===External links===
+* {{memoryalpha}}
+* {{stowiki|U.S.S._Discovery}}
+
+{{DEFAULTSORT:Discovery 001031}}
+[[category:federation starships]]
+[[category:23rd century Federation starships]]
+[[category:32nd century Federation starships]]
+[[category:science vessels]]
+[[category:2258 spacecraft losses]]
+[[category:crossfield class starships]]

@@ -1,0 +1,93 @@
+id: person.q
+type: person
+title: Q
+aliases:
+- Chokuzan commander 001
+- Mr. Alphabet
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-q
+    revision_id: 3502082
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  name:
+    full: Q
+facts:
+- id: ma-affiliation
+  claim: Q is affiliated with Q Continuum.
+  tags:
+    sources:
+    - source: source.memory-alpha-q
+      revision_id: 3502082
+      section: infobox
+- id: ma-spouse
+  claim: 'Q, spouse: Miss.'
+  tags:
+    sources:
+    - source: source.memory-alpha-q
+      revision_id: 3502082
+      section: infobox
+- id: ma-children
+  claim: 'Q, children: Trelane.'
+  tags:
+    sources:
+    - source: source.memory-alpha-q
+      revision_id: 3502082
+      section: infobox
+- id: ma-status
+  claim: 'Q: Active (as of 2402).'
+  tags:
+    sources:
+    - source: source.memory-alpha-q
+      revision_id: 3502082
+      section: infobox
+- id: mb-gender
+  claim: Q is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-q
+      revision_id: 944089
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Q is affiliated with Q Continuum.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-q
+      revision_id: 944089
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Q, spouse(s): Q.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-q
+      revision_id: 944089
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Q, children: Trelane.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-q
+      revision_id: 944089
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-q, import.memory-beta-q (Arcadia approved creating
+  the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

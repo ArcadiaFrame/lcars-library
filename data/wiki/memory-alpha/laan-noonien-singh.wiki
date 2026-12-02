@@ -1,0 +1,232 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "La'An Noonien-Singh", revision 3516239. https://memory-alpha.fandom.com/wiki/La'An_Noonien-Singh?oldid=3516239
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+
+{{multiple}}
+{{sidebar individual
+|image         = La'An Noonien-Singh.png
+|caption       = La'An Noonien-Singh in 2259
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant]]
+|occupation    = [[Chief of security]], {{USS|Enterprise|NCC-1701}}
+|status        = Active
+|datestatus    = 2262
+|born          = [[December]] 8, [[2228]], [[Alpha I]]
+|father        = [[Ronu Noonien-Singh]]
+|mother        = [[Sa'An Noonien-Singh]]
+|sibling       = [[Manu Noonien-Singh]] ([[brother]])
+|relative      = [[Khan Noonien Singh]] ([[ancestor]])
+|actor         = {{unbulleted list|[[Christina Chong]] (primary)|[[Ava Cheung]]}}
+}}
+{{aquote|Not believing you're gonna die is what gets you killed.|La'An Noonien-Singh|2259|Strange New Worlds}}
+[[Lieutenant]] '''La'An Noonien-Singh''' was a [[female]] [[Human]] [[Starfleet]] [[officer]] who lived during the [[23rd century]]. The sole survivor from a [[Gorn]] encounter that had eliminated her entire [[Noonien-Singh family|family]], La'An was also a descendant of the infamous [[Khan Noonien Singh]]. ({{SNW|Strange New Worlds}})
+
+== Early life ==
+La'An Noonien-Singh was born 8 [[December]] [[2228]] on [[Alpha I]] to [[Sa'An Noonien-Singh|Sa'An]] and [[Ronu Noonien-Singh]]. She also had a [[brother]] named [[Manu Noonien-Singh|Manu]]. ({{SNW|Strange New Worlds}}) La'An and her family were descendants of [[Khan Noonien Singh]], the [[Augment]] tyrant who once ruled a quarter of [[Earth]]'s population during the [[Eugenics Wars]]. She made herself something of an expert on Khan when she was a child, but also suffered [[bully]]ing from other children due to her [[Noonien-Singh family|infamous family name]], being called "[[Augment]]" and "[[monster]]", among other things. ({{SNW|Ghosts of Illyria}}) She carried her family's augmentations and worried that, because of them, she might become dangerous. ({{SNW|Ad Astra per Aspera}})
+
+{{bginfo|La'An never demonstrated the abilities of an augment, like Khan's enhanced strength, suggesting that after many generations his superior genes had diminished in her family. Also, La'An would not have been allowed to serve in Starfleet if she were enhanced, since the Federation had banned genetic engineering. Nonetheless, genomes that caused Augment's arrogance still exist as a recessive trait, which was brought to the surface when she was temporarily transformed into a Vulcan.}}
+
+At one point when she was a child, La'An wanted to be a [[ballerina|prima ballerina]]. ({{SNW|Wedding Bell Blues}})
+
+Like any child raised on outlying colonies, La'An heard stories of the [[XCV-100|Destroyer of Worlds]], a scavenger vessel that haunted the boundaries of space, inhabited by an unknown crew that was considered monsters, even from the perspective of the Gorn. ({{SNW|The Sehlat Who Ate Its Tail}})
+
+[[File:La'An Noonien-Singh, young.png|thumb|Young La'An]]
+As a child, Noonien-Singh lived aboard the [[colony ship]] {{SS|Puget Sound}}, which was attacked by the [[Gorn]]. The population of the colony ship was captured and placed on a [[Gorn]] [[planetary nursery]], where the entire population of the ship except La'An were subsequently either eaten alive or had their bodies slit open and used as breeding sacks. During that time, her brother [[Manu Noonien-Singh|Manu]] would sacrifice himself so she could live.
+
+La'An, the [[sole survivor]], was then sent into space on a "[[Mark IV liferaft|raft]]" as part of a [[ritual]]. She was eventually rescued by the crew of the {{USS|Martin Luther King Jr.}}, including [[Ensign]] [[Una Chin-Riley]]. ({{SNW|Strange New Worlds|Memento Mori}}) The captain of the ship gave her a copy of the detective stories of [[Amelia Moon]] written on [[Earth]] in the [[1960s]]. La'An soon became obsessed with the stories. Years later the novels were used in a test run of the first holodeck on the {{USS|Enterprise|NCC-1701}}. ({{SNW|A Space Adventure Hour}})
+
+== Starfleet career ==
+=== Starfleet Academy ===
+Chin-Riley sponsored La'An Noonien-Singh's application and she was able to attend [[Starfleet Academy]] where she graduated at the top of her class. Following her commission as a Starfleet officer, she was promoted each subsequent year during her tenure in Starfleet. ({{SNW|Ad Astra per Aspera}})
+
+=== USS ''Enterprise'' ===
+In [[2259]], Lieutenant Noonien-Singh was assigned to the {{USS|Enterprise|NCC-1701}} as [[acting first officer]] following Chin-Riley's disappearance. She didn't tell Captain Pike she knew Una, fearing he wouldn't accept her for the mission. He nonetheless offered her a position on his ship after Una's rescue and La'An became permanent [[chief of security]] of the ''Enterprise''. ({{SNW|Strange New Worlds}})
+
+Like most of the crew, La'An was infected with the [[light virus]], in her case to the point of nearly causing a [[warp core breach]] as La'An attempted to throw herself into the ship's [[warp core]]. When [[Commander]] [[Una Chin-Riley]] saved her life, La'An was exposed to chimeric antibodies from Una which allowed Nurse [[Christine Chapel]] to develop a cure to the virus. After learning that her friend was hiding her status as an [[Illyrian]], La'An expressed frustration that Una hadn't told her as La'An had shared her frustrations and past history of being bullied and ostracized as an [[Augment]] and a descendant of [[Khan Noonien Singh]] with her. However, the two made up with Una pointing out that, unlike La'An, her status made Una being a part of Starfleet illegal and something that she had no choice but to hide or to risk facing prison time if it ever came out. ({{SNW|Ghosts of Illyria}})
+
+During a routine supply mission to a colony, La'An was the first to realize they had run into a trap by the [[Gorn]]. ''Enterprise'' was subsequently ambushed by Gorn ships and forced to hide in a [[gas giant]] which was being sucked into a nearby [[black hole]]. La'An was made acting first officer again, and she advised Captain Pike on the severity of the threat posed by the Gorn. La'An asked [[Spock]] to perform a [[mind meld]] on her and relive her time on the breeding planet. This helped her remember the code of the light signals Gorn ships used to communicate with each other. La'An was able to employ this knowledge to destroy one of the Gorn ships. ({{SNW|Memento Mori}})
+
+La'An was also hesitant to wear a commemoration pin of the ''Puget Sound'' for [[Starfleet Remembrance Day]] because she didn't want to remember the painful memories of her childhood, leaving the past in the past. After the encounter with the Gorn, she changed her mind. ({{SNW|Memento Mori}})
+
+When an alien [[consciousness]] from the [[Jonisian Nebula]] brought the [[fairy tale]] ''[[The Kingdom of Elysian]]'' to life on the ''Enterprise'', La'An was used for the character of Princess [[Thalia]]. La'An didn't remember the events after the ship was returned to normal. ({{SNW|The Elysian Kingdom}})
+
+Later, La'An came face to face with the [[Gorn]] again, when she was part of a mission to the {{USS|Peregrine}}, which had made a crash landing on [[Valeo Beta V]] after they brought someone on board who was infected with Gorn eggs that hatched and hunted the crew and then the ''Enterprise''{{'}}s landing party. She managed to keep her anger in check and help her comrades to survive the encounter. Then, she requested a [[leave of absence]] to help a survivor, a young girl named [[Oriana]], find her family. Captain Pike granted her request and asked her to return afterwards, no matter how long it took. ({{SNW|All Those Who Wander}})
+
+=== Finding Oriana's parents and stopping the Broken Circle ===
+La'An found Oriana's parents on [[Cajitar IV]], a dilithium mining planet shared by the Federation and the [[Klingon Empire]]. By this time, La'An had been on voluntary leave for months and Admiral [[Robert April]] expressed doubt over whether or not she ever intended to return. However, La'An discovered an anti-Federation plot by the [[Broken Circle]], a cabal of former Federation and Klingon soldiers who sought to reignite the {{dis|Federation-Klingon War|2256-57}}. La'An sent a [[distress call]] to the ''Enterprise'' with the command crew under [[acting captain]] Spock stealing the ship to help her after April refused to give them permission to investigate. With the help of the ''Enterprise'', La'An was able to help stop the plot and prevent a further war.
+
+=== Return to Enterprise ===
+With Oriana safe, La'An returned to her duties aboard ''Enterprise''. ({{SNW|The Broken Circle}})
+
+La'An appeared at Una Chin-Riley's court-martial as a character witness, with her stating her belief that without Una, she would not only not be in Starfleet, but not be alive at all, telling the court that Una was both a mentor and family to her. ({{SNW|Ad Astra per Aspera}})
+
+=== Time-travel to Toronto ===
+In her capacity as chief of security, La'An was required to intercede in personal arguments aboard ''Enterprise'', as well as deal with noise complaints and inspections of personal property, to the chagrin of her colleagues.
+
+While on her routine security rounds, La'An encountered a [[Department of Temporal Investigations personnel|grey-suited man]] who had been shot, with a [[bullet]] rather than a phaser. He warned of an attack in the past, and handed her a device, and told her to "get to the bridge" before he died and vanished. Upon reaching the bridge, La'An was stunned to find a different [[captain]] in the chair, who identified himself as [[James T. Kirk]], captain of the {{UEF|Enterprise}}. She surmises with Kirk that the attack in the past has created an alternate timeline and erased her own, and needs to prevent this attack in order to restore 'her reality'. When Kirk tries to confiscate the device he accidentally activates it, transporting them both to [[Toronto]] in the year [[2022]].
+
+Realizing that this must be the time and location of the attack in question, La'An and Kirk acquire period clothing, [[currency]] and food to aid their survival. They witness the explosion of the [[Lake Ontario Bridge]]; as they both remember this from their own versions of history, they realize this cannot be the attack they are to prevent. La'An recognizes the charring of a piece of wreckage as being that of a [[photonic bomb]], a weapon at least a century beyond the technology of this time. They befriend [[Sera]], a conspiracy theorist who has nonetheless stumbled on more evidence than she has realized, including a photo depicting a [[Romulan Bird-of-Prey]], pointing to [[Romulan]] involvement in slowing or preventing [[Human]] advancement into space. Kirk remembers the destruction of a [[cold fusion]] reactor in Toronto at this time, which wipes out the city in his timeline.
+
+Needing a way to detect this reactor and find it before the Romulans, La'An remembers an earlier conversation with [[Pelia]] and heads to [[Vermont]], where she currently resides. Together they improvise a [[tritium]] detector using an old diver's [[wristwatch]], whose uncovered face would glow when near the reactor. They find the building where the reactor was being housed, the [[Noonien-Singh Institute for Cultural Advancement]], and La'An was able to gain access to the building by her [[DNA]]. They are surprised by Sera at gunpoint, who reveals herself as an undercover Romulan agent with a mission to destroy the reactor. When they refuse to take Sera into the building, she fatally shoots Kirk and takes La'An hostage.
+
+With security alerted, Sera improvises a new plan: to kill a young [[Khan Noonien Singh]], one of several children kept at the institute, as a way of preventing Humanity's eventual enlightenment. La'An overpowered Sera despite being at a disadvantage in strength and speed, and cannot resist entering Khan's room to check on him, coming face-to-face with her own tyrannical ancestor. She assures the young Khan that he was where he needed to be, coming to terms with her own lineage and its role in Human history. Doing so allows La'An to return to her own timeline aboard ''Enterprise'', where she was warned by another [[Department of Temporal Investigations]] [[Ymalay|agent]] not to discuss her experiences with anyone.
+
+[[File:La'An crying.jpg|thumb|La'An cries after her experiences]]
+During these events La'An formed an emotional attachment to Kirk, culminating in the two sharing a kiss in the past. Following her mission, La'An contrived a reason to contact the James T. Kirk of her timeline, who was still a [[lieutenant]] on the {{USS|Farragut|NCC-1647}}, breaking down in tears upon the realization that a romantic relationship was not possible with this Kirk. ({{SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+=== Return of the Gorn ===
+In [[2260]], the [[Gorn]] returned and attacked [[Parnassus Beta]]. La'An was amongst the crew who were captured and beamed aboard a [[Gorn destroyer]]. However, La'An's memories of her previous captivity by the Gorn caused her to wake up and free herself from her pod before rescuing [[Erica Ortegas]], [[Joseph M'Benga]] and [[Sam Kirk]]. La'An was forced to face her worst nightmare come to life, but managed to lead the team in stealing the Gorn transport codes and a [[Gorn hunter ship]] to escape. With the codes stolen by La'An, the ''Enterprise'' was able to rescue several hundred surviving Parnassus colonists as well as the landing party while at the same time sending the Gorn into a long [[hibernation]] cycle, ending their threat for the time being. ({{SNW|Hegemony|Hegemony, Part II}})
+
+Three months later, La'An used her childhood [[ballet]] talents to teach [[Spock]] how to dance in preparation for [[Christine Chapel]]'s return to the ship. La'An told Spock that she had spent her life waiting for the Gorn to return, her own personal ''"nightmare under the bed,"'' and when they did come back, she beat them. Spock noticed that La'An's personality had become lighter and more open. Later, at the [[Federation Day]] celebration, La'An danced with Spock as it turned out that Chapel was now dating Doctor [[Roger Korby]]. ({{SNW|Wedding Bell Blues}})
+
+=== Experiences as a Vulcan ===
+A few months later, the ''Enterprise'' was approaching [[Purmantree III]], a world well known in the Federation for its vacation facilities so the crew could enjoy shore leave. However, they were called to assist to repair a reactor the Vulcans had left on [[Tezaar]]. Because the [[Tezaarian]]s only had prior contact with the Vulcans, La'An along with Pike, Uhura, and Chapel all took [[Kerkhovian serum]] to transform them into full Vulcans for the mission. The transformation was not merely cosmetic, but also included Vulcan abilities and personality traits.  [[Pelia]] also took the serum but as she was a [[Lanthanite]] the serum did not work for her, so Spock took her place on the away team.
+
+Beaming down to Tezaar, the altered crew members were able to easily fix the reactor, only taking a few minutes to do so. Beaming back to the ''Enterprise'' the antidote for the Kerkhovian serum was given to each of the altered crew members, but did not work. Chapel soon realized that the formulation was incorrect and was able to produce a corrected cure. However, by the time she had perfected the cure Pike, La'An, Uhura, and Chapel all decided that they wanted to remain Vulcan as it was "logical."
+
+During her time as a Vulcan, La'An's [[augment]] genetics worked to make her more aggressive and manipulative. La'An became more like a pre-reformation Vulcan or a Romulan. She quickly concluded that the weaponry on the ''Enterprise'' was insufficient, and began working to upgrade the weapon systems. La'An also began making plans to start wars with neighboring hostile powers, and when Commander Kirk attempted to intervene La'An used her increased strength to lay out Kirk with a single punch.  [[Montgomery Scott]] was able to stop La'An by booby trapping some of the warp controls, which shocked her into unconsciousness when she attempted to operate the controls.  By then Spock had managed to convince the others to take the cure and become human again. Using a mind meld, Spock was finally able to convince La'An to accept the cure herself, which made her human again. Chastened, La'An apologized to Una for trying to take control of the ship and punching Kirk. Una told her not to try taking over again. She also said not to punch Kirk unless he really deserved it. ({{SNW|Four-and-a-Half Vulcans}})
+
+=== Later missions ===
+In [[2262]], La'An joined Captain Pike and Dr. M'Benga on an away mission to [[Tulaxar]]. On this mission, she rode a [[horse]], and out-drank several individuals. She also wore [[clothing]] to assist with blending in with the local population, which resembled attire of Earth's [[Ancient West]]. Upon returning to the ''Enterprise'', La'An used her outfit as pretense to [[flirt]] with Spock. 
+
+On the ship's next mission, the ''Enterprise'' was assigned to investigate an [[interstellar squall]]. During this, the ship and its crew, including La'An, were transported [[65 million years ago|65 million years into the past]], where she learned the true history of [[Mars]], the [[Dol'drm]], and the [[Chicxulub asteroid]]. La'An also participated in an away mission to [[Cretaceous]] Era Earth, where she and the rest of the away team fought [[dinosaur]]s and looted [[Dol'drm colony ship|a crashed Dol'drm ship]]. During one dinosaur encounter, La'An instinctively punched a raptor in the face. This broke her hand, but she did not realize it until some time later, as she was initially did not feel any pain from it. She later expressed concern at the possibility this may have been indicative of her latent augment genes awakening. After returning back to her home time, La'An, along with the rest of the crew, were instructed to keep the knowledge they had learned about the past a secret. ({{SNW|Valles Marineris}})
+
+Very soon after developing concerns about her latent augment genes, La'An noticed she had been feeling progressively more paranoid, and began attending counseling. ({{SNW|A Case of Chiaroscuro}})
+
+La'An attended the [[Future Federation Leaders]] retreat of 2262. While returning from the retreat, La'An, Spock and James T. Kirk discovered and investigated the {{USS|Griffin}}, a ship that had been missing for years. The three suffered hallucinations and were driven to madness. La'An was strongly drawn to the records left by the ''Griffin'''s security officer, [[Rose Harper]], who shared several traits with her, and also hallucinated Harper on several occasions. As she descended further into madness, La'An attacked Kirk with Harper's knife, severely wounding him. Moments before she was able to kill him, the three were beamed out by the ''Enterprise'', causing a horrified La'An to snap back to reality. 
+
+La'An confronted Captain Pike about his mission report regarding the ''Griffin'', believing she should have been treated harsher for her actions, but Pike disagreed, and reassured her. Shortly after, La'An saw the ''Griffin'' being towed away, and saw a glimpse of Rose Harper in one of the ship's windows. ({{SNW|The Griffin Incident}})
+
+En route to host and mediate peace talks regarding the [[Rodaxian]] [[civil war]], it was decided that recent events had left the crew of the ''Enterprise'' - including La'An - too highly stressed, so the decision was made to stop at the resort world [[Cesnar]], which was along the ship's path. Upon arriving, La'An fell under the effects of the planet's intoxicating atmosphere almost immediately, though it had a unique effect on her, seemingly making her more aggressive and competitive. At one point during her stay, La'An took over a relaxation [[class]], and declared it an "''[[anbo-jyutsu]] tournament to the death''". Erica Ortegas and Montgomery Scott recruited her to assist them in getting their shuttle back from a group of supposed thieves. Upon finding them, they were simply going to hand over the shuttle, but La'An attacked them and made herself their leader, demanding payment for it - La'An accepted taking Scott's favorite shirt. La'An would later lead her new gang into an invasion of the [[bingo]] hall, before eventually returning to the ''Enterprise'' and attending the peace talks. ({{SNW|Human Best Friend}})
+
+After the ''Enterprise'' retrieved the [[Angelo-1]] probe, La'An and Spock inspected it before connecting it to ship's systems, to ensure they had not brought aboard a [[trojan horse]]. La'An discovered a data chip had become dislodged, causing it to get wiped. Though Spock repeatedly asserted there was no evidence to suggest foul play, La'An was sure it had been tampered with, and she got the captain to authorize a full investigation. Eventually, she discovered that Nurse Chapel had, in fact, been the one to tamper with the probe, and wiped the data chip in question, to protect the crew of the {{USS|Yang|23rd century}}. La'An agreed to keep Chapel's involvement a secret, and reported to Captain Pike that she could not find any evidence of tampering. ({{SNW|A Case of Chiaroscuro}})
+
+Not long afterwards, La'An broke off her fledging relationship with Spock, claiming it had reached its natural conclusion. She also discontinued Spock's dance lessons. ({{SNW|Level-Five Transporter Accident}})
+
+Kirk returned to the ''Enterprise'' under the guise of a medical checkup but really wanting to talk to La'An for the first time since the events on the ''Griffin''. La'An was starstruck when Admiral Reeger boarded the ship to chase after a cloaked alien ship. Despite her own reservations about Reeger's extreme methods, La'An intended to comply with his orders to wipe out a planet full of people and took Kirk into custody. Kirk stunned La'An and escaped, eventually drugging the admiral and baiting Reeger into revealing his personal vendetta and how Reeger took credit for [[George Kirk]]'s heroics. La'An stunned the out of control admiral when he tried to carry on despite being relieved of command. ({{SNW|Orders of Magnitude}})
+
+After hearing a [[distress call]] from [[Montgomery Scott]] from the future, Uhura sought La'An's advice. La'An recognized Uhura's experiences as similar to her own and warned her about trying to change the future, calling time travel heartbreaking. However, La'An offered Uhura some advice about locating the intended recipient of the distress signal. ({{SNW|Tomorrow's Enterprise}})
+
+=== Later career ===
+By [[2263]], La'An appeared to no longer be serving on the ''Enterprise'' when Uhura exchanged places with her 2262 self. When the 2262 Uhura mentioned La'An, now-Captain Kirk was visibly surprised and exhibited a saddened demeanor before dodging her question about La'An's current whereabouts. ({{SNW|Tomorrow's Enterprise}})
+
+== Legacy ==
+In [[3195]], Lieutenant La'An Noonien-Singh was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] inside the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Alternate timelines ==
+[[File:La'An Noonien-Singh (alternate 2266).jpg|thumb|Commander La'An Noonien-Singh in an alternate timeline]]
+In an [[alternate timeline]] created after [[Christopher Pike]] prevented the death of several [[Starfleet]] [[cadet]]s and his own exposure to [[delta radiation]], La'An would transfer from the [[Operations division]] to the [[Command division]] and reached the rank of [[Commander]] by [[2266]]. She was assigned to the {{USS|Farragut|NCC-1647}} under the command of Captain [[James T. Kirk#Alternate timelines and realities|James T. Kirk]]. ({{SNW|A Quality of Mercy}})
+
+{{bginfo|Given her rank and her wearing a gold uniform, it's possible that La'An was the first officer of the ''Farragut''.}}
+
+== Personality and abilities ==
+La'An had a spotless Starfleet record, although she had trouble working in teams and found other people "challenging". ({{SNW|Strange New Worlds}})
+
+La'An was a [[fan]] of {{EnterpriseNX}}; at one point, she noted that she "''loves the [[grappler]]s''" on the ship. ({{SNW|Those Old Scientists}})
+
+She was used to enduring pain and maintaining her composure when in pain. She actually preferred not to be sedated and remain fully aware even during a very painful gene therapy. ({{SNW|Strange New Worlds|Children of the Comet}})
+
+La'An preferred work and her duties over recreational activities, even in her spare time. She credited her lack of enjoyment in childish activities to her painful childhood. ({{SNW|Spock Amok}})
+
+She was a strict teacher when it came to tactical and combat training, especially with [[cadet]]s. La'An's "Lessons of Security" included the following:
+
+* Lesson 1: "A [[Rigelian tiger]] pounces with no warning."
+* Lesson 2: "There are no breaks in security because threats never take breaks."
+* Lesson 3: "Let your [[tricorder]] do the investigating."
+* Lesson 6: "Know when to bend the rules."
+* Lesson 7: "Leave no stone unturned."
+
+Lesson 7 required Cadets to look under [[Mugatan breathing stone]]s to reinforce the lesson, a rather unpleasant task. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+
+La'An's hand-to-hand combat experience made her a valuable member of away teams to less advanced civilizations where Starfleet technology was not to be used. ({{SNW|Among the Lotus Eaters}})
+
+== Relationships ==
+{{pna-incomplete}}
+
+=== Una Chin-Riley ===
+La'An first met [[Una]] when she was rescued by the {{USS|Martin Luther King Jr.}} on which Una served as an Ensign. Una was involved in La'An's rescue, helped her recover from the incident, and inspired her to join [[Starfleet]]. La'An occasionally called Una "Chief". ({{SNW|Strange New Worlds}}) When La'An was infected by the [[light virus]], her anger towards [[augment]]s came to the forefront when she realized Una was genetically engineered. Una later made amends, apologized for keeping secrets from her and the two continued their friendship. In addition, Una was widely seen as Noonien-Singh's mentor and La'An identified her as such, asserting that Una was family during the other woman's trial. ({{SNW|Ghosts of Illyria|Ad Astra per Aspera}}).
+
+=== James T. Kirk ===
+La'An met a version of [[James T. Kirk]] in an alternate timeline where she would find herself falling for him, leading to a kiss. Their short-lived romance ended when he is killed and La'An corrected the timeline. ({{SNW|Tomorrow and Tomorrow and Tomorrow}}). In the prime timeline, La'An would talk to Kirk for the first time in a video chat before meeting in person not long after. While this Kirk is different, La'An felt a similar connection and arising feelings. Being afraid she'd spill her emotions and thoughts in song after an improbability field puts the crew in a musical, La'An tells Kirk the truth. While Kirk told her that he had felt the connection, he was dating [[Carol Marcus]], who was pregnant with his child, and didn't wish to mess with his relationship. ({{SNW|Lost in Translation|Subspace Rhapsody}}). Two years later, in 2262, La´An invited him out on a date and the two went for drinks and dancing. ({{SNW|Once La'An a Time}})
+
+=== Joseph M'Benga ===
+La'An and Dr. [[Joseph M'Benga]] conducted regular sparring matches, training in [[hand-to-hand combat]]. As M'Benga was former [[Starfleet special forces]] and La'An was the security chief, it was a way for them to both practice their skills and blow off steam. Joseph saw that La'An was troubled by something, and tried to reach her, not as her doctor, but as her sparring partner. ({{SNW|Tomorrow and Tomorrow and Tomorrow}}).
+
+=== Spock ===
+{{Pna-section}}
+[[File:Kiss on the Griffin.png|thumb|Spock and La'An kiss]]
+({{SNW|A Space Adventure Hour}})
+
+({{SNW|Valles Marineris}})
+
+({{SNW|The Griffin Incident}})
+
+== Key dates ==
+* [[2228]]: Born on December 8 to [[Ronu Noonien-Singh|Ronu]] and [[Sa'An Noonien-Singh]] on [[Alpha I]]
+* [[2259]]:
+** Assigned to the {{USS|Enterprise|NCC-1701}} as [[acting first officer]], then later offered permanent position as [[chief of security]]
+** Takes a [[leave of absence]] from Starfleet to find [[Oriana]]'s family
+** Returns to active duty aboard the ''Enterprise''
+** Participates in Una Chin-Riley's court-martial
+
+{{Enterprise 1st officers}}
+{{Enterprise security chiefs}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{SNW}}
+** {{e|Strange New Worlds}}
+** {{e|Children of the Comet}}
+** {{e|Ghosts of Illyria}}
+** {{e|Memento Mori}}
+** {{e|Spock Amok}}
+** {{e|Lift Us Where Suffering Cannot Reach}}
+** {{e|The Serene Squall}}
+** {{e|The Elysian Kingdom}}
+** {{e|All Those Who Wander}}
+** {{e|A Quality of Mercy}}
+** {{e|The Broken Circle}}
+** {{e|Ad Astra per Aspera}}
+** {{e|Tomorrow and Tomorrow and Tomorrow}}
+** {{e|Among the Lotus Eaters}}
+** {{e|Charades}}
+** {{e|Lost in Translation}}
+** {{e|Those Old Scientists}}
+** {{e|Under the Cloak of War}}
+** {{e|Subspace Rhapsody}}
+** {{e|Hegemony}}
+** {{e|Hegemony, Part II}}
+** {{e|Wedding Bell Blues}}
+** {{e|Shuttle to Kenfori}}
+** {{e|A Space Adventure Hour}}
+** {{e|Through the Lens of Time}}
+** {{e|The Sehlat Who Ate Its Tail}}
+** {{e|What Is Starfleet?}}
+** {{e|Four-and-a-Half Vulcans}}
+** {{e|Terrarium}}
+** {{e|New Life and New Civilizations}}
+** {{e|Valles Marineris}}
+** {{e|The Griffin Incident}}
+** {{e|Human Best Friend}}
+** {{e|A Case of Chiaroscuro}}
+** {{e|Level-Five Transporter Accident}}
+</div>
+
+=== Background information ===
+La'An Noonien-Singh was played by [[Christina Chong]]. [[Ava Cheung]] played La'An as a child in {{SNW|Memento Mori}} and {{e|All Those Who Wander}}.
+
+In the ''Strange New Worlds'' {{st.com|news/star-trek-strange-new-worlds-cast-reveals-the-characters-they-portray|cast/character announcement}} and other early press releases, La'An's first name is given as "La'an" (with the second ''a'' lowercase). Since then, it has consistently been rendered as "La'An" in press releases and official social media posts. [[James Swallow]], author of ''[[Toward the Night]]'', has said that he was "specifically requested to write it that way [La'An]," further indicating that this is the intended capitalization. {{el|https://www.trekbbs.com/threads/snw-toward-the-night-by-james-swallow-review-thread.319216/post-15128127}}
+
+=== External link ===
+* {{mbeta}}
+
+{{DEFAULTSORT:Noonien-Singh, La'An}}
+[[Category:Humans]]
+[[Category:Starfleet operations personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:USS Farragut (NCC-1647) personnel]]
+[[de:La'An Noonien-Singh]]
+[[Category:USS Martin Luther King Jr. personnel]]

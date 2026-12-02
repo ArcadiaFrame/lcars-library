@@ -1,0 +1,361 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Jonathan Archer", revision 971858. https://memory-beta.fandom.com/wiki/Jonathan_Archer?oldid=971858
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Archer}}
+{{alternate counterparts|types=ma}}
+{{characterbox
+| type = fed
+| Character Name = Jonathan Archer
+| Image = archer 2162.jpg
+| Caption = Jonathan Archer in [[2162]].
+| Name = Jonathan Beckett<ref name="middle name">Archer's middle name of Beckett was established in the {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}, it is presumably a reference to Samuel Beckett, the protagonist in the series ''Quantum Leap'', who was also played by [[Scott Bakula]].</ref> Archer
+| Office = [[President of the United Federation of Planets]]
+| InOffice = [[2185]]–[[2193]]
+| HomeMemberState = [[United Earth]]
+| PrecededBy = [[Avaranthi sh'Rothress]]
+| SucceededBy = [[Gralless]]
+| Species = [[Human]]
+| Birthplace = [[New York]], [[United States of America]], [[Earth]]
+| Gender = male
+| Height = 1.84 [[meter]]s<ref name="F:1st 150 y">{{r|ST|Federation: The First 150 Years}}</ref>
+| Weight = 81.7 [[kilogram]]s<ref name="F:1st 150 y"/>
+| Born = October 9, [[2112]]
+| Father = [[Henry Archer]]
+| Mother = [[Sally Archer]]
+| PreviousOffices = [[Federation Councillor]] for [[United Earth]]; Federation [[Ambassador]] to [[Andoria]]
+| PrevAssign = [[chief of Staff for the Federation Starfleet|Starfleet Chief of Staff]]
+| Rank = [[admiral]]
+| Insignia = [[file:cmd amd 2160s.png]]
+| Serial number = SA-022-9237-CY
+| Icon1 = {{icon|seal of United Earth.jpg|United Earth}} {{iconUFP|22nd}} {{icon|sealoftheFedPresident.jpg|Federation President}}
+| altimage = jonathan Archer 2120.jpg
+| altcaption = Archer in [[2120]].|Affiliation=[[United Earth]] [[United Earth Starfleet|Starfleet]]; [[Coalition of Planets]]; [[United Federation of Planets|Federation]] [[Federation Starfleet|Starfleet]]; [[Andorian Imperial Guard]]}}
+'''Jonathan Beckett<ref name="middle name" /> Archer''' (born [[9 October]] [[2112]] - died [[2245]]) was a [[Human]] male, and one of the most historically significant figures of the [[22nd century]]. Archer commanded the Earth starship {{ship||Enterprise|NX-01| (NX-01)}}, where his captaincy earned him the description by [[23rd century]] historian [[John Gill]] as the "greatest explorer of the 22nd century". His career in Starfleet and later in a variety of other positions also allowed him a prominent position in political history; as a keen diplomat and one of the founding fathers of the [[United Federation of Planets]]. ({{e|ENT|Broken Bow}}, {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}; {{e|ENT|In a Mirror, Darkly}})
+
+The son of famed [[warp drive|warp]] specialist [[Henry Archer]], Jonathan was appointed [[captain]] of ''Enterprise'', [[United Earth Starfleet|Starfleet]]'s first Warp 5 [[starship]], in [[2151]]; his leadership aboard ''Enterprise'' helped establish [[United Earth]] as a legitimate interstellar power and pave the way for a full-scale revolution in [[Alpha Quadrant]] politics, leading to the establishment of the [[Coalition of Planets]] and later the [[United Federation of Planets]]. During his Starfleet career Archer rose to the rank of [[Admiral]] and position of [[Chief of Staff of the Federation Starfleet|Chief of Staff]], before retiring from Starfleet to take on a string of political positions; [[Federation Ambassador to Andoria]], a [[Federation Councillor]], and as one of the Federation's earliest [[President of the United Federation of Planets|Presidents]]. ({{e|ENT|In a Mirror, Darkly}}; {{n|ST|sub={{st|Destiny}}|Mere Mortals}})
+
+==Biography==
+===Early life===
+Jonathan Archer, the son of [[Henry Archer|Henry]] and [[Sally Archer]], was born in Upstate [[New York]] in [[2112]]. ({{en|ENT|Broken Bow}}, {{e|ENT|In a Mirror, Darkly}})
+
+When Jonathan could not get sleep during his childhood, his mother would often recite ''[[The Song of the Wandering Aengus]]''. He did not learn that it was a poem by [[W. B. Yeats]] until he was much older. ({{e|ENT|Rogue Planet}})
+
+In December [[2120]], Jonathan decided to hike [[Nacaijin Gorge]] before he and his parents would leave for [[San Francisco]]. However, his parents wanted him to take their dog, [[Maska]] but Jonathan decided to go without him. As he approached the gorge, he was following a [[Suliban Cabal]] agent. Jonathan was then kicked into the gorge and fell through the ice. However, he was then saved by Maska. Jonathan then saved the beagle from falling through the ice. However, he then realized that the beagle was not Maska when it vanished. Jonathan then went home and made sure his parent would bring Maska along with them to San Francisco. ({{C|ENT|The Fragile Beauty of Loyalty|sub = Waypoint}})
+
+From an early age, Jonathan had an interest in space flight and technology, such as the model starship that he built with his father when he was nine in [[2121]]. ({{en|ENT|Broken Bow}}; {{e|ENT|{{ed|North Star}}}})
+
+His paternal great-grandfather, {{dis|Nathan Archer|Eugenics Wars}}, was a [[captain]] in the [[United Nations Peace Directorate]] who served in [[Africa|North Africa]] during the [[Eugenics Wars]] ([[1992]]-[[1996]]). ({{e|ENT|Hatchery}}, {{ss|ENT|sub=Strange New Worlds 9|The Rules of War}})
+
+===Earth Starfleet===
+====Early career====
+In the [[2130s]], Archer attended [[Earth Starfleet]] Flight School based in [[San Francisco]]; he was accepted into Starfleet and the [[NX Program|NX program]] in [[2132]].During his time there, he had a relationship with [[Margaret Mullin]]. The day before graduating from Flight School in [[2136]], the 24-year-old Archer proposed to Mullin outside of her [[apartment]] on Westgate Avenue, but she turned him down, stating that she did not want to become a "Starfleet widow." ({{e|ENT|{{ed|Twilight}}}}, {{r|ST|Federation: The First 150 Years}})
+
+By [[2143]], Archer was a [[Commander]] working on the NX Program, the legacy of his now-deceased father's work. There he met [[A.G. Robinson]] and [[Charles Tucker III]], both of whom became close friends. The first prototype, the [[NX-Alpha]], with a mission to break the Warp 2 barrier, was destroyed during flight. Robinson, piloting the flight, became the first person to eject in an escape pod while at warp. On the suggestion by [[Vulcan]] advisers that the engine design required further simulation and bench-testing, the NX Program was canceled after this incident. Convinced the design was already sound, the cancellation did not stop Archer and Robinson, with assistance from Tucker, from making an unauthorized test flight using the [[NX-Beta]] prototype. They successfully launched the Beta and used the ship to reach a speed of Warp 2.5. With this obvious success, the program was reconsidered and subsequently reinstated by [[Starfleet Command]]; however, as a result of their actions, Archer and Robinson were grounded for three months, pending an inquiry. ({{e|ENT|First Flight}})
+
+====Captain of ''Enterprise''====
+By [[2151]] Archer was a Starfleet Captain and was poised to take command of the ''Enterprise'' NX-01, the first ship to utilize his father's [[warp five engine]] design. Archer persuaded his superiors to bring the launch of the ''Enterprise'' forward three weeks when a Klingon, [[Klaang]], crash landed on Earth; Archer wished to return the injured Klingon home to [[Qo'noS]]. The mission resulted in Archer and the ''Enterprise'' becoming entangled in the [[Temporal Cold War]], as Klaang had been shot down by the [[Suliban Cabal]] when he was trying to deliver evidence that the Suliban were manipulating the Klingons into [[Civil War]]. Archer successfully outmaneuvered the Suliban and delivered Klaang to Qo'noS, averting the civil war. With the ''Enterprise'' already out into space Starfleet granted Archer permission to commence the ship's mission of exploration. ({{en|ENT|Broken Bow}})
+
+The first [[Class M]] planet discovered by Archer on the ''Enterprise''{{'}}s mission was in the [[61 Ursae Majoris]]. While a toxic pollen in the atmosphere caused problems for the initial landing party from the ''Enterprise'' a cure was later discovered and the planet, named [[Archer IV]] in Jonathan's honor, was colonized. ({{e|ENT|Strange New World|In a Mirror, Darkly}})
+
+=====The Xindi=====
+On [[22 March]], [[2153]], a prototype [[Xindi superweapon|Xindi weapon]] appeared in [[Earth]] orbit, cutting a swath from [[Florida]] to [[Venezuela]], killing seven million people. ''[[Enterprise (NX-01)|Enterprise]]'' was recalled and outfitted with new weapons. With a tip-off from the [[Suliban]] and their [[Future Guy|temporal benefactor]] Archer then took the ''Enterprise'' into the mysterious [[Delphic Expanse]] to find the Xindi and stop them launching an even more powerful weapon which threatened to destroy Earth and Humanity. ({{e|ENT|The Expanse}})
+
+In the Expanse the crew discovered that the Xindi had been manipulated into attacking Earth by the [[Sphere Builder]]s, a faction from a possible future timeline who were attempting to alter their history so that Humanity was wiped out and unable to found the [[United Federation of Planets|Federation]]; which had been responsible for repelling a Sphere Builder invasion in their version of the [[26th century]]. ({{e|ENT|{{ed|Azati Prime}}}})
+
+Archer and his crew successfully destroyed the Sphere Builder artifacts responsible for the Expanse's existence, convince the majority of the Xindi Council that Earth posed no threat, and managed to destroy the [[Xindi superweapon]] before it could destroy Earth. ({{e|ENT|The Council|{{ed|Countdown}}|Zero Hour}})
+
+=====The Romulan War=====
+During the [[Earth-Romulan War]], Archer led a task force to [[Second Battle of Berengaria|liberate Berengaria VII]] from the [[Romulan Star Empire]]. On July 22, 2156, Archer went to the [[Klingon Empire]] to ask them to aid [[United Earth]] against the Romulans. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+In [[May]] of [[2159]], Archer and ''Enterprise'' saved a [[Vulcan]] scientist named [[T'Uerell]] from the [[Romulan]]s. After this, there were a series of missions that Archer was assigned to, and came to learn that T'Uerell was behind many disasters in the [[Alpha Quadrant]], including infecting planets with toxins, destroying a Starfleet facility with crew members on board, and attempting to use toxins to annihilate Earth. This plan was thwarted by Archer and his task force. T'Uerell went into hiding and was not heard from until the late [[23rd century]], where she was intercepted by [[James T. Kirk]] and the {{USS|Enterprise|NCC-1701}}. ({{g|ST|{{gd|Legacy}}}})
+
+In [[2160]], Archer commanded the Starfleet forces at the [[Battle of Cheron]]. After fierce fighting, Starfleet emerged victorious with the timely arrival of Andorian, Tellarite and Vulcan ships, but ''Enterprise'' was badly damaged and had to be towed home. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}})
+
+===Federation Starfleet===
+====Admiral at large ====
+Shortly after the war, ''Enterprise'' was decommissioned because her spaceframe was judged to be too compromised. Starfleet considered building a new ''Enterprise'' - something Archer opposed as he felt the name should remain in honorable retirement for a while.  Not long after this Archer was diagnosed with decaying neurological damage and was deemed unfit for captaining another starship so he accepted a promotion to the rank of [[Admiral]]. He initially wasn't too happy with this change, but once he grew accustomed to the earthbound assignment, he realized that he could do much good in his new position for Starfleet and the Federation.
+
+As of [[September]] [[2162]], Archer had assigned the {{USS|Endeavour|NCC-06}} as his personal flagship and would sometimes be called upon to meet leaders of other species on behalf of Starfleet. He was also authorized to offer help, as done in the case of the [[Tandaran]]s who had lost people to kidnappings. Occasionally, Archer would be invited to meetings with the higher echelons of [[Starfleet Command]] for his input as a former starship captain, and his opinion was highly respected. After the Tandaran mission, Doctor Phlox determined that Archer's condition was caused by the [[transporter]] technology, and he wasn't the only one. Thus the use of transporters were suspended in the Federation.
+
+During the [[Vertian crisis]], Archer would encourage Admiral Shran, now Chief of Staff for the Imperial Guard portion of Starfleet, and [[Federation Commissioner of Defense|Federation Defense Commissioner]] [[Min glasch Noar]] not to jump headlong into a war which almost occurred due to the manipulations of the Orion Syndicate and the [[Raldul alignment]]. With the help of his old friend, Charles Tucker, agent of [[Section 31]], Archer uncovered the Orions' plot to manipulate many officials, including Noar. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}})
+
+By [[2164]], Phlox managed to halt Archer's neurological degeneration and repair most of the existing damage. In March of that year, he and [[Federation Commissioner of Foreign Affairs|Commissioner]] [[Soval]] traveled to [[Rigel V]] to meet with the leaders of the [[Rigelian Trade Commission]] about their interest to join the Federation. They addressed a number of topics, and the Directors decided to send a delegation to the ambassadorial conference held on [[Babel Station]] a few months later.
+
+During the talks, Archer spent much time with Director [[Sedra Hemnask]] and eventually the two slept together. However, Hemnask felt that they should keep their relationship secret, fearing that people would think that Archer seduced her in effort to influence her into joining the Federation. Archer agreed and respected her wish even when he was accused with the assassination attempt of [[Federation Councillor]] [[Anlenthoris ch'Vhendreni]]. All evidence pointed to Archer, but his only alibi would have been Hemnask so he choose to stay silent. Eventually, Lieutenant commander [[Astellet ch'Terren]] and former investigator [[T'Rama]] cleared Archer's name, and they discovered that Hemnask could be involved.
+
+When Archer confronted her, Hemnask revealed that she was indeed trying to discredit him but in a different way. She seduced Archer, and intended to reveal their relationship to the same effect she said she tried to prevent earlier. She also confessed that she was doing this out of concern for her family who was in the possession of the criminal organization [[First Families of Rigel]], but wouldn't have carried out the plot after she got to know Archer and fell in love with him.
+
+After everything settled, the delegates eventually worked out the details and at the end of the year, the reformed [[Beta Rigel|Rigel system]] officially entered the Federation with the name [[United Rigel Worlds and Colonies]]. Archer, after realizing how much he desired a partner, but looked for one in the wrong place, he finally asked out his childhood friend [[Danica Erickson]]. ({{n|ENT|sub=Rise of the Federation|Tower of Babel}})
+
+====Chief of Staff====
+In [[2165]], Admiral [[Samuel Gardner]] retired from Starfleet and Admiral Archer succeeded him as Chief of Staff of the UESPA branch of the Federation Starfleet. ({{n|ENT|sub=Rise of the Federation|Uncertain Logic}})
+
+===After Starfleet===
+On [[January]] 1, [[2169]], Archer retired from Starfleet, continuing his work as a diplomat by taking on the position of [[Federation Ambassador to Andoria]]. ({{e|ENT|In a Mirror, Darkly}}; {{n|ST|sub={{st|Destiny}}|Mere Mortals}})
+
+He served as Ambassador to Andoria until [[2175]], when he was elected to the position of [[Federation Council|Federation Councillor]] for [[United Earth]]. He ascended to the [[President of the United Federation of Planets|presidency]] in [[2185]], serving two terms. ({{e|ENT|In a Mirror, Darkly}})
+
+:''An additional screen of biographical information created by [[Mike Sussman]] for the {{e|ENT|In a Mirror, Darkly}} (seen [http://www.writtenbymikesussman.com/writtenbymikesussman/Archerbio2.html here]), but not used in the final production, revealed that Archer died in his home in New York in [[2245]], one day after attending the christening of the {{USS|Enterprise|NCC-1701}}. However, an alternative image not mentioning this was used instead. This renders this event apocryphal.''
+
+:''The {{m|TOS|{{a|Star Trek (2009)|Star Trek}}}} mentions an "Admiral Archer" in the [[Kelvin timeline]] in [[2255]], who allowed [[Lieutenant Commander]] {{kt|Montgomery Scott}} to test his theory on [[transwarp beaming]] on his prize beagle. Although this is implied to be Jonathan Archer, his life prior to the diverging reality (''i.e.'', being a former President rather than an Admiral) and likely great age at this time (146 years) make this doubtful. See [[Admiral]] {{dis|Archer|Admiral}} for this character and more information.''
+
+==Legacy==
+Following his death, Jonathan Archer became the first human to have their blood added to the [[Wall of Heroes]] after death to memorialise his service within the [[Andorian Imperial Guard|Imperial Guard]]. Though the first of his species to receive this honour, Archer would not be the last. ({{rpg|Adventures RPG|Beta Quadrant Sourcebook}})
+
+[[file:archer bio2260s.jpg|thumb|[[Starfleet]] biographical file of Jonathan Archer, circa [[2268]].]]
+[[John Gill]] described Archer as the "''greatest explorer of the 22nd century''". A century later [[Elias Vaughn]] considered Archer to be one of Earth's most eminent explorers alongside the likes of [[Leif Eriksson]], [[Ferdinand Magellan]], [[Meriwether Lewis]], [[William Clark]] and [[Neil Armstrong]]. ({{e|ENT|In a Mirror, Darkly}}; {{n|DS9|{{nd|Twilight}}}})
+
+As of the mid-[[23rd century]] Archer was the only [[Human]] to have two [[planet]]s named in his honor: [[Archer's Planet]] in the [[Gamma Trianguli sector]], and [[Archer IV]] in [[61 Ursae Majoris]]. ({{e|ENT|In a Mirror, Darkly}})
+
+By [[2256]], Archer was considered one of the most decorated captains in Starfleet history, along with [[Robert April]], [[Matthew Decker|Matt Decker]], [[Philippa Georgiou]] and [[Christopher Pike]]. ({{e|DSC|Choose Your Pain}})
+
+Up to at least the mid-[[24th century]], [[cadet]]s at [[Starfleet Academy]] had to learn about Archer in their studies, as [[Ro Laren]] had during her attendance.
+
+In [[2385]], [[Altek Dans]] read about Archer while researching Federation and [[Bajoran]] history. ({{n|DS9|Sacraments of Fire}})
+
+{{clear}}
+
+==Personal timeline==
+{| class="toccolours"
+|-
+!location !!assignment/event!!dates!!rank or rate !! assignment insignia!!rank insignia
+|-
+|Upstate [[New York]]||born||[[2112]]|| rowspan="2" | || style="background:white" |[[File:United Earth logo.png|35px]]|| rowspan="2" |
+|-
+|[[Flight School]]|| student||[[2136]]|| rowspan="3" style="background:white" |[[File:United Earth Starfleet Emblem.gif|40px]]
+|-
+| [[NX Program]]|| test pilot||[[2143]]|| rowspan="2" |[[Commander]]|| rowspan="2" style="background:white" |[[File:Earth cmd cmdr.png|100px]]
+|-
+|[[Omega training mission]]|| ||[[2140s]]||
+|-
+| rowspan="2" |{{ship||Enterprise|NX-01| (NX-01)}}||[[commanding officer]]<ref name="Enterprise command">Archer's command of the ''Enterprise'' is listed as ending in [[2160]] in his biography from {{e|ENT|In a Mirror, Darkly}}, however the later episode "[[These Are the Voyages...]]" contradicts this, showing Archer in command into [[2161]].</ref>||[[2150]]-[[2156]]||[[Captain]]|| rowspan="2" style="background:white" |[[File:NX01patch.jpg|40px]]||[[File:Earth cmd capt.png|100px]]
+|-
+| Commodore of the Fleet||[[2156]]-[[2160]]||[[Commodore]]||[[File:Earth cdore.png|100px]]
+|-
+| rowspan="3" |[[Starfleet Command]]||[[Flag officer]]
+||[[2161]]-[[2165]]|| rowspan="3" |[[Admiral]]|| rowspan="3" style="background:white" |[[File:United Earth Starfleet Emblem.gif|40px]]|| rowspan="3" |[[File:Cmd amd 2160s.png|100px]]
+|-
+|Appointed honorary member of the [[Andorian Imperial Guard]]||[[2164]]
+|-
+|[[Chief of Staff for the Federation Starfleet|Starfleet Chief of Staff]]||[[2165]]-[[2168]]
+|-
+|[[Andoria]]||[[Federation Ambassador to Andoria]]||[[2169]]-[[2175]]||[[Ambassador]]|| style="background:white" |[[File:Ufp-emblem.jpg|40px]]|| rowspan="3" |
+|-
+| [[Federation Council]]||[[Federation Councillor]] for [[United Earth]]||[[2175]]-[[2183]]||[[Councillor]]|| style="background:white" |[[File:United Earth logo.png|35px]]
+|-
+|[[Palais de la Concorde]]||[[Federation President]]||[[2184]]-[[2192]]<ref name="Presidential term">The 2184 start year for Archer's presidency conflicts with the four-year term system established in ''Articles of the Federation''. One possible explanation might be that the dates refer to the year of his election rather than the year he took office.</ref>||[[President]]|| style="background:white" |[[File:SealoftheFedPresident.jpg|40px]]
+|}
+
+==Alternate timelines==
+In an [[alternate reality|alternate timeline]], while in the [[Delphic Expanse]] in [[2153]], Archer sustained injuries which crippled his [[brain]]'s ability to form new long-term [[memory|memories]], leaving him unable to recall more than the last few hours (and the whole of his life up to the point of injury). In this condition, he was unable to continue in command. The ''[[Enterprise (NX-01)|Enterprise]]'' was unable to stop the [[Xindi]] plot against [[Earth]] in time, the planet was destroyed and the Xindi exterminated every human colony they could locate. Archer, under the care of [[T'Pol]], was one of the survivors who relocated to a secret colony on [[Ceti Alpha V]]. ({{e|ENT|{{ed|Twilight}}}})
+
+In another alternate timeline in which [[John Frederick Paxton]] destroyed [[Starfleet Command]] and ended the talks for the [[Coalition of Planets]] in [[2155]], Archer continued to work toward creating a political alliance between {{planet|Vulcan}}, [[Andoria]], [[Tellar]] and other worlds, with the belief Earth would eventually join as well. His actions were opposed by the [[Isolationist Party]], who had him recalled to Earth after they took control of the [[Parliament of United Earth|Parliament]] in [[2161]] and put before a [[court martial]]. He performed the marriage between Trip and T'Pol, and himself married [[Erika Hernandez]] prior to [[2199]]. He died at some point after [[2244]]. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+==Quotes==
+{{scroll box|width = 100%|content =
+{{Quote|We're going to stumble, make mistakes, I'm sure more than a few before we find our footing. But we're going to learn from those mistakes. That's what being human is all about.|Jonathan Archer|Shockwave}}
+
+{{Quote|It’s always a strange thing to mourn the loss of a people you have never met. There’s no shared memories—no close connections. But I know those deaths have affected every member of this crew.|Jonathan Archer|Shockwave}}
+
+{{Dialogue a-b|Charles "Trip" Tucker III|You did the right thing.|Jonathan Archer|It seems the longer we're out here, the more I have to keep telling myself that.|Trip and Archer about stealing a warp coil|Damage}}
+
+{{Quote|We are all explorers driven to know what's over the horizon, what's beyond our own shores. And yet the more I've experienced, the more I've learned that no matter how far we travel, or how fast we get there, the most profound discoveries are not necessarily beyond that next star. They're within us, woven into the threads that bind us, all of us, to each other.|Jonathan Archer appealing to delegates to continue talks for an alliance|Terra Prime (episode)}}
+
+{{Quote|We're not about to give up, no matter how grim things might look. But we're not too proud to ask for help.|Jonathan Archer appealing to the Klingons to help Earth fight the Romulans|Beneath the Raptor's Wing}}
+
+{{Quote|I wonder how many more paradises Earth can afford to lose.|Jonathan Archer|To Brave the Storm}}
+}}
+
+==Appendices==
+===Notes and References===
+<references />
+
+===Connections===
+{{Scroll box|
+{{enterprise commanding officers}}
+{{enterprise (NX-01) personnel}}
+{{Federation presidents}}
+{{starfleet chiefs of staff}}
+}}
+{{start box}}
+{{succession box|title=[[Commanding Officers of the Ships Enterprise|Commanding Officers of the Starships Enterprise]]
+|before=[[Daniel C. Roper|Roper]] | after=[[Charles Rasmussen|Rasmussen]] | years=[[2151]]-[[2161]]}}
+{{succession box|title=[[Ambassador|Federation Ambassador to Andoria]]
+|before=''unspecified'' | after=''unspecified'' | years=[[2169]]-[[2175]]}}
+{{succession box|title=[[Federation Council|Federation Councillor for United Earth]]
+|before=''unspecified'' | after=''unspecified'' | years=[[2175]]-[[2184]]}}
+{{succession box|title=[[Federation President|President of the United Federation of Planets]]|before=[[Avaranthi sh'Rothress]] | after=[[Gralless]] | years=[[2185]]-[[2193]]}}
+{{end box}}
+
+===Appearances===
+{{Scroll_box|width=100%|content=
+
+2121
+*{{ss|ENT|A Girl for Every Star}}
+*{{e|ENT|Broken Bow}} (Prologue)
+2143
+*{{e|ENT|First Flight}} (flashback)
+2151
+*{{en|ENT|Broken Bow}}
+*{{n|ENT|What Price Honor?}} (Prologue, section 2)
+*{{e|ENT|Fight or Flight}}
+*{{e|ENT|Strange New World}}
+*{{e|ENT|Unexpected}}
+*{{n|ENT|By the Book}}
+*{{e|ENT|{{ed|Terra Nova}}}}
+*{{e|ENT|The Andorian Incident}}
+*{{ss|ENT|Prelude: Discovery}}
+*{{e|ENT|Breaking the Ice}}
+*{{e|ENT|{{ed|Civilization}}}}
+*{{e|ENT|Fortunate Son}}
+*{{e|ENT|Cold Front}}
+*{{e|ENT|Silent Enemy}}
+*{{e|ENT|Dear Doctor}}
+*{{e|ENT|Sleeping Dogs}}
+*{{e|ENT|Shadows of P'Jem}}
+*{{e|ENT|Shuttlepod One}}
+*{{e|ENT|{{ed|Fusion}}}}
+*{{e|ENT|Rogue Planet}}
+*{{e|ENT|Acquisition}}
+*{{e|ENT|{{ed|Oasis}}}}
+2152
+*{{e|ENT|Detained}}
+*{{e|ENT|Vox Sola}}
+*{{e|ENT|Fallen Hero}}
+*{{e|ENT|Desert Crossing}}
+*{{e|ENT|Two Days and Two Nights}}
+*{{n|ENT|What Price Honor?}}
+*{{en|ENT|Shockwave}}
+*{{e|ENT|{{ed|Carbon Creek}}}}
+*{{e|ENT|{{ed|Minefield}}}}
+*{{e|ENT|Dead Stop}}
+*{{e|ENT|A Night in Sickbay}}
+*{{e|ENT|Marauders}}
+*{{e|ENT|The Seventh}}
+*{{e|ENT|The Communicator}}
+*{{n|ENT|Surak's Soul}}
+*{{e|ENT|{{ed|Singularity}}}}
+*{{e|ENT|Vanishing Point}}
+*{{e|ENT|Precious Cargo}}
+*{{e|ENT|The Catwalk}}
+*{{e|ENT|{{ed|Dawn}}}}
+*{{e|ENT|Stigma}}
+*{{e|ENT|Cease Fire}}
+*{{e|ENT|{{ed|Future Tense}}}}
+*{{e|ENT|{{ed|Canamar}}}}
+*{{e|ENT|The Crossing}}
+*{{e|ENT|Judgment}}
+2153
+*{{e|ENT|{{ed|Horizon}}}}
+*{{e|ENT|The Breach}}
+*{{e|ENT|{{ed|Cogenitor}}}}
+*{{e|ENT|{{ed|Regeneration}}}}
+*{{e|ENT|First Flight}}
+*{{n|ENT|{{nd|Daedalus}}}}
+*{{n|ENT|Daedalus's Children}}
+*{{e|ENT|{{ed|Bounty}}}}
+*{{en|ENT|The Expanse}}
+*{{e|ENT|The Xindi}}
+*{{n|ENT|Last Full Measure}}
+*{{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+*{{e|ENT|{{ed|Extinction}}}}
+*{{e|ENT|{{ed|Rajiin}}}}
+*{{e|ENT|Impulse}}
+*{{e|ENT|{{ed|Exile}}}}
+*{{e|ENT|The Shipment}}
+*{{e|ENT|{{ed|Twilight}}}}
+*{{e|ENT|{{ed|North Star}}}}
+*{{e|ENT|Similitude}}
+*{{e|ENT|{{ed|Carpenter Street}}}}
+*{{e|ENT|Chosen Realm}}
+*{{e|ENT|Proving Ground}}
+*{{e|ENT|Stratagem}}
+*{{e|ENT|{{ed|Harbinger}}}}
+*{{e|ENT|{{ed|Doctor's Orders}}}}
+2154
+*{{e|ENT|Hatchery}}
+*{{e|ENT|{{ed|Azati Prime}}}}
+*{{e|ENT|Damage}}
+*{{e|ENT|The Forgotten}}
+*{{e|ENT|E²}}
+*{{e|ENT|The Council}}
+*{{e|ENT|{{ed|Countdown}}}}
+*{{e|ENT|Zero Hour}}
+*{{e|ENT|Storm Front}}
+*{{e|ENT|Home}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|{{ed|Cold Station 12}}}}
+*{{e|ENT|The Augments}}
+*{{e|ENT|The Forge}}
+*{{e|ENT|Awakening}}
+*{{e|ENT|{{ed|Kir'Shara}}}}
+*{{e|ENT|{{ed|Daedalus}}}}
+*{{e|ENT|Observer Effect}}
+*{{e|ENT|Babel One}}
+*{{e|ENT|United}}
+*{{e|ENT|The Aenar}}
+*{{e|ENT|Affliction}}
+*{{e|ENT|Divergence}}
+*{{e|ENT|Bound}}
+2155
+*{{n|ENT|Rosetta}}
+*{{e|ENT|{{ed|Demons}}}}
+*{{e|ENT|{{ed|Terra Prime}}}}
+*{{n|ENT|The Good That Men Do}}
+*{{n|ENT|{{nd|Kobayashi Maru}}}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2156
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2157
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2158
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2159
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2160
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2161
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2162
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2163
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2164
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+*{{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+2165
+*{{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+}}
+
+====References====
+* {{n|TOS|A Contest of Principles}}
+
+===External links===
+*{{memoryalpha}}
+*Archer's biography pages from "In a Mirror, Darkly" ([http://www.writtenbymikesussman.com/writtenbymikesussman/ArcherBio1.html I], [http://www.writtenbymikesussman.com/writtenbymikesussman/Archerbio2.html II]), from Mike Sussman's website.
+
+{{DEFAULTSORT:Archer, Jonathan}}
+[[category:Humans]]
+[[Category:Humans (22nd century)]]
+[[Category:2112 births]]
+[[category:Earth Starfleet personnel]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (22nd century)]]
+[[category:Starfleet commanders]]
+[[category:Starfleet captains]]
+[[category:Enterprise (NX-01) personnel]]
+[[category:Starfleet admirals]]
+[[category:Starfleet chiefs of staff]]
+[[category:Federation ambassadors]]
+[[category:Diplomats]]
+[[category:federation Presidents]]
+[[category:political leaders]]
+[[category:federation Councillors]]
+[[category:politicians]]
+[[category:government officials]]
+[[Category:Time travellers]]
+[[category:rura Penthe prisoners]]
+[[Category:Andorian Imperial Guard personnel]]
+[[Category:2245 deaths]]

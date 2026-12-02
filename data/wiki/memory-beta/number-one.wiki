@@ -1,0 +1,300 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Number One", revision 976130. https://memory-beta.fandom.com/wiki/Number_One?oldid=976130
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+:''For information on the traditional [[navy|naval]] and [[Starfleet]] [[title]], see: [[number one]].''
+{{mirror counterpart}}{{spoilers}}{{characterbox
+| type = fed
+| Image = numberOneHighCountry.jpg
+| Caption = '''Number One''' ([[2250s]]).
+| Name = Una Chin-Riley
+| Alias = Eure- Robbins, Lefler, Leigh Hudec
+| Species = [[Illyrian]]
+| Gender = female
+| Eye Color = blue
+| Hair Color = black
+| Homeworld = [[Illyria]]
+| Born = [[23rd century]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Sibling(s) = [[Hudek]], [[Leighton]]
+| Occupation = [[Starfleet]] [[officer]]
+| PrevAssign = [[ensign]], {{uSS|Martin Luther King Jr.}}; [[first officer]], {{uSS|Enterprise|NCC-1701}}
+| Assign = [[commanding officer]], {{uSS|Yorktown|Constitution class}}
+| Rank = [[admiral]]
+| Icon1 = {{iconUFP|later23rd}} {{icon|starfleet 2270s cmd insignia.jpg|Starfleet}}
+| Insignia = [[file:2270s cmd radm.png|110px|Uniform epaulet rank insignia image]] [[file:2270s cmd radm sleeve.png|110px|Uniform sleeve rank insignia image]]
+| altimage = adm. No. 1.jpg
+| altcaption = '''Number One''' ([[2270s]])}}
+'''Number One''' (also known as '''Una Chin-Riley'''<ref name="SNW">{{e|SNW|{{ed|Strange New Worlds}}}}.</ref>, or simply '''Una'''<ref name="CtC">{{n|TOS|sub=Legacies|Captain to Captain}}.</ref>) was a [[23rd century]] [[Illyrian]]<ref name="GoI">{{e|SNW|Ghosts of Illyria}}.</ref> woman. She was best known for serving as [[first officer]] of the {{uSS|Enterprise|NCC-1701}} under [[Captain]] [[Christopher Pike]]. ({{e|TOS|The Cage}}; {{e|SNW|Ghosts of Illyria}})
+
+==Biography==
+===Early life===
+Number One was born on the [[planet]] [[Illyria]] in the early [[23rd century]]. ({{n|TOS|{{nd|Vulcan's Glory}}}}) She was Illyrian, but later claimed to be a [[Human]] raised on Illyria, due to the stigma attached to Illyrian [[genetic engineering]]. ({{n|DSC|Desperate Hours}}; {{e|SNW|Ghosts of Illyria}})
+
+During her formative years, Number One was raised in the [[Illyrian colonies]] alongside her brothers, [[Hudek]] and [[Leighton]]. With her given Illyrian-birthname considered to be all but impossible for outsiders to pronounce, she adopted the name "Una" (signifying the concept of "one") at least as far back as her [[Starfleet Academy]] days, always having been first in her class regarding academics, athletics, intellect, and accomplishments, subsequently being dubbed "Number One" as a variation on this by her classmates. ({{n|TOS|The Children of Kings}}, {{n|TOS|sub=Legacies|Captain to Captain}})
+
+In the late [[2230s]], Number One studied at the [[Illyrian Cultural Academy]] in order to be invested as a citizen of Illyria. Following her graduation as first in her class in [[2240]], she was awarded a plaque recognizing her achievement, at a ceremony which was attended by her brothers. ({{n|TOS|The Children of Kings}})
+
+===Starfleet career===
+====Starfleet Academy====
+By [[2245]], Una had entered [[Starfleet Academy]], and had specialized in [[engineering]]. In this year, Chin-Riley and a large group of [[cadet]]s were assigned to the newly-built {{class|Constitution}} [[starship]], [[NX-0002]], which would become the famous USS ''Enterprise'', for her [[shakedown cruise]], under the [[Commanding officer|command]] of [[Admiral]] [[Charles Rasmussen]]. For the duration of the cruise, Una Chin-Riley was assigned to engineering, under the direction of [[Lieutenant]] {{dis|Cho|Lieutenant}}. ({{c|EV|sub={{cd|Crew}}|{{cd|Shakedown}}}})
+
+====USS ''Fortune''====
+In the mid-to-late [[2240s]], Una Chin-Riley, with the [[rank]] of [[ensign]], served aboard the {{uSS|Fortune}} in the engineering department. During an attack by an unknown alien vessel, she was instrumental in saving 27 of the crew from the ship's destruction while in [[orbit]] of [[Tau Alpha III]]. ({{c|EV|sub={{cd|Crew}}|The Bottle}})
+
+====USS ''Ventura''====
+By [[2248]], Una had been promoted in rank to [[lieutenant, junior grade]], and was serving aboard the {{uSS|Ventura|NCC-1585}}. Following a mission to [[Beta Eridani III]], she accepted a transfer to the ''Enterprise'' and a promotion to [[lieutenant]]. ({{c|EV|sub={{cd|Crew}}|{{dis1|Ghosts|TOS}}}})
+
+====USS ''Enterprise''====
+Almost as soon as she arrived on the ''Enterprise'', Una came to [[Captain]] [[Robert April]]'s attention and earned herself a position as part of a [[landing party]], led by [[Lieutenant Commander]] [[Christopher Pike]], to [[planet]] [[Alpha Tau IV]]. ({{c|EV|sub={{cd|Crew}}|The Ends of Eternity}})
+
+Sometime prior to 2249, she was taken hostage on a space station by [[Suliban]] [[terrorist]]s. She threatened to destroy the station with everyone aboard in order to bluff the terrorists. ({{n|TOS|sub=Legacies|Captain to Captain}})
+
+:''It's not clear, if this event took place when she was assigned to ''Enterprise'' but Robert April remembers it when considering the [[Illyrian]]'s desire for freedom and self-determination.''
+
+In [[October]] [[2249]], a routine follow-up survey expedition to the [[Libros]] [[star system]] by the ''Enterprise'' discovered an extradimensional incursion by a hostile alien species (the [[Jatohr]]) who had enslaved the indigenous population of planet [[Libros III]] (called "Usilde" in the native tongue). A disastrous [[landing party]] expedition commanded by Una resulted in the entire party (except for Una) being sent into a parallel universe with little hope of rescue, although the Ptaen incursion was repulsed, and the sluglike-aliens likewise exiled back to their native-reality. However, a piece of technology known as the [[Transfer Key]] was recovered by Captain April, and Una resolved to eventually rescue her comrades, despite potentially taking decades to do so. ({{n|TOS|sub=Legacies|Captain to Captain}})
+
+By [[2250]], Una Chin-Riley was the ''Enterprise's'' [[helmsman]], and part of the [[senior staff]]. She had served aboard the ''Enterprise'' for three years, refusing every promotion that was offered to her. ({{c|EV|sub={{cd|Crew}}|Shadows of the Past}})
+
+====USS ''Yorktown''====
+In 2250, she was posted to the {{uSS|Yorktown|Constitution class}} as executive officer, under Christopher Pike, who called her "Number One" as a sort of joke; it being an old term for [[executive officer]]. ({{e|TOS|The Cage}}) She transferred with him to the USS ''Enterprise'' in [[2251]], even though she had hoped for command of a science vessel or medical frigate ({{c|EV|Flesh of My Flesh}}).
+:''According to ''Vulcan's Glory'', the two had served together for four years as of [[2254]]. The [[short story]] "[[Chaotic Response]]" suggests that she did not become first officer until sometime after [[2252]], before which time she was called "[[Number Five]]".''
+
+====Further service aboard the ''Enterprise''====
+[[file:early 23rd century EV suits.jpg|thumb|left|upright|Number One leading the rescue party aboard the Ngultor ship]]
+
+In [[2254]], following an attack by a mysterious alien race, the [[Ngultor]], Number One led a [[landing party]] to rescue Captain Pike from Ngultor captivity. ({{c|EV|Flesh of My Flesh}}) On the ''Enterprise''{{'}}s next mission, in the [[Marrat Nebula]], Number One led another landing party, this time to investigate a loss in communications at Starfleet's [[Project Pharos]]. Shortly after beaming down, the party came under attack from [[Klingon]]s, Number One used the [[transporter]]s to beam in behind the Klingon attackers and neutralize them before rescuing a team of Starfleet engineers the Klingons had been holding captive. ({{c|EV|The Fires of Pharos}})
+
+Following a disastrous visit to [[Rigel VII]], Number One and the ''Enterprise'' found themselves visiting the mysterious planet [[Talos IV]] where Captain Pike was taken captive by the native [[Talosian]]s. Determined to rescue the Captain, Number One once again led a rescue party. Unfortunately the Talosians were able to manipulate the ''Enterprise''{{'}}s transporters delivering only Number One and Yeoman [[J. Mia Colt|Colt]] into the Talosian habitat. The entire party later escaped. ({{e|TOS|The Cage}}) Very shortly following the Talos IV incident, the ''Enterprise'' was sent to a rift that opened every 33 years into the [[Gamma Quadrant]] of the galaxy. The starship received brand-new, highly-advanced computer voice modules, with her own voice-patterns subsequently imprinted upon the ''Enterprise''{{'}}s computer, which led to her voice being used in future years. ({{n|TOS|The Rift}})
+
+:''Pike later teased her for the similarity of her voice with that of the computer, suggesting she must have had the perfect pitch and intonation.  ({{n|ST|Where Sea Meets Sky}})''
+
+The ''Enterprise'' was then recalled back to Earth for a debrief and crew restock. While passing by Jupiter, Pike confided in Number One regarding his doubts about remaining a captain before a [[Halogian]] ship was detected, firing a beam of intense heat into Jupiter. Leaving Number One to engage them ship-to-ship, Pike led an away team aboard the alien craft, successfully sabotaging its systems and destroying it. ({{c|TOS|Captain's Log: Pike}})
+
+Not long after, Pike left Number One in command of the ''Enterprise'' while he led a landing party to [[Darien 224]]. She was forced to take the starship into battle when they were attacked by the {{uSS|Cortez|NCC-1834}}, which had been commandeered by a group of hostile Vulcans. The ''Enterprise'' stopped at [[Deep Space Station K-12]] to receive repairs following the incident, and Number One was left in charge again when Pike left for Earth after hearing his father was ill. However, it soon became apparent that the message had been faked; unfortunately, the message was too degraded to track it to its point of origin. Fortunately, someone sent a screened untraceable message to the ''Enterprise'' informing them of Pike's location, and Number One was able to take the ''Enterprise'' to rescue him from his Klingon adversaries who had set the trap. ({{c|EV|{{cd|Cloak and Dagger}}|The Flat, Gold Forever}})
+
+In [[2255]], the ''Enterprise'' crew became stricken with [[Rigelian fever]], with Captain Pike ordering the starship to [[Cypria III]], location of the rare substance [[ryetalyn]], the only known curative. However, ''en route'', the ship intervened in a pursuit involving the adopted Cyprian daughter of a Klingon general, which threatened to bring down a sizeable military response against both the ''Enterprise'' and Cypria III. Planetside, Number One was forced into action to rescue her landing party from a hostile population riled up by opportunistic politicians against them, resulting in a diplomatic incident. However, Number One succeeded in saving her crewmembers and returning to the ''Enterprise'', and both the Rigelian fever and the Klingon situation were soon resolved. ({{n|TOS|Child of Two Worlds}})
+
+She was offered command of the {{uSS|Nelson|2250s}} in 2255, but turned it down, preferring to remain under Pike on the ''Enterprise''. ({{c|EV|Futures, Part One}})
+
+In [[2256]], [[Federation-Klingon War of 2256-2257|war]] broke out between the [[Klingon Empire]] and the Federation. The ''Enterprise'' however was so far from the front lines that were ordered to remain on their exploration mission, being kept in reserve as a last ditch weapon. The ''Enterprise'' finally returned in [[2257]], once the war had ended. While on the return trip, the ''Enterprise'' detected seven red bursts but attempting to scan one led to the [[Holographic communicator|holographic communications]] system inflicting a catastrophic systems failure on the ship, crippling it. To continue the mission, Pike was transferred to the {{uSS|Discovery|}} while Number One oversaw ''Enterprise''{{'}}s repairs. ({{e|DSC|Brother}})
+
+[[file:numberOne2257.png|thumb|Number One in 2257]]
+While repairs progressed, Number One called in a number of favour to ascertain the cause of Spock's disappearance from [[Starbase 5]], transporting onto ''Discovery'' to personally deliver the information to Pike. While aboard, she informed her captain that Chief Engineer [[Louvier]] had found the holographic communicators to be the root cause of the system failures with Pike ordering their removal. ({{e|DSC|An Obol for Charon}})
+
+In her travels, the ''Discovery'' had come across an alien lifeform known only as "the [[Sphere (lifeform)|Sphere]]" which had imparted onto the ship the sum total of its knowledge. This knowledge however attracted the attention of the rogue A.I. [[Control (program)|Control]] who sent the entirety of the [[Section 31]] fleet after Discovery to claim the data. Unable to delete the date, Pike was forced to destroy ''Discovery'', calling in Number One to bring the ''Enterprise'' as an evacuation ship. ({{e|DSC|Through the Valley of Shadows}})
+
+While ''Discovery'' was successfully evacuated, the Sphere had taken control of the ship's systems, cancelling the [[self destruct]] and raising the shields to protect itself from the ''Enterprise''{{'}}s weapons. At a staff meeting, it was determined that the only way to keep the Sphere data from control was to take ''Discovery'' to the future. When a fifth red signal was detected at [[Xahea]], Number One warped the ''Enterprise'' to the planet. When they arrived, only minutes before Section 31, Pike re-assumed command of the ''Enterprise''.
+
+During the course of the battle, an undetonated [[photon torpedo]] lodged itself in the Enterprise's saucer section. With the repair drones unable to remove the torpedo, Number One joined Admiral [[Katrina Cornwell|Cornwell]] in trying to disable it only to find its secondary detonation systems had already activated, Pike forcing her to swap places with him. When Pike returned, he ordered Number One to pilot the Enterprise between the Discovery and the Section 31 drones, allowing the {{class|Crossfield}} ship to travel into the wormhole to the future. With Control gone, the drones shut down, leaving the ''Enterprise'' to limp back home.
+
+Back on Earth, all involved agreed to testify that ''Discovery'' had been destroyed, Spock convincing the admiralty to cover up the ship's existence completely. In [[2258]], 124 days after the battle, the Enterprise returned on its exploration mission, setting a course for a new moon found orbiting Edrin II. ({{e|DSC|Such Sweet Sorrow}})
+
+During the ''Enterprise''{{'}}s layover at Earth, Number One was given command of the {{USS|Archer|NCC-627}} for [[First contact]] with the [[Kiley]] of [[Kiley 279]]. However, the ''Archer'' mistook the Kiley's [[warp bomb]] as warp signature and were captured by the Kiley. She and her team were then rescued by Captain Pike, Lieutenant Spock and [[La'An Noonien-Singh]], a long-time friend and protege of Una's.({{e|SNW|{{ed|Strange New Worlds}}}})
+
+In [[2264]], Pike was promoted [[fleet captain]] with Number One agreed to remain behind and continue as [[first officer]] under [[James T. Kirk]]. Days before the change-of-command ceremony, however, Number One had an accident in the ship's [[cargo hold]], where a cargo container fell onto her and crushed both her legs. Though she received prompt medical treatment from Dr. [[Phillip Boyce]], her long recovery meant that she couldn't serve as Kirk's first officer, the post being given to Spock. ({{c|TOS|All Those Years Ago...}})
+
+Following her recovery, Number One received a command of her own. ({{n|TOS|Enterprise: The First Adventure}})
+
+====Commanding the ''Yorktown''====
+By a different account, Number One still serving as Captain Pike's executive officer in the autumn of [[2263]], but was taking shore leave when the [[Agni]] conducted a series of incursions into Federation space, during which the ''Enterprise'' intervened during her absence, resulting in a significant loss of Starfleet personnel and starships. She would then be given command of the {{uSS|Yorktown|NCC-1717}} either late in the year 2263 or by the fall of 2264. ({{n|TOS|The Captain's Oath}})
+
+In [[2267]], following the return of Captain Kirk and his crew from the [[Mirror universe]], Una finally discovered the means to reactivate the [[Transfer Key]] device (from the ill-fated Usildar mission of [[2249]]) and rescue her former ''Enterprise'' crewmates from a hellish alternate universe.
+
+[[file:tOS Number One.jpg|thumb|left|250px|Number One with [[James T. Kirk|Captain Kirk]] and [[Spock]] on planet Usilde, in [[2267]].]]
+
+However, this was attempted by Una stealing the Key from Kirk's quarters under the pretense of a friendly ship-visit — Number One fleeing the starship aboard a high-speed [[courier]] vessel; the ''Enterprise'' pursuing her back to the [[Librosian]] star system, now claimed by the Klingon Empire. Planetside, Una escaped from hostile native clutches, only to be saved by Kirk and Spock when attempting to enter the abandoned Jatohr citadel there. With Klingons closing in, Number One used the Transfer Key to enter the home dimension of the Jatohr in an attempt to bring her missing crewmates home; Kirk and Spock barely escaping back to the ''Enterprise'' in the nick of time. ({{n|TOS|sub=Legacies|Captain to Captain}})
+
+Upon arriving in the alternate universe, Una journeyed across a massive, burning desert where she ultimately encountered her stranded crewmates from decades earlier. However, in order to attempt an escape from the dimension, an expedition to the Jatohr capital city was necessary to prevent the slug-like aliens from interdicting the ''Enterprise''{{'}}s extraction-efforts in two months' time, and this resulted in the capture and interrogation of Una, [[Tim Shimizu]], and [[Lieutenant Commander]] [[Raul Martinez]] by the Jatohr leadership. ({{n|TOS|sub=Legacies|Best Defense}})
+
+At some point after these events, Number One was eventually promoted to the rank of [[commodore]], and resumed command of the USS ''Yorktown'', when, in [[2270]], she was sent by [[Starfleet Command]] to the [[Romulan Neutral Zone]] using a [[cloaking device]], under orders to engage the Romulans. While in the Neutral Zone, her ship had power trouble with the cloaking device, and came under attack from Captain [[Koloth]]'s ship. During the engagement, Number One and the ''Yorktown'' successfully disabled the enemy vessel.
+
+The ''Yorktown'' was then confronted by a [[Romulan]] [[Warbird]]. Luckily, she was able to escape by using a plasma field. However, the ''Yorktown'' came under fire from a Klingon-Romulan fleet under Romulan [[Praetor of the Romulan Star Empire|Praetor]] [[Gaius]] and Capt. Koloth. Number One, along with members of her bridge crew and Koloth and his bridge crew, were beamed aboard Gaius' ship. On board the [[ChR Keras|''Keras'']], Number One and one of her officers were brutally interrogated by the praetor for information on Captain [[James T. Kirk]] and the {{uSS|Enterprise|NCC-1701}}. She was then transported aboard the {{uSS|Constitution|NCC-1700}}, of which she then took command. She encountered the [[Organian]] [[Ayelborne]], who forced the Romulans to abide by the terms of the [[Organian Peace Treaty]]. ({{c|TOS|Romulans: Schism}})
+
+:''In [[Greg Cox]]'s TOS ''Legacies'' novel ''[[Captain to Captain]]'', Number One/Una is already in command of the USS ''Yorktown'', which clashes slightly with the implication in [[John Byrne]]'s various comics that she took command of the starship only after her promotion to the flag rank of commodore. Possibly she held command of the ''Yorktown'' up through [[2267]], only to temporarily lose it after her expedition to the Jatohr universe, followed by her regaining command in [[2270]]. It is actually mentioned in the Cox novel that her promotion to commodore was seemingly imminent, possibly delayed for some years due to her seeming insubordination in that storyline.''
+
+Number One was promoted to admiral in the [[2270s]], and continued to command the {{uSS|Yorktown|NCC-1717}}. ({{c|TOS|Leonard McCoy, Frontier Doctor}})
+
+=== Legacy ===
+By the [[2380s]], Chin-Riley was still one of the finest Starfleet officers. Her image along with her quote, were used on Starfleet recruitment posters. Officers such as [[Jack Ransom]] and [[Brad Boimler]] were inspired by her the poster to join starfleet. Boimler would keep the poster in his bunker aboard the {{uSS|Cerritos}}.({{E|LDs|Those Old Scientists|I Have No Bones Yet I Must Flee}})
+
+==Relationships==
+In 2254, her father died; she was consoled by [[Spock]]. One of her closest friends was [[La'An Noonien-Singh]], a younger woman that Una first met as an ensign aboard the USS ''Martin King, Jr.'' after the starship rescued the former from a wreck that the Gorn who slaughtered her family had left her adrift on. Chin-Riley became a mentor for La'An and later sponsored her admittance to Starfleet Academy. {{minicite}}
+
+She harbored fantasies for Pike for some time, and these were exposed to him by the [[Talosian]]s in 2254. ({{c|TOS|The Cage}})
+
+Normally, however, Number One was strictly logical, masking her emotions. One area of obsession for her was computers. In 2254, she assisted Lieutenant Spock in installing upgrades to the computer that made it voice-interactive. Her voice was used as a base pattern, something which later carried over to all Starfleet computers well into the late [[24th century]]. ({{n|TOS|The Rift}})
+
+==The Name==
+Since the character of Number One was never given a "real name" in "The Cage", what her name is has remained a point of inconsistency in the fiction. Several alternatives exist:
+* ''[[Vulcan's Glory (novel)|Vulcan's Glory]]'' states that she is from [[Ilyria]] and she is designated "Number One" as the best of her breed. ''[[The Children of Kings]]'' and ''[[Child of Two Worlds]]'' explain that Number One does have a given name, but it's difficult to pronounce for non-Illyrians.
+* In ''[[The Rift]]'', Pike states her name to be "unpronounceable".
+* According to [[Greg Cox]]' recollection [[David Mack]] came up with the name ''Una'' when they worked on the [[Legacies]] trillogy. In these three books ''Una'' is used like a family name: Lieutenant Una, Captain Una etc. They were surprised to learn that this name became canon, having a ''[[Hikaru Sulu]] moment''. <ref>[https://www.trek.fm/literary-treks/279 ''The Young, Rash, Impetuous Russian'']</ref>
+
+[[file:morgan Primus.jpg|thumb|Morgan in 2379]]
+* The ''[[Star Trek: New Frontier]]'' character of [[Morgan Primus]], an [[immortal]] being, appears to be Number One ''(ie. Primus = One)''. The resemblance was hinted at several times by [[Peter David]] in the novel series, as well as in {{c|NF|Double Time}} (in which Morgan's face is hidden, teasingly, by a hand mirror). The resemblance is visually confirmed by Morgan's identical appearance to Number One in {{c|NF|Turnaround, Part I}}.
+* Morgan Primus was revealed as the mother of [[Robin Lefler]] in ''New Frontier''. Jerry Oltion's stories, ''[[Where Sea Meets Sky]]'' and "[[Conflicting Natures]]", although set in a much earlier timeframe, identify Number One as using the surname "Lefler" in reference to the ''New Frontier'' series, although his stories predate the relationship with Robin Lefler's father, [[Charles Lefler|Charles]].
+* According to the ''[[Star Trek: Early Voyages]]'' comics, her last name is "Robbins". In the [[Flesh of My Flesh|first issue]] Pike starts to say her first name once, but is interrupted, getting as far as "Eure--."
+* Conflictingly, in the TOS 50th Anniversary ''Legacies'' novel ''[[Captain to Captain]]'', Number One's Illyrian birth name is considered to be impossible for outsiders to pronounce, hence her choosing the easier name of "Una" (signifying the concept of "one") during her Starfleet Academy years, followed by her classmates dubbing her "Number One", due to her top-ranking performances in all intellectual and athletic areas at the Academy. 
+** ''[[Star Trek: Discovery]]'' has Pike refer to her as Una in the second part of "[[Such Sweet Sorrow]]".
+** The ''[[Star Trek: Strange New Worlds]]'' episode "[[Ghosts of Illyria]]" establishes her full name as Una Chin-Riley and her species as [[Illyrian]].
+* According to author [[Brad Ferguson]]'s original manuscript for ''[[A Flag Full of Stars]]'', the character of Admiral [[Timothea Rogers]] was intended to be Number One, although this is not directly stated in the published version of the novel.
+* In the [[short story]] ''[[Chaotic Response]]'', the character used the name to constantly remind herself how far she had to go in the chain of command, having come on board the ''Enterprise'' using the name "Number Five". However, as this part of the story was a part of [[Spock]]'s dream sequence, it may not actually be applicable to the character at all.
+* In the John Byrne's ''[[Assignment: Earth]]'' comic mini-series, there is a woman called Diana Winters, who works as agent "Number One" to forces unknown, and she looks similar to our Number One.
+* In ''[[Star Trek II Biographies]]'' by [[William Rotsler]], Number One is given the name "Leigh Hudec". This is, of course, [[Majel Barrett]]'s birth name (Majel Leigh Hudec), under which she was credited for playing Number One in "[[The Menagerie]]".
+
+==Alternate timelines==
+In an alternate timeline, Number One died tragically in [[2254]], injured so badly she could not even beg to be put out of her pain. ({{n|Star Trek: Myriad Universes|A Less Perfect Union}})
+
+In another alternate timeline created when [[Yeoman]] [[J. Mia Colt]] was sent forward in time from 2254 to [[2293]] after her [[tricorder]] scans released the [[tachyon]] energy contained in an [[Algolian]] artifact known as a Keepsake, Number One had become captain of the {{uSS|Excelsior|NCC-2000}} by [[2293]]. Spock succeeded her as first officer of the ''Enterprise'', continuing to serve in that position aboard the {{uSS|Enterprise|NCC-1701-A|-A}}. In 2293, the ''Excelsior'' was ordered to prevent the ''Enterprise''-A from entering the [[Klingon Neutral Zone]]. However, when she made contact with Pike and learned that he intended to bring Colt to [[Algol II]] in Klingon space so that she could return to her own time through the [[Well of Tomorrows]], she allowed him to proceed to the planet. ({{c|EV|{{cd|Future Tense}}|{{dis1|Futures|EV 14}}|Now and Then}})
+
+==Starfleet service record==
+{|class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student || align="center" | [[2240]]-[[2245|45]] || cadet 
+|-
+| {{uSS|Martin Luther King Jr.}} || || rowspan="2" align="center" | [[2240s]] || rowspan="2" align="center" | ensign
+|-
+| {{uSS|Fortune}} || [[Engineering]] department || align="center" | [[file:fortune cmd insignia.png|25px]] 
+|-
+| {{uSS|Ventura|NCC-1585}} || || [[2248]] || [[lieutenant junior grade]] || align="center" | [[file:ventura assignment patch.jpg|25px]] 
+|-
+| {{uSS|Enterprise|NCC-1701}} || Helmsman || align="center" |[[2248]]-[[2250|50]] || rowspan="2" align="center" | lieutenant || align="center" | [[file:enterprise cmd insignia.jpg|25px]] 
+|-
+| {{uSS|Yorktown|Constitution class}} || rowspan="2" align="center" | [[XO]] || align="center" | [[2250]]-[[2251|51]] || align="center" | [[file:yorktown cmd insignia.jpg|25px]] 
+|-
+| {{uSS|Enterprise|NCC-1701}} || align="center" |[[2251]]-[[2259]] || rowspan="3" align="center" | [[lieutenant commander]] || rowspan="3" align="center" | [[file:enterprise cmd insignia.jpg|25px]] 
+|-
+| {{uSS|Archer|NCC-627}} || [[CO]] || [[2259]]
+|-
+| {{uSS|Enterprise|NCC-1701}} || [[XO]] || align="center" | [[2259]]-[[2264|64]]
+|-
+| {{uSS|Yorktown|NCC-1717}} || [[CO]] || [[2265]]- || admiral || align="center" | [[file:Yorktown cmd insignia.jpg|25px]] 
+|}
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{enterprise first officers}}
+{{uSS Yorktown personnel}}
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) engineering personnel}}
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+{{Starfleet captains (2240s-2265)}}
+}}
+
+===Appearances===
+{{scroll box|
+* {{stt}}
+;[[2228]]
+:* {{n|TOS|Burning Dreams}}
+;[[2249]]
+:* {{n|TOS|sub=Legacies|Captain to Captain}}
+;[[2253]]
+:* {{n|TOS|{{nd|Vulcan's Glory}}}}
+:* {{c|TOS|Alien Spotlight: Vulcans}}
+;[[2254]]
+:* {{e|Short Treks|Q&A}}
+:* {{e|Short Treks|Ask Not}}
+:* {{e|TOS|The Cage}}
+:* {{e|TOS|The Menagerie}}
+:* {{c|EV|Flesh of My Flesh}}
+:* {{c|EV|The Fires of Pharos}}
+:* {{c|EV|Our Dearest Blood}}
+:* {{c|EV|Nor Iron Bars a Cage}}
+:* {{c|EV|{{a|Cloak and Dagger (duology)|Cloak and Dagger}}}}
+:* {{c|EV|The Flat, Gold Forever}}
+:* {{c|EV|Immortal Wounds}}
+:* {{c|EV|One of a Kind}}
+:* {{c|EV|{{cd|The Fallen}}}}
+:* {{c|EV|{{a|Futures, Part One|Futures}}}}
+:* {{c|EV|{{a|Future Tense, Part Two|Future Tense}}}}
+:* {{c|EV|{{a|Futures (EV 14)|Futures}}}}
+:* {{c|EV|Now and Then}}
+:* {{c|EV|Thanatos}}
+:* {{c|EV|{{cd|Nemesis}}}}
+:* {{c|TOS|To Walk the Night}}
+;[[2255]]
+:* {{n|DSC|Desperate Hours}}
+;[[2256]]
+:* {{n|DSC|The Enterprise War}}
+;[[2257]]
+:* {{e|DSC|An Obol for Charon}}
+:* {{e|DSC|If Memory Serves}}
+;[[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[2259]]
+:* {{e|SNW|{{ed|Strange New Worlds}}}}
+:* {{e|SNW|Children of the Comet}}
+:* {{e|SNW|Ghosts of Illyria}}
+:* {{e|SNW|Memento Mori}}
+:* {{e|SNW|Spock Amok}}
+:* {{e|SNW|Lift Us Where Suffering Cannot Reach}}
+:* {{e|SNW|The Serene Squall}}
+:* {{e|SNW|The Elysian Kingdom}}
+:* {{e|SNW|All Those Who Wander}}
+:* {{e|SNW|A Quality of Mercy}}
+:* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 1|Issue 1}}}}
+:* {{e|SNW|Ad Astra per Aspera}}
+:* {{e|SNW|Tomorrow and Tomorrow and Tomorrow}}
+:* {{e|SNW|Among the Lotus Eaters}}
+:* {{e|SNW|{{ed|Charades}}}}
+:* {{e|SNW|Lost in Translation}}
+:* {{e|SNW|Those Old Scientists}}
+:* {{e|SNW|Under the Cloak of War}}
+:* {{e|SNW|Subspace Rhapsody}}
+:* {{e|SNW|{{ed|Hegemony}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 1|Issue 1}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 2|Issue 2}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 3|Issue 3}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 4|Issue 4}}}}
+:* {{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 5|Issue 5}}}}
+;[[2261]]
+:* {{e|SNW|Wedding Bell Blues}}
+:* {{e|SNW|Shuttle to Kenfori}}
+:* {{e|SNW|A Space Adventure Hour}}
+:* {{e|SNW|Through the Lens of Time}}
+:* {{e|SNW|The Sehlat Who Ate Its Tail}}
+:* {{e|SNW|What Is Starfleet?}}
+:* {{e|SNW|Four-and-a-Half Vulcans}}
+:* {{e|SNW|{{ed|Terrarium}}}}
+:* {{e|SNW|New Life and New Civilizations}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 1|Issue 1}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 2|Issue 2}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 3|Issue 3}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 4|Issue 4}}}}
+:* {{c|SNW|sub=The Seeds of Salvation|{{a|The Seeds of Salvation, Issue 5|Issue 5}}}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+;[[2266]]
+:* {{n|TOS|sub={{st|The Captain's Table}}|Where Sea Meets Sky}}
+;[[2268]]
+:* {{n|TOS|sub=Legacies|Best Defense}}
+:* {{n|TOS|sub=Legacies|Purgatory's Key}}
+:* {{n|TOS|{{A|Legacy (novel)|Legacy}}}}
+;[[2271]]
+:* {{c|TOS|sub=Romulans: Pawns of War|Romulans: Schism}}
+:* {{c|TOS|Leonard McCoy, Frontier Doctor}}
+;[[2287]]
+:* {{n|TOS|The Rift}}}}
+
+====References====
+<references />
+
+===External links===
+* {{memoryalpha|Una_Chin-Riley|Una Chin-Riley}}
+* {{sttimelineswiki|Number_One|Una Chin-Riley}}
+
+[[category:illyrians]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet helmsmen and flight controllers]]
+[[category:starfleet first officers]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet commodores]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:uSS Yorktown (Constitution class) personnel]]
+[[category:23rd century births]]
+[[category:illyrians (23rd century)]]

@@ -1,0 +1,74 @@
+id: source.memory-alpha-leslie
+type: source
+title: 'Memory Alpha: Leslie'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-leslie
+    revision_id: 3481820
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Leslie
+    url: https://memory-alpha.fandom.com/wiki/Leslie
+    revision_id: 3481820
+    retrieved: '2026-12-01'
+    pageid: 333
+    timestamp: '2026-06-10T04:04:13Z'
+    categories:
+    - Humans
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - Starfleet sciences personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Lesley
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Security officer
+        died: 2268 (later resurrected)
+        status: Active
+        datestatus: '2268'
+        actor: Eddie Paskey
+    sections:
+    - Starfleet service
+    - Duty officer
+    - Engineer
+    - Helm officer
+    - Medical assistant
+    - Navigator
+    - Science technician
+    - Security officer
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Red shirt
+    - Service rank
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Leslie", revision 3481820
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/leslie.wiki

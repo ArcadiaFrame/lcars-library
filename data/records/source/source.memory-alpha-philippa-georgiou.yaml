@@ -1,0 +1,78 @@
+id: source.memory-alpha-philippa-georgiou
+type: source
+title: 'Memory Alpha: Philippa Georgiou'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-philippa-georgiou
+    revision_id: 3477962
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Philippa Georgiou
+    url: https://memory-alpha.fandom.com/wiki/Philippa_Georgiou
+    revision_id: 3477962
+    retrieved: '2026-12-01'
+    pageid: 226271
+    timestamp: '2026-06-09T06:56:02Z'
+    categories:
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - USS Archimedes (23rd century) personnel
+    - USS Shenzhou personnel
+    redirects_from:
+    - Philippa Georgiou (hologram)
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain
+        occupation: Commanding officer, USS Shenzhou
+        serial number: SC0025-0128SHN
+        status: Deceased
+        born: 2202, Pulau Langkawi, Malaysia, Earth
+        died: 2256, Sarcophagus
+        datestatus: '2256'
+        actor: Michelle Yeoh
+    sections:
+    - Biography
+    - Personal life
+    - Starfleet career
+    - Starfleet Academy
+    - Early career
+    - Commanding officer of the USS Shenzhou
+    - Saving the Crepusculans
+    - Encountering the Klingons
+    - Remains
+    - Legacy
+    - Awards and honors
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Philippa Georgiou", revision 3477962
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/philippa-georgiou.wiki

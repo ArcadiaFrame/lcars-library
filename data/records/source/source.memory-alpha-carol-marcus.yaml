@@ -1,0 +1,69 @@
+id: source.memory-alpha-carol-marcus
+type: source
+title: 'Memory Alpha: Carol Marcus'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-carol-marcus
+    revision_id: 3497784
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Carol Marcus
+    url: https://memory-alpha.fandom.com/wiki/Carol_Marcus
+    revision_id: 3497784
+    retrieved: '2026-12-01'
+    pageid: 3460
+    timestamp: '2026-08-01T00:45:08Z'
+    categories:
+    - Humans
+    - Regula I personnel
+    - Scientists
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: United Federation of Planets
+        occupation: Scientist
+        status: Active
+        datestatus: '2285'
+        father: Alexander Marcus
+        mother: Wallace
+        children: David Marcus (son by James T. Kirk)
+        actor: Bibi Besch
+    sections:
+    - Early life
+    - Relationship with James T. Kirk
+    - Project Genesis
+    - Legacy
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Conception
+    - Casting
+    - Aftermath
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Carol Marcus", revision 3497784
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/carol-marcus.wiki

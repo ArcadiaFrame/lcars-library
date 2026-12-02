@@ -1,0 +1,73 @@
+id: source.memory-beta-leland
+type: source
+title: 'Memory Beta: Leland'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-leland
+    revision_id: 951824
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Leland
+    url: https://memory-beta.fandom.com/wiki/Leland
+    revision_id: 951824
+    retrieved: '2026-12-01'
+    pageid: 121198
+    timestamp: '2025-12-04T07:43:25Z'
+    categories:
+    - 2257 deaths
+    - Captains
+    - Covert operatives
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from video games
+    - Memory Beta incomplete articles
+    - Memory Beta pages needing citation
+    - Section 31 associates
+    - Starfleet Intelligence personnel
+    - Starfleet captains
+    - Starfleet casualties
+    redirects_from: []
+    infobox:
+      template: Characterbox
+      fields:
+        species: Human
+        gender: Male
+        affiliation: '*Starfleet Intelligence Section 31'
+        died: 2257 (body taken over by Control)
+        occupation: Covert operative Head of Section 31
+        rank: Captain
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+    - Appearances
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Leland", revision 951824
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/leland.wiki

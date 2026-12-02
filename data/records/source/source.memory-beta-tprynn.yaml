@@ -1,0 +1,91 @@
+id: source.memory-beta-tprynn
+type: source
+title: 'Memory Beta: T''Prynn'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-tprynn
+    revision_id: 693656
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: T'Prynn
+    url: https://memory-beta.fandom.com/wiki/T'Prynn
+    revision_id: 693656
+    retrieved: '2026-12-01'
+    pageid: 4739
+    timestamp: '2020-06-13T19:20:15Z'
+    categories:
+    - 2191 births
+    - 2349 deaths
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Starbase 47 personnel
+    - Starfleet Intelligence personnel
+    - Starfleet casualties
+    - Starfleet commanders
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Vanguard residents
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        character name: T'Prynn
+        icon1: 55px|UFP emblem. 45px|SFI emblem.
+        gender: female
+        species: Vulcan
+        born: '2191'
+        died: '2349'
+        father: Sivok
+        mother: ''
+        sibling(s): T'Nel
+        affiliation: United Federation of Planets
+        occupation: Starfleet intelligence officer
+        prevassign: intelligence officer
+        finalassign: field operative, Starfleet Intelligence
+        insignia: 115px
+        homeworld: Vulcan
+        birthplace: Kren'than, Vulcan
+        rank: Lieutenant Commander
+    sections:
+    - Biography
+    - Early Life
+    - Vanguard
+    - Breakdown
+    - Later career
+    - Alternate timelines
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "T'Prynn", revision 693656
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/tprynn.wiki

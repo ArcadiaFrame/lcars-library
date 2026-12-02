@@ -1,0 +1,69 @@
+id: source.memory-alpha-benjamin-finney
+type: source
+title: 'Memory Alpha: Benjamin Finney'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-benjamin-finney
+    revision_id: 3441927
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Benjamin Finney
+    url: https://memory-alpha.fandom.com/wiki/Benjamin_Finney
+    revision_id: 3441927
+    retrieved: '2026-12-01'
+    pageid: 6216
+    timestamp: '2026-02-23T09:31:24Z'
+    categories:
+    - Humans
+    - Starfleet Academy personnel
+    - Starfleet command personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Ben Finney
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant commander
+        occupation: Records officer, USS Enterprise (NCC-1701)
+        status: Arrested
+        datestatus: '2267'
+        mstatus: Married
+        spouse: Finney's wife
+        children: Jame Finney (daughter)
+        actor: Richard Webb
+    sections:
+    - Starfleet career
+    - Starfleet Academy
+    - USS Republic
+    - USS Enterprise
+    - A failed attempt at revenge
+    - Memorable quotes
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Benjamin Finney", revision 3441927
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/benjamin-finney.wiki

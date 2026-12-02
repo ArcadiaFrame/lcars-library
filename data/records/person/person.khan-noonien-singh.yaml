@@ -1,0 +1,165 @@
+id: person.khan-noonien-singh
+type: person
+title: Khan Noonien Singh
+aliases:
+- Khan Singh
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-khan-noonien-singh
+    revision_id: 3513906
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  died:
+    year: 2285
+  occupation: Former absolute ruler of more than one-quarter of Earth, from Asia to the Middle East
+  name:
+    full: Khan Noonien Singh
+facts:
+- id: ma-born
+  claim: Khan Noonien Singh was born Mid-20th century, Earth (original timeline); Early 21st century, Earth (temporal
+    altered timeline).
+  tags:
+    sources:
+    - source: source.memory-alpha-khan-noonien-singh
+      revision_id: 3513906
+      section: infobox
+- id: ma-rank
+  claim: 'Khan Noonien Singh''s rank (latest shown on the wiki): Dictator.'
+  tags:
+    sources:
+    - source: source.memory-alpha-khan-noonien-singh
+      revision_id: 3513906
+      section: infobox
+- id: ma-spouse
+  claim: 'Khan Noonien Singh, spouse: Khan''s wife.'
+  tags:
+    sources:
+    - source: source.memory-alpha-khan-noonien-singh
+      revision_id: 3513906
+      section: infobox
+- id: ma-relative
+  claim: 'Khan Noonien Singh, relative: Ronu Noonien-Singh (descendant); Manu Noonien-Singh (descendant); La''An
+    Noonien-Singh (descendant).'
+  tags:
+    sources:
+    - source: source.memory-alpha-khan-noonien-singh
+      revision_id: 3513906
+      section: infobox
+- id: ma-status
+  claim: 'Khan Noonien Singh: Deceased (as of 2285).'
+  tags:
+    sources:
+    - source: source.memory-alpha-khan-noonien-singh
+      revision_id: 3513906
+      section: infobox
+- id: mb-species
+  claim: Khan Noonien Singh is Augment (Human).
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Khan Noonien Singh was born 1970 (originally); early 21st century (post-Temporal Wars).
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: Khan Noonien Singh died 2285, Mutara Nebula.
+  field: /died
+  value:
+    year: 2285
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Khan Noonien Singh is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Khan Noonien Singh is affiliated with Great Khanate.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Khan Noonien Singh''s occupation: leader.'
+  field: /occupation
+  value: leader
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Khan Noonien Singh, mother: Sarina Kaur (original timeline).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-spouses
+  claim: 'Khan Noonien Singh, spouse(s): Marla McGivers (2268-2274).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Khan Noonien Singh, other relatives: Sa''an Noonien-Singh, Manu Noonien-Singh, La''An Noonien-Singh (descendants).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-khan-noonien-singh
+      revision_id: 969496
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-khan-noonien-singh, import.memory-beta-khan-noonien-singh
+  (Arcadia approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington
+  theory says otherwise (Arcadia, Dec 1).

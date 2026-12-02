@@ -1,0 +1,58 @@
+id: species.tholian
+type: species
+title: Tholian
+aliases:
+- Kollotaan
+- Kollotuul
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tholian
+    revision_id: 3514823
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Non-humanoid
+facts:
+- id: ma-planet
+  claim: The Tholian homeworld is Tholia, Tholia system.
+  tags:
+    sources:
+    - source: source.memory-alpha-tholian
+      revision_id: 3514823
+      section: infobox
+- id: ma-quadrant
+  claim: Tholian space is in the Alpha Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-tholian
+      revision_id: 3514823
+      section: infobox
+- id: mb-planet
+  claim: The Tholian homeworld is Tholia.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tholian
+      revision_id: 981118
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Tholian: crystalline hexaped.'
+  field: /classification
+  value: crystalline hexaped
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tholian
+      revision_id: 981118
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-tholian, import.memory-beta-tholian (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

@@ -1,0 +1,51 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Stonn", revision 974055. https://memory-beta.fandom.com/wiki/Stonn?oldid=974055
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Characterbox|
+type = vul|
+family = |
+career = no|
+Character Name        = Stonn|
+Image                 = [[File:Stonn.jpg|200px|]]|
+Caption               = Stonn in [[2267]]|
+Name                  = Stonn|
+Alias                 = |
+Species               = [[Vulcan]]|
+Gender                = Male|
+Birthplace            = [[Vulcan (planet)|Vulcan]]|
+Born                  = [[23rd century]]|
+Temporal Displacement = |
+Died                  = |
+Affiliation           = |
+Parents               = |
+Sibling(s)            = |
+Marital Status        = Married|
+Spouse(s)             = [[T'Pring]]<br>[[Sepora]]|
+Children              = [[T'Ariis]]|
+Occupation            = |
+PrevAssign            = |
+Assign                = |
+FinalAssign           = |
+Rank                  = |
+Insignia              = [[File:VulcanIDIC.jpg|140px|]]|
+}}
+'''Stonn''' was a male [[Vulcan]] who lived during the [[23rd century]].
+
+He was born in the same year as [[Spock]], son of [[Sarek]], and was part of the same coming-of-age ceremony in [[2247]]. ({{n|TOS|{{nd|Vulcan's Forge}}}}) While Spock was away from {{planet|Vulcan}} serving in [[Starfleet]], Stonn began a relationship with [[T'Pring]], who had been betrothed to Spock. ({{n|TOS|{{nd|Vulcan's Glory}}}})
+
+When Spock experienced [[pon farr]] and returned to Vulcan to take T'Pring as his wife. T'Pring, however, invoked the ''[[kal-if-fee]]'' and forced Spock to fight James T. Kirk for her hand in marriage, so that she would be able to stay with Stonn. Spock ultimately decided to allow Stonn to take T'Pring as his wife, warning him that having her would not be the same as wanting her. ({{e|TOS|Amok Time}})
+
+By [[2288]], Stonn and T'Pring were married as well as had at least one child, [[T'Ariis]] though by the time she grew up she had little respect for her father. He also had a second wife who was [[Sepora]] and at this time he suffered from an illness but he did not inform his family; allowing his daughter to blame Sepora and Sepora to blame T'Ariis. Stonn later died from the disease he was suffering from in that year. ({{c|TOS|Bait... and Switch|Rivals Part 1|Rivals, Part II|Rivals, Part III}}) 
+
+: ''This contradicts events within the novels which shows that he survived into the late [[24th century]].''
+
+By [[2373]], Stonn along with his wife T'Pring were members of the [[Symmetrists]] movement and involved in the [[Virogen plague|Virogen Crisis]] along with their grandson [[Srell]]. ({{n|TOS|Avenger}})
+
+==Alternate timeline==
+In an [[alternate reality|alternate timeline]] in which [[John Frederick Paxton]] destroyed [[Starfleet Command]] and ended the talks for the [[Coalition of Planets]] in [[2155]], Stonn was the consort of [[Subcommander]] T'Pring, the aide to [[Councillor]] Sarek. 
+
+He served as a science officer aboard the [[ICV Kuvak|ICV ''Kuvak'']], with the rank of [[Sublieutenant]], during the early [[2260s]]. [[Captain]] [[Syvak]] regarded him as "competent but mediocre." Stonn was killed when the ''Kuvak'' was destroyed by a [[Romulan Bird-of-Prey (23rd century)|Romulan bird-of-prey]] over [[Babel]] in [[2264]]. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+==See Also==
+* {{memoryalpha}}
+[[Category:Vulcans]]

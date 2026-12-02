@@ -1,0 +1,75 @@
+id: source.memory-alpha-saavik
+type: source
+title: 'Memory Alpha: Saavik'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-saavik
+    revision_id: 3514982
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Saavik
+    url: https://memory-alpha.fandom.com/wiki/Saavik
+    revision_id: 3514982
+    retrieved: '2026-12-01'
+    pageid: 6304
+    timestamp: '2026-09-27T07:02:09Z'
+    categories:
+    - Starfleet Academy personnel
+    - Starfleet command personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Grissom (NCC-638) personnel
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2286'
+        species: Vulcan
+        affiliation: Federation Starfleet
+        rank: Lieutenant junior grade
+        occupation: Starfleet officer
+        status: Active
+        datestatus: '2286'
+        actor: Kirstie Alley; Robin Curtis
+        tab2: '2285'
+    sections:
+    - Service record
+    - Legacy
+    - Memorable quotes
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Origins and concept
+    - First film appearance
+    - Loss of actress
+    - Drafts of second appearance
+    - Casting a new actress
+    - Debut of second actress
+    - Final film appearance
+    - After-effects
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Saavik", revision 3514982
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/saavik.wiki

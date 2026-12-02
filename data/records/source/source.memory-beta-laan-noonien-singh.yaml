@@ -1,0 +1,87 @@
+id: source.memory-beta-laan-noonien-singh
+type: source
+title: 'Memory Beta: La''An Noonien-Singh'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-laan-noonien-singh
+    revision_id: 978574
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: La'An Noonien-Singh
+    url: https://memory-beta.fandom.com/wiki/La'An_Noonien-Singh
+    revision_id: 978574
+    retrieved: '2026-12-01'
+    pageid: 148225
+    timestamp: '2026-10-01T16:52:26Z'
+    categories:
+    - 2228 births
+    - Articles with spoilers
+    - Augments
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Starfleet cadets
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet security chiefs
+    - Starfleet security officers
+    - Starfleet security personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - La'an Noonien-Singh
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human (with inert Augment genes)
+        gender: female
+        homeworld: Alpha I
+        born: 8 December, 2228
+        affiliation: Federation, Starfleet
+        mother: Ronu Noonien-Singh
+        father: Sa'an Noonien-Singh
+        sibling(s): Manu Noonien-Singh
+        other relatives: Khan Noonien Singh (paternal ancestor), Runa (pet)
+        assign: Chief of security, USS Enterprise (NCC-1701)
+        rank: Lieutenant
+        insignia: ''
+    sections:
+    - Biography
+    - Alternate timeline
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "La'An Noonien-Singh", revision 978574
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/laan-noonien-singh.wiki

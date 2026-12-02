@@ -1,0 +1,49 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet Medal of Honor", revision 3237468. https://memory-alpha.fandom.com/wiki/Starfleet_Medal_of_Honor?oldid=3237468
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+[[File:Starfleet Medal of Honor 2257.jpg|thumb|Starfleet Medal of Honor in 2257]]
+The '''Starfleet Medal of Honor''' was a [[medal]] for {{dis|valor|emotion}} presented to deserving [[Starfleet]] personnel. It was possible to earn clusters for subsequent awards of the medal.
+
+[[File:Starfleet Medal of Honor 2267.jpg|thumb|Starfleet Medal of Honor in 2267]]
+In [[2257]], members of the {{USS|Discovery}}'s crew were awarded this medal for their role in ending the {{dis|Federation-Klingon War|2256-57}}. These members included [[acting captain]] [[Commander]] [[Saru]] (the first [[Kelpien]] to receive the medal), Commander [[Michael Burnham]], [[Ensign]] [[Sylvia Tilly]], [[Lieutenant Commander]] [[Paul Stamets]], [[Doctor]] [[Hugh Culber]] (posthumously), Lieutenant Commander [[Airiam]], [[Lieutenant junior grade]] [[Joann Owosekun]], [[Lieutenant]] [[Gen Rhys]], Lieutenant junior grade [[R.A. Bryce]], and Lieutenant [[Keyla Detmer]]. ({{DIS|Will You Take My Hand?}})
+
+[[Captain]] [[James T. Kirk]] had earned this medal by [[2267]]. ({{TOS|Court Martial}}) The medal had such significant meaning for Kirk, that it helped him overcome the influence of the [[omicron spore]]s that year. ({{TOS|This Side of Paradise|The Tholian Web}})
+
+[[Lieutenant Commander]] [[Data]] had received this medal by [[2365]]. He had multiple clusters with this medal. ({{TNG|The Measure Of A Man}})
+
+In [[2399]], after it came to light that [[Commander]] [[Raffaela Musiker]]'s theories about the [[Zhat Vash]] being behind the [[Attack on Mars]] were correct, she was awarded the Starfleet Medal of Honor "for commitment to truth in the face of great opposition." ({{PIC|The Next Generation}})
+
+== Holodeck simulation &ndash; Captain Riker ==
+[[File:Riker personnel file 1 remastered.jpg|thumb|Starfleet Medal of Honor in Riker's service record]]
+In [[2367]], while exploring a [[cavern]] on [[Alpha Onias III]], [[Commander]] [[William T. Riker]] was rendered unconscious by [[gas]]es. While unconscious, [[neural scanner]]s scanned Riker's [[brain]]. The scanners used elements of Riker's reality and constructed a [[holodeck simulation]] with those elements interspersed throughout, so that it felt real to him. What Riker wanted, the scanners made possible.
+
+In one of these simulations, on [[stardate]] 51692, at the conclusion of the [[Praetor Campaign]], [[Captain]] Riker of the {{USS|Titan|NCC-80102}} was awarded the Starfleet Medal of Honor. In the campaign, the ''Titan'' detected and prevented a [[Romulan]] preemptive strike into the [[Gamma Hydra sector]] by the Romulans. In [[2383]], this award was mentioned in Riker's [[personnel file|service record]] that was on display in his [[quarters]] on the ''Enterprise''-D. ({{TNG|Future Imperfect}}, ''[[okudagram]]'')
+
+{{bginfo|For the remastered episode of "Future Imperfect", the original text of Riker's service record was replaced.}}
+
+==Recipients==
+Recipients of the Medal included:
+
+* [[Airiam]]
+* [[R.A. Bryce]]
+* [[Michael Burnham]]
+* [[Hugh Culber]] {{small|(posthumously)}}
+* [[Data]] {{small|(multiple clusters)}}
+* [[Keyla Detmer]]
+* [[James T. Kirk]]
+* [[Raffaela Musiker]]
+* [[Joann Owosekun]]
+* [[Gen Rhys]]
+* [[Saru]]
+* [[Paul Stamets]]
+* [[Sylvia Tilly]]
+
+==See also==
+*[[Federation Citation of Honor]]
+
+==External links==
+*{{mbeta}}
+*{{mbeta|Federation Medal of Honor}}
+
+[[fr:Médaille d'honneur de Starfleet]]
+[[Category:Awards]]

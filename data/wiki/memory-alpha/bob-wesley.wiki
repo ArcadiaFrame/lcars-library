@@ -1,0 +1,66 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Bob Wesley", revision 3455463. https://memory-alpha.fandom.com/wiki/Bob_Wesley?oldid=3455463
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Bob Wesley, 2269.jpg
+|caption       = Governor Wesley (2269)
+|image2        = Bob Wesley aboard Lexington.jpg
+|caption2      = Commodore Robert Wesley (2268)
+|species       = [[Human]]
+|affiliation   = [[Federation]]<br> [[Starfleet]] [[veteran]]
+|rank          = [[Commodore]] ([[retire]]d)
+|occupation    = [[Governor]] of [[Mantilles]]
+|status        = Active
+|datestatus    = 2269
+|children      = [[Katie Wesley]]
+|actor         = [[Barry Russo]]<br>[[James Doohan]] (voice)
+}}
+{{aquote|Commodore Wesley is a dedicated commander. I should regret serving aboard the instrument of his death.|[[Spock]]|2268|The Ultimate Computer}}
+{{aquote|Any other commander would have simply followed orders and destroyed us, but I knew Bob Wesley. I gambled on his Humanity. His logical selection was compassion.|[[James T. Kirk]]|2268|The Ultimate Computer}}
+
+'''Bob Wesley''' was a former [[23rd century]] [[Starfleet]] [[command officer]], and later a [[governor]] of the [[planet]] [[Mantilles]]. He had one [[daughter]], named [[Katie Wesley|Katie]], and he was an old friend of [[James T. Kirk]].
+
+In [[2268]], [[Commodore]] Wesley commanded the {{USS|Lexington|NCC-1709}} and was assigned command of the battle group in the disastrous [[M-5 computer|M-5]] [[war games problem]]s. During that tactical exercise, the M-5 computer installed aboard the {{USS|Enterprise|NCC-1701}} malfunctioned and inflicted heavy damage and loss of life to the battle group, including [[Lexington 1709 unnamed 000|fifty-three dead]] on board the ''Lexington'' alone. Following the destruction of the {{USS|Excalibur|NCC-1664}}, the ''Enterprise'' was deemed out of control, and Wesley requested permission to destroy her with his remaining battle force in order to end the threat that the rogue ship posed. His request was approved. However, fortunately, the ''Enterprise'' was able to deactivate the M-5 computer and drop her [[shields]]. For his part, although communication with the drifting ship was impossible at that point, Wesley successfully gambled that Kirk had gotten the situation under control and held his fire to confirm that conjecture. ({{TOS|The Ultimate Computer}})
+
+Wesley [[retire]]d from Starfleet to become governor of Mantilles, the most remote inhabited planet in the [[Federation]]. The planet was threatened by a [[cosmic cloud]] in [[2269]], but Governor Wesley remained calm and prevented panic from spreading on the planet. He evacuated five thousand children from Mantilles, in an attempt to spare their lives. Their ships were later recalled, following the diversion of the cosmic cloud. ({{TAS|One of Our Planets Is Missing}})
+
+== Appendices ==
+=== Background information ===
+Commodore Wesley was portrayed by actor [[Barry Russo]] in {{s|TOS}} and voiced by [[James Doohan]] in {{s|TAS}}.
+
+The first draft of "The Ultimate Computer" script described Wesley as being "a flight officer, slightly older than Kirk." [[Alan Dean Foster]]'s [[novels|novelization]] of "One of Our Planets Is Missing" (in ''[[Star Trek Log 1]]'') also refers to Robert Wesley as "only slightly older than Kirk."
+
+In a memo from [[D.C. Fontana]] to [[Gene Roddenberry]], dated {{d|24|September|1973}}, reviewing errors she observed in the aired episode, she pointed out that "''Governor Wesley of the planet Mantilles is incorrectly shown garbed in Star Fleet Uniform (and the wrong color uniform at that!) when he should have been dressed in civilian clothes.''"
+
+Commodore Wesley was only called "Bob" on-screen; use of his full given name "Robert" appears in ''Star Trek Log 1'' and the ''Star Trek Encyclopedia''. The name "Robert Wesley" was originally the pen name [[Gene Roddenberry]] used when getting his start as a professional writer, while still an officer of the LAPD. ({{ste|3|559}})
+
+=== Apocrypha ===
+Wesley's [[personnel file]], written by [[Michael Okuda]] and included with the ''[[Star Trek: Starship Creator]]'' [[games|video game]], describes the following details:
+<blockquote>
+Wesley was born in Limerick, [[Ireland]] in [[2216]]. He had a wife, Fiona, and three sons, Robert Jr., Bruce, and Roger, all of whom lived in [[Pittsburgh]], [[Pennsylvania]]. His interests included team sports, water skiing, xenozoology, and jazz piano.
+<br>
+Wesley graduated from the [[Starfleet Academy]] class of [[2238]], and had since earned fourteen citations for bravery, 2238-[[2250|50]]; the [[Grankite Order of Tactics]] (Class of Excellence), [[2242]]; [[Preantares Ribbon of Commendation]], [[2243]]; [[Karagite Order of Heroism]], [[2247]]; Palm Leaf of Lyceus, [[2251]]; [[Silver Palm with Cluster]], [[2254]]; [[Starfleet Medal of Valor|Medal of Valor]], [[2258]].
+<br>
+Wesley's previous assignments included:
+* 2238-41: USS ''Glasgow'', under the command of Captain Hart, where he served as junior tactical officer.
+* 2241-45: USS ''Sulaco'', under the command of Captain Hicks, where he served as chief tactical officer. Participated in the [[Battle of Donatu V]] in 2242, and later was promoted to lieutenant commander and second officer following the loss of several crewmembers during the battle.
+* 2245-50: {{USS|Enterprise|NCC-1701}}, under the command of Captain [[Robert April]], where he served as first officer.
+* 2251-62: Promoted to captain of the USS ''Beowulf''.
+* 2263-68: Promoted to commodore and given the command of the {{USS|Constitution|NCC-1700}}.
+* 2268: Transferred to command of the USS ''Lexington'' for war-games exercise.
+</blockquote>
+
+Wesley also appeared in the anthology ''[[Seven Deadly Sins]]'' as the captain of the USS ''Lexington'', which crossed the Romulan Neutral Zone in order to rescue a derelict Federation ship. His [[mirror universe]] counterpart appeared in the novel ''[[The Sorrows of Empire]]''.
+
+=== External link ===
+* {{mbeta|Robert Wesley}}
+
+{{DEFAULTSORT:Wesley, Robert}}
+[[Category:Humans]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet flag officers]]
+[[Category:Governors]]
+
+[[de:Robert Wesley]]
+[[fr:Bob Wesley]]

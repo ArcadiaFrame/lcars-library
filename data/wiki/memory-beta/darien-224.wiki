@@ -1,0 +1,53 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Darien 224", revision 862839. https://memory-beta.fandom.com/wiki/Darien_224?oldid=862839
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{planetInfobox
+| type = vul
+| Bodytype = [[planetoid]]
+| Planet Name = Darien 224
+| Image = last-of-all-cities.jpg
+| Caption = The [[Last-of-all-Cities]] [[colony]] on Darien in [[2254]].
+| Species = [[Vulcan]] settlers
+| Capital = [[Last-of-all-Cities]]
+| Icon1 = {{icon|alphabetasym.jpg|the galaxy's Alpha and Beta Quadrants}} {{icon|vulcanIDIC.jpg|Vulcan}}
+| Location = {{quadrantAB}}
+| Alternate name = Darrien-224
+| Classification = analogous to [[class M]] or similar
+| Affiliation = [[Vulcan]] settlers
+| Warp = no
+| Population = depopulated ([[2254]])
+| Gravity = similar to [[Earth]] or [[Vulcan]]
+}}
+'''Darien-224''' was a [[planetoid]] located somewhere in the [[space]] of {{quadrantAB}}s, in a [[binary star]] [[system]].
+
+:''Darien being in a binary system is based on illustrations in the comic which show two suns, it is possible Darrien could exist in a system with more than two, but additional stars are never shown.''
+
+==History and specifics==
+Darien was a harsh world, featuring storm swept [[desert]]s and barren rocky landscapes. The atmosphere was sufficiently volatile that it precluded the use of [[transporter]]s and allowed intermittent communications at best.
+
+In the [[3rd century]], before the teachings of [[Surak]] spread across [[Vulcan (planet)|Vulcan]], a group of Vulcans left their homeworld. They crash landed on Darien and established the [[Last-of-all-Cities]] [[colony]] on the planetoid's surface. The colony was lost and isolated and the pre-enlightened Vulcans remained passionate. Left alone, divisions began to form between them and two rival factions formed in order to gain absolute control of the planet.
+
+[[file:toj par-doj.jpg|thumb|left|upright|The ''Cortez'' and the ''Enterprise'' battle above the planetoid.]]
+In [[2254]], the {{USS|Cortez|NCC-1834}} entered the system on a survey mission and discovered the lost Vulcan colony. After a short while, the crew of the ''Cortez'' fell victim to the Vulcans' internal politics and was boarded and taken in battle by one faction. She was later refitted with a powerful pre-enlightenment Vulcan weapon, the ''[[tol par-doj]]''.
+
+Eight weeks later the {{uSS|Enterprise|NCC-1701}}, under the command of [[Captain]] [[Christopher Pike]], was sent to investigate the disappearance of the ''Cortez''. On the surface a [[landing party]] was attacked by one faction before be rescued by the other, while in orbit the ''Enterprise'' was attacked by the ''Cortez'' and narrowly avoided sharing the vessels fate by repelling another boarding attempt.
+
+The attempted capture having failed, the ''Cortez'' began another space battle with the ''Enterprise'', which was only saved when [[T'Kell]], the Ruler of the Last-of-All-Cities fired a planetary [[psionic weapon]], the [[Vorl-tak]], utterly destroying the ''Cortez'' and most of the members of the main opposing faction.
+
+[[file:enterprise reentry.jpg|thumb|As Darien's surface is destroyed the ''Enterprise'' flies into the atmosphere.]]
+Firing this weapon had a devastating effect on the planetoid, the weapon used the planetoid’s [[gravitational field]] as a [[psionic amplifier]], thus causing the [[mantle]] to shatter and begin to sink into the [[magma]] layer. As the planet's surface disintegrated the ''Enterprise'' flew into the atmosphere to cut through the interference and save the landing party on the surface. The Last-of-All-Cities colony and the rest of the Vulcan population were lost as the planetoid's surface was destroyed. ({{c|EV|sub={{cd|Cloak and Dagger}}|{{a|Cloak & Dagger (Part 1)|Part 1}}|{{a|Cloak and Dagger, Part 2 of 2|Part 2 of 2}}}})
+
+:''The planet is first established as '''Darrien 224''', all subsequent spellings in "Cloak and Dagger" use only one ''r'', when the planetoid is mentioned in the following issue, "[[The Flat, Gold Forever]]", two r's are used again.''
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2243-2264)}}
+{{eV}}
+
+===References===
+* {{c|EV|sub={{cd|Cloak and Dagger}}|{{a|Cloak & Dagger (Part 1)|Part 1}}}}
+* {{c|EV|sub={{cd|Cloak and Dagger}}|{{a|Cloak and Dagger, Part 2 of 2|Part 2 of 2}}}}
+
+[[category:planets]]
+[[category:alpha and Beta Quadrant planets]]
+[[category:colonies]]

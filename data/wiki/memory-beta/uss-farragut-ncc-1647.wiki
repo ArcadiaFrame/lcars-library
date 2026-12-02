@@ -1,0 +1,161 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "USS Farragut (NCC-1647)", revision 962603. https://memory-beta.fandom.com/wiki/USS_Farragut_(NCC-1647)?oldid=962603
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Farragut}}
+:''For the [[mirror universe]] counterpart of the ''Farragut'', please see the {{iSS|Farragut}}.''
+{{Starship
+| type = fed
+| image = DoH-Farragut-2257.jpg
+| name = USS ''Farragut''
+| class = {{class|Constitution}}<ref name="Encyclopedia">{{r|ST|The Star Trek Encyclopedia}}.</ref> (mk I/mk-IX)<ref name="FSRM">{{rpg|FASA RPG|Federation Ship Recognition Manual}}.</ref>; {{class|Bellerophon|23rd century}}<ref name="SNW">{{e|SNW|A Quality of Mercy}}.</ref>; {{class|Farragut}}<ref name="STO">{{web|STO|sub={{stod|Ascension}}|Command the Farragut!}}</ref>
+| registry = NCC-1647<br>NCC-1702
+| icon1 = {{iconUFP|25th}} {{icon|Farragut cmd insignia.jpg|Farragut assignment patch}}
+| affiliation = [[Federation]] [[Starfleet]]
+| commander = [[Captain|Capt.]] [[Nechama Rabin]], Capt. {{dis|Stephen Garrovick|I}}, Capt. [[Kelly Bogle]]
+| launched = [[reference stardate]] [[2188 SFC|1/8806]]<ref name="TMoST">{{r|ST|The Making of Star Trek}}</ref> ([[2 October]] [[2243]])<ref name="SNW"/>
+| status = active ([[2411]])<ref name="STO"/>
+| altimage = farragut class ortho.jpg}}
+The '''USS ''Farragut''''' was a [[23rd century|23rd century]] [[century]] [[Federation]] [[starship]]. In the [[2250s]] [[decade]], it was an early assignment for [[James T. Kirk]]. ({{e|TOS|Obsession}})
+
+At one point, the ''Farragut'' was a {{class|Constitution}} [[heavy cruiser]] with the [[registry number]] '''{{dislk|NCC-1647}}'''. ({{r|ST|The Star Trek Encyclopedia}})
+
+This ''Constitution''-class ship was also registered under '''{{dislk|NCC-1702}}'''. ({{r|ST|The Making of Star Trek}})
+
+In the late 2250s and early [[2260s]], the [[USS]] ''Farragut'' (NCC-1647) was a {{class|Bellerophon|23rd century}} starship. ({{e|SNW|Lost in Translation}})
+
+==Service history==
+===Construction and launch===
+The ''Farragut'' was authorized for construction on [[stardate]] 0965, and entered service on [[reference stardate]] [[2188 SFC|1/8806]]. ({{r|TOS|Star Fleet Technical Manual|The Star Trek Encyclopedia}}; {{rpg|FASA RPG|Federation Ship Recognition Manual}}) 
+
+[[Robert April]], in his retirement address, mentioned the ''Farragut'' as one of the first five ''Constitution'' vessels under construction at that time. ({{n|TOS|Final Frontier}})
+
+:''The [[reference book]] ''[[Star Fleet Technical Manual]]'' referred to ''Farragut'' as a "class I" "mk-IX" ship with [[registry number]] of "NCC-1702". Later [[FASA RPG]] publications identified it as "class XI" "mk I", with registry set at NCC-1647.''
+
+Specficially, ''Farragut'' was built at the [[San Francisco Fleet Yards]] over [[California]], [[Earth]] and launched on [[2 October]] [[2243]]. This date was listed on the pair of [[dedication plaque]] on the ship's [[bridge]]. ({{e|SNW|A Quality of Mercy}})
+
+===''Constitution'' class===
+[[file:doH-Farragut-2257.jpg|thumb|The {{class|Constitution}} [[USS]] ''Farragut''.]]
+In [[2247]], the ''Farragut'' was under the [[cO|command]] of [[Captain]] [[Nechama Rabin]]. In that [[year]], the ''Farragut'' visited {{planet|Vulcan}}, where the captain and several of her crew were taken captive by a renegade named [[Sered]]. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+On reference stardate [[2205 SFC|2/0501]], the ''Farragut'' was [[refit]] to the specifications of a ''Constitution'' mk III ({{subclass|Achernar}}) vessel. ({{rpg|FASA RPG|Federation Ship Recognition Manual}}) 
+
+The ''Farragut'' was under the command of [[Captain]] [[L.T. Stone]] for a time before he was relieved of his command by Captain {{dis|Stephen Garrovick|I}}. ({{n|TOS|The Autobiography of James T. Kirk}}) 
+
+By [[2254]], the ''Farragut'' was under the command of Captain Garrovick. Garrovick's crew included notable [[officer]]s [[James T. Kirk]] and [[Androvar Drake]]. During Garrovick's command, the ''Farragut'' made contact with numerous races and charted hundreds of [[planet]]s, including [[Modala]] and [[Neural]]. ({{c|TOS|A Little Seasoning}}; {{e|TOS|A Private Little War}})
+
+In [[2255]], the ''Farragut'' visited [[Dimorus]], losing a member of the [[crew]] to fatal [[neurotoxin]] from a [[dart]]. ({{c|TOS|sub=Star Trek (DC volume 2)|Gary}})
+
+In [[2255]], the ''Farragut'' was ambushed by six [[piracy|pirate]] vessels native to [[Epsilon Canaris III]]. Although outnumbered six-to-one, the ''Farragut'' escaped to [[Starbase 7]] thanks to [[tactical officer]] Kirk. ({{n|TOS|Crisis on Centaurus}})
+
+During this time, the ''Farragut'' visited [[Pilkor III]], between the Federation/Romulan border. The crew of the ''Farragut'' also accepted [[Tred Kegin]] for a three-month tour aboard the ship, with newly-graduated officers [[James T. Kirk|James Kirk]] and [[Victoria Leigh]] as his liaisons. ({{c|TOS|Class Reunion}})
+
+[[file:doH-Farragut-explosion.jpg|thumb|The detonation of the [[secondary hull]] in [[2257]].]]
+In [[2257]], the ''Farragut'' was surveying [[planet]] [[Tycho IV]], when they were attacked by a [[dikironium cloud creature]]. The creature was impervious to [[phaser]] fire and overwhelmed the ship's defenses, leaving a third of the crew dead, including Captain Garrovick. [[Lieutenant]] Kirk assumed [[acting captain|temporary command]] and set a course for the nearest [[starbase]]. ({{e|TOS|Obsession}})
+
+In the early [[2260s]], [[Dr.]] [[Winston Driveon]] took his [[cadet cruise]] aboard the ''Farragut''. ({{rpg|FASA RPG|The Strider Incident}})
+
+In [[2264]] ''Farragut'' was [[Rimbor Engagement|engaged]] by three [[Klingon]] vessels at [[Rimbor]]. She sustained heavy casualties, including seventy-nine dead and eighty-three injured, but managed to disable one of the Klingon warships and barely escape. ({{n|TNG|sub={{a|Starfleet Academy (1990s book series)|Starfleet Academy}}|Worf's First Adventure}})
+
+[[Civilian]] [[scientist]] [[Rodolfo Eagan]] and [[starfleet Intelligence|Intelligence]] [[operative]] [[Emony Dax]] arrived on the ''Farragut'' during the incident and boarded the ship to render aid but were attacked as well. Eagen was killed during the event. ({{n|DSC|Die Standing}})
+
+After [[first officer]] [[Arthur Chenowyth]] resumed command, the damaged ''Farragut'' was again attacked, this time by extra-[[dimension]]al being who invaded the ship through [[hull]]-piercing pod projectiles. Many more crew were killed, although it was later discovered that many were cocooned to join the [[alien]] creatures' life-cycle. In order to save approximately two-hundred members of the surviving crew, Lieutenant Kirk and a [[Vulcan]] [[scientist]] named [[T'Cel]] manually scuttled the [[secondary hull]] to save the uninfested [[primary hull]] saucer. ({{c|TOS|Debt of Honor}})
+
+''Farragut'' was officially declared a wreck on reference stardate [[2209 SFC|2/0904]]. ({{r|TOS|Star Fleet Technical Manual}}; {{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+At some point during Kirk's service aboard the ''Farragut'', he served as [[assistant chief engineer]]. Upon meeting [[Montgomery Scott]] when boarding the {{uSS|Enterprise|NCC-1701}} in [[2264]], Kirk hoped that his experience as an engineer would give him some commonality with Scott and allow them to work together effectively. ({{c|TOS|All Those Years Ago...}})
+
+===''Bellerophon'' class===
+[[file:bellerophon class USS Farragut.jpg|thumb|The {{class|Bellerophon|23rd century}} ''Farragut'' in [[2259]].]]
+On [[Starfleet Remembrance Day]] in [[2259]], Nurse Chapel of the ''Enterprise'' wore a [[Remembrance Day pin]] commemorating lost [[crew]] aboard the ''Farragut''. ({{e|SNW|Memento Mori}})
+
+By that year, the ''Farragut'' was classified as a {{class|Bellerophon|23rd century}} starship. This class shared the [[saucer section]] and [[warp nacelle]]s with the ''Constitution'' class but lacked the secondary [[hull]]. At one point, the ''Farragut'' was docked at {{dis|Starbase 1|Strongpoint class}} alongside the USS ''Enterprise''. ({{e|SNW|The Broken Circle}})
+
+At the time, Lieutenant Kirk still served aboard the ship. ({{e|SNW|Tomorrow and Tomorrow and Tomorrow}})
+
+Later that year, Lieutenant Kirk was [[promoted]] to the position of first officer. ({{e|SNW|Lost in Translation}}) 
+
+He temporarily transferred to the ''Enterprise'' for mentoring by [[Lieutenant Commander]] [[Una Chin-Riley]]. The ''Farragut'' and the {{ship|USS|Republic|NCC-1371}} operated nearby when the ''Enterprise'' discovered a [[subspace fissure]]. ({{e|SNW|Subspace Rhapsody}})
+
+Captain [[V'Rel]] commanded the ''Farragut'' by [[2261]]. At some point after [[Federation Day]] that year<ref name="WBB">{{e|SNW|Wedding Bell Blues}}</ref>, the ''Farragut'' was heavily damaged by the the [[scavenger ship]] formerly registered as [[XCV-100]] while conducting a [[planet]]ary [[survey]] of [[Helicon Gamma]]. The scavenger ship abducted the ''Enterprise'' after Captain [[Christopher Pike]]'s ship responded to Kirk's [[distress call]]. Kirk, with personnel from the ''Enterprise'', including Nurse Chapel and [[Engineer]] Scott, apprehended the scavenger ship before it could reach [[Sullivan's Planet]]. The ''Farragut'' ejected its warp nacelles to disable the hostile vessel, helping the escape of the ''Enterprise'' from inside the scavenger ship. Kirk then attacked the scavenger ship by firing [[photon torpedo]]es at a [[Klingon]] [[D7 class]] [[battlecruiser]] held inside, triggering a massive explosion that destroyed the larger vessel. A hull segment of the original [[XCV]]-100 became visible to the Starfleet ships, who learned the scavengers were descendants of a [[21st century]] post-[[World War III]] extrasolar mission. After the [[battle]], the ''Enterprise'' towed the ''Farragut'' saucer to spacedock for repairs. Captain V'Rel was expected to make a full recovery. ({{e|SNW|The Sehlat Who Ate Its Tail}})
+
+===Legacy===
+A new {{uSS|Farragut|NCC-1729| (NCC-1729)}} was authorized for construction as a ''Constitution''-class, {{subclass|Bonhomme Richard}} on stardate 4444, following the loss of, and in commemoration of the original vessel. ''Farragut'' II entered service on reference stardate [[2218 SFC|2/1802]]. ({{r|TOS|Star Fleet Technical Manual}}; {{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+When Androvar Drake became [[fleet admiral]] and [[commander in chief]] of Starfleet in [[2293]], he commemorated his early service aboard ''Farragut'' by having a model of the ''Constitution''-class ship on display in his office. ({{n|TOS|sub=Odyssey (omnibus)|The Ashes of Eden}})
+
+===''Farragut'' class===
+[[file:uSS Farragut 2411.jpg|thumb|The ''Farragut'' at [[Earth]] in [[2411]].]]
+In the [[25th century]], the ''Farragut'' served as the lead ship of the {{class|Farragut}}. This class mirrored the ship's 2259-era appearance was [[starship classification|classified]] by Starfleet and its [[Khitomer Alliance]] partners as a [[tier 6]]-rated [[temporal cruiser]]. The class name honored a [[Human]] naval officer from [[pre-warp]] Earth famous for courage and bravado. In the [[year]] [[2411]], the USS ''Farragut'' was armed with the [[antimatter bomb deployment]] [[special weapon]], inspired by a device used by Kirk during his captaincy of the USS ''Enterprise'' to defeat a vampiric cloud creature. ({{web|STO|sub={{stod|Ascension}}|Command the Farragut!}}) 
+
+In the [[2410s]], Khitomer Alliance [[flag officer]]s deployed the ''Engle'' for missions around the [[galaxy]]'s four [[quadrant]]s as part of the [[four-quadrant strategy]]. ({{sTO|sub=New Dawn|Admiralty System}})
+
+===Alternate timeline===
+In an [[alternate timeline]] created when Captain [[Christopher Pike]] acted on knowing his [[future]] in [[2259]], James T. Kirk served as captain of the ''Farragut'' in [[2266]]. [[Commander]] [[La'An Noonien-Singh]] served as Kirk's first officer. During the {{dis|Neutral Zone Incursion|alternate timeline}} by the [[Romulan]]s, the ''Farragut'' suffered damage from a [[plasma torpedo]]. In this [[timeline]], the encounter between the ''Enterprise'', ''Farragut'' and the Romulan intruder let to a decades-long [[Second Romulan War]]. These events were undone when an uptime [[Admiral]] Pike warned his 2259-era self of changing the future. ({{e|SNW|A Quality of Mercy}})
+
+==USS ''Farragut'' personnel==
+:''See also: [[USS Farragut personnel roster]]''
+* [[commanding officer]]:
+** [[Captain]] [[Nechama Rabin]] ([[2247]])
+** Captain [[L.T. Stone]] (until [[2255]])
+** Captain {{dis|Stephen Garrovick|I}} (2255-[[2257]])
+** Captain [[V'Rel]] ([[2261]]<ref name="TSWAIT">{{e|SNW|The Sehlat Who Ate Its Tail}}.</ref>
+** Captain [[Kelly Bogle]] c. [[2268]]
+* [[first officer]]:
+** [[Commander]] [[Arthur Chenowyth|Arthur "Art" Chenowyth]] (until 2257)
+** [[Lieutenant]] [[James T. Kirk]] ([[2259]])
+* [[helmsman]]:
+** Lieutenant James T. Kirk ([[2256]]-2257)
+* [[navigator]]:
+** Lieutenant [[Androvar Drake]] ([[2254]]-2257)
+* [[tactical officer]]
+** [[Ensign]] James T. Kirk ([[2255]]-2256)
+** Ensign [[Faith Morgan]] (2256-2257)
+* ship's stores:
+** Ensign James T. Kirk (2254-2255)
+* [[engineering]]:
+** Third [[Engineer]] [[Diane Morwood]] (2257)
+* [[sciences division]]:
+** [[Akanke]] (2257)
+* other:
+** [[Victoria Leigh]] (2254-2257)
+** [[Tred Kegin]] (2257 {{small|for 3 Months}})
+
+==Appendices==
+===Background===
+''[[Debt of Honor]]'' depicted Farragut with the '''NCC-1702''' registry, but the subsequent graphic novel adaptation of ''[[The Ashes of Eden]]'' used "NCC-1647" for the model on Drake's desk. Some sources suggest the latter appearances of the ''Farragut'' were actually the same vessel, even though the ''[[Star Fleet Technical Manual]]'' documents its loss and replacement. Since ''Debt of Honor'' describes the saucer section as having survived, it is possible that segment of the older ship was incorporated into the new vessel, making it a continuation of the original ship's legacy.
+
+The ''Farragut''{{'}}s canonical registry '''NCC-1647''' was established by "[[A Quality of Mercy]]".
+
+===Connections===
+{{Ships named Farragut}}
+{{Constitution class}}
+{{Achernar class}}
+
+===Appearances and references===
+* {{e|TOS|Obsession}}
+* {{n|TOS|{{nd|Vulcan's Forge}}}}
+* {{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}}
+* {{c|TOS|Debt of Honor}}
+* {{c|TOS|Gary}}
+* {{e|SNW|Lost in Translation}}
+* {{e|SNW|The Broken Circle}}
+* {{e|SNW|A Quality of Mercy}}
+* {{web|STO|sub={{stod|Ascension}}|Command the Farragut!}}
+* {{e|SNW|The Sehlat Who Ate Its Tail}}
+
+====References====
+<references/>
+
+===External links===
+* {{memoryalpha|USS Farragut (NCC-1647)}}
+* [http://starshipfarragut.com '''Starship ''Farragut'''''], an independent film series set aboard the ''Farragut'' during the ''TOS'' era
+
+{{DEFAULTSORT:Farragut 001647}}
+[[category:federation starships]]
+[[category:23rd century Federation starships]]
+[[category:25th century Federation starships]]
+[[category:achernar class starships]]
+[[category:constitution class starships]]
+[[category:farragut class starships]]
+[[category:federation cruisers]]
+[[category:2257 spacecraft losses]]

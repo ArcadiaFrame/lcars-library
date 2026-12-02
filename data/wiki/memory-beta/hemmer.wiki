@@ -1,0 +1,60 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Hemmer", revision 907513. https://memory-beta.fandom.com/wiki/Hemmer?oldid=907513
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{characterbox
+| type = fed
+| Image = hemmer.jpg
+| Species = [[Aenar]]<ref name="CotC">{{e|SNW|Children of the Comet}}.</ref>
+| Gender = male
+| Born = [[23rd century]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Icon1 = {{iconUFP|early23rd}} {{icon|enterprise ops insignia.jpg|Starfleet}}
+| Occupation = [[chief engineer]]<ref name="CotC"/>
+| Assign = [[engineering]], {{uSS|Enterprise|NCC-1701}}<ref name="SNW">{{e|SNW|{{ed|Strange New Worlds}}}}.</ref>
+| Rank = [[lieutenant]]<ref name="CotC"/>
+| Insignia = [[file:2260s ops sleeve.png|110px|Uniform sleeve insignia.]]
+| Died = [[2259]]
+}}
+'''Hemmer''' was a [[23rd century]] [[Aenar]] man, a [[Federation]] [[citizen]] who served as [[engineer]] in [[Starfleet]] in the [[2250s]] [[decade]]. ({{e|SNW|{{ed|Strange New Worlds}}}})
+
+He served under the [[command]] [[Captain]] [[Christopher Pike]] as [[chief engineer]] aboard the {{uSS|Enterprise|NCC-1701}}. ({{e|SNW|Children of the Comet}})
+
+==Biography==
+As with the majority of Aenar, Hemmer was without [[eye]]sight, although his innate [[telepathy]] and other senses compensated for his [[blindness]]. Hemmer served in [[Starfleet]] as an [[engineer]] aboard the [[Federation]] [[starship]] {{uSS|Enterprise|NCC-1701}}. ({{e|SNW|{{ed|Strange New Worlds}}|Children of the Comet|Ghosts of Illyria|Memento Mori}})
+
+{{stub-sfpersonnel}}
+
+==Appendices==
+===Connections===
+{{enterprise chief engineers}}
+{{uSS Enterprise (NCC-1701) engineering personnel}}
+{{uSS Enterprise (NCC-1701) senior staff}}
+
+===Appearances and references===
+====Appearances====
+;[[2259]]
+* {{e|SNW|{{ed|Strange New Worlds}}}}
+* {{e|SNW|Children of the Comet}}
+* {{e|SNW|Ghosts of Illyria}}
+* {{e|SNW|Memento Mori}}
+* {{e|SNW|The Elysian Kingdom}}
+* {{e|SNW|All Those Who Wander}}
+* {{e|VST|Holiday Party}}
+* {{e|VST|Holograms All the Way Down}}
+
+====References====
+<references/>
+
+===External link===
+* {{memoryalpha}}
+
+[[category:aenar]]
+[[category:andorians (23rd century]])
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet engineers]]
+[[category:starfleet chief engineers]]
+[[category:starfleet lieutenants]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:23rd century births]]
+[[category:2259 deaths]]

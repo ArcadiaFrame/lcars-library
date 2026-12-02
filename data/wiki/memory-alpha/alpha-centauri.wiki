@@ -1,0 +1,140 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Alpha Centauri", revision 3515523. https://memory-alpha.fandom.com/wiki/Alpha_Centauri?oldid=3515523
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{multiple}}
+{{sidebar star system
+| name        = Alpha Centauri
+| image       = Romulan Neutral Zone star chart, 2259.png
+| caption     = The location of Alpha Centauri on a star chart
+| type        = [[Binary star system|Binary]] [[star system]]
+| location    = [[Beta Quadrant]]<br>~4 [[light year]]s from [[Sol]]
+| star        = {{Unbulleted list|[[Alpha Centauri A]] {{Small|(Rigel Kentaurus)}}|[[Alpha Centauri B]] {{Small|(Toliman)}}}}
+| planets     = {{Dis|Alpha Centauri|planet}}
+| affiliation = {{Federation}} {{Small|([[3196]])}}
+| status      = Inhabited
+| datestatus  = 3196
+}}
+
+'''Alpha Centauri''' was an inhabited [[planetary system]] in the [[Beta Quadrant]]. This was the closest star system to [[Earth]] and was the third brightest [[star]] in Earth's [[night sky]].
+
+== Components ==
+=== Stellar system ===
+Alpha Centauri was a [[trinary star system|trinary]] [[star system]]. It was organized into a [[single star]] system and a [[binary star system|binary]] star system.
+
+For the single star system, see [[Proxima Centauri]].
+
+[[Alpha Centauri A]] (also known as '''Rigel Kentaurus''') was the primary [[star]] of the Alpha Centauri system. This was a [[G-type star|G-type]] [[dwarf star|dwarf]].
+:''Not to be confused with [[Rigel]].''
+
+The companion star [[Alpha Centauri B]] (also known as '''Toliman''') was a [[K-type star|K-type]] dwarf. ({{TNG|The Naked Now}}; {{ENT|Cold Front}}; {{DIS|Magic to Make the Sanest Man Go Mad}})
+
+=== Planetary system ===
+In the binary system, there was the planet {{Dis|Alpha Centauri|planet}}. ({{TOS|Tomorrow is Yesterday}}; {{DIS|Magic to Make the Sanest Man Go Mad}})
+
+=== See also ===
+* [[Centauri IV]]
+* [[Centauri VII]]
+
+== History ==
+Between [[2078]] and [[2119]], [[Human]]s founded an [[outpost]] on the planet Alpha Centauri. Among its residents in this formative period was [[Zefram Cochrane]], who moved to the system from [[Earth]] after 2069. He left the system circa 2119 for an unknown destination. Prior to [[2124]], [[Alpha Centauri City]] was founded. ({{TOS|Metamorphosis}}; {{TNG|The Neutral Zone}}, ''display graphic''; {{ENT|Future Tense}}) Alpha Centauri was among the earliest systems to be colonized by Humans in the early [[space exploration]]s. The other known systems included [[Terra Nova]]'s system and [[Vega]]'s system. ({{ENT|Fortunate Son|Twilight}})
+
+''In an [[alternate timeline]], created by [[Jonathan Archer]] being infected by [[interspatial parasite]]s, the Xindi destroyed [[Earth]] in [[2154]] and then all other Human settlements, including [[Mars]], Alpha Centauri, and [[Vega colony]].'' ({{ENT|Twilight}})
+
+Prior to the [[2260s]], the [[University of Alpha Centauri]] was founded in this system. ({{TNG|Qpid}})
+
+In [[2268]], Kirk argued in favor of having [[Sargon]] and his companions take over the bodies of the crew, and emphasized the benefits that it might possibly have on mankind, he explained, "''they used to say if man could fly, he'd have wings. But he did fly. He discovered he had to. Do you wish that the first [[Apollo 11|Apollo mission]] hadn't reached [[Luna|the moon]] or that we hadn't gone on to [[Mars]] or the nearest star?''" ({{TOS|Return to Tomorrow}})
+
+In [[2338]], [[Starfleet]] [[science officer]] [[Greta Vanderweg]] was born in the Alpha Centauri system. ({{DS9|Field of Fire}})
+
+In the mid-[[24th century]], Dr. [[Leah Brahms]] resided in this system. She was a student at the University of Alpha Centauri and graduated from this university with a [[Bachelor of Science]] in [[Subspace Physics]], ''cum laude''. ({{TNG|Booby Trap}}, ''okudagram'')
+
+In [[2365]], after [[Doctor]] [[Katherine Pulaski]] was abducted by {{Dis|James Moriarty|hologram}}, [[Geordi La Forge]] believed she planned to "''lead [[Data]] on a [[metaphor|wild goose chase]] and then recount the story to everyone between here and Alpha Centauri."'' ({{TNG|Elementary, Dear Data}})
+
+''In an alternate timeline caused by the death of [[Gabriel Bell]] in [[2024]], [[Romulan]] transmissions were detected in the vicinity of Alpha Centauri in [[2371]].'' ({{DS9|Past Tense, Part I}})
+
+After the [[Dominion]] [[invade]]d and conquered [[Betazed]] in [[2374]], they were in a position to threaten {{Dis|Vulcan|planet}}, [[Andor]], [[Tellar]], and Alpha Centauri. ({{DS9|In the Pale Moonlight}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this system was within the enclosed region. ({{SA|300th Night|Rubincon}})
+
+=== See also ===
+* [[Alpha Centauri City]]
+* [[University of Alpha Centauri]]
+
+== Stellar cartography ==
+The Alpha Centauri system was visible from [[Earth]] in the constellation [[Centaurus]]. It was approximately 4 [[light year]]s from [[Sol]].
+[[File: United Earth star chart.jpg|thumb]]The location of Alpha Centauri (Proxima) on a star chart (2154)
+In the [[2150s]], this system's position was labeled on an [[United Earth]] [[star chart]] which was displayed in several crew and guest [[quarters]] aboard the {{NX|Enterprise}}. ({{S|ENT}}, ''set decoration'')
+
+In [[2259]], the location of this system was labeled on a [[stellar cartography]] chart that was seen on the {{USS|Enterprise|NCC-1701}}'s [[ready room]] [[viewscreen]]. This system's symbol had a {{Dis|blue|color}} [[color]], indicating that it was affiliated with the {{Federation}}. ({{SNW|Strange New Worlds|Spock Amok}})
+
+In [[2262]], the location of Alpha Centauri was displayed on a star chart showing the [[trajectory]] of an enemy vessel that had previously attacked the planet [[Vaardan]]. ({{SNW|Orders of Magnitude}})
+
+[[File: The Explored Galaxy.jpg|thumb|left|The location of Alpha Centauri in "The Explored Galaxy" star chart]]
+In [[2293]], the location of Alpha Centauri in the [[Milky Way Galaxy]] was labeled on the star chart "The Explored Galaxy", which was on display in [[Captain]] [[James T. Kirk]]'s quarters aboard the {{USS|Enterprise|NCC-1701-A|-A}}. ({{Film|6}}, [[okudagram]])
+
+On [[stardate]] 1292.4, the location of Alpha Centauri was labeled on a star chart used during a [[Section 31]] {{Dis|Alpha Team|Section 31}} [[briefing]]. ({{Film|14}})
+
+In [[2365]], the location of Alpha Centauri was labeled in a Subspace Comm Net Ops star chart, which was seen in the [[courtroom]] on [[Starbase 173]]. This system was connected to the [[Sol system]] by a subspace line. ({{TNG|The Measure Of A Man}})
+
+{{Bginfo|In August 2024, an annotated computer paste-up of this star chart was put up for auction in the Entertainment Memorabiliia Live Auction: Los Angeles Summer 2024 by Propstore Auction. {{EL|propstoreauction.com/lot-details/index/catalog/397/lot/139465?url{{=}}%2Fauctions%2Fcatalog%2Fid%2F397%3Fpage%3D5%26view%3Dgrid%26catm%3Dany%26order%3Dorder_num%26xclosed%3Dyes%26featured%3Dno%26key%3Dthe%2Bnext%2Bgeneration}}}}
+
+The system's location was labeled in a [[Federation star charts#Commander-in-Chief's office, 2399|Federation star chart]] that was in [[Fleet Admiral]] [[Kirsten Clancy]]'s [[office]] at [[Starfleet Headquarters]] in [[2399]] and on the [[bridge]] of the {{USS|Titan|NCC-80102-A|-A}} in [[2401]]. Alpha Centauri was in or near to Federation space. ({{PIC|Maps and Legends|The Next Generation|Disengage}})
+
+In 2401, the location of Alpha Centauri was labeled on a star chart that was seen on the {{USS|Stargazer|NCC-82893}}'s bridge viewscreen. The chart was used to show the location of the combined Starfleet-[[Borg]] armada and where it needed to go to face a galactic-level threat. ({{PIC|Farewell}})
+
+Later that year, this system's position was labeled on a star chart used by Captain [[William T. Riker]] during his attempt at finding the last known location of the {{SS|Eleos XII}}. ({{PIC|The Next Generation}})
+
+In [[3195]], this system's position was labeled on a [[Federation]] star chart which was displayed in [[Starfleet Academy]]'s Stellar Cartography [[laboratory]]. Systems affiliated with the Federation, including this one, had {{Dis|blue|color}} labels.  ({{SA|Beta Test}})
+
+In [[3196]], this system's position was labeled on a Federation star chart which was displayed on the [[main viewscreen]] of the {{USS|Athena}} bridge. ({{SA|Ko'Zeine}})
+
+Later that year, during the [[Omega-47]] crisis, the location of Alpha Centauri (Proxima) was depicted on star charts and readouts used across several locations on the USS ''Athena'' to locate, monitor, and respond to the Omega-47 mines laid by the Venari Ral. ({{SA|300th Night|Rubincon}})
+
+== Appendices ==
+=== Background information ===
+Both [[StarTrek.com]] and the {{ste|4|1|19}} located Alpha Centauri (Proxima) 4.3 light years from Sol. {{StarTrek.com|bl=1|archivedate=20230000000000|database_article/alpha-centauri}}
+
+The association of Alpha Centauri as the fifth founding member of the Federation was referenced in the "[[It's Federation Day!]]" [[newspaper]] [[article]], created as background material for {{Film|7}}. According to that article, Alpha Centauri had recently gained its independence. [[Titus Oleet]], who signed the founding document of the Federation, was the system's [[ambassador]].
+
+Further information about this system could be had from the ''[[Star Trek: Star Charts]]'' (pp. 19, 45, & 56; "United Federation of Planets IV") and ''[[Stellar Cartography: The Starfleet Reference Library]]''' ("Federation Historical Highlights, 2161-2385"). The Alpha Centauri system was located in the Alpha Centauri [[sector]] (Sector 002). In [[2120]], [[Zefram Cochrane]] departed from the Alpha Centauri colony on his final voyage. In the 22nd century, this colony was a destination on the Earth [[trade route]]s and traded with Earth and {{Dis|Vulcan|planet}}. Alpha Centauri became a [[Federation members|Federation founding member]] in [[2161]].
+
+The chart naming stars within twenty light years of Sol was originally drawn by [[Rick Sternbach]] for the ''[[Star Trek Spaceflight Chronology]]'' (p. 77) in the late 1970s. This chart showed Earth commercial and exploration routes after the use of [[warp drive]] began. Alpha Centauri was a stop for two major commercial routes, [[Epsilon Eridani]]-Alpha Centauri and Sol-Alpha Centauri.
+
+In the real world, in 2012, a team of [[astronomer]]s announced the discovery of {{W|Alpha Centauri Bb}}, an [[Earth]]-[[size]] terrestrial planet. In the years that followed, the discovery remained stubbornly unconfirmed. Until in 2015, another team of astronomers determined that this elusive ghost planet was all along nothing more than a measurement artefact. Attempts to locate other planets orbiting Alpha Centauri A or Alpha Centauri B have been, to date, unsuccessful. However, recently, there had been progress made to confirm the presence of a planet ({{W|Alpha Centauri Ab}}) orbiting Alpha Centauri A; it was not confirmed yet, as of 2026, but there was a strong probability that it might a gas giant.
+
+Information on this system was derived from the episodes, the [[reference work]]s ''[[Star Trek: Star Charts]]'' and ''[[Stellar Cartography: The Starfleet Reference Library]]'', and real-world sources. The reference works were used extensively in the creation of star charts seen in {{S|DIS}}, {{S|PIC}}, {{S|SNW}}, {{S|PRO}}, {{S|LD}}, and {{S|SA}}. The real-world information added to the article was current as of 2026.
+
+The star chart seen in the series {{S|ENT}} made its first appearance in [[Crewman]] {{Dis|Daniels|Crewman}} quarters in {{E|Cold Front}}. It was also seen in several other episodes of the series, from [[2151]] to [[2154]]. (''For more information, see [[Federation star charts#United Earth Alpha/Beta star chart]]'')
+
+The current location of Alpha Centauri in the Beta Quadrant was based on the most recent star charts seen in {{S|SNW}} and {{Film|14}}.
+
+=== Apocrypha ===
+In the ''[[Star Fleet Technical Manual]]'', the {{MB|Alpha Centauri Concordium of Planets|Concordium of Planets}}, located in the Alpha Centauri system, was a founding member of the [[United Federation of Planets]].
+
+In ''[[The Worlds of the Federation]]'', [[Centauri VII|the seventh planet]] in the system was the homeworld of a group of Humans, called {{MB|Alpha Centauran|Centaurians}}. Evidence was found that they were in fact originally [[Greek]]s transplanted to the planet in the [[1st millennium BC|3rd century BC]].
+
+The {{novel}} ''{{Dis|Articles of the Federation|novel}}'' also established that Alpha Centauri was the fifth founding member of the Federation, along with Earth, Vulcan, [[Andoria]], and [[Tellar]].
+
+[[William Shatner]]'s ''[[Star Trek: The Mirror Universe Trilogy|Mirror Universe Trilogy]]'' (''[[Spectre]]'', ''[[Dark Victory]]'', and ''[[Preserver]]'') suggested that Zefram Cochrane lived on {{MB|Alpha Centauri IV}}; likewise, {{MU|Zefram Cochrane|his mirror counterpart}} lived on the mirror Alpha Centauri IV. [[Spock]] and {{MU|Spock|his counterpart}} compared and contrasted the histories of the two universes and realized that the differences in the naming a [[lake]] on the planet (Lake [[Lily Sloane|Sloane]] in the [[prime universe]], Lake [[William Riker|Riker]] in the [[mirror universe]]) suggested that [[first contact]] may have been the point of divergence between the universes and that the divergence may have been caused by the presence of the [[Borg]] and the {{USS|Enterprise|NCC-1701-E|-E}}, a possibility disproved by {{E|In A Mirror, Darkly}}.
+
+In the PC CD-ROM game ''{{Dis|Star Trek: 25th Anniversary|PC}}'', the [[2160s]]-era Cochrane-500 Fusion Drive was manufactured on Alpha Centauri. These engines were well made and still in use a [[century]] later.
+
+In the [[FASA]] [[Star Trek: The Role Playing Game|role playing game]], the Alpha Centaurians were the first extraterrestrial [[civilization]] Humans encountered. The historic meeting occurred in [[2042]] when the Earth's [[United Nations]] [[spacecraft]], the {{MB|UNSS Icarus|UNSS ''Icarus''}}, utilizing a [[Bussard collector]], arrived in the Alpha Centauri system. In [[2048]], Zefram Cochrane, an Alpha Centarian, sent his warp drive discovery to Earth. This contrasted with ''Star Trek'' [[canon]] material, which established that Cochrane was an Earth-born Human.
+
+Like in the FASA game, in the [[Star Trek Roleplaying Game (Last Unicorn)|Last Unicorn role playing game]] and the [[Star Trek Roleplaying Game (Decipher)|Decipher RPG]], Alpha Centauri was already inhabited by a [[humanoid]] species when Human explorers first ventured there in [[2066]]. The Humans traded their warp drive technology for Centaurian terraforming technology, to repair Earth's shattered [[ecosystem]] in the aftermath of [[World War III]].
+
+=== External links ===
+* {{Mbeta}}
+* {{Mbeta|Rigil Kentaurus}}
+* {{Mbeta|Quindar}}
+* {{Wikipedia}}
+* {{ISDb|id=200|name=Alpha Centauri}}
+
+[[Category:Star systems]]
+
+[[de:Alpha Centauri]]
+[[es:Alfa Centauri]]
+[[fr:Système d'Alpha Centauri]]
+[[ja:アルファ・ケンタウリ]]
+[[nl:Alpha Centauri]]

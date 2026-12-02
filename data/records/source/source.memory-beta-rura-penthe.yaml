@@ -1,0 +1,81 @@
+id: source.memory-beta-rura-penthe
+type: source
+title: 'Memory Beta: Rura Penthe'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-rura-penthe
+    revision_id: 956560
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Rura Penthe
+    url: https://memory-beta.fandom.com/wiki/Rura_Penthe
+    revision_id: 956560
+    retrieved: '2026-12-01'
+    pageid: 15379
+    timestamp: '2026-01-25T10:08:25Z'
+    categories:
+    - Beta Quadrant planets
+    - Klingon worlds
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Omega Leonis sector block
+    - Planets
+    - Planets attacked by the Borg (2381)
+    - Prisons and penal colonies
+    - Qu'Vat sector
+    - Sixth planets
+    redirects_from:
+    - Beta Penthe VI
+    infobox:
+      template: planetInfobox
+      fields:
+        type: kling
+        bodytype: planetoid
+        planet name: Rura Penthe
+        full name: Rura Penthe
+        alternate name: The Alien's Graveyard
+        affiliation: Klingon Empire
+        location: Beta Penthe star system, Qu'Vat sector, Omega Leonis sector block, Beta Quadrant
+        species: Klingon
+    sections:
+    - History
+    - Alternate reality
+    - Appendices
+    - Connections
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Rura Penthe", revision 956560
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/rura-penthe.wiki

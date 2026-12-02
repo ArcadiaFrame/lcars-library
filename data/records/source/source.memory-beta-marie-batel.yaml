@@ -1,0 +1,79 @@
+id: source.memory-beta-marie-batel
+type: source
+title: 'Memory Beta: Marie Batel'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-marie-batel
+    revision_id: 974422
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Marie Batel
+    url: https://memory-beta.fandom.com/wiki/Marie_Batel
+    revision_id: 974422
+    retrieved: '2026-12-01'
+    pageid: 159963
+    timestamp: '2026-08-13T12:44:20Z'
+    categories:
+    - 23rd century births
+    - Genetic hybrids
+    - Gorn
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta stubs (Starfleet captains)
+    - Starfleet JAG personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet starship personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        rank: captain
+        species: former Human; artificial Human-Gorn hybrid; Beholder
+        born: 23rd century
+        gender: female
+        affiliation: Federation Starfleet, Judge Advocate General's Office
+        occupation: spacecraft crew officer
+        marital status: dating Christopher Pike
+        prevassign: CO, USS Cayuga (circa 2259/2260)
+        insignia: 110px|Uniform sleeve rank insignia image.
+        icon1: ''
+        type: fed
+    sections:
+    - Biography
+    - Legacy
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Marie Batel", revision 974422
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/marie-batel.wiki

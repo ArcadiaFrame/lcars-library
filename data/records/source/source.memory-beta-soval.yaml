@@ -1,0 +1,87 @@
+id: source.memory-beta-soval
+type: source
+title: 'Memory Beta: Soval'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-soval
+    revision_id: 954897
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Soval
+    url: https://memory-beta.fandom.com/wiki/Soval
+    revision_id: 954897
+    retrieved: '2026-12-01'
+    pageid: 7641
+    timestamp: '2026-01-09T23:50:08Z'
+    categories:
+    - 21st century births
+    - Ambassadors
+    - Federation Commissioners
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Vulcans
+    redirects_from:
+    - S'oval
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        character name: Soval of Vulcan
+        nickname: Ambassador Pointy.
+        species: Vulcan
+        gender: male
+        born: c. 2032.
+        affiliation: Confederacy of Vulcan, Coalition of Planets,. United Federation of Planets.
+        occupation: diplomat, politician
+        office: Federation Commissioner of Foreign Affairs (2160s)
+        inoffice: c. 2161
+        homememberstate: Confederacy of Vulcan
+        previousoffices: Vulcan Ambassador to United Earth, Foreign Minister of the Confederacy of Vulcan
+    sections:
+    - Biography
+    - Early life
+    - Early career
+    - Earth Politics
+    - Enterprise NX-01
+    - Vulcan Reformation
+    - Coalition of Planets
+    - United Federation of Planets
+    - Legacy
+    - Alternate timelines
+    - Appendices
+    - Connections
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Soval", revision 954897
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/soval.wiki

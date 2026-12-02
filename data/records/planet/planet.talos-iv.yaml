@@ -1,0 +1,86 @@
+id: planet.talos-iv
+type: planet
+title: Talos IV
+aliases:
+- Clesik
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-talos-iv
+    revision_id: 3373469
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Talos system; Talos star group; Alpha Quadrant; ~2 light years from Starbase 11
+  class: M
+  kind: planet
+  native_species:
+  - species.talosian
+facts:
+- id: ma-species
+  claim: Talos IV is home to Talosians; Talosian singing plant.
+  tags:
+    sources:
+    - source: source.memory-alpha-talos-iv
+      revision_id: 3373469
+      section: infobox
+- id: ma-status
+  claim: 'Talos IV: Habitable (as of 2328).'
+  tags:
+    sources:
+    - source: source.memory-alpha-talos-iv
+      revision_id: 3373469
+      section: infobox
+- id: mb-alternate-name
+  claim: Talos IV is also called Clesik.
+  field: /designations
+  value:
+  - Clesik
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-talos-iv
+      revision_id: 951719
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Talos IV location: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant.'
+  field: /location
+  value: Talos star group, coordinates 7.49S 1.48E, Alpha Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-talos-iv
+      revision_id: 951719
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Talos IV: class class M planet.'
+  field: /class
+  value: class M planet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-talos-iv
+      revision_id: 951719
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Talos IV is home to Talosian.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-talos-iv
+      revision_id: 951719
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-talos-iv, import.memory-beta-talos-iv (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

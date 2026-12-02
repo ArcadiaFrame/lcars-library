@@ -1,0 +1,119 @@
+id: source.memory-alpha-michael-burnham
+type: source
+title: 'Memory Alpha: Michael Burnham'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-michael-burnham
+    revision_id: 3514892
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Michael Burnham
+    url: https://memory-alpha.fandom.com/wiki/Michael_Burnham
+    revision_id: 3514892
+    retrieved: '2026-12-01'
+    pageid: 226264
+    timestamp: '2026-09-27T02:33:30Z'
+    categories:
+    - Humans
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - Starfleet personnel (33rd century)
+    - Starfleet sciences personnel
+    - USS Discovery personnel
+    - USS Shenzhou personnel
+    redirects_from:
+    - Michael Burnham (hologram)
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: 33rd century
+        tab2: '3190'
+        tab3: '2256'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Admiral
+        occupation: Flag officer
+        serial number: SC0064-0974SHN
+        status: Active
+        datestatus: 33rd century
+        born: 2226, Earth
+        died: late 2230s (resurrected by Sarek), Vulcan Learning Center, Vulcan; 2257 (resurrected by Hugh Culber),
+          Essof IV
+        father: Mike Burnham; Sarek (legal guardian)
+        mother: Gabrielle Burnham; Amanda Grayson (legal guardian)
+        sibling: Spock (foster brother); Sybok (foster brother)
+        mstatus: Married
+        spouse: Cleveland Booker
+        children: ''
+        actor: Sonequa Martin-Green; Arista Arhin; Kyrie McAlpin (voice)
+        relative: (father-in-law); Kyheem (brother-in-law); (adoptive nephew-via-marriage)
+    sections:
+    - Biography
+    - Early life
+    - Life on Vulcan
+    - The Vulcan Science Academy and Expeditionary Group
+    - Starfleet career
+    - USS Shenzhou
+    - USS Discovery
+    - The Federation-Klingon War
+    - The mirror universe
+    - End of the war
+    - The red bursts
+    - The 32nd century
+    - Arrival
+    - Back aboard Discovery
+    - Captain of Discovery
+    - DMA crisis
+    - Search for the Progenitors' technology
+    - Later career
+    - Alternate timelines and realities
+    - Relationships
+    - Family
+    - Friendships
+    - Philippa Georgiou
+    - Sarek
+    - Saru
+    - Sylvia Tilly
+    - Romance
+    - Ash Tyler
+    - Cleveland Booker
+    - Rivals
+    - T'Kuvma
+    - Kol
+    - Gabriel Lorca
+    - Osyraa
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Reference
+    - Background information
+    - Development
+    - Reception
+    - Continuity
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Michael Burnham", revision 3514892
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/michael-burnham.wiki

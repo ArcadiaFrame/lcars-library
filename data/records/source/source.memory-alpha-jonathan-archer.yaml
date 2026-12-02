@@ -1,0 +1,131 @@
+id: source.memory-alpha-jonathan-archer
+type: source
+title: 'Memory Alpha: Jonathan Archer'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-jonathan-archer
+    revision_id: 3526867
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Jonathan Archer
+    url: https://memory-alpha.fandom.com/wiki/Jonathan_Archer
+    revision_id: 3526867
+    retrieved: '2026-12-01'
+    pageid: 115297
+    timestamp: '2026-11-16T06:33:32Z'
+    categories:
+    - Ambassadors
+    - Andorian Imperial Guard personnel
+    - Earth government officials
+    - Enterprise (NX-01) dedication plaque personnel
+    - Enterprise (NX-01) personnel
+    - Federation government officials
+    - Humans
+    - Starfleet Headquarters personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    redirects_from:
+    - Jon Archer
+    - Jonathan Archer (alternate reality)
+    - Jonathan Archer (hologram)
+    - Jonny Archer
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2161'
+        tab2: '2155'
+        tab3: '2151'
+        tab4: '2121'
+        species: Human
+        affiliation: Federation Starfleet (veteran); Andorian Imperial Guard (honorary member)
+        rank: Admiral (retired)↓
+        occupation: President of the United Federation of Planets
+        serial number: SA-022-9237-CY
+        status: Active (2233); Active
+        datestatus: 2258, alternate reality
+        born: 2112; Upstate New York, North America, Earth
+        father: Henry Archer
+        mother: Sally Archer
+        relative: Archer's great-grandfather; Karyn Archer (great-granddaughter; alternate timeline)
+        mstatus: Single
+        pet: Porthos (dog)
+        blood type: B-negative
+        actor: Marty Davis; Scott Bakula (primary)
+    sections:
+    - Early life
+    - Starfleet career
+    - Before Enterprise NX-01
+    - Commanding Enterprise NX-01
+    - First mission
+    - 'Year One (2151-2152): Into the Unknown'
+    - 'Year Two (2152-2153): First Contact'
+    - 'Year Three (2153-2154): The Xindi Attack'
+    - 'Year Four (2154-2155): Making Friends... and Enemies'
+    - Returning home
+    - Augment crisis
+    - Seeking out the Kir'Shara
+    - First contact with the Organians
+    - Babel crisis
+    - Klingon virus
+    - Stopping Terra Prime
+    - Final mission as captain of Enterprise NX-01
+    - Signing the Federation charter
+    - Serving in the Federation
+    - Legacy
+    - Moral conflicts
+    - Relationships
+    - Family
+    - Henry Archer
+    - Sally Archer
+    - Friendships
+    - A.G. Robinson
+    - Charles "Trip" Tucker III
+    - T'Pol
+    - Thy'lek Shran
+    - Malcolm Reed
+    - Phlox
+    - Hoshi Sato
+    - Maxwell Forrest
+    - Travis Mayweather
+    - Danica Erickson
+    - Romances
+    - T'Pol
+    - Margaret Mullin
+    - Caroline
+    - Erika Hernandez
+    - Riaan
+    - Porthos
+    - Alternate realities and timelines
+    - Awards and honors
+    - Memorable quotes
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Reception
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Jonathan Archer", revision 3526867
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/jonathan-archer.wiki

@@ -1,0 +1,72 @@
+id: source.memory-alpha-airiam
+type: source
+title: 'Memory Alpha: Airiam'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-airiam
+    revision_id: 3521922
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Airiam
+    url: https://memory-alpha.fandom.com/wiki/Airiam
+    revision_id: 3521922
+    retrieved: '2026-12-01'
+    pageid: 226990
+    timestamp: '2026-10-20T02:44:38Z'
+    categories:
+    - Humans
+    - Hybrids
+    - Starfleet sciences personnel
+    - USS Discovery personnel
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2257'
+        species: Human (cyborg)
+        affiliation: Federation Starfleet
+        rank: Lieutenant commander
+        occupation: Spore drive ops officer, USS Discovery
+        status: Deceased
+        datestatus: '2257'
+        died: 2257, Section 31 Headquarters
+        mstatus: Widowed
+        spouse: Stephen (husband)
+        actor: Sara Mitich; Hannah Cheesman
+        tab2: '2256'
+    sections:
+    - Early life
+    - Service aboard Discovery
+    - Federation-Klingon War
+    - The red bursts
+    - Corruption and death
+    - Legacy
+    - Alternate timelines and realities
+    - Personal relationships
+    - Appendices
+    - Appearances
+    - Background information
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Airiam", revision 3521922
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/airiam.wiki

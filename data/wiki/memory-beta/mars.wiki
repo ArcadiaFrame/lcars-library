@@ -1,0 +1,215 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Mars", revision 978566. https://memory-beta.fandom.com/wiki/Mars?oldid=978566
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler}}
+{{categoried}}
+{{otheruses}}
+{{planetInfobox
+| type = fed
+| Planet Name = Mars{{bsmall|(Sol IV)}}
+| Image = marsPIC1.jpg
+| Full Name = 
+| Classification = [[class M planet|Class M]] ([[terraforming|Terraformed]]), previously [[class K planet|Class K]]
+| Affiliation = [[Confederated Martian Colonies]] ([[2105]]), [[United Federation of Planets]] ([[2161]])
+| Location = [[Sol system]]
+| Moons = Two; [[Phobos]] & [[Deimos]]
+| Species = [[Human]] & various; {{dis|Martian|prehistoric}}s {{small|(formerly; [[Extinction|extinct]])}}
+| Warp = 
+| Population = 133.8 million ([[2378]])<ref>{{r|ST|Star Charts}}</ref><br>hundreds of thousands ([[2380s]])<ref>{{rpg|Decipher RPG|Worlds}}</ref><br>0 ([[2385]]-at least [[2399]])<ref>{{e|PIC|{{ed|Remembrance}}}}</ref>
+| Capital = [[Ares City]]
+| Gravity = 0.38 standard
+| Diameter = 6,790 km
+| Equatorial circumference = 
+| Length of day = 24 hours 37 minutes
+| land mass = 
+| altimage = Mars2.JPG}}
+'''Mars''' ('''Sol IV''') was the fourth planet in the [[Sol system]] and the capital planet of the [[Confederated Martian Colonies]], a [[Federation]] [[Federation Members|Member State]].
+
+==Overview==
+Technological breakthroughs made after [[first contact]] with the [[Vulcan]]s made terraforming Mars much more feasible, and warming the planet was accomplished in a fraction of the time [[21st century]] scientists had predicted. [[Water]] and [[oxygen]] were liberated from the subterranean permafrost and [[genetic engineering|genetically engineered]] [[bacteria]] were introduced into the terrain. This began the terraforming process. There were [[colonist]]s on Mars as early as [[2103]], but they needed [[environmental suit|atmospheric suit]]s in order to breathe outside a biosphere. Not quite one hundred [[year]]s after that, Mars possessed a breathable [[atmosphere]]. The earliest colonists utilized local Martian resources to build habitable structures, including basaltic regolith. Refined and mixed with water, it forms a crude [[concrete]]. This process was far more efficient than trying to bring building materials from [[Earth]]. ({{n|VOY|Mosaic}}, {{n|DS9|Space Camp}})
+
+In spite of undergoing the process of terraforming as early as the [[22nd century]], by the [[24th century]] [[water]] covered only 10% of the surface of Mars. Most of it was concentrated in small fresh water lakes which were the result of impact craters. As of [[2350]] the atmosphere of Mars was fully breathable by [[Human]]s, although ultraviolet [[radiation]] from the sun still required some measure of protection before stepping out onto the surface. ({{rpg|Decipher RPG|Worlds}})
+
+In [[2385]], the planet was rendered uninhabitable by the [[Attack on Mars]], which ignited the atmosphere. [[2399|14 years later]], the atmosphere was still burning. ({{e|PIC|{{ed|Remembrance}}}}). Some time after 2399 conditions had improved where it was possible to recolonize the planet. ({{e|STA|Kids These Days}})
+
+==History==
+[[File:The_Core.jpg|thumb|''The Core walks on Mars.'']]
+
+Sixty-five million years prior to the 23rd century, Mars was a class-M world.  At the time the planet was closer to the sun and had a warmer climate than it would later have.  The planet was home to a humanoid civilization.  This civilization was in conflict with the inhabitants of the original Sol V - a world they called Dol'drm.  Dol'drm hosted an insectoid civilization.  During the conflict, the canyon Valles Marineris was created when the Martians turned back a Dol'drm invasion force.  The Martians ended the conflict by using stolen antimatter from a time displaced {{uSS|Enterprise|NCC-1701}} to destroy Dol'drm.  Some of that planet's remains struck Earth, causing a mass extinction event that largely wiped out the dinosaurs and allowed mammals to evolve.  The destruction of Dol'drm also caused gravitational shifts in the solar system, which led to Mars drifting further away from the sun and turning into a barren class-K wasteland. ({{e|SNW|{{ed|Valles Marineris}}}})
+
+Automatic [[mining]] facilities were set up on Mars during the late [[20th century]] utilizing [[DY-100]] vessels. ({{r|ST|Federation: The First 150 Years}})
+
+The first humans to walk on Mars were an international team of [[astronaut]]s sometime after [[2009]]. [[Verna Mitrios]] was the first person from Earth to set foot on Mars. ({{n|ST|sub={{st|The Lost Era}}|Serpents Among the Ruins}}) A crucial member of the team was [[The Core]]. (''[[ST]]'' performance: ''"[[Star Trek Live]]"'') 
+
+[[File:One Small Step-episode.jpg|thumb|left|Earth's [[Ares IV]] over Mars in [[2032]]]]
+Mars was one of the first planets colonized by the [[Human]] race, who began their efforts in 2103. ({{e|VOY|The 37's}}) It became the first fully established [[colony]] of [[United Earth]]. Colonization of the planet involved a primitive form of [[terraforming]] that involved [[Zubrin crater]]s where each transparent nanoplastic membranes being placed around each crater on the surface whereupon an alteration of each few thousand hectares of lands biosphere. Thus, an attempt was made to terraform the world; one crater at a time. To oversee the development process of Mars surface, Earth awarded a license to a business body known as the [[Consortium]] that handled the terraforming and development of the planet. ({{n|TOS|{{nd|Preserver}}}}) 
+
+In the purges that followed the [[Eugenics Wars]], many of the offspring of [[Khan Noonien Singh]]'s [[augment]]ed followers secretly resettled areas like Mars, [[Alaska]], [[Luna]], and the [[Sahara Reclamation Zone]], where life was hard enough to ensure few people asked probing questions. ({{n|TNG|Infiltrator}})
+
+Among those that migrated to Mars included the southwestern [[Native American]] tribes who refused to surrender their sovereignty to the [[United Earth]] government. These groups formed their own tribal nations on Mars such as the [[Martian Hopi-Pueblo nation|Hopi-Pueblo]] who settled on the planet by [[2109]]. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+Within just a few years, however, a general uprising known as the [[War of Martian Independence]] occurred in support of Martian sovereignty ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}) The incident brought about the destruction of [[Gundersdotter's Dome]] and the assassination of [[Rayla Gundersdotter]] by Consortium militiamen with the business organization having its license revoked. ({{n|TOS|{{nd|Preserver}}}}) This movement culminated with the drafting of the [[Fundamental Declarations of the Martian Colonies]], which became one of the most important documents addressing individual rights in [[Federation]] history ({{e|TOS|Court Martial}}) and in the independence of the Martian colonies and establishment of the [[Confederated Martian Colonies]] with the [[Assembly of the Martian Colonies]] being its ruling body. Despite this being the case, the Martian Colonies became little more than a political satelite of the United Earth government and was considered less important compared to [[Alpha Centauri]] III and Earth which had much larger populations on their surface. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}) 
+
+A council of religious scholars on Mars came up with [[Local Planetary Time]], which was based on [[Vulcan]] look-up tables and charts that Vulcan ships had been using to keep their time that of {{planet|Vulcan}}. ({{n|DS9|sub=Millennium|The War of the Prophets}})
+
+[[File:Verteron array.jpg|thumb|left|The Verteron array fires.]]
+In [[2155]], Mars was the site of the [[Verteron Array]], a powerful device designed to keep asteroids and other planetoids away from [[Earth]] and other important locales in the Sol System. That year, the anti-alien terrorist group known as [[Terra Prime]] attempted to hijack the array to destroy the headquarters complex of the [[United Earth Starfleet]] in order to force all non-Humans out of the Sol System. The attempt failed with the intervention of the crew of [[Enterprise (NX-01)|''Enterprise'' (NX-01)]]. ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}) As part of Humans' colonization efforts, Mars was in the process of being terraformed in the mid-[[22nd century]], by redirecting comets to impact the planet and release their frozen [[gas]]es into the thin Martian atmosphere. ({{e|ENT|{{ed|Terra Prime}}}}) In the early stages of the [[Earth-Romulan War]], there were many fears that the [[Romulan Star Empire]] would strike at Mars. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}) 
+
+Mars was the location of the city of Utopia Planitia, and [[Starfleet]]'s [[Utopia Planitia Fleet Yards]]. ({{e|VOY|The 37's}}; {{e|TNG|Encounter at Farpoint}}, {{e|DS9|Emissary}}) In [[2161]], the Confederated Martian Colonies became one of the first states to join the [[United Federation of Planets]] after its founding. ({{r|ST|Star Charts}}.) Beginning on [[reference stardate]] [[2190|1/9010]], the Mars [[shipyard]]s were a major contributor of ships to the growing numbers of {{class|Loknar}} [[frigate]]s entering service. ({{rpg|FASA RPG|Federation Ship Recognition Manual}})
+
+In the [[2250s]], [[James T. Kirk]] and [[Carol Marcus]]'s first vacation trip was to Mars. ({{c|TOS|sub={{dis1|Star-Crossed|miniseries}}|A Bright Particular Star}})
+
+The Martian [[Federation Councillor]] was among those being briefed about the [[Genesis Device]] in [[2286]]. ({{n|TNG|The Genesis Wave, Book 1}}) In [[2376]], Mars was listed as the host location of a current or past marathon. ({{ss|New Worlds, New Civilizations|The Footfalls of Tradition}})
+
+As of [[2378]], Mars' population 133.8 million. However, in the early [[2380s]], another figure gave it as in the hundreds of thousands. ({{r|ST|Star Charts}}; {{rpg|Decipher RPG|Worlds}})
+
+In [[2385]], during the [[Attack on Mars]], the colonies and [[Utopia Planitia Fleet Yards]] were destroyed, killing 92,143 and igniting the atmosphere, which was still burning by [[2399]]. ({{e|PIC|Maps and Legends}}) After Mars became habitable the planet was colonized again.  In the 32nd century Mars was part of the Federation. ({{e|STA|Kids These Days}})
+
+===Alternate timeline===
+In an [[alternate reality|alternate timeline]] in which [[Khan Noonien Singh]] won the [[Eugenics Wars]], the Khan was also the first Human to set foot on Mars. ({{n2|ST|sub=Myriad Universes|Seeds of Dissent}})
+
+===Mirror Universe===
+In one permutation of the [[mirror universe]], the [[Terran Empire]] discovered artifacts, such as buried sculptures in caves and writing laid down deep for preservation in sandstone strata, left behind by a presumed [[Martian]] civilization. These were destroyed when Mars was colonized by the Empire. ({{n|TNG|Dark Mirror}})
+
+==Geography==
+===Bodies of Water===
+*[[Lake Lyot]]
+*[[Lake Cassini]]
+*[[Mie Lake]]
+*[[Lake Huygens]]
+*[[Lake Lowell]]
+*[[Copernicus Lake]]
+*[[Lake Phillips]]
+*[[Hershel Lake]]
+*[[Mapler Lake]]
+*[[Apallinaris Lake]]
+
+===Settlements===
+*[[Ares City]]
+*[[Bradbury City]]
+*[[Bradbury Township]]
+*[[Burroughs City]]
+*{{dis|Cochrane|city}}
+*[[Cydonia]]
+*[[Endurance]]
+*[[Fort Kiley]]
+*[[Fort Lincoln]]
+*[[Gundersdotter's Dome]]
+*[[Marsbase]]
+*[[Martian Colony 3]]
+*[[New Chicago (Mars)|New Chicago]]
+*[[New Venice]]
+*[[Utopia Planitia]]
+*[[Valles Marineris]]
+*[[Wells City]]
+*[[New Clinton]]
+*[[Palyria]]
+*[[Phillipstown]]
+*[[Nova Ares]]
+*[[Burroghs City]]
+*[[Popé Pueblo]]
+*[[Robinson Township]]
+*[[Sagan Station]]
+*[[Utopia colony]]
+
+===Points of Interest===
+*[[Bradbury Spaceport]]
+*[[Endurance University]]
+*[[Mars Exploration Museum]]
+*[[McKay University]]
+*[[Morris Magtronics]]
+*[[Tech Services Academy]]
+*[[Thermal Station Alpha]]
+*[[Thermal Station Beta]]
+*[[University of Mars]]
+
+==People==
+[[File:CarlSaganstation.jpg|thumb|The [[Carl Sagan Memorial Station]] on Mars.]]
+===Notable Martians===
+*[[Lieutenant]] [[Sean Hawk]], conn officer of the {{USS|Enterprise|NCC-1701-E|-E}}.
+*[[Dr.]] [[Marat Lon]], terraformer
+*Doctor [[Sonek Pran]], history professor at [[McKay University]] and advisor to several [[Federation President]]s
+*[[Lieutenant]] [[Mira Romaine]], of the {{USS|Enterprise|NCC-1701}}
+*[[Doctor]] [[Simon Tarses]], of the {{USS|Enterprise|NCC-1701-D|-D}} and [[Deep Space 9]]
+*[[Ensign]] [[Vanessa Theriault]], of the {{USS|Sagittarius|NCC-1894}}
+*[[Chief]] [[Rupi Yee]], of the {{USS|Sugihara}}
+
+Members of [[Jean-Luc Picard]]'s family were also among the earliest Martian settlers. ({{m|TNG|Star Trek Generations}})
+
+===Other Martian Residents===
+*[[Jaresh-Inyo]], former [[President of the United Federation of Planets]] (and native of [[Grazer]]) retired to Mars after leaving office in [[2372]], and was dematerialized there following his death in [[2380]]. ({{n|ST|Articles of the Federation}})
+*[[Leah Brahms]] and [[Benjamin Sisko]] resided on Mars while stationed at Utopia Planitia.
+*[[Lieutenant]] [[Scott Fillion]] of the {{USS|Enterprise|NCC-1701-E|-E}} was from Mars and his son Jason still resided there in [[2379]]. ({{n|TNG|A Time to Heal}})
+
+==In fiction==
+In the early 20th century, [[Edgar Rice Burroughs]] wrote ''[[A Princess of Mars]]'' as the first part of his ''[[John Carter]]'' series.({{e|SNW|{{ed|Valles Marineris}}}})
+
+In the [[literature]] of the [[20th century]] [[science fiction]] series ''[[The Adventures of Captain Proton]]'', Mars was known to Earth children for its canals and sandstorms, as well as for having a race of "stone-eaters". ({{ss|ST|sub=Captain Proton: Defender of the Earth|The Planets of the Future}})
+
+In the [[year]] [[2000]], the Martian [[governor]] was found [[death|dead]] holding a mysterious note in his hand that had [[alien]] writing on it. ({{elk|The Adventures of Captain Proton|A Hero Falls}})
+
+Later that year, [[Dr.]] [[Chaotica]] raided the [[Mars Space Laboratory|Space Laboratory]] on Mars to acquire the final component of his [[mind control ray]], the [[amplitude modulator]]. Once it was in place, Chaotica fired the ray at ace [[reporter]] [[Buster Kincaid]], then ordered him to kill [[Captain Proton]]. ({{ss|VOY|sub=Star Trek: Explorer|Kill Captain Proton!}})
+
+
+==Appendices==
+===Apocrypha===
+The [[Last Unicorn RPG]] ''[[The Dominion War Sourcebook: The Fires of Armageddon]]'', published by [[Last Unicorn Games]] after they had lost their Star Trek licence, states that prior to the [[Breen]] attack on [[Earth]] in late-[[2375]], the Breen fleet attacked the [[Mars Defense Perimeter]].
+
+===Connections===
+{{Mars}}
+{{voyager planets}}
+{{saratoga planets}}
+{{Captain Proton planets}}
+
+===Appearances and references===
+====Appearances====
+* {{e|ENT|{{ed|Demons}}}}
+* {{e|ENT|{{ed|Terra Prime}}}}
+* ''[[ST]]'' performance: ''"[[Star Trek Live]]"''
+* {{e|Short Treks|Children of Mars}}
+* {{e|PIC|Maps and Legends}}
+* {{ss|VOY|sub=Star Trek: Explorer|Kill Captain Proton!}}
+
+====References====
+<references />
+* {{e|TOS|Court Martial}}
+* {{rpg|FASA RPG|Federation Ship Recognition Manual}}
+* {{e|TNG|Encounter at Farpoint}}
+* {{e|DS9|Emissary}}
+* {{m|TNG|Star Trek Generations}}
+* {{e|VOY|The 37's}}
+* {{n|TNG|Infiltrator}}
+* {{n|VOY|Mosaic}}
+* {{n|DS9|Space Camp}}
+* {{ss|ST|sub=Captain Proton: Defender of the Earth|The Planets of the Future}}
+* {{ss|New Worlds, New Civilizations|The Footfalls of Tradition}}
+* {{g|VOY|{{gd|Elite Force}}}}
+* {{n|DS9|sub=Millennium|The War of the Prophets}}
+* {{n|TOS|{{nd|Preserver}}}}
+* {{r|ST|Star Charts}}
+* {{n|TLE|Serpents Among the Ruins}}
+* {{n|TNG|A Time to Heal}}
+* {{rpg|Decipher RPG|Worlds}}
+* {{n|ST|Articles of the Federation}}
+* {{n2|ST|sub=Myriad Universes|sub2=Infinity's Prism|Seeds of Dissent}}
+* {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+* {{r|ST|Federation: The First 150 Years}}
+* {{e|PIC|{{ed|Remembrance}}}}
+* {{g|ST|Klingon Academy}}
+* {{g|ST|Infinite}}
+* {{fltCmd}}
+
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+
+[[category:planets]]
+[[category:federation worlds]]
+[[category:alpha Quadrant planets]]
+[[category:sol system]]
+[[category:fourth planets]]
+[[category:earth colonies]]
+[[category:federation colonies]]
+[[category:sector 001 planets]]
+[[category:quadrant 0 planets]]
+[[Category:Homeworlds]]

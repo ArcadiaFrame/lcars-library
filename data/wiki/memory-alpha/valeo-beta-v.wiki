@@ -1,0 +1,33 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Valeo Beta V", revision 3170056. https://memory-alpha.fandom.com/wiki/Valeo_Beta_V?oldid=3170056
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+
+{{sidebar planet
+| name            = Valeo Beta V
+| orbital         = USS Enterprise and Peregrine over Valeo Beta V.jpg
+| type            = [[Planet]]
+| class           = [[Class L|L]]
+| location        = Coordinates 2755.9753<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]
+| status          = Intact
+| datestatus      = 2259
+| surface         = Shuttles on Valeo Beta V.jpg
+}}
+{{aquote|Just like [[Andoria]]!|[[Hemmer]]|2259|All Those Who Wander}}
+'''Valeo Beta V''' was the [[fifth planets|fifth]] [[planet]] in its [[star system]]. This was a [[class L]] world outside [[Federation space]], with no traces of [[civilization]]. ({{SNW|All Those Who Wander}})
+
+==Astronomical data==
+[[File:Valeo Beta V info.png|thumb|left|Planetary data for Valeo Beta V]]
+Valeo Beta V was located at coordinates 2755.9753. Its [[rotation period|rotation]] and [[revolution period]]s were 18.9 hours and 221.4 [[solar day]]s respectively. Its [[mass]] was estimated to be 5.03912 x 10<sup>24</sup> [[kilogram]]s and its age at 4.3 billion [[solar year]]s.
+
+The surface of the planet was [[rock]]y and covered by jagged pinnacles. Conditions were [[snow]]y and frigid, with a mean [[surface temperature]] of -41 [[degree]]s [[Celsius]]. The [[atmosphere]] was composed of 61% molecular [[nitrogen]], 34% [[carbon dioxide]], 3% molecular [[oxygen]], 0.4% [[argon]], 0.3% [[nitrous oxide]], and trace amounts of [[methane]], [[carbon monoxide]], and [[neon]]. The upper atmosphere was rich in charged [[nitrate]] [[ion]]s that produced [[ionic interference]], precluding long-range [[subspace communication]]s. The planet experienced severe [[ice storm]]s that could last for hours. ({{SNW|All Those Who Wander}})
+
+==History==
+[[File:USS Peregrine on Valeo Beta V.jpg|thumb|The ''Peregrine'' derelict on Valeo Beta V]]
+In [[2259]], the {{USS|Peregrine}} made an unscheduled emergency landing on Valeo Beta V after [[Gorn]] hatched onboard. The ship sent out a [[distress signal]] prior to descent, which was cut off as it passed through the atmosphere. The surviving crew were able to lure the Gorn [[hatchling]]s outside the ship to protect the [[civilian]] passengers, but all succumbed to [[hypothermia]] or Gorn attacks in the process.
+
+[[Starfleet]] subsequently dispatched the {{USS|Enterprise|NCC-1701}} on a [[priority one]] [[mission]] to investigate the crash site and locate any survivors. As the ship was already on a priority one mission to deliver [[vidium power cell]]s to [[Deep Space Station K-7]], a [[landing party]] was sent to the planet on the [[shuttle]]s ''[[Cervantes]]'' and ''{{dis|Galileo|2259}}''. Despite losses, the team was able to neutralize the Gorn threat, rescue the lone survivor [[Oriana]], and reactivate the ''Peregrine''{{'}}s systems, allowing the ''Enterprise'' to tow it off the surface. ({{SNW|All Those Who Wander}})
+
+==External link==
+* {{mbeta}}
+
+[[Category:Planets]]

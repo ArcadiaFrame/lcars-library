@@ -1,0 +1,42 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Giotto", revision 3444142. https://memory-alpha.fandom.com/wiki/Giotto?oldid=3444142
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Giotto.jpg
+|caption       = Lieutenant Commander Giotto
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant commander]]
+|occupation    = [[Security chief]], {{USS|Enterprise|NCC-1701}}
+|status        = Active
+|datestatus    = 2267
+|actor         = [[Barry Russo]]
+}}__NOTOC__
+[[Lieutenant Commander]] '''Giotto''' was a [[male]] [[Human]] [[Starfleet]] [[officer]] who lived during the mid-[[23rd century]]. He served in the [[operations division]] aboard the {{USS|Enterprise|NCC-1701}} under [[Captain]] [[James T. Kirk]], where he served as one of the ship's [[security chief]]s in [[2267]].
+
+That year, assisting Captain Kirk and [[Commander]] [[Spock]], Giotto assembled security troops and armed them with [[type 2 phaser]]s. His detail was assigned the task of searching for a [[Horta|creature]] that had been attacking the [[colony]] on [[Janus VI]] and had killed [[Janus 50 miners|fifty-one]] [[miner]]s. 
+
+He began his search on the 23rd Level, and later met up with Kirk and Spock after they encountered and injured the [[Mother Horta]]. Kirk ordered Giotto to instruct his men to concentrate the search in their immediate sector, adding to remind the other security officers that creature was wounded.
+
+When the injured Horta was again approached by Kirk and Spock, Giotto held back the riotous colonists at the other end of the tunnel. After ordering the colonist to remain in their place, he and the other security officers were attacked by [[Ed Appel]] and the others. ({{TOS|The Devil in the Dark}})
+
+{{Enterprise security chiefs}}
+== Appendices ==
+=== Background information ===
+Giotto was played by actor [[Barry Russo]], where he was described in the script simply as "a large, muscular man." 
+
+In a common mistake made on costume insignia during [[TOS Season 1]], Giotto was referred to as "lieutenant commander," yet wore the braid of a full [[commander]].
+
+=== Apocrypha ===
+The novels ''[[Wagon Train to the Stars]]'', ''[[From History's Shadow]]'', and ''[[Purgatory's Key]]'' give him the first name "Barry". The novel ''[[A Choice of Catastrophes]]'' gives him the first name "Salvatore". The novel ''{{dis|Past Prologue|novel}}'' gives him the first name "Antonio".
+
+=== External links ===
+* {{mbeta}}
+
+[[de:Giotto]]
+[[es:Giotto]]
+[[fr:Giotto]]
+
+[[Category:Starfleet operations personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:Humans]]

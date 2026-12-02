@@ -1,0 +1,59 @@
+id: species.orion
+type: species
+title: Orion
+aliases:
+- Green Orion
+- Orion (mirror)
+- Ur'eon
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-orion
+    revision_id: 3514171
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+facts:
+- id: ma-planet
+  claim: The Orion homeworld is Pi³ Orionis system.
+  tags:
+    sources:
+    - source: source.memory-alpha-orion
+      revision_id: 3514171
+      section: infobox
+- id: ma-quadrant
+  claim: Orion space is in the Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-orion
+      revision_id: 3514171
+      section: infobox
+- id: mb-planet
+  claim: The Orion homeworld is Orion, Botchok or Kolar.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-orion
+      revision_id: 967682
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Orion: humanoid.'
+  field: /classification
+  value: humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-orion
+      revision_id: 967682
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-orion, import.memory-beta-orion (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

@@ -1,0 +1,92 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Rigel VII", revision 3527093. https://memory-alpha.fandom.com/wiki/Rigel_VII?oldid=3527093
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Rigel VII
+| orbital         = Rigel VII graphic.jpg
+| surface         = Rigel VII palace.jpg
+| scaption        = Kalar palace on Rigel VII
+| type            = [[Planet]]
+| class           = [[Class M|M]]
+| satellites      = [[Rigel VII moon 001|One moon]]<br>[[Stecora debris field]]
+| species         = [[Kalar]]
+| location        = [[Beta Quadrant]]
+| status          = Habitable
+| datestatus      = 3196
+}}
+
+{{Aquote|A single asteroid changed the course of history on this planet for thousands of years. [[Arrested culture|That's not natural development.]]|[[Christopher Pike]]|2259|Among the Lotus Eaters}}
+
+'''Rigel VII''' was the [[inhabited planets|inhabited]] [[seventh planets|seventh]] [[planet]] of its [[star system|system]]. Found in the [[Beta Quadrant]], this [[class M]] planet was the [[homeworld]] for the [[Kalar]], a [[pre-warp]] [[humanoid]] [[species]]. It was [[orbit]]ed by a [[Rigel VII moon 001|single moon]] and the [[Stecora debris field]]. The [[Rigel VII Lagrange colony]] was associated with the planet. ({{TNG-R|Inheritance}}; {{SNW|Among the Lotus Eaters}})
+
+== Astronomical data ==
+[[File:Rigel VII planetary data.jpg|thumb|left|Planetary data for Rigel VII]]
+Rigel VII was located at [[coordinates]] 2892.9222. It was several weeks' travel from the [[Vega colony]] at the maximum [[cruising speed]] of a {{class|Constitution}} [[heavy cruiser]]. ({{TOS|The Cage|The Menagerie, Part I}}; {{SNW|Among the Lotus Eaters}})
+
+Rigel VII had a [[rotation period]] of 25.1 hours and a [[revolution period]] of 329.7 [[solar day]]s. Its [[mass]] was estimated at 5.71937{{exp|24}} [[kilogram]]s and its age at 5.4 billion [[solar year]]s. The planet possessed a turbulent [[atmosphere]] composed of 81% [[nitrogen]], 18% [[oxygen]], 0.3% [[argon]], and 0.3% [[carbon dioxide]], with trace amounts of [[methane]], [[carbon monoxide]], [[neon]], and an unknown gas; it was filled with [[wind shear]], exotic [[radiation]], and heavy [[particle]]s, which blocked [[sensor]]s and complicated navigation. The mean surface temperature was 14.5 [[degree]]s [[Celsius]]. The planet hosted indigenous [[carbon-based lifeform|carbon-based]] [[animal]] and [[plant]] life, including [[tree]]s and the [[fruit of the gods]]. ({{SNW|Among the Lotus Eaters}})
+
+== History ==
+Thousands of years ago, Rigel VII was impacted by a massive [[asteroid]] from the Stecora debris field, which wiped out all life from one [[hemisphere]]. The asteroid contained unknown [[element]]s that emitted an unusual form of radiation, which prevented the planet's remaining inhabitants from forming [[explicit memory|explicit memories]]. Only those Kalar shielded from the radiation by a particular [[ore]] were able to keep their memories. ({{SNW|Among the Lotus Eaters}})
+
+[[File:Rigel VII-Holberg 917G fortress.jpg|thumb|Illusion of a fortress on Rigel VII]]
+In [[2254]], on [[stardate]] 2498.4, the {{USS|Enterprise|NCC-1701}} conducted a routine [[planetary survey]] of Rigel VII, with [[Captain]] [[Christopher Pike]] leading a [[uniform]]ed [[landing party]] to the surface. Four hours into the [[mission]], the party was [[ambush]]ed by Kalar [[warrior]]s inside an apparently abandoned [[fortress]]. Three crew members were reported [[KIA]] during the hasty retreat, including Pike's personal [[yeoman]] [[Zac Nguyen]]; seven more were injured, including [[Spock]], [[navigator]] [[José Tyler]], and a ship's [[geologist]], necessitating the ''Enterprise''{{'}}s withdrawal to [[Vega colony]] for emergency treatment. Pike later regretted his decision to enter the fortress, stating that "the [[sword]]s and the [[armor]]" should have alerted him to the possibility of a [[trap]]. ({{TOS|The Cage|The Menagerie, Part I|The Menagerie, Part II}}; {{SNW|Among the Lotus Eaters}})
+
+Following the ''Enterprise''{{'}}s visit, [[Starfleet]] scheduled [[flyby]]s to observe the planet via long-range [[photography]] once every two years. ({{SNW|Among the Lotus Eaters}})
+
+[[File:Shuttles lifting asteroid off Rigel VII.jpg|thumb|''Enterprise'' shuttles lifting an asteroid off of the surface of Rigel VII]]
+In [[2259]], the ''Enterprise'' was tasked with investigating and rectifying [[cultural contamination]] on Rigel VII, after a depiction of the [[Starfleet delta]] was discovered in a [[garden]]. Upon landing, Pike, [[Lieutenant]] [[La'An Noonien-Singh]], and [[Doctor]] [[Joseph M'Benga]] were confronted by Nguyen, now "[[High Lord]] Zacarias", who had in fact survived and enthroned himself among the Kalar by arming his followers with [[phaser rifle]]s. Though every ''Enterprise'' crew member became afflicted with memory loss, Pike was still able to subdue Nguyen while Lieutenant [[Erica Ortegas]] [[pilot]]ed the ship clear of the effect. Afterwards, Spock devised a [[shield harmonic]] to block the radiation, while Nguyen was taken into custody. Pike decided to have the asteroid towed off the surface due to the [[Arrested culture|cultural stagnation]] it had caused, permanently restoring the Kalar to their memories. ({{SNW|Among the Lotus Eaters}})
+
+There was a [[song]] called "[[Moon over Rigel VII]]". Captain [[James T. Kirk|Kirk]] proposed singing it around a [[campfire]] while taking [[shore leave]] at [[Yosemite National Park]] on [[Earth]] with Captain Spock and Doctor [[Leonard McCoy|McCoy]] in [[2287]]. ({{film|5}})
+
+In the [[24th century]], {{dis|Robert Blackman|Lieutenant}} was born on this non-[[Federation]] [[planet]]. ({{TNG|The Chase}} ''[[okudagram]]'')
+
+By [[2328]], the [[Rigel VII Lagrange colony]] was built near this planet. It was served by commercial transports. ({{TNG-R|Inheritance}} ''okudagram'')
+
+During the [[2360s]], [[Kobliad]] fugitive [[Rao Vantika]] used a [[subspace shunt]] to access and purge everything in the active memory of [[computer system]]s on Rigel VII. He later attempted the same on [[Deep Space 9]] in [[2369]]. ({{DS9|The Passenger}})
+
+[[File:Rigel VII displayed at the Replimat.jpg|thumb|150px|Advertisement for Rigel VII displayed at the Replimat]]
+In the [[2370s]], a view of the [[surface]] of Rigel VII was depicted on several [[viewscreen]]s on Deep Space 9's [[Promenade]] and [[Replimat]], advertising a visit to the "spectacular [[castle]]s of Rigel VII". ({{DS9|Whispers|The Muse|What You Leave Behind}})
+
+The {{USS|Enterprise|NCC-1701-D|-D}} once conducted a mission to Rigel VII, during which the crew believed their [[communicator]]s were compromised, leading them to develop the [[Myriad]] [[encryption codec]]. Decades later in [[2401]], after Jean-Luc Picard received a [[distress call]] from [[Beverly Crusher]] that used Myriad, he and [[William T. Riker]] recalled the incident, though Riker mistakenly remembered the planet to be [[Rigel VI]]. ({{PIC|The Next Generation}})
+
+{{Rigel system}}
+
+== Appendices ==
+=== Background information ===
+There were two Rigel systems, [[Beta Rigel]] and [[Rigel system|Rigel]], with one of them being the home system for this planet. Both of these systems were in the Beta Quadrant.
+
+Assuming it was in Beta Rigel, the home system of [[Rigel X]], Rigel VII was presumably located less then ninety lightyears from [[Earth]]. This was because the {{NX|Enterprise}} visited Rigel X before it visited [[Risa]], which in {{e|Two Days and Two Nights}} was said to be ninety light years away and the furthest Humans had ever traveled from their home.
+
+The age of this planet would seem to exclude it from being in the true Rigel system, which was millions of years old.
+
+In the ''[[Star Trek: Star Charts]]'' (p. 54; "United Federation of Planets III"), Rigel VII (Beta Orionis A VII) was a quarantined planet. The planet was a class M world. The planet was non-aligned, with its status pending the development of warp drive. The dominant species was the Kalar. There was a conjectural count of 725,000 Kalar in [[2370]]. First contact with this world was made by the ''Enterprise'' in 2254. This planet was in the Beta Quadrant, in the "true" Rigel (Beta Orionis) system.
+
+In the story outline for "The Cage" (as reprinted in ''[[The Making of Star Trek]]'', pp. 47-65), this planet's name was given as "Endrex II". (''[[The Making of Star Trek]]'', p. 51) As evidenced by the [[script]] for "The Cage", the planet's name was then changed to "Rigel 113". Before it finally became "Rigel VII", [[Harvey P. Lynn]] &ndash; a [[physicist]] from the RAND Corporation who served as an unofficial adviser on both "The Cage" and, later, the [[TOS Season 1|first season]] of {{s|TOS}} &ndash; suggested to [[Gene Roddenberry]] that he consider changing "Rigel 113" to "Vega 113", due to Rigel being "mighty far away." (''[[The Making of Star Trek]]'', p. 95)
+
+In stage directions from the first draft script of "The Cage", Rigel 113 was mentioned as having an "adobe-type terrain." The same script also remarked, "''The [[sky]] is reddish, a quarter of it dominated by a huge moon.''" In the second revised final draft of the script for "The Cage", the planet's surface was described as featuring "[[rock]]s and strange [[vegetation]]."
+
+In "The Cage" and "The Menagerie, Part II", the surface of Rigel VII (including the exterior of the Rigel fortress) was depicted with a [[matte painting]] that was created by [[Albert Whitlock]]. The same matte painting was re-used, unaltered, for [[Holberg 917G]] in the original version of {{TOS|Requiem for Methuselah}} (though it was replaced by a new [[CGI|CG]] matte painting for that episode's [[Star Trek: The Original Series#remastered|remastered]] version).
+
+[[Mark A. Altman]] appreciated the Rigel VII matte painting, commenting, "''It belongs in a [[museum]]! It's stunning!''" ("Strange New Worlds: Visualizing the Fantastic", ''[[Star Trek: The Original Series - The Roddenberry Vault]]'' special features)
+
+The live-action part of Rigel VII was filmed on location at the "Arab Village" section of [[Desilu]]'s [[40 Acres]] backlot in Culver City, California. (''[[These Are the Voyages: TOS Season One]]'', 1st ed. p. 61)
+
+[[StarTrek.com]] stated that Rigel VII was in a double planet system. {{st.com|bl=1|archivedate=20230000000000|database_article/rigel-vii}}
+
+=== Apocrypha ===
+In the short story version of "The Cage" (titled "The Menagerie" and published in ''[[Star Trek 4]]''), this planet was Rigel VIII.
+
+In the [[comics]] series ''[[Star Trek: Early Voyages]]'', the building was named the Zemtar fortress, and the Kalar warriors attacked because of their reluctance to see their homeworld join the peaceful [[Federation]].
+
+In [[Decipher]]'s ''{{dis|Star Trek Roleplaying Game|Decipher}}'', the green [[Orion]] race was from Rigel VII.
+
+=== External link ===
+* {{mbeta}}
+
+[[de:Rigel VII]]
+[[es:Rigel VII]]
+[[ja:ベータ・ライジェル7号星]]
+[[nl:Rigel VII]]
+[[pl:Rigel VII]]
+[[Category:Planets|Rigel 07]]
+[[Category:Homeworlds]]

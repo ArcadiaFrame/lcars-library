@@ -1,0 +1,44 @@
+id: source.memory-alpha-palm-leaf-of-axanar-peace-mission
+type: source
+title: 'Memory Alpha: Palm Leaf of Axanar Peace Mission'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-palm-leaf-of-axanar-peace-mission
+    revision_id: 3446964
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Palm Leaf of Axanar Peace Mission
+    url: https://memory-alpha.fandom.com/wiki/Palm_Leaf_of_Axanar_Peace_Mission
+    revision_id: 3446964
+    retrieved: '2026-12-01'
+    pageid: 25530
+    timestamp: '2026-02-23T16:53:01Z'
+    categories:
+    - Awards
+    redirects_from:
+    - Palm Leaf of Axanar
+    sections:
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Palm Leaf of Axanar Peace Mission", revision 3446964
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/palm-leaf-of-axanar-peace-mission.wiki

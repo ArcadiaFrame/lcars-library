@@ -1,0 +1,90 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Airiam", revision 983697. https://memory-beta.fandom.com/wiki/Airiam?oldid=983697
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=m}}{{characterbox
+| Species = [[Human]]
+| Gender = female
+| Died = [[2257]], [[Section 31 Headquarters]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Marital Status = widowed
+| Spouse(s) = {{dis|Stephen|23rd century}}
+| Rank = [[lieutenant commander]]
+| FinalAssign = [[spore drive]] [[operations manager|ops]], {{uSS|Discovery|NCC-1031}}
+| Insignia = {{icon|dIS sci lt cmdr insignia.png|Starfleet science lieutenant commander}}
+| Image = airiam2.jpg
+| altimage = airiam.jpg
+| Icon1 = {{iconUFP|2250s}} {{icon|dIS sci lt cmdr insignia.png|Starfleet}}
+| type = fed
+|Name=“Miriam}}
+'''Miriam''', later known as '''Airiam''', was a cybernetically enhanced [[Human]] woman serving as an [[officer]] in the [[Federation]] [[Starfleet]] in the [[23rd century]], until her [[death]] in the [[year]] [[2257]]. ({{e|DSC|Project Daedalus}})
+
+==Biography==
+At some point before she became cybernetically augmented, Miriam eloped with a man named {{dis|Stephen|23rd century}}. However, Stephen was killed when the [[shuttle]] they were traveling in crashed on their return home. In the aftermath of the accident, Miriam received cybernetic augmentations. During the process, she could only speak one word, Airiam, and this became her new name. ({{e|DSC|Project Daedalus}}; {{n|DSC|Dead Endless}})
+
+By [[2256]], she had reached the [[rank]] of [[lieutenant commander]] and been assigned to the [[starship]] {{uSS|Discovery}}. That [[year]], she served on the ship as a [[science officer]] as well as the [[spore drive]] [[operations manager]]. ({{e|DSC|Context Is for Kings}})
+
+In [[2257]], her cybernetic parts became infected by an unknown entity from [[century|centuries]] in the [[far future|future]]; any time it would assert control over her, an inverted pyramid of three red dots would flash in each eye. ({{e|DSC|Light and Shadows}})
+
+This infection led to her motor functions being compromised, as the intelligence used her as a puppet, first to interfere in the use of the spore drive, and then in an attempt to give Section 31's computer, {{dis|Control|program}}, a huge cache of information. The intelligence compelled her to upload the 100,000 years of information that the entity dubbed "sphere" had collected on artificial intelligence, in an attempt to give Control full sentience and, as believed by the crew of the ''Discovery'', fulfill the vision [[Spock]] was shown by the Red Angel.
+
+She was able to upload 25% of the data before [[Michael Burnham]] and [[Nhan]] intervened. Burnham was able to lock Airiam in an airlock in the course of the fight. After an attempt by Burnham to save Airiam by deleting the data Airiam had uploaded failed, she—briefly regaining control and demanding that they kill her before the enemy regains their foothold—was ejected into space by [[Nhan]]. She subsequently froze due to exposure, causing her systems to shut down. 
+
+Prior to her away mission to the Section 31 base and subsequent death, she uploaded the majority of her personal memories to ''Discovery''{{'}}s database. ({{e|DSC|Project Daedalus}})
+
+===Legacy===
+By [[3195]], she would be listed as one of the luminaries of [[Starfleet Academy]] on the {{USS|Athena}}'s [[USS Athena commemoration wall|commemoration wall]]. ({{e|SA|Kids These Days}})
+
+==Appendices==
+===Connections===
+{{discovery personnel}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+;[[2256]]
+:* {{e|DSC|Context Is for Kings}} {{1st}}
+:* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}}
+:* {{e|DSC|Choose Your Pain}}
+:* {{e|DSC|{{ed|Lethe}}}}
+:* {{e|DSC|Magic to Make the Sanest Man Go Mad}}
+;[[2257]]
+:* {{e|DSC|Si Vis Pacem, Para Bellum}}
+:* {{e|DSC|Into the Forest I Go}}
+:* {{e|DSC|Despite Yourself}}
+:* {{e|DSC|What's Past Is Prologue}}
+:* {{e|DSC|The War Without, The War Within}}
+:* {{e|DSC|Will You Take My Hand?}}
+:* {{e|DSC|Brother}}
+:* {{e|DSC|{{ed|New Eden}}}}
+:* {{e|DSC|Point of Light}}
+:* {{e|DSC|An Obol for Charon}}
+:* {{e|DSC|Saints of Imperfection}}
+:* {{e|DSC|The Sound of Thunder}}
+:* {{e|DSC|Light and Shadows}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|Project Daedalus}}
+:* {{e|DSC|The Red Angel}}
+;[[2258]]
+:* {{e|DSC|{{A|Such Sweet Sorrow, Part 2|Such Sweet Sorrow, Part 2}}}}
+}}
+
+===External link===
+* {{memoryalpha}}
+* {{sttimelineswiki}}
+
+{{good}}
+
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:cyborgs]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet commanders]]
+[[category:starfleet lieutenants]]
+[[category:starfleet operations personnel]]
+[[category:starfleet science officers]]
+[[category:starfleet sciences personnel]]
+[[category:uSS Discovery personnel]]
+[[category:starfleet Medal of Honor recipients]]
+[[category:starfleet casualties]]
+[[category:2257 deaths]]

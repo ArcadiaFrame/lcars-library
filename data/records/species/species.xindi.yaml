@@ -1,0 +1,42 @@
+id: species.xindi
+type: species
+title: Xindi
+aliases:
+- Zindi
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-xindi
+    revision_id: 3528612
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data: {}
+facts:
+- id: mb-planet
+  claim: The Xindi homeworld is Xindus.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-xindi
+      revision_id: 815349
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Xindi: Aquatic non-humanoid, Humanoid, Reptilian humanoid, Insectoid humanoid, Avian non-humanoid(extinct).'
+  field: /classification
+  value: Aquatic non-humanoid, Humanoid, Reptilian humanoid, Insectoid humanoid, Avian non-humanoid(extinct)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-xindi
+      revision_id: 815349
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-xindi, import.memory-beta-xindi (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

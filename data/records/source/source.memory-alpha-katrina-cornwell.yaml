@@ -1,0 +1,75 @@
+id: source.memory-alpha-katrina-cornwell
+type: source
+title: 'Memory Alpha: Katrina Cornwell'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-katrina-cornwell
+    revision_id: 3477501
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Katrina Cornwell
+    url: https://memory-alpha.fandom.com/wiki/Katrina_Cornwell
+    revision_id: 3477501
+    retrieved: '2026-12-01'
+    pageid: 227874
+    timestamp: '2026-06-09T06:38:58Z'
+    categories:
+    - Humans
+    - Starfleet flag officers
+    - Starfleet personnel (23rd century)
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Vice Admiral
+        occupation: Flag officer
+        status: Deceased
+        datestatus: '2258'
+        died: 2258, USS Enterprise (NCC-1701)
+        actor: Jayne Brook
+    sections:
+    - History
+    - Federation-Klingon War
+    - Ordering Lorca to Corvan II
+    - Strategy meeting
+    - Visiting Discovery
+    - Capture on Cancri IV
+    - Prisoner of war
+    - Attempted escape with L'Rell
+    - Rescue
+    - Discoverys return
+    - Post-war
+    - The red bursts
+    - Death
+    - Legacy
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Katrina Cornwell", revision 3477501
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/katrina-cornwell.wiki

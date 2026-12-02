@@ -1,0 +1,66 @@
+id: source.memory-beta-stonn
+type: source
+title: 'Memory Beta: Stonn'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-stonn
+    revision_id: 974055
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Stonn
+    url: https://memory-beta.fandom.com/wiki/Stonn
+    revision_id: 974055
+    retrieved: '2026-12-01'
+    pageid: 16977
+    timestamp: '2026-08-08T03:01:26Z'
+    categories:
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: Characterbox
+      fields:
+        type: vul
+        career: 'no'
+        character name: Stonn
+        name: Stonn
+        species: Vulcan
+        gender: Male
+        birthplace: Vulcan
+        born: 23rd century
+        marital status: Married
+        spouse(s): T'Pring; Sepora
+        children: T'Ariis
+        insignia: 140px|
+    sections:
+    - Alternate timeline
+    - See Also
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Stonn", revision 974055
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/stonn.wiki

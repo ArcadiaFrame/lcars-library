@@ -1,22 +1,33 @@
 id: source.memory-alpha-where-no-man-has-gone-before
 type: source
-title: "Memory Alpha: Where No Man Has Gone Before"
+title: 'Memory Alpha: Where No Man Has Gone Before'
 tags:
   status: canon
-  sources: [{ source: source.memory-alpha-where-no-man-has-gone-before }]
-  continuity: [prime]
+  sources:
+  - source: source.memory-alpha-where-no-man-has-gone-before
+  continuity:
+  - prime
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   kind: wiki-page
   wiki:
     site: memory-alpha
-    page: "Where No Man Has Gone Before"
-    url: "https://memory-alpha.fandom.com/wiki/Where_No_Man_Has_Gone_Before"
-    revision_id: null   # filled by the Phase 3 importer
+    page: Where No Man Has Gone Before
+    url: https://memory-alpha.fandom.com/wiki/Where_No_Man_Has_Gone_Before
+    revision_id: null
   licence:
-    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
-    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Where No Man Has Gone Before\""
-    verified: false
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Where No Man Has Gone Before"
   handling: attribution-required
   default_status: canon

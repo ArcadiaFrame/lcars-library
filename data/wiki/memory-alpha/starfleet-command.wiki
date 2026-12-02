@@ -1,0 +1,265 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet Command", revision 3514007. https://memory-alpha.fandom.com/wiki/Starfleet_Command?oldid=3514007
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{Sidebar organization
+|name         = Starfleet Command
+|image        = Starfleet Command insignia, 2400.svg
+|caption      = The Insignia of Starfleet Command (2390s)
+|format       =
+|founded      = c. [[2130s]] or [[2140s]]
+|dissolved    =
+|headquarters = [[Starfleet Headquarters]]
+|location     =
+|affiliation  = [[United Earth]] [[Starfleet]]<br>{{Federation}} Starfleet
+|founder      = [[United Earth]]
+|members      =
+|mission      =
+|status       = Active {{small|''([[33rd century]], [[prime reality]])''}}<br>Active
+|datestatus   = [[2263]], {{NIR}}
+|image2       =
+|caption2     =
+}}
+{{mirror disambiguation}}
+{{disambiguation|the computer game|Star Trek: Starfleet Command}}
+
+'''Starfleet Command''', '''Space Central''', '''Space Command''' or '''Spacefleet Command''', was the operating authority of [[Starfleet]], the exploratory, scientific, and military department of [[United Earth]] before being integrated into the [[United Federation of Planets]] in [[2161]]. The organization's primary management center was located at [[Starfleet Headquarters]] in [[San Francisco]], [[Earth]] until the 31st Century. ({{film|4}}; {{DS9|Homefront|Paradise Lost}}; {{VOY|Endgame}}; {{DIS|People of Earth}})
+
+== History ==
+Constructed at the site of {{W|Fort Baker}} in the [[Marin]] {{W|Marin Headlands|Headlands}}, immediately adjacent to Horseshoe Bay, 
+
+During the [[22nd century]] and through the [[23rd century]], Starfleet Command was under the jurisdiction of the [[UESPA]], notably during [[Captain]] [[James T. Kirk]]'s era.
+
+=== Pre-Federation ===
+[[File:Starfleet logo, 22nd century.svg|200px|right]]
+
+In [[2151]], {{EnterpriseNX}} Captain [[Jonathan Archer]] met with [[Admiral]] [[Maxwell Forrest]], Admiral [[Daniel Leonard]], [[Commander]] {{dis|Williams|Commander}}, and other [[Human]] and [[Vulcan]] officials at Starfleet Command to decide how to proceed with delivering the wounded [[Klingon]] [[Klaang]] back to [[Qo'noS]]. ({{ENT|Broken Bow}})
+
+In [[2152]], Archer was forced to return to Starfleet Command in order to decide how to proceed after ''Enterprise'' apparently destroyed the [[Paraagan II]] [[mining]] [[colony]]. ({{ENT|Shockwave}})
+
+That same year, [[Malcolm Reed]], under the influence of mind-altering [[radiation]] from a [[trinary star system]], threatened to go to Starfleet Command if he could not get Captain Archer interested in approving his [[tactical alert]] protocol and other recommended changes to security procedures. ({{ENT|Singularity}})
+
+In {{dis|March|month}} [[2153]], Forrest and Williams used Starfleet Command to coordinate the response to the crisis caused by re-activated [[Borg drone]]s. ({{ENT|Regeneration}})
+
+Later that [[month]], ''Enterprise'' was recalled after the [[Xindi]] attack on Earth, and Archer went to Starfleet Command to discuss the attack, plan a response, and gain clearance to [[search for the Xindi weapon]]. ({{ENT|The Expanse}})
+
+After destroying the [[Xindi weapon]] in [[February]] [[2154]], Archer was debriefed by Forrest, [[Soval]], and Williams about his actions in the [[Delphic Expanse]] at Starfleet Command. ({{ENT|Home}})
+
+During [[shore leave]] later that [[year]], Archer visited Starfleet Command again. ({{ENT|Affliction}})
+
+Starfleet Command also housed a [[prison]] facility in the 22nd century. [[Arik Soong]] was incarcerated here for stealing [[Augment]] [[embryo]]s from [[Cold Station 12]]. ({{ENT|Borderland}})
+
+Starfleet Command was also host to the conference [[Nathan Samuels]] conducted to form the [[Coalition of Planets]]. The [[xenophobia|xenophobic]] organization [[Terra Prime]] planned to destroy the complex with a blast from the hijacked [[verteron array]] on [[Mars]]. The leader of Terra Prime, [[John Frederick Paxton]], managed to fire the array after Archer, [[Malcolm Reed]], [[Travis Mayweather]], and [[Phlox]] launched a raid. However, thanks to sabotage by ''Enterprise'' [[chief engineer]] [[Charles Tucker III]], the blast was redirected into [[San Francisco Bay]]. After the crisis passed, the conference resumed. ({{ENT|Demons|Terra Prime}})
+{{bginfo|After the signing of the [[Federation Charter]] in 2161, it could be assumed that the United Earth Starfleet Command was either dissolved, absorbed into, or became the Federation incarnation of Starfleet Command that regulated the Federation Starfleet.}}
+
+<gallery>
+File:Starfleet Command UESPA insignia, 2155.svg|[[United Earth Space Probe Agency]] emblem
+File:Starfleet headquarters 2150s.jpg|Starfleet Command of the Starfleet in the 2150s
+File:Starfleet Command grounds.jpg|Starfleet Command seen from orbit
+</gallery>
+
+=== Federation ===
+Starfleet Command was overseen by the [[Federation Council]] and run by a [[chief of staff]], a position held by Admiral Jonathan Archer in the late-22nd century.
+
+Besides the fleet, Starfleet Command also oversaw the various other branches of Starfleet.
+
+Because of the [[time]] delays involved in many [[subspace communication]]s, Starfleet Command also included a network of administrative and support [[outpost]]s known as [[starbase]]s throughout the Federation. Starfleet's [[starship]]s operated out of these starbases under the supervision of various admirals, the [[senior officer]]s of the fleet.
+
+In [[2286]], Starfleet Command, along with the rest of Earth, was threatened by the [[Whale Probe]] until Admiral Kirk and the [[crew]] of the late starship {{USS|Enterprise|NCC-1701}} stole a [[Klingon Bird-of-Prey]], which was renamed {{HMS|Bounty}} by Doctor [[Leonard McCoy]]. Kirk and his crew brought aboard a pair of [[Humpback whale]]s called [[George and Gracie]]. These whales were the prized attraction of the [[Cetacean Institute]] in [[Sausalito]], [[California]]. Also brought aboard was [[marine biologist]] [[Gillian Taylor]], an employee of the institute in [[1986]]. Kirk brought his new passengers back to 2286, at which point the whales communicated with the probe; it presumably returned to its place of origin.
+
+[[File:Starfleet command, 2364.jpg|thumb|Starfleet Command under the influence of neural parasites in 2364]]
+By [[2364]], Starfleet Command had been infiltrated by [[parasitic being]] [[alien]]s, who had physically taken control of the bodies of several high-ranking Starfleet officials, including Admirals [[Gregory Quinn]], {{dis|Aaron|Admiral}}, and [[Savar]]. The parasitic mother creature resided in the body of [[Lieutenant Commander]] [[Dexter Remmick]]. The aliens were prevented from taking over Starfleet Command by Captain [[Jean-Luc Picard]] and Commander [[William T. Riker]] of the {{USS|Enterprise|NCC-1701-D|-D}}, who, by destroying the mother creature, killed all alien parasites on the [[planet]]. ({{TNG|Conspiracy}})
+
+In [[2369]], while under the [[Telepathy|telepathic]] influence of a [[Saltah'na energy sphere]], [[Kira Nerys]] suggested that [[Jadzia Dax]] might talk to Starfleet Command about [[Benjamin Sisko]]'s handling of a [[Valerian transport]] docked at [[Deep Space 9]] which Kira believed was transporting weapons-grade [[dolamide]]. ({{DS9|Dramatis Personae}})
+
+[[File:Starfleet Command signage logo, 2365.svg|thumb|left|Insignia used on starships and starbases in the mid-24th century]]
+In late [[2373]], Starfleet Command made a decision that would change the Federation forever. They agreed with [[Benjamin Sisko]] that no more [[Dominion]] ships could be allowed into the [[Alpha Quadrant]]. The mining of the [[Bajoran wormhole]] became the catalyst of the [[Dominion War]]. ({{DS9|Call to Arms}})
+
+In [[2374]], Starfleet Command approved of Sisko's radical plan to bring the [[Romulan Star Empire]] into the Dominion War. ({{DS9|In the Pale Moonlight}})
+
+Later that year, Starfleet Command honored Captain Sisko with the [[Christopher Pike Medal of Valor]] for his planning and successful operation [[Operation Return|retaking]] Deep Space 9. ({{DS9|Tears of the Prophets}})
+
+After Captain Sisko contacted Starfleet Command about [[Section 31]], Starfleet Command did not acknowledge its existence, but did not deny it, either. Sisko was informed by Starfleet Command that they would look into it. The Starfleet Command investigation into Section 31 was later shelved. ({{DS9|Inquisition|Inter Arma Enim Silent Leges}})
+
+The order to [[quarantine]] a ship or station came from Starfleet Command. ({{TNG|Unnatural Selection}})
+
+Due to the possibility of further threat from the Burn, both Starfleet and the Federation left Earth where they had been stationed for centuries. By the [[32nd century]], Starfleet Command, and the Federation government, resided on a space station located in the Alpha Quadrant. ({{DIS|People of Earth|Die Trying|Scavengers}})
+
+''In the {{NIR}}, Starfleet Command included an [[Office of Special Plans]].'' ({{film|12}})
+
+{{bginfo|Starfleet Command was named by [[Gene L. Coon]]. ({{AT|Despite Yourself}}) The terms "Starfleet" and "Starfleet Command" were first used in {{TOS|Court Martial}}. Prior to this, in terms of air date, those names debuted in {{e|The Menagerie, Part I}}, though the terms "Star Service" and "Spacefleet Command" were later used in {{e|The Conscience of the King}} and {{e|The Squire of Gothos}} respectively, prior to the initial airing of "Court Martial". Another early variant of the organization's name was "Space Central" in {{e|Miri}}, which preceded all those episodes in both airing and production order. In the final draft [[script]] of "Court Martial", the organization was instead named "Galactic Command".}}
+
+== Starfleet Command insignia ==
+<gallery>
+Starfleet logo, variant.svg
+Starfleet Command logo, 22nd century.svg
+Starfleet logo, 22nd century.svg
+Starfleet Command UESPA insignia, 2155.svg
+Starfleet Command insignia, 2256.svg
+Starfleet Command insignia, 2259.svg
+Starfleet Command insignia, 2261.svg
+United Federation of Planets_Star Fleet Command logo 2270s.svg
+Starfleet Command signage logo, 2285.svg
+United Federation of Planets Starfleet Command logo, 2287.svg
+Starfleet Command signage logo, 2365.svg
+United Federation of Planets Starfleet Command logo, 2364.svg
+United Federation of Planets Starfleet Command logo, 2365.svg
+Starfleet Command logo, 2372.svg
+Starfleet Command logo, 2376.svg
+Starfleet Command insignia variant, 2384.svg
+Starfleet Command insignia, 2384.svg
+Starfleet Command insignia, 2385.svg
+Starfleet Command insignia at Starfleet Academy, 2400.svg
+Starfleet Command insignia, 2400.svg
+Starfleet Command signage logo, 3190.svg
+</gallery>
+
+== Personnel ==
+=== 22nd century ===
+* [[R. Berman]] ({{EnterpriseNX}} and {{ColumbiaNX}} dedication plaque personnel)
+* [[A. Bormanis]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* {{dis|B. Braga|22nd century}} (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* [[M. Coto]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[F. Decker]] (''Enterprise'' (NX-01), dedication plaque personnel)
+* {{dis|J.P. Farrell|22nd century}} (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* {{dis|M. Howard|flight director}} (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* [[A. Jacque-Metton]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* [[M. Jacque-Metton]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* [[P. Lauritson]] (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* [[T. Matalas]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[D. Mirabello]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[S. Rissmiller]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[D. Rooney]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[D. Rossi]] (''Columbia'' (NX-02) dedication plaque personnel)
+* [[A. Stella]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* [[P. Strong]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* [[M. Sussman]] (''Enterprise'' (NX-01) dedication plaque personnel)
+* [[D. Velazquez]] (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* [[S. Welke]] (''Enterprise'' (NX-01) and ''Columbia'' (NX-02) dedication plaque personnel)
+* [[B. Yacobian]] (''Columbia'' (NX-02) dedication plaque personnel)
+
+=== 23rd century ===
+* [[J. Alexander]] ({{USS|Shenzhou}} and {{USS|Discovery}} dedication plaque personnel)
+* [[C. Audrey]] ({{USS|Enterprise|NCC-1701}} dedication plaque personnel)
+* [[A. Baiers]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[J. Beattie]] (USS ''Enterprise'' dedication plaque personnel)
+* [[G. Berg]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[Rick K. Berman]] ({{USS|Enterprise|NCC-1701-B|-B}} dedication plaque personnel)
+* [[K. Beyer]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* [[S. Cochran]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[A. Coleite]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[A. Colville]] (USS ''Enterprise'' dedication plaque personnel)
+* [[J. Duff]] (USS ''Enterprise'' dedication plaque personnel)
+* [[D. Dworkin]] (USS ''Enterprise'' dedication plaque personnel)
+* [[C. Fisher]] (USS ''Enterprise'' dedication plaque personnel)
+* [[B. Fuller]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[A. Goldsman]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[A. Harberts]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[J. Haufler]] (USS ''Enterprise'' dedication plaque personnel)
+* [[R. Johnson]] (USS ''Enterprise'' dedication plaque personnel)
+* [[H. Kadin]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* [[B. Kim]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[B.Y. Kim]] (USS ''Enterprise'' dedication plaque personnel)
+* [[A. Kurtzman]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* {{dis|Peter Lauritson|23rd century}} (USS ''Enterprise''-B dedication plaque personnel)
+* [[E. Lippoldt]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* [[J. Lumet]] (USS ''Enterprise'' dedication plaque personnel)
+* [[A. McElroy]] (USS ''Enterprise'' dedication plaque personnel)
+* [[J. Menosky]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[N. Meyer]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[H. Alonso Meyers]] (USS ''Enterprise'' dedication plaque personnel)
+* [[O. Osunsanmi]] (USS ''Enterprise'' dedication plaque personnel)
+* [[M. Paradise]] (USS ''Enterprise'' dedication plaque personnel)
+* [[K. Powers]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[T. Pretak]] (USS ''Enterprise'' dedication plaque personnel)
+* [[A. Raffaghello]] (USS ''Enterprise'' dedication plaque personnel)
+* {{dis|G. Roddenberry|23rd century}} (USS ''Enterprise''-B dedication plaque personnel)
+* [[E. Sampson]] (USS ''Enterprise'' dedication plaque personnel)
+* [[F. Siracusa]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* [[T. Sullivan]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* [[C. Sweeny]] (USS ''Shenzhou'' and USS ''Discovery'' dedication plaque personnel)
+* [[J. Swope]] (USS ''Enterprise'' dedication plaque personnel)
+* [[J. Weber]] (USS ''Shenzhou'', USS ''Enterprise'', and USS ''Discovery'' dedication plaque personnel)
+* {{dis|Bernie Williams|Starfleet}} (USS ''Enterprise''-B dedication plaque personnel)
+
+=== 24th century ===
+* [[Ahn-Ahn]] ([[Facilities]])
+* {{dis|Ira Steven Behr|Starfleet}} ({{USS|Defiant|2370}}, {{USS|Valiant|NCC-74210}}, and {{USS|Sao Paulo}} dedication plaque personnel)
+* {{dis|Hans Beimler|Starfleet}} (USS ''Valiant'' dedication plaque personnel)
+* {{dis|Rick Berman|Admiral}} ({{USS|Enterprise|NCC-1701-D|-D}}, USS ''Defiant'', {{USS|Voyager}}, {{USS|Enterprise|NCC-1701-E|-E}}, USS ''Valiant'', {{USS|Prometheus|Prometheus class}}, USS ''Sao Paulo'', and {{USS|Pasteur}} dedication plaque personnel)
+* {{dis|Ken Biller|Starfleet}} (USS ''Prometheus'' dedication plaque personnel)
+* {{dis|Brannon Braga|Captain}} (USS ''Voyager'', USS ''Enterprise''-E, and USS ''Prometheus'' dedication plaque personnel)
+* [[Daneeka]] (Facilities)
+* {{dis|René Echevarria|Starfleet}} (USS ''Defiant'', USS ''Valiant'', and USS ''Sao Paulo'' dedication plaque personnel)
+* {{dis|J.P. Farrell|Commander}} (USS ''Prometheus'' dedication plaque personnel)
+* {{dis|Jerry Fleck|Captain}} (USS ''Enterprise''-E dedication plaque personnel)
+* {{dis|Jonathan Frakes|Starfleet}} (USS ''Enterprise''-E dedication plaque personnel)
+* {{dis|Marty Hornstein|Starfleet}} (USS ''Enterprise''-E dedication plaque personnel)
+* {{dis|Merri Howard|Admiral}} (USS ''Voyager'', USS ''Prometheus'', and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|Robert H. Justman|Admiral}} (USS ''Enterprise''-D dedication plaque personnel)
+* Peter Lauritson (USS ''Enterprise''-D, USS ''Defiant'', USS ''Voyager'', USS ''Valiant'', USS ''Prometheus'', USS ''Sao Paulo'', and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|David Livingston|Admiral}} (USS ''Enterprise''-D, USS ''Defiant'', USS ''Enterprise''-E, USS ''Sao Paulo'', and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|Joe Menosky|Starfleet}} (USS ''Prometheus'' dedication plaque personnel)
+* {{dis|Ronald D. Moore|Vice Admiral}} (USS ''Defiant'', USS ''Enterprise''-E, USS ''Valiant'', and USS ''Sao Paulo'' dedication plaque personnel) dedication plaque personnel)
+* {{dis|Wendy Neuss|Captain}} (USS ''Voyager'' dedication plaque personnel)
+* {{dis|Steve Oster|Starfleet}} (USS ''Defiant'', USS ''Valiant'', and USS ''Sao Paulo'' dedication plaque personnel)
+* {{dis|Michael Piller|Admiral}} (USS ''Enterprise''-D, USS ''Defiant'', USS ''Voyager'', USS ''Valiant'', USS ''Sao Paulo'', and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|Gene Roddenberry|Admiral}} (USS ''Enterprise''-D and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|David Rossi|Starfleet}} (USS ''Enterprise''-E dedication plaque personnel)
+* [[R. Roto]] (Facilities)
+* {{dis|Susan Sackett|Admiral}} (USS ''Enterprise''-D dedication plaque personnel)
+* {{dis|Debbie Schwab|Starfleet}} (USS ''Enterprise''-E dedication plaque personnel)
+* {{dis|Jeri Taylor|Admiral}} (USS ''Voyager'', USS ''Prometheus'', and USS ''Pasteur'' dedication plaque personnel)
+* {{dis|Brad Yacobian|Admiral}} (USS ''Pasteur'' dedication plaque personnel)
+
+=== 25th century ===
+* {{dis|Doug Aarniokoski|Starfleet}} ({{USS|Stargazer|NCC-82893}} dedication plaque personnel)
+* {{dis|Cindy Appel|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Aaron Baiers|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Kirsten Beyer|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Michael Chabon|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Nicole Falsetti|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Akiva Goldsman|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Grace Gregory|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Heather Kadin|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Alex Kurtzman|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Jane Maggs|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Dylan Massin|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Terry Matalas|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Chris Monfette|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+* {{dis|Matt Okumura|Starfleet}} (USS ''Stargazer'' dedication plaque personnel)
+
+=== 32nd century ===
+* [[M. Butt]] ({{USS|Athena}} dedication plaque personnel)
+* [[M. Colucci]] (USS ''Athena'' dedication plaque personnel)
+* [[G. Davies]] (USS ''Athena'' dedication plaque personnel)
+* [[G. Decker]] (USS ''Athena'' dedication plaque personnel)
+* [[P. Higgins]] (USS ''Athena'' dedication plaque personnel)
+* [[S. Howes]] (USS ''Athena'' dedication plaque personnel)
+* [[P. Jefferson]] (USS ''Athena'' dedication plaque personnel)
+* [[M. Karpf]] (USS ''Athena'' dedication plaque personnel)
+* [[B. Lariani]] (USS ''Athena'' dedication plaque personnel)
+* [[A. Lindell]] (USS ''Athena'' dedication plaque personnel)
+* [[B. McCabe]] (USS ''Athena'' dedication plaque personnel)
+* [[K. McCullagh]] (USS ''Athena'' dedication plaque personnel)
+* [[R. McStay]] (USS ''Athena'' dedication plaque personnel)
+* [[A. Rodgers]] (USS ''Athena'' dedication plaque personnel)
+* [[G. Salema]] (USS ''Athena'' dedication plaque personnel)
+
+== Appendices ==
+=== Background information ===
+The ''[[Star Trek Sticker Book]]'' (p. 10) indicates that the {{s|DS9}}-era "Starfleet Command seal" first appeared in {{DS9|Homefront}}, thought its actual first appearance on screen appears to be on a flag in {{DS9|Rules of Engagement}}. {{eas|inconsistencies/sf_command_emblem.htm}}
+
+A similar insignia for {{s|DIS}} was introduced on [[Michael Burnham]]'s [[environmental suit]] in {{DIS|The Vulcan Hello}}.
+
+Another design used for {{s|PIC}} was introduced in {{PIC|Remembrance}} set in [[2399]], and was later used in {{PIC|The End is the Beginning}} set earlier in [[2385]].
+
+=== External link ===
+* {{mbeta}}
+
+[[de:Sternenflottenkommando]]
+[[fr:Starfleet Command]]
+[[ja:宇宙艦隊司令部]]
+[[nl:Starfleet commando]]
+[[Category:United Earth Starfleet agencies|Command]]
+[[Category:Federation Starfleet agencies|Command]]

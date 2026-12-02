@@ -1,0 +1,146 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Terran Empire", revision 968182. https://memory-beta.fandom.com/wiki/Terran_Empire?oldid=968182
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+{{state
+| type = mir
+| emblem image = terran Empire Logo.svg
+| species = {{mu|Terran}}
+| location = [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s
+| capital = [[Okinawa]], {{mu|Earth}} / [[San Francisco]], {{mu|Earth}} ([[2250s]])
+| big city = [[San Francisco]], {{mu|Earth}}
+| sovereignty = [[Earth]]'s pre-[[warp]] era to [[2293]]
+| government = Absolute Monarchy
+| legislature = [[Imperial Senate of the Terran Empire|Imperial Senate]]
+| seat of government = Imperial Palace
+| head of state = [[Emperor of the Terran Empire|Emperor]] {{mu|Spock}} ([[2277]]-[[2293]])
+| head of government = [[Emperor of the Terran Empire|Emperor]] {{mu|Spock}} ([[2277]]-[[2293]])
+| population = Trillions
+| currency = Imperial credit
+| language = [[English]]
+| flag = flag of the Terran Empire.svg
+| military = [[Imperial Starfleet]]
+| holiday = Imperial Day
+}}
+In the [[mirror universe]], the '''Terran Empire''' is a militaristic [[Human]]-dominated governmental authority controlling {{mu|Earth}} and surrounding [[space]] through the use of the powerful [[Imperial Starfleet]]. It was one of the dominant powers in the [[Alpha Quadrant]] during the [[22nd century|22nd]] and most of the [[23rd century|23rd centuries]] until [[2293]], at which time it was dissolved and replaced with the [[Terran Republic]], which was overthrown and conquered by the [[Klingon-Cardassian Alliance]] in [[2295]]. In several [[alternate timeline]]s, the Terran Empire continued to exist as a dominant power well into the 24th century. In at least one of these, it had conquered the [[Klingon Alliance|Klingon Empire]] by the [[2360s]].
+
+==History==
+:''References from sources such as ''[[Star Trek: Coda]]'' establish that the various depictions of the [[mirror universe]] may not take place in concurrent [[timeline]]s, meaning there could be a number of divergent [[alternate reality]] versions of this topic that do not share the same continuity. The references below this note are separated into subsections to minimize confusion regarding the divergences.''
+
+===Origins===
+:''There are at least three accounts of the origin of the Terran Empire, the mostly recent, in production terms, also being the canon account.''
+On [[April|April 5]], [[2063]], the {{mu|Terran}} {{mu|Zefram Cochrane}} conducted his first warp flight, attracting the attention of the Vulcans. Upon landing on Earth and making [[first contact]] Cochrane shot the first Vulcan to exit the ship, allowing his fellow Terrans to board the alien ship and steal the Vulcans' technology; providing the Humans rapid technological advancement leading the early expansion of the Empire. ({{e|ENT|In a Mirror, Darkly}})
+
+===22nd century===
+As of the [[22nd century]], the Empire had existed for hundreds of years, and had begun its expansion into outer space in [[2063]], when a {{mu|Vulcan}} [[starship]] detected the [[warp drive]] signature of {{mu|Zefram Cochrane}}'s warp ship. When the Vulcans landed, their leader was shot by Cochrane, the ship ransacked for its [[technology]] and its remaining crew tortured for technological information. By [[2155]], the Empire, armed with its newly acquired Vulcan technology, went on to conquer not only the Vulcans themselves, but the [[Andorian]]s, [[Tellarite]]s, [[Denobulan]]s and [[Orion]]s as well. The Empire also committed attacks on the [[Xindi]] and [[Klingon]]s during its aggressive initial expansion. 
+
+This rapid expansion eventually proved to be detrimental to the young empire. With its martial resources spreading ever thinner, the Empire was in increasing danger of collapse due to a growing rebellion of its subjugated races. Contrary to Imperial propaganda at the time, the Empire had suffered a series of critical losses, including a major defeat at [[Tau Ceti]], where the Imperial Starfleet lost twelve ships.
+
+In [[2155]], the Empire's fortunes changed with the appearance of the counterpart [[universe]]'s {{uSS|Defiant|NCC-1764}} into their own universe. [[Commander]] {{mu|Jonathan Archer}}, aboard the Terran [[flagship]] {{iSS|Enterprise|NX-01| (NX-01)}}, mutinied against [[Captain]] [[Maximilian Forrest]] and took the ship to the [[Vintaak system]] where the ''Defiant'' was being held by [[Tholian]]s. Though ''Enterprise'' was destroyed in the process, Archer's team managed to wrest the vessel from the Tholians; who had lured ''Defiant'' from not only another universe but also over a century into the past. Archer and the survivors of the ''Enterprise'' regrouped with the assault fleet but found only the {{iSS|Avenger|NX-09}} remaining, under heavy attack from a rebel fleet. Using the advanced ''Defiant'' weaponry, Archer defeated the rebels, and afterwards had the ''Avenger'' commander, [[Admiral]] [[Logan Black]], vaporized. Archer planned to use his two ships to become [[Emperor of the Terran Empire|emperor]] himself. The [[alien]]s on board ''Avenger'' took control of the ship and attempted to destroy the ''Defiant'', though they were unsuccessful and ''Avenger'' was destroyed. Archer was later murdered by {{mu|Hoshi Sato}} who took the ''Defiant'' for herself and used it to destroy {{mu|Starfleet Headquarters}} and take the Imperial throne. ({{e|ENT|In a Mirror, Darkly}})
+
+Sato consolidated her power by marrying {{mu|Thy'lek Shran}} of the [[Andorian Imperial Guard]]. She allowed her new husband to appoint Andorians to high-[[rank]]ing positions in the Admiralty, intending to ensure the obedience of the remnants of [[Andoria]]'s military forces. Sato had also intended to order the creation of a [[binary clone]] from [[General]] Shran's [[DNA]] and her own, hoping that a [[Terran]]-[[Andorian]] hybrid Emperor would further strengthen the ties of the two worlds.
+
+However, Shran went on to betray Sato by luring the ''Defiant'' away from {{mu|Earth}}, leaving it to be attacked by the Rebels and sending Sato into exile. As non-Terrans were forbidden to rise to the throne of Emperor, Shran appointed himself "Lord Protector of the Realm", ''de facto'' leader of the Empire; until he and now-exiled Empress' "heir" was of age to rule. Shran then planned to use the Empire's military might to destroy Andoria's rivals and promote his home world to rulers of the empire.
+
+On route to her exile on [[Deneva]] Sato was captured by the Rebels who put her on trial for the crimes of the Empire. An impassioned speech to {{mu|T'Pol}} by Sato convinced her to abandon the [[Anti-Terran Rebellion|Rebellion]] and help her escape, in return the Vulcans would become equal partners with Terrans in the Empire. This, and the timely arrival of an Imperial assault fleet lead by the ''Defiant'' allowed Sato to regain her position and have Shran executed. Sato became the first of a dynasty which ruled until it was overthrown by {{mu|Spock}} in [[2277]]. ({{n|ENT|Age of the Empress}})
+
+===23rd century===
+[[file:Terran symbol 2256.png|thumb|Terran Empire seal in [[2256]].]]
+In [[2256]], the Empire under Emperor {{Mu|Philippa Georgiou}} continue to fight the [[Terran Empire rebellion|rebellion]] under the {{Mu|Klingon}} {{Mu|Voq}}. During this time, Georgiou's adviser, Captain {{Mu|Gabriel Lorca}} of the {{iSS|Buran}} and her own adopted daughter Captain {{Mu|Michael Burnham}} of the {{iSS|Shenzhou}} both planned a [[Coup d'état|coup]] to overthrow her. However, Burnham and Lorca were both hunted and believed to have been killed. In truth, Lorca somehow switched place with his counterpart in the prime universe. ({{E|DSC|Despite Yourself|The Wolf Inside|Vaulting Ambition|What's Past Is Prologue|The War Without, The War Within}})
+
+At this time, the Empire's flagship, the {{iSS|Charon}}, used a [[super-mycelial reactor]] to power itself. Unfortunately, the reactor pulled in power from the [[Mycelial network]] and its usage threatened to destroy the entire [[multiverse]]. Following the Empire's attack on the Rebels at [[ Harlak]], the ''Charon'' was then destroyed by the {{uSS|Discovery}} and Georgiou was taken to the prime universe. Many in the Empire believed she was dead. Georgiou was then succeeded by her cousin, Lord {{Mu|Alexander}}. ({{E|DSC|What's Past Is Prologue|The War Without, The War Within|Vaulting Ambition}}; {{C|DSC|{{A|Succession, Issue 1|Issue 1}}|sub=Succession}})
+
+By [[2267]], the Empire was the dominant force in the [[Alpha Quadrant|Alpha]]-[[Beta Quadrant|Beta]] [[quadrant]] border region. A freak [[transporter]] accident transported an [[away team]] from the primary universe over to the {{iSS|Enterprise|NCC-1701| (NCC-1701)}} while there the [[James T. Kirk]] from that universe suggested to mirror-Spock that the Empire could not continue, and that the only [[logic]]al solution was peace. ({{e|TOS|Mirror, Mirror}})
+
+:''The aftermath of this encounter has several known outcomes; in some timelines Spock follows Kirk’s advice and eventually leads the Empire to be defeated by the Klingon-Cardassian Alliance. In alternate timelines Spock is unsuccessful in bringing about the fall of the Empire, or in other timelines even decides not to follow Kirk's advice and continues to follow the Empire's doctrines.''
+
+====Fall of the Empire====
+…
+====Spock's plan====
+Following Kirk's advice, and a [[mind meld]] with [[Leonard McCoy]] from the primary universe, Spock resolved to end the Empire. In [[2268]], in an unprecedented move [[Coridan III |Coridan]] joined the Empire through diplomatic (as opposed to military) methods due to the influence of now [[Captain]] Spock, who had taken command of the ''Enterprise'' through the assassination of {{mu|James T. Kirk|Kirk}}. Spock even went as far to share his vision with his father [[Ambassador]] {{mu|Sarek}} of Vulcan. 
+
+Spock rose to [[Grand Admiral]] of Starfleet and later Emperor where he gave the peoples of the Empire greater freedoms, creating a common forum and [[Senator|Senate]], disassembling [[Imperial Starbase 47|Operation Vanguard]] as a threat to Galactic peace and ending [[Project Genesis]] before it entered its third phase in fear of provoking the [[Klingon]]s into an arms race. By early [[2293]], following the destruction of [[Praxis]], the Terran Empire called for diplomatic talks at {{mu|Khitomer}}; the Klingons, {{mu|Romulan}}s, and {{mu|Cardassian}}s attended with the {{mu|Tholian}}s refusing the invitation due to lingering tensions over the {{mu|Taurus Reach}}. At the talks, all major parties rejected overtures of peace made by the Empire while the Terrans rejected offers of military alliances from the Romulans and Klingons. This action infuriated the Klingon [[Regent]] {{mu|Gorkon}} who swore to destroy the Terran Empire.
+
+The [[2293|same year]] Spock instituted reforms ending the Empire and transforming it into the [[Terran Republic]], preaching disarmament and renouncing preemptive war as foreign policy. This was seen as a sign of weakness by the Empire's neighbors, and in [[2295]], the Klingons and Cardassians formed an [[Klingon-Cardassian Alliance|alliance]] and, with the aid of a fleet of {{class|B'rel}} ''Birds of Prey'' (which could fire while cloaked), conquered the Republic: ending [[Terran]] rule and what remained of the Empire. ({{n|TOS|sub={{st|Mirror Universe}}|The Sorrows of Empire}})
+
+===24th century===
+For the next several decades, humans and associated races were enslaved by the Alliance. Inspired by the visit of [[Kira Nerys|Major Kira]] and [[Julian Bashir|Dr. Julian Bashir]] from the [[primary universe]] to [[Terok Nor (mirror)|Terok Nor]] in [[2370]], a [[Terran Rebellion]] arose first under the leadership of {{mu|Benjamin Sisko}} and, after Sisko's death in [[2371]], under that of {{mu|Miles O'Brien|Miles "Smiley" O'Brien}}. ({{e|DS9|{{ed|Crossover}}}})
+
+After the final victory of the Terran Rebellion over the Alliance, Earth was once again a free world. Inspired by the example of {{mu|Spock}}, humanity chose to follow a new path, and elected not to restore the Terran Empire; rather, Earth became a member of the newly formed [[Galactic Commonwealth]]. ({{n|TNG|sub={{st|Mirror Universe}}|Rise Like Lions}})
+
+===Origins===
+In an alternate timeline, the Terran Empire came about from a Terran-Vulcan alliance that became increasingly militant after discovering the role the [[Borg]] played in their [[first contact]]. ({{n|TOS|Spectre}})
+
+In another alternate timeline, the Terran Empire was the result of the defeat and subsequent occupation of Earth in the [[Earth-Romulan War]] in the [[2150s]]. After ten years under Romulan rule, the Terrans rose up and regained their freedom, vowing to conquer and never be slaves again. ({{c|TOS|sub=New Frontiers|Masquerade!}})
+
+===23rd century===
+====Spock's defeat====
+In another timeline by the late [[23rd century]], "{{mu|James T. Kirk|Tiberius the First}}" ascended to the throne of the Empire however, was betrayed by Spock. Emperor Kirk's [[Prime Minister]] disarmed the Empire and preached peace. In response, Kirk brought the Klingons and Cardassians together into an alliance and helped them conquer the Terran Empire. ({{n|TOS|Spectre}})
+
+====The Empire Lives====
+=====Invasion of the prime reality=====
+In one timeline, Spock decided against following the advice of the Kirk from the primary universe and instead remained [[first officer]] of the ISS ''Enterprise''. In [[2285]], the Empire launched an invasion of the [[United Federation of Planets]] by sending the crew of the ISS ''Enterprise'' to replace their primary universe counterparts. ({{c|TOS|sub=New Frontiers|... Promises to Keep}})
+
+=====''Excelsior'' crossover=====
+Late in the 23rd century the {{uSS|Excelsior|NCC-2000}} was on a mission to save the {{uSS|Enterprise|NCC-1701-A|-A}}, under [[Commander]] [[Pavel A. Chekov]], and the {{uSS|Ranger|Miranda class}} trapped within the [[Janus Prime]] Vortex. While ''en route'', the ''Excelsior'' fractured all of its [[dilithium]] crystals and loses power; drifting into the vortex. The ''Excelsior'' was then transported to a version of the mirror universe where it encountered the {{pre|ISS|Enterprise|NCC-1701-A|-A}} and the {{iSS|Ranger}}. Commander Chekov destroyed the ISS ''Ranger'' and then attacked the {{iSS|Excelsior|NCC-2000}}. After the conclusion of the battle, the Janus Prime vortex is destroyed; as is the ''Excelsior''{{'}}s way home. Their only choice was to traverse the hostile alternate universe trough the Imperial Terran Empire where they encounter rogue [[Klingon]]s, a [[starbase]] and the {{iSS|Renegade}}, the [[M-5 computer (mirror)|M-5 computer]], and finally an abandoned starbase along the Klingon border. While in the [[Klingon Empire (mirror)|Klingon Empire]], they encountered little resistance until they reach the Klingon homeworlds. There, they found the [[planet killer]] being escorted by a fleet of Terran [[starship]]s. After saving the Klingon homeworlds, the ''Excelsior'' gained the trust of the Klingons. They then battled the {{mu|First Federation}} starship ''{{mu|Fesarius}}'' before travelling to the {{mu|Romulan Star Empire}}. Inside the [[Romulan Neutral Zone]], they found the hulks of several Terran [[warship]]s. They then encountered the giant [[space amoeba]] and destroy it again; gaining the gratitude of the Romulans. Finally, through the [[Tholian (mirror)|Tholian Empire]] they then reached the Janus Ultima Vortex, having one final battle with the Terrans and ISS ''Excelsior'' before returning to the primary universe. ({{g|TOS|Shattered Universe}})
+
+=====Dark Mirror=====
+[[file:terranEmpire2367.jpg|thumb|24th century Terran {{mu|Starfleet}} badge emblem.]]
+In an alternate timeline, the Terran Empire is commonly known as the '''United Empire of Planets'''. In this timeline, Spock was assassinated in [[2279]] before his reforms could be implemented. As a result, the Empire continued to exist into the [[24th century]] and controlled all known space after conquering the Klingons and defeating the Romulans centuries before. ({{n|TNG|Dark Mirror}})
+
+=====Fearful Symmetry=====
+In a permutation of the mirror universe in which the Terran Empire survived well into the [[24th century]], {{mu|Bajor}} was still a subject world of the Empire in [[2377]]. The planet's military governor was the [[Imperial Starfleet]] officer [[Fleet Captain]] [[Benjamin Sisko (alternates)#Alternate Emissaries|Benjamin Sisko]], a man distinguished by a scar across his right eye, given to him by his treacherous [[Joseph Sisko (mirror)|father]]. He eventually discovered the [[Bajoran wormhole]] and became the [[Emissary of the Prophets]]. ({{n|DS9|Fearful Symmetry}})
+
+=====Q&A=====
+In one possible permutation of the mirror universe which was encountered through a [[quantum fissure]] in [[2380]], the Terran Empire still existed. ({{n|TNG|Q & A}})
+
+===25th century===
+By [[2409]], in at least one timeline, the rebellion had succeeded and a restored Terran Empire was once again a major power in the quadrant. ({{STO|Crack in the Mirror}})
+
+===Second Fall of the Empire===
+Sometime prior to the late 32nd century, the Terran Empire had fallen once again. ({{e|DSC|Die Trying}})
+
+==Subjugated species==
+* {{mu|Vulcan}}s (subjugated some time between [[2063]] and [[2074]])
+* {{mu|Kzinti}} (conquered and made extinct in [[2070]])
+* {{mu|Alpha Centauran}}s (conquered and enslaved en masse in [[2074]])
+* {{mu|Tellarite}}s (conquered some time after [[2074]])
+* {{mu|Tiburonese}} (conquered in [[2130]])
+* {{mu|Andorian}} (conquered some time between [[2137]] and [[2155]])
+* {{mu|Denobulan}}s (subjugated some time before [[2155]])
+* [[Gorlan]]s (homeworld destroyed in [[2263]], but likely subjugated some time prior to [[2155]])
+* {{mu|Orion}}s (subjugated some time before [[2155]])
+* {{mu|Betan}}s (conquered in [[2155]])
+* {{mu|Klingon}}s (homeworld occupied in [[2218]])
+* {{mu|Betazoid}}s (conquered in [[2230]])
+* {{mu|Bolian}}s (conquered in [[2246]])
+* {{mu|Ferengi}} (conquered in [[2250]])
+* {{mu|Kaylar}} (conquered and enslaved in [[2254]])
+* {{mu|Bajoran}}s (conquered in [[2255]])
+* {{mu|Mintakan}}s (annihilated by a group including {{mu|Philippa Georgiou}} and {{mu|Sylvia Tilly}})
+* {{mu|Organian}}s (subjugated in the mid [[2260s]])
+* {{mu|Talosian}}s (annihilated by the Empire in [[2264]])
+* {{mu|Halkan}}s (annihilated by the Empire in [[2267]])
+* {{mu|Elaysian}}s (annihilated by the Empire in the [[2270s]])
+* {{mu|Rigelian}}s
+* {{mu|Iotian}}s
+* {{mu|Deltan}}s
+* {{mu|Caitian}}s
+* {{mu|Acamarian}}s
+* [[Husnock]]
+
+==Appendices==
+===Connections===
+{{mirror states}}
+{{majorstatesinlocalspace}}
+
+===Background===
+* The term "Terran Empire" was first used in the ''[[Star Trek: Enterprise]]'' [[episode]] "[[In a Mirror, Darkly|In a Mirror, Darkly, Part I]]", a prequel to [[Star Trek: The Original Series|''TOS'']]{{'}}s "Mirror, Mirror". Mirror Universe (MU) Humans were referred to "Terrans" on ''[[DS9]]'', and a reference was made to "their Empire" in {{e|DS9|{{ed|Crossover}}}}, but the actual phrase "Terran Empire" was first used by {{mu|Hoshi Sato}} on "In a Mirror, Darkly, Part I".
+* In the {{mu|Kelvin timeline}} [[mirror universe]], the official motto of the Terran Empire appeared on a logo behind {{kt|Spock (mirror)|Spock}}. The motto was '''Terra Regnum Imperium''' (Imperial Reign of Earth). ({{c|TOS|Mirrored, Part 1}})
+
+===External link===
+* {{memoryalpha}}
+
+[[category:states]]
+[[category:mirror universe states]]
+[[Category:Temporal Liberation Front members]]

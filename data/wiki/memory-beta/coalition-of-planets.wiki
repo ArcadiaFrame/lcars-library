@@ -1,0 +1,42 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Coalition of Planets", revision 976629. https://memory-beta.fandom.com/wiki/Coalition_of_Planets?oldid=976629
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alliance Infobox
+| alliance name=Coalition of Planets
+| image=
+| caption=
+| Formed=5 March [[2155]]
+| Founding Members=[[United Earth]]<br>[[Confederacy of Vulcan]]<br>[[Andorian Empire]]<br>[[United Planets of Tellar]]
+| Later Membership=[[Alpha Centauri Concordium]], [[Draylax]]
+| Location=[[Alpha Quadrant]], [[Beta Quadrant]]
+| Key Leaders=[[Nathan Samuels]] ([[United Earth Prime Minister]])<br>[[T'Pau]] ([[Vulcan Administrator]])
+| Governing Body=[[Coalition of Planets Security Council|Coalition Security Council]]
+| Common Currency
+| Rivalries = [[Klingon Empire]], [[Romulan Star Empire]]}}
+The '''Coalition of Planets''' was a mutual-defense alliance created between [[United Earth]], the [[Confederacy of Vulcan]], the [[Andorian Empire]], and the [[United Planets of Tellar]] in [[2155]].
+
+==History and specifics==
+The Coalition was proposed by [[Nathan Samuels]], the [[Prime Minister of United Earth]], in late [[2154]], in an effort to build upon the work of [[United Earth Starfleet|UE Starfleet]] [[Captain]] [[Jonathan Archer]] of [[Enterprise (NX-01)|''Enterprise'' NX-01]] in organizing a joint military operation amongst these powers to thwart a [[Romulan Star Empire]] plot to ignite interstellar war.  This was a month after [[Terra Prime]]'s attempt to isolate [[Earth]] from allied species. ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}, {{r|ST|Federation: The First 150 Years}})
+
+The [[People's Republic of Coridan]] had also intended to join the Coalition; however the government of that world decided not to do so after a Romulan attack that devastated [[Coridan Prime]] and killed half a billion people. That attack also persuaded the [[United Rigel Worlds and Colonies]] to back out of joining.
+
+The [[Coalition Compact]] was finalized and signed in March of [[2155]], with Prime Minister Samuels as one of the signatories.  The Coalition of Planets proved to be one of the most vital steps leading to the formation of the [[United Federation of Planets]] in [[2161]]. ({{n|ENT|The Good That Men Do}}) 
+
+Following a [[Romulan]] attack on [[Draylax]] in July 2155, the [[Alpha Centauri Concordium]] and Draylax simultaneously joined the Coalition. Vulcan, Andoria, and Tellar feared that admitting Alpha Centauri would give Humans too much power in the alliance, and only allowed its admittance on the condition of Draylax also becoming a member, strengthening non-Human membership.
+
+The Coalition of Planets made its decisions through the [[Coalition of Planets Security Council]], comprised of the authorized representatives of each member state's government. The Coalition Security Council was based out of the United Earth capital of [[San Francisco]] on [[Earth]]. In 2155, the United Earth Prime Minister and Interior Minister often represented Earth, whilst the various foreign ambassadors to Earth often served double-duty as the representatives of their worlds to the Coalition. When the Vulcan and Andorian Ambassadors to United Earth, [[Soval]] and [[Anlenthoris ch'Vhendreni]], each received a promotion to the position of their respective states' Foreign Ministers, each continued to represent their worlds on the Coalition Security Council ''ex officio''.
+
+The utility of the Coalition of Planets was placed in question early in its life upon the Romulan crisis that immediately precipitated the [[Earth-Romulan War]] in 2155. The members of the Coalition had extreme difficulty agreeing to a common response to the Romulan attacks, with Andor and Tellar believing false evidence of [[Klingon]] attacks even as Earth and Vulcan advised on the need for more information. Upon the attacks on Draylax, Alpha Centauri, and Colran, the Coalition of Planets recommended that its members declare war in July 2155. ({{n|ENT|{{nd|Kobayashi Maru}}}})
+
+==Alternate timeline==
+In an [[alternate timeline]], the Coalition of Planets negotiations failed after [[Terra Prime]]'s attack succeeded in keeping Earth out.  The negotiations would be continued on [[Babel]] leading to the formation of the [[Interstellar Coalition]].  ({{n|Star Trek: Myriad Universes|A Less Perfect Union}})
+
+In an alternate timeline affected by the [[Q Continuum]]'s [[temporal anomaly crisis]], [[Jonathan Archer]] went missing before he could help form the Coalition of Planets, with [[Jean-Luc Picard]] stepping in to take his place. In yet another timeline, Archer's place was taken by [[Kathryn Janeway]]. ({{stt}})
+
+==External link==
+*{{memoryalpha}}
+[[Category:United Planets of Tellar]]
+[[Category:Politics]]
+[[Category:Confederacy of Vulcan]]
+[[Category:Andorian Empire]]
+[[Category:United Earth]]

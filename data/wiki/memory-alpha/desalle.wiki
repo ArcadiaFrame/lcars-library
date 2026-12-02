@@ -1,0 +1,68 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "DeSalle", revision 3443167. https://memory-alpha.fandom.com/wiki/DeSalle?oldid=3443167
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = DeSalle, operations.jpg
+|caption       = DeSalle, operations division
+|image2        = DeSalle, command.jpg
+|caption2      = DeSalle, command division
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Lieutenant]]
+|occupation    = [[Navigator]]<br> [[Assistant chief engineer]]  
+|status        = Active
+|datestatus    = 2267
+|actor         = [[Michael Barrier]]
+}}
+__NOTOC__
+[[Lieutenant]] '''DeSalle''' was a [[Human]] [[male]] of [[French]] descent. He served as a [[Starfleet]] [[officer]] in the mid-[[23rd century]]. He was assigned aboard the {{USS|Enterprise|NCC-1701}} under [[Captain]] [[James T. Kirk]] during the [[2260s]]. ({{TOS|The Squire of Gothos}})
+
+In [[2267]], DeSalle served in the [[command division]] as the ship's [[navigator]]. On [[stardate]] 2124, he led a [[landing party]] down to the surface of the [[planet]] [[Gothos]] in search of Captain Kirk and [[Lieutenant]] [[Hikaru Sulu|Sulu]], who had been [[abduction|abducted]] by [[Trelane]], a powerful [[alien]] who resided there. Expecting to arrive in an inhospitable [[climate]], DeSalle's landing party was surprised to instead discover an [[oasis]] of [[Earth]]-like conditions. When [[communications]] failed, DeSalle attempted to contact the ship using a [[laser beacon]], but this method also failed. He later tried to shoot Trelane with his [[phaser]], but Trelane momentarily [[paralyze]]d him, procuring his phaser. The alien then delightedly experimented with it, disintegrating several bizarre trophies he owned before returning the weapon. ({{TOS|The Squire of Gothos}})
+
+Later that year, on stardate 3417, DeSalle accompanied Captain Kirk on a landing party to the [[Omicron colony]], on [[Omicron Ceti III]]. DeSalle discovered that, anomalously, the [[colonist]]s themselves had been the only [[animal]] [[lifeform|being]]s to survive [[radiation exposure|exposure]] to the planet's [[berthold ray]]s. He also performed an analysis on [[crop]]s grown by the colonists. Like the rest of the ''Enterprise'' crew, DeSalle fell under the influence of the [[Omicron spore]]s and [[mutiny|mutinied]], though he later recovered, thanks to a [[subsonic transmitter]]. ({{TOS|This Side of Paradise}})
+
+Afterwards, DeSalle transferred to the [[operations division]] and served as the ship's [[assistant chief engineer]]. On stardate 3018, DeSalle was placed [[CO|in command]] of the ''Enterprise'' while the rest of the [[senior staff]] (including the captain, [[first officer]], [[chief engineer]], and the [[helmsman]]) were off the ship, and spearheaded an effort to pierce an alien barrier, which had been erected by [[Korob]] to prevent the ''Enterprise'' from sending help to a landing party that was trapped on [[Pyris VII]]. The ''Enterprise'' crew was close to escaping the field when Korob removed it himself, as part of his effort to help the Starfleet explorers escape {{dis|Sylvia|Pyris VII}}'s attention. ({{TOS|Catspaw}})
+
+{{Enterprise conn officers}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|The Squire of Gothos}}
+** {{e|This Side of Paradise}}
+** {{e|Catspaw}}
+</div>
+
+=== Background information ===
+DeSalle was played by actor [[Michael Barrier]].
+
+DeSalle's first name is not established on-screen but was given as "Vincent" in a cast list that was written for the final draft script of "The Squire of Gothos" (dated {{d|26|October|1966}}). The main body of the script described the character as follows: "''Navigator Vincent De Salle &ndash; a tall, strong featured man.''" He was also listed as having that first name in [[Bjo Trimble]]'s ''[[Star Trek Concordance]]''; Trimble directly used many of the episode scripts in compiling her [[reference works|work]]. The [[FASA]] ''[[Cadet's Orientation Sourcebook]]'' remained true to the given name "Vincent" as well.
+
+In the aforementioned script for "The Squire of Gothos", DeSalle at one point angrily demanded that Trelane identify himself and do so quickly. However, DeSalle doesn't do this in the episode, in which Trelane instead simply identifies himself to Kirk upon him asking Trelane to do so.
+
+The script of "This Side of Paradise" referred to the character as "Lieutenant Timothy Fletcher". However, when Michael Barrier was cast in the role, the production staff realized he had previously played a character named "DeSalle" in "The Squire of Gothos", and changed the name accordingly. This explains why DeSalle was a navigator in the earlier episode, while he is a science officer in the later installment (and yet still wearing a gold uniform). {{OrionPress|articles/thisparadise.htm}} {{el|http://senensky.com/this-side-of-paradise/}}
+
+DeSalle's promotion to assistant chief engineer and his change in uniform color in "Catspaw" was devised by producer [[Gene Coon]]. Since Scotty was in command of the bridge whenever both Kirk and Spock were on an away mission, Coon figured they would need someone in charge of engineering during these occasions. He intended to make DeSalle a [[TOS recurring characters|recurring character]]. However, as incoming scripts didn't feature any interaction between the bridge and main engineering in such situations, this was finally abandoned. (''[[These Are the Voyages: TOS Season Two]]'', p. 46) In the "Catspaw" script notes ({{d|27|April|1967}}), "Assistant Chief Engineer DeSalle" was described as "''a strong, capable man cast in the same general mold as Scotty, Uhura, Chekov, and the rest of the standard command crew.''"
+
+=== Apocrypha ===
+[[Diane Carey]]'s ''[[Star Trek: New Earth]]'' [[novels]] refer to DeSalle as "Anton" (nicknamed "Tony").
+
+His [[mirror universe]] counterpart appears in the novel ''[[The Sorrows of Empire]]''. He succeeded {{mu|Montgomery Scott}} as the chief engineer of the {{ISS|Enterprise|NCC-1701}} when Scott became {{mu|Spock}}'s [[first officer]] in [[2267]]. The novel gave the mirror DeSalle's first name as "Michael".
+
+In the novel ''[[Forgotten History]]'', the prime universe DeSalle was named "Vincent M. DeSalle", in an attempt to explain why his mirror universe counterpart was called "Michael".
+
+=== External links ===
+* {{mbeta}}
+
+[[ca:Vincent DeSalle]]
+[[de:DeSalle]]
+[[es:Vincent DeSalle]]
+[[fr:DeSalle]]
+[[pt:Vincent DeSalle]]
+[[ro:Star Trek: Phase II]]
+
+[[Category:Humans]]
+[[Category:Starfleet command personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:Starfleet operations personnel]]

@@ -1,0 +1,101 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Ceti Alpha V", revision 968786. https://memory-beta.fandom.com/wiki/Ceti_Alpha_V?oldid=968786
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+{{planetInfobox
+| type = fed
+| Planet Name = Ceti Alpha V
+| Image = Ceti Alpha V Adventure.jpg
+| Caption = Ceti Alpha V on a [[star chart]].
+| Classification = [[Class K planet|Class K]], previously [[Class M]]
+| Location = [[Ceti Alpha system]],<br>[[Alpha Quadrant]]
+| Moons = None
+| Species = [[Augment]],[[Ceti eel]], [[Human]]s (alternate timeline)
+| Population = Several Dozen Augments, 6000 [[Human]]s (alternate timeline)
+| Gravity = 1.3 [[G]]
+| altimage = Ceti Alpha V.JPG
+|}}
+'''Ceti Alpha V''' is the fifth [[planet]] of the [[Ceti Alpha system]].
+
+Prior to [[2268]], Ceti Alpha V was considered to be a [[Class M]] planet that was barely capable of supporting [[lifeform|life]]. Following the explosion of [[Ceti Alpha VI]] and the changes to Ceti Alpha V's [[orbit]] and axial tilt, the planet became [[Class K planet|Class K]]. ({{en|TOS|sub=Star Trek 2|Space Seed}}; {{mnc|TOS|Star Trek II: The Wrath of Khan}}; {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}, {{c|TOS|Khan: Ruling in Hell}}, {{e|ENT|{{ed|Twilight}}}}; {{rpg|Decipher RPG|Worlds}})
+
+==History==
+[[Starfleet]] charted Ceti Alpha V during a very early period in [[Earth]]'s exploration of [[the galaxy]]. While the planet did possess a great deal of life, it was not ideal for [[colony|colonization]], as its weather conditions were considered extreme, due to powerful rainstorms. Moreover, the planet lacked sufficient metals and minerals that could help sustain a colony.
+
+In [[2267]], [[Captain]] [[James T. Kirk]] decided to leave [[Khan Noonien Singh]] and his [[Augment]] followers on the planet after they attempted to seize control of the {{USS|Enterprise|NCC-1701}}. While the planet would be a harsh environment for average, [[human]] colonists, the same could not be said for Augments. In fact, Khan viewed this as an excellent opportunity to tame an extreme and inhospitable new world. ({{e|TOS|Space Seed}})
+
+Unfortunately, this lush world turned to hell only six months later, when the neighbouring [[Ceti Alpha VI]] exploded, the shockwave altering the [[orbit]] of Ceti Alpha V. Over the next eighteen years, all native [[plant]] and [[animal]] life on Ceti Alpha V went [[Extinction|extinct]], save the [[Ceti eel]]. ({{mnc|TOS|Star Trek II: The Wrath of Khan}})
+
+By one account, which depicted the the fifth and sixth planets having frequent conjunctions, the shockwave from Ceti Alpha VI's destruction triggered an immediate apocalypse on Ceti Alpha V, wiping out most of the biosphere in moments. When the [[Augment]]s emerged from the caves they had sheltered in, [[Marla McGivers]] compared the surface to a [[nuclear winter]]. At least one [[ocean]] existed on the planet but by [[2274]], it had turned entirely to [[acid]], something Khan suspected was the result of underwater [[volcano]]es detonating. By this time, the only known source of [[water]] that remained on the planet was what the Augments had termed [[Azar Gorge]]. When [[Spock]] read Khan's logs in [[2287]], he suspected that Ceti Alpha VI had been destroyed by a miniature [[Quantum singularity|black hole]] passing through the Ceti Alpha system, and that the singularity's immense gravity field had been responsible for altering Ceti Alpha V's orbit. ({{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}})
+
+By another account, the cataclysm was a more gradual one, Ceti Alpha V showing no immediate effects from its neighbor's destruction. It was only six months afterwards that the Augments began to notice environmental changes to their new world. Though some attempted to dismiss this as the Augments' own unfamiliarity with Ceti Alpha V's seasons, by the year's end, the planet had become a cold desert. The environmental shifts extended underground, driving the Ceti eel to the surface in search of new sources of food. After Khan had waged a brief war against [[Tamas]], Khan took custody of a series of caves that contained fresh water and a mushroom harvest. ({{c|TOS|Khan: Ruling in Hell}})
+
+In [[2285]], the {{USS|Reliant|NCC-1864}} traveled to Ceti Alpha V (believing it to be Ceti Alpha VI) in a search for test sites for the [[Genesis Device]]. [[Commander]] [["Stoney" Beach|Beach]] detected [[atmosphere|atmospheric]] [[radon]] [[gas]], along with blowing sand at high velocity, making it almost "completely lifeless" for [[Doctor]]s [[Carol Marcus|Carol]] and [[David Marcus]]' requirements. That is, until what was thought to be a particle of pre-animate [[matter]] was caught in the matrix of ''Reliant''{{'}}s dynoscanner. When Captain [[Clark Terrell]] and [[Commander]] [[Pavel Chekov]] beamed down to inspect, they were taken prisoner by Khan and coerced; through use of the [[Ceti eel]], into helping him leave the planet and reap his revenge on [[Admiral]] Kirk. Khan marooned the crew of the ''Reliant'' on Ceti Alpha V, where they remained until later rescued by the USS ''Enterprise''. ({{e|TOS|Space Seed}}; {{m|TOS|Star Trek II: The Wrath of Khan}}; {{rpg|Decipher RPG|Worlds}})
+
+When Kirk returned to the planet in [[2287]], [[Spock]] reported that the planet's ecosystem was further deteriorating, and that it would become completely incapable of sustaining humanoid life within 30 to 40 years. The few remaining Augments (a rebellious faction who had refused to accompany Khan) agreed to be evacuated to the [[Paragon Colony]], with the dwindling Ceti eel population left as the only remaining life-forms. ({{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}})
+
+===Alternate realities===
+[[file:Rag tag fleet.jpg|thumb|The last remains of [[human]]ity approach Ceti Alpha V in an [[alternate timeline]].]]
+In [[2258]] of the [[Kelvin timeline]], the Vulcan elders chose Ceti Alpha V for terraforming it into their new [[New Vulcan|home world]]. [[Spock]] objected to this, knowing what had happened to Khan and his crew after they were marooned there. When he attempted to warn the elders of this, he was overruled and exiled for his role in Vulcan's destruction, asking {{kt|Sarek}} to dissuade the elders from commencing any colonization efforts. Armed with a sample of red matter, the Romulan fleet soon arrived above Ceti Alpha V to try and destroy the Vulcan people only to be chased away by Starfleet, the red matter being harmlessly detonated. When {{kt|James T. Kirk}} came to the surface, he reiterated Spock's warnings about the planet, having learnt of its fate through his earlier mind meld with the time traveller. Convinced, the Vulcans evacuated the planet. ({{c|TOS|sub=Legacy of Spock|{{a|Legacy of Spock, Part 1|Part 1}}|{{a|Legacy of Spock, Part 2|Part 2}}|{{a|Legacy of Spock, Part 4|Part 4}}}})
+
+In a [[mirror universe]] version of the Kelvin timeline, the [[Augment]]s had been exiled to Ceti Alpha V by the [[Terran Empire]], the planet's barren resources and terrain preventing them from paying the harsh imperial taxes. The {{iSS|Enterprise|ICC-1701}} was eventually dispatched to bomb the planet from orbit, arriving in time to find the universally displaced {{uSS|Enterprise|Kelvin timeline NCC-1701}}. The {{Mu|Terran}} ship proved superior to its counterpart, capturing its Federation counterpart and razing the planet. Despite this, {{Mu|SS Botany Bay|SS ''Botany Bay''}} managed to launch from the planet in time, carrying most of the colony to safety. ({{c|TOS|sub=Live Evil|{{a|Live Evil, Part 1|Part 1}}|{{a|Live Evil, Part 2|Part 2}}}})
+
+==Geography==
+The former close proximity of Ceti Alpha VI had an impact on the planet's surface as it produced a considerable tidal effect and resulted in the development of a large equatorial range which divided the two hemispheres. The northern hemisphere was warm, even lacking a polar ice cap, and possessed two major continents centered around mountain ranges. Three smaller island continents existed near the north pole. The southern hemisphere was cooler in temperature and was dominated by a vast ocean. 
+
+Following the explosion of Ceti Alpha VI, the equatorial range was battered by shockwaves, while debris rained down upon the planet's surface. The impact of the debris sent tons of material into the now thinned atmosphere and resulted in perpetual storms which wore away anything that remained. In fact, the power of the storms was sufficient enough to wear down the equatorial mountain range with the highest mountain being only 6,400 meters by 2285. 
+
+A major tilt shift in the planet's axis rendered the tectonic plates unstable and resulted in frequent quakes and volcanic activity. ({{rpg|Decipher RPG|Worlds}}) 
+
+===Mountains===
+* [[Equatorial Range]]
+* [[McGiver's Mountains]]
+* [[Joachin Mountains]]
+* [[Morningstar Mountains]]
+* [[Southcap Mountains]]
+
+===Points of Interest===
+* [[Ocean of Dust]]
+* [[Northern Wastelands]]
+* [[Cataract of Sorrows]]
+* [[Lucifer's Plateau]]
+* [[Pillars of Hades]]
+* [[Valley of Scourges]]
+* [[Mount Marla]]
+* [[Botany Bay colony]]
+
+==Natural History==
+Prior to Ceti Alpha V's transformation into a harsh class K world, the planet had a varied [[ecosystem]]. [[Marla McGivers]] compared Ceti Alpha V in [[2267]] to Earth's prehistoric era, albeit with a predilection towards gigantism among its lifeforms. ({{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}})
+
+The northern continents were dominated by forests which varied from tropical at the equator to temperate towards the north pole. The largest of the two main continents had a vast [[prairie]] landscape that included large herbivores which Khan and his followers referred to as "[[Megabison|Ceti bison]]." Observation of the Ceti bison revealed that they would enter periods of inactivity and then periods of strange staggering. This odd behavior was caused by another native creature, the Ceti eel who used the bison as hosts for their young. The young of the Ceti eel would wrap themselves around the [[cerebral cortex]] of the bison resulting in the strange staggering. While the process seemed horrific, the Ceti bison had adapted to it and remained unharmed. 
+
+With the destruction of Ceti Alpha VI, all organisms on the planet died except for Khan and his followers, and the Ceti eel. ({{rpg|Decipher RPG|Worlds}})
+
+==Alternate timelines==
+In an [[alternate timeline]] (2153-2165), the [[Xindi]] were successful in destroying Earth and other major human colonies. The remaining survivors (~6000 people) found temporary refuge on Ceti Alpha V. The surviving refugees disassembled the civilian vessels for the construction of the new colony until the Xindi discovered the [[Ceti Alpha V colony|colony]]'s location and it, too, was wiped out. ({{e|ENT|{{ed|Twilight}}}})
+
+==Mirror universe==
+In the [[mirror universe]], with the fall of the [[Terran Empire]], the uninhabited planet came under the control of the [[Klingon-Cardassian Alliance]]. The Alliance attempted to establish a prison on the planet whereupon several prisoners, guards and the warden died before the eventual discovery of the Ceti eel. Officials quarantined the planet and then claimed to have exterminated the creature. ({{n|TNG|The Worst of Both Worlds}})
+
+:''Whether or not the mirror Ceti Alpha V was devastated by the explosion of Ceti Alpha VI is unknown; however, since the planet appeared devoid of all life except for the Ceti eel, it is likely that a similar event took place in the mirror universe.''
+
+In another version of the mirror universe, the [[Genesis Weapon]] was aimed at the uninhabitable Ceti Alpha V. However, the weapon was destroyed before it could transform the planet.
+
+Ceti Alpha V became the resting place for {{mu|Spock}}'s body after he was shot dead by {{mu|David Marcus}}, the illegitimate son of Captain {{mu|James T. Kirk}}. David was seeking vengeance for his father's death at the hands of Spock so many years earlier. Nevertheless, exposure to the device and the Genesis Effect regenerated Spock's DNA and the crew of {{pre|ISS|Enterprise|NCC-1701}} risked a combined Klingon-Cardassian assault to rescue him. ({{rpg|Decipher RPG|Through a Glass, Darkly}})
+
+:''It is not stated whether or not Khan and his followers ever settled on the Mirror Universe Ceti Alpha V. The Genesis Weapon was activated during a struggle between Spock and fellow Vulcan {{mu|T'Pau}} who had been declared an enemy of the empire for assassinating [[Emperor]] [[Danaher]]. T'Pau and her allies had seized the Imperial research based {{mu|Regula I}} where {{mu|Carol Marcus}} and her son David were developing the weapon.''
+
+In another permutation of the mirror universe, {{mu|Khan Noonien Singh}} based [[the Satori Project]] beneath the surface of Ceti Alpha V. When he showed the project to {{mu|James T. Kirk}} and {{mu|Spock}}, unaware that they were spies for the [[Terran Empire]], they, upon seeing that the project was not a [[weapon]], called in an [[orbital bombardment]] before beaming away, leaving the Augment to die amongst the collapsing caverns. ({{c|TOS|Hell's Mirror}})
+
+==Appendices==
+===Connections===
+{{intrepid planets}}
+{{nCC-1701 planets (2265-2270)}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Ceti Alpha 05}}
+[[category:planets]]
+[[category:beta Quadrant planets]]
+[[category:fifth planets]]

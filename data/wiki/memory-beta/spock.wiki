@@ -1,0 +1,1100 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Spock", revision 976569. https://memory-beta.fandom.com/wiki/Spock?oldid=976569
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}
+{{spoiler}}
+{{characterbox
+| type = fed
+| Image = spock GK1.jpg
+| Caption = [[Commander]] '''Spock''' in [[2266]].
+| Name = S'chn T'gai Spock
+| Gender = male
+| Species = [[Vulcan]]/[[Human]] [[hybrid]]
+| Born = [[2230]] ([[stardate]] 2230.06)
+| Temporal Displacement = [[2387]] to [[2258]] ([[Kelvin timeline]])
+| Died = [[Kelvin timeline]] [[2263]] (stardate 2263.02), aged 162
+| Father = [[Sarek]]
+| Mother = [[Amanda Grayson]]
+| Sibling(s) = [[Sybok]], [[Michael Burnham]] (foster sister)
+| Other Relatives = [[Jeremy Grayson]] (ancestor), [[Dora Grayson]] (ancestor), [[Solkar]] (great-grandfather), [[Supek]] (great-grandfather), [[Skon]] (grandfather), [[T'Rama]] (grandmother), [[Silek]] (uncle), [[Perrin]] (stepmother), [[Cleveland Booker]] (adoptive brother-in-law), Leto (adoptive nephew)
+| Marital Status = married
+| Spouse(s) = [[Alexandra Tremontaine]], [[Saavik]]
+| Children = [[Zar]], [[T'Amanda]]
+| Affiliation = [[United Federation of Planets]], [[Starfleet]], [[Starfleet Intelligence]]; [[Unification movement]]; [[Confederacy of Surak]]
+| Occupation = [[ambassador]]
+| PrevAssign = {{uSS|Enterprise|NCC-1701}}
+| Assign = {{uSS|Enterprise|NCC-1701-A|-A}}
+| Rank = [[admiral]] (retired)
+| Icon1 = {{iconUFP|24th}} {{icon|starfleet 2370s insignia.jpg|Starfleet}}
+| Insignia = [[file:2370s flag sci sleeve.png|Uniform sleeve image.]]
+| altimage = spockLoS3-1.jpg
+| altcaption = [[Ambassador]] '''Spock''' in [[2387]].
+| Height = 6[[foot|']]1[[inch|"]]<ref name="WhosWho2">{{c|TOS|Who's Who in Star Trek, Issue 2}}.</ref>
+| Weight = 180 [[pound|lb]]s.<ref name="WhosWho2" />
+| Eye Color = brown<ref name="WhosWho2" />
+| Hair Color = black<ref name="WhosWho2" />
+|Serial number = S 179-276 SP
+}}
+'''Spock''' (full name '''S'chn T'gai Spock''') was a famed half-[[Vulcan]]/half-[[Human]] [[Starfleet]] [[officer]] who served the [[Federation]] in the [[23rd century|23rd]] and [[24th century|24th]] centuries. (''[[TOS]]''; ''[[EV]]''; [[dSC season 2|''DSC'' season 2]]; ''[[SNW]]''; ''[[TAS]]'')
+
+:''Spock's full name was revealed in {{n|TOS|Ishmael}}. In {{e|TOS|This Side of Paradise}}, Spock said that his full name was unpronounceable to Humans.''
+{{family2|Spock}}
+{{otheruses}}
+
+In the mid-23rd century, Spock became known as the best [[first officer]] in Starfleet while diligently serving under [[Captain]] [[James T. Kirk]]'s command on the {{uSS|Enterprise|NCC-1701}} and the {{uSS|Enterprise|NCC-1701-A|-A}}, for over 30 years. By the end of the century, he was a starship [[CO|commander]] in his own right, and quickly turned to following in his father, [[Sarek]]'s, footsteps—first, as a diplomat and special envoy, and later, as an [[ambassador]]. (''[[TOS]]''; ''[[TAS]]''; {{mnc|TOS|The Final Frontier|The Undiscovered Country}}; {{en|TNG|Unification}})
+
+Throughout most of the 24th century, he worked in the Federation and in the [[Romulan Star Empire]] to bring about the Reunification of {{planet|Vulcan}} and [[Romulus]]. ({{e|TNG|Unification|Face of the Enemy}}, {{n|ST|sub={{st|Typhon Pact}}|Rough Beasts of Empire|Plagues of Night}})
+
+==Biography==
+[[file:spockDFT2.jpg|thumb]]
+===Early life===
+Spock (meaning "''uniter''" in Vulcan), the son of Sarek of Vulcan and [[Amanda Grayson]], was born deep within a cave in [[Vulcan's Forge]] on [[6 January|January 6]], [[2230]]. As is the case with most Vulcans, only his last name was used due to the difficulty non-Vulcans would have in pronouncing his full name, although on at least one occasion Spock revealed his full name. ({{e|TOS|Journey to Babel|This Side of Paradise}}; {{e|TAS|Yesteryear}}; {{m|TOS|The Final Frontier}}; {{n|TOS|Ishmael}}; {{m|TOS|Star Trek Beyond}})
+
+To avoid tissue rejection, Spock was incubated twice during his 13 [[month]]s of gestation. Ordinarily a Vulcan-[[Human]] hybrid would abort in the first month, but hundreds of [[chemical]] treatments were applied during his second and third months to help the infant survive, according to Sarek. ({{r|TOS|Inside Star Trek}})
+
+Spock came from a distinguished Vulcan family with a long history of involvement with [[Earth]]. His grandfather [[Skon]] had been the first to translate ''[[The Teachings of Surak]]'' into [[Federation Standard|English]], giving humanity access to [[Surak]]'s teachings. ({{e|ENT|Two Days and Two Nights}}) 
+
+His great-grandfather [[Solkar]] had made the [[first contact|first official contact]] with [[Earth]] as captain of the ''[[T'Plana-Hath]]'', and later served as the first ambassador of Vulcan to Earth. ({{m|TNG|Star Trek: First Contact}}; the Decipher CCG; {{e|ENT|The Catwalk}})
+
+His Human ancestors included [[Aaron Stemple]], a [[19th century]] [[Seattle]] landowner, and [[Jeremy Grayson]], a respected [[20th century|20th]] and [[21st century]] peace advocate, and Jeremy's wife [[Dora Grayson|Dora]]. ({{n|TOS|Ishmael|Strangers from the Sky}})
+
+:''Aaron Stemple's status as one of Spock's ancestors is an in-joke as the character was played by [[Mark Lenard]], who also played Sarek, in the television series ''{{w|Here Come the Brides}}''. His name was spelled Stempel in the series.''
+
+Spock had a half-brother named [[Sybok]], from Sarek's first marriage. Sybok rejected Vulcan logic and embraced his emotions. Sybok left Vulcan when Spock was very young in search of the mythical Vulcan "[[heaven]]" known as [[Sha Ka Ree]]. ({{n|TOS|The Final Frontier}})
+
+Spock's parents, in accordance with Vulcan tradition, arranged for Spock to be betrothed to a Vulcan girl named [[T'Pring]] while Spock was very young. ({{e|TOS|Amok Time}}) 
+
+At some point during his childhood, he used to meet with his father's friend [[Tarok]] who was like an uncle and was called ''"Takta"'' in a loving manner. He used to tell stories to young Spock of the time before the [[Vulcan Reformation]]; some of these tales were considered inappropriate by other Vulcans. ({{n|TOS|Avenger}})
+
+[[file:spock, young and old.jpg|thumb|left|The seven-year-old Spock and his older self in [[2237]].]]
+At the age of seven, Spock defied his father's wishes and journeyed into the {{planet|Vulcan}} desert known as the [[Vulcan's Forge|Forge]] in an attempt to complete the ''[[kahs-wan]]'', the traditional Vulcan coming of age ritual. With the assistance of his cousin Selek (actually Spock himself from the future) and the sacrifice of Spock's pet [[Sehlat]], [[I-Chaya]], young Spock completed the ''kahs-wan'' ritual. It was at this time that Spock chose the Vulcan way of life over that of his human mother. ({{e|TAS|Yesteryear}}) 
+
+Even after the ritual was complete, Spock would continue to defy Sarek and head into the Vulcan wilderness; Sarek would eventually track Spock on one of these journeys and Spock would explain his reasoning for his adventures. ({{c|ST|Spock: Reflections, Issue 1}})
+
+When Spock was a boy, he would often disappear into the mountains for days at a time. His father asked him what he had done and where he had gone but Spock refused to tell him. Sarek forbade him to go but he went regardless and endured the punishment for disobeying his father. Shortly before his death in [[2368]], Sarek told [[Captain]] [[Jean-Luc Picard]] that he secretly admired "the proud core of him that would not yield." ({{e|TNG|Unification}})
+
+:''The [[novelization]] of "''Yesteryear''" spelled Spock's pet's name as "Ee-Chaya".''
+
+Spock's parents took in orphan [[Michael Burnham]] as part of their family. Spock at first did not welcome her and retreated to his room. There, he spooked Burnham with a drawing of a dragon-like monster. Spock ignored her. Following the [[Logic extremist]]s bombing of the [[Vulcan Learning Center]], Spock was told by a Red Angel that Burnham had ran away to the outskirts of [[ShiKahr]]. ({{E|DSC|Brother|Point of Light|If Memory Serves}})
+
+As a child, Spock traveled with his parents as part of their duties in the [[Federation]] [[diplomacy]] services, and had occasion to be present at some key events in Federation [[history]]. When [[Klingon]] [[Captain]] [[krenn sutai-Rustazh|Krenn]] visited [[Earth]] in the [[2230s]] [[decade]], Spock purportedly discussed [[game]]s with him in an [[embassy]] meeting room, and the two had a [[chess]] match. Without mentioning Spock by name, referring to him only as the son of the Vulcan ambassador, the incident was part of a dramatized re-telling in the [[literature|novel]] ''{{dis|The Final Reflection|23rd century}}'' decades later, of which Spock only remarked that the account was part of a fictional work. ({{n|TOS|sub={{st|Worlds Apart}}|The Final Reflection}})
+
+:''Spock's part of ''The Final Reflection''{{'}}s narrative was written by a 23rd century author, based on notes passed on from other persons, and is unclear if he did or said the specific things described in that work of fiction.''
+
+===Education===
+Spock faced a great decision in his need to decide which path to follow for his higher education.
+
+Spock's decision to attend [[Starfleet Academy]] was influenced by his interactions with [[B6 Blue]], a [[Nasat]] scientist on {{planet|Vulcan}} during Spock's youth. Through her, Spock learned of Starfleet's more open and adventurous approach to science. ({{ss|TOS|sub=Constellations|Devices and Desires}})
+
+In the year [[2247]], Spock befriended a human youth named [[David Rabin]], the son of a [[Starfleet]] [[captain]]. After a harrowing encounter with a Vulcan madman named [[Sered]] in the area of the Forge called the [[Womb of Fire]], Spock decided to again defy his father's wishes. This time, instead of joining the [[Vulcan Science Academy]] as his father wished, Spock decided to follow Rabin's lead and instead joined [[Starfleet Academy]]. ({{n|TOS|{{nd|Vulcan's Forge}}}}; {{r|ST|The Visual Dictionary}})
+
+In [[2249]], Sarek was given the choice of sponsoring either Spock or Spock's foster sister [[Michael Burnham]] for the Vulcan expeditionary fleet - they would not allow both to join the fleet. Given that choice, Sarek decided to sponsor Spock, and informed Burnham that the Vulcan fleet had rejected her candidacy. Spock decided to attend [[Starfleet Academy]] anyways the following year, rendering the sacrifice of Burnham's opportunity unnecessary. Spock's decision led to an eighteen-year rift between Spock and Sarek. ({{e|DSC|{{ed|Lethe}}}})
+
+===Starfleet Academy===
+[[file:spock, cadet.jpg|thumb|Cadet Spock.]]
+At the Academy, Spock led his year in [[Astrography]], [[Comparative xenobiology]], [[Semiotics]], [[Quantum mechanics]], [[Warp engineering]] and four other disciplines. ({{c|EV|Flesh of My Flesh}})
+
+Spock was friends, and often worked with, [[Armand St. John]], who claimed Spock was the only person in the [[Federation]] capable of understanding his brilliance. Spock suspected they found something in common in that both of their respective fathers disapproved them of attending Starfleet Academy. The two often fought, as Spock found the shortcuts that St. John employed in his research to be dangerous. Spock was proved correct when St. John was expelled after one of his experiments caused extensive damage to the campus. Spock would meet St. John again years later at the [[Pollux II]] laboratory while serving aboard the {{uSS|Enterprise|NCC-1701}}. ({{c|TOS|All of Me}})
+
+:''There is also a series of [[starfleet Academy (1990s book series)|Starfleet Academy]] novels that feature Spock at the Academy, including ''[[Crisis on Vulcan]]'' (which is set before Spock enters the Academy), ''{{nov|Aftershock}}'' and ''[[Cadet Kirk]]''.
+
+:''The [[Star Trek: The Original Series|''TOS'']] [[novel]]s ''[[The Entropy Effect]]'' and ''[[The Final Reflection]]'' also mention Spock studying at the [[Makropyrios]].
+
+Spock took the two-year Vulcan curriculum and an additional series of cadet cruises at Starfleet Academy before being commissioned as an [[officer]] at age 19, around the turn of the [[2250s]] decade. ({{n|TOS|{{nd|Vulcan's Glory}}}})
+
+===The ''Enterprise'' under Pike===
+====Early Voyages Begin====
+In [[2253]], when Spock was still a [[cadet]], [[Captain]] [[Christopher Pike]] of the {{uSS|Enterprise|NCC-1701}} met with him with an offer; the ''Enterprise'' was about to begin a long term mission to chart the [[Pathiad Nebulatae]], but the ship's [[chief science officer]] had been diagnosed with [[Virillian toxic fever]]. To fill the vacant position Pike offered the promising cadet Spock an internship on the ''Enterprise'', with the rank of [[acting ensign]]. Spock accepted. ({{c|TOS|Flesh of My Flesh}}) 
+
+Years later, while under the influence of a Klingon [[mind-sifter]], Spock had a hallucinatory experience of his first day on the [[bridge]] as an ensign and acting [[science officer]]. ({{ss|TOS|Chaotic Response}})
+
+:''Please note that the concept of Spock being aboard the ''Enterprise'' as a young ensign is contradicted by {{n|TOS|Vulcan's Glory}}, where he was an experienced [[lieutenant]] who had never before met Pike or been aboard the vessel.''
+
+====Vulcan's Glory====
+[[file:spockpike.jpg|thumb|Lt. Spock and Captain Christopher Pike of the USS ''Enterprise'' and the ''Vulcan's Glory'' emerald.]]
+After Spock completed a three-year tour (around the turn of the [[2250s]] decade) as an [[ensign]] and assistant [[science officer]] aboard a [[cutter]] and a two-year tour (ending [[December]], [[2253]]) as [[third officer]] and [[science officer]] of the {{uSS|Artemis|NCC-1087}}, he was promoted to [[lieutenant|full lieutenant]] and joined the crew of the {{uSS|Enterprise|NCC-1701}} as [[chief science officer]] and [[second officer]] in [[2253]], under the command of Captain [[Christopher Pike]]. At first Pike was nervous about the possibility of having a [[Vulcan]] on the bridge, feeling that Spock's Vulcan heritage would mean that he wouldn't be able to "gut out" command decisions. ({{n|TOS|{{nd|Vulcan's Glory}}}})
+
+One of Spock's first assignments on the ''Enterprise'' was to lead the [[landing party|landing parties]] to [[GS391]] and [[Areta]] searching for the lost Vulcan treasure called [[Vulcan's Glory]], a huge, natural, uncut [[emerald]].
+
+Spock became romantically involved with a Vulcan woman on his staff named [[T'Pris]], and briefly considered dissolving his bond with his betrothed back home, [[T'Pring]]. Tragically, T'Pris was murdered by a human crewmember with one-eighth Vulcan [[blood]] named Lieutenant [[Daniel Reed (Lieutenant)|Daniel Reed]], whose maternal great-grandmother had been disgraced when the Glory had originally been lost. ({{n|TOS|{{nd|Vulcan's Glory}}}})
+
+====Eleven years of service====
+[[file:spock EV.jpg|thumb|Spock in the [[2250s]].]]
+Spock quickly became a valued member of the ''Enterprise crew'', spending eleven years under Pike's command. ({{e|TOS|The Menagerie, Part I}})
+
+Early in his service aboard the ''Enterprise'', Lieutenant Spock joined Captain Pike and Lieutenant [[José Tyler|Tyler]] on a shuttle mission to planet [[Filos 4]]. While evaluating Commander [[Knoxville]]'s work in developing alternative [[transporter]] technologies, a malfunction caused Spock to fall through a portal to another location, and Captain Pike jumped through after him. Following their return to the ''Enterprise'', Spock submitted a report to Starfleet, which led them to suspend the experiments indefinitely. ({{c|ST|sub=Spock: Reflections|{{a|Spock: Reflections, Issue 2|Issue 2}}}})
+:''According to the comic book, this was Spock's first mission aboard the ''Enterprise'', contradicting numerous other sources that ''also'' depict his first mission under Pike's command.''
+
+In [[2254]] he diagnosed, and helped to cure the vessel from a [[Ngultor]] [[virus]]. ({{c|EV|Flesh of My Flesh}}) 
+
+Not long after he was among the injured during the [[coup]] on [[Rigel VII]], he saved the ''Enterprise'' {{'}}s Nurse [[Gabrielle Carlotti]] from a [[Kaylar]] mace blow but was then thrown against a wall, damaging his leg ({{c|EV|Our Dearest Blood}})
+
+Soon after the incident on [[Talos IV]], the ''Enterprise'' discovered an [[Interspacial Rift]] that opened once every 33.4 years that led to the edge of the area of the [[galaxy]] known as the [[Gamma Quadrant]].
+
+Spock was part of a delegation that met with the [[Calligar]], a race that lived in a series of satellites orbiting a world in flame on the other side of the rift. ({{n|TOS|The Rift}})
+
+On the [[planetoid]] [[Darien 224]], Spock and a landing party from the ''Enterprise'' discovered the [[Last-of-all-Cities]], a lost [[colony]] of Vulcans which crashed on the planet two millennia before, and had left Vulcan before the Time of Awakening and the logic-reformation. A splinter group from the colony (who wished to remain in isolation) had captured the {{uSS|Cortez|NCC-1834}} in the hopes of using it to oppose the rest of the colony, which wished to return to Vulcan as conquerors. While Spock and the [[landing party]] did their best to keep relations with the emotional Vulcans good, Spock learned a lot about the nature of the Vulcan people. The ''Cortez'' and the colony were ultimately destroyed when they used an ancient psionic weapon. Following the incident, Spock re-assessed his way of life and underwent a purification ritual, removing what few Human [[emotion]]s he did have and devoting himself fully to a life of [[logic]] and intellect, surmising to Captain Pike ''"Passion kills, Captain. Logic does not"''. ({{c|EV|{{cd|Cloak and Dagger}}}})
+
+:''"Cloak and Dagger" was evidently an effort to explain why Spock seemed to display emotions in his first appearance in "The Cage".''
+
+In [[2255]] Captain Pike informed Spock that a position had opened up on board the {{USS|Intrepid|NCC-1631}}, which was entirely crewed by Vulcans. Pike told Spock if he chose to apply for the position, he would support Spock as it would be a good career move for the Vulcan. He asked Spock to think it over and come back to him when he made a decision. A few days later the ''Enterprise'' experienced an outbreak of [[rigelian fever]] which required the ship to divert to Cypria III in order to obtain the materials to manufacture a cure. After the materials were obtained from the Cyprians and the outbreak contained Spock informed Pike that he had decided to stay on the ''Enterprise'' and not apply for the position on the ''Intrepid''. ({{n|TOS|Child of Two Worlds}}) 
+
+In May of [[2255]], Spock, with his foster sister, the {{USS|Shenzhou}}'s acting [[XO]] Lieutenant [[Michael Burnham]] entered the {{dis|Juggernaut|Turanian}} to disable it before it wipes out the colony on [[Sirsa III]]. Together, Spock and Burnham passed a number of challenges and Spock [[Mind meld]]ed with her to keep in contact with her. They then discovered that this ship belonged to the [[Turanian]] [[Turanian Empire|Empire]] who deemed both him and Burnham worthy of joining the Empire. However, when the Juggernaut attacks both the ''Enterprise'' and the ''Shenzhou'', Spock and Burnham set their phasers to overload. This disabled the Juggernaut. ({{n|DSC|Desperate Hours}})
+
+====''Discovery''====
+Following the end of the [[Federation-Klingon War of 2256-2257|Federation-Klingon War]] of [[2256]]-[[2257|57]], Spock took a leave of absence from Starfleet due to a premonition about several [[Red burst]]s. On a unnamed planet, Spock encountered the Red Angel from his childhood. He received visions from the [[Red Angel]] that showed the destruction of Earth, Vulcan, Andor and Tellar. The encounter also caused Spock to experience time non-linearly. He decided to commit himself to the psychiatric unit on [[Starbase 5]]. When the red bursts happened, Spock decided to leave despite his doctors' objections. He used a Vulcan nerve pinched on three of his doctors and took a shuttlecraft. ({{e|DSC|Brother|{{ed|New Eden}}|Point of Light|6=If Memory Serves}})
+
+Starfleet believed that Spock had killed his doctors and was wanted for murder. Both Section 31 and the {{USS|Discovery}} under Captains Leland, {{Mu|Philippa Georgiou|Georgiou}} and Pike searched for him and his shuttle. Eventually, Spock abandoned his shuttle and returned to Vulcan. There, his mother shielded him from everyone in a sacred crypt lined with [[Katra stone]]s. Spock hid there until Burnham and Sarek discovered him and turned him over to Captain Leland in order to "repair" his mind. However, Spock and Burnham escaped to a shuttle when Georgiou warned them about the technology that would destroy his mind. ({{e|DSC|Saints of Imperfection|Light and Shadows}})
+
+[[file:spockHighCountry.jpg|thumb|Spock in 2259.]]
+After the climactic battle with {{dis|Control|program}}, Spock returned to the ''Enterprise'' and shaved his [[beard]]. Some months later, he observed the last red signal from his lost foster sister. Spock, Number One and the rest of Pike's crew continued their missions to strange new worlds. ({{e|DSC|Such Sweet Sorrow}}; ''{{sT|Strange New Worlds}}'')
+
+===The ''Enterprise'' under Kirk===
+In [[2264]], Pike's time as Captain of the ''Enterprise'' was coming to an end as Pike was due to be promoted to [[Fleet Captain]]. By then Pike was quite comfortable with having Spock as part of his crew. Spock was one of the few officers to remain on the ''Enterprise'' after Pike left, and Pike felt better about turning the ''Enterprise'' over to [[Captain]] [[James T. Kirk|James Kirk]] as Spock would be remaining on board, serving as both Kirk's [[first officer]] and science officer. Pike by then had come to respect Spock's dedication to [[logic]], and felt that Spock would keep young Captain Kirk from acting rashly. ({{n|TOS|Burning Dreams}}; {{rpg|WizKids|Attack Wing}})
+
+''According to the elder Spock in {{n1|TOS|{{dis1|Star Trek|2009}}}}, "In both our histories the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit.''
+
+====The Five-Year Mission====
+Together, Spock, James T. Kirk and the crew of the ''Enterprise'' [[Voyages of the USS Enterprise (NCC-1701) (2264 to 2270)|made history]].
+
+One of the first successful missions in [[2265]] was making [[first contact]] with the [[Archernarian]]s of [[Archernar IV]]. There, Spock defused the situation was by making a screeching noise to prevent Lt. [[Lee Kelso]] from firing his [[phaser]] at the Archernarians. ({{c|TOS|Mission's End, Issue 1}})
+
+In [[2266]], the ''Enterprise'' was the first [[Federation]] ship to officially view the true appearance of the [[Romulan]]s, who looked remarkably like Vulcans. Spock confirmed that it was indeed likely that they were a war-like offshoot of the Vulcans. ({{e|TOS|Balance of Terror}})
+
+In [[2267]], Spock came to the aid of his former Captain, Christopher Pike, after Pike had become an invalid barely capable of communication after exposure to [[delta radiation]]. Spock risked the death penalty by breaking [[General Order 7]] and returning Pike to Talos IV, where the Talosians could give Pike the illusion of a normal existence. ({{e|TOS|The Menagerie}})
+
+[[file:spockEnterpriseLogs3.jpg|thumb|''Pon farr''.]]
+Later that year, Spock felt the fires of ''[[pon farr]]'' and returned to Vulcan to wed his betrothed, [[T'Pring]]. At the ceremony, T'Pring chose instead to pit Spock against Kirk in combat while Spock was enveloped by the ''[[plak tow]]'', or "blood fever", in order to break her engagement to Spock and wed a Vulcan named [[Stonn]] instead. ({{e|TOS|Amok Time}})
+
+Soon after, Spock was reunited with his parents when the ''Enterprise'' escorted a complement of [[ambassador]]s, including [[Sarek]] and [[Amanda Grayson|his wife]], to a diplomatic conference on the codenamed planet [[Babel]]. During the journey, Sarek suffered a cardiac episode requiring immediate surgery. Sarek almost died when Spock's presence was required for a massive "T" negative [[blood]] transfusion, but Spock refused to relinquish his duties to the ''Enterprise''. After Spock was relieved of duty, he reported to [[Dr.]] [[Leonard McCoy]] in [[sickbay]] and gave the transfusion, saving Sarek's life. The incident ended an eighteen-year rift between Spock and Sarek. ({{e|TOS|Journey to Babel}})
+
+In [[2268]], the ''Enterprise'' was ordered to covertly enter the [[Romulan Star Empire]] and retrieve a Romulan [[cloaking device]]. It was during this incident that Spock first met the Romulan woman known as [[Charvanek]]. ({{e|TOS|The Enterprise Incident}}) 
+
+In [[2269]], Spock and Dr. [[Leonard McCoy]] were sent 5,000 years into the past of the world [[Sarpeidon]], where Spock met and became romantically involved with a woman named [[Zarabeth]]. Unbeknownst to Spock when he returned to the [[23rd century]], he left Zarabeth pregnant with his son, [[Zar]]. ({{e|TOS|{{ed|All Our Yesterdays}}}}; {{n|TOS|Yesterday's Son}})
+
+Later that year while studying Vulcan history using the [[Guardian of Forever]], the [[timeline]] was changed, forcing Spock to travel back through the Guardian in order to preserve his own existence. Arriving in Vulcan's past, Spock posed as a cousin of Sarek named '''Selek'''. Spock saved his younger self from a ''[[le-matya]]'' attack during his younger self's ''[[kahs-wan]]'' trials. The timeline restored, Spock was returned to [[Gateway (planet)|the Guardian's world]]. ({{e|TAS|Yesteryear}})
+
+When the religious [[Crusaders]] attacked the Federation from another dimension, Spock proved vital in defeating their attempt to forcibly convert the Federation to follow their Truth and their belief that different cultures could not cooperate. By making contact with the Crown of the God-King [[Jaenab]], which allowed him to make telepathic broadcasts to his people, while Kirk kept Jaenab occupied, Spock used a mind meld to share his own experience of different cultures interacting by using his own parents as an example, the discovery prompting Jaenab to call off his crusade and enter isolation to examine his own motives. ({{n|TOS|The Weight of Worlds}})
+
+In [[2270]], towards the end of the five-year mission, Spock encountered [[Berlis Aknista]] after the ''Enterprise'' rescued him. Berlis had a very powerful form of telepathy that attracted Spock and eventually led to Spock interlocking his mind with Berlis, but the connection would be broken soon after. As Spock sat in his cabin afterward he felt Berlis probing his mind and killed him in order to avoid further interference by Berlis. ({{n|TOS|Troublesome Minds}})
+
+===''Kolinahr''===
+When the five-year mission of the ''Enterprise'' came to an end in [[2270]], Captain Kirk recommended Spock for the command of the science vessel, the {{uSS|Grissom|NCC-638}} and the {{uSS|Enterprise|NCC-1701}}. Spock turned down the offer as he believed that being in command, even of a science ship, would keep him from the scientific research that was his specialty.
+
+Spock returned to Vulcan for six months leave with the intention of returning to Starfleet and serving again with Kirk. After Kirk accepted a promotion to [[Admiral]], something that he swore he would never do, Spock resigned from Starfleet and took a teaching job at the [[Vulcan Science Academy]]. He soon met and became romantically involved with a Vulcan woman named [[T'Sura]]. The couple soon bonded, becoming betrothed to each other.
+
+When the ancient ''[[katra]]'' of an unstable and very powerful Vulcan named [[Zakal]] found a host and began to terrorize the region in [[2271]], Spock was drawn into the events, as were Kirk, McCoy and McCoy's friend [[Keridwen Llewellyn]]. Zakal was stopped, but at the cost of Llewellyn's life.
+
+Spock blamed himself for Llewelyn's death, believing that it was his lack of emotional control that brought about the circumstances of her death. As a result, Spock terminated his link with T'Sura, and instead opted to become a postulate of ''[[Kolinahr]]'' in order to shed all of his remaining emotions. ({{n|TOS|The Lost Years}} & {{c|TOS|Mission's End}})
+
+In late [[2272]] Spock was preparing to achieve the final stage of ''kolinahr'' by severing all ties to friends and family. Despite his efforts, feelings of friendship and affection persisted for his human friends, Kirk and McCoy, as well as the sense that his friends were in some sort of peril. 
+
+In an attempt to break his bonds to Kirk and McCoy once and for all, Spock performed the ritual of ''[[Sekhet]]'' in order to purge his remaining emotions. After the third day of motionless meditation without food or water, the sense of his friends in danger ceased.
+
+Upon the completion of the ritual meditation Spock believed that had finally purged himself of his residual feelings for his friends, when he felt an [[alien]] presence from the depths of [[space]]. He dismissed the feeling as no more than the after-effect of his meditation ritual and thought nothing more of it. ({{n|TOS|Recovery}})
+
+===V'Ger===
+Several weeks later, in early [[2273]], Spock was set to perform the ritual with the [[Vulcan master]]s that would indicate that he had finally achieved ''kolinahr'', when he again felt the alien mind from across the vastness of space. It was a mind of pure logic, yet was empty, and it stirred his human emotions and blood. After being told by the masters that he had not achieved ''kolinahr'' and that his answer lay elsewhere, Spock set off in search of the source of the call from space.
+
+Fortunately for Spock, Admiral Kirk and the ''Enterprise'' were in search of the same entity, and Spock joined the ''Enterprise'' in their search for the [[lifeform]] that became known as "[[V'Ger]]". Spock's Starfleet commission was then reactivated and he offered his services as [[Chief Science Officer]] for the mission.
+
+After melding with V'Ger, Spock realized that V'Ger, for all of its vast intelligence and logic, was empty, lost and devoid of further purpose. The experience made Spock realize that logic alone was not enough for the balance that he sought. Spock chose not to return to Vulcan and the study of ''kolinahr'', choosing instead to return to [[Starfleet]], serving on the ''Enterprise'' under Kirk in his former position. ({{mnc|TOS|The Motion Picture}})
+
+===Zar===
+
+====Yesterday's Son====
+In [[2269]], Spock was sent back 5,000 years into the past of the world [[Sarpeidon]], and had a brief but passionate relationship with [[Zarabeth]], a woman that had been banished to live out her life alone in the barren, frozen wasteland of Sarpeidon's northern hemisphere. ({{e|TOS|{{ed|All Our Yesterdays}}}})
+
+A year and a half later, in late [[2270]], while studying Sarpeidon's historical records, Spock found evidence in the form of a 5,000-year-old cave painting that indicated that Zarabeth had bore his child in the icy wastes.
+
+After an appeal from [[T'Pau]] to the Federation Council, Spock obtained permission to use the [[Guardian of Forever]] to visit Sarpeidon's past and bring Zarabeth and son home with him.
+
+Things did not go exactly as planned, and Spock, Kirk, and Dr. [[Leonard McCoy]] found themselves arriving 10 years later in Sarpeidon's past than planned. Zarabeth was dead, killed in an avalanche, and Spock's son, [[Zar]], was nearly an adult.
+
+Spock brought the boy back to the ''Enterprise'' with him, but their relationship was strained. Zar believed that Spock had only retrieved him out of a sense of duty, and not out of any kind of fatherly feeling. Spock, not knowing how to deal with the emotions Zar had stirred in him, had been unable to convince Zar otherwise.
+
+Zar had unusually strong [[telepathy|telepathic]] talent, even surpassing the skills of his father.
+
+While studying Sarpeidon's [[history]] records, Zar found more evidence of his existence in his homeworld's past. In fact, he was an important historical figure whose absence would profoundly affect the timeline.
+
+After helping Spock foil a plan by the [[Romulan]]s to seize the Guardian of Forever, Zar prepared to return to Sarpeidon's past. But before he left, Spock shared a [[mind meld]] with Zar, allowing him to experience the true depths of his father's feelings for him.
+
+[[file:spockzar.jpg|thumb|Spock, his son Zar, and the Guardian of Forever.]]
+Zar used his telepathic power to direct the Guardian to deposit him on Sarpeidon's southern continent, where he would begin his life's work. ({{n|TOS|Yesterday's Son}})
+
+: ''The span of "two years" since ''All Our Yesterdays'' was reduced to about eighteen months in [[the Star Trek Fiction Timeline]].''
+
+===Time For Yesterday===
+Nearly fifteen years later, in early [[2285]], the Guardian had seemingly malfunctioned, and was ninety days away from actually destroying the universe. After Spock was able to momentarily stabilize the portal, he jumped through with Kirk and McCoy with intent of bringing back Zar, who was the only person to successfully communicate telepathically with the Guardian.
+
+Spock located Zar, who was at the point in the timeline where history recorded his death in battle, and explained the situation to him. But Zar refused to abandon his troops on the eve of battle and would not help with the Guardian.
+
+It was only at the urging of Zar's new wife, [[Wynn]], whose precognitive abilities saw this as the only way for Zar to survive the coming battle, did Zar agree to leave.
+
+After using his powers to help the Guardian regain control of its functions, Zar returned to Sarpeidon's past to meet his fate.
+
+Spock, however, was not willing to stand by idly and let his son die. He followed Zar back to the past, and with Spock's assistance, Zar survived the battle.
+
+After returning to the ''Enterprise'', Spock decided not to seek out Zar's fate in the new timeline, choosing instead to remember him as he saw him last - alive, well, and happy. ({{n|TOS|Time for Yesterday}})
+
+===Death and Rebirth===
+
+====The ''Genesis'' Incident====
+[[file:spock wok.jpg|thumb|Spock in 2285.]]
+By [[2285]], Spock had been promoted to Captain and was assigned to Starfleet Academy, commanding the ''Enterprise'' as a teacher on a training vessel. Spock was commanding a training cruise (with an inspecting [[Admiral]] [[James T. Kirk|Kirk]] on board) when [[Khan Noonien Singh]] escaped from [[Ceti Alpha V]] with a number of his followers, who had earlier accompanied him into exile. Spock relinquished command to the senior officer, stating as a [[Vulcan]] it was clearly [[logic]]al-having, "no ego to bruise." Hijacking the {{uSS|Reliant|NCC-1864}}, Khan tried to avenge the death of his [[Marla McGivers|wife]], which he blamed on Kirk. After a deadly game of "[[cat]]-and-[[rodent|mouse]]" in the [[Mutara sector|Mutara]] [[Nebula]], the ''Reliant'' was disabled by the ''Enterprise'', and Khan was fatally injured. Before he died, however, Khan activated the [[Genesis Device]] that he had earlier stolen from ''[[Regula I]]''.
+
+The [[warp engine]] of the heavily damaged ''Enterprise'' was off-line when Khan activated the Genesis Device countdown sequence. As a result, the ''Enterprise'' would have been caught in the detonation of the device and destroyed. Realizing this, Spock went to engineering, and was about to enter the [[dilithium]] crystal chamber when stopped by [[Leonard McCoy|McCoy]]. Rendering McCoy unconscious with a [[Vulcan nerve pinch]], Spock stopped long enough to enter into a [[mind meld]] with McCoy. ({{mnc|TOS|The Wrath of Khan}}) Thanks to [[Jonathan Archer]] successfully carrying [[Surak]]'s ''[[katra]]'', Spock knew it was possible for a human brain to house a Vulcan ''katra'', which gave him the confidence to meld with McCoy to prepare for the transfer of his ''katra'' at the end. ({{n|TOS|The Autobiography of Mr. Spock}}) 
+
+McCoy regained consciousness a few moments later. Both he and [[Montgomery Scott]] watched in horror as Spock entered the [[radiation]] soaked chamber and began realigning the dilithium crystals. Spock succeeded in bringing the warp engines back online, and the ''Enterprise'' was able to escape the detonation of the Genesis Device. But by then, Spock had already received a fatal dose of radiation.
+
+Summoned to engineering, Kirk was prepared to enter the chamber himself and pull Spock out. Kirk was held back by McCoy and Scott before he could flood the whole engineering section with radiation. When Kirk protested that Spock would die, Scott replied that Spock was dead already, with McCoy confirming that it was too late for Spock. The two friends spoke to each other for what was apparently the final time. Spock saw his sacrifice as his solution to the [[Kobayashi Maru scenario]], and asked Kirk what he thought of his solution. Before dying from radiation [[poison]]ing, Spock gave Kirk the Vulcan salute, and told Kirk to, "Live long and prosper."
+
+A short time later, a funeral was held for Spock in the [[torpedo]] bay of the ''Enterprise''. As Captain Spock's will stated that Spock was not to be returned to Vulcan, Admiral Kirk decided to have his friend's body placed in a [[photon torpedo]] casing and fired into the [[space]] above the newly formed [[Genesis Planet]]. It was Kirk's intention that Spock's body would be cremated when the torpedo casing burned up upon entering into the [[atmosphere]] of the Genesis Planet. For the eulogy, Kirk said, "Of my friend, I can only say this: of all the souls I have encountered in my travels, his was the most...[[human]]." ({{mnc|TOS|The Wrath of Khan}})
+
+However. the planet was still forming when the torpedo was fired from ''Enterprise'', and the gravitational fields of the Genesis Planet were in flux at the time. As a result, instead of burning up in the atmosphere or crashing into the planet, Spock's torpedo soft-landed on the surface. Over the next few weeks, the remnants of the Genesis wave re-generated the body of Spock. His cells were regenerated as that of a child's, which began to rapidly age as the Genesis Planet aged. A survey mission from the {{uSS|Grissom|NCC-638}} soon arrived, mistaking quickly evolved microbes near Spock's landing site as the [[animal]] [[lifeform]]s detected from the ''Grissom''. He was later discovered by [[Dr.]] [[David Marcus]] and [[Lieutenant]] [[Saavik]]. By then, Spock's body had aged to be the equivalent of eight to ten [[Earth]] years of age.
+[[file:fal-tor-pan.jpg|thumb|Spock undergoing [[Fal-tor-pan]] on Vulcan.]]
+In orbit, the ''Grissom'' was destroyed by a [[Klingon]] ''[[HMS Bounty|bird-of-prey]]'', commanded by [[Kruge]]. While Kruge's men searched for the ''Grissom'' survivors, Spock's body and the Genesis Planet were rapidly aging. As Spock's body became that of a young man and began experiencing ''[[pon farr]]'', Saavik helped the Spock through this.
+
+Meanwhile on [[Earth]], Spock's father [[Sarek]] revealed to Kirk that Spock may have transferred his ''katra'' into a different mind. After failing to find the ''katra'' in Kirk's mind, the two searched through engine room recordings of Spock's final moments, finding that Spock had transferred his ''katra'' into McCoy's mind. Sarek requested that both McCoy and Spock's body be brought to Vulcan so that the two could find peace. When [[Starfleet]] refused to allow Kirk to return to the Genesis Planet, Kirk and the senior staff of the {{uSS|Enterprise|NCC-1701}} stole the ''Enterprise'' and traveled to the Genesis Planet.
+
+By the time the ''Enterprise'' arrived in [[orbit]], Marcus, Saavik and Spock's body were captured by [[Kruge]]. Overwhelmed by the battle, the ''Enterprise'' was disabled. When Kruge's men killed Doctor Marcus, Kirk agreed to surrender the ship. Kirk and the ''Enterprise'' crew beamed down to the Genesis Planet after setting the [[auto-destruct]] device of the ''Enterprise''. Several of Kruge's warriors beamed aboard the ''Enterprise'' and were killed when the [[auto-destruct]] device destroyed the ship.
+
+Kruge then beamed down and confronted Kirk on the surface of Genesis. He ordered [[Maltz]] to beam everyone else except himself, Kirk, and Spock on board his ship. Kirk and Kruge fought on to the edge of a cliff overlooking a sea of lava. When Kruge tried to pull Kirk into this sea of lava, Kirk had enough and kicked Kruge away, who fell to his death. Spock's body had by now reached the same age as it was just prior to Spock's entering the dilithium crystal chamber of the ''Enterprise''. Beaming on board the [[Klingon]] ship, the crew managed to capture the ship from Maltz - the only warrior left on [[HMS Bounty|the ship]] - and set course for [[Vulcan]].
+
+Arriving at Vulcan, the crew of the late ''Enterprise'' climbed the steps of [[Mount Seleya]] - where the crew of the ''Enterprise'' believed that Spock's katra would be transferred to the [[Hall of Ancient Thought]]. Upon arriving at the summit of Mt. Seleya, Sarek requested instead that ''[[fal-tor-pan]]'', or "the refusion" of Spock's body and mind be performed. For the first time in many years, ''fal-tor-pan'' was performed by the High Priestess [[T'Lar]], removing Spock's ''katra'' from McCoy's mind and placing it back in Spock's body. ({{mnc|TOS|The Search for Spock}})
+
+Spock would later write in his autobiography that his memories of the time were hazy, but he remembered seeing Mt. Seleya through Dr. McCoy's eyes, the long and exhausting climb up the steps, the grueling ''fal-tor-pan'' ritual that lasted throughout the night, and waking up the next morning in his own body. ({{n|TOS|The Autobiography of Mr. Spock}})
+
+===The mirror universe and the ''Surak''===
+Soon after, Kirk and his crew took the bird-of-prey to the ''[[Regula I]]'' [[space station]] in order to have a funeral service for David Marcus with his mother, [[Carol Marcus|Carol]] while the still-unstable Spock recuperated on Vulcan.
+
+[[file:spockDC1-11.jpg.jpg|thumb|Deadly reflection.]]
+As his recovery seemed to take a turn for the worse, Spock was confronted in his home by a representation of himself from one of the variant [[mirror universe]]s, who had come to attempt to gain the secret of the ''Genesis'' device from his counterpart's [[DNA]].
+
+The two Spocks mind-melded and battled on the mental plane, with the twin results of Spock's mental instability being cured, and the mirror-Spock switching sides.
+
+The two Spocks set off for the mirror-universe, following [[James T. Kirk|Kirk]] in the bird-of-prey, who had re-commandeered the {{uSS|Excelsior|NCC-2000}} from {{mu|James T. Kirk}}, and taken her to the mirror-universe in an attempt to forestall an invasion. 
+
+Upon arrival in the mirror-universe and catching up with Kirk, the two Spocks assisted Kirk in his plans to assist the underground resistance fighting the [[Terran Empire]] led by the mirror-{{mu|David Marcus}}. 
+
+Upon returning to Earth, it was decided by [[Grand Admiral]] [[Stephen Turner]] that while the Federation dealt with the repercussions and ramifications of the ''Genesis'' incident, Spock would command the {{uSS|Surak|Oberth class}}, a [[science vessel]] where Spock's miraculous condition could be monitored and studied. ({{c|TOS|The Mirror Universe Saga}})
+
+During his brief command of the ''Surak'', Spock and his crew encountered the planet [[Proto]], where an air-borne pollen induced dream-like states in several of the crew, and faced down an attack from a Romulan invasion team that was testing new transporter technology on the planet [[Verdee]]. ({{c|TOS|Dreamworld|The Trouble with Transporters!}})
+
+After the ''Surak'' encountered a derelict ship with only a sole surviving [[Andorian]] passenger, Spock's crew began to come down with a mysterious malady that struck down the entire ship's complement. Spock, infected but the only survivor, set the ''Surak''{{'}}s course for a nearby [[star]] in hopes of eradicating the disease.
+
+Spock was rescued from the ''Surak'' by the timely arrival of Kirk and the ''Excelsior''. Determined to find a cure for the virus, Kirk disobeyed orders and followed the infected Andorian across the [[Romulan Neutral Zone]]. With the assistance of a Romulan commander, a cure for the virus was found using the ship's [[transporter]] as a filter.
+
+Spock was cured of the virus, but the positive effects of Spock's mind meld with his mirror counterpart were undone, causing Spock's mind to unravel. Kirk and his command crew returned to Vulcan in the bird-of-prey, again in violation of orders, in order to get Spock the medical attention that he needed. ({{c|TOS|sub=The Doomsday Bug!|Death Ship!|Stand-Off!|The Apocalypse Scenario!}})
+
+===The voyage home===
+For the next three months, the senior staff of the late ''Enterprise'' remained in exile on [[Vulcan]]. During this time Spock and McCoy each participated in mind meld sessions with T'Lar to ensure that any remaining part of Spock's mind still in McCoy's mind was transferred back to Spock. Also during this time Spock underwent a Vulcan retraining program to ensure that his knowledge was intact. Because the training was based on Vulcan logic, Spock was initially unsure of how to handle questions about how he was feeling, but his mother was confident that the feelings from his human half would resurface in time.
+
+[[file:SpockST4vhs.jpg|thumb|The voyage home.]]
+When the ''Enterprise'' senior staff decided to return to [[Earth]] to face the consequences of their actions in early [[2286]], Spock decided to travel with them to offer his own testimony. What the crew expected to be a quick voyage back to Earth and the end of their Starfleet careers was sidetracked when an [[Cetacean Probe|alien probe]] arrived in Earth orbit and began damaging the planet. Spock was able to determine that the probe's transmissions were the songs sung by the extinct humpback whale species of Earth. When Admiral Kirk decided to go back in time and retrieve such whales, Spock was able to prepare the ''Bounty'' to go back in time completely from memory. He was later able to correctly guess the best course to return to the [[23rd century]].
+
+After the probe had left the [[Sol System]], the senior staff of the ''Enterprise'' stood before the [[Federation Council]] to face the consequences of rescuing Spock.  Shortly before they were to appear before the Council, McCoy went to Spock at the Vulcan Embassay and expressed worry that after the court martial he might not have the freedom to travel, along with what would happen to Spock if more mind meld sessions were required.  Spock reassured McCoy that they were indeed separated but would always retain a piece of the other.  Even though Spock had not been charged, Spock decided to stand with his shipmates. The mitigating circumstances caused by the [[probe]]'s visit to Earth prompted the Federation council to dismiss all but one of the charges - which was directed solely at Admiral Kirk. The council ordered Kirk reduced to the rank of [[Captain]], but gave him the command of the {{uSS|Enterprise|NCC-1701-A|-A}}. Spock returned to active duty in Starfleet, assuming the role of [[first officer]] on the ''Enterprise''. ({{mnc|TOS|The Voyage Home}})
+
+===The ''Enterprise''-A===
+At first, Spock harbored doubts as to whether he was fully restored and capable of performing his duties as science officer, but after he was able to quickly repair the ''Enterprise''-A's [[warp core]] on the fly after it had been sabotaged by a religious zealot, Spock realized that he was indeed fit for duty. ({{c|TOS|Choices!}})
+
+[[file:dC1 45.jpg|thumb|''[[Devil Down Below!]]''.]]
+Several weeks later, the ''Enterprise'' returned to planet [[Gamma Trianguli VI]], twenty years after Kirk destroyed the planet-controlling computer called [[Vaal]], despite Spock's strong objections. Without Vaal's influence, Gamma Trianguli VI's indigenous people had regressed into near-savagery. Kirk was forced to admit his earlier error, and Spock managed to reactivate Vaal, even briefly "joining" with it, while still granting the local population more freedom of thought and action than was previously available under Vaal. ({{e|TOS|The Apple}}; {{c|TOS|Paradise Lost!|Past Perfect|Devil Down Below!}}) 
+
+Soon after, when Kirk had been viciously attacked, stabbed through the [[heart]] by a mysterious assailant, Spock sensed it immediately. Spock met Dr. McCoy at the entrance of Kirk's quarters where Spock forced the door, and found the dying Kirk.
+
+McCoy managed to save Kirk's life, and Kirk identified [[Ensign]] [[William Bearclaw]] as his attacker. Bearclaw was a discipline case that Kirk had recently put up for transfer. After being drawn into the investigation, Spock began to harbor doubts as to Bearclaw's guilt. Spock articulated his doubts to Kirk and asked him to keep an open mind just before Kirk was again attacked by the shape-shifting [[Garth of Izar]], who had previously impersonated Bearclaw. Spock returned in time to save Kirk from Garth, dropping him with a Vulcan nerve-pinch. ({{c|TOS|Who Killed Captain Kirk?}}) 
+
+===Sybok===
+The ''Enterprise'' returned to Earth in [[2287]] so that chief engineer [[Montgomery Scott]] could track down the numerous bugs that popped up. Spock was taking his [[shore leave]] in [[Yosemite National Park]] with Kirk and McCoy when the call about an emergency on [[Nimbus III]] (aka "The Planet of Galactic Peace") came in. The ruling council, consisting of a human, a Klingon, and a Romulan, had been taken hostage. Upon viewing the recording made by the kidnapper, Spock recognized him as his half-brother, [[Sybok]], whom Spock had not seen since he was a child. Sybok had left Vulcan after he had rejected his culture's reliance on logic, and embraced his emotions.
+
+The ''Enterprise'' raced to Nimbus III, only to have the ship taken by Sybok, who employed a mysterious mental power on the ''Enterprise'' crew. Sybok took the ''Enterprise'' through the barrier at the center of the galaxy, hoping to release [[The One]], whom Sybok believed to be a [[God]]-like being from [[Sha Ka Ree]], the Vulcan "[[heaven]]". [[The One]], rather than being a benevolent force, was murderous and cruel. The One killed Sybok, and was about to do the same to Kirk when Spock rescued him with the assistance of [[General]] [[Korrd]] of the [[Klingon Defense Force]]. ({{m|TOS|The Final Frontier}})
+
+===Once a hero===
+During a [[2287]] [[landing party]] excursion to [[Dinar IV]] in search of the missing [[Federation]] [[freighter]] {{ship||Arcade|freighter}}, Spock became involved in a firefight against [[Haigy]] raiders who had grounded the vessel. When [[Security Officer]] [[Thomas Lee]] was fatally struck by a [[disruptor]] blast, Spock initiated a [[mind meld]] to attempt to stabilize the [[ensign]]. The damage to Lee's body was too great, and Spock only managed to calm Lee as the young man passed away. Spock later shared with Kirk that Lee's last conscious thought was that the ensign couldn't wait to go swimming again. ({{c|TOS|Once a Hero!}})
+
+===Gorkon===
+This incident was an early impetus for Spock to consider a more diplomatic role in [[Starfleet]] than a scientific one. ({{r|ST|The Star Trek Encyclopedia}}) The following year, when the ''Enterprise'' ferried a number of Federation diplomats to [[Starbase 49]] for a peace summit with the Klingons, Spock engaged in several conversations with Klingon diplomatic aide [[Toladal]], which further fueled these thoughts. ({{n|TOS|In the Name of Honor}})
+
+Then in [[2293]], at the behest of his father, Spock opened up talks with the Klingon [[Chancellor]], [[Gorkon]], following the destruction of the Klingon moon, ''[[Praxis]]''. The destruction of ''Praxis'' had damaged the ozone layer of ''[[Qo'noS]]'', the Klingon homeworld, and left the Empire incapable of self-sufficiency so long as hostilities with the Federation proceeded. The pair agreed to a summit between the Federation and the Empire on Earth.
+
+Spock volunteered the services of the ''Enterprise'' on Kirk's behalf to escort the Chancellor and his party to Earth. This last mission under Kirk's command (Kirk had previously announced his retirement) went disastrously wrong when a cloaked ''bird-of-prey'' commanded by the renegade [[General]] [[Chang]] attacked Gorkon's ship, killing the Chancellor and leaving the blame with Kirk. 
+
+Kirk and McCoy were arrested and tried by the Klingons for the Chancellor's assassination and sentenced to life imprisonment at the penal colony of [[Rura Penthe]]. Spock disobeyed orders from Starfleet Command to return to Earth and devised a rescue plan.
+
+After the rescue of Kirk and McCoy, Spock discovered that Kirk had been betrayed to the Klingons by [[Valeris]], his own ''protégé''. When Valeris refused to divulge the new location of the peace talks, Spock forcibly retrieved the information by establishing a [[mind meld]] with the unwilling Valeris, an action from which Valeris never fully recovered.
+
+Soon afterward at the [[Khitomer]] conference, Kirk saved the lives of Klingon Chancellor [[Azetbur]], Federation President [[Ra-ghoratreii]], and uncovered a conspiracy between Chang, Starfleet Admiral [[Lance Cartwright]], and Romulan Ambassador [[Nanclus]] to maintain the current state of hostility by assassinating the leaders suing for peace. Kirk was exonerated in the eyes of the Klingons, and a new era began between the two powers. It was here that Spock first met future Romulan [[Senator]] [[Pardek]]. ({{m|TOS|The Undiscovered Country}}, {{c|TOS|Enter the Wolves}}, {{e|TNG|Unification}})
+
+===After the ''Enterprise-A''===
+Spock joined the [[Melpomene Players]] after the decommissioning of the {{uSS|Enterprise|NCC-1701-A|-A}}. He was a part of their production of ''[[Romeo and Juliet]]''. He left the group shortly after a production of ''[[Hamlet]]'' in which he played [[Polonious]] in [[2293]]. ({{n|TOS|The Fearful Summons}})
+
+After James Kirk's apparent death aboard the {{uSS|Enterprise|NCC-1701-B|-B}}, Spock gave the eulogy for his friend. In it, he mentioned "returning the favor" due to Kirk having given Spock's eulogy. ({{r|ST|Federation: The First 150 Years}})
+
+In [[2294]], Spock, while still holding the rank of captain, was transported by the ''Victory'' to the USS ''Enterprise''-B. Captain [[John Harriman]] introduced himself to Spock and showed him the James T. Kirk dedication plaque in [[engineering]]. ({{c|ST|Spock: Reflections, Issue 1}})
+
+===Ambassador Spock===
+[[file:spockvf.jpg|thumb|Captain Spock in [[2296]].]]
+In [[2296]], three years after the presumed death of James T. Kirk aboard the {{uSS|Enterprise|NCC-1701-B|-B}}, Spock was in command of the the {{uSS|Intrepid II|Oberth class}}, a science vessel.
+
+After a reunion with David Rabin and a final confrontation with Sered on the planet {{planet|Obsidian}}, Spock began to wonder if Starfleet was still the place for him.
+
+Sered had believed that Vulcan and her sundered cousins needed each other, and Spock had come to the realization that he agreed. Except where Sered wanted to unite with the Romulans as conquerors, Spock felt that they must come together as allies, as brethren. Spock resigned his commission in Starfleet, and joined the [[Federation Diplomatic Corps]], with the ultimate goal of bringing together Vulcan and Romulus.It was during this time that Spock first met his long-standing Romulan ally in his quest for reunification, [[Ruanek]]. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+By the year [[2300]], Spock had attained the rank of [[Ambassador]], though he still found himself occasionally involved in Starfleet affairs. ({{n|TOS|Cast No Shadow}})
+
+Spock soon established himself as an Ambassador of great skill, with accomplishments that rivaled even his father's.
+
+In [[2320]], Spock returned to [[Talos IV]] after being summoned to the planet by the Talosians. Having a private shuttle, Spock was able to slip away with a minimum of difficulty this time and reached Talos IV. He arrived in the Talos Star Group to find a drastically altered Talos IV. Instead of a planet with high levels of [[radiation]] and a sickly yellow appearance, now Talos IV had a healthy blue color, with radiation levels lower than that of Earth. Spock landed on the surface of the planet to find a rebuilt city. The Magistrate, or Keeper as he was originally known, had shown Spock around, and explained that Pike had recently died. He showed Spock a message Pike had recorded for Spock. Pike asked Spock to convey some of his ashes back to Earth, and to present the Talosians petition to not only repeal [[General Order 7]], but to join the Federation as well. ({{n|TOS|Burning Dreams}})
+
+In the year [[2327]], Spock and Sarek had a very public disagreement over how the Federation should shape their policy toward a new race that the Federation had contacted, the [[Cardassian]]s.
+
+[[file:spocksarek.jpg|thumb|Ambassadors Spock and Sarek, ''circa'' 2327.]]
+Matters were made worse by Sarek's new wife, [[Perrin]]. Spock's mother, Amanda, died in the year [[2293]] of natural causes. Sarek had left his place at Amanda's deathbed when the Federation contacted him about a diplomatic emergency, knowing that he would never see his wife alive again. Spock had long harbored resentment against his father for this. ({{n|TOS|{{nd|Sarek}}}})
+
+In the years that followed Amanda's death, Sarek had found himself to be lonely, and had recently married the much younger [[Perrin]].
+
+Perrin angered Spock, when she drunkenly gave him an ultimatum to apologize to Sarek on the [[Cardassian]] issue, or he would no longer be welcome in Sarek's home. Spock responded by saying, "In that case, I shall not trouble you by visiting (Sarek and Perrin's home in) [[Shi'Kahr]] again". This began a new rift between Spock and Sarek that would last until Sarek's death in [[2368]]. ({{c|TOS|Enter the Wolves}})
+
+===Saavik===
+Spock first met his future wife, [[Saavik]], in [[2274]], when he rescued the young Vulcan/Romulan hybrid from a barbaric existence on the Romulan border world of [[Hellguard]].
+
+Spock spent some time teaching Saavik Vulcan logic and discipline before bringing her to Vulcan and arranging for his parents to continue Saavik's education. When Saavik was ready, Spock sponsored her application to [[Starfleet Academy]]. ({{n|TOS|The Pandora Principle}})
+
+Saavik was present on the ''Enterprise'' when Spock experienced his death rescuing the ship from [[Khan Noonien Singh]] in the [[Mutara Nebula]], and tended to his needs after his miraculous rebirth at the [[Genesis Planet]] in [[2285]]. ({{m|TOS|The Wrath of Khan|The Search for Spock}})
+
+Spock and Saavik remained close over the years that followed, with their relationship evolving over the years from mentor/apprentice, to shipmates, colleagues, confidants, friends, and finally something more.
+
+The couple formally announced their betrothal, or engagement, in a formal ceremony on the planet Vulcan in the year [[2328]]. Among the attendees were Ambassador Sarek, [[Admiral]] Leonard McCoy and [[Lieutenant]] [[Jean-Luc Picard]]. The Lady Perrin was not in attendance.
+
+Over the years that followed, Spock's career in diplomacy and Saavik's career in Starfleet kept them from being together for long periods or planning their wedding, but they kept in close contact.
+
+Spock's repeated attempts over the years to convince Vulcan to look into the possibility of reunification with the Romulans met with little or no success. In this period he was given numerous, if more mundane, assignments (e.g., to [[Earth]] in [[2342]], to [[Andor]] in [[2343]]).
+
+In [[2344]], Spock successfully negotiated a trade agreement between Vulcan and the reclusive Federation member [[Oriki]].
+
+Shortly after success with the trade agreement and still on Oriki, Spock received a covert communique from [[Charvanek]], a Romulan officer that he had met years ago during the [[The Enterprise Incident|Romulan cloaking device affair]] of [[2269]]. He left immediately for Romulus, believing that Charvanek would only summon him if the security of both The Federation and the [[Romulan Star Empire]] were at stake. When Starfleet found out what Spock had done, Captain [[Nyota Uhura|Uhura]] directed Saavik to covertly extract Spock, no matter what his reason for going.
+
+[[file:vulcansheart.jpg|thumb|''Vulcan's Heart''.]]
+On Romulus, Spock and Saavik discovered the plans of the mad Romulan [[Praetor]] [[Dralath]] to attack the Klingon civilian colony of [[Narendra III]] and use it as a staging area to attack both the [[Klingon Empire]] and the Federation.
+
+Saavik fled Romulus in order to warn the Federation, and Spock remained behind to neutralize the threat that Dralath posed.
+
+Saavik managed to reach the starship {{uSS|Enterprise|NCC-1701-C|-C}}, under the command of Captain [[Rachel Garrett]]. After sending Saavik off to Vulcan for medical attention, Captain Garrett took the ''Enterprise'' to Narendra III and defended the Klingon civilians from the sneak attack, at the cost of the lives of her crew and ship. To the Klingons, this was a tremendous act of honor, one that cemented the relationship between the Klingon Empire and the Federation for years to come.
+
+On Romulus, Spock (who was suffering from the early stages of ''[[pon farr]]'') assisted in taking Dralath, who ordered the Narendra attack without the authorization of the [[Romulan Senate]], into custody. A new Praetor, [[Devoras Narviat|Narviat]], took office.
+
+Spock escaped from Romulus with the assistance of his old friend and ally from ''Obsidian'', Ruanek. Soon after Spock's reunion with Saavik, the couple tended to the needs of Spock's ''Pon Farr''.
+
+Soon after, in a ceremony on [[Vulcan's Forge]], Spock and Saavik were married. Among the attendees at this ceremony were Admiral McCoy and Captain Uhura. ({{n|TOS|Vulcan's Heart}})
+
+===Romulus and Reunification===
+[[file:spock, 2368.jpg|thumb|Ambassador Spock in 2368.]]
+In [[2368]], Spock decided to take his re-unification effort directly to the Romulan people by re-locating himself to Romulus in order to work with Romulus' growing underground movement. This did not mean that he was through with the affairs of the Federation, as he would periodically leave Romulus for brief periods on matters of importance to the Federation.
+
+He later admitted to [[Jean-Luc Picard|Picard]] (working undercover with him) that his "[[cowboy diplomacy]]" he used now and in the past was viewed as "arrogant presumption" by his friend, [[James T. Kirk]]. Picard for the most part, reminded Spock of that former [[captain]]. ({{e|TNG|Unification}})
+
+In [[2371]], Spock was part of a group of Romulan dissidents rounded up by Romulan authorities on the world of [[Constanthus]] and scheduled for execution. Starfleet dispatched the {{uSS|Enterprise|NCC-1701-D|-D}} along with Admiral Leonard McCoy in an effort to retrieve the ambassador. Taking it upon himself to mount a rescue was a recent arrival to the [[24th century]], [[Montgomery Scott]]. Scotty commandeered the {{class|Constitution}} {{uSS|Yorktown|Constitution class}} and set off for Romulan space.
+
+The joint rescue efforts ultimately proved successful, and Spock was recovered (exhibiting a brief display of emotion as he materialized on the ''Yorktown''{{'}}s transporter pads and saw Scotty at the controls) and returned to Federation space. He chose, however, to return to his work on Romulus. ({{n|TNG|{{nd|Crossover}}}})
+
+In [[2372]], Spock received a message on Romulus from Captain Picard, informing him of Captain Kirk's return from the [[Nexus]] and subsequent death on [[Veridian III]]. Spock soon left Romulus to see the site of his friend's death himself. He crossed the [[Romulan Neutral Zone|Neutral Zone]] aboard an [[Orion]] transport, and disembarked at [[Deep Space Station E-5]], where he chartered another ship, owned by the [[Bolian]] captain [[Moxx]], to take him from there to [[Veridian III]]. ({{c|ST|Spock: Reflections}})
+
+While on Veridian III to pay his respects at James Kirk's grave, Spock was intercepted by [[T'Pring]] (his former betrothed), who questioned him about his hopes for Romulan/Vulcan reunification. She also returned a brooch that Spock's mother had given her before the wedding that never happened. ({{ss|TOS|sub=Strange New Worlds 9|The Smallest Choices}})
+
+:''According to ''[[The Ashes of Eden]]'' and ''[[The Return]]'', Spock's visit to Veridian III took place a year earlier, when he witnessed Kirk's body beamed away.''
+
+In [[2373]], Spock was called in to consult on the situation in the recently fallen [[Thallonian Empire]]. Spock had been in Thallonian space a decade earlier on a fact-finding mission about the reclusive Thallonians. Despite having to cut that mission short (so he could rescue a captured Vulcan woman named [[Soleta]], and see her safely back to Federation space by way of a freighter named ''[[Qualor's Pride]]''), Spock was still the Federation's greatest, living authority on [[Thallon]], and thus his expertise was needed in the crisis. ({{n|NF|House of Cards}}, {{ss|NF|Out of the Frying Pan}})
+
+During the [[Dominion War]], Spock used what influence he had on Romulus to convince the Romulans that it would be in their own best interests to join in the Federations war effort against the [[Dominion]]. ({{ss|ST|Blood Sacrifice}})
+
+As Starfleet's resources became lean as the Dominion War heated up, many former command officers were reactivated to active or reserve service, including Spock. Spock was re-[[commissioned officer|commissioned]] as an [[admiral]] and met briefly with other reactivated officers aboard the {{uSS|Sovereign|prototype}}, including Admiral Leonard McCoy, Captain Montgomery Scott, and Captain James T. Kirk. The group was instrumental in uncovering an impostor in that action, as it was revealed that [[Fleet Admiral]] [[Alynna Nechayev]] had been replaced by [[Alynna Nechayev (mirror)|her mirror universe counterpart]]. Ironically, the mirror Nechayev had been instrumental in reactivating Spock and Kirk before they revealed her identity. While this action was decisive in protecting Federation security, Spock did not play any further publicly known role in his service as wartime admiral. ({{n|TOS|Spectre}})
+
+The [[Borg]] also attempted to [[assimilate]] [[Ambassador]] Spock in order to stop peace treaty negotiations between the Klingons and Romulans, however the timely intervention of [[Captain]] [[Jean-Luc Picard]] and the {{uSS|Enterprise|NCC-1701-E|-E}} prevented their success. Even though such an act would have been needless-given the fact that Spock's psyche still resonated fragments from a branch of the [[Collective]]-in the form of his old [[mind meld]] with [[V'Ger]]'s Ilia/probe. ({{g|TNG|Armada}}, {{n|ST|The Return}})
+
+In [[2378]], Spock freed [[Worf]] from Romulan custody on [[Chaltok IV]], being subsequently recruited into Worf's attempts to combat {{dis|Kahless|clone}}. Using his still active command codes, Spock managed to procure the {{USS|Defiant|NX-74205) (II}} and recruit a misfit crew. ({{c|DFT|{{a|Defiant, Issue 1|Issue 1}}}})
+
+After the Day of the Blood, [[Starfleet Command]] discreetly sold the ''Defiant'' to Worf so he and his crew could act as [[bounty hunter]]s and retrieve high-priority targets with plausible deniability on the Federation's behalf. Before leaving Earth, Spock paid tribute to the [[memorial]]s of [[Christopher Pike]] and [[James T. Kirk]]. ({{c|DFT|sub={{dis1|Another Piece of the Action|DFT}}|{{a|Another Piece of the Action, Part 1|Part 1}}}})
+
+On their first mission to [[Talos IV]], Spock managed to negotiate with [[The Magistrate|The Keeper]] to turn over [[Berlinghoff Rasmussen]] to the ''Defiant'' crew, while also pushing Worf to help the [[Talosian]] circumvent the immoral quarantine placed on their world. ({{c|DFT|sub={{dis1|Another Piece of the Action|DFT}}|{{a|Another Piece of the Action, Part 3|Part 3}}}})
+
+When the ''Defiant'' had secured all of its targets, it docked at [[Starbase 99]] to drop them off, finding themselves at ground zero of a potential [[Bluegill]] invasion. Partially assimilated, Spock, urged on by [[Sera]], was able to free those assimilated before [[Nymira Vondect]] sacrificed herself to kill the queen. (''[[Hell Is Only a Word]]'')
+
+After the ''Defiant'' crew had freed {{dis|Antara|Planet}} from the [[Romulan Star Empire]], Captain [[Jean-Luc Picard]] discovered the arrangement and threatened to expose it. Having learnt of [[2387 Supernova|upcoming supernova]] that would ravage the [[Romulan Star Empire]] during the mission, Spock chose to step down from Starfleet to focus on helping the Romulans. ({{c|DFT|sub=The Stars of Home|{{a|The Stars of Home, Part 5|Part 5}}}})
+
+===Romulan Supernova===
+In the early [[2380s]] Spock left Romulus, believing there was nothing more he could achieve in the face of the predicted supernova. He was contacted by now Admiral Jean-Luc Picard when his journey brought him to an unplanned rendezvous with the {{USS|Verity}}. ({{n|PIC|The Last Best Hope}})
+
+In [[2387]], Spock had befriended a Romulan named [[Nero (Romulan)|Nero]]. He also discovered a [[star]], [[Hobus]], had gone [[supernova]] which threatened to [[Romulan supernova|destroy]] [[Romulus]], and attempted to intervene. Spock promised to save Romulus.
+
+With the help of the {{uSS|Enterprise|NCC-1701-E|-E}}, Spock hoped to use [[Geordi La Forge]]'s experimental starship, the {{ship||Jellyfish|ship}}, to insert [[Red matter]] into the heart of the exploding star, creating a singularity to consume the star and thus saving Romulus. The ambassador piloted an [[Jellyfish (ship)|advanced space craft]] equipped with red matter and proceeded to the star to carry out his mission, but before he could, the star's effect destroyed Romulus. 
+
+With other worlds threatened with destruction, Spock continued his mission and successfully created a black hole which consumed the supernova. Before he could escape, however, he was intercepted by the [[Romulan]] [[mining vessel]] ''[[Narada]]'', commanded by [[Nero (Romulan)|Nero]]. 
+
+Nero blamed Spock for Romulus's destruction and was bent on revenge, but both the ''Narada'' and the ''Jellyfish'' were pulled into the black hole. Spock, aboard the ''Jellyfish'', was sent to the [[23rd century]], as was Nero aboard the ''[[Narada]]'', instantly creating an [[Kelvin timeline|alternate reality]]. Spock was presumed to be dead in the [[prime reality]]. ({{c|TOS|Star Trek: Countdown}}, {{m|TOS|{{a|Star Trek (2009)|Star Trek}}}}, {{web|ST|StarTrek.com}})
+
+Despite's Spock's apparent death, he became known as "The Great Spock". He was still seen as a great benefactor for the eventual reunification of the Vulcan and Romulan people when Vulcan became [[Ni'Var]]. ({{E|PIC|The End is the Beginning}}; {{E|DSC|Unification III}})
+
+:''The [http://www.startrek.com/database_article/pike-09 StarTrek.com] entry for {{kt|Christopher Pike}} gives the date from which Spock was transported as [[2389]].''
+
+===The Kelvin timeline===
+Spock emerged from the black hole in the year [[2258]] of an [[alternate reality]] created by the actions of Nero, who had emerged [[2233|twenty-five years earlier]]. Nero was waiting for Spock when he arrived, and he and the ''Jellyfish'' were captured. Rather than kill Spock, Nero marooned him on [[Delta Vega (Vulcan system)|Delta Vega]], where he could witness the destruction of {{planet|Vulcan}} from the planet's surface. Nero then used some of the red matter from the ''Jellyfish'' to create a black hole in Vulcan's [[planetary core]]; Spock watched helplessly from Delta Vega as his homeworld was destroyed.
+
+Shortly thereafter, Spock was searching an ice cave for supplies when he encountered a young Starfleet [[Cadet]] about to be eaten by a [[Hengrauggi|native beast]]. Using his torch to scare the animal off, once out of danger Spock looked at the still-shocked Human, and realized just who he had rescued: one {{kt|James T. Kirk|James Tiberius Kirk}}, who had been marooned on the planet by that era's {{kt|Spock}} for [[mutiny]]. The elder Spock was surprised that Kirk, who didn't believe him, (he had dismissed Spock's self-identification, and claim of lifelong friendship, as ''"bullshit"'') was not captain of the ''Enterprise'' - but at the mention of Nero, young Kirk decided he just might be telling the truth. Through a mind meld, Spock explained to Kirk his presence in this time period and the reasons behind Nero's history-changing actions (told that, in addition to Kirk and himself, the counterparts of {{kt|Leonard McCoy|Dr. McCoy}}, {{kt|Nyota Uhura|Uhura}}, {{kt|Pavel Chekov|Chekov}} and {{kt|Hikaru Sulu|Sulu}} - all but one of the six officers who had once risked their careers to save him - were all serving aboard the ''Enterprise'', Spock deduced that the timeline was attempting to "repair" itself). He then walked with Kirk to a nearby Federation outpost, where they met the one member of their core group not yet aboard the ship, {{kt|Montgomery Scott}}, whom Spock had previously avoided but whose presence he now viewed as more evidence of his timeline theory. Using Scotty's equation for [[transwarp beaming]] (which Scott had not actually figured out yet), Spock was able to transport Kirk back to the ''Enterprise'' along with Scott. When asked why he would not come with them, Spock stated that his other self must not know of his existence, implying that it could cause some kind of temporal paradox. 
+
+After the ''Enterprise'' had defeated Nero, the elder Spock returned to Earth. There, he met his less-than-surprised younger self (Kirk had kept his word, but upon being recognized by the ''Jellyfish'', the most advanced spacecraft he had ever seen, and discovering it was built in 2387, young Spock deduced who must have assisted him), convincing him to remain in Starfleet. He also explained that the reason he did not return to the ''Enterprise'' with Kirk to explain things was that he did not wish to deprive Kirk and Spock of the chance of working together and developing the friendship they were destined to have. He then wished his younger self good luck, after which he witnessed the promotion of Jim Kirk to captain of the USS ''Enterprise''. 
+
+He left with an intention to establish a [[New Vulcan|Vulcan colony]]. ({{m|TOS|{{a|Star Trek (2009)|Star Trek}}}})
+
+With his true identity kept secret from all but a key few individuals. Although he had a brief conversation with his father during the trip, when he attempted to speak up in the council to warn them against establishing the new Vulcan on Ceti Alpha V, he was informed that, for his role in Nero's attack, he was stripped of his rights as a citizen and was therefore not considered a Vulcan by the Council. ({{c|TOS|Legacy of Spock, Part 1}}) 
+
+With Vulcan no longer an option, Spock travelled to Romulus in an attempt to initiate the peace process that he had played in back in his own reality, but was captured by the Romulans and accused of trying to destroy Romulus early based on the words of the last two survivors of Nero's crew. ({{c|TOS|Legacy of Spock, Part 2}})
+
+Fortunately, he was able to escape with the aid of a Romulan resistance movement led by {{kt|Pardek}}, allowing him to make contact with the Vulcan fleet- still heading for Ceti Alpha V despite his warning- and warn them that the Romulans were coming, intending to use the last of the red matter to destroy the fleet. ({{c|TOS|Legacy of Spock, Part 3}}) The appearance of the ''Enterprise'' was enough to give the Vulcan fleet time to drive off the Romulans, with Kirk's word helping the Vulcans decide to accept Spock's advice and follow his recommendations to find a suitable planet. ({{c|TOS|Legacy of Spock, Part 4}})
+
+In [[2259]] of the alternate reality, {{kt|Spock}} contacted the older version of himself for information regarding [[Khan Noonien Singh]]. The [[2260|following year]], Spock had departed New Vulcan before the ''Enterprise'' returned when the younger Spock entered [[Pon farr]]. ({{m|TOS|Star Trek Into Darkness}}, {{c|TOS|After Darkness, Part 2}})
+
+Spock died in January of 2263 on [[New Vulcan]]. Two Vulcans were sent to [[Yorktown Station]] to inform the younger {{kt|Spock}} of Spock's passing, and to give him some of elder Spock's personal property. Included was a photo of Spock and [[uSS Enterprise (NCC-1701-A) personnel|his crewmates]] on the bridge of the prime-reality {{uSS|Enterprise|NCC-1701-A|-A}} sometime prior to 2293. ({{m|TOS|Star Trek Beyond}})
+
+In the event of his death, Spock left instructions for Kirk to help [[Benjamin Sisko]] and the {{uSS|Theseus|NX-1987}} when they crossed over into the Kelvin timeline so that Kirk could ensure Sisko lived to stop [[Lore]]. ({{c|ST|sub={{a|star Trek (IDW 2022)|IDW}}|sub2=When the Walls Fell|{{a|When the Walls Fell, Part 2|Part 2}}}})
+
+Vulcan civilization would thrive on New Vulcan over the next 3,000 years, and over the years Spock would become a revered figure to the Vulcan people. By approximately [[Far future|5259]], a statue of Spock had been built on New Vulcan, surrounded by a number of monuments. While many of the surrounding monuments were larger than life, the monument of Spock was life size. According to legend, this had been at Spock's request, as he felt a larger than life depiction of him would not be logical. ({{c|TOS|sub=Legacy of Spock|{{a|Legacy of Spock, Part 4|Part 4}}}})
+
+==Alternate timelines and realities==
+A major tangent of the [[prime timeline]] was created in [[2373]]. Called the [[First Splinter timeline]], this [[alternate reality]]'s {{1ST|Spock}} was an influential part of Federation politics and also the battle to stop the [[Devidian]] [[temporal apocalypse]]. (''[[Coda]]'')
+
+In 2269, the [[Romulan]]s put their [[Second History]] project into motion, interfering in human history at a key moment, and ensuring that the [[United Federation of Planets]] never came into being. However the results were not what the Romulans intended. While the Federation did not exist in the timeline, the [[Vulcan]]s were still powerful, and able to keep the Romulans in check. The Vulcans helped humanity get back on their feet following a devastating war.
+
+Spock in this timeline was a [[Captain]], and the [[commanding officer]] of the [[VSS ShiKahr|VSS ''ShiKahr'']], which was this timeline's version of the {{uSS|Enterprise|NCC-1701}}. A number of people who served on board the ''Enterprise'' of the original timeline served on the ''ShiKahr'', including [[Doctor]] [[Leonard McCoy]] and [[Montgomery Scott]]. [[James T. Kirk]] served on the ship as an [[Ensign]], whose career was sidelined after he was convicted of murder while in the Academy. Additionally, [[Christopher Pike]] had served as a first officer under Spock on the ''ShiKahr'' until he was given his own command. Spock and the ''ShiKahr'' crew realized in 2269 that the Romulans had tampered in history, and he and James T. Kirk were able to stop Second History and return history to its original form. ({{n|TOS|Killing Time}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || circa [[2250]] || [[cadet]] || align="center" | [[file:starfleet base insignia.jpg|45px|Assignment patch.]] || [[file:2250s cadet sleeve.png|105px|Uniform sleeve.]]
+|-
+| {{uSS|Enterprise|NCC-1701| (NCC-1701)}} || [[science officer]] || circa [[2250]] || [[ensign]] || rowspan="2" align="center" | [[file:enterprise sci insignia.jpg|30px|Assignment patch.]] || rowspan="2" | [[file:2250s sci officer sleeve.png|105px|Sleeve rank.]]
+|-
+| {{uSS|Artemis|NCC-1087}} || [[science officer]]/[[third officer]] || until [[2253]] || [[lieutenant junior grade]]
+|-
+| rowspan="8" | {{uSS|Enterprise|NCC-1701| (NCC-1701)}} || rowspan="2" | [[science officer]]/[[second officer]] || rowspan="2" | circa [[2253]]-[[2264]] || [[lieutenant]] || rowspan="5" align="center" | [[file:enterprise sci insignia.jpg|35px|Assignment patch.]][[file:enterprise cmd insignia.jpg|35px|Assignment patch.]] || rowspan="3" | [[file:2250s sci officer sleeve.png|105px|Sleeve rank.]] [[file:2250s conn officer sleeve.png|105px|Sleeve rank.]]
+|-
+| rowspan="3" | [[lieutenant commander]]
+|-
+| rowspan="5" | [[science officer]]/[[first officer]] || rowspan="3" | [[2265]]-[[2270]]
+|-
+| rowspan="2" | [[file:blu Cmdr 2266.png|105px|Sleeve rank.]]
+|-
+| rowspan="3" | [[commander]]
+|-
+| rowspan="2" | [[2273]] to circa [[2280]] || align="center" | [[file:enterprise 2270s sci insignia.jpg|40px|Assignment insignia.]] || [[file:2270s sci cmdr.png|105px|Epaulet insignia.]] [[file:2270s cmdr sleeve.png|105px|Sleeve insignia.]]
+|-
+| rowspan="5" align="center" | [[file:starfleet 2280s insignia.jpg|75px|Badge insignia.]] || [[file:rank starfleet 2270s-2350s sciences-operations commander shoulder.png|105px|Uniform insignia image.]] [[file:2270s-2350 cmdr sleeve.png|105px|Uniform insignia image.]]
+|-
+| [[commanding officer]] || circa [[2280]]-[[2285]] || rowspan="4" |[[captain]] || rowspan="4" | [[file:2285 Capt Ep Whi.png|105px|Epaulet insignia.]] [[file:2270s-2350 capt sleeve.png|105px|Uniform insignia image.]]
+|-
+|{{uSS|Surak|Oberth class}} || [[commanding officer]] || [[2285]]
+|-
+|{{uSS|Enterprise|NCC-1701-A| (NCC-1701-A)}} || [[science officer]]/[[first officer]] || [[2286]]-[[2293]]
+|-
+|{{uSS|Intrepid II|Oberth class}} || [[commanding officer]] || circa [[2296]]
+|-
+|{{uSS|Monitor|Defiant class) (I}} || [[commanding officer]] || [[2371]]
+|-
+|[[Starfleet Command]] || reserve activation || [[2374]] || [[admiral]] || align="center" rowspan="2" | [[file:starfleet 2370s insignia.jpg|40px|Badge insignia.]] || [[file:2370s flag sci sleeve.png|105px|Uniform sleeve imag.]]
+|-
+|{{USS|Defiant|NX-74205) (II| (II)}} || First officer || [[2378]] || Ambassador || 
+|}
+{{Personal log|{{PAGENAME}}}}
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{enterprise first officers}}
+{{enterprise commanding officers}}
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) sciences personnel}}
+{{hMS Bounty personnel}}
+{{uSS Enterprise (NCC-1701-A) personnel}}
+{{uSS Surak personnel}}
+{{intrepid personnel}}
+{{Defiant personnel}}
+{{starfleet captains (2278-2299)}}
+{{the Final Reflection}}
+}}
+
+===Background===
+====Rank insignia====
+{| class="sidebar"
+|-
+! [[file:2250s sci officer sleeve.png|110px|Sleeve insignia.]]{{bsmall|Spock's officer's rank stripe on blue science tunic sleeve.}}
+! [[file:2250s conn officer sleeve.png|110px|Sleeve insignia.]]{{bsmall|Spock's officer's rank stripe on gold command tunic sleeve.}}
+|-
+| [[file:blu Lt Cmdr 2266.png|110px|Sleeve insignia.]]{{bsmall|Lieutenant commander's rank stripe on blue science tunic sleeve.}}
+| [[file:yel Lt Cmdr 2266.png|110px|Sleeve insignia.]]{{bsmall|Lieutenant commander's rank stripe on gold command tunic sleeve.}}
+|-
+! [[file:blu Cmdr 2266.png|110px|Sleeve insignia.]]{{bsmall|Spock's commander's rank stripe on blue science tunic sleeve.}}
+| [[file:yel Cmdr 2266.png|110px|Sleeve insignia.]]{{bsmall|Commander's rank stripe on gold command tunic sleeve.}}
+|-
+! [[file:2270s sci cmdr.png|110px|Epaulet insignia.]]{{bsmall|Spock's commander's rank stripes on orange science epaulets.}}
+| [[file:2270s cmd cmdr.png|110px|Epaulet insignia.]]{{bsmall|Commander's rank stripes on white command epaulets.}}
+|-
+| [[file:rank starfleet 2270s-2350s sciences-operations commander shoulder.png|110px|Shoulder insignia.]]{{bsmall|Commander's rank pin on gray science/service epaulets.}}
+| [[file:tWOK commander.png|110px|Shoulder insignia.]]{{bsmall|Commander's rank pin on white command epaulets.}}
+|-
+| [[file:2270s-2350 service capt.png|110px|Shoulder insignia.]]{{bsmall|Captain's rank pin on gray science/service epaulets.}}
+! [[file:2285 Capt Ep Whi.png|110px|Shoulder insignia.]]{{bsmall|Captain's rank pin on white command epaulets.}}
+|-
+| [[file:blu Adm 2373.png|110px|Collar insignia.]]{{bsmall|Admiral's rank pin on blue science collar.}}
+| [[file:red Adm 2373.png|110px|Collar insignia.]]{{bsmall|Admiral's rank pin on red command collar.}}
+|}
+Spock was portrayed in ''{{ST|The Original Series}}'' as an officer with two specialties, as both the ''Enterprise'' [[first officer]] and [[science officer]]. To this end, he ended up wearing multiple uniforms over the years, as the different colored uniforms showed the different specialties.
+
+As a science officer, Spock wore the blue tunic of a member of the [[sciences division]] in his first appearance in {{e|TOS|The Cage}}, but had already begun to work as an executive ([[command division]]) in his dual position as [[second officer]], being third in command of the ship. By his next [[canon]] appearance in {{e|TOS|Where No Man Has Gone Before}}, Spock had been promoted to [[lieutenant commander]] and been made [[first officer]] of the ''Enterprise''. To show this, he wore the verdant-gold tunic of a command division officer, even though he was still also the science officer. The uniform style of the era had no different sleeve insignia for any officer grade, so his rank stripes had not changed any by this point. In later appearances following {{e|TOS|The Corbomite Maneuver}}, he would switch back to his blue sciences uniform despite maintaining both the science and command positions.
+
+The uniform style evolved into a slightly different tunic and rank stripe in the mid-[[2260s]] with that episode, but with similar color codes, in that science officers still wore blue and commanding personnel still wore greenish-gold. Spock apparently could have worn gold but instead stayed with blue. At this point, an irregularity could be observed in Spock's uniform wear. He was referred to as a lieutenant commander for much of the first year of ''TOS'', but he wore the insignia of a full commander. He was eventually promoted to commander and continued to wear that insignia, raising the possibility that he had received some kind of brevet or provisional promotion that became permanent, thus explaining his uniform insignia.
+
+On at least one occasion, [[Gold Key Comics]] released an issue in their series of ''Star Trek'' [[comic]]s where Spock wore the red uniform of the [[operations division]], on the cover of {{c|TOS|The Mummies of Heitius VII}}. While it could be supposed that Spock could have held a third position as some sort of [[operations manager]], it seems more likely this was a mistake based on foreign artists' unfamiliarity with the appearance of the [[television]] characters.
+
+When Spock left Starfleet circa [[2270]], the uniforms changed again, but to a similar variation. When reactivated as science officer and first officer in {{m|TOS|The Motion Picture}}, Spock's commander insignia was unchanged but worn on uniforms with color-coded patches. Spock's patches were orange to show his specialty in the sciences division, but as an executive officer he also could have worn white command division patches. When Spock was promoted to captain, he did wear the appropriate command division colors as of {{m|TOS|The Wrath of Khan}}, but he also ended up serving double duty as a science officer on occasions, meaning he very well could have opted for science services gray uniform patches, just as Scotty sometimes opted to wear a flight engineer's yellow uniform accoutrements after being promoted to captain.
+
+Spock's Starfleet commission was inactive after his retirement following the Khitomer mission, but he was still held in reserve as an officer. By the era of the Dominion War, Spock was reactivated as an admiral. His uniform was not seen, but again, his dual divisions of service meant that he could have worn the red uniform shirt of a command officer or the blue shirt of a science officer.
+
+===Appearances and references===
+====Appearances====
+{{scroll box|content =
+* {{stt}}
+;[[2236]]
+:* {{e|DSC|Brother}}
+;[[2237]]
+:* {{e|TAS|Yesteryear}}
+;[[2248]]
+:* {{n|SA|Crisis on Vulcan}}
+;[[2250]]
+:* {{n|SA|{{nd|Aftershock}}}}
+;[[2253]]
+:* {{n|TOS|{{nd|Vulcan's Glory}}}}
+;[[2254]]
+:* {{e|Short Treks|Q&A}}
+:* {{e|Short Treks|Ask Not}}
+:* {{e|TOS|The Cage}}
+;[[2257]]
+:* {{e|DSC|Light and Shadows}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|Project Daedalus}}
+:* {{e|DSC|The Red Angel}}
+:* {{e|DSC|Perpetual Infinity}}
+:* {{e|DSC|Through the Valley of Shadows}}
+; [[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+:* {{c|TOS|All Those Years Ago...}} {{small|(flashback)}}
+:* {{c|TOS|The Legacy of Lazarus}}
+:* {{c|TOS|The Brain Shockers}}
+:* {{c|TOS|{{cd|Sceptre of the Sun}}}}
+:* {{n|TOS|Strangers from the Sky}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|Captain's Peril}}
+;[[2265]]
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{eb|TOS|Things Fall Apart}}
+:* {{c|TOS|Mission's End, Issue 1}}
+:* {{e|TOS|Where No Man Has Gone Before}}
+:* {{n|TOS|{{nd|Republic}}}}
+:* {{n|TOS|{{nd|Constitution}}}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|War Dragons}}
+:* {{c|TOS|Dark Traveler}}
+;[[2266]]
+:* {{e|TOS|The Corbomite Maneuver}}
+:* {{ss|TOS|The Landing Party}}
+:* {{e|TOS|Mudd's Women}}
+:* {{e|TOS|The Enemy Within}}
+:* {{e|TOS|The Man Trap}}
+:* {{e|TOS|The Naked Time}}
+:* {{n|TOS|Present Tense}}
+:* {{n|TOS|{{nd|Future Imperfect}}}}
+:* {{n|TOS|{{nd|Past Prologue}}}}
+:* {{e|TOS|Charlie X}}
+:* {{c|TOS|{{dis1|The Choice|TOS comic}}}}
+:* {{n2|TOS|The First Artifact}}
+:* {{e|TOS|Balance of Terror}}
+:* {{c|TOS|{{cd|Child's Play}}}}
+:* {{c|TOS|Prophet of Peace}}
+:* {{c|TOS|The Planet of No Return}}
+:* {{n|TOS|Shadow Lord}}
+:* {{c|TOS|The Enterprise Mutiny}}
+:* {{c|TOS|The Devil's Isle of Space}}
+:* {{c|TOS|The Cosmic Cavemen}}
+:* {{c|TOS|Dwarf Planet}}
+:* {{c|TOS|A Bomb in Time}}
+:* {{c|TOS|Furlough to Fury}}
+:* {{c|TOS|The World Beneath the Waves}}
+:* {{c|TOS|The Animal People}}
+:* {{c|TOS|The Trial of Captain Kirk}}
+:* {{c|TOS|Prince Traitor}}
+:* {{c|TOS|The Evictors}}
+:* {{c|TOS|The PsychoCrystals}}
+:* {{c|TOS|World Against Time}}
+:* {{c|TOS|One of Our Captains Is Missing!}}
+:* {{c|TOS|Spore of the Devil}}
+:* {{c|TOS|The Final Truth}}
+:* {{c|TOS|Invasion of the City Builders}}
+:* {{c|TOS|Ice Journey}}
+:* {{c|TOS|The Peril of Planet Quick Change}}
+:* {{c|TOS|When Planets Collide}}
+:* {{c|TOS|The Empire Man!}}
+:* {{c|TOS|Mr. Oracle}}
+:* {{c|TOS|The Voodoo Planet}}
+:* {{c|TOS|The Haunted Asteroid}}
+:* {{c|TOS|Museum at the End of Time}}
+:* {{c|TOS|Destination... Annihilation!}}
+:* {{c|TOS|The Ghost Planet}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{e|TOS|What Are Little Girls Made Of?}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{n|TOS|Killing Blow}}
+:* {{n|TOS|{{nd|River of Blood}}}}
+:* {{e|TOS|Dagger of the Mind}}
+:* {{e|TOS|Miri}}
+:* {{c|TOS|And a Child Shall Lead Them}}
+:* {{e|TOS|The Conscience of the King}}
+;[[2267]]
+:* {{e|TOS|The Galileo Seven}}
+:* {{c|TOS|What Fools These Mortals Be..}}
+:* {{e|TOS|Court Martial}}
+:* {{c|TOS|Sport of Knaves}}
+:* {{e|TOS|The Menagerie, Part I}}
+:* {{e|TOS|The Menagerie, Part II}}
+:* {{c|TOS|The Perfect Dream}}
+:* {{e|TOS|Shore Leave}}
+:* {{c|TOS|The Mummies of Heitius VII}}
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|The Squire of Gothos}}
+:* {{e|TOS|Arena}}
+:* {{e|TOS|The Alternative Factor}}
+:* {{c|TOS|The Youth Trap}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|The Return of the Archons}}
+:* {{e|TOS|A Taste of Armageddon}}
+:* {{e|TOS|Space Seed}}
+:* {{n|TOS|The Joy Machine}}
+:* {{e|TOS|This Side of Paradise}}
+:* {{e|TOS|The Devil in the Dark}}
+:* {{e|TOS|Errand of Mercy}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{e|TOS|Operation -- Annihilate!}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|{{ed|Metamorphosis}}}}
+:* {{c|TOS|A World Gone Mad}}
+:* {{c|TOS|The Hijacked Planet}}
+:* {{c|TOS|{{cd|No Time Like the Past}}}}
+:* {{c|TOS|The Brain-Damaged Planet}}
+:* {{c|TOS|Death of a Star}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{c|TOS|The Mimicking Menace}}
+:* {{e|TOS|The Doomsday Machine}}
+:* {{e|TOS|Wolf in the Fold}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Changeling}}
+:* {{c|TOS|Operation Con Game}}
+:* {{c|TOS|Siege in Superspace}}
+:* {{e|TOS|The Apple}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{n|TOS|sub=Legacies|Captain to Captain}}
+:* {{c|TOS|A Warp in Space}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{e|TOS|The Trouble with Tribbles}}
+:* {{en|DS9|Trials and Tribble-ations}}
+:* {{e|TOS|Bread and Circuses}}
+:* {{n|TOS|Twilight's End}}
+:* {{e|TOS|Journey to Babel}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+:* {{n|TOS|The IDIC Epidemic}}
+;[[2268]]
+:* {{e|TOS|A Private Little War}}
+:* {{e|TOS|The Gamesters of Triskelion}}
+:* {{e|TOS|Obsession}}
+:* {{n|TOS|sub=Legacies|Best Defense}}
+:* {{n|TOS|sub=Legacies|Purgatory's Key}}
+:* {{n|TOS|Treaty's Law}}
+:* {{n|TOS|The Rings of Tautee}}
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{e|TOS|A Piece of the Action}}
+:* {{c|TOS|Day of the Inquisitors}}
+:* {{e|TOS|By Any Other Name}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Return to Tomorrow}}
+:* {{e|TOS|Patterns of Force}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|The Omega Glory}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Spectre of the Gun}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{e|TOS|The Paradise Syndrome}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{c|TOS|The Flight of the Buccaneer}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There in Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{e|TOS|The Empath}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{e|TOS|Plato's Stepchildren}}
+:* {{n|TOS|First Frontier}}
+:* {{e|TOS|Wink of an Eye}}
+:* {{c|TOS|Murder on the Enterprise}}
+:* {{c|TOS|Planet of No Life}}
+:* {{e|TOS|That Which Survives}}
+:* {{n|TOS|{{nd|One Small Step}}}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|Whom Gods Destroy}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+:* {{e|TOS|The Mark of Gideon}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{e|TOS|The Cloud Minders}}
+:* {{c|TOS|This Tree Bears Bitter Fruit}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|The Way to Eden}}
+:* {{e|TOS|Requiem for Methuselah}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{e|TOS|{{ed|All Our Yesterdays}}}}
+:* {{n|TOS|Faces of Fire}}
+:* {{e|TOS|Turnabout Intruder}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|Yesteryear}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Survivor}}
+:* {{e|TAS|The Lorelei Signal}}
+;[[2270]]
+:* {{e|TAS|The Infinite Vulcan}}
+:* {{e|TAS|Once Upon a Planet}}
+:* {{e|TAS|Mudd's Passion}}
+:* {{e|TAS|The Magicks of Megas-Tu}}
+:* {{e|TAS|The Terratin Incident}}
+:* {{e|TAS|The Time Trap}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|The Ambergris Element}}
+:* {{e|TAS|The Pirates of Orion}}
+:* {{e|TAS|The Jihad}}
+:* {{e|TAS|Albatross}}
+:* {{e|TAS|The Practical Joker}}
+:* {{e|TAS|How Sharper Than a Serpent's Tooth}}
+:* {{e|TAS|The Counter-Clock Incident}}
+:* {{e|TAS|The Eye of the Beholder}}
+:* {{e|TAS|Bem}}
+:* {{e|TAS|The Slaver Weapon}}
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{c|TOS|A World Against Itself}}
+:* {{c|TOS|To Err Is Vulcan}}
+:* {{n|TOS|The Price of the Phoenix}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+:* {{c|TOS|Mission's End, Issue 5}}
+;[[2271]]
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+;[[2272]]
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+;[[2273]]
+:* {{mnc|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+;[[2274]]
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+:* {{eb|TOS|The More Things Change}}
+;[[2275]]
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+;[[2276]]
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+;[[2278]]
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+;[[2279]]
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+;[[2280]]
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+;[[2281]]
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+;[[2284]]
+:* {{n|TOS|Strangers from the Sky}}
+;[[2285]]
+:* {{n|TOS|Time for Yesterday}}
+:* {{mnc|TOS|The Wrath of Khan}}
+:* {{mnc|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|The Tantalus Trap!}}
+:* {{c|TOS|Masquerade!}}
+:* {{c|TOS|Behind Enemy Lines!}}
+:* {{c|TOS|The Beginning of the End...}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|Dreamworld}}
+:* {{c|TOS|All Those Years Ago...}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|The Last Word}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+;[[2286]]
+:* {{m|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Paradise Lost!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Devil Down Below!}}
+:* {{c|TOS|Idol Threats}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Aspiring to be Angels}}
+:* {{c|TOS|Marriage of Inconvenience}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|Hell in a Handbasket}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+;[[2287]]
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{m|TOS|Star Trek V: The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Homeworld}}}}
+:* {{c|TOS|The Return!}}
+:* {{c|TOS|The Sentence}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Fast Friends}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|Going, Going...}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|... Let's Kill All the Lawyers!}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+;[[2288]]
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Great Expectations!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|God's Gauntlet}}
+:* {{c|TOS|{{cd|The Last Stand}}}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{c|TOS|Raise the Defiant}}
+:* {{n|TOS|{{nd|Starfleet Academy}}}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|The Price of Admission!}}
+:* {{c|TOS|The Tree of Life, the Branches of Heaven}}
+:* {{c|TOS|Echoes of Yesterday}}
+:* {{c|TOS|Debt of Honor}}
+:* {{c|TOS|{{cd|Veritas}}}}
+:* {{c|TOS|Sacrifices and Survivors}}
+:* {{c|TOS|Danger... On Ice}}
+:* {{c|TOS|Cold Comfort}}
+;[[2293]]
+:* {{m|TOS|Star Trek VI: The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Sarek}}}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+;[[2296]]
+:* {{n|TOS|{{nd|Vulcan's Forge}}}}
+;[[2320s]]
+:* {{n|TOS|Burning Dreams}}
+:* {{c|PIC|sub=SA|sub2=Picard's Academy|{{a|Picard's Academy, Issue 1|Issue 1}}}}
+:* {{c|PIC|sub=SA|sub2=Picard's Academy|{{a|Picard's Academy, Issue 2|Issue 2}}}}
+;[[2344]]
+:* {{n|TOS|Vulcan's Heart}}
+;[[2363]]
+:* {{n|NF|House of Cards}}
+;[[2368]]
+:* {{e|TNG|Unification}}
+;[[2369]]
+:* {{n|TNG|Red Sector}}
+;[[2371]]
+:* {{ss|TOS|Tears for Eternity}}
+:* {{n|TNG|{{nd|Crossover}}}}
+:* {{n|TOS|The Return}}
+;[[2373]]
+:* {{n|TOS|Avenger}}
+:* {{n|NF|House of Cards}}
+;[[2374]]
+:* {{n|TOS|Spectre}}
+:* {{n|TOS|Dark Victory}}
+;[[2375]]
+:* {{n|TOS|{{nd|Preserver}}}}
+;[[2376]]
+:* {{n|TNG|Maximum Warp}}
+:* {{n|NF|Renaissance}}
+:* {{n2|TOS|The Final Artifact}}
+:* {{n|NF|Gods Above}}
+:* {{n|NF|Stone and Anvil}}
+;[[2377]]
+:* {{n|ST|{{nd|Exodus}}}}
+:* {{n|ST|{{a|Exiles (Vulcan's Soul)|Exiles}}}}
+:* {{n|ST|Epiphany}}
+;[[2378]]
+:* {{n|TOS|Captain's Peril}}
+;[[2380]]
+:* {{n|TOS|Captain's Blood}}
+;[[2381]]
+:* {{n|TOS|Captain's Glory}}
+;[[2385]]
+:* {{n|PIC|The Last Best Hope}}
+;[[2387]]
+:* {{m|TOS|{{dis1|Star Trek|2009}}}}}}
+
+====References====
+<references />
+
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+* {{sttimelineswiki}}
+
+[[category:vulcans]]
+[[category:humans]]
+[[category:genetic hybrids]]
+[[category:scientists]]
+[[category:federation ambassadors]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet first officers]]
+[[category:starfleet sciences personnel]]
+[[category:starfleet second officers]]
+[[category:starfleet cadets]]
+[[category:starfleet ensigns]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[category:starfleet admirals]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:uSS Surak personnel]]
+[[category:uSS Intrepid II (Oberth class) personnel]]
+[[category:2230 births]]
+[[category:time travellers]]
+[[category:starfleet chief science officers]]
+[[category:2285 deaths]]
+[[category:humans (23rd century)]]
+[[category:humans (24th century)]]
+[[category:starfleet Award of Valor recipients]]
+[[category:poets]]
+[[category:2263 deaths]]
+
+[[de:Spock]]
+[[Category:USS Defiant (2375) personnel]]
+[[Category:Maquis Remnant members]]
+[[Category:Bounty hunters]]
+[[Category:Starfleet Intelligence personnel]]
+[[Category:Starfleet Intelligence field agents]]
+[[Category:Kelvin timeline deaths]]

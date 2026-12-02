@@ -1,0 +1,100 @@
+id: source.memory-beta-betazed
+type: source
+title: 'Memory Beta: Betazed'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-betazed
+    revision_id: 979061
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Betazed
+    url: https://memory-beta.fandom.com/wiki/Betazed
+    revision_id: 979061
+    retrieved: '2026-12-01'
+    pageid: 204
+    timestamp: '2026-10-07T12:53:27Z'
+    categories:
+    - Alpha Quadrant planets
+    - Betazed
+    - Federation worlds
+    - Fifth planets
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Planets
+    redirects_from:
+    - Beta Veldonna V
+    - Beta Zeta V
+    - Cyndriel
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        bodytype: planet
+        planet name: Betazed
+        full name: Betazed
+        alternate name: Cyndriel, Beta Veldonna V
+        classification: class M planet
+        affiliation: United Federation of Planets
+        location: Beta Veldonna star system, the galaxy's Alpha Quadrant
+        moons: '3: Avandar, Merandar, Keylandar'
+        species: Betazoidalso Human, Centauran
+        warp: '2139'
+        population: Betazoid (1.3 billion); Human (11 million); Centauran (6 million)
+        capital: Rixx
+        gravity: 1.0 G
+        length of day: 25 hours
+        land mass: 22%
+        icon1: ''
+    sections:
+    - History and specifics
+    - Scenery
+    - Sites
+    - History
+    - Geography
+    - Oceans, Seas and Lakes
+    - Continents (and Provinces)
+    - Regions
+    - Cities
+    - Mountains and Volcanoes
+    - Places of Interest
+    - Natural History
+    - Flora
+    - Fauna
+    - Alternate timeline
+    - Appendices
+    - Connections
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Betazed", revision 979061
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/betazed.wiki

@@ -1,0 +1,68 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Rura Penthe", revision 956560. https://memory-beta.fandom.com/wiki/Rura_Penthe?oldid=956560
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{planetInfobox
+| type = kling|
+Bodytype      =planetoid|
+Planet Name   =Rura Penthe|
+Image         =[[File:RuraPenthe.jpg|220px]]|
+Caption       =<small>[[Captain]] [[James T. Kirk]], [[Doctor]] [[Leonard McCoy]], and [[Martia]] on the surface of Rura Penthe.</small> |
+Full name     =Rura Penthe|
+Alternate name=The Alien's Graveyard|
+Classification=|
+Affiliation   =[[Klingon Empire]]|
+Location      = [[Beta Penthe]] [[star]] [[system]], [[Qu'Vat sector]], [[Omega Leonis sector block]], [[Beta Quadrant]]|
+Moons         =|
+Species       =[[Klingon]]|
+Warp          =|
+Population    =|
+Capital       =|
+Gravity       =|
+Diameter      =|
+Equatorial circumference=|
+Length of day =|
+land mass     =|
+altimage = rura Penthe2.JPG}}
+'''Rura Penthe''' is a [[dilithium]]-rich [[asteroid]] used as a [[penal colony]] by the [[Klingon Empire]]. As the extremely low surface temperature of Rura Penthe makes it uninhabitable by most life forms, the mines are located underground. This "''Gulag''" is known the [[galaxy]] over as "The Alien's Graveyard". ({{m|TOS|The Undiscovered Country}})
+
+:[[Star Trek: Nero]] ''states Rura Penthe's location to be the [[Laurentian]] [[system]], but all other sources place it in the [[Beta Penthe]] system.''
+
+Life in the penal colony is extremely harsh, with few prisoners surviving more than a year. Therefore, a sentence to the mines of Rura Penthe is one of the most feared punishments throughout the [[Milky Way Galaxy|galaxy]], often said to be worse than death. The penal colony has no stockade, guard tower or electronic frontier. It only has a magnetic shield that extends over a significant part of the planet's surface, preventing [[transporter]] use. As well as its [[warden]]'s [[animal]]s resembling both a [[Klingon]] [[targ]] and [[Terran]] sabre-tooth [[tiger]]. The most common form of punishment given to prisoners is banishment to the freezing surface, where they don't survive for long. One of the prison's commandants in the late [[23rd century]] made a point of banishing at least one troublemaker each time that new prisoners arrived, so that they would know from the start the penalty for working badly or disobeying the rules. ({{M|TOS|Star Trek VI: The Undiscovered Country}})
+
+==History==
+{{Quote|Rura Penthe?"<br>"Known throughout the galaxy as 'the alien's graveyard'.| [[Nyota Uhura]] & [[Pavel Chekov]], [[2293]]|Star Trek VI: The Undiscovered Country}}
+At some point after he delivered his information to the [[Klingon High Council]] in [[2151]], [[Klaang]] was sentenced to life at Rura Penthe to his being dishonored by being saved by humans. ({{r|ST|Federation: The First 150 Years}})
+
+The only known escapees from Rura Penthe are [[Earth Starfleet]] [[Captain]] [[Jonathan Archer]] in [[2152]], and [[Starfleet]] Captain [[James T. Kirk]] and [[Commander]] [[Leonard McCoy]] in [[2293]]. ({{e|ENT|Judgment}}; {{m|TOS|Star Trek VI: The Undiscovered Country}})
+
+In [[2371]], the Warden of Rura Penthe was involved in a plot to assassinate Chancellor [[Gowron]]. In turn, the warden was assassinated by agents of the [[Klingon Honor Guard]]. ({{g|TNG|Klingon Honor Guard}})
+
+In the year [[2381]], the [[Borg]] laid siege to Rura Penthe during [[Borg Invasion of 2381|their invasion]] of [[United Federation of Planets|Federation]], [[Romulan Star Empire|Romulan]], and Klingon space. ({{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+In the year [[2409]], a recently promoted Klingon crew journeyed to Rura Penthe in search of [[Franklin Drake]]. Here, the crew and their captain also discovered a prisoner named [[K'mtar]], who claims that the [[House of Martok]] is in danger from the [[House of Torg]]. Drake convinces the crew to listen to him, escaping as he does. ({{STO|Manhunt}})
+===Alternate reality===
+[[File:Narada orbits rura penthe.jpg|thumb|The ''Narada'' orbits ''Rura Penthe'']]
+In [[2233]] of the [[Kelvin timeline]], the ''[[Narada]]'' sat crippled near Klingon space and soon attracted the attention of the Klingons. A fleet led by [[Captain]] {{kt|Kor, son of Rynar|Kor}} of the {{IKS|Klothos|Kelvin timeline}} attacked. The ''Narada''{{'}}s crew did their best to repel the Klingons, but despite killing many could not hold back the stronger Klingon force. The ''Narada''{{'}}s crew was detained on Rura Penthe, while the ''Narada'' was impounded in orbit where the Klingons attempted to make sense of it. There Nero was brutally interrogated by the prison's commandant, {{kt|Koth}}, and his guards.
+
+25 years later in [[2258]] the ''Narada'' was remotely activated by [[V'Ger]]. Breaking free of its restraints, the ''Narada'' opened fire on Rura Penthe, allowing Nero's crew to escape and return to their ship, though two, [[Arix]] and [[Vella]] were left behind. Following the [[Destruction of Vulcan|Destruction]] of [[Vulcan (planet)|Vulcan]], Arix and Vella, while being tortured for information about the [[Prime reality|future they came from]], managed to escape the prison and retreat to the {{kt|Romulan Star Empire}}. ({{c|TOS|sub={{a|Star Trek: Nero|Nero}}|{{a|Nero, Number One|Number One}}|{{a|Nero, Number Two|Number Two}}|{{a|Nero, Number Four|Number Four}}}}; {{c|TOS|sub=Legacy of Spock|{{a|Legacy of Spock, Part 1|Part 1}}||}}, {{n1|TOS|Star Trek (2009){{1}}Star Trek}})
+
+==Appendices==
+===Connections===
+{{nCC-1701-A planets}}
+{{Omega Leonis sector block}}
+
+===References===
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{g|ST|Infinite}}
+* {{fltCmd}}
+
+===External link===
+* {{memoryalpha}}
+[[Category:Planets]]
+[[Category:Beta Quadrant planets]]
+[[Category:Klingon worlds]]
+[[Category:Planets attacked by the Borg (2381)]]
+[[Category:Prisons and penal colonies]]
+[[category:Sixth planets]]
+[[Category:Qu'Vat sector]]
+[[Category:Omega Leonis sector block]]

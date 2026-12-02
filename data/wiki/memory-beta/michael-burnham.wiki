@@ -1,0 +1,272 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Michael Burnham", revision 972097. https://memory-beta.fandom.com/wiki/Michael_Burnham?oldid=972097
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoilers}}{{alternate counterparts|types=ma}}{{characterbox
+| type = fed
+| Image = michael Burnham 3189.jpg
+| altimage = young Michael Burnham.jpg
+| Caption = [[Captain]] [[Michael Burnham]] in [[3189]].
+| Species = [[Human]]
+| Gender = female
+| Born = [[2226]]
+| Affiliation = [[Ni'Var Science Institute|Vulcan Science Academy]]; [[Federation]] [[Starfleet]]; [[Terran Empire]], [[Imperial Starfleet]] {{small|(undercover; briefly)}}; [[couriers|Courier network]]
+| Mother = [[Gabrielle Burnham]]
+| Parent = 
+| Father = [[Mike Burnham]]
+| Sibling(s) = [[Spock]], [[Sybok]] (foster brothers)
+| Marital Status = married
+| Occupation = [[Starfleet]] [[officer]]
+| Serial number = SC0064-0974SHN
+| PrevAssign = [[science officer]], {{uSS|Discovery}}
+| Assign = [[CO]], {{uSS|Discovery}}
+| Rank = [[admiral]]
+| altcaption = Michael Burnham in the [[2230s]].
+| Temporal Displacement = [[2257]]-[[3188]]
+| Icon1 = {{icon|federation emblem 3188.jpg|Federation}} {{icon|tricom capt.png|Starfleet}}
+| Insignia = [[file:tricom capt.png|x75px|[[Uniform]] badge [[rank]] [[insignia]] image.]] [[file:captain-3189.jpg|110px|Rank insignia.]]
+| Spouse(s) = [[Cleveland Booker]]
+| Children = [[Leto Booker]]|Parents=[[Amanda Grayson]], [[Sarek]] (foster parents)|Homeworld=[[Earth]], [[Ni'Var|Vulcan]] {{small|(adoptive)}}|Eye Color=brown|Hair Color=black|Died=late [[2230s]] {{small|(resurrected by [[Sarek]])}}, [[Vulcan Learning Center]], [[Ni'Var|Vulcan]]; 2257 {{small|(resuscitated by [[Hugh Culber]])}}, [[Essof IV]]|Other Relatives={{dis|Tareckx|senior}} (father-in-law), [[Zar]] (foster nephew)}}
+'''Michael Burnham''' was a [[Human]] woman, a career [[Starfleet]] [[officer]] from the [[23rd century]] who led the [[United Federation of Planets|Federation]] vessel {{uSS|Discovery}} on a one-course [[time travel]] voyage to the [[32nd century]] and became that [[starship]]'s [[captain]]. ({{n|DSC|Desperate Hours}}; {{e|DSC|The Vulcan Hello|Battle at the Binary Stars|That Hope Is You, Part 1|That Hope Is You, Part 2}})
+{{family2|Spock}}
+{{otheruses|Michael}}
+{{surname|Burnham}}
+
+==Biography==
+Burnham was born on Earth in [[2226]]. In the early [[2230s]] [[decade]], Burnham lived with [[mike Burnham|her father]] aboard the [[Torus 4]] [[deep space research outpost]]<ref name="Blu-Ray extra">{{e|Short Treks|The Girl Who Made the Stars}}.</ref>, and he told her stories about [[the girl who made the stars]]. Later, Burnham and her parents, Mike and [[Gabrielle Burnham]], lived at a [[Vulcan]]-human facility on [[Doctari Alpha]]. Her parents planned a trip to Mars, but she wanted to stay to watch a star go [[supernova]]. However, she was unaware that her parents were secret members of [[Section 31]], a clandestine outfit fashioned from the larger branch of [[Starfleet Intelligence]], which commissioned their assistance with a top-secret project to create a suit capable of time travel. Unfortunately, the Klingons from the [[House of Konjah|House of Konjah]] [[Raid on Doctari Alpha|attack]]ed the facility, having tracked the footsteps of [[Leland]], a colleague of the Burnham couple who had been able to acquire a [[time crystal]] for the project and deliver it to them. As Burnham's father barricaded the kitchen door, her mother hid her in a cabinet. Despite not seeing her parents' deaths, Burnham heard the Klingons gloat about killing her father quickly and her mother longer. Burnham continued to listen as the Klingons laughed and had dinner. ({{e|Short Treks|The Girl Who Made the Stars}}, {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry|Will You Take My Hand?}}; {{rpg|Star Trek Adventures RPG|Discovery (2256-2258) Campaign Guide}})
+
+Burnham was taken in by [[Vulcan]] [[Ambassador]] [[Sarek]] and his human wife, [[Amanda Grayson]] on [[Ni'Var|Vulcan]]. She became the first human to attend the [[Vulcan Learning Center of ShiKahr|Vulcan Learning Center]]. During her time there, Burnham was targeted by [[logic extremist]]s from the [[Vulcan Separatist Movement]] who were against Vulcan-human interactions and launched a terrorist attack on the school. As a result of the subsequent bombing, Burnham was physically dead for three minutes and Sarek was forced to initiate a [[mind meld]] with her in order to revive her. As result of this meld, a portion of Sarek's ''[[katra]]'' remained in Burnham's mind and the two would share a link with each other that would allow them to communicate over great distance and feel each other's pain. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars|{{ed|Lethe}}}})
+
+Burnham and her foster brother [[Spock]] would listen to Amanda when she read ''[[Alice in Wonderland|Alice's Adventures in Wonderland]]''. Burnham was given a hard copy from Amanda that she would keep with her well into adulthood. When she was ten years old, Burnham and Amand went with her to a book exchange on [[Eridani D]]. ({{e|DSC|Context Is for Kings|{{ed|Lethe}}}})
+
+In [[2245]], Burnham attended the [[Ni'Var Science Institute|Vulcan Science Academy]], studying [[Quantum mechanics|quantum physics]]. She graduated in [[2249]] at the top of her class and received the [[Vulcanian Scientific Legion of Honor]]. Burnham applied to the [[Vulcan Expeditionary Group]], but was rejected. Unknown to Burnham, she was rejected because she was human and Sarek was forced to choose between her or Spock, who was half-human. Thus, Sarek chose Spock, but withheld this conversation from his adopted daughter and Burnham believed that it was her weaknesses that resulted in this choice, and that Sarek was wrong to believe in her – a sentiment Amanda dismissed. Sarek's shame ultimately only grew when, eventually, Spock unexpectedly chose to join Starfleet instead of the Expeditionary Group, rendering Sarek's sacrifice of Burnham's Vulcan career pointless. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars|The Butcher's Knife Cares Not for the Lamb's Cry|{{ed|Lethe}}}})
+
+===Starfleet career===
+[[File:michael.jpg|thumb|[[Commander]] [[Michael Burnham]] in [[2255]].|left]]
+====USS ''Shenzhou''====
+Sarek spoke with the {{USS|Shenzhou}}'s captain, [[Philippa Georgiou]] about taking on Burnham. Thus, in [[2249]], at the age of 23, Burnham joined Starfleet and the ''Shenzhou''{{'}}s crew as a [[xenoanthropologist]]. By [[2255]], Burnham was a lieutenant and considered the [[protégé]] of Georgiou. In that year, Burnham was named the ''Shenzhou''{{'}}s acting XO over the Chief science officer and her rival, Lieutenant [[Saru]]. Burnham, along with the {{USS|Enterprise|NCC-1701}}'s science officer and foster brother, Spock were sent to board the {{dis|Juggernaut|Turanian}} at the [[Sirsa III]] colony. After they boarded the ship, Burnham and Spock agreed tests to see if they were worthy to join the [[Turanian Dynasty]]. During their tests, Burnham and Spock were able to overload their phasers and disable the Juggernaut. Burnham was promoted to Lieutenant Commander and became the [[XO]]. ({{n|DSC|Desperate Hours}}; {{e|DSC|The Vulcan Hello|Battle at the Binary Stars}})
+
+In [[2256]], Burnham went with Captain Georgiou to the [[Crepusculan]] [[Crepusculan homeworld|homeworld]]. There, they were able to save the Crepusculans from extinction by drilling through [[bedrock]] to release water to them. During their time there, Georgiou spoke with Burnham on possibility of being given her own command of ship. ({{e|DSC|The Vulcan Hello}})
+
+=====Encounter with the Klingons=====
+In May of [[2256]], the ''Shenzhou'' was sent to investigate damage done to a [[interstellar positioning relay|interstellar relay]] in a [[binary star]] [[system]]. When an object that created a scattering was found, Burnham was allowed to use a [[Environmental suit]] and [[thruster pack]] to investigate this object. Enroute to the object, Burnham lost contact lost contact with the ''Shenzhou''. There, she discovered a {{Dis|Rejac|Torchbearer|Klingon}} there and tried to make contact with him. Unfortunately, Burnham inadvertently killed the Klingon and returned to the ''Shenzhou.''
+
+Burnham woke up three hours later in the ship's medical bay. She told Georgiou and the crew that the object is Klingon and that they were there. Burnham contacted Sarek and asked him about how the Vulcans established a relationship with the Klingons. After listening Sarek's story about a Vulcan ship's excursion in {{planet|H'atoria}}, Burnham recommended to Georgiou that they should open fire on the Klingons before they do. However, Georgiou refused this idea and ordered Burnham to stand down. Unfortunately, Burnham used the [[nerve pinch]] on her and decided to take command of the ''Shenzhou''. As she ordered the crew to open fire, Georgiou came about and charged with [[mutiny]] as more Klingons arrived.
+
+Burnham was relieved of her post and was sent to the brig. However, Burnham was released from the brig when the ''Shenzhou'' [[Battle of the Binary Stars|suffered]] damage. Burnham suggested to Georgiou that they capture the ''{{Dis|Sarcophagus|starship}}''{{'}}s commander, [[T'Kuvma]]. Georgiou agreed to the plan and they both beamed aboard the ''Sarcophagus''. Burnham fought with T'Kuvma's protege, [[Voq|VoQ]]. Unfortunately, T'Kuvma killed Georgiou in front of her and Burnham chose to kill him. Burnham tried to bring Georgiou's body back with her but was unable. After the ''Shenzhou'' was abandoned, Burnham was taken to Earth where she was [[court martial]]ed and pleaded guilty to the charges of mutiny, assaulting a fellow officer, and precipitating [[Federation-Klingon War of 2256-2257|war]] between the Federation and the Klingon Empire. She was stripped of her rank and the court sentenced her to life imprisonment. ({{e|DSC|The Vulcan Hello|Battle at the Binary Stars}})
+
+For the next six months, Burnham was sent to prison. Burnham, along with three other prisoners – {{dis|Stone|23rd century}}, [[Cold]], and [[Psycho]] – were on board the shuttle SPT 21 being transferred to [[Tellun]]. Enroute to Tellun, the shuttle ran into [[Species GS54]]. Luckily, the shuttle, Burnham and the others were rescued by the {{uSS|Discovery|NCC-1031}}.
+
+====USS ''Discovery''====
+Onboard the ''Discovery'', Burnham met up with several crewmates from the ''Shenzhou'', such as [[Keyla Detmer]] who refused to speak with her. After a scuffle with the other prisoners, Burnham was brought before the ''Discovery''{{'}}s captain, {{Mu|Gabriel Lorca}}. Despite Burnham asking why she was brought aboard the ''Discovery'', she listened to Lorca offering to help him with his mission. Though Burnham refused the initial offer, Lorca was able to get her to agree to briefly assisting them in their mission. After the conclusion of this mission, Lorca offered her a berth onboard ''Discovery'' and enlisted her, invoking [[Starfleet General Orders and Regulations|Starfleet Regulation]] 13982, which empowered someone with his rank to conscript anyone into fleet service in wartime. As a result, Michael was released from detainment to wear the uniform of her organisation once again, albeit without a rank or alternate insignias, and transferred to the [[sciences division]]. Burnham was given quarters to share with Cadet [[Sylvia Tilly]], who she took under her wing at the request of the younger woman. Over the course of her initial service, Burnham received mixed welcomes from the crewmates for her previous actions. Though most were reserved about their earliest interactions with her, apart from Tilly, she also made amicable interactions with [[Doctor]] [[Hugh Culber]] and began to work besides [[Paul Stamets]] after dispelling some tensions that existed at first. ({{e|DSC|Context Is for Kings}})
+
+Due to her role in bringing the 2256-57 war with the Klingons to an end, Burnham was pardoned by the [[president of the United Federation of Planets|Federation President]] and her rank of [[commander]] was restored. ({{e|DSC|Will You Take My Hand?}})
+
+==== Into the future ====
+{{Stub}}
+
+=== 32nd century ===
+
+==== Arrival and adventures ====
+[[File:Mercantile Exchange.jpg|thumb|Burnham at Hima's Mercantile in [[3188]].]]
+Burnham was able to use the [[Red Angel]] suit to travel into the future. She landed on [[Hima]] in [[3188]] and sent to the suit back to [[2258]] to signal [[Spock]] and the {{USS|Enterprise|NCC-1701}} that she arrived. Burnham also set the suit to self-destruct in order to ensure that it and the crystal would not be used. ({{e|DSC|That Hope Is You, Part 1|Die Trying}})
+
+After meeting with courier [[Cleveland Booker]] and Federation [[liaison officer]] [[Aditya Sahil]] at [[Spaceport Devaloka]], Burnham spent the next year working as a courier and investigating [[The Burn]]. Over the course of these months, she underwent numerous adventures with Booker, who she came to refer to as "Book", as her most constant partner, despite occasional verbal disagreements with emerged from situations which pitted her idealism against his cynical pragmatism. Both of them made occasional visits to the [[casino]] [[barge]] ''[[Karma Barge]]'' and became associates of its owner [[Haz Mazaro]], but the alien [[broker]] favoured Michael over her male counterpart and, having witnessed her fighting skills, nicknamed her "Right Hook". When the pair were at [[Ikasu]], Cleveland needed to wade through [[Bog|marshlands]] to remove [[Leech|leeches]] from Burnham, saving her life, but she later disagreed with his claims about it being one-sided, arguing that both of them saved the one's life on that adventure. Another time, a widespread escapade was orchestrated thanks to the pair while on [[Iso VII]]. Together, Burnham and Booker developed multiple [[Strategy|strategies]], but disagreed about the outcome of several, including [[Orion Tango]], used in a situation with a creature which left her spending days digging through her hair to remove what she believed to be [[feather]]s, but Booker thought were [[scale]]s, and [[Radok Sien]], which Burnham favoured, but her companion opposed after his [[nose]] was broken from a punch. ({{e|DSC|All In|People of Earth|Forget Me Not|{{ed|Scavengers}}}})
+[[File:Burnham alien nod.jpg|thumb|Operating as a courier, Burnham searches for the Federation while exploring her new reality|left]]
+As a member of the courier network, her visits to mercantile exchanges left her familiar with numerous species which the Federation made [[first contact]] with after her departure, including [[Trill]] and [[Cardassian]]s. However, she never allowed herself to look back and determine what had become of her foster brother Spock, who took inspiration from her parting advice and later followed it to assume leadership over a [[Unification movement|movement]] to reunite the Vulcans with their distant cousins, the [[Romulan]]s. On the other hand, she made a few attempts to research what fate had befallen the [[Xahean]] people after the ''Discovery'' leapt to into the future, acquiring access to high-level historic summaries of Starfleet and the Federation as a whole. However, what she discovered left her disheartened, since the final compte rendu about their civilisation reported that it had fallen into shambles after the [[Cardassian Union|Cardassian Empire]] and [[Dominion]] occupied the planet and strip-mined its dilithium reserves until the conclusion of the latter's war against the [[Federation Alliance]] granted independence to worlds such as this, though the population soon isolated themselves and fell off the star charts, rejecting all further dialogues with the United Federation, which had been forced to surrender oversight of Xahea to [[Cardassia Prime]] in their [[Federation-Cardassian Treaty of 2370|previous treaty]]. ({{e|DSC|{{ed|Scavengers}}|Unification III}}; {{N|DSC|Somewhere to Belong}})
+[[File:Wonderlands2.jpg|thumb|Burnham lived as a courier, but she continued to feature traits reminiscent of Starfleet.]]
+During her time as a courier, she was able to hire a fleet to take on the [[White Palm]] syndicate. She was also able to discover a message from Starfleet Admirals [[Charles Vance]] and [[Senna Tal]] from Earth asking people to come. She was then shown [[Donatu VII]], where couriers' families lived in secret. Burnham and Booker were able to help defend the world from the White Palm and she suggested turning Donatu VII into Mercantile exchange in order to protect, which took Booker aback for its practicality.
+
+Burnham, along with Booker and other couriers were able to defeat White Palm and take control of [[Starbase 906]] away from the Stabase's "Chief [[XO]]", [[Remington]]. She then named her friend and fellow courier, a Cardassian named [[Iliana Pa'Dan]] - who orchestrated the insurrection which allowed Burnham to capture the Starbase without bloodshed - who as the new commander of the starbase. Burnham considered continuing on as a courier with Booker. However, she was informed by Sahil that ''Discovery'' had been found at [[The Colony]]. She and Booker took his ship to the Colony and rescued ''Discovery'' before the [[Parasitic ice]] could crush the ship. She told the crew that it had been a year since she last saw them. ({{e|DSC|Far From Home|People of Earth}}; {{n|DSC|Wonderlands}})
+
+=== Renewed Starfleet career ===
+
+==== Captain of ''Discovery'' ====
+{{quote|Let's Fly|Michael Burnham, [[3189]]|That Hope Is You, Part 2}}
+For her actions in retaking ''Discovery'', Burnham, with Vance and Saru's approval, was promoted to Captain of ''Discovery''. For her first assignment, she would be dropping off dilithium at several Federation world, non-member worlds and a starbase. ({{e|DSC|That Hope Is You, Part 2}})
+
+After her crew received instructions to relocate the population of [[New Athonia]] after their residence came under threat from aftershocks, Captain Burnham accompanied the individuals dispatched down the surface of [[Nestra]] on a transport ship, where she encouraged the evacuating population to board at a hurried pace. ({{c|DSC|The Unexpected Mentor|sub=Star Trek 500th Issue}})
+
+=== 33rd century ===
+Eventually, Burnham and Booker would marry and settle on [[Sanctuary Four]]. The two of them had son, [[Leto Booker]], who became a Starfleet captain like his mother. ({{e|DSC|Life, Itself}})
+==Service record==
+{| class="chart" align="center"
+|-
+! location !! assignment !! dates !! rank or rate !! rank insignia
+|-
+| rowspan="4" align="center" | {{uSS|Shenzhou|NCC-1227}} || || [[2249]]-[[2254]] || [[ensign]] || 
+|-
+| [[tactical officer]] || [[2254]]-[[2255]] || [[lieutenant]] || align="center" | [[file:dIS ops lt insignia.png|x75px|Rank insignia.]]
+|-
+| rowspan="2" align="center" | [[first officer]] || [[2255]] || [[lieutenant commander]] || align="center" | [[file:shenzou discovery Lt Cmdr insignia.png|x75px|Rank insignia.]]
+|-
+| [[2256]] || [[commander]]|| align="center" | [[file:shenzou discovery Cmdr insignia.png|x75px|Rank insignia.]]
+|-
+| colspan="2" align="center" | imprisoned || [[2256]] || colspan="2" align="center" | rank and position revoked
+|-
+| rowspan="2" | {{uSS|Discovery}} || [[science specialist]] || align="center" | [[2256]]-[[2257]] || colspan="2" align="center" | no rank 
+|-
+| [[science officer]] || from 2257-3188 || rowspan="4" align="center" | [[commander]]|| rowspan="2" align="center" |[[file:dIS sci cmdr insignia.png|x75px|Rank insignia.]]
+|-
+| ''{{dis|Alice|Nirvana class}}''
+| [[Couriers|Courier]]
+| 3188-89
+|-
+| rowspan="4" |{{uSS|Discovery}}
+| [[first officer]]
+| 3189
+| align="center" | [[file:shenzou discovery Cmdr insignia.png|x75px|Rank insignia.]]
+|-
+| [[science officer]]
+| 3189
+| align="center" | [[file:dIS sci cmdr insignia.png|x75px|Rank insignia.]]
+|-
+| rowspan="2"|[[commanding officer]]
+| rowspan="2"|3189-[[33rd century]]
+| [[captain]]
+| align="center" | [[file:tricom capt.png|x75px|[[Uniform]] badge [[rank]] [[insignia]] image.]]
+|-
+|Admiral
+|}
+{{personal log|Michael Burnham}}
+
+==Quotes==
+{{scroll box|
+{{quote|There comes a point where a degree of risk has to be accepted,” she went on. “This ship wouldn’t be out here if that wasn’t true. Starfleet wouldn’t exist|Burnham|Fear Itself}}
+
+{{Dialogue a-b|Saru|I find it difficult to understand why someone raised in the Vulcan doctrines fails to grasp the logic of being careful|Michael Burnham|Just as I fail to understand how a being who grew up around lethal predators can’t make a value judgment between a real danger and an illusory one. Only so much can be achieved by watching from the sidelines, Saru.|Saru and Burnham|Fear Itself}}
+
+{{quote|We see something we don't understand and immediately cast judgement? Maybe it's lost. Maybe it's afraid to show its whole self.|Burnham, to Saru and Georgiou|The Vulcan Hello}}
+
+{{quote|The real world doesn't always adhere to logic. Sometimes down is up, sometimes up is down… and sometimes when you're lost, you're found.|Burnham, telling Tilly about Alice in Wonderland read to her by Amanda Grayson|Context Is for Kings}}
+
+{{quote|We would've helped you get home if you had asked! That's who Starfleet is. That's who I am. That's why I won't kill you now.|Burnham, to {{dis|Gabriel Lorca|mirror}} upon defeating him|What's Past Is Prologue}}
+
+{{quote|A [[2256|year]] ago, I stood alone. I believed that our survival was more important than our principles. I was wrong. Do we need a mutiny today to prove who we are?|Burnham to [[Katrina Cornwell]], [[2257]]|Will You Take My Hand?}}
+}}
+
+==Appendices==
+===Connections===
+{{uSS Shenzhou personnel}}
+{{discovery personnel}}
+{{iSS Shenzhou personnel}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+;[[2230s]]
+:* {{e|Short Treks|The Girl Who Made the Stars}}
+;[[2255]]
+:* {{n|DSC|Desperate Hours}}
+;[[2256]]
+:* {{e|DSC|The Vulcan Hello}}
+:* {{e|DSC|Battle at the Binary Stars}}
+:* {{e|DSC|Context Is for Kings}}
+:* {{e|DSC|The Butcher's Knife Cares Not for the Lamb's Cry}}
+:* {{e|DSC|Choose Your Pain}}
+:* {{e|DSC|{{ed|Lethe}}}}
+:* {{e|DSC|Magic to Make the Sanest Man Go Mad}}
+:* {{e|DSC|Si Vis Pacem, Para Bellum}}
+:* {{e|DSC|Into the Forest I Go}}
+:* {{e|DSC|Despite Yourself}}
+:* {{e|DSC|The Wolf Inside}}
+:* {{e|DSC|Vaulting Ambition}}
+;[[2257]]
+:* {{e|DSC|What's Past Is Prologue}}
+:* {{e|DSC|The War Without, The War Within}}
+:* {{e|DSC|Will You Take My Hand?}}
+:* {{c|DSC|Captain Saru}}
+:* {{e|DSC|Brother}}
+:* {{e|DSC|{{ed|New Eden}}}}
+:* {{e|DSC|Point of Light}}
+:* {{e|DSC|An Obol for Charon}}
+:* {{e|DSC|Saints of Imperfection}}
+:* {{e|DSC|The Sound of Thunder}}
+:* {{e|DSC|Light and Shadows}}
+:* {{e|DSC|If Memory Serves}}
+:* {{e|DSC|Project Daedalus}}
+:* {{e|DSC|The Red Angel}}
+:* {{e|DSC|Perpetual Infinity}}
+:* {{e|DSC|Through the Valley of Shadows}}
+;[[2258]]
+:* {{e|DSC|Such Sweet Sorrow}}
+;[[3188]]
+:* {{e|DSC|That Hope Is You, Part 1}}
+;[[3189]]
+:* {{e|DSC|Far From Home}}
+:* {{e|DSC|People of Earth}}
+:* {{e|DSC|Forget Me Not}}
+:* {{e|DSC|Die Trying}}
+:* {{e|DSC|{{ed|Scavengers}}}}
+:* {{e|DSC|Unification III}}
+:* {{e|DSC|The Sanctuary}}
+:* {{e|DSC|Terra Firma}}
+:* {{e|DSC|{{ed|Su'Kal}}}}
+:* {{e|DSC|There Is A Tide...}}
+:* {{e|DSC|That Hope Is You, Part 2}}
+;[[3190]]
+:* {{c|DSC|sub=Adventures in the 32nd Century|{{a|Adventures in the 32nd Century, Issue 1|Issue 1}}}}
+:* {{c|DSC|sub=Adventures in the 32nd Century|{{a|Adventures in the 32nd Century, Issue 4|Issue 4}}}}
+:* {{c|DSC|sub=Star Trek 500th Issue|The Unexpected Mentor}}
+:* {{e|DSC|{{ed|Kobayashi Maru}}}}
+:* {{e|DSC|{{dis1|Anomaly|DSC episode}}}}
+:* {{e|DSC|Choose to Live}}
+:* {{e|DSC|All Is Possible}}
+:* {{e|DSC|The Examples}}
+:* {{e|DSC|Stormy Weather}}
+:* {{e|DSC|...But to Connect}}
+:* {{e|DSC|All In}}
+:* {{e|DSC|{{ed|Rubicon}}}}
+:* {{e|DSC|The Galactic Barrier}}
+:* {{e|DSC|{{ed|Rosetta}}}}
+:* {{e|DSC|Species Ten-C}}
+:* {{e|DSC|Coming Home}}
+;[[3191]]
+:*{{e|DSC|{{ed|Red Directive}}}}
+:*{{e|DSC|Under the Twin Moons}}
+:*{{e|DSC|{{ed|Jinaal}}}}
+:*{{e|DSC|Face the Strange}}
+:*{{e|DSC|Mirrors}}
+:*{{e|DSC|Whistlespeak}}
+:*{{e|DSC|{{ed|Erigah}}}}
+:*{{e|DSC|Labyrinths}}
+:*{{e|DSC|Lagrange Point}}
+:*{{e|DSC|Life, Itself}}
+}}
+
+====References====
+* {{elk|SNW|{{ed|Strange New Worlds}}}}
+<references />
+
+===External links===
+* {{memoryalpha}}
+* {{sttimelineswiki|Michael_Burnham|{{PAGENAME}}}}
+
+{{DEFAULTSORT:Burnham, Michael}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:humans (32nd century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (32nd century)]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[category:starfleet admirals]]
+[[category:starfleet first officers]]
+[[category:starfleet science officers]]
+[[category:starfleet sciences personnel]]
+[[category:starfleet tactical officers]]
+[[category:starfleet tactical personnel]]
+[[category:uSS Shenzhou personnel]]
+[[category:uSS Discovery personnel]]
+[[category:2226 births]]
+[[Category:Time travellers]]
+[[Category:Starfleet specialists]]
+[[Category:Starfleet officers]]
+[[Category:Starfleet flag officers]]
+[[Category:Couriers]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet personnel (33rd century)]]
+[[Category:Spaceport Devaloka residents]]
+[[Category:Starfleet chief science officers]]
+[[Category:Starfleet Medal of Honor recipients]]

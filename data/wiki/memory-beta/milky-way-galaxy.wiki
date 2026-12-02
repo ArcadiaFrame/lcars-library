@@ -1,0 +1,44 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Milky Way Galaxy", revision 981784. https://memory-beta.fandom.com/wiki/Milky_Way_Galaxy?oldid=981784
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+[[file:milky Way.jpg|thumb|The '''Milky Way Galaxy''' as depicted in {{uSS|Voyager}}'s [[astrometrics]] lab in [[2374]].]]
+The '''Milky Way''' ('''"the galaxy"''') is a spiral [[galaxy]] in which most of recorded [[history]] takes place. The name "The Milky Way" comes from the [[Human]] [[civilization]] of the [[planet]] [[Earth]]; the galaxy is also known as the "home galaxy" to many races. ({{g|TNG|Echoes from the Past}})
+
+==History and specifics==
+[[file:enterprise barrier.jpg|thumb|The {{USS|Enterprise|NCC-1701}} approaching the [[galactic barrier]].]]
+The Milky Way is approximately thirteen billion years old and 100,000 light-years across, 15,000 light-years deep at the galactic core and contains approximately 200 billion stars which orbit the galactic core over a period of around 220 million years. Somewhat unusually, the Galaxy is enveloped in an energy field known as the [[galactic barrier]]. A similar field, the [[Great Barrier]], encloses much of the Galactic Core. Both fields were created by the [[Q Continuum]] to protect the galaxy from, respectively, [[0]] and [[The One]]. ({{n|TNG|Q-Strike}}) These fields had the effect of making the Milky Way a safe haven from both natural phenomena and any malicious entities, such as the beings described above. Several races, such as the [[Caeliar]], were unwilling to leave the Milky Way, as they would then lose the protection offered by the Great and Galactic Barriers.
+
+[[File:Milky Way Galaxy Map.png|thumb|Map of the Milky Way Galaxy.]]
+In addition to the main body of the Milky Way, the galaxy has a number of smaller companion bodies, most notably the [[Small Magellanic Cloud|smaller]] and larger Magellanic Clouds. The galaxy is also in the process of absorbing a dwarf Galaxy SagDEG. The Milky Way's nearest large neighbor is the [[Andromeda Galaxy]], some 2.2 million light-years away.
+
+The Galaxy is naturally subdivided into a number of "arms", with the [[Federation]] and its neighbors mostly occupying the Orion Arm. However, for the sake of standardized navigation the Federation and most other galactic powers divide the Galaxy into four equal segments: the [[Quadrant]]s.
+
+Given the huge size of the Galaxy and the limited velocities available at [[Warp drive|warp]] speed a number of races use networks of subspace pathways to navigate the galaxy. Some are natural such as those formally controlled by the [[Vaadwaur]], whereas others are artificial constructs such as the [[Borg]] [[Transwarp]], [[Iconian]] [[Iconian Gateway|Gateway]] and the [[Caeliar]] [[subspace tunnel]] networks or the [[Bajoran wormhole]]. ({{r|ST|Star Charts}})
+
+==Galactic arms==
+[[file:galactic arms.jpg|thumb|Galactic arms of the [[beta Quadrant|Beta]] and [[Delta Quadrant]]s.]]
+(radiating from the center clockwise)
+* [[3 KPC Arm]] (the [[Shapley Center]])
+* [[Norma Arm]]
+* [[Crux Arm]]
+* [[Carina Arm]]
+* [[Orion Arm]]
+* [[Perseus Arm]]
+* [[Outer Arm]]
+* [[Scutum Arm]]
+* [[Sagittarius Arm]]
+* [[Denkiri Arm]]
+
+==Galactic quadrants==
+* [[Alpha Quadrant]]
+* [[Beta Quadrant]]
+* [[Gamma Quadrant]]
+* [[Delta Quadrant]]
+
+==Appendices==
+===External links===
+* {{memoryalpha}}
+* {{wikipedia|Milky Way}}
+
+[[category:galaxies]]

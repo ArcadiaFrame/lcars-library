@@ -1,0 +1,81 @@
+id: source.memory-beta-barry-giotto
+type: source
+title: 'Memory Beta: Barry Giotto'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-barry-giotto
+    revision_id: 981041
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Barry Giotto
+    url: https://memory-beta.fandom.com/wiki/Barry_Giotto
+    revision_id: 981041
+    retrieved: '2026-12-01'
+    pageid: 20481
+    timestamp: '2026-10-29T08:07:14Z'
+    categories:
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Starfleet commanders
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet security chiefs
+    - Starfleet security officers
+    - Starfleet security personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Anton Giotto
+    - Antonio Giotto
+    - Giotto
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Barry Giotto
+        aliases: Salvatore Giotto
+        species: Human
+        gender: male
+        affiliation: Federation, Starfleet
+        occupation: security officer
+        assign: security chief, USS Enterprise (NCC-1701)
+        rank: commander
+        hair color: graying
+        icon1: ''
+        born: 23rd century
+        insignia: 110px|Uniform sleeve rank insignia image. 110px|Uniform shoulder rank insignia image.
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+    - Background
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Barry Giotto", revision 981041
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/barry-giotto.wiki

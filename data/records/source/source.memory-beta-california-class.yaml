@@ -1,0 +1,76 @@
+id: source.memory-beta-california-class
+type: source
+title: 'Memory Beta: California class'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-california-class
+    revision_id: 982385
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: California class
+    url: https://memory-beta.fandom.com/wiki/California_class
+    revision_id: 982385
+    retrieved: '2026-12-01'
+    pageid: 133467
+    timestamp: '2026-11-12T09:07:11Z'
+    categories:
+    - 24th century Federation starship classes
+    - 24th century starship classes
+    - California class starships
+    - Federation starship classes
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    redirects_from: []
+    infobox:
+      template: starship class
+      fields:
+        type: support ship (2380s).; miracle worker utility cruiser (2410s)
+        class name: California class
+        affiliation: Federation, Starfleet; Khitomer Alliance; Grand Eternal Matrix of Lore (Lore Universe)
+        icon1: ''
+        service period: 2346-2410s.
+        length: 794 meters.
+        auxiliary craft: Type-6A shuttlecraft, Argo-type buggies.
+        maxspeed: warp 8
+    sections:
+    - History and specifications
+    - Known vessels
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - Background
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "California class", revision 982385
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/california-class.wiki

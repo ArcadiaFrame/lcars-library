@@ -1,0 +1,125 @@
+id: person.tkuvma
+type: person
+title: T'Kuvma
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tkuvma
+    revision_id: 3349834
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  died:
+    year: 2256
+  occupation: Warrior; Leader of House T'Kuvma
+  name:
+    full: T'Kuvma
+  species:
+  - species.klingon
+facts:
+- id: ma-species
+  claim: T'Kuvma is Klingon.
+  tags:
+    sources:
+    - source: source.memory-alpha-tkuvma
+      revision_id: 3349834
+      section: infobox
+- id: ma-affiliation
+  claim: T'Kuvma is affiliated with House of T'Kuvma.
+  tags:
+    sources:
+    - source: source.memory-alpha-tkuvma
+      revision_id: 3349834
+      section: infobox
+- id: ma-father
+  claim: 'T''Kuvma, father: T''Kuvma''s father.'
+  tags:
+    sources:
+    - source: source.memory-alpha-tkuvma
+      revision_id: 3349834
+      section: infobox
+- id: ma-relative
+  claim: 'T''Kuvma, relative: L''Rell (kinswoman).'
+  tags:
+    sources:
+    - source: source.memory-alpha-tkuvma
+      revision_id: 3349834
+      section: infobox
+- id: ma-status
+  claim: 'T''Kuvma: Deceased; killed by Michael Burnham (as of 2256).'
+  tags:
+    sources:
+    - source: source.memory-alpha-tkuvma
+      revision_id: 3349834
+      section: infobox
+- id: mb-species
+  claim: T'Kuvma is Klingon.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-died
+  claim: T'Kuvma died 2256.
+  field: /died
+  value:
+    year: 2256
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: T'Kuvma is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: T'Kuvma is affiliated with Klingon Empire, House of T'Kuvma, Chol Ak'voh.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'T''Kuvma, sibling(s): T''Klor (older brother) J''Ula (older sister).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'T''Kuvma, other relatives: L''Rell (kinswoman), Tenavik (kinsman).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-tkuvma
+      revision_id: 950179
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-tkuvma, import.memory-beta-tkuvma (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

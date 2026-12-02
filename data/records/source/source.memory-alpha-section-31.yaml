@@ -1,0 +1,81 @@
+id: source.memory-alpha-section-31
+type: source
+title: 'Memory Alpha: Section 31'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-section-31
+    revision_id: 3493449
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Section 31
+    url: https://memory-alpha.fandom.com/wiki/Section_31
+    revision_id: 3493449
+    retrieved: '2026-12-01'
+    pageid: 3290
+    timestamp: '2026-07-14T23:51:04Z'
+    categories:
+    - Federation Starfleet agencies
+    - Intelligence agencies
+    - United Earth Starfleet agencies
+    redirects_from: []
+    infobox:
+      template: Sidebar organization
+      fields:
+        founded: 2140s
+        headquarters: S31 Headquarters (23rd century); None (24th century)
+        location: Alpha Quadrant; Beta Quadrant
+        affiliation: United Earth; United Federation of Planets; Starfleet; Starfleet Intelligence
+        members: Section 31 personnel
+        mission: Espionage
+        status: Active (2400s, prime reality); Active
+        datestatus: 2259, Narada incursion realityNarada incursion reality
+    sections:
+    - History
+    - 22nd century
+    - Klingon Augments
+    - Terra Prime
+    - 23rd century
+    - Federation-Klingon War
+    - Red Bursts and Control malfunction
+    - 24th century
+    - The Godsend
+    - Attempted recruitment of Bashir
+    - Conference on Romulus
+    - Dealing with the Changeling threat
+    - Morphogenic virus
+    - Project Proteus
+    - Later legacy
+    - Alternate reality
+    - Organization and tactics
+    - Known assets
+    - Personnel
+    - Appendices
+    - Background information
+    - Apocrypha
+    - Novels
+    - Video games
+    - Comics
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Section 31", revision 3493449
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/section-31.wiki

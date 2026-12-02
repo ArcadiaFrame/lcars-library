@@ -1,0 +1,62 @@
+id: planet.boreth
+type: planet
+title: Boreth
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-boreth
+    revision_id: 3508462
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Boreth system; Beta Quadrant
+  class: M
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Boreth: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-boreth
+      revision_id: 3508462
+      section: infobox
+- id: mb-location
+  claim: 'Boreth location: Boreth star system, Beta Quadrant.'
+  field: /location
+  value: Boreth star system, Beta Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-boreth
+      revision_id: 983734
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Boreth: class class M alpine world.'
+  field: /class
+  value: class M alpine world
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-boreth
+      revision_id: 983734
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Boreth is home to Klingon.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-boreth
+      revision_id: 983734
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-boreth, import.memory-beta-boreth (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

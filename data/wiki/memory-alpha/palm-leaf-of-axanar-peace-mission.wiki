@@ -1,0 +1,17 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Palm Leaf of Axanar Peace Mission", revision 3446964. https://memory-alpha.fandom.com/wiki/Palm_Leaf_of_Axanar_Peace_Mission?oldid=3446964
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+[[File: James T. Kirk personnel file, 2259.png|thumb|Among Kirk's commendations in 2259]]
+The '''Palm Leaf of Axanar Peace Mission''' was a [[medals and awards|commendation]] given to [[Starfleet]] [[officer]]s for their participation in the [[Axanar Peace Mission|successful peace mission]] to the [[planet]] {{dis|Axanar|planet}} in the mid-[[23rd century]].
+
+[[James T. Kirk]] was awarded the Palm Leaf of Axanar Peace Mission early in his career, as listed on his [[personnel file]] in [[2259]]. ({{SNW|A Quality of Mercy}}) It was later among his many commendations cited by the [[computer]] during Kirk's [[court martial]] as [[captain]] of the ''{{dis|USS Enterprise|NCC-1701|Enterprise}}'' in [[2267]]. ({{TOS|Court Martial}})
+
+{{bginfo|In the final draft and revised final draft of the script for "Court Martial" (dated [[26 September|26]] and {{d|29|September|1966}} respectively), the name of this commendation was formatted "Palm leaf of Axanar peace mission". However, it was formatted "Palm Leaf of Axanar Peace Mission" in a series of research notes that [[Kellam de Forest]] sent [[Gene Roddenberry]], primarily concerning {{e|Whom Gods Destroy}} (the document was dated {{d|10|September|1968}}).}}
+
+== External link ==
+* {{mbeta|Palm Leaf of Axanar}}
+
+[[de:Palmenblatt der Axanar-Friedensmission]]
+[[fr:Palme de la mission de paix d'Axanar]]
+
+[[Category:Awards]]

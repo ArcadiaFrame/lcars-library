@@ -1,0 +1,67 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Federation space", revision 3484885. https://memory-alpha.fandom.com/wiki/Federation_space?oldid=3484885
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Federation space
+| aka               = Federation territory
+| type            = [[Territory|Territorial]] [[region]]
+| location        = [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s
+| affiliation  = {{Federation}}
+| image =  Federation star chart, 2259.png
+}}
+
+{{aquote|I must protest. To offer the [[Klingon]]s a safe haven within Federation space is [[suicide]]. Klingons would become the alien trash of the galaxy. And if we dismantle [[Starfleet|the fleet]], we'd be defenseless before an aggressive species with a foothold on our territory.|Cartwright|2293|6}}
+
+'''Federation space''' or '''Federation territory''' was the region of [[space]] occupied or [[territory]] claimed by the [[United Federation of Planets]]. Space found beyond Federation space was generally considered to be [[non-Federation space]].
+
+== Location and size ==
+{{Map|Section 31 map|A map of Federation space in the early 24th century}}
+:''See also: [[Federation members]] and [[Federation colonies]]''
+Federation space was located approximately thirty thousand [[light year]]s from the [[galactic core|core]] of [[Milky Way Galaxy|the galaxy]], located within the [[Orion Arm]], on the border of the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s. ({{TNG|The Nth Degree}}; {{DIS|Magic to Make the Sanest Man Go Mad}}; [[VOY Season 7]] ''[[:File:USS Voyager flight path, Rhode Island.jpg|production art]]'')
+
+During the {{dis|Federation-Klingon War|2256-57}} of [[2256]]-[[2257|57]], 20% of Federation territory came under Klingon occupation. ({{DIS|What's Past Is Prologue}})
+
+According to [[James T. Kirk]], as of [[2267]], the Federation was "''on a thousand planets and spreading out.''" ({{TOS|Metamorphosis}})
+
+{{bginfo|The exact meaning of Kirk's line remains unclear. Given that, a century later, the Federation was repeatedly said to have "over 150 members" (see below) and the peak membership before the 32nd century is around 350, it is unlikely he referred to member planets. Instead, Kirk might have included colonies/outposts or even included worlds that the Federation merely had diplomatic representatives on, e.g., embassies.}}
+
+As of [[2370]], there were "''countless [[M class]] planets in Federation space which can support''" [[humanoid]] life. ({{TNG|Homeward}})
+
+In [[2369]], Commander [[Benjamin Sisko]] described the Federation to be made up of "''over a hundred planets.''" In [[2372]], Captain [[Kathryn Janeway]] said it "''consists of over 150 different worlds.''" [[2373|The following year]], Captain [[Jean-Luc Picard]] repeated this number and specified the Federation's territory to be spread across eight thousand [[light year]]s. ({{DS9|Battle Lines}}; {{VOY|Innocence}}; {{film|8}})
+
+{{bginfo|"Eight thousand light years" presumably refers to three-dimensional volume rather than diameter, as it would take a starship several years to travel that distance in a straight line, even at maximum warp. A cube or a plane of 8,000 cubic lightyears and 8,000 square lightyears, respectively, would extent across only 20 and 90 lightyears, distances that were mentioned to take a matter of days to weeks to be traversed.}}
+
+During the [[Dominion War]], the [[Female Changeling]] gave [[Weyoun 8|Weyoun]] the impression that once the [[Dominion]] won, that all Federation territories would fall under his jurisdiction, including [[Earth]]. Weyoun was later disappointed to learn that she later promised the [[Breen Confederacy]] the same terms, explaining that "''I would promise the Breen the entire Alpha Quadrant if I thought it would help win this war.''" ({{DS9|What You Leave Behind}})
+
+By [[3189]], approximately 120 years after the galaxy wide event known as "[[The Burn]]", which decimated warp faring civilization, the Federation was reduced to only 38 formal member worlds, from a high of 350. ({{DIS|Die Trying}}) By [[3190]] this had increased to 58 ({{DIS|Kobayashi Maru}}) and later 59 after Earth rejoined the Federation. ({{DIS|Coming Home}}) In [[3195]], [[Betazed]] also rejoined the Federation making it at least 60 planets. ({{SA|Beta Test}})
+
+== Outside of Federation space ==
+The [[Kaleb sector]] was located just outside of Federation space. ({{TNG|Face Of The Enemy}})
+
+The [[planet]] [[Kurl]] was, according to [[William T. Riker]], "''a hell of a long way outside Federation territory.''" ({{TNG|The Chase}})
+
+=== Neighboring powers ===
+It maintained [[border]]s with many notable powers, including the [[Klingon Empire]] ([[Federation-Klingon border]]), the [[Romulan Star Empire]] ([[Romulan Neutral Zone]]), the [[Gorn Hegemony]], the [[Tholian Assembly]], the [[Cardassian Union]] ([[Federation-Cardassian border]], [[DMZ]]), the [[Sheliak Corporate]], the [[Talarian]]s, and the [[Tzenkethi]]. ({{TOS|The Trouble with Tribbles|Balance of Terror|Arena|The Tholian Web}}; {{TNG|Chain Of Command, Part I|The Ensigns of Command|Suddenly Human}}; {{DS9|The Adversary}})
+
+=== Border territory ===
+The [[coordinates]] 140 by 205 were considered to be within Federation space, located adjacent to the Romulan Neutral Zone. ({{TNG|The Defector}})
+
+The Federation's [[Argus Array]], a remote [[subspace telescope]], was located at the very edge of Federation space near [[Cardassian space]] in [[2370]]. ({{TNG|The Nth Degree|Parallels}}) The [[McAllister C-5 Nebula]] was located just across the Cardassian border, approximately seven light years from Federation space. ({{TNG|Chain Of Command, Part II}})
+
+As of [[2369]], [[Deep Space 9]] in the [[Bajoran system]] was considered one of the Federation's most remote outposts. ({{DS9|Emissary}}) In [[2371]], it was located on the opposite side of Federation territory in relation to [[Cestus III]], with a [[subspace]] message taking two weeks to travel between the two locations. ({{DS9|Family Business}})
+
+[[Krios]], [[homeworld]] of the [[Kriosian]]s, was the only Klingon [[colony]] located on the border of Federation space as of [[2367]]. ({{TNG|The Mind's Eye}})
+
+The [[Typhon sector]], located within the flight path of a [[Borg cube]] that was on course for [[Earth]] in [[2373]], was located near the border of Federation space. ({{film|8}})
+
+== Laws ==
+[[Law]]s for operating in Federation space were established to protect its [[citizen]]s and [[alien]]s alike.
+
+According to the terms of the [[Treaty of Alliance|Klingon-Federation treaty]], Klingons have "''every right to free transit through Federation space''" and they couldn't be boarded or subjected to search without just cause. ({{TNG|Gambit, Part II}})
+
+According to the [[Ferengi]] [[arms dealer]] {{dis|Gaila|Ferengi}}, he conducted his arms business outside of Federation space, so that "''Starfleet can't touch us.''" ({{DS9|Business as Usual}})
+
+{{bginfo|The Federation was generally referred to as an Alpha Quadrant power, particularly in {{s|DS9}}, which presented the [[Dominion War]] as a fight for control of the Alpha Quadrant. Background sources, including the ''[[Star Trek: Star Charts]]'', have long depicted the Federation as incorporating both Alpha and Beta Quadrant areas, an idea which was originally intended to rationalize Kirk's line in {{film|2}} that the {{USS|Enterprise|NCC-1701}} was the only ship in the quadrant. ({{ste|3|8}}). Evidence of the Federation's multi-quadrant status long remained elusive, but a map seen in "Magic to Make the Sanest Man Go Mad" finally established otherwise.|According to the official {{film|11}} website, the Federation consisted of 120 members and 700 colonies as of [[2258]] in the {{NIR}}. ''{{el|http://4.bp.blogspot.com/-p1sJaOyEuww/UO6FIL4XMqI/AAAAAAAALe4/7mCMP4flF5Y/s1600/Star+Trek+Dossier+08+United+Federation+of+Planets.jpg}}'' In a deleted scene from ''Star Trek Into Darkness'', a region of space depicting Federation space was labeled with the title "Alpha Quadrant". ''{{el|http://vimeo.com/72019454}}|According to ''Star Trek: Star Charts'' ("United Federation of Planets IV"), in 2378, the area of the Federation was eight thousand cubic light years and there were 183 members and 7,128 affiliates.}}
+
+[[Category:Federation]]
+[[Category:Regions]]

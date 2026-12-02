@@ -1,0 +1,67 @@
+# In-universe eras (spec 06, "per-era pages"). Used for:
+#   - era filters in the Compendium and era sections in Library articles;
+#   - the importer's default scope (scope: true);
+#   - LCARS era variants (design/), via `lcars_style`.
+# An era is just a named year range: a record or fact belongs to every era its
+# effective date_range overlaps. Decades nest inside the broader eras.
+# [Guess] boundaries and names; Arcadia to adjust.
+
+- id: enterprise-era
+  name: Enterprise era
+  from: 2151
+  to: 2161
+  note: NX-01 to the founding of the Federation.
+  scope: true
+  lcars_style: tos-plain        # [Guess] no LCARS yet on screen; plain panels
+
+- id: early-federation
+  name: Early Federation
+  from: 2161
+  to: 2232
+  scope: true
+  lcars_style: tos-plain
+
+- id: discovery-era
+  name: Discovery / Strange New Worlds era
+  from: 2233
+  to: 2264
+  note: Carrington's home era (Alan arrives 2250; the Crete sails 2254).
+  scope: true
+  lcars_style: tos-plain
+
+- id: tos-era
+  name: Original Series era
+  from: 2265
+  to: 2270
+  scope: true
+  lcars_style: tos-plain
+
+- id: movie-era
+  name: Film era
+  from: 2271
+  to: 2293
+  scope: false                  # outside the default import scope (2150s-2270s)
+  lcars_style: movie
+
+- id: tng-era
+  name: Next Generation era
+  from: 2364
+  to: 2379
+  scope: false
+  lcars_style: tng
+
+# Decades inside the default scope. Per-era pages (e.g. "Starfleet in the
+# 2250s") are views over these, not separate records.
+- { id: d2150s, name: 2150s, from: 2150, to: 2159, scope: true, decade: true }
+- { id: d2160s, name: 2160s, from: 2160, to: 2169, scope: true, decade: true }
+- { id: d2170s, name: 2170s, from: 2170, to: 2179, scope: true, decade: true }
+- { id: d2180s, name: 2180s, from: 2180, to: 2189, scope: true, decade: true }
+- { id: d2190s, name: 2190s, from: 2190, to: 2199, scope: true, decade: true }
+- { id: d2200s, name: 2200s, from: 2200, to: 2209, scope: true, decade: true }
+- { id: d2210s, name: 2210s, from: 2210, to: 2219, scope: true, decade: true }
+- { id: d2220s, name: 2220s, from: 2220, to: 2229, scope: true, decade: true }
+- { id: d2230s, name: 2230s, from: 2230, to: 2239, scope: true, decade: true }
+- { id: d2240s, name: 2240s, from: 2240, to: 2249, scope: true, decade: true }
+- { id: d2250s, name: 2250s, from: 2250, to: 2259, scope: true, decade: true }
+- { id: d2260s, name: 2260s, from: 2260, to: 2269, scope: true, decade: true }
+- { id: d2270s, name: 2270s, from: 2270, to: 2279, scope: true, decade: true }

@@ -1,0 +1,11 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet Surgeons", revision 2881649. https://memory-alpha.fandom.com/wiki/Starfleet_Surgeons?oldid=2881649
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Starfleet Surgeons''' was an entity associated with [[Starfleet Medical]]. 
+
+Sometime prior to [[2267]], [[Ship's Surgeon]] [[Leonard McCoy]] of the {{USS|Enterprise|NCC-1701}} was [[decoration|decorated]] with an [[Award of Valor]] by Starfleet Surgeons. This fact was noted prior to his deposition at [[Captain]] [[James T. Kirk]]'s [[court martial]] that year. ({{TOS|Court Martial}})
+
+== See also ==
+* [[Starfleet Medical Surgeon General]]
+
+[[Category:Medical organizations]]

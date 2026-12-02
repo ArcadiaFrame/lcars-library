@@ -1,0 +1,61 @@
+id: source.memory-beta-valeo-beta-v
+type: source
+title: 'Memory Beta: Valeo Beta V'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-valeo-beta-v
+    revision_id: 847548
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Valeo Beta V
+    url: https://memory-beta.fandom.com/wiki/Valeo_Beta_V
+    revision_id: 847548
+    retrieved: '2026-12-01'
+    pageid: 149281
+    timestamp: '2023-03-03T15:58:18Z'
+    categories:
+    - Alpha and Beta Quadrant planets
+    - Fifth planets
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta stubs (planets)
+    - Planets
+    redirects_from: []
+    infobox:
+      template: planetInfobox
+      fields:
+        planet name: Valeo Beta V
+        bodytype: planet
+        icon1: ''
+        location: Valeo Beta star system
+    sections:
+    - Appendices
+    - Connections
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Valeo Beta V", revision 847548
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/valeo-beta-v.wiki

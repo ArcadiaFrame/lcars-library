@@ -1,0 +1,59 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "V'Ger", revision 942413. https://memory-beta.fandom.com/wiki/V'Ger?oldid=942413
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Voyager}}
+''For the [[mirror universe]] counterpart, see'' {{ship||C'qer}}.''
+{{starship
+| type = ear
+| name = ''V'Ger''{{bsmall|''Vejur''}}
+| image = v'Ger.jpg
+| class = [[living machine]]<ref name="TMP">{{m|TOS|The Motion Picture}}.</ref>, [[evolved probe]]<ref name="TOSC Special 16">{{mag|TOSC Special|16|V'ger}}.</ref>
+| launched = [[1999]] ({{ship||Voyager 6}})<ref name="STC">{{r|ST|Star Trek Chronology}}.</ref>
+| status = active ([[2411]])<ref name="TFE">{{sTO|sub=Terran Gambit|The Fujiwhara Effect}}.</ref>
+| altimage = c'qer schematic.jpg
+}}
+'''''V'Ger''''' (with the alternate spelling of ''Vejur''<ref name="TMPnov">{{n1|TOS|The Motion Picture}} by [[Gene Roddenberry]].</ref>) was an extraordinary machine entity encountered by the [[Federation]] in [[2273]]. The entity's surrounding energy cloud was over two [[Astronomical unit|AU]]s in diameter and generated amounts of [[radiation]] rivalling the heliosphere of [[Sol]]. The luminescent cloud interior was measured to be a level of 12th power energy.
+
+==History==
+The size and power of V'Ger worried all in the Federation, when it was detected on a direct heading for [[Earth]], at a sustained velocity of [[Warp factor]] 7. The interior of the spacecraft seemed to be capable of holding a crew of tens of thousands or a crew of a thousand-each ten miles tall.
+
+With the entity being over 54.3 hours from Earth, [[Starfleet]] rushed the [[refit]] of the {{USS|Enterprise|NCC-1701}}, so that it could be launched in time to intercept ''V'Ger''. After penetrating the huge entity and traveling to the center, [[Admiral]] [[James T. Kirk]] and his crew encountered V'Ger, who proceeded to send a [[probe]] that "absorbed" ''Enterprise'' [[navigator]] [[Ilia]]; with all of her [[memory|memories]] and personality. "She" returned in the form of the now-deceased [[Lieutenant]]: wearing her casual attire and equipped with a [[Subspace communication|transmitter]]/receiver (or, transceiver combination). Soon after, the ''Enterprise'' crew discovered that V'Ger was actually the [[NASA]] probe, [[Voyager 6]], which had been launched from Earth in [[1999]], entered a [[black hole]] which transported the probe across time and space to another part of the universe, where it was encountered by an advanced civilization of living machines. These sentient machines turned Voyager 6 into a like member of their race, giving V'Ger sentience and sending it off to complete the mission which the once Voyager 6 was originally assigned to.
+
+[[File:Decker V'Ger.jpg|thumb|left|Decker joining with V'Ger]]
+[[file:v'ger and C'qer.jpg|thumb|''V'ger'' and {{ship||C'qer}} in [[2411]].]]
+Over the hundreds of years it took to return home, V'Ger took its mission to heart and learn everything it could to extremes, as it absorbed everything it was exposed to, and having learned everything, wanted to return to Earth to impart its knowledge (by old-style [[radio]] waves) and join with its [[Human|Creator]]. Realizing that the fate of Earth was in their hands, [[Commander]] [[Willard Decker]] joined with the entity and programmed the information it needed to transmit its data. Once the two were joined, the entity evolved onto another plane of existence and headed for the [[Andromeda Galaxy]]. ({{m|TOS|The Motion Picture}}; {{ss|TOS|sub=Star Trek II Short Stories|To Wherever}}; {{n|TOS|Ex Machina}})
+
+==Legacy==
+After encountering the [[Borg]], it was believed that the planet V'Ger landed on was the [[Central Node]] and that V'Ger was simply another branch of the [[Borg Collective]] that [[assimilation|assimilated]] through the use of energy. ({{n|TOS|The Return}})
+
+[[File:Voyager6.jpg|thumb|right|V'Ger's core.]]
+However, the [[Vulcan]] scientist [[T'Uerell]], after deciphering the secrets of the [[Borg Collective]], uncovered evidence that it was V'Ger who first created the Collective to serve as heralds in its search for its Creator. However, the Borg strayed from their original purpose as the [[Borg Queen]] assumed more power. ({{g|ST|{{gd|Legacy}}}})
+
+It is believed that [[Leviathan]], another massive sentient machine, was related to V'Ger and possibly from the same machine planet. ({{c|VOY|{{cd|Leviathan}}}})
+
+==Aftermath==
+Starfleet termed this crisis the [[V'Ger mission]]. 
+
+The evolution of V'Ger had some wide-ranging effects on the rest of the [[Federation]] and beyond. On [[Daran IV]], [[Dovraku]] and his "Faithful" viewed this as a Sign that the time had come to reinstate the [[Oracle of the People]]'s control over the [[Fabrini]]. 
+
+Additionally, the incident demonstrated to Starfleet just how thin the fleet was spread as the ''Enterprise'' was one of only a few operable starships in the Sol System, and that more ships were needed.  Especially given how many ships had been lost in recent years and to protect Earth given the ease with which V'ger disabled Earth's planetary defense systems.  This prompted Starfleet to begin a massive modernization and building program. ({{n|TOS|Ex Machina}}) 
+
+On planet [[Mestiko]], the defeat of this threat to Earth was used as proof that the Federation could have defended their world from the destructive effects of "[[the Pulse]]" and opted not to in order to subjugate the [[Payav]] race. ({{eb|TOS|sub=Mere Anarchy|The Darkness Drops Again}})
+
+The entity known as the [[Leviathan]] was believed to have had some connection with V'Ger. ({{c|VOY|{{cd|Leviathan}}}})
+
+==Alternate reality==
+[[file:narada and VGer.jpg|thumb|left|The {{ship||Narada}} meets ''{{kt|V'Ger}}''.]]
+In the [[Kelvin timeline]], V'Ger detected the arrival of the ''[[Narada]]'' when it emerged in [[2233]]. Still in the [[Delta Quadrant]] as of [[2258]], V'Ger, seeing the sentient ''Narada'' as a kindred spirit, made contact with the vessel when it was moored in orbit of [[Rura Penthe]], summoning its kin to itself. As V'Ger communicated with the ''Narada'', {{dis|Nero|Romulan}} exploited his own telepathic link with the ''Narada'' to commune with V'Ger. After scanning the ''Narada'', V'Ger brought Nero to its core where the two learnt of the other's life. Though V'Ger attempted to assimilate Nero, it found itself unable to process his hatred. Nero however was able to exploit this connection in order to use V'Ger's powerful computers to calculate where and when Spock would emerge from the black hole. From V'Ger memory banks, he noted that the technology that the living machines had used to enhance Voyager 6 was related to the [[Borg]] in some way and that both were "children of an ancient, unknown civilization." ({{c|TOS|sub={{st|Nero}}|{{a|Nero, Number Three|Number Three}}}})
+
+:''It is possible that this is a reference to the [[Caeliar]].''
+
+==Appendices==
+===Connections===
+{{voyager program}}
+{{ships named Voyager}}
+
+===External links===
+* {{memoryalpha|V'ger}}
+* {{wikipedia|List_of_Star_Trek_characters_(T–Z)#V'Ger}}
+[[Category:Non-humanoids]]

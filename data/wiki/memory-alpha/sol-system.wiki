@@ -1,0 +1,215 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Sol system", revision 3519723. https://memory-alpha.fandom.com/wiki/Sol_system?oldid=3519723
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{multiple}}
+{{Sidebar star system
+|name        = Sol system
+|aka         = Terran system
+|type        = [[Single star]] [[star system|system]]
+|species     = {{Unbulleted list|[[Human]]|[[Martian (prehistoric)]]([[extinct]])|[[Dol'drm]] ([[extinct]])|[[Voth]]|[[Neanderthal]] ([[extinct]])|[[Beluga whale]]|[[Humpback whale]]|[[Bottlenose dolphin]]s}}
+|location    = [[Sector 001]]<br>[[Alpha Quadrant]]
+|image       = Sol system, The Cage.jpg
+|star        = [[Sol]]
+|satellites  = {{Unbulleted list|{{Dis|Mercury|planet}}|[[Venus]]|[[Earth]]|[[Mars]]|{{dis|Dol'drm|planet}} (destroyed)|[[Jupiter]]|[[Saturn]]|[[Uranus]]|[[Neptune]]|[[Pluto]]}}
+|affiliation = [[United Earth]]<br>[[Coalition of Planets]]<br>{{Federation}}<br>[[United Earth and Titan]]
+|status      = Inhabited
+|datestatus  = 3196
+}}
+
+{{aquote|We, [[Human|the people]] of [[Earth]], greet you in a spirit of [[peace]] and humility. As we venture out of our solar system, we hope to earn the trust and friendship of other worlds.|''[[Friendship 1]]'' probe|2067|Friendship One}}
+The '''Sol system''', also known as the '''Terran system''' or '''the solar system''', was an inhabited [[planetary system]] in [[Sector 001]], [[Alpha Quadrant]]. This was the home system of the [[Human]] [[species]] and, from [[2161]] to [[3089]], it was the capital system of the {{Federation}}.
+
+== Components ==
+=== Overview ===
+[[File:Sol system chart.png|thumb|Cretaceous-Era map of the Sol system, showing 10 planets]]
+Classified as a [[single star]] system, the Sol system consisted of the [[G-type star|G-type]] [[dwarf star|dwarf]], [[Sol]], and its nine [[planet]]s. Seven of the planets had [[moon]]s. In addition, there were several [[dwarf planet]]s, [[asteroid]]s, and [[comet]]s located within the system.
+
+An {{Dis|asteroid belt|Sol system}} separated the system into an inner system and an outer system. The inner system had four terrestrial planets: {{Dis|Mercury|planet}}, [[Venus]], [[Earth]], and [[Mars]]. The outer system had four [[gas giant]]s: [[Jupiter]], [[Saturn]], [[Uranus]], and [[Neptune]]. The outermost terrestrial planet in the Sol system was [[Pluto]].
+
+In the far reaches of the system, [[Unnamed Alpha and Beta Quadrant planets#Sol system planet|additional dwarf planets]] existed. The system also contained a high number of [[comet]]s, the orbits of which could take them both into the inner and outer solar system. ({{TOS|The Cage|Tomorrow is Yesterday}}; {{TAS|One of Our Planets Is Missing}}; {{DIS|The War Without, The War Within}}; {{SNW|Strange New Worlds}}; {{Film|1}}; {{Film|7}})
+
+Until 65 million years ago, the inner system had three planets capable of supporting conventional life: [[Earth]], [[Mars]], and {{Dis|Dol'drm|planet}}, each of which had its own [[sentient]], spacefaring species &ndash; the ancestors of the [[Voth]], the {{dis|Martian|prehistoric}}s, and the [[Dol'drm]], respectively. Mars and Dol'drm were engaged in [[Space warfare|open conflict]] with one another. This conflict ended with the total [[Antimatter weapon|destruction]] of Dol'drm. The effect of the planet's intentional destruction include the disruption of Mars' orbit and the subsequent collapse of its [[biosphere]], as well as the [[Extinction-level event|mass-extinction event]] on Earth that wiped out [[Hadrosaur|nearly all]] species of [[dinosaur]], and allowed for the [[Evolution|eventual rise]] of [[Human]]ity. Surviving members of the species departed the Sol system, leaving it without sentient life for millions of years. ({{VOY|Distant Origin}}; {{SNW|Valles Marineris}})
+
+=== System outline ===
+[[File:Sol system map.jpg|thumb|"Chart 14A: The Solar System"]]
+* [[Sol]] (primary star)
+** {{Dis|Mercury|planet}} (Sol I)
+** [[Venus]] (Sol II)
+** [[Earth]] (Sol III)
+*** [[Luna]] ([[moon]])
+*** ''See [[objects in Earth orbit]] for more.''
+** [[Mars]] (Sol IV)
+*** [[Deimos]] (moon)
+*** [[Utopia Planitia Fleet Yards]] (orbiting [[drydock]]s)
+**** [[Mars Station]]
+** {{dis|Dol'drm|planet}} (original Sol V, destroyed)
+** {{Dis|Asteroid belt|Sol system}}
+*** [[Asteroid colony|Asteroid colonies]]
+** [[Jupiter]] (Sol V)
+*** [[Starbase 1]] (in [[2259]])
+*** [[Jupiter Outpost 92]]
+*** [[Jupiter Station]] ([[space station]])
+*** [[Europa]] (moon)
+*** [[Ganymede]] (moon)
+*** [[Io]] (moon)
+*** ''See [[moons of Jupiter]] for more.''
+** [[Saturn]] (Sol VI)
+*** [[Mimas]] (moon)
+*** [[Rhea]] (moon)
+*** [[Titan]] (moon)
+** [[Uranus]] (Sol VII)
+** [[Neptune]] (Sol VIII)
+*** [[Triton]] (moon)
+** [[Pluto]] (Sol IX)<!-- This may be a "dwarf planet" in real life, but in Trek, it's just a "planet". Please do not put "dwarf planet", it will only be removed. -->
+** [[Kuiper belt]]
+** [[Starbase 1 planet|Unnamed planet]]
+*** [[Starbase 1]] (in [[2257]])
+** [[Oort cloud]]
+*** Comets
+**** {{Dis|Burke|comet}} ([[comet]]; crashed into Mars [[2155]])
+**** [[Halley's Comet]] (comet)
+**** [[1889 V]] (comet)
+**** [[1892 III Holmes]] (comet)
+**** [[1892 V]] (comet)
+**** [[Biela's Komet]] (comet)
+**** [[d'Arrest]] (comet)
+**** [[De Vico's Komet]] (comet)
+**** [[Enke's Komet]] (comet)
+**** [[Faye's Komet]] (comet)
+**** [[Finley]] (comet)
+**** [[Winnecke's Komet]] (comet)
+
+{{Bginfo|Although its real-life categorization has been changed to a dwarf planet, Pluto has so far only ever been described as a planet on ''Star Trek''. None of the other known dwarf planets have been referenced on-screen, although Starbase 1 is implied to orbit an unidentified dwarf planet in the far reaches of the Sol system in 2257 during the Federation-Klingon war.|The Kuiper belt and Oort cloud are scientifically defined areas in the outer reaches of the Solar system. In ''Star Trek'', regions with these names have so far only appeared on-screen in alien star systems.}}
+
+{{Sol system}}
+
+== History ==
+[[File:Earth.jpg|thumb|Earth (Sol III)]]
+The Sol system was approximately five billion years old. ({{VOY|Death Wish}})
+
+The [[Progenitor]]s, an ancient [[species]] of [[humanoid]]s injected genetic material into Earth's primordial soup approximately four billion years ago. Life appeared on the planet five hundred million years later. ({{TNG|The Chase|All Good Things...}})
+{{bginfo|Presumably, the Progenitors also seeded Mars, and potentially also may have seeded the Dol'drm homeworld.}}
+
+65 million years ago, a Martian civilization existed which was at war with the [[Dol'drm]], the arachnid species living on the fifth planet. After learning of the future from the databanks of the time traveling {{USS|Enterprise|NCC-1701}}, Martian Commander [[Cassell]] stole [[antimatter]] from the ship and used it to destroy the Dol'drm planet. A fragment of the planet became the [[Chicxulub asteroid|Chicxulub]] [[asteroid]] which struck Earth, causing the [[extinction]] of the [[dinosaur]]s. The remaining mass of the planet, less than four percent, became a part of the asteroid belt. However, the destruction of Dol'drm caused a gravimetric shift in the solar system which pushed Mars further away from the sun, causing the atmosphere to cool and the planet to become uninhabitable. At least some of the Martians escaped from their dying world, interbreeding with innumerable species across the galaxy. ({{SNW|Valles Marineris}})
+
+With the end of the [[dinosaur]] era brought about by this [[Extinction-level event|mass extinction event]], [[mammal]]s rose to prominence. [[Human]]s, one of those mammalian species, established a [[civilization]] on their home planet. By [[2373]], a small group of [[Voth]] [[scientist]]s uncovered evidence that their species evolved from [[hadrosaur]]s on Earth before fleeing the Sol system and the impending extinction-level event, and heading for the [[Delta Quadrant]]. ({{VOY|Distant Origin}})
+
+Starting in the mid-[[20th century]], Humans began the process of exploring and eventually colonizing their home system. [[Renée Picard]] was an [[astronaut]] who had a large role to play in the exploration of the system during this time. In the mid-[[22nd century]], amid the [[Xindi incident|Xindi crisis]], it was already expected that a residual presence of Humans would remain in the Sol system, even after the destruction of Earth. By the late [[24th century]], Humans were living on Venus, Luna, Mars, and the moons of Jupiter and Saturn. [[Terraforming]] efforts were underway to make planets such as Venus and Mars more hospitable for [[humanoid]] life. ({{TOS|Return to Tomorrow|By Any Other Name}}; {{DS9|Past Tense, Part I}}; {{VOY|One Small Step}}; {{ENT|Strange New World|Azati Prime|Terra Prime}}; {{PIC|The Star Gazer}})
+
+Habitable space-based facilities such as [[starbase]]s and [[spacedock]]s had been built in orbits around Earth, Mars, Jupiter, and smaller planetary bodies in the outer Sol system, in addition to planetary settlements. ({{VOY|Relativity|Life Line}}; {{DIS|The War Without, The War Within}}; {{SNW|Strange New Worlds}})
+[[File:Starbase 1, 2259.jpg|thumb|Starbase 1 in 2259, near the moons of Jupiter]]
+[[Starbase 1]] was considered to be one of the Sol system's most revered space installations by the [[23rd century|mid-23rd century]]. The base was originally built around seed pods that were launched from Earth during [[World War III]], and later grew forests too large to bring them back to the planet. ({{SNW|Strange New Worlds|Spock Amok}})
+
+In [[2257]], Starbase 1 orbited a [[Unnamed Alpha and Beta Quadrant planets#Sol system planet|planetary body]] in the outer solar system and was used as a base of operation for [[Starfleet Command]] during the {{Dis|Federation-Klingon War|2256-57}}, when forces of the [[House of D'Ghor]] brazenly directly attacked the Sol system and seized the station. ({{DIS|The War Without, The War Within|Will You Take My Hand?}})
+
+{{Bginfo|The planetary body which Starbase 1 orbited remained unnamed. Given its [[distance]] of [[astronomical unit|a hundred au]] from Earth, it is likely a dwarf planet in the {{W|scattered disc}} of the Sol system.}}
+
+By [[2259]], Starbase 1 was relocated to the orbit of [[Jupiter]], in the vicinity of the planet's many moons. In [[2261]], it was a main location of celebrations for the [[United Federation of Planets|Federation]]'s centennial, when many [[Starfleet]] vessels docked near it for the occasion. ({{SNW|Strange New Worlds|Wedding Bell Blues}})
+
+In [[2293]], the [[maiden voyage]] of the {{USS|Enterprise|NCC-1701-B|-B}} was planned as a tour around the Sol system, with the ship traveling past [[Pluto]] and then returning to spacedock. However, the [[flight plan]] was abandoned when the ''Enterprise'' received a [[distress call]] from the {{SS|Lakul}}. ({{Film|7}})
+
+In [[2367]], a [[Borg cube]] crossed the Sol system, easily eliminating the [[Mars Defense Perimeter]], a last line of defense for the inner planets of the system. The cube was later destroyed in orbit of Earth. ({{TNG|The Best of Both Worlds, Part II}})
+
+In [[2370]], the Sol system was listed on the [[Deep Space 9]] [[arrival roster]] as the point of departure for the {{USS|Hispaniola}}. ({{DS9|Whispers}} ''okudagram'')
+
+In [[2371]], a [[microscopic singularity]] passed through the system and exploded. ({{DS9|Past Tense, Part I}})
+
+The [[Borg]] maintained a [[transwarp conduit]] with an [[transwarp aperture|aperture]] less than a [[light year]] away from Earth. The conduit was collapsed by the {{USS|Voyager}} in [[2378]]. ({{VOY|Endgame}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this system was within the enclosed region. ({{SA|300th Night}})
+
+''In an [[alternate timeline]], all major inhabited planets and [[colony|colonies]] in the Sol system were destroyed by the [[Xindi weapon]]. This ended when the {{EnterpriseNX}} crew sacrificed themselves to change the future by erasing [[interspatial parasite]]s from [[Jonathan Archer]], allowing him to remain in command and find and destroy the weapon.'' ({{ENT|Twilight}})
+
+''In another alternate timeline, the entire Sol system was destroyed in a [[temporal explosion]] when [[Henry Starling]] took the [[timeship]] ''[[Aeon]]'' from the [[20th century]] to the [[29th century]] without properly calibrating the [[temporal matrix]]. This event nearly happened but was stopped when [[Captain]] [[Kathryn Janeway|Janeway]] manually fired a [[photon torpedo]] from ''Voyager'' at the ''Aeon'' as it entered the [[temporal rift]], destroying it and killing Starling.'' ({{VOY|Future's End|Future's End, Part II}})
+
+== Stellar cartography ==
+=== Location ===
+The Sol system was in the Alpha Quadrant. The [[Alpha Centauri|Alpha Centauri system]] and the [[Wolf system]] were two of the star systems that were located in its immediate neighborhood. The Sol system was about sixteen light years from [[Ni'Var|Vulcan]] and fewer than ninety light years from [[Qo'noS]]. ({{TNG|The Last Outpost|The Best of Both Worlds}}; {{ENT|Broken Bow||Two Days and Two Nights|Home}}; {{Film|9}})
+
+{{Bginfo|In the star charts seen in {{Film|6}}, {{Film|12}}, and in {{S|DIS}}, the Sol system was shown to be in the Alpha Quadrant and far from the Alpha-Beta Quadrant border. However, starting with {{S|PIC}}, the star charts began depicting the Sol system as being at the boundary line between the Alpha and Beta Quadrants. A {{PADD}} created for {{Film|9}}, but not seen clearly in the film, also depicted this location of the Sol system at this boundary line. ''{{EL|startrekpropcollector.com/trekauctions/images/ae990050495ed308f2dddf80cbe72bdc}}''|In "Two Days and Two Nights", the {{Class|NX}} {{NX|Enterprise}} set a milestone [[2151|several months]] after the mission to Qo'noS ("Broken Bow") by becoming the first Earth ship to travel ninety light years away from the Sol system, thus placing an upper boundary on the distance between Earth and the Klingon homeworld. However, the star chart seen in ''Picard'' has Qo'noS being located over a hundred light years from the Sol system.}}
+
+=== Maps of the Solar System ===
+[[File:Ancient star chart.jpg|thumb|A German map of the inner Sol system]]
+In the late [[19th century]], the inner system was depicted on a [[German]] map of the inner system. ({{S|ENT}} ''opening credits'')
+
+In [[2024]], a map of the solar system was depicted on a backlit panel seen at the [[gala]] for the [[Europa Mission]] [[astronaut]]s. ({{PIC|Two of One}})
+
+In [[2254]], the inner system was depicted on a map, which was stored in the {{USS|Enterprise|NCC-1701}} [[USS Enterprise (NCC-1701) library computer|library computer]]. This was one of the records scanned by the [[Talosian]]s. ({{TOS|The Cage}} ''production art'')
+
+In [[2267]], "Chart 14A: The Sol System", which was stored in the ''Enterprise'' library computer, was a map of the Sol system. This chart was scanned by the [[probe]] ''[[Nomad]]'' in [[auxiliary control]]. ({{TOS|The Changeling}} ''production art'')
+
+=== Star charts ===
+In the [[2150s]], this system's position was labeled on an [[United Earth]] [[star chart]] which was displayed in several crew and guest [[quarters]] aboard the {{NX|Enterprise}}. ({{S|ENT}}, ''set decoration'')
+
+In [[2258]], the system's location was labeled on a star chart seen on the [[main viewscreen]] of the {{USS|Enterprise|NCC-1701}}. ({{DIS|Such Sweet Sorrow, Part 2}})
+
+In [[2259]], the location of this system was labeled on a [[stellar cartography]] chart that was seen on the {{USS|Enterprise|NCC-1701}}'s [[ready room]] [[viewscreen]]. As the capital system of the Federation, it was represented by the [[Starfleet Command]] seal [[color]]ed {{Dis|blue|color}}. ({{SNW|Strange New Worlds|Spock Amok|A Quality of Mercy}})
+
+In [[2262]], the location of Sol was displayed on a star chart showing the [[trajectory]] of an enemy vessel that had previously attacked the planet [[Vaardan]]. ({{SNW|Orders of Magnitude}})
+
+In the [[2270s]], the location of Sol, and its largest planet [[Jupiter]], was labeled on a neighborhood of astronomical objects, which was stored in the ''Enterprise'' library computer. This was one of the records scanned by ''[[V'ger]]''. ({{Film|1}} ''production art'')
+
+In [[2293]], the location of Sol was labeled on a map of the [[Milky Way Galaxy]]. This map was on a wall of [[Captain]] [[James T. Kirk]]'s [[quarters]] aboard the {{USS|Enterprise|NCC-1701-A|-A}}. ({{Film|6}} ''[[okudagram]]'')
+
+On [[stardate]] 1292.4, this system's position was labeled on a star chart used during a [[Section 31]] {{Dis|Alpha Team|Section 31}} [[briefing]]. ({{Film|14}})
+
+In [[2364]], the location of Sol was labeled in a star chart, which showed the distance of this [[sun]] to neighboring stars in light years. This record was stored in the {{USS|Enterprise|NCC-1701-D|-D}} [[USS Enterprise (NCC-1701-D) library computer|library computer]]. The [[Portal]] of [[Outpost 63]] scanned this record that year. ({{TNG|The Naked Now|The Last Outpost}} ''production art'')
+
+The system's location was labeled in a [[Federation star charts#Commander-in-Chief's office, 2399|Federation star chart]] that was in [[Fleet Admiral]] [[Kirsten Clancy]]'s [[office]] at [[Starfleet Headquarters]] in [[2399]] and on the [[bridge]] of the {{USS|Titan|NCC-80102-A|-A}} in [[2401]]. Sol system was in or near to [[Federation space]]. ({{PIC|Maps and Legends|The Next Generation|Disengage}})
+
+In 2401, the location of Sol was labeled on a star chart that was seen on the {{USS|Stargazer|NCC-82893}}'s bridge viewscreen. The chart was used to show the location of the combined Starfleet-Borg armada and where it needed to go to face a galactic-level threat. ({{PIC|Farewell}})
+
+Later that year, this system's position was labeled on a star chart used by [[Captain]] [[William T. Riker]] during his attempt at finding the last known location of the {{SS|Eleos XII}}. ({{PIC|The Next Generation}})
+
+In [[3196]], during the [[Omega-47]] crisis, the location of Sol (Earth, Terra) was depicted on star charts and readouts used across several locations on the {{USS|Athena}} to locate, monitor, and respond to the Omega-47 mines laid by the Venari Ral. ({{SA|300th Night|Rubincon}})
+
+<gallery>
+File:Spaceflight Chronology starchart 1.jpg|Sol system's stellar neighborhood
+File:Star chart - Sol, Jupiter, K'ushui.jpg|Sol and nearby astronomical objects
+File:United Earth star chart.jpg|The location of Sol (Earth, Terra) on a star chart
+File:Romulan Neutral Zone star chart, 2259.png|The location of Sol on a star chart
+File:The Explored Galaxy.jpg|The location of Sol on "The Explored Galaxy" star chart
+</gallery>
+
+=== Artistic depictions ===
+[[File:Classroom painting 2369.jpg|thumb|A painting of the star system]]
+Deep Space 9's classroom featured a [[painting]] of four planets of the Sol system including Earth and Saturn. ({{DS9|The Nagus}})
+
+A year later, this classroom featured the poster "The Solar System", which depicted the whole system. ({{DS9|Cardassians}})
+
+== Appendices ==
+=== Background information ===
+A map of the galaxy created for ''[[Star Trek: Deep Space Nine Technical Manual]]'' (p. 2) was reused on a {{PADD}} in the film {{Film|9}} depicted the location of the Sol system. {{trekcore|s=movies|gallery/thumbnails.php?album{{=}}529&page{{=}}3}} The PADD prop was sold on [[It's A Wrap! sale and auction]]. {{stala/new|10326}}
+
+The chart naming astronomical objects was from the ''[[Star Fleet Technical Manual]]''.
+
+The chart naming stars within twenty light years of Sol was drawn by [[Rick Sternbach]] for the ''[[Star Trek Spaceflight Chronology]]'' in the late 1970s. Found on page 77, this chart showed Earth's commercial and exploration routes after the use of [[warp drive]] began. Sol was a stop on the [[Alpha Centauri]]-[[Epsilon Eridani]] commercial route.
+
+In the ''[[Star Trek: Star Charts]]'' (p. 19), although the Sol system was located in the exact corner of the sector and was thus divided equally among all eight sectors, it was considered to be in Sector 001 for purposes of celestial navigation. Similarly, while the Sol system was divided equally between the Alpha and Beta Quadrants, it was considered to be part of the Alpha Quadrant.
+
+The star chart seen in the series {{S|ENT}} made its first appearance in [[Crewman]] {{Dis|Daniels|Crewman}} quarters in {{E|Cold Front}}. It was also seen in several other episodes of the series, from [[2151]] to [[2154]] (''For more information, see [[Federation star charts#United Earth Alpha/Beta star chart]]'')
+
+=== Apocrypha ===
+The real-world debate on the status of Pluto as a planet was referenced in the [[novel]] ''[[Before Dishonor]]''. ''[[Star Trek Online]]'' established that Sol had eight planets in the system's description. Both Pluto and the unnamed [[Starbase 1]] planet were represented in-game alongside the other planets, indicating that the two were considered dwarf planets in the 23rd and 25th centuries.
+
+In ''[[The Worlds of the Federation]]'', there was a tenth planet beyond Pluto.
+
+=== External links ===
+* {{Mbeta|Sol}}
+* {{Wikipedia|Solar System}}
+
+[[Category:Star systems]]
+[[Category:Sol system| ]]
+
+[[ca:Sistema solar]]
+[[cs:Sluneční soustava]]
+[[de:Sol-System]]
+[[es:Sistema Solar]]
+[[fr:Système de Sol]]
+[[it:Sistema Sol]]
+[[ja:太陽系]]
+[[nl:Sol systeem]]
+[[pl:Układ Słoneczny]]
+[[pt:Sol#Sistema solar]]
+[[ru:Солнечная система]]

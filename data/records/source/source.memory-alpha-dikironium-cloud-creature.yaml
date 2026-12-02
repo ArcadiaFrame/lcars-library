@@ -1,0 +1,56 @@
+id: source.memory-alpha-dikironium-cloud-creature
+type: source
+title: 'Memory Alpha: Dikironium cloud creature'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-dikironium-cloud-creature
+    revision_id: 3443212
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Dikironium cloud creature
+    url: https://memory-alpha.fandom.com/wiki/Dikironium_cloud_creature
+    revision_id: 3443212
+    retrieved: '2026-12-01'
+    pageid: 10202
+    timestamp: '2026-02-23T11:23:36Z'
+    categories:
+    - Non-corporeal species
+    - Non-corporeals
+    - Unnamed individuals
+    - Unnamed species
+    redirects_from:
+    - Vampire cloud
+    infobox:
+      template: sidebar species
+      fields:
+        type: Non-corporeal, intelligent species
+        planet: Tycho IV
+        quadrant: Alpha Quadrant
+    sections:
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Dikironium cloud creature", revision 3443212
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/dikironium-cloud-creature.wiki

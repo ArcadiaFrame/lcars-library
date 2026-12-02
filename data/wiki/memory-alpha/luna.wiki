@@ -1,0 +1,153 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Luna", revision 3480026. https://memory-alpha.fandom.com/wiki/Luna?oldid=3480026
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar astronomical object
+| name        = Luna
+| aka         = The Moon<br>Terra Luna
+| orbital     = Luna, 3190.jpg
+| ocaption    = Luna from Orbit
+| surface     = Orpheus Mining Complex on Luna.jpg
+| scaption    = Orpheus Mining Complex on Luna, 2155
+| type        = [[Moon]]
+| species     = None
+| location    = In [[orbit]] of [[Earth]]<br>[[Sol system]]<br>[[Sector 001]]<br>[[Alpha Quadrant]]
+| affiliation = [[United Earth]]<br>{{Federation}}
+| status      = Inhabited
+| datestatus  = 3196
+| diameter    = 3,475 [[kilometer]]s (2,160 [[mile]]s)
+}}
+
+{{aquote|People say it's so barren and harsh, but it's not. it's beautiful. [...] [[Dawn]] is so shocking on the moon. One minute you're in the darkest night you can imagine, and the next instant, [[Sol|the sun]] lifts up and this glorious, pure light just explodes across the surface. I felt like I met [[God]] every [[morning]].|Dorian Collins|2374|Valiant}}
+
+'''Luna''', known colloquially as "'''The Moon'''" and elsewhere as '''Terra Luna''', was an inhabited large [[natural satellite]] of [[Earth]] in the [[Sol system]]. The moon was located in [[Sector 001]], [[Alpha Quadrant]].
+
+Most who had lived on Luna did not actually call it "Luna", this being a term that mostly those on Earth said. Instead the term "the Moon" was retained, a fact that surprised many outsiders. ({{DS9|Valiant}})
+
+== History ==
+=== Visiting the Moon ===
+[[File:John F Kennedy speech.jpg|thumb|John F. Kennedy giving his 1961 "Decision to Go to the Moon" speech]]
+In [[1961]], [[President of the United States|US President]] [[John F. Kennedy]] delivered a speech in which he announced his intention to land a [[Human|man]] on the moon by the end of the [[1960s|decade]]. ({{TOS-R|The Cage}}) In light of this, the Moon was depicted in whole, or in part, on the [[Apollo program]] [[assignment patch]]es. ({{ENT|First Flight}})
+
+Luna was a central theme in the [[assignment patch|mission insignia]] for the Apollo program in the mid-20th century. The first depiction of Luna was in the program's insignia. The insignia depicted the path of the [[spacecraft]] from a launch site in [[Florida]] to a [[landing site]] on Luna. Sun god [[Apollo]] was drawn into the features of Luna. As each mission grew closer to landing, the features of Luna became more detailed with cratering and suggested the ship either orbiting above or landing on Luna. ({{ENT|First Flight}})
+
+The first manned Human landing took place in [[1969]] by ''[[Apollo 11]]'', a [[NASA]] [[mission]] initiated by the Earth [[country]] of the United States of America. ({{TOS|Tomorrow is Yesterday|Return to Tomorrow}})
+
+[[File:Buzz Aldrin's first step on the moon.jpg|thumb|left|Aldrin sets foot on the moon]]
+The first man to walk on the Moon was [[Neil Armstrong]], who said "''That's one small step for [a] man, one giant leap for mankind.''" [[Shannon O'Donnel]] remembered watching it on [[television]] when she was eleven years old, and still had [[dream]]s about it inspiring her [[career]] with NASA in [[2000]]. ({{VOY|11:59}})
+
+By ''Apollo 15'', the lunar features were the dominant image of the insignia. The last lunar mission, ''Apollo 17'', suggested that the program was the first step in man's progression to the stars with Apollo looking beyond Luna to [[Saturn]] and to a distant [[galaxy]]. ({{ENT|First Flight}})
+
+''In the [[mirror universe]], the [[Terran Empire]] landed on their Moon, planting a flag there to signify their achievement.'' ({{ENT|In A Mirror, Darkly}} ''opening credits'')
+
+In [[2063]], Luna's gravitational field obscured the {{USS|Enterprise|NCC-1701-E|-E}}'s [[warp signature]] so that the [[Vulcan]] starship, the ''{{dis|T'Plana-Hath|starship}}'', would not detect it while in Earth [[orbit]] as they were making [[First Contact]] with Humans. ({{film|8}})
+
+=== Post-colonization ===
+The lunar colony of [[New Berlin]] was built there, sometime after 2063, but before [[2069]]. ({{ENT|Terra Nova}})
+
+[[File:Luna targeted.jpg|thumb|Luna fired upon by the verteron array]]
+At some point before [[2154]], [[Major]] [[J. Hayes]] completed a lunar [[survival training]] as part of his [[MACO]] training. ({{ENT|Harbinger}})
+
+By [[2155]], Luna had [[evolve]]d from a mere [[colony]] to a fully self-sustaining world. "[[Terra Prime]]", a [[xenophobic]] group of Humans which manifested that year, originated from the [[Orpheus Mining Complex]] on the Moon. Their [[leader]], [[John Frederick Paxton]], used the [[hijack]]ed [[verteron array]] on [[Mars]] to fire on Luna, as a demonstration of the array's power. ({{ENT|Demons}})
+
+''In [[2259]] of the {{NIR}}, the {{USS|Enterprise|NCC-1701 alternate reality}} and the {{USS|Vengeance}} were engaged in [[Battle of Luna|a firefight]] outside Luna's orbit.'' ({{film|12}})
+
+In [[2287]], the ''{{dis|Galileo|2287}}'' rendezvoused with the {{USS|Enterprise|NCC-1701-A|-A}} near Luna. ({{film|5}})
+
+The {{USS|Enterprise|NCC-1701-D|-D}} passed Luna on its way to Earth in [[2364]]. ({{TNG|Conspiracy}})
+
+The {{USS|Defiant|2370}} passed Luna on its way to Earth in [[2371]]. ({{DS9|Past Tense, Part I}})
+
+When attempting a [[lucid dream]] to contact a [[species]] of [[Dream Alien|aliens]] in [[2374]], [[Chakotay]] used the image of the Moon to alert him to the fact that he was dreaming. Chakotay saw the Moon three times &ndash; once outside the {{USS|Voyager}} from the [[mess hall]], once on a monitor screen in [[Cargo bay|Cargo Bay 2]] after he'd apparently woken up to warn him he was still asleep and under the aliens' control, and once more on the main [[viewscreen]] in the [[bridge]] when he dozed off and was slipping back into the aliens' grip. ({{VOY|Waking Moments}})
+
+Earth and Luna were threatened by the second [[Dark Matter Anomaly]] in [[3190]], causing [[Starfleet]] to mount an evacuation effort. ({{DIS|Coming Home}})
+
+According to Regulation XVII, Subsection 343, Paragraph 234 of the [[Starfleet Command]] [[General Orders and Regulations]], all [[campus]]es on Luna must maintain level 5 or higher on the [[Fuller-Sawyer scale]] for lunar stability. ({{SA|Vox In Excelso}})
+
+During preparations for the [[Aaron Satie Debate Competition]] in [[3195]], [[Cadet]]s [[Genesis Lythe]] and [[Caleb Mir]] [[debate]]d whether the [[War College]] should move its campus to Luna. ({{SA|Vox In Excelso}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this moon was within the enclosed region. ({{SA|300th Night}})
+
+== Inhabitants ==
+In Earth [[slang]], people who lived on the moon were called [[Lunar schooner]]s, though the nickname was not used by Lunar inhabitants themselves. ({{DS9|Valiant}})
+
+As of [[2373]], over 50 million people lived on the Moon. ({{film|8}})
+
+Individuals born on Luna included [[Dorian Collins]], [[Beverly Crusher]], [[Jack Ransom]], and [[Bruno Salvatore]]. ({{TNG|Conundrum}}; {{TNG-R|Eye of the Beholder}}; {{DS9|Valiant}}; {{LD|wej Duj}})
+
+In the [[25th century]], Crusher kept artwork of the Moon among her personal effects aboard the {{SS|Eleos XII}}. ({{PIC|The Next Generation|Disengage}})
+{{bginfo|Production research indicated the artwork was an intentional reference to the fact that Crusher was born on the Moon. ''{{twitter|gaghyogi49/status/1631369162743226381}}''}}
+
+== Geographical ==
+[[File:Moon.jpg|thumb|The Moon in 2371]]
+The Moon had a mean distance of about 384,400 [[kilometer]]s (238,900 [[mile]]s) from Earth. It had a [[mass]] of 1/80 of Earth.
+
+The Moon was similar in size to [[Weytahn]]. ({{ENT|Cease Fire}})
+
+Outside the pressure domes of the Lunar Colonies, the [[gravity]] was low and there was no [[air]] for Humans to breathe. The sun came up once a [[month]]. This event, known as the lunar morning, was a special occasion for people living on Luna. [[Dorian Collins]] and [[Collins' father 001|her father]] would [[hike]] across the [[Sea of Clouds]] towards a scenic spot on the western rim to witness the lunar morning. She described it as meeting [[God]]. ({{DS9|Valiant}})
+
+On a clear day on Earth, a person could see [[Tycho City]], [[New Berlin]], and [[Lake Armstrong]]. ({{film|8}})
+
+=== Locations ===
+* [[Armstrong City]]
+* [[Copernicus City]]
+* [[Copernicus Ship Yards]]
+* [[Lake Armstrong]]
+* [[Luna Bay]]
+* [[Luna Shipyards]]
+* [[Lunaport]]
+* [[Lunar Colonies]]
+* [[Lunar One Colony]]
+* [[Lunar Receiving]]
+* [[New Angeles]]
+* [[New Berlin]]
+* [[Orpheus Mining Complex]]
+* [[Sea of Clouds]]
+* [[Tranquility Base]]
+* [[Tycho Base]]
+* [[Tycho City]]
+** [[Tycho City Prep]]
+
+{{bginfo|Furthermore, the {{w|Sea of Tranquillity}} was also mentioned indirectly, through the {{USS|Mare Tranquillitatis}}, [[Tycho crater]] was mentioned in an unseen portion of the [[Picard family album]], and a [[Lunar monitor relay]] was mentioned in the shooting script of {{film|1}}.}}
+
+<gallery>
+File:Luna, The Cage.jpg|Luna as seen in the {{e|The Cage}} (''original'')
+File:Luna, The Cage remastered.jpg|Luna as seen in the "The Cage" (''remastered'')
+File:Buzz Aldrin, The Cage.jpg|In the prime universe, an [[American]] [[astronaut]] on the surface of Luna
+File:Terran Empire moon landing.jpg|''In the [[mirror universe]], a [[Terran Empire]] astronaut on the surface of Luna''
+File:Lunar colonies.jpg|A 22nd century lunar settlement from orbit
+File:Lights on the Moon 2257.jpg|Lights from the lunar settlements as of [[2257]]
+</gallery>
+
+{{Sol system}}
+
+== Appendices ==
+=== Background information ===
+{{dthumb|Ray Gilberti with the Moon maquette.jpg|Luna, Earth, and sun.jpg|A maquette of Luna which was created for {{film|3}}|Luna orbiting Earth and Sol, as seen in the TNG opening sequence}}
+Luna appeared in the opening sequence of the [[remastered]] {{s|TNG}}, seen surrounding [[Earth]] and [[Sol]] and followed by [[Jupiter]] and [[Saturn]] before the {{USS|Enterprise|NCC-1701-D|-D}} started its exploration of unknown space.
+
+The {{ste|4|2|51}} classified Luna as a [[planetoid]].
+
+In the ''[[Star Trek: Star Charts]]'' (p. 32, "United Federation of Planets I"), The Moon (or Sol IIIa) was classified as a [[Class D|D-class moon]]. In [[2039]], the Lunar Colonies, the [[government]] of the Moon, was founded. Tycho City was the seat of government. In [[2161]], the Moon was a charter member of the United Federation of Planets. In [[2378]], Humans were the dominant species, and there were 50.2 million living on the Moon. Points of interest included Tranquility Base, Lake Armstrong, New Berlin, and Lunaport.
+
+''Terra Luna'' was not the correct Latin term for ''Earth's moon''. The relation between these celestial bodies requires the genitive case, ''Luna Terrae''. Other than in ''terra firma'', ''terra'' was not an adjective.
+
+Diameter, distance from Earth, and mass were from real world sources.
+
+=== External links ===
+* {{mbeta|Luna}}
+* {{wikipedia|Moon}}
+
+[[Category:Sol system]]
+[[Category:Moons]]
+[[Category:Deleted and unused material in background]]
+
+[[ca:Lluna]]
+[[cs:Měsíc]]
+[[de:Luna]]
+[[es:Luna]]
+[[fr:Lune (Sol IIIa)]]
+[[it:Luna]]
+[[ja:月]]
+[[nl:Luna]]
+[[pt:Lua]]

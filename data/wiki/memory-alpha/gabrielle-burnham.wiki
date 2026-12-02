@@ -1,0 +1,77 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Gabrielle Burnham", revision 3484604. https://memory-alpha.fandom.com/wiki/Gabrielle_Burnham?oldid=3484604
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Gabrielle Burnham, 3189.jpg
+|caption       = Gabrielle Burnham, a sister of the Qowat Milat in 3189
+|image2        = Gabrielle Burnham.jpg
+|caption2      = Gabrielle Burnham in 2257
+|species       = [[Human]]
+|affiliation   = [[Federation]]; [[Section 31]] (formerly); [[Qowat Milat]]
+|rank          = [[Doctor]]; {{Dis|Sister|title}}
+|occupation    = [[Astrophysicist]]; [[Operative]]
+|serial number =
+|status        = Active
+|datestatus    = 3190
+|born          =
+|died          =
+|father        =
+|mother        =
+|sibling       =
+|relative      =[[Cleveland Booker]] (son-in-law)<br>{{Dis|Leto|33rd century}} (grandson)
+|mstatus       = [[Widow]]ed
+|spouse        = [[Mike Burnham]]
+|children      = [[Michael Burnham]]
+|blood type    =
+|actor         = [[Sonja Sohn]]
+}}
+[[Doctor]] '''Gabrielle Burnham''' was a [[Human]] [[astrophysicist]] and [[engineer]] who lived during the [[23rd century]], before [[time travel|traveling through time]] between the 23rd and [[32nd century|32nd]] centuries as the first [[Red Angel]]. She was the [[wife]] of [[Mike Burnham]] and [[mother]] of [[Michael Burnham]], the latter of whom became the second Red Angel. She initially became stranded in an apocalyptic future where [[Control]] had destroyed all life in the galaxy, and joined the [[Qowat Milat]] when the {{USS|Discovery}} intentionally traveled to the 32nd century to prevent Control's uprising.
+
+== History ==
+In the early [[2230s]], the three members of the Burnham family resided on a [[starbase]]. During this period, the toddler Michael disliked living on a station in a desolate part of space with only her parents, and was prone to nightmares. ({{ST|The Girl Who Made the Stars}})
+
+Later in the decade, the Burnham family was stationed on [[Doctari Alpha]], where, posing as an [[astrophysicist]], Dr. Burnham worked on the [[Daedalus Project]] as an [[operative]] for [[Section 31]]. ({{DIS|Battle at the Binary Stars|The Red Angel|Perpetual Infinity}})
+
+During that time, the Burnhams had originally planned a [[vacation]] to [[Mars]], but Michael begged them to stay three more [[day]]s in order to witness a nearby [[star]] go [[supernova]]. However, during their extended stay, Doctari Alpha was attacked by the [[Klingon]]s. Mike attempted to barricade the [[kitchen]] [[door]], while Dr. Burnham hid Michael in a {{Dis|cabinet|furniture}}. Michael did not witness the [[death]] of her parents, but she heard everything happen, saying that they killed her father quickly, but took longer with her mother. The Klingons then sat down on Burnham's [[family]] [[table]], ate the [[dinner]] the family had prepared and laughed. ({{DIS|The Vulcan Hello|Will You Take My Hand?}})
+
+Unbeknownst to Michael at the time, Dr. Burnham had survived the attack by using the Red Angel suit to travel through time. Unfortunately, she didn't go back one hour as planned, but instead ended up 950 years in the future &ndash; where she discovered that [[Control]] had evolved and eradicated all life in the [[Milky Way Galaxy|galaxy]]. She then made it her mission to not only return to her family but to stop Control from succeeding in its mission. ({{DIS|Perpetual Infinity}})
+
+In [[2257]], the crew of the ''Discovery'' discovered that Burnham's mother was the Red Angel when they trapped her on [[Essof IV]]. By that time, she had made 840 further trips through time, each recorded in the suit's logs. Dr. Burnham discovered that she was unable to stay long in any other time period, as the suit had become tethered to her new home &ndash; the planet [[Terralysium]] &ndash; in the future, and she was pulled back there soon after each jump. She rescued a group of Humans from [[World War III]] and brought them to Terralysium, seeing their survival as proof that she could make changes to the timeline. When she encountered [[Spock]], she discovered his unique Human-[[Vulcan]] psychology and [[dyslexia]] made him the only person who could overcome the [[atemporal dysplasia]] which prevented her from communicating with anyone else. She also determined that the {{Dis|Sphere|lifeform}}'s data on [[artificial intelligence]] was essential to Control's evolution and eventual dominance, and tried numerous ways to prevent Control from possessing it. When she was unable to destroy the Sphere, she instead moved it into the path of ''Discovery'' in the hope that they would capture the data and keep it safe. ({{DIS|The Red Angel|Perpetual Infinity|New Eden|An Obol for Charon}})
+
+Dr. Burnham thought Michael's plan to upload the data into the Red Angel suit and reprogram it to travel much farther into the future was a good one, but felt she needed to go with the suit in case the plan didn't work. When Control, using [[Leland]]'s body, attacked the facility on Essof IV to get the data, she pleaded with Michael to let her go. When the [[containment field]] holding her in the present was destroyed, the suit was pulled into the far future, and Dr. Burnham was sent back to her anchor point on Terralysium, with no way to return. ({{DIS|Perpetual Infinity}})
+
+Following Michael's arrival in [[3188]], she sent a signal to Terralysium asking about Gabrielle Burnham. Several months later, Michael learned that there was no record of Dr. Burnham on Terralysium. ({{DIS|People of Earth}})
+
+Dr. Burnham had in fact landed back on Essof IV after exiting the [[wormhole]]. The colonists there took her to the Qowat Milat, who treated her injuries. The Qowat Milat sister [[J'Vini]] took care of her for over a year. In time, Burnham joined the order and came to reside on [[Ni'Var]]. In [[3189]], she acted as Michael's ''[[shalankhkai]]'' during the latter's ''[[T'Kal-in-ket]]''. ({{DIS|Unification III|Choose to Live}})
+
+Following J'Vini's theft of [[dilithium]] from the {{USS|Credence|}} and the murder of its XO, Commander [[Patrick Fickett]], Dr. Burnham traveled with Ni'Var President T'Rina to [[Federation Headquarters]]. There, with support from Federation President [[Laira Rillak]] and Starfleet [[commander in chief]] [[Fleet Admiral]] [[Charles Vance]], Dr. Burnham agreed to track down J'Vini with the {{USS|Discovery|NCC-1031-A|-A}}'s captain and daughter, Michael, [[Lieutenant]] [[Sylvia Tilly]] and another member of the Qowat Millat. Together, they were able to locate J'Vini on an [[Abronian ship]]. With her daughter, Dr. Burnham discovered that she was helping the [[Abronian]]s in [[Cryogenic stasis|cryo-stasis]] after receiving a telepathic call for help from [[Taglonen]]. After helping the Abronians settle on their new homeworld, the Burnhams and Tilly brought J'Vini back to Federation headquarters, where they turned her over to President T'Rina. Dr. Burnham took J'Vini to [[Pijar]] where she underwent deep rehabilitative meditation and made amends to Fickett's family. ({{DIS|Choose to Live|All Is Possible}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{DIS}}
+** {{E|New Eden}} {{Small|(first appearance)}}
+** {{E|Point of Light}}
+** {{E|If Memory Serves}} {{Small|(flashback)}}
+** {{E|The Red Angel}}
+** {{E|Perpetual Infinity}}
+** {{E|Through the Valley of Shadows}} {{Small|(recording, archive footage)}}
+** {{E|Such Sweet Sorrow}} {{Small|(recording)}}
+** {{E|Unification III}}
+** {{E|Choose to Live}}
+** {{E|Stormy Weather}} {{Small|(picture only)}}
+</div>
+
+=== Background information ===
+Gabrielle Burnham was portrayed by [[Sonja Sohn]].
+
+=== External links ===
+* {{Mbeta}}
+* {{StarTrek.com|node/15228||external}}
+
+{{DEFAULTSORT:Burnham, Gabrielle}}
+
+[[fr:Gabrielle Burnham]]
+[[Category:Humans|Burnham]]
+[[Category:Section 31 personnel|Burnham]]
+[[Category:Scientists]]

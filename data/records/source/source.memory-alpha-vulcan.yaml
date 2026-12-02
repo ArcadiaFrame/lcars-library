@@ -1,22 +1,79 @@
 id: source.memory-alpha-vulcan
 type: source
-title: "Memory Alpha: Vulcan"
+title: 'Memory Alpha: Vulcan'
 tags:
   status: canon
-  sources: [{ source: source.memory-alpha-vulcan }]
-  continuity: [prime]
+  sources:
+  - source: source.memory-alpha-vulcan
+    revision_id: 3517429
+  continuity:
+  - prime
   date_range: {}
-  visibility: { level: players }
+  visibility:
+    level: players
 data:
   kind: wiki-page
   wiki:
     site: memory-alpha
-    page: "Vulcan"
-    url: "https://memory-alpha.fandom.com/wiki/Vulcan"
-    revision_id: null   # filled by the Phase 3 importer
+    page: Vulcan
+    url: https://memory-alpha.fandom.com/wiki/Vulcan
+    revision_id: 3517429
+    retrieved: '2026-12-01'
+    pageid: 45069
+    timestamp: '2026-10-07T16:01:43Z'
+    categories:
+    - Mirror universe
+    - Species
+    - Telepathic species
+    - Vulcan
+    redirects_from:
+    - Species 3259
+    - Vulcan (mirror)
+    - Vulcanian
+    infobox:
+      template: sidebar species
+      fields:
+        type: Humanoid
+        language: Vulcan language
+        planet: Ni'Var, Vulcan system
+        quadrant: Beta Quadrant
+    sections:
+    - History and politics
+    - Mirror universe
+    - Alternate reality
+    - Physiology
+    - Brain
+    - Medical conditions
+    - Hybridization
+    - Society and culture
+    - Naming
+    - Education
+    - Logic and emotions
+    - Attitudes to deception
+    - Spirituality
+    - Romantic relationships
+    - Food and drink
+    - Holidays
+    - See also
+    - Science and technology
+    - Individuals
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
   licence:
-    name: CC BY-NC 4.0   # [Guess] from the outline; confirm on Memory Alpha's copyright page before import
-    attribution: "Memory Alpha (memory-alpha.fandom.com), page \"Vulcan\""
-    verified: false
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Vulcan", revision 3517429
   handling: attribution-required
   default_status: canon
+  path: data/wiki/memory-alpha/vulcan.wiki

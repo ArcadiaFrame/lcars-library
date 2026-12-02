@@ -1,0 +1,67 @@
+id: source.memory-alpha-uss-farragut-ncc-1647
+type: source
+title: 'Memory Alpha: USS Farragut (NCC-1647)'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-uss-farragut-ncc-1647
+    revision_id: 3520369
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: USS Farragut (NCC-1647)
+    url: https://memory-alpha.fandom.com/wiki/USS_Farragut_(NCC-1647)
+    revision_id: 3520369
+    retrieved: '2026-12-01'
+    pageid: 126417
+    timestamp: '2026-10-14T15:35:30Z'
+    categories:
+    - Federation starships
+    redirects_from: []
+    infobox:
+      template: sidebar starship
+      fields:
+        name: USS Farragut
+        dt: USS Farragut (NCC-1647)
+        owner: United Federation of Planets
+        operator: Starfleet
+        registry: NCC-1647
+        class: Bellerophon class
+        status: Active
+        datestatus: '2262'
+    sections:
+    - Service history
+    - Early service
+    - '2260'
+    - '2261'
+    - '2262'
+    - '2263'
+    - Alternate timeline
+    - Command crew
+    - Appendices
+    - Related topics
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "USS Farragut (NCC-1647)", revision 3520369
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/uss-farragut-ncc-1647.wiki

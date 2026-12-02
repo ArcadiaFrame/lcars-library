@@ -1,0 +1,11 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Palm Leaf of Axanar", revision 565533. https://memory-beta.fandom.com/wiki/Palm_Leaf_of_Axanar?oldid=565533
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Palm Leaf of Axanar''' was a [[Starfleet]] commendation awarded in the mid-[[23rd century]] to officers who participated in the successful [[Axanar Peace Mission]] to the [[planet]] [[Axanar]].
+
+One such award was rewarded to [[Cadet]] [[James T. Kirk]] in recognition of the part he played in the mission. ({{e|TOS|Court Martial}}, {{n|TOS|sub=My Brother's Keeper|{{nd|Republic}}}})
+
+==External link==
+* {{memoryalpha}}
+[[Category:Awards]]
+[[Category:Starfleet]]

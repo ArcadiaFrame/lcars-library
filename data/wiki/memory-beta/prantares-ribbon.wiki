@@ -1,0 +1,64 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Prantares Ribbon", revision 898351. https://memory-beta.fandom.com/wiki/Prantares_Ribbon?oldid=898351
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Prantares Ribbon''' was a prestigious medal that was awarded to members of the [[United Federation of Planets]].
+
+Created on [[Stardate]] 1/9704 by the [[Prantares Council of Elders]], it was awarded to either civilians or military personnel who had saved the life of a Federation civilian through [[peace]]ful means. The decoration appeared as a stylised [[Prantarian]] lamb that was surrounded by green wreath with the inscription ''"High Protector"'' below. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+During the [[Earth-Romulan War]], it was a special combat award. ({{rpg|FASA RPG|{{rpgd|The Romulan War}}}})
+
+It had at least two classes as well as a distinctions for [[peace]] and commendation.
+
+The [[shuttlecraft]] {{ship||Prentares Ribbon}}, in service to the {{class|Akira}} {{USS|James T. Kirk|NCC-63719}}, was likely named after this award. ({{n|DS9|Original Sin}})
+
+==History==
+[[Jonathan Archer]] was awarded the medal prior to [[2161]]. ({{e|ENT|In a Mirror, Darkly}})
+
+[[Admiral]] [[James Hunnawalt]] was the first to be decorated during the Romulan War. He was awarded the commendation posthumously for his actions at the [[Battle of Prantares]].
+
+[[Captain]] [[Sigul]] was also awarded the medal during the Earth-Romulan War. He assumed command of the 102nd squadron during a battle after his superior officer succumbed to mental exhaustion. ({{rpg|FASA RPG|{{rpgd|The Romulan War}}}})
+
+[[James T. Kirk]] was awarded the Preantares Ribbon of Commendation, classes first and second, prior to [[2267]]. After this award was cited during his [[court martial]] on [[Starbase 11]] over the loss of [[Commander]] [[Benjamin Finney]], prosecutor [[Areel Shaw]] asked if the court would concede Kirk's esteemed record. ({{en|TOS|sub=Star Trek 2|Court Martial}}; {{n|ST|The Captain's Table Omnibus}}, Appendix)
+
+In [[2267]], [[Captain]] [[Suvuk]] was awarded the Prentares Peace Commendation following his actions in the [[Federation-Klingon War of 2267]]. Suvuk survived capture and torture to disable the [[Klingon]] [[flagship]] {{IKS|Hakask}} and escape with the ship's data files. ({{n|TOS|sub={{st|Rihannsu}}|My Enemy, My Ally}})
+
+[[Lieutenant Commander]] [[Tholev Shavahar]] of the {{USS|Locknar II}} was a recipient of this medal by [[reference stardate]] 3/0207.12 for his rescue of 17 mining engineers on [[Bactria III]]. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+In [[2270]], in his [[captain's log, USS Enterprise (NCC-1701), 2270|Captain's log]], Kirk nominated [[Montgomery Scott]] for a Pentares Ribbon of Commendation for his actions at [[Archernar IV]]. When an [[Omega-weapon]] destroyed the [[Archernar IV contact station]], forming a small [[quantum singularity]] it its wake, Scott ejected the [[warp core]] of the {{uSS|Enterprise|NCC-1701}} into the micro-[[black hole]], which caused a reaction that repelled it one or two [[light year]]s away from the system, saving the [[worldship]] and the ''Enterprise''. ({{c|TOS|Mission's End, Issue 2}})
+
+In [[2367]], a holographic fantasy simulation of [[William T. Riker]]'s future service record showed him to have won the award in [[2383]]. ({{e|TNG|{{ed|Future Imperfect}}}})
+
+==Recipients==
+* [[Jonathan Archer]] ({{e|ENT|In a Mirror, Darkly}})
+* [[George Foster]] ({{rpg|Last Unicorn RPG|Starfleet Academy Handbook}})
+* [[James Hunnawalt]] ({{rpg|FASA RPG|{{rpgd|The Romulan War}}}})
+* [[James T. Kirk]] ({{en|TOS|sub=Star Trek 2|Court Martial}}, {{e|SNW|A Quality of Mercy}})
+* [[Tholev Shavahar]] ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+* [[Sigul]] ({{rpg|FASA RPG|{{rpgd|The Romulan War}}}})
+* [[Hikaru Sulu]] ({{g|ST|Starship Creator}})
+* [[Suvuk]] ({{n|TOS|sub={{st|Rihannsu}}|My Enemy, My Ally}})
+* [[Robert Wesley]] ({{g|ST|Starship Creator}})
+
+==Nominees==
+* [[Montgomery Scott]] ({{c|TOS|Mission's End, Issue 2}})
+
+==Background==
+*The award has been spelled ''Pentares'', ''Prantares'' and ''Preantares''. The script for "Court Martial" spelled it ''Prentares''. It was spelled ''Preantares'' on Kirk's official service record seen in {{e|SNW|A Quality of Mercy}}.
+
+==Appendices==
+===References===
+*{{en|TOS|sub=Star Trek 2|Court Martial}}
+*{{e|TNG|{{ed|Future Imperfect}}}}
+*{{e|ENT|In a Mirror, Darkly}}
+*{{n|TOS|sub={{st|Rihannsu}}|My Enemy, My Ally}}
+*{{c|TOS|Mission's End, Issue 2}}
+*{{n|ST|The Captain's Table Omnibus}}, Appendix
+*{{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}}
+*{{rpg|FASA RPG|{{rpgd|The Romulan War}}}}
+* {{e|SNW|A Quality of Mercy}}
+
+===External link===
+*{{memoryalpha|Preantares Ribbon of Commendation}}
+
+[[Category:Awards]]
+[[Category:Federation]]

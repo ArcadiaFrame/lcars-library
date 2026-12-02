@@ -1,0 +1,65 @@
+id: source.memory-alpha-tkuvma
+type: source
+title: 'Memory Alpha: T''Kuvma'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tkuvma
+    revision_id: 3349834
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: T'Kuvma
+    url: https://memory-alpha.fandom.com/wiki/T'Kuvma
+    revision_id: 3349834
+    retrieved: '2026-12-01'
+    pageid: 226277
+    timestamp: '2025-06-16T04:26:43Z'
+    categories:
+    - Klingons
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Klingon
+        affiliation: House of T'Kuvma
+        occupation: Warrior; Leader of House T'Kuvma
+        status: Deceased; killed by Michael Burnham
+        died: 2256, Sarcophagus
+        datestatus: '2256'
+        father: T'Kuvma's father
+        relative: L'Rell (kinswoman)
+        actor: Chris Obi (primary); Thamela Mpumlwana
+    sections:
+    - Early life
+    - Career
+    - Uniting the Klingon Empire
+    - Battle of the Binary Stars
+    - Death
+    - Legacy
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "T'Kuvma", revision 3349834
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tkuvma.wiki

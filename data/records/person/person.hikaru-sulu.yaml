@@ -1,0 +1,193 @@
+id: person.hikaru-sulu
+type: person
+title: Hikaru Sulu
+aliases:
+- Hikaru Sulu (hologram)
+- Sula
+- Tiny
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-hikaru-sulu
+    revision_id: 3528453
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Commanding officer, USS Excelsior (NCC-2000)
+  name:
+    full: Hikaru Sulu
+facts:
+- id: ma-born
+  claim: Hikaru Sulu was born San Francisco, California, Earth.
+  tags:
+    sources:
+    - source: source.memory-alpha-hikaru-sulu
+      revision_id: 3528453
+      section: infobox
+- id: ma-rank
+  claim: 'Hikaru Sulu''s rank (latest shown on the wiki): Captain.'
+  tags:
+    sources:
+    - source: source.memory-alpha-hikaru-sulu
+      revision_id: 3528453
+      section: infobox
+- id: ma-children
+  claim: 'Hikaru Sulu, children: Demora Sulu (daughter).'
+  tags:
+    sources:
+    - source: source.memory-alpha-hikaru-sulu
+      revision_id: 3528453
+      section: infobox
+- id: ma-status
+  claim: 'Hikaru Sulu: Active (as of 2320).'
+  tags:
+    sources:
+    - source: source.memory-alpha-hikaru-sulu
+      revision_id: 3528453
+      section: infobox
+- id: mb-species
+  claim: Hikaru Sulu is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Hikaru Sulu was born 2237.
+  field: /born
+  value:
+    year: 2237
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Hikaru Sulu is male.
+  field: /gender
+  value: male
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Hikaru Sulu is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-occupation
+  claim: 'Hikaru Sulu''s occupation: officer.'
+  field: /occupation
+  value: officer
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Hikaru Sulu''s rank (latest shown on the wiki): captain (retired).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-father
+  claim: 'Hikaru Sulu, father: Hosato Sulu aka Liholiho Sulu.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-mother
+  claim: 'Hikaru Sulu, mother: Shimizu Hana Sulu aka Kalea Graef Hatoyama aka Momiko Sulu.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Hikaru Sulu, sibling(s): Kamehameha Fujiwara Sulu, Liliuokalani Dani Sulu.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-children
+  claim: 'Hikaru Sulu, children: Demora Sulu (b. 2271).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-prevassign
+  claim: 'Hikaru Sulu, previous assignment: executive officer, helmsman, USS Enterprise (NCC-1701-A).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-finalassign
+  claim: 'Hikaru Sulu, final assignment: CO, USS Excelsior (NCC-2000).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-hikaru-sulu
+      revision_id: 976086
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-hikaru-sulu, import.memory-beta-hikaru-sulu (Arcadia
+  approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory
+  says otherwise (Arcadia, Dec 1).

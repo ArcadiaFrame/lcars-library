@@ -1,0 +1,105 @@
+id: source.memory-beta-vulcan
+type: source
+title: 'Memory Beta: Vulcan'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-vulcan
+    revision_id: 964781
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Vulcan
+    url: https://memory-beta.fandom.com/wiki/Vulcan
+    revision_id: 964781
+    retrieved: '2026-12-01'
+    pageid: 538
+    timestamp: '2026-04-21T02:50:57Z'
+    categories:
+    - Beta Quadrant races and cultures
+    - Federation races and cultures
+    - Humanoid species
+    - Mammalian races and cultures
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Races and cultures
+    - Telepathic species
+    - Vulcan culture
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: species
+      fields:
+        type: fed
+        classification: Mammalian humanoid
+        planet: Ni'Var
+        environmental: warm Class M conditions
+        warp capable: 1440 AD
+        affiliation: United Federation of Planets
+        lifespan: 200 years
+        sexes: male, female
+        racial: varied skin and eye coloration
+        distinctive features: pointed ears and eyebrows
+        telepathy: touch telepathic
+        blood: green (copper-based)
+        borg: Species 3259
+    sections:
+    - History and specifics
+    - Known individuals
+    - Biology
+    - Physiology
+    - Lifespan
+    - Medical conditions
+    - Splinter species
+    - History
+    - Culture
+    - Logic
+    - Mythology
+    - Family life
+    - Society
+    - Rituals
+    - Recreational
+    - Holidays
+    - Martial arts
+    - Artifacts
+    - Foods
+    - Beverages
+    - Other
+    - Language
+    - Technology
+    - People
+    - Appendices
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Vulcan", revision 964781
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/vulcan.wiki

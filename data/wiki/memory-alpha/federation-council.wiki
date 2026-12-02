@@ -1,0 +1,138 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Federation Council", revision 3416631. https://memory-alpha.fandom.com/wiki/Federation_Council?oldid=3416631
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar organization
+|name         = Federation Council
+|image        = Federation Council chamber, 2286.jpg
+|caption      = The Federation Council Chamber, 2286
+|format       = 
+|founded      = [[2161]]
+|dissolved    = 
+|headquarters = 
+|location     = [[San Francisco]], [[Earth]]
+|affiliation  = {{Federation}}
+|founder      = 
+|members      = 
+|mission      = 
+|status       = Active
+|datestatus   = 2380
+|image2       = Federation Council grounds.jpg
+|caption2     = Federation Council Building exterior, Earth
+}}
+The '''Federation Council''' was the unicameral [[council|legislative body]] of the [[United Federation of Planets]]. Seats on the Council were filled by representatives from the various [[Federation members]]. ({{TOS|Amok Time}}; {{DS9|Rapture}}; {{VOY|In the Flesh}})
+
+== History ==
+In [[2259]], the Council decided to double down on enforcing [[General Orders and Regulations#General Order 1|General Order 1]] and renamed it the "[[Prime Directive]]", following the {{USS|Enterprise|NCC-1701}}'s mission to [[Kiley 279]]. ({{SNW|Strange New Worlds}})
+
+In [[2286]], the Council convened in [[San Francisco]]. ({{film|4}})
+
+In [[2371]], as part of a ruse to get [[Ensign]] [[Harry Kim]] to buy worthless [[Lobi crystal]]s, [[Quark]] told Kim that he should tell his commanding officer, [[Kathryn Janeway]], that the Federation Council would be getting an official query from him regarding Kim being warned about [[Ferengi]]. ({{VOY|Caretaker}})
+
+In late [[2372]], [[Klingon Chancellor|Chancellor]] [[Gowron]] sent a message to the Council, telling them that the [[Klingon Empire]] would not give up [[Cardassian]] planets which the Empire had captured. He also told them to withdraw Federation forces from the [[Archanis sector]] and [[Archanis IV]]. ({{DS9|Broken Link}})
+
+In [[2374]], the Council sent a message to [[Grand Nagus]] [[Zek]] that [[Ensign]] [[Nog]] was to deliver. [[Jake Sisko]] believed it might have been a proposal for an alliance between the [[Ferengi Alliance]] and the Federation. ({{DS9|Valiant}})
+
+In a [[Dominion]] simulation, [[Benjamin Sisko]] was told the [[Founder]]s were meeting with the Council and that the Council thought trusting the Founders was "worth the risk". ({{DS9|The Search, Part II}})
+
+In a [[Section 31]] [[holoprogram]], the Council gave [[Luther Sloan]] authority to investigate a security breach on [[Deep Space 9]]. ({{DS9|Inquisition}})
+
+In [[2376]], [[Zar]] informed [[Varn]] that "[[Captain]] [[Kathryn Janeway|Janeway]]" &ndash; i.e. [[Dala]] &ndash; had influence with the Federation Council and could speed up Varn's application for Federation membership. ({{VOY|Live Fast and Prosper}})
+
+Several [[Starfleet regulations]] prohibited the transfer of weapons to other races without the approval of the Federation Council. ({{LD|Second Contact}})
+
+== Council members ==
+Membership in the Council was considered an incredible honor. [[T'Pau]] of [[Vulcan]] was the only person to have refused a seat on the Council as of [[2267]]. ({{TOS|Amok Time}})
+
+The election of Federation councilors was one of the tasks that [[Bajor]] would have had to complete if it joined the Federation. ({{DS9|Rapture}})
+
+[[Jonathan Archer]] served on the Federation Council, representing [[United Earth]], from [[2175]] to [[2183]], before being elected [[Federation President|president]] in [[2184]]. ({{ENT|In A Mirror, Darkly, Part II}})
+
+In the [[2360s]], [[Jaresh-Inyo]] represented his world on the Federation Council before he was elected president. ({{DS9|Homefront}})
+
+== Council decisions ==
+[[File:Federation Council watches Enterprise explode.jpg|thumb|In 2286, the Federation Council watches footage of the ''Enterprise''{{'}}s destruction at the [[Battle of Genesis]]]]
+In [[2286]], the Federation Council deliberated what the Federation's position would be regarding the issue of the premature formation of the [[Genesis Planet]]. To that end, [[Starfleet Commander]] [[Fleet Admiral|Admiral]] [[Morrow]] ordered the crew of the {{USS|Enterprise|NCC-1701}} to withhold their knowledge of the planet to anyone until they could make official policy. The Council also ordered that no one aside from the science team aboard the {{USS|Grissom|NCC-638}} would be allowed to approach the planet. ({{film|3}}) The Federation Council met three months later to consider the actions of [[Admiral]] [[James T. Kirk]] and his crew regarding his violation of these orders, their sabotage of the {{USS|Excelsior|NCC-2000}} and their theft and destruction of the ''Enterprise.'' However, in gratitude for the crew's work in saving Earth from the [[Whale Probe]], the Council dismissed all but one charge and [[demote]]d Kirk to the rank of [[captain]] and, as befitting an officer of that rank, "sentencing" him to command a starship. ({{film|4}})
+
+In [[2366]], the Council was called into [[emergency session]] when a [[Romulan]] defector provided information on a possible Romulan invasion fleet arming near [[Nelvana III]]. They determined that the {{USS|Enterprise|NCC-1701-D|-D}}, the [[Starfleet]] ship on site, should assume anything Admiral [[Alidar Jarok]] said was a lie. ({{TNG|The Defector}})
+
+In [[2369]], the Federation Council promised [[Ambassador]] [[Ves Alkar]] safe passage back to his homeworld after bringing peace to [[Rekag-Seronia]]. Alkar expected [[Jean-Luc Picard|Picard]] to fulfil that agreement, regardless of his, Alkar's, crimes. ({{TNG|Man Of The People}})
+
+In [[2370]], the Council would decide on the [[Cairn]] joining the Federation. [[Ambassador]] [[Lwaxana Troi]] was preparing the Cairn for their meeting with the Council. ({{TNG|Dark Page}})
+
+Later that year, the Council imposed a warp 5 [[speed limit]] on all Federation vessels and vessels within UFP territory, except in dire circumstances. This law was revoked when improvements in [[warp drive]] were achieved. ({{TNG|Force of Nature|The Pegasus}}; {{VOY|Caretaker}}; {{film|8}})
+
+Shortly thereafter, the Council began debate on the ratification of the [[Federation-Cardassian Treaty]]. It rejected a request by a [[Human]] representative to re-negotiate the status of [[Dorvan V]] and ordered the evacuation of all Federation citizens from the planet. ({{TNG|Journey's End}})
+
+In [[2372]], the Federation Council condemned the [[Klingon]] invasion of the [[Cardassian Union]] and agreed to provide twelve [[industrial replicator]]s to help rebuild the devastated Cardassian industrial base. ({{DS9|The Way of the Warrior|For the Cause}})
+
+In [[2375]], [[Starfleet]] Admiral [[Dougherty]]. claimed that the Federation Council had been responsible for the decision to forcibly relocate the [[Ba'ku]] from their world in cooperation with the [[Son'a]]. After the {{USS|Enterprise|NCC-1701-E|-E}} contacted the Federation, the Council announced they would perform a top-level review of the situation and halt the relocation of the Ba'ku. ({{film|9}})
+
+Later that year, the Federation Council was responsible for the decision not to give the [[Founder]]s the cure to the [[morphogenic virus]], as they felt it would give the [[Dominion]] the upper hand in the [[Dominion War|war]]. ({{DS9|The Dogs of War}})
+
+''In an [[alternate timeline|alternate]] [[2390]], the Federation Council offered to drop the charges of [[conspiracy]] against [[Chakotay]] and Harry Kim if they returned a [[Borg]] [[temporal transmitter]] and stood down when those two tried to send a message back to 2375.'' ({{VOY|Timeless}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{Star Trek films}}
+** {{film|4}} {{small|(First appearance)}}
+</div>
+
+=== References ===
+<div class="appear">
+* {{TOS}}
+** {{e|Amok Time}}
+** {{e|The Enterprise Incident}}
+* {{TNG}}
+** {{e|The Defector}}
+** {{e|The High Ground}}
+** {{e|Redemption II}}
+** {{e|Man Of The People}}
+** {{e|Dark Page}}
+** {{e|Attached}}
+** {{e|Force of Nature}}
+** {{e|Journey's End}}
+* {{DS9}}
+** {{e|The Search, Part II}}
+** {{e|The Way of the Warrior}}
+** {{e|Homefront}}
+** {{e|For the Cause}}
+** {{e|Broken Link}}
+** {{e|Rapture}}
+** {{e|Inquisition}}
+** {{e|Valiant}}
+** {{e|The Dogs of War}}
+* {{VOY}}
+** {{e|Caretaker}}
+** {{e|In the Flesh}}
+** {{e|Timeless}}
+** {{e|Live Fast and Prosper}}
+* {{ENT|In A Mirror, Darkly, Part II}}
+* {{LD|Second Contact}}
+* {{Star Trek films}}
+** {{film|3}}
+** {{film|9}}
+** {{film|10}}
+</div>
+
+=== Background information ===
+The exterior of the Federation Council meeting in {{film|4}} was described in the script as "[[Federation Headquarters]]", in the "San Francisco Bay Area." {{Star Trek Minutiae|resources/scripts/tvh.txt}} Concept art for the shot, labeled [[Starfleet Headquarters]], was produced by [[Ralph McQuarrie]]. {{el|propstoreauction.com/view-auctions/catalog/id/10/lot/1540}}
+
+One person who witnessed the on-set filming of the Federation Council in {{film|4}} was [[John Schuck]], who portrayed the [[Klingon 23rd ambassador 001|Klingon Ambassador]] therein. He recalled, "''It was exciting, because around 4:00 a.m., all these other people who are in that assembly hall were there, so suddenly there were 25 makeup people, there were all these hair people, and you really had this throwback to the days of Hollywood extravagance [....] It was much more fun [than other movies], because in addition to real people, they had all these bizarre creatures that worked, that moved.''" (''{{dis|Starlog|magazine}}'' issue #138, p. 29)
+
+=== Apocrypha ===
+In the {{novel}} ''{{dis|Articles of the Federation|novel}}'' by [[Keith R.A. DeCandido]], the Federation Council is depicted as being housed in a fifteen-story building in [[Paris]] called the Palais de la Concorde (located at the real {{w|Place de la Concorde}}). The Council chambers are located on the first floor, while the presidential office is located on the top floor. In {{film|4}}, however, the Council is depicted as being located in San Francisco, and {{e|In the Flesh}} makes mention of the Federation Council building being replicated by [[Species 8472]] in their recreation of the city. The [[:File:Historical archive, Starfleet (production resource).jpg|historical archive]] screen in {{e|In A Mirror, Darkly, Part II}} also lists the council as being in San Francisco. However, it has never been explicitly confirmed in the [[canon]] that San Francisco is the primary or only meeting place of the Council, leading to some leeway for the novels.
+
+In the earlier novel ''[[A Time for War, A Time for Peace]]'', also by DeCandido, the Council itself determines who is qualified to run for president on the basis of anonymous petitions for candidacy. In ''Articles'', it is divided into a number of "sub councils," the equivalent of a legislative committee, to which the president appoints members with the full Council's approval. The Security Council, for instance, deals with matters of Federation security, while the Judiciary Council can make rulings on judiciary matters (that seem to overrule those of the [[Federation Supreme Court]]). The novel also implies there is only one councilor per member, although "Rapture" makes mention of councilor'''s''' needing to be selected for Bajor's admittance to the Federation; it was not clear if this meant that Bajor would have multiple councilors or if the character was simply speaking generally. In ''Star Trek IV'', there are several Humans, Vulcans, Andorians, etc. seated in the Council chambers; however, any number of those individuals may be guests (such as Spock was).
+
+In short, the make-up and location of the Council is somewhat vague and open to interpretation based upon canonical evidence. However, based solely upon on-screen evidence, the council appears to be a {{w|unicameral}} {{w|legislature}}.
+
+=== External link ===
+* {{mbeta|Council of the United Federation of Planets}}
+
+[[de:Föderationsrat]]
+[[fr:Conseil de la Fédération]]
+[[ja:連邦評議会]]
+[[nl:Federatie raad]]
+[[pl:Rada Federacji]]
+[[Category:Federation agencies|Council]]

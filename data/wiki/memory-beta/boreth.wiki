@@ -1,0 +1,78 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Boreth", revision 983734. https://memory-beta.fandom.com/wiki/Boreth?oldid=983734
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{planetInfobox
+| type = kling
+| Bodytype = [[planet]]
+| Planet Name = Boreth
+| Image = Boreth1.jpg 
+| Caption = Boreth, seen from space.
+| Full name = Boreth
+| Alternate name =
+| Classification = [[class M]] [[alpine world]]
+| Affiliation = [[Klingon Empire]]
+| Location = [[Boreth system|Boreth]] [[star]] [[system]], [[Beta Quadrant]]
+| Moons = 1 ([[Boreth a]])
+| Species = [[Klingon]]
+| Warp = 
+| Population =
+| Capital = 
+| Gravity =
+| Diameter =
+| Equatorial circumference =
+| Length of day =
+| land mass =
+| altimage = Boreth.jpg
+| altcaption = The Boreth monastery.
+| Icon1 = {{quadrantB-icon}} {{icon|klingon Empire.jpg|Klingon}}
+}}
+{{Quote|Seek me there. For there shall I return.|Kahless the Unforgettable to his followers.}} ({{rpg|Decipher RPG|Worlds}})
+'''Boreth''' was an [[alpine world|alpine]] [[planet]] that is the site of a [[Klingon]] [[colony]] and the [[Boreth Monastery]]. It was the [[first planet]] of the [[Boreth system]]. ({{g|ST|Infinite}})
+
+This world holds a special place within the [[Klingon Empire]]'s [[history]] as being the location to which [[Kahless the Unforgettable]] would return to during [[The Story of the Promise]]. As such, many faithful Klingon warriors journey to Boreth and consult the wise [[Clerics of Boreth]] on matters pertaining honor and on dealing with the spirit of Kahless. ({{e|TNG|Rightful Heir}}, {{en|DS9|The Way of the Warrior}})
+
+==History==
+Once [[Qo'noS]] achieved [[warp technology]], the planet Boreth was one of the earliest colony worlds settled due to the spiritual importance placed on it by Kahless. After arrival on this world, a monastery was established that grew over a span of centuries and quickly became the central spiritual centre for the [[Klingon Empire]]. This sheer importance of the planet meant that in the turbulent times of the [[22nd century]], Boreth was strictly off limits to any outsider with unauthorised vessels from offworlers being destroyed without warning. The sacred nature of the monastery meant that any any mission to Boreth in this time frame was extremely dangerous. This policy remained even till the [[23rd century]] and Boreth became an important spiritual location in the Klingon Empire when it began establishing a rule over its colonies by way of governors and its powerful military. This era saw the Klingons face conflict on numerous galactic fronts and meant that Boreth was frequently visited by warriors who sought visions and guidance on the fields of battle. In the [[24th century]], the Klingon Empire suffered from a period of corruption and a spiritual crisis that damaged the heart of the Klingon people. This saw many Klingons disenchanted with the way their society was heading and these individuals travelled to Boreth in the hope of returning to their traditional ways. ({{rpg|Decipher RPG|Worlds}})
+
+Boreth was inhabited by the [[Jinvana]], who the Klingons subjugated and forced the population to work in [[dilithium]] mines. Jinvana slave labor built the monastery. ({{r|ST|Hidden Universe Travel Guide: The Klingon Empire}})
+
+[[File:D7-2257.png|thumb|right|220px|A Klingon [[D7 class]] ship over Boreth in 2257.]]
+In addition to its spiritual importance to the Empire, Boreth was the only known world where “[[time crystal]]s” grew. The monks on Boreth guarded the crystals with their lives, and not even the [[Chancellor of the High Council of the Klingon Empire|Chancellor]] had any power over them. ({{e|DSC|Through the Valley of Shadows}})
+===First Splinter timeline===
+In [[2375]], Boreth was the location of a battle between [[Martok, son of Urthog|Martok]] and [[Morjod, son of Martok|Morjod]]. ({{n|DS9|The Left Hand of Destiny, Book Two}})
+
+==Geography==
+*[[Boreth Monastery]]
+*[[Combat Plain of HarOs]]
+*[[Dark Heart of Malor]]
+*[[Feklhr's Trough]]
+*[[Forges]]
+*[[Jungle of Gre'thor]]
+*[[Malor's Bones]]
+*[[Morath's Retreat]]
+*[[Peak of Sorrows]]
+*[[Spires of Boreth]]
+*[[The Mount]]
+*[[Valley of Qam-chee]]
+*[[Vergh Plateau]]
+
+==Natural History==
+===Fauna===
+*''[[bolmaq]]''
+*''[[grikshak]]''
+*''[[maasklak]]''
+==Appendices==
+===Appearances===
+*{{e|TNG|Rightful Heir}}
+* {{n1|DS9|The Way of the Warrior}}
+*{{n|DS9|The Left Hand of Destiny, Book Two}}
+*{{n|VOY|The Farther Shore}}
+*{{e|DSC|Through the Valley of Shadows}}
+
+===References===
+* {{g|ST|Infinite}}
+===External link===
+*{{memoryalpha}}
+[[Category:Planets]]
+[[Category:Klingon worlds]]
+[[Category:Beta Quadrant planets]]

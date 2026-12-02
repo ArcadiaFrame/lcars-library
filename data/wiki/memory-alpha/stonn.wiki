@@ -1,0 +1,39 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Stonn", revision 3503555. https://memory-alpha.fandom.com/wiki/Stonn?oldid=3503555
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Stonn.jpg
+|caption       = Stonn in 2267
+|tab=2267
+|species       = [[Vulcan]]
+|affiliation   = ''[[El-Keshtanktil]]''
+|status        = Active
+|datestatus    = 2267
+|mstatus       = [[Married]]
+|spouse        = [[T'Pring]] ([[wife]])
+|actor         = [[Lawrence Montaigne]]<br>[[Roderick McNeil]]
+|image2        = Stonn, 2259.png
+|caption2      = Stonn in 2259
+|tab2=2259}}
+
+'''Stonn''' was a [[male]] [[Vulcan]] who lived during the mid-[[23rd century]].
+
+In [[2259]], Stonn was a colleague of [[T'Pring]]'s at the [[El-Keshtanktil]] rehabilitation agency, serving with her at the [[Ankeshtan K'til]] facility. ({{SNW|The Serene Squall}})
+
+Although T'Pring had been bonded to [[Spock]] as a [[child]], she preferred Stonn instead, and claimed ''[[Kal-if-fee]]'' at the ''[[koon-ut-kal-if-fee]]'' [[wedding]] ceremony in [[2267]]. Spock would have to fight for her and Stonn expected he would be T'Pring's choice as [[champion]].
+
+When she chose [[James T. Kirk]] as her champion, he protested, but was ordered to be silent by [[T'Pau]], who was the master of the ceremony. T'Pring's choice of Kirk as her champion ensured that Stonn would be her [[consort]], because neither Spock nor Kirk would want her if they won, and even if Spock did marry her, there would have been little difference because he would be gone most of the time and she intended to have an affair with Stonn anyway.
+
+As Spock returned to the {{USS|Enterprise|NCC-1701}} he told Stonn that T'Pring was now his but cautioned him that he might not find having as pleasing as wanting. ({{TOS|Amok Time}})
+
+{{bginfo|Stonn was played by [[Lawrence Montaigne]] in ''The Original Series'' and by [[Roderick McNeil]] in ''Strange New Worlds''.|In the script for "Amok Time", Stonn was characterized as "a tall muscular Vulcan with a handsome and non-horrifying face." The script also specified that his name was to be "pronounced 'Stahn'."|The novel ''[[More Beautiful Than Death]]'' noted that in the {{NIR}}, Stonn had been killed by falling debris in the Vulcan temple. After preserving his ''katra'' in one of the katric arks, T'Pring took on the alias "L'Nel" and attempted, unsuccessfully, to transfer Stonn's ''katra'' to {{NIR|Spock}}'s body in place of Spock's own.}}
+
+== External links ==
+* {{mbeta|Stonn}}
+
+[[de:Stonn]]
+[[es:Stonn]]
+[[fr:Stonn]]
+[[it:Stonn]]
+
+[[Category:Vulcans]]

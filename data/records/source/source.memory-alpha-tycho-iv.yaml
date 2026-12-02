@@ -1,0 +1,59 @@
+id: source.memory-alpha-tycho-iv
+type: source
+title: 'Memory Alpha: Tycho IV'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-tycho-iv
+    revision_id: 3450631
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Tycho IV
+    url: https://memory-alpha.fandom.com/wiki/Tycho_IV
+    revision_id: 3450631
+    retrieved: '2026-12-01'
+    pageid: 9160
+    timestamp: '2026-02-23T22:03:45Z'
+    categories:
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Tycho IV
+        orbital: Tycho IV.jpg
+        ocaption: Tycho IV
+        surface: Tycho IV surface.jpg
+        scaption: Tycho IV
+        type: Planet
+        class: M
+        species: Dikironium cloud creature
+        location: Tycho system; Alpha or Beta Quadrant; ~1,000 light years from Argus X
+        affiliation: Non-aligned
+        status: Habitable
+        datestatus: '2369'
+    sections:
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Tycho IV", revision 3450631
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/tycho-iv.wiki

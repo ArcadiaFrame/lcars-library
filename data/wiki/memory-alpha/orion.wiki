@@ -1,0 +1,288 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Orion", revision 3514171. https://memory-alpha.fandom.com/wiki/Orion?oldid=3514171
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar species
+| image      = Orion slave auction.jpg
+| image2      = Osyraa.jpg
+| caption2    = [[Osyraa]], a [[female]] [[green]] Orion ([[3189]])
+| type       = [[Humanoid]]
+| language   = [[Orion language]]
+| planet     = {{dis|Orion|planet}}, [[Pi³ Orionis]] [[star system|system]]
+| quadrant   = [[Beta Quadrant]]
+| image3     = Harrad-Sar.jpg
+| caption3   = [[Harrad-Sar]], a male green Orion ([[2154]])
+}}
+{{disambiguation link}}
+The '''Orions''' were a [[warp-capable]] [[humanoid]] [[species]] from the [[Beta Quadrant]]. This species originated from the [[planet]] {{dis|Orion|planet}}. ({{TOS|The Cage}})
+
+== History ==
+[[File:Orion script.jpg|thumb|Orion script]]
+:''See also: [[Orion Syndicate#History|Orion Syndicate - History]]''
+
+Orion once harbored a highly advanced [[civilization]] that made impressive achievements in [[medical science]]. Its [[history]] would draw great interest from [[Federation]] [[historian]]s and [[archaeologist]]s alike. ({{TOS|The City on the Edge of Forever|What Are Little Girls Made Of?}}; {{TAS|Yesteryear}})
+
+During a time known as the "[[Great Plague]]" sometime in the late [[21st century]], the Orions employed [[medical frigate]]s. One would eventually crash on [[Alva IV]] and become a derelict. ({{LD|Shades of Green}})
+
+The Orions had been trading with [[Coridan]] for several centuries before [[2155]]. They were trading with the [[Earth Cargo Service]] as early as [[2152]]. ({{ENT|Horizon|Demons}})
+
+The Vulcans seemed to have been aware of the Orions, at the latest, by [[2154]]. According to [[Arik Soong]], the Orions had expanded their area of operations between [[2144]] and 2154. ({{ENT|Borderland}})
+
+{{bginfo|The presence of a [[Tellarite]] on the Orions' slave market suggests that they also had made contact by this time.|Arik Soong's claim that the Orions had expanded their area of operations might be a lie, as it was cast in doubt by [[Jonathan Archer]].}}
+
+In 2154, ''Enterprise'' NX-01 was raided by an [[Orion Interceptor]], and nine of its crew members were taken as [[slave]]s. This soured relations between the [[Orion Syndicate]] and [[United Earth]]. ({{ENT|Borderland|Bound}})
+
+In 2155, Tellarites suspected Orions of raiding their vessels, and demanded that the [[Coalition of Planets]] establish a trade embargo against them. The [[Coridanite]]s, however, called this accusation "Tellarite slander." ({{ENT|Demons}})
+
+During the mid-[[23rd century]], noted Federation archaeologist [[Doctor]] [[Roger Korby]] translated medical records from the Orion ruins that helped revolutionize modern immunization techniques and became required reading at [[Starfleet Academy]]. ({{TOS|What Are Little Girls Made Of?}})
+
+On [[stardate]] 4326.3, Orion merchant raiders attacked and overran [[Klingon]] strategic material outposts in the [[Shepard sector]], in what became known as the [[Feira incident]]. ({{film|5}}, ''[[okudagram]]'')
+
+{{bginfo|While no definite transformation is possible, stardate 4326.3 should fall within the [[2260s]], i.e., some 20 years before the events of ''Star Trek V''.}}
+
+In [[2269]], through the assistance of the [[Guardian of Forever]], Starfleet officers [[Captain]] [[James T. Kirk]], [[Commander]] [[Spock]] and historian [[Lieutenant]] [[Erickson]] traveled to the dawn of Orion's civilization to view the planet's history unfolding, firsthand. ({{TAS|Yesteryear}})
+
+As of the [[2370s]], the Orions were involved in interstellar trade, [[Orion Free Traders]] visited [[Deep Space 9]], and the [[Orion Institute of Cosmology]] on [[Orion I]] was considered a prestigious [[cosmology]] [[university|academy]]. ({{DS9|Little Green Men|Call to Arms}}; {{VOY|Good Shepherd}})
+
+According to Starfleet officer D'Vana Tendi in [[2380]], some Orions hadn't been involved with piracy for at least [[2375|five years]], though this may have been a veiled reference to her personal history. ({{LD|Crisis Point}}). There were still some pirating operations active as of 2381. ({{LD|We'll Always Have Tom Paris}})
+
+Following [[the Burn]] circa [[3069]], the Orions and [[Andorian]]s formed the [[Emerald Chain]], a [[syndicate]] that operated [[mercantile exchange]]s but also engaged in [[slavery]] and exploitation of [[pre-warp civilization]]s. They were in conflict with the Federation until [[3189]], when the Chain splintered after the death of its leader, [[Minister]] [[Osyraa]]. ({{DIS|That Hope Is You, Part 1|Die Trying|That Hope Is You, Part 2}})
+
+In [[3191]], Captain [[Rayner]] noted that the Orions were regrouping and could once again pose a threat to the Federation alongside the [[Breen]] who were [[Breen Civil War|fighting over a new leader]]. ({{DIS|Under the Twin Moons}})
+
+== Physiology ==
+The majority of Orions were known for their distinctive [[green]] [[skin]], which could feature {{dis|yellow|color}}ish to [[Blue (color)|bluish]] undertones. They usually had [[green]] or [[black]] [[hair]], ({{TOS|The Cage|Whom Gods Destroy}}; {{ST|The Escape Artist}}; {{LD|Something Borrowed, Something Green}}) though some had [[red]], [[brown]] or [[white]] hair. ({{film|11}}; {{film|12}}; {{LD|Second Contact|We'll Always Have Tom Paris}}; {{DIS|All Is Possible}}) Some Orion [[Male|men]] were [[bald]]. ({{ENT|Bound}}; {{DIS|Will You Take My Hand?}})
+
+A smaller subset of Orions had pale [[blue]] skin and [[blonde]] or [[purple]] hair. ({{TAS|The Pirates of Orion}}; {{LD|Shades of Green}})
+
+{{bginfo|A [[Hewlett Packard Enterprise]] commercial set in the alternate reality showed a smaller red-haired Orion male. ''{{YouTube|type=v|y3sHh6CsN7c}}''}}
+
+<gallery>
+File:Orion slave girl, 2154.jpg|A black-haired green Orion female in the 2150s
+File:Titan-A Orion sciences ensign.png|A black-haired green Orion male in 2401
+File:D'Erika Tendi.jpg|A green-haired green Orion female in the 2380s
+File:Mesk.jpg|A green-haired green Orion male in the 2380s
+File:Titan-A Orion operations ensign.png|A brown-haired green Orion female in 2401
+File:Orion chairman 8.jpg|A brown-haired green Orion male in the 2380s
+File:32nd C Orion Cadet 1.png|A red-haired green Orion female in 3195
+File:Remy.png|A red-haired green Orion male in 2259
+File:Orion wedding attendee 15.jpg|A blonde green Orion male in the 2380s
+File:Orion officiant.jpg|A gray-haired green Orion female in the 2380s
+File:B'eth.jpg|A white-haired green Orion female in the 2380s
+File:Orion Pirate Outpost inhabitant 13.jpg|A white-haired green Orion male in the 2380s
+File:Purple-haired blue Orion.png|A purple-haired blue Orion male in the 2380s
+File:Blonde-haired blue Orion.png|A blonde-haired blue Orion male in the 2380s
+</gallery>
+
+Orion [[heart]]s had six valves, with [[blood]] flowing in both directions simultaneously. ({{DIS|That Hope Is You, Part 2}}). Orions had dark green blood. ({{LD|Mugato, Gumato}})
+
+Some female Orions were capable of emitting highly potent [[pheromone]]s (sometimes referred to amongst Orions as "stink") that could impact the physiology of other species. In heterosexual males of many species, including [[Human]]s, the pheromones accelerated metabolisms, raising [[adrenaline]] production to dangerous levels. This could cause aggression and, after cumulative exposure, levels of delusion and suggestibility. The [[armpit]] area of such females were apparently an area of pheromone emission. Orion males were just as susceptible to these pheromones, and some would even choose to become addicted to them. ({{ENT|Bound}}, {{LD|Something Borrowed, Something Green}})
+
+These effects were not universal. Human heterosexual females reacted negatively to those same pheromones, experiencing headaches, while [[Denobulan]] males found their sleep cycles interrupted by them. [[Vulcan]]s were immune to the effects of the pheromones; this immunity could be shared by those who experienced a telepathic mating bond with a Vulcan. In [[2154]], Dr. [[Phlox]] of {{EnterpriseNX}} hypothesized that the pheromone acted as a defense mechanism against competition. ({{ENT|Bound}})
+
+Not all Orion women emitted or utilized such pheromones, nor were all Orion women even capable of doing so. ({{LD|We'll Always Have Tom Paris|Hear All, Trust Nothing}}) In the [[2150s]] of the [[mirror universe]], Orion women served in the [[Starfleet (mirror)|Imperial Starfleet]] alongside men from many subject species of the [[Terran Empire]] without incident. ({{ENT|In A Mirror, Darkly}}) In [[2258]] of the {{NIR}}, Orion women commonly served in [[Starfleet]], alongside men of many species without exerting any undue influence over them. In [[2380]], an Orion woman named [[D'Vana Tendi]] served aboard the {{USS|Cerritos}} alongside men from species including [[Human]]s, [[Bajoran]]s, [[Andorian]]s, and [[Bolian]]s without pheromones having any noticeable effect. ({{LD|Second Contact}}) In [[2381]], she stated that she was unable to emit pheromones at all. When a [[Nausicaan]] suggested Tendi might use pheromones to gain advantage in a game of [[dom-jot]], she replied, "I'm not even that kind of Orion!" ({{LD|We'll Always Have Tom Paris}}) Later the same year, she reaffirmed this: when [[Mesk]] joked that she was emitting "aggressive female pheromones," she replied, "We don't all have those!" ({{LD|Hear All, Trust Nothing}}). She developed a chemical capable of temporarily neutralizing the pheromones of other Orions no later than [[2381]]. ({{LD|Something Borrowed, Something Green}})
+
+Orions were immune to the [[hallucinogen]]ic effects of [[nitrous oxide]]. ({{LD|Room for Growth}})
+
+== Society ==
+In truth, Orion society was [[Matriarchy|matriarchal]]. ({{LD|Something Borrowed, Something Green}}) As early as [[2154]], an [[Orion Syndicate]] member named [[Harrad-Sar]], under the thrall of the organized crime leaders [[Navaar]], [[D'Nesh]], and [[Maras]], claimed that in Orion society, men were slaves to women. ({{ENT|Bound}}) It is shown that it is common for Orion females to be physically abusive to assert dominance over males, even if that male is a blood relative. ({{LD|We'll Always Have Tom Paris}})
+
+However, for the purpose of tricking the rest of the Galactic community, for the duration of [[2150s]] to the [[2250s]], female members of the [[Orion Syndicate]] sometimes posed as enslaved persons in order to use their pheromones to manipulate or even control hapless would-be male slavers from other species. As a means of perpetuating this deception, female leaders of the Syndicate would sometimes allow themselves to be "sold" on Orion slave markets. ({{ENT|Borderland|Bound}}; {{TOS|The Cage}}) This resulted in the stereotype of Orion women as being "animalistic" in nature, characterizing them as having "extreme" carnal appetites and "certain innate skills." It was claimed that Human men could rarely resist the alluring dance of an [[Orion slave girl]]. ({{ENT|Borderland}}; {{TOS|The Menagerie, Part II}})
+
+[[File: Orion emblem 2384.png|thumb|An [[Orion emblem]] used in the 24th century]]
+Furthermore, Orion consider piracy as their culture. In [[2380]], D'Vana Tendi got angry with Ensign [[Beckett Mariner]] after Mariner stereotyped her in a [[holodeck]] program as being a ruthless slave pirate. ({{LD|Crisis Point}})
+
+Orions worshipped a goddess, with both [[D'Erika Tendi]] and D'Vana Tendi invoking her. ({{LD|Something Borrowed, Something Green|Dos Cerritos}})
+
+The society of the blue-skinned Orions, who pronounced their species name with emphasis on the first syllable rather than the second, was patriarchal and their pirates often wore green uniforms with helmets. Some animosity existed between blue and green Orions. ({{TAS|The Pirates of Orion}}; {{LD|Shades of Green}})
+
+A common [[drinking game]] on Orion was the '[[murder-bug drinking game]]', which tested both one's courage and drinking tolerance. ({{LD|Something Borrowed, Something Green}})
+
+== Politics and commerce ==
+[[File:Orion captain.jpg|thumb|A blue Orion pirate in 2270]]
+Prior to [[2270]], the Orions had carefully maintained an air of neutrality, especially while operating in and around Federation [[space]]. This, however, had proven to be more of a guise than a reality, and was often used as an effort to cover their usually shady operations. Nevertheless, Orion's official position of neutrality was valued before ship and crew, as all unsuccessful Orion missions ended in suicide. Orions would keep that rationale in good conscience, as they would otherwise fall subject to Federation retaliation, if they were to lose their neutrality. ({{TOS|Journey to Babel}}; {{TAS|The Pirates of Orion}})
+
+=== Trade entities ===
+[[File:Orion colony.jpg|thumb|left|Enslaved native dancer at Pike's fantasy establishment on the Orion colony in 2254]]
+The Orions regarded an offer of trade as a sign of respect. ({{SNW|Those Old Scientists}})
+
+Despite the rich cultural history of Orion and outside of their "official" stance of neutrality, a dark side of Orion culture existed in the active trafficking of forced labor through the Orion slave markets, especially enslaved women. [[Verex III]] and the [[Orion colony]] were well-known trade centers during the [[22nd century|22nd]] and 23rd centuries. ({{ENT|Borderland}}; {{TOS|The Cage}})
+
+The primary entity operating within these confines was known as the [[Orion Syndicate]], comprised of a conglomeration of traders, [[pirate]]s and smugglers. These individuals were well-known for their many illegal operations outside of the slave trade, including extortion, theft, raids, [[kidnap]]pings and assassinations. ({{DS9|The Ascent|Honor Among Thieves|Prodigal Daughter}}) These activities were facilitated in the region of space which separated the Orion Syndicate from the [[Klingon Empire]], known as the [[Borderland]]. During the 22nd century, this volatile region of space attracted the most dangerous elements from both sides. ({{ENT|Borderland}})
+
+In [[2154]], the [[United Earth]] [[starship]] {{NX|Enterprise}} inadvertently made contact with Orion pirates when they encountered a number of [[Orion Interceptor]]s, which kidnapped nine of ''Enterprise''{{'}}s crew. The crew was recovered from the Orion processing station on Verex III, where they had been taken. ({{ENT|Borderland}})
+
+By [[2257]], the Orion government held land on [[Qo'noS]], used as an [[embassy]] [[outpost]]. ({{DIS|Will You Take My Hand?}})
+
+A secondary entity operating within the Orion realm was known as the [[Orion Free Traders]]. The Orion Free Traders had a partially established relationship with the [[Vulcan]]s during the late [[24th century]]. ({{DS9|Call to Arms}})
+
+=== Trade contacts ===
+The first known Orion contact with [[Human]]s was made with [[Arik Soong]] during the [[2130s]]. Soong established a relationship with the Orion Syndicate in order to acquire certain goods and equipment that he and his [[Augment]]s needed to survive. ({{ENT|Borderland}})
+
+The Orions actively conducted trade with the [[Earth Cargo Service]] during the [[2150s]]. In late [[December]] [[2152]], an [[Orion freighter]] was scheduled to rendezvous with the {{ECS|Horizon}}; however the ''Horizon'' failed to make the transfer. ({{ENT|Horizon}})
+
+By the mid-century, certain Orion entrepreneurs, including [[Harrad-Sar]], had made contact with the [[Gorn Hegemony]]. ({{ENT|Bound}})
+
+By [[2155]], the Orions had established trade with the [[Coridanite]]s "for centuries." That year, during the formation of the [[Coalition of Planets]], the [[Tellarite]]s pushed for an [[embargo]] against the Orions, claiming that several of [[Tellarite freighter (22nd century)|their freighters]] had been attacked by the Orions. Considering their long history of trade with the Orions, the Coridanite ambassador stated that they would have known of these apparent attacks, refusing to believe what they considered to be "Tellarite slander," which they believed was simply a Tellarite attempt to deprive them of valuable commerce. ({{ENT|Demons}})
+
+[[File:Thelev.jpg|thumb|An Orion spy surgically altered to look like an Andorian]]
+Little did the Coridanites know that [[2260s|a century later]], Orion smugglers would be actively raiding [[dilithium]] from the [[Coridan system]]. The [[Babel Conference]] of [[stardate]] 3850.3, a prelude to Coridan's admission into the Federation, jeopardized future Orion raids, as Coridan would then become subject to [[Federation law]].
+
+In [[2268]], the Orions circumvented their neutrality by using covert means to attack the {{USS|Enterprise|NCC-1701}}, which was responsible for transporting delegates to the Babel Conference.
+
+Among the delegates was an Orion [[spy]], [[Thelev]], [[cosmetic surgery|disguised]] as an [[Andorian]], who in association with an attacking [[Orion scout ship]] made a futile attempt to prevent the conference by destroying the USS ''Enterprise''. Had their attack on Starfleet succeeded, they would have instigated mutual suspicion and possibly interplanetary war. Had war broken out, they would have cleaned up supplying dilithium to both sides while continuing to raid Coridan. ({{TOS|Journey to Babel}})
+
+=== Loss of neutrality ===
+[[File:Orion pirate ship-Enterprise faceoff.jpg|thumb|An old-fashioned Orion standoff]]
+Orion's neutrality remained in dispute ever since the Coridan affair and the Babel Conference of stardate 3850.3. This was again brought to light in [[2270]] when an [[Orion vessel]] attacked and raided the {{USS|Huron}} of its cargo of [[dilithium]] and a shipment of [[strobolin]] intended for transfer to the USS ''Enterprise''.
+
+Following the discovery of the disabled ''Huron'', the ''Enterprise'' tracked the Orion ship to an [[asteroid belt]]. Initially, the crew was attacked by, and was later accused of harassing, the Orions, who then threatened to file a formal protest with the Federation.
+
+It was when the ''Enterprise'' detected the dilithium in the Orion vessel's hold that Captain James T. Kirk told the Orions that he would allow them to keep the dilithium if they would return the strobolin, and would make no mention of the encounter in [[Captain's log, USS Enterprise (NCC-1701), 2270|his log]]. The Orions did not trust Kirk, and suggested a nearby asteroid to hand over the [[drug]].
+
+This suggestion was a ruse, however, as the Orions planned to [[suicide|destroy themselves]] and the ''Enterprise'' during the exchange to preserve the appearance of Orion neutrality. The plot failed and the Orion vessel and crew were captured, casting further doubt on the future of the Orions' claim to neutrality. ({{TAS|The Pirates of Orion}})
+
+=== Orions in Starfleet ===
+As of the [[2380]]s, a few Orions, such as [[Ensign]]s [[D'Vana Tendi]] and [[Mesk]], were serving in Starfleet. Both of these ensigns commented on how they had not seen another Orion in Starfleet until meeting each other, with Tendi noting that there were likely "not a lot" who did so. ({{LD|Second Contact|Hear All, Trust Nothing}})
+
+In 2401, at least two Orions served in Starfleet on the USS ''Titan''-A in the [[Titan-A Orion sci ensign 001|Sciences]] and [[Titan-A Orion ops ensign 001|Operations]] divisions. ({{PIC|The Next Generation|Disengage}})
+
+In the 32nd Century, despite the geopolitical sway of the [[Emerald Chain]] and its splinter groups, some Orions still served in Starfleet, though they felt pressure to stand apart from the actions of the Emerald Chain. ({{DIS|All Is Possible}}, {{s|SA}})
+
+== Technology ==
+* [[:Category:Orion starship classes|List of Orion starship classes]]
+
+== Other timelines and realities ==
+=== Mirror universe ===
+In the mirror universe, the Orions had been subjugated by the [[Terran Empire]] by 2155. In that year, a [[Avenger Orion 001|female Orion crewmember]] was serving aboard the {{ISS|Avenger}}. She was killed while aiding fellow non-{{mu|Terran}}s under {{mu|Soval}} in an attempt to destroy the {{USS|Defiant|NCC-1764}}. ({{ENT|In A Mirror, Darkly, Part II}}) According to ex-[[Terran emperor|Emperor]] {{mu|Philippa Georgiou}}, the nature of Orions in the mirror universe was not much different from those in the [[Prime universe|prime]], still largely being slave-traders and pirates. ({{DIS|Will You Take My Hand?}})
+
+=== ''Narada'' incursion reality ===
+In the {{NIR}}, Orions were living and working on [[Earth]] in the late [[2250s]]. One such Orion named {{dis|Gaila|Orion}} was a [[cadet]] at Starfleet Academy by [[2258]]. In [[2259]], [[Orion 23rd century civilian 1|another female Orion]] was in [[San Francisco]]. Starfleet also monitored the activity of the [[Orion Union]]. ({{film|11|12}})
+
+{{bginfo|Screenwriter [[Roberto Orci]] remarked that Gaila could have escaped the life of an Orion slave girl because "''there's an underground railroad and some of the Orion slave girls got out and they were sold to freedom.''" ''{{el|movieblog.ugo.com/movies/roberto-orci-star-trek-interview}}'' (The comics "[[Reunion, Part 1]]" and "[[Reunion, Part 2|Part 2]]" go into greater detail about this.)|On the other hand, the {{novel}}ization of ''{{dis|Star Trek|novel}}'' describes the attention she receives from Human males as "chemically unavoidable" but also mentions the danger of being around her too long, suggesting the "Bound" pheromones are emitted by her as well.}}
+
+== People ==
+* [[:Category:Orions|List of named Orions]]
+* [[Orion unnamed 000|List of unnamed Orions]]
+
+== Appendices ==
+=== Appearances ===
+A list of all appearances of Orions (excluding the regular appearances of [[D'Vana Tendi]]):
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}} {{small|(illusion)}} ([[TOS Season 1|Season 1]])
+** {{e|The Menagerie, Part II}} {{small|(illusion)}}
+** {{e|Journey to Babel}} {{small|(disguised as an Andorian)}} ([[TOS Season 2|Season 2]])
+** {{e|Whom Gods Destroy}} ([[TOS Season 3|Season 3]])
+* {{TAS}}
+** {{e|The Time Trap}} ([[TAS Season 1|Season 1]])
+** {{e|The Pirates of Orion}} ([[TAS Season 1|Season 2]])
+* {{ENT}}
+** {{e|Borderland}} ([[ENT Season 4|Season 4]])
+** {{e|Bound}}
+** {{e|In A Mirror, Darkly, Part II}}
+* [[Star Trek films|Films]]:
+** {{film|11}}
+** {{film|12}}
+** {{film|13}}
+* {{DIS}}
+** {{e|Will You Take My Hand?}} ([[DIS Season 1|Season 1]])
+** {{e|That Hope Is You, Part 1}} ([[DIS Season 3|Season 3]])
+** {{e|Scavengers}}
+** {{e|The Sanctuary}}
+** {{e|Su'Kal}}
+** {{e|There Is A Tide...}}
+** {{e|That Hope Is You, Part 2}}
+** {{e|All Is Possible}} ([[DIS Season 4|Season 4]])
+** {{e|...But to Connect}}
+** {{e|The Galactic Barrier}}
+** {{e|Coming Home}}
+* {{ST}}
+** {{e|The Escape Artist}}
+* {{PIC}}
+** {{e|The Next Generation}} ([[PIC Season 3|Season 3]])
+** {{e|Disengage}}
+** {{e|Seventeen Seconds}}
+** {{e|No Win Scenario}}
+* {{LD}}
+** {{e|Second Contact}} {{small|(holograms)}} ([[LD Season 1|Season 1]])
+** {{e|We'll Always Have Tom Paris}} ([[LD Season 2|Season 2]])
+** {{e|Hear All, Trust Nothing}} ([[LD Season 3|Season 3]])
+** {{e|Something Borrowed, Something Green}} ([[LD Season 4|Season 4]])
+** {{e|The Inner Fight}}
+** {{e|Old Friends, New Planets}}
+** {{e|Dos Cerritos}} ([[LD Season 5|Season 5]])
+** {{e|Shades of Green}}
+* {{PRO}}
+** {{e|Asylum}} {{small|(hologram)}} ([[PRO Season 1|Season 1]])
+** {{e|Let Sleeping Borg Lie}}
+** {{e|Supernova, Part 2}}
+* {{SNW}}
+** {{e|The Serene Squall}} ([[SNW Season 1|Season 1]])
+** {{e|Those Old Scientists}} ([[SNW Season 2|Season 2]])
+** "[[Level-Five Transporter Accident (episode)|Level-Five Transporter Accident]]" {{small|(dream)}} ([[SNW Season 4|Season 4]])
+* {{SA}}
+** {{e|Kids These Days}}
+** {{e|Beta Test}}
+** {{e|Vitus Reflux}}
+** {{e|Vox In Excelso}}
+** {{e|Series Acclimation Mil}}
+** {{e|Come, Let's Away}}
+</div>
+
+=== Background information ===
+''[[Star Trek]]''{{'}}s first depiction of an Orion was in a scene from the series' first pilot episode, {{e|The Cage}}, in which an illusory Earth trader and a uniformed space officer try to talk Captain [[Christopher Pike]] into falling in love with [[Vina]], who appears as an illusory [[Orion slave girl]].
+
+The final draft of the episode's script featured a different version of the scene from that used in the episode. In the scene as first conceived, the illusory Earth trader teased Pike by suggesting that, as former captain of the starship ''Enterprise'', he used to send Earth "blistering reports," such as "'the Orion traders taking shocking advantage of the natives...'" Intentionally referring to Vina, the illusory space officer asked Pike, "''Do any of you have a green one? They're dangerous, I hear.''" This version of the scene implies that writer and series creator [[Gene Roddenberry]] originally conceived the Orions to have more varied colors of skin than just green.
+
+[[File:Majel Barrett Orion make-up test.jpg|thumb|Green Orion make-up is screen-tested by Majel Barrett]]
+[[File:Fred Phillips applies to Susan Oliver.jpg|thumb|The Orion make-up is applied to Susan Oliver by make-up artist Fred Phillips]]
+Before being used in filming "The Cage", Vina's green make-up was tested on [[Majel Barrett]] and [[Susan Oliver]]. "''Believe me, it was not easy to be green. There were many experiments with makeup. [[Fred Phillips]], head of the makeup department, couldn't get the [...] [right] makeup. They couldn't find any green makeup that would stick to skin, so they tried many, many things on me until they finally sent for help from New York where they found what they wanted,''" recalled Oliver. (''{{dis|Starlog|magazine}}'', issue 135, p. 78) When camera tests of the make-up were being done with Barrett, however, post-production editors were confused at seeing a green woman. They tried to compensate by chemically reconverting the green color tone to flesh color tones, and sent the film back to the production crew three times without the green skin being visible. Angered at this, Phillips had his make-up crew repeatedly paint Barrett with darker shades of paint, hoping it would become visible on screen. The production team eventually discovered that the film processing lab had been recolorizing her because they had been unaware her skin was meant to be green. Gene Roddenberry explained to them it was actually intended to be such.
+
+Archive footage of Vina as the illusory Orion slave girl was later used in "The Menagerie, Part II". Later, "Journey to Babel" featured the first genuine Orion. However, he had been surgically altered to appear Andorian. It was not until their final appearance in ''The Original Series'', "Whom Gods Destroy", that a genuine female Orion appeared on screen and, later, it was in the Orions' appearance on ''The Animated Series''{{'}} "The Pirates of Orion" that a genuine male Orion first appeared.
+
+The Orions appearing in ''The Animated Series'' depicted an Orion female, in "The Time Trap", and the Orion males in "The Pirates of Orion" as being light-skinned due to coloring difficulties (the same problem also occurred with the normally blue-skinned [[Andorian]]s, which appeared gray). Although most other ''Star Trek'' episodes had pronounced Orion as "Oh-RYE-on", the word was pronounced "OR-ee-un" throughout "The Pirates of Orion". The mistake was due to the fact that the animated scripts did not include a pronunciation page, unlike scripts of later live-action ''Star Trek'' episodes (until 2017). "The Pirates of Orion" also featured the second appearance of an Orion craft, this time using a far more detailed animation than that used in "Journey to Babel". The episode was the first to reference the Orion species in its title and remains the only episode to have done so.
+
+No Orions ever appeared in the subsequent Star Trek series &ndash; {{S|TNG}}, {{S|DS9}}, or {{S|VOY}} &ndash; though references to the [[Orion Syndicate]] were made in several ''Deep Space Nine'' episodes.
+
+{{s|ENT}} writer/producer [[Michael Sussman]] had hoped to show the origins of Orion privateers by making them the adversaries in the [[ENT Season 3|third season]] episode {{e|Anomaly (ENT)}}. However, during rewrites, the species was changed to a new race, the [[Osaarian]]s. Had the Orions appeared, the episode would have established that they were originally known as peaceful merchants in the mid-22nd century &ndash; it was the hardships of life inside the [[Delphic Expanse]] that led some Orions to become more aggressive and predatory when dealing with other species.
+
+The notion of bringing the Orions back to ''Star Trek'' extremely appealed to [[Manny Coto]], who became show-runner of [[ENT Season 4]]. "''I'd always wanted to do Orions,''" he explained. "''I'd always been fascinated with Orions [...] and I wanted to explore the Orion culture, the males and what they look like and how they function.''" ("Before Her Time: Decommissioning ''Enterprise'', Part Two: Memorable Voyages", [[ENT Season 4 Blu-ray]] special features)
+
+After the last live-action appearance of an Orion, in {{y|1969}}'s "Whom Gods Destroy", the next such appearance of the species was finally realized thirty-five years later, in {{y|2004}}'s "Borderland", an installment of ENT's fourth season. In that episode, the Orions appeared en masse, with several actors portraying brutish male members of the species and model [[Bobbi Sue Luther]] starring as an Orion slave girl. The Orion males were so numerous in "Borderland" that the episode's final draft script noted, "''Unless specified, all Orions are males.''"
+
+Regarding male Orions, the "Borderland" script stated, "''Orions are hulking, muscular figures... like walking mountains. Elaborate tattooing and metal piercings cover their olive skin.''" Although ''The Animated Series''{{'}} coloring difficulties had caused the Orions' appearances to remain true to Gene Roddenberry's original vision of the species as rarely having a green complexion, "Borderland" indeed continued the eventual ''Original Series'' depiction of the Orions as usually green-skinned. The look of the Orion males in the episode was extrapolated from the Orion females in ''The Original Series'' episodes.
+
+''Star Trek: Enterprise'' continued to depict the Orions as a green-skinned species in their following two appearances, the first of which, "Bound", showed, for the first time in a live-action series, the interior of an Orion spacecraft. One set, reminiscent of an Arabian sheik's luxurious abode, was built as an elaborate room where guests could be entertained while another set, which only appeared on a [[viewscreen]], was a one-wall representation of the Orion bridge. The episode also featured three Orion slave girls, as well as the prominent role of Harrad-Sar. In the episode's script, Harrad-Sar was described as "powerful, imposing and fiercely intelligent". Sixty-three year-old [[William Lucking]] was cast as the Orion male and was made to look bigger than in reality by wearing platform shoes and a bulky leather-padded costume. Each of the actors who played Orions in the episode, including two extras who appeared as male Orion guards, were spray-painted with green body make-up in special booths for approximately four hours.
+
+ENT Make-up Supervisor [[Michael Westmore]] has cited his work on the Orions as one of his favorite experiences from his tenure on ''Star Trek'' in general, remarking, "''I really enjoyed redeveloping the Orion characters from the ''Original Series." (''[[Star Trek: The Official Starships Collection]]'', issue 103, p. 16)
+
+Orions have been depicted as serving in Starfleet in the ENT mirror universe episode {{e|In A Mirror, Darkly, Part II}} and in the {{NIR}} of the [[Star Trek films|film]] {{film|11}}. The first Orion Starfleet officer seen in the main universe is [[D'Vana Tendi]] on {{s|LD}}; she is also the first Orion main character.
+
+The make-up for the Orions of the alternate reality depicted in the film ''Star Trek'' was designed by [[Barney Burman]], who designed and created the other aliens in that film too. "''I was involved in early designs on our Orions and came up with the initial design, the technique and the kinds of paint that we would use on [them],''" explained Burman. "''Very shortly after that, I was overwhelmed with prosthetic aliens and had to give the Orions over to the straight makeup department. They just did a bang-up job.''" Burman was also responsible for deciding to make the Starfleet Orion crew member in the film - namely, {{dis|Gaila|Orion}} - have red hair. ({{STM|155|57}})
+
+The casting of the diminutive [[Clint Howard]] as a [[Orion 23rd century creepy man|male Orion]] in the {{s|DIS}} episode {{e|Will You Take My Hand?}} was a contrast to the tall, muscular Orion males shown on {{s|ENT}}. However, the Orions seen in the {{s|ST}} episode {{e|The Escape Artist}} and the later {{s|DIS}} episode {{e|That Hope Is You, Part 1}} still tended to be the tall and muscular types.
+
+=== Apocrypha ===
+In the {{novel}}ization of ''{{dis|Star Trek|novel}}'', {{NIR|James T. Kirk|Kirk}} tells {{NIR|Spock}} that Orion women talk in their sleep &ndash; implying that Gaila, having at some point heard it from her roommate, {{NIR|Nyota Uhura|Uhura}}, unknowingly revealed the information Kirk used to reprogram the {{Kobayashi Maru scenario}}.
+
+Orions are one of the default playable species in ''[[Star Trek Online]]'' as part of the Klingon Empire faction. The Orion government, though ostensibly neutral, is effectively a client state of the Klingon Empire. Meanwhile the Orion Syndicate purged non-Orion members and aligned fully with the Empire in exchange for a planet to rule independently. Through the Syndicate Orions contribute ships, personnel, and resources to the [[Klingon Defense Force]].
+
+From the  ''FASA RPG'' -  ''The Orions'' module: ''Book of Common Knowledge'' has the Orions had at least three sub-races. This has somewhat became factual with the reveal of the Blue Orions. It also mentioned that knives were also popular melee weapons, from pirates to Orion Space Navy (OSN) enlisted personnel, who trained in their use. OSN officers meanwhile trained with swords. Even Orion slave girls carried small concealable blades, sometimes coated in a drug or poison
+
+it was mentioned in the TOS novel ''{{dis|Doctor's Orders|novel}}'', that early in Orion history, Orion pirates sometimes destroyed whole inhabited planets simply because they weren't economically viable. They would then use the fragments to construct Dyson spheres and then populate the vast area with slave labor.
+
+In the TOS novel ''{{dis|Sarek|novel}}'', Orions have prayed to and sworn by a Mother Goddess.
+
+=== External links ===
+* {{mbeta}}
+
+{{featured|date=January 2005|id=52742}}
+
+[[de:Orioner]]
+[[es:Oriones]]
+[[fr:Orion]]
+[[it:Orioniano]]
+[[ru:Орионцы]]
+[[Category:Species]]
+[[Category:Orions| ]]

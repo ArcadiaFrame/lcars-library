@@ -1,0 +1,55 @@
+id: species.illyrian
+type: species
+title: Illyrian
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-illyrian
+    revision_id: 3470546
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+facts:
+- id: ma-planet
+  claim: The Illyrian homeworld is Illyrian homeworld.
+  tags:
+    sources:
+    - source: source.memory-alpha-illyrian
+      revision_id: 3470546
+      section: infobox
+- id: ma-quadrant
+  claim: Illyrian space is in the Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-illyrian
+      revision_id: 3470546
+      section: infobox
+- id: mb-planet
+  claim: The Illyrian homeworld is Illyria.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-illyrian
+      revision_id: 931342
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Illyrian: mammalian humanoid.'
+  field: /classification
+  value: mammalian humanoid
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-illyrian
+      revision_id: 931342
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-illyrian, import.memory-beta-illyrian (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

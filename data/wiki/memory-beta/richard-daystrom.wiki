@@ -1,0 +1,69 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Richard Daystrom", revision 789649. https://memory-beta.fandom.com/wiki/Richard_Daystrom?oldid=789649
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{surname|Daystrom}}
+{{characterbox
+| type = fed
+| Character Name = Richard Daystrom
+| Image = daystrom.jpg
+| Caption = Richard Daystrom in 2268.
+| Nickname = The Boy Wonder
+| Species = [[Human]]
+| Gender = male
+| Birthplace = [[Göteborg]], [[Sweden]], [[European Alliance]]
+| Born = [[2219]]
+| Affiliation = [[United Federation of Planets]]
+| Parents = [[Randall L. Daystrom]]
+| Children = [[Richard Daystrom II]]
+| Height = 6[[foot|']]2[[inch|"]]
+| Weight = 179 [[pound|lbs]].
+| Eye Color = brown
+| Hair Color = black
+| Occupation = [[scientist]]
+}}
+[[Doctor]] '''Richard Daystrom''' (born [[2219]]) was one of the most brilliant and influential scientific geniuses of the [[23rd century]].
+
+==Biography==
+Daystrom was born in [[Göteborg]], [[Sweden]], [[Confederation of European States]]. His education occurred in [[Stockholm]] where he became known as "The Boy Wonder" due to taking only six [[year]]s to finish his primary and secondary levels of education. ({{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+:''According to FASA's ''[[The Federation]]'' sourcebook, Daystrom was born in New Orleans''.
+
+In [[2229]], aged 10, Daystrom produced the first practical mathematical study of the relationship between subatomic structure and data processing. Over the next fourteen years, Daystrom expanded his understanding in the subject, and finally made a breakthrough in developing the [[duotronic]] [[computer]] in [[2243]]. For his efforts, he was rewarded with the [[Nobel Prize|Nobel]] and [[Zee-Magnees Prize]]s. ({{n|TOS|Final Frontier}}; {{e|TOS|The Ultimate Computer}}, {{g|VOY|{{gd|Elite Force}}}})
+
+:''Who's Who of Star Trek, Issue 1 indicates that Daystrom's duotronic breakthrough occurred when he was 22 years of age, in [[2241]].''
+
+Despite his achievements, Daystrom felt under appreciated by his peers and successors, and developed a resentment for them when they developed improvements based on his work. In response to this, Daystrom devoted his time (almost 25 years) to working on the development of a [[multitronic]] [[computer]] system and create a successful [[artificial intelligence]]. By the [[2260s]], Daystrom had built the [[M-5 computer]] system, which was so sophisticated that it would be able to operate a [[starship]] on its own. ({{c|TOS|Who's Who in Star Trek, Issue 1}}, {{e|TOS|The Ultimate Computer}})
+
+[[Starfleet Command]] were impressed by Daystrom's new M-5 computer, and in [[2268]], decided to install the device aboard the {{USS|Enterprise|NCC-1701}} and perform a test run, with Daystrom accompanying them. While the initial tests went well, the M-5 soon began to act erratically and violently, actions which included the seizing of non-critical systems, attacking the [[freighter]] ''[[SS Woden|Woden]]'' without provocation, and launching full strength attacks on several other {{class|Constitution}} starships during [[war game]]s, which jeopardized over 1,600 lives.
+
+Once the M-5 had been deactivated, it was revealed that Daystrom had used his own personality [[wikipedia:Engram (neuropsychology)|engrams]] as a model for the system's personality, which included his psychological problems. Unfortunately, the events brought about an [[Nervous breakdown|emotional breakdown]] in Daystrom, which required him to be subdued. Following the incident, Daystrom was committed to a medical [[rehabilitation facility]] and spent 14 months in intensive therapy in some of the best facilities that Starfleet maintained. ({{e|TOS|The Ultimate Computer}})
+
+He later participated in a diplomatic mission to contact the [[Calligar]] and also started more experiments which eventually led to the successful control of a crewless starship. ({{n|TOS|The Rift}}, {{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+In the [[23rd century]], Daystrom was considered a genius, and was compared to minds such as [[Albert Einstein]], [[Kazanga]] and {{dis|Sitar|scientist}} of [[Vulcan]]. However, his brief mental decline and failure didn't dent his reputation and esteem, as he was still rated amongst scientific genius such as [[Noonien Soong]] and [[Cren Veruda]] (at least by [[Elias Vaughn]]). ({{e|TOS|The Ultimate Computer}}; {{n|DS9|Lesser Evil}})
+
+At some point during Daystrom's lifetime, he wrote a text titled ''[[Principles of Robotics]]''. By the late [[24th century]], it was required reading by [[cadet]]s taking [[Starfleet Academy]]'s Introduction to [[Artificial Intelligence]] [[Starfleet Academy courses|course]]. ({{rpg|Last Unicorn RPG|Starfleet Academy Handbook}})
+
+An educational computer program on [[Deep Space 9]] once asked [[Jake Sisko]] to identify who invented duotronic computer [[technology]] and when. Jake was able to correctly identify Daystrom as the inventor and 2243 as the year. ({{n|DS9|Arcade}})
+
+==Appendices==
+===Appearances and references===
+====Appearances====
+* {{e|TOS|The Ultimate Computer}}
+====References====
+* {{r|ST|Star Trek Chronology}}, 1996 edition, page 41
+* {{n|DS9|Lesser Evil}}
+* {{rpg|Last Unicorn RPG|Starfleet Academy Handbook}}
+* {{n|DS9|Arcade}}
+* {{n|TOS|A Contest of Principles}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Daystrom, Richard}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:doctors]]
+[[category:scientists]]
+[[category:2219 births]]

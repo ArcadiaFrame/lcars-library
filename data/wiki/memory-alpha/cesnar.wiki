@@ -1,0 +1,25 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Cesnar", revision 3517583. https://memory-alpha.fandom.com/wiki/Cesnar?oldid=3517583
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{sidebar planet
+|name           = Cesnar
+|orbital        = Cesnar animation.jpg
+|ocaption       = Animation of Cesnar from space
+|type           = [[Planet]]
+|species        = [[Cesnar native]]s
+|status         = Habitable
+|datestatus     = 2262
+|location       = [[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]
+|surface        = Cesnar Grand.jpg
+|scaption       = Landscape of Cesnar
+}}
+
+'''Cesnar''' was an [[Inhabited planets|inhabited]] [[planet]] that was located somewhere in the [[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]. This was the [[homeworld]] of a technologically advanced [[Cesnar native|humanoid species]]. It was located near the [[Rodaxian system|Rodaxian]] [[star system|system]], in a hazardous [[region]] of [[space]] occupied by numerous [[asteroid]]s. 
+
+Cesnar possessed a unique [[atmosphere]] that had an [[intoxication|intoxicating]] effect on [[alien]] [[species]], with each individual experiencing it differently. This inebriation took hold a few [[second]]s after first exposure and wore off about an [[hour]] after last exposure; it could also be altered or countered by negative [[emotion]]s. Due to this effect, Cesnar was developed as a [[resort planet]] and was home to the famed [[Cesnar Grand]].
+
+In [[2262]], the {{USS|Enterprise|NCC-1701}} [[alpha crew]] took [[shore leave]] at the Cesnar Grand, in advance of hosting delicate [[Rodaxian]] peace talks. Coincidentally, [[James T. Kirk]] was also [[vacation]]ing on the planet at the same time. Under the influence of the planetary [[gas]]es, [[Captain]] [[Christopher Pike]] requested that the talks be moved forward, prompting the Rodaxian [[delegation]]s to rendezvous with the ''Enterprise'' at Cesnar. ({{SNW|Human Best Friend}})
+
+[[Category:Planets]]
+[[Category:Homeworlds]]

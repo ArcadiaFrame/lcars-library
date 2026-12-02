@@ -1,0 +1,64 @@
+id: source.memory-alpha-kzinti
+type: source
+title: 'Memory Alpha: Kzinti'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-kzinti
+    revision_id: 3523776
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Kzinti
+    url: https://memory-alpha.fandom.com/wiki/Kzinti
+    revision_id: 3523776
+    retrieved: '2026-12-01'
+    pageid: 1831
+    timestamp: '2026-10-30T17:37:53Z'
+    categories:
+    - Felines
+    - Species
+    - Telepathic species
+    redirects_from: []
+    infobox:
+      template: Sidebar species
+      fields:
+        alt: Chuft Captain, a male Kzinti in 2269
+        type: Humanoid
+        planet: Kzin
+        quadrant: Alpha or Beta Quadrant
+    sections:
+    - History
+    - Physiology
+    - Culture
+    - People
+    - Appendices
+    - See also
+    - Appearances
+    - Background information
+    - Apocrypha
+    - Kzinti in novels
+    - Kzinti in the Star Fleet Universe
+    - Other appearances
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Kzinti", revision 3523776
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/kzinti.wiki

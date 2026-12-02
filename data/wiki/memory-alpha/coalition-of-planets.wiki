@@ -1,0 +1,82 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Coalition of Planets", revision 3442678. https://memory-alpha.fandom.com/wiki/Coalition_of_Planets?oldid=3442678
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar organization
+|name         = Coalition of Planets
+|image        = 
+|caption      = 
+|format       = 
+|founded      = Sometime after [[2155]]
+|dissolved    = 2161, with the formation of the [[United Federation of Planets]]
+|headquarters = 
+|location     = 
+|affiliation  = 
+|founder      = [[United Earth]]
+|members      = 
+|mission      = 
+|status       = Dissolved
+|datestatus   = 2161
+|image2       = 
+|caption2     = 
+}}
+{{aquote|The final frontier begins in this hall. Let's explore it together.|[[Captain]] [[Jonathan Archer]]|2155|Terra Prime}}
+A precursor to the [[United Federation of Planets]], the '''Coalition of Planets''' was a loose [[alliance]] whose formation was discussed in [[2155]] by various [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]] governments.
+
+== Formation ==
+[[File:Coalition fleet and Shran.jpg|thumb|left|[[Thy'lek Shran]] observes a fleet of Vulcan, Andorian, and Tellarite vessels from aboard ''Enterprise'']]
+The [[Romulan Star Empire]] attempted to politically destabilize the region of space between the Alpha and Beta [[Quadrant]]s. This resulted in the [[Babel Crisis]], which was resolved by {{dis|Alliance|2154|the joint operation}} between [[Human]]s, [[Vulcan]]s, [[Andorian]]s, and [[Tellarite]]s. ({{ENT|The Aenar}}) [[Starfleet]] captain Jonathan Archer, [[commanding officer]] of {{EnterpriseNX}}, started working to expose [[Romulan]] manipulation of interstellar events.
+
+[[File:Coalition of Planets, 2155.jpg|thumb|Talks at [[United Earth]] [[Starfleet]] Headquarters to form a Coalition of Planets in [[2155]]]]
+Initial talks for the formation of the Coalition took place on [[Earth]] in [[San Francisco]], and the participants included dignitaries from [[United Earth]], {{dis|Vulcan|planet}}, the [[Andorian Empire]], [[Rigel]], [[Denobula]], [[Coridan]], and [[Tellar Prime]]. ({{ENT|Demons}})
+
+The initial conference was organized by United Earth [[Minister]] [[Nathan Samuels]], who sought to build upon the work begun the [[2154|previous year]] by Archer. The conference was disrupted when the terrorist organization [[Terra Prime]] threatened to destroy [[Starfleet Headquarters]] unless every non-[[Human]] left the [[Sol system]] within a day.
+
+While Terra Prime was thwarted in this attempt, its creation of a Vulcan/Human [[hybrid]] prompted a great many outraged xenophobic protests among UE citizens that threatened to derail the creation of the Coalition, including demonstrations outside of the [[Vulcan Consulate]] and the Andorian [[Embassy]].
+
+Following the intervention of Archer and his crew as well as the death of [[Elizabeth]], the [[clone]]d daughter of [[Charles Tucker III]] and [[T'Pol]], however, the various dignitaries began to work in earnest to forge the alliance. ({{ENT|Terra Prime}})
+
+The Coalition was the precursor to the [[United Federation of Planets]], six years before its founding, and was made up of several worlds who later became integral to the formation and [[Federation history|early]] [[history]] of the [[Federation]]. ({{ENT|Zero Hour|These Are The Voyages...}})
+
+== Representatives at the conference ==
+* [[Andorian]]
+** [[Thoris]]
+** ''Unidentified''
+*** [[Andorian 22nd century delegate 1|Andorian delegate]]
+*** [[Andorian 22nd century delegate 2|Andorian delegate]]
+* [[Coridanite]]
+** [[Coridanite ambassador 001|Coridanite ambassador]]
+* [[Denobulan]]
+** [[Denobulan ambassador 002|Denobulan ambassador]]
+* [[Human]]
+** [[Nathan Samuels]]
+** ''Unidentified''
+*** [[Starfleet 22nd commodore 001|Starfleet commodore]]
+*** [[Starfleet 22nd rear admiral 001|Starfleet rear admiral]]
+*** [[Starfleet 22nd vice admiral 002|Starfleet vice admiral]]
+* [[Ktarian]]
+** [[Ktarian dignitary 001|Ktarian dignitary]]
+* [[Rigelian]]
+** [[Rigelian ambassador 001|Rigelian ambassador]]
+** [[Rigelian ambassador 002|Rigelian ambassador]]
+* [[Tellarite]]
+** [[Tellarite 22nd representative 001|Tellarite delegate]]
+** [[Tellarite 22nd representative 002|Tellarite delegate]]
+** [[Tellarite 22nd representative 003|Tellarite delegate]]
+* ''Unidentified''
+** [[Humanoid 22nd Coalition dignitaries 001|Five ''unidentified'' delegates]]
+* [[Vulcan]]
+** [[Soval]]
+** ''Unidentified''
+*** [[Vulcan 22nd century delegate 6|Vulcan delegate]]
+*** [[Vulcan 22nd century High Command member 4|Vulcan delegate]]
+
+== External link ==
+* {{mbeta}}
+
+[[cs:Koalice planet]]
+[[de:Koalition der Planeten]]
+[[fr:Coalition des planètes]]
+[[ja:惑星連合]]
+[[pl:Koalicja Planet]]
+
+[[Category:Intergovernmental organizations]]

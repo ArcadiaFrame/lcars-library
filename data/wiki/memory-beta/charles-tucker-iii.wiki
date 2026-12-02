@@ -1,0 +1,299 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Charles Tucker III", revision 956634. https://memory-beta.fandom.com/wiki/Charles_Tucker_III?oldid=956634
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Tucker}}
+{{family|Tucker}}
+{{mirror counterpart}}
+{{characterbox
+|type = fed
+|family =
+|career =
+|Character Name = Charles Tucker III
+|Image = Charles Tucker III, 2161.jpg
+|Caption = Charles Tucker III in [[2161]]
+|Name = Charles Anthony "Trip" Tucker III
+|Alias = [[Cunaehr it'Ra'tleihfi tr'Mandak]],<br>[[Sodok]],<br>[[Albert Sims]],<br>[[Philip Collier]],<br>[[Michael Kenmore]]
+|Species = [[Human]]
+|Gender = male
+|Birthplace =[[Panama City]], [[Florida]], [[Earth]]
+|Born = [[2121]]
+|Temporal Displacement = [[2158]]-[[2160]]
+|Died = officially recorded as [[2161]], still alive as of [[2238]]
+|Affiliation = [[United Earth]],<br>[[United Earth Starfleet]],<br>[[Section 31]],<br>[[Federation]],<br>[[Starfleet]]
+|Icon1 = [[file:ufp-emblem.jpg|45px|UFP emblem image.]]
+|Father = [[Charles Tucker II]]
+|Mother = [[Elaine Tucker]]
+|Sibling(s) = [[Elizabeth Tucker]] (sister) (deceased)<br>[[Albert Tucker]] (brother)
+|Marital Status = Married
+|Spouse(s) = [[T'Pol]]
+|Children = [[Elizabeth T'Les Tucker]] (deceased), {{dis|T'Mir|22nd century}}, [[Lorian]]
+|Other Relatives = [[Charles Tucker I]] (paternal grandfather)<br>[[Owen Salazar-Tucker]] (nephew)
+|Occupation = [[engineer]], [[Section 31]] [[operative]], [[gardener]]
+|PrevAssign = [[chief engineer]]/[[second officer]], {{ship||Enterprise|NX-01}}
+|Assign = 
+|FinalAssign = [[chief engineer]], {{USS|Pioneer}}
+|Rank = [[commander]] (inactive)
+|Insignia = [[file:nX01patch.jpg|50px|Assignment patch image.]] [[file:earth ops cmdr.png|Uniform rank insignia.]]|
+|altimage = Tucker first sight.jpg
+|altcaption = Tucker in [[2151]]
+|Homeworld = [[Earth]]}}
+'''Charles Anthony''' ('''"Trip"''') '''Tucker III''' was a noted [[United Earth Starfleet|Starfleet]] officer and [[chief engineer]] aboard the {{ship||Enterprise|NX-01| (NX-01)}} from [[2151]] to [[2155]], excluding a brief stint on the {{ship||Columbia|NX-02| (NX-02)}} in [[2154]].
+
+==History==
+===Early life===
+He was born in [[2121]] to [[Charles Tucker II|Charles]] and [[Elaine Tucker]] and grew up in [[Panama City]], [[Florida]]. He had a younger sister, [[Elizabeth Tucker|Elizabeth]], who was killed in the [[Xindi]] attack of [[2153]] and a brother, [[Albert Tucker|Albert]]. ({{e|ENT|The Expanse|The Xindi}})
+
+When Trip was a teenager, he and his friends had often dared each other to open a hatch door on a [[grain]] silo. Trip was the one who eventually accepted the dare and opened the hatch, only to have the contents spill out. When the contents of the silo threatened to bury Trip alive, his brother Albert and a friend dug Trip out. ({{n|ENT|The Good That Men Do}})
+
+===Early career===
+Tucker's early career in Starfleet saw him working on several projects whose aim was to produce high-warp capability drives. In [[2140]], Trip served on the [[Daedalus project|''Daedalus'' project]] under Doctor [[Victor Brodesser]]. The ''Daedalus'' project was an attempt at creating a [[Warp factor|Warp-5]] engine using a [[cascading ion drive]]. On the eve of ''Daedalus''{{'}}s launch, Trip discovered a flaw in the engine design that he feared would result in a fatal overload. He confronted the doctor about his concerns, but Brodesser calmed Trip's fears and the ship launched on schedule. In the mission control room, Trip could only watch in horror as his worst fears were realized and the ship exploded in an [[ion]]-cascading reaction with all hands lost. ({{n|ENT|{{nd|Daedalus}}}}) 
+
+By [[2143]] Tucker had been assigned to the Warp 5 Program, as part of Captain [[W.M. Jefferies]]' engineering detail. During this time he was involved in the theft of the NX-Beta craft along with [[Jonathan Archer]] and [[A.G. Robinson]], which resulted in the craft breaking the Warp 2.5 Barrier for the first time.
+
+Tucker met [[Jonathan Archer]] in the year [[2143]] and the two quickly became friends. When Archer was given command of the first Warp-5 vessel, the ''Enterprise'', he requested that Trip be assigned as his [[engineer]]. ({{e|ENT|First Flight}})
+
+===''Enterprise''===
+In [[2151]] Tucker was assigned to ''Enterprise'' as [[First Officer]] and [[Chief Engineer]]. After [[T'Pol]] was permanently assigned to the ship and assumed the position of First Officer, Tucker became the [[Second Officer]]. Tucker remained with the ship until March of [[2155]], however his tenure aboard ''Enterprise'' was not continuous as he briefly served as chief engineer of the [[Columbia (NX-02)|''Columbia'']] under [[Captain]] [[Erika Hernandez]] in [[2154]].
+
+Shortly after their mission to [[Qo'noS]] was concluded, ''Enterprise'' encountered a vessel adrift, the ship having been attacked and the crew killed. Tucker wanted to board the  vessel with Archer, but was passed over for the mission in favor of [[Lieutenant]] [[Malcolm Reed]] and [[Ensign]] [[Hoshi Sato]]. Years later, Tucker would learn the identity of the attackers. ({{e|ENT|Fight or Flight}}; {{n|ENT|sub=Rise of the Federation|A Choice of Futures}}) 
+
+On a [[landing party]] to an unknown [[Minshara class]] [[Archer IV|planet]], Tucker was affected by pollen that made him believe [[Subcommander]] [[T'Pol]] was denying the presence of non-existent [[rock]] creatures. ({{e|ENT|Strange New World}}) Tucker was inadvertently [[pregnancy|impregnated]] by [[Ah'len]], a [[Xyrillian]] engineer, while effecting repairs on her ship.  When ''Enterprise'' caught up with the Xyrillians again, Ah'len was able to have the child, who was not genetically Tucker's, removed from him to be carried by another host. ({{e|ENT|Unexpected}}) 
+
+On a visit with Archer and T'Pol to the [[Vulcan]] [[monastery]] of [[P'Jem]], Tucker took part in the first human [[first contact|contact]] with the [[Andorian]]s. This first contact was the first of several dealings Tucker would have with the Andorian Imperial Guard Officer [[Shran]]. It also lead to a breakdown in relations between the Vulcans and Andorians. The following year, when Captain Archer and Sub-Commander T'Pol were attempting to mediate a dispute, Tucker was left in command of ''Enterprise''. ({{e|ENT|The Andorian Incident}}; {{e|ENT|Shadows of P'Jem}})
+
+Tucker was embarrassed when he read an encrypted message relayed to T'Pol by the Vulcan ship ''[[Ti'Mur]]'', only to discover that it was a letter breaking off T'Pol's engagement to her fiancé, [[Koss]]. ({{e|ENT|Breaking the Ice}}) Tucker was part of the [[away team]] that made first contact with the [[Akaali]]. ({{e|ENT|Civilization}}) Tucker and Reed clashed over the task of installing [[phase cannon]]s on ''Enterprise'', but Tucker ultimately agreed with Reed's viewpoint about taking acceptable risks. ({{e|ENT|Silent Enemy}}) During ''Enterprise''{{'}}s visit to a [[stellar nursery]], Tucker discovered that the ship had been saved from destruction by an unknown person disconnecting an [[antimatter]] conduit; this proved to be the [[Suliban]], {{dis|Silik|Suliban}}, who had been ordered to save ''Enterprise'' for unknown reasons. ({{e|ENT|Cold Front}}) Left in command of ''Enterprise'' when Archer and T'Pol were taken hostage by [[Coridan III]] [[terrorist]]s, Tucker mounted a rescue mission with Reed against the advice of Captain [[Sopek]] of the Vulcan ship {{ship||Ni'Var|starship}}. ({{e|ENT|Shadows of P'Jem}}) Tucker spent days adrift with Reed in [[Shuttlepod 1]], believing for much of that time that ''Enterprise'' had been destroyed and they were the only two survivors.  This experience forged a closer friendship between the two men. ({{e|ENT|Shuttlepod One}}) Tucker successfully encouraged {{dis|Kov|Vulcan}}, a Vulcan engineer and one of the ''[[V'tosh ka'tur]]'' ("Vulcans without [[logic]]"), to contact his ailing father, from whom he had become estranged. ({{e|ENT|{{ed|Fusion}}}})
+
+In [[2152]], Tucker and Sato were the only two ''Enterprise'' crew members to escape imprisonment when the vessel was taken by the [[Denari]] of an alternate universe. 
+
+Tucker allied himself with the [[Miners Guild]] and the alternate universe's version of Victor Brodesser to combat the forces of Denari [[General]] [[Sadir]] and to liberate the ''Enterprise''{{'}}s crew from the [[Rava One]] prison colony, re-take ''Enterprise'', and return safely to their own dimension. During this time, Tucker began a relationship with the Denari [[Trant Neesa]] and was greatly affected by her death. ({{n|ENT|Daedalus's Children}})
+
+In [[2153]], he became romantically involved with [[Commander]] T'Pol. ({{e|ENT|The Expanse}} et al.)
+
+==="Death" and Subsequent Activity===
+[[file:TripTucker2154.jpg|thumb|Charles Tucker III in [[2154]].]]
+For reasons that remained classified for (approximately) 250 years, Tucker was forced to fake his own death in [[2155]], days before the foundation of the [[Coalition of Planets]], precursor to the [[United Federation of Planets]].
+
+In files de-classified in the early [[25th century]], it was revealed that Tucker had been recruited by the rogue spy agency known to some as [[Section 31]] to infiltrate the space of the [[Romulan Star Empire]] and sabotage the [[Romulan]]s' research into developing a Warp-7 stardrive.
+
+In order to facilitate this, Tucker underwent reconstructive surgery on [[Adigeon Prime]], a world whose natives were familiar with Romulan appearance, in order to fit in behind enemy lines. Tucker and Section 31 agent [[Tinh Hoc Phuong]] were the first humans to see the true appearance of the Romulan people and realize their kinship to the [[Vulcan]]s. Section 31 kept this information under wraps, fearing that if the link between the Vulcan and Romulan people were to be discovered, it would shatter the still-fragile Coalition.
+
+Tucker returned to Romulan space shortly after the formation of the Coalition of Planets in order to gather intelligence on the Romulans before the inevitable war with the Empire broke out. At some point the historical record was altered, changing the date of Tucker's "death" from 2155 to [[2161]]. The reasons for this remain a mystery. ({{e|ENT|These Are the Voyages...}}; {{n|ENT|The Good That Men Do}})
+
+Later in 2155, Tucker ended up escaping from Romulan space and was rescued by the {{ship||Kiri-kin-tha|ship}}. Aboard ship, he met [[Ych'a]] who recruited him into the [[V'Shar]], {{dis|Vulcan|planet}}'s security bureau. While working with Ych'a, Trip saw her use [[mind meld]]s to control [[Terix]] and make him believe he was a Vulcan. Trip was then placed undercover with the Vulcan name [[Sodok]].
+
+As Sodok, Tucker helped Ych'a and Terix destroy [[Aeihk'aeleir Shipyard]], a Romulan facility building a warp seven drive. From there, the three clandestine agents traveled to Vulcan. There, they became involved in [[T'Pol]]'s investigation into corruption within [[T'Pau]]'s government. Tucker had planned on returning to the ''Enterprise'' with T'Pol, but he remained on Vulcan to ensure that Terix didn't return to his Romulan state. Tucker was then asked by T'Pau to assist Vulcan. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+After the destruction of Surak's katra in the bombing of Mount Seleya Security Minister [[Silok]] ordered the arrest of Tucker's Vulcan associates, and tasked him with tracking down Terix how left Vulcan shortly after the bombing.
+
+After nine months of searching Tucker's vessel, the Romulan scout ship [[Kilhra'en]] was badly damaged in a pirate raid. While he was assessing the ship's status a Romulan warship picked him up with Terix onboard. After days of interrogation Admiral Valdore arrived and instead of an execution he got yet another mission. This time to locate a [[Ejhoi Ormiin]] facility where the dissidents were building warp seven capable ships.
+
+So another months long search begun, this time with [[Colonel]] [[T'Luadh]] of the [[Tal Shiar]] at his side. Eventually the Tal Shiar learned that the facility was on [[Carraya IV]] so Tucker and T'Luadh set a course there. On the way however an attack knocked out their warp drive and comm systems. They decided that their best chance for survival was near light speed journey to Carraya IV. For them it only lasted for a few weeks but because of the [[time dilation]] effect two years have passed for the outside world. 
+
+He played a vital role in the [[Battle of Cheron]]. Before the battle, he was brought aboard Admiral Valdore's flagship. When the admiral ordered Tucker's execution, T'Luadh took it upon herself to carry it out, only to reveal to him that she is an undercover Vulcan agent. Tucker sent a secret message to Archer, to warn him about the location of the Romulan staging area. During the battle, T'Luadh put Tucker in an escape pod which exploded before ''Enterprise'' could reach it. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}})
+
+Before launching the pod, T'Luadh gave him a beacon to contact her people and beam him out. After years of espionage, uncertainty and mortal danger, Tucker became so paranoid, that when he turned the beacon on, he thought it was a bomb, and when he was transported out of the pod, he felt like he blew up. This is when he realized how much he had changed and that he could never go back to his old life. ({{n|ENT|sub=Rise of the Federation|A Choice of Futures}})
+
+===In service to the Federation===
+Following the war, Tucker returned to [[Federation]] space, and the surgical alterations that made him appear Romulan were reversed.  Shortly after the Romulan war, Tucker assisted Section 31 by infiltrating a [[Terra Prime]] cell and stopping it from carrying out terrorist activities. 
+
+In [[2162]], Section 31 uncovered evidence, that the [[Malurian]] [[Raldul alignment]] started carrying out raids on [[Tandaran]] targets posing as members of the defunct [[Suliban Cabal]]. Tucker passed alonge some information about this to his old friend, the recently promoted Admiral Archer, but  kept out some details in order to hide their sources.
+
+Tucker would later assist Archer in stopping the Orion Syndicate from sabotaging the efforts to build the Federation during the [[Vertian crisis]] in [[2163]], when [[Navaar]] intended to provoke a war between the Federation and the [[Elachi|"Mutes']]. Tucker and Archer interrogated the [[Xarantine]] pimp [[Orav Penap]], who revealed that his girls were manipulating Federation officials on the orders of the Three Sisters. He later went on to question one such girl, [[Devna]], who was an intelligence agent herself in a way. They had a long discussion about freedom, and Devna found him interesting and enlightened enough that she gave him intel on the Orion-Malurian plot to keep Starfleet occupied enough not to pay much attention to their activities, particuarly the planned raid on a medical convoy in the [[Deneb Kaitos system|Deneb system]]. While knowing it wasn't the whole truth, Tucker let her go.
+
+Archer became increasingly uncomfortable with Tucker's activities in Section 31, and more than once tried to convince his friend to leave Section 31 behind and let his family and friends know that he was alive. However Trip felt that he changed so much in the wrong direction that he didn't want his loved ones to see him like that. ({{n|ENT|A Choice of Futures}})
+
+In [[2164]], during one of their rare personal visits, Tucker and T'Pol had a fallout about the nature and the future of their relationship with Trip thinking that they should focus on the present, while T'Pol would like to think long-term. To get away from her for a while, Tucker accepted a mission to [[Sauria]], where a mysterious plague started to spread and the only cure was controlled and distributed by [[Maltuvis (Saurian)|Maltuvis]], the dictator of [[M'Tezir]].
+
+Tucker arrived on the planet using the alias [[Albert Sims]]. He quickly learned that Maltuvis was using the cure to essentially conquer countries without firing a shot, because he only gave the cure to countries that secede from the [[Global League]], expelled all off-worlders and let a contingent of M'Tezir troops in their country to "administer the medicines". While working at a clinic in [[Veranith]] to gather information, Tucker met a mining engineer named [[Antonio Ruiz]] and the two soon grew to like each other.
+
+After Veranith also submitted to Maltuvis, Tucker stayed behind to break into the hospital he worked in to steal a sample of the cure, hoping to get it into the hands of Federation doctors. During his infiltration, he was suprised to meet Ruiz, who was trying to do the same. Without revealing his true identity, Tucker let Ruiz to come along, and the two managed to obtain a vial of the medicine. After this they endeavoured to sneak into [[Narpa]] to take recordings in the country that has been occupied by M'Tezir for some time now to show all of Sauria what Maltuvis does in the name of help.
+
+After succeding, Tucker contacted his supervisor, Agent [[Matthew Harris]] for support in liberating Sauria and putting an end to Maltuvis's rule. However Harris refused, stating that their number one priority is to protect the Federation and its interests, in this case not to jeopardize the trade agreement for a non-Federation world's sake. Harris ordered him to return and warned him, that should he decide to refuse and start a campaign of his own, Section 31 would be obligated to stop him at all costs. 
+
+Tucker resolved to leave, but visited his friend Ruiz one last time. Ruiz informed Tucker that he intended to stay behind and start a revolution if he has to in order the end Sauria's suffering. Tucker tried to deter the drunken Ruiz, who took this as a threat and punched him in the face. He left the bar, feeling that he no longer deserved to call himself Ruiz's friend.
+
+He left the planet on the freighter {{ECS|Harryhausen}}, and on the way home he telepathically contacted T'Pol for the confort of her company. He told her that there is no point in defending the Federation without defending what it stands for, and Section 31 doesn't do that. When T'Pol encouraged him to quit, Tucker countered that if he stayed, he could make a difference and change the agency, but became more skeptical himself. ({{n|ENT|Tower of Babel}})
+
+In [[2165]], Tucker used the alias [[Philip Collier]] during the [[Ware]] crisis. [[Abramson Industries]] provided him with a cover of a civilian engineer working for the company, and a team including [[Doctor]] [[Olivia Akomo]]. As the head of the team "Collier" served as temporary [[chief engineer]] on the {{USS|Pioneer}} during her mission into Ware territory. Trip Tucker disguised as temporary Chief Engineer Philip Collier argued with Malcolm that the Ware's medical technology could repair the damage the transporter had done to his reproductive system. Malcolm refused stating that he would not take advantage of a system for his own benefit which had cost too many lives of so many species throughout the quadrant. ({{n|ENT|Uncertain Logic}})
+
+Learning that Section 31 had engineered the destruction of the [[Partnership of Civilizations]] by providing the [[Klingon]]s with the Ware shutdown code Starfleet had developed, Tucker decided that he could no longer be part of Section 31. Tucker tracked down the immortal being [[Flint]] in the Alpha Centauri system, living now under the identity Antonius Taranullus after the death of the Willem Abramson identity. As Flint had many centuries of experience in faking his own death and establishing new identities for himself Tucker requested assistance in faking his own death in order to leave the agency behind once and for all, with a determination to destroy it. ({{n|ENT|Live by the Code}})
+
+===Later life===
+By [[2186]], Tucker assumed the name [[Michael Kenmore]], and had several cosmetic alterations done to his face to ensure his anonymity. He moved with T'Pol to Vulcan, and eventually became the father of her two children: {{dis|T'Mir|22nd century}} and [[Lorian]], named after his son from an alternate reality. This was not common knowledge, however, and most people believed they were the result of her reconciliation with [[Koss]] years later. He lived with them in T'Pol's ancestral home. ({{n|ENT|To Brave the Storm}})
+
+In least August of the year [[2238]], when he visited the [[Starfleet War Memorial]], although the silent reflection he had hoped for was made impossible by young [[George Samuel Kirk, Jr.|Sam]] and [[James T. Kirk|Jimmy Kirk]].
+
+Tucker apparently played a role in the raising of the daughter of [[MACO]]'s [[Nelson Kemper]] and [[Selma Guitierrez]]. He also unofficially contributed to the development of the {{class|Constitution}} starship, in the form of notes placed in margins on the plans when the class was still in the design phase. ({{n|ENT|Last Full Measure}})
+
+===Legacy===
+Tucker was the namesake of the [[Tucker Memorial Building]] on the grounds of [[Starfleet Headquarters]], which housed the offices of the [[Starfleet Corps of Engineers Command Liaison]] in the [[24th century]]. His picture was displayed prominently in the building's lobby. ({{eb|SCE|The Future Begins}})
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{Enterprise chief engineers}}
+{{Enterprise first officers}}
+{{Enterprise (NX-01) personnel}}
+{{columbia personnel}}
+{{section 31 members}}
+{{Enterprise commanding officers}}
+{{USS Pioneer (NCC-63) personnel}}
+}}
+
+===Appearances===
+{{Scroll_box|width=100%|content=
+
+2140
+*{{n|ENT|{{nd|Daedalus}}}}
+2143
+*{{e|ENT|First Flight}}
+2151
+*{{en|ENT|Broken Bow}}
+*{{e|ENT|Fight or Flight}}
+*{{e|ENT|Strange New World}}
+*{{e|ENT|Unexpected}}
+*{{n|ENT|By the Book}}
+*{{e|ENT|{{ed|Terra Nova}}}}
+*{{e|ENT|The Andorian Incident}}
+*{{ss|ENT|Prelude: Discovery}}
+*{{e|ENT|Breaking the Ice}}
+*{{e|ENT|{{ed|Civilization}}}}
+*{{e|ENT|Fortunate Son}}
+*{{e|ENT|Cold Front}}
+*{{e|ENT|Silent Enemy}}
+*{{e|ENT|Dear Doctor}}
+*{{e|ENT|Sleeping Dogs}}
+*{{e|ENT|Shadows of P'Jem}}
+*{{e|ENT|Shuttlepod One}}
+*{{e|ENT|{{ed|Fusion}}}}
+*{{e|ENT|Rogue Planet}}
+*{{e|ENT|Acquisition}}
+*{{e|ENT|{{ed|Oasis}}}}
+2152
+*{{e|ENT|Detained}}
+*{{e|ENT|Vox Sola}}
+*{{e|ENT|Fallen Hero}}
+*{{e|ENT|Desert Crossing}}
+*{{e|ENT|Two Days and Two Nights}}
+*{{en|ENT|Shockwave}}
+*{{e|ENT|{{ed|Carbon Creek}}}}
+*{{e|ENT|{{ed|Minefield}}}}
+*{{e|ENT|Dead Stop}}
+*{{e|ENT|A Night in Sickbay}}
+*{{e|ENT|Marauders}}
+*{{e|ENT|The Seventh}}
+*{{e|ENT|The Communicator}}
+*{{n|ENT|Surak's Soul}}
+*{{e|ENT|{{ed|Singularity}}}}
+*{{e|ENT|Vanishing Point}}
+*{{e|ENT|Precious Cargo}}
+*{{e|ENT|The Catwalk}}
+*{{e|ENT|{{ed|Dawn}}}}
+*{{e|ENT|Stigma}}
+*{{e|ENT|Cease Fire}}
+*{{e|ENT|{{ed|Future Tense}}}}
+*{{e|ENT|{{ed|Canamar}}}}
+*{{e|ENT|The Crossing}}
+*{{e|ENT|Judgment}}
+2153
+*{{e|ENT|{{ed|Horizon}}}}
+*{{e|ENT|The Breach}}
+*{{e|ENT|{{ed|Cogenitor}}}}
+*{{e|ENT|{{ed|Regeneration}}}}
+*{{e|ENT|First Flight}}
+*{{n|ENT|{{nd|Daedalus}}}}
+*{{n|ENT|Daedalus's Children}}
+*{{e|ENT|{{ed|Bounty}}}}
+*{{en|ENT|The Expanse}}
+*{{e|ENT|The Xindi}}
+*{{n|ENT|Last Full Measure}}
+*{{e|ENT|{{dis1|Anomaly|ENT episode}}}}
+*{{e|ENT|{{ed|Extinction}}}}
+*{{e|ENT|{{ed|Rajiin}}}}
+*{{e|ENT|Impulse}}
+*{{e|ENT|{{ed|Exile}}}}
+*{{e|ENT|The Shipment}}
+*{{e|ENT|{{ed|Twilight}}}}
+*{{e|ENT|{{ed|North Star}}}}
+*{{e|ENT|Similitude}}
+*{{e|ENT|{{ed|Carpenter Street}}}}
+*{{e|ENT|Chosen Realm}}
+*{{e|ENT|Proving Ground}}
+*{{e|ENT|Stratagem}}
+*{{e|ENT|{{ed|Harbinger}}}}
+*{{e|ENT|{{ed|Doctor's Orders}}}}
+2154
+*{{e|ENT|Hatchery}}
+*{{e|ENT|{{ed|Azati Prime}}}}
+*{{e|ENT|Damage}}
+*{{e|ENT|The Forgotten}}
+*{{e|ENT|E²}}
+*{{e|ENT|The Council}}
+*{{e|ENT|{{ed|Countdown}}}}
+*{{e|ENT|Zero Hour}}
+*{{e|ENT|Storm Front}}
+*{{e|ENT|Home}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|{{ed|Cold Station 12}}}}
+*{{e|ENT|The Augments}}
+*{{e|ENT|The Forge}}
+*{{e|ENT|Awakening}}
+*{{e|ENT|{{ed|Kir'Shara}}}}
+*{{e|ENT|{{ed|Daedalus}}}}
+*{{e|ENT|Observer Effect}}
+*{{e|ENT|Babel One}}
+*{{e|ENT|United}}
+*{{e|ENT|The Aenar}}
+*{{e|ENT|Affliction}}
+*{{e|ENT|Divergence}}
+*{{e|ENT|Bound}}
+2155
+*{{n|ENT|Rosetta}}
+*{{e|ENT|{{ed|Demons}}}}
+*{{e|ENT|{{ed|Terra Prime}}}}
+*{{n|ENT|The Good That Men Do}}
+*{{n|ENT|{{nd|Kobayashi Maru}}}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+2156
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}}
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2157-2160
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2162
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2163
+*{{n|ENT|sub=Rise of the Federation|A Choice of Futures}}
+2164
+*{{n|ENT|sub=Rise of the Federation|Tower of Babel}}
+2165
+*{{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+*{{n|ENT|sub=Rise of the Federation|Live by the Code}}
+*{{n|ENT|sub=Rise of the Federation|Live by the Code}}
+2166
+*{{n|ENT|sub=Rise of the Federation|Live by the Code}}
+2186
+*{{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}}
+2238
+*{{n|ENT|Last Full Measure}}
+}}
+
+===External links===
+* {{memoryalpha}}
+{{DEFAULTSORT:Tucker, Charles III}}
+[[category:Humans]]
+[[Category:Humans (22nd century)]]
+[[Category:2121 births]]
+[[category:Earth Starfleet personnel]]
+[[category:Starfleet personnel]]
+[[Category:Starfleet personnel (22nd century)]]
+[[category:Starfleet engineers]]
+[[category:Starfleet lieutenants]]
+[[category:Starfleet commanders]]
+[[category:Starfleet chief engineers]]
+[[category:Enterprise (NX-01) personnel]]
+[[category:Columbia (NX-02) personnel]]
+[[category:Section 31 associates]]
+[[Category:V'Shar personnel]]
+[[Category:Time travellers]]
+[[Category:USS Pioneer (NCC-63) personnel]]
+[[Category:23rd century deaths]]

@@ -1,0 +1,105 @@
+id: source.memory-beta-malcolm-reed
+type: source
+title: 'Memory Beta: Malcolm Reed'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-malcolm-reed
+    revision_id: 920577
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Malcolm Reed
+    url: https://memory-beta.fandom.com/wiki/Malcolm_Reed
+    revision_id: 920577
+    retrieved: '2026-12-01'
+    pageid: 5373
+    timestamp: '2025-01-13T15:31:25Z'
+    categories:
+    - 2122 births
+    - Earth Starfleet personnel
+    - Enterprise (NX-01) personnel
+    - Humans
+    - Humans (22nd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Section 31 associates
+    - Starfleet Command personnel
+    - Starfleet armory officers
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet officers
+    - Starfleet personnel
+    - Starfleet personnel (22nd century)
+    - Starfleet security chiefs
+    - Starfleet security personnel
+    - Starfleet weapons personnel
+    - Time travellers
+    - USS Endeavour (NCC-06) personnel
+    - USS Pioneer (NCC-63) personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        nickname: Fish-boy
+        species: Human
+        gender: male
+        birthplace: England, Earth
+        born: 2 September 2117
+        icon1: ''
+        affiliation: United Federation of Planets
+        mother: Mary Reed
+        father: Stuart Reed
+        sibling(s): Madeline Reed (sister)
+        marital status: single
+        occupation: Starfleet officer
+        prevassign: CO, USS Pioneer
+        assign: aide-de-camp to Admiral Jonathan Archer
+        rank: captain
+        insignia: 110px|Uniform insignia image.
+        serial number: 4767M6701DK1
+    sections:
+    - Biography
+    - Early life
+    - Starfleet
+    - Early career
+    - Enterprise
+    - Pioneer
+    - Adjutant to Admiral Archer
+    - Legacy
+    - Starfleet service record
+    - Alternate versions
+    - Mirror universe
+    - Appendices
+    - Connections
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Malcolm Reed", revision 920577
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/malcolm-reed.wiki

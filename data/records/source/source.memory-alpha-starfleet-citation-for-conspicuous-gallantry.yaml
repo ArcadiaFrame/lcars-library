@@ -1,0 +1,47 @@
+id: source.memory-alpha-starfleet-citation-for-conspicuous-gallantry
+type: source
+title: 'Memory Alpha: Starfleet Citation for Conspicuous Gallantry'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-starfleet-citation-for-conspicuous-gallantry
+    revision_id: 3499448
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Starfleet Citation for Conspicuous Gallantry
+    url: https://memory-alpha.fandom.com/wiki/Starfleet_Citation_for_Conspicuous_Gallantry
+    revision_id: 3499448
+    retrieved: '2026-12-01'
+    pageid: 177892
+    timestamp: '2026-08-05T00:03:27Z'
+    categories:
+    - Awards
+    redirects_from:
+    - Citation for Conspicuous Gallandry
+    - Citation of Conspicuous Gallandry
+    sections:
+    - Holodeck Simulation – Captain Riker
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Starfleet Citation for Conspicuous Gallantry", revision
+      3499448
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/starfleet-citation-for-conspicuous-gallantry.wiki

@@ -1,0 +1,32 @@
+id: planet.delta-vega
+type: planet
+title: Delta Vega
+aliases:
+- Delta Vega (disambiguation)
+- Delta Vega (planet)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-delta-vega
+    revision_id: 3364109
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Near the Galactic barrier; Delta Vega sector; Alpha Quadrant
+  class: M
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Delta Vega: Habitable (as of 2265).'
+  tags:
+    sources:
+    - source: source.memory-alpha-delta-vega
+      revision_id: 3364109
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-delta-vega, import.memory-beta-delta-vega (Arcadia
+  approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory
+  says otherwise (Arcadia, Dec 1).

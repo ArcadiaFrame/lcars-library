@@ -1,0 +1,432 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet", revision 3526906. https://memory-alpha.fandom.com/wiki/Starfleet?oldid=3526906
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar organization
+|image=        Starfleet Command signage logo, 3190.svg
+|caption=      Emblem of Starfleet, 3190
+|format=
+|founded=c.    [[2130s]]
+|dissolved=
+|headquarters= [[Federation Headquarters]] {{small|(3089&ndash;)}}
+|location=     [[Milky Way Galaxy]]
+|affiliation=  {{Federation}}
+|founder=      [[United Earth]]
+|members=      [[Starfleet personnel]]
+|mission=      Exploration and defense
+|status=       Active {{small|''([[33rd century]], [[prime reality]])''}}<br>Active
+|datestatus=   2379{{bracket right}}, {{bracket left}}Narada incursion reality{{!}}''Narada'' incursion reality
+|image2=       Starfleet Command insignia (alternate reality).svg
+|caption2=     Seal of Starfleet in the alternate reality
+|format2=
+}}
+{{mirror disambiguation|Imperial Starfleet}}
+{{aquote|The first duty of every Starfleet officer is to the truth. Whether it's scientific truth, or historical truth, or personal truth. It is the guiding principle upon which Starfleet is based.|[[Captain]] [[Jean-Luc Picard]]|2368|The First Duty}}
+
+'''Starfleet''' or '''Star Fleet''' <!-- There's a space between the words on the air tram in TMP --> was the [[deep space]] [[Exploration|exploratory]] and [[Military|defense]] service maintained by the {{Federation}}. Its principal functions included the advancement of Federation [[knowledge]] about the [[Milky Way Galaxy|galaxy]] and its [[inhabitant]]s, and knowledge of all [[Field of study|areas of study]], both [[science|scientific]] and non-scientific. Starfleet's ancillary duties included the defense of the Federation and the facilitation of Federation [[diplomacy]].
+
+[[Starfleet personnel]] were frequently brought into contact with [[culture]]s and [[sentient]] [[species]] whose [[existence]]s were unknown to the Federation. Starfleet [[officer]]s therefore acted as official [[representative]]s of the Federation in these cases. Starfleet [[vessel]]s were also frequently used to ferry [[ambassador]]s on diplomatic [[mission]]s. ({{TNG|The Last Outpost|Conspiracy}}; {{VOY|Innocence|The Void}}; {{TOS|Journey to Babel}}; {{film|11}})
+
+== History ==
+=== United Earth ===
+<!-- This section is the target of the redirect page [[United Earth Starfleet]]. If you change the section header, please edit the redirect so it continues to point to the correct section -->
+[[File:Starfleet Command logo, 22nd century.svg|160px|right]]
+Starfleet was established by the original [[Starfleet Charter]] in or around the [[2130s]] as an [[Earth]]-based [[space exploration]] organization. ({{ENT|Vox Sola|Horizon|Twilight}}) The highest authority within Starfleet was [[Starfleet Command]], located at [[Starfleet Headquarters]] in the city of [[San Francisco]], Earth. ({{ENT|Broken Bow|Terra Prime|Shockwave|Shockwave, Part II}}) Starfleet Command had authority to administer projects and [[mission]]s, issue [[order]]s to [[Starfleet officers]] and [[vessel]]s, restrict access to certain facilities, and approve [[security protocol]]s. Certain [[flag officer]]s, such as [[Maxwell Forrest]], reported directly to Starfleet Command. ({{ENT|Singularity|The Catwalk|First Flight|Cold Station 12}}){{clear}}
+
+{{bginfo|[[File:Starfleet Command UESPA insignia, 2155.svg|thumb|Starfleet Command/UESPA logo]]The [[United Earth Space Probe Agency]] (UESPA) is referenced on the Starfleet Command seal seen in {{ENT|Demons}}, implying that Starfleet was a division of UESPA or vice versa. The exact nature of the relationship between UESPA and Starfleet was never clearly established.|It is unclear exactly when Starfleet was established. [[Jonathan Archer]] considered joining the [[Earth Cargo Service]] a few years before Starfleet was chartered, and [[2134]] was his senior year in college. ({{ENT|Vox Sola|Horizon}}) Starfleet must have existed in [[2136]], as [[Margaret Mullin]] turned down Archer's proposal of marriage, not wanting to become a "Starfleet [[widow]]." ({{ENT|Twilight}}) The series bible for {{s|ENT}} referred to the organization as having been in existence for "less than twenty years" by [[2151]]. [[Brannon Braga]] once said of Starfleet, "''It's only been around for a decade or more [as of 2151].''" (''{{dis|Broken Bow|novel}}'', paperback ed., p. 250){{clear}}}}
+
+[[File:United Earth Starfleet flag.svg|thumb|United Earth Starfleet Flag ([[22nd century]])]]
+In as little as a decade after its original founding, Starfleet had expanded considerably, dividing itself into three major branches commonly known as Command, Engineering-Security, and Science-Medical. In the 2140s, Starfleet adopted a [[Starfleet uniform (2140s-early 2160s)|uniform color scheme]] of gold, red, and blue which would remain relatively unchanged until the [[2270s]] ({{ENT|Broken Bow}}; {{film|1}}). By the same time, Starfleet had formed several major offices such as [[Starfleet Command]], [[Starfleet Medical]], and [[Starfleet Corps of Engineers|Starfleet Engineering]]. ({{ENT|First Flight}})
+
+The [[Starfleet Training Command]] was founded in the early 2140s to standardize the training of Starfleet personnel as well as screen and train candidates for commissioning as Starfleet officers. What few spaceships Starfleet had in the 2140s and 50s answered directly to [[Starfleet Operations]]. By the 2150s, Starfleet had also formed its own information-gathering service, known as [[Starfleet Intelligence]]. ({{ENT|Observer Effect|Demons|Cold Front}})
+
+One of Starfleet's earliest major projects was the [[NX Project]] (an offshoot from the [[Warp Five program]]), which aimed to develop a viable and fast interstellar [[engine]] that would allow Earth ships to cross vast distances in a reasonably short amount of time. Despite some allegations of [[Vulcan]] interference (or simply lack of assistance), Earth was eventually able to perfect the [[warp five engine]], with {{NX|01}}, the first Starfleet vessel to carry the engine, launched in [[2151]]. Under the [[Commanding officer|command]] of [[Captain]] Jonathan Archer, ''Enterprise'' played a large part in the establishment of Earth as an interstellar power, negotiating [[Treaty|treaties]] between the Vulcans and [[Andorian]]s in [[2152]]; saving the [[Milky Way Galaxy|galaxy]] from the [[Sphere-Builder]]s and the [[Xindi]] in [[2154]]; uncovering the lost teachings of [[Surak]] on {{dis|Vulcan|planet}} and preventing a Vulcan [[invasion]] of [[Andoria]] later in 2154; helping to instigate a [[cultural]] and [[Politics|political]] [[coup d'état]] against [[Administrator]] [[V'Las]], the [[dictator]]ial Vulcan [[head of state]]; and facilitating [[peace talks]] between the Andorians and [[Tellarite]]s following a series of [[attack]]s on both [[race]]s in late 2154. Throughout its tenure, ''Enterprise'' made [[first contact]] with over thirty [[species]]. ({{ENT|Broken Bow|Cease Fire|Zero Hour|The Forge|Awakening}}, et al.)
+
+Following the [[Xindi incident]], Earth experienced a brief period of [[xenophobia]], during which not all [[Human]]s supported Starfleet's objectives and policies. In one incident encountered by the crew of ''Enterprise'', they were informed by one Human [[civilian]] that "''You Starfleet people are the real [[problem]]. You fly all around [[space]] telling every species you meet where to find Earth. Did it ever occur to you that might not be the smartest thing to do?''" ({{ENT|Home}})
+
+Some Starfleet personnel worked in conjunction with the [[United Earth Diplomatic Corps]]. ({{ENT|The Forge}})
+
+For a time, beginning in [[2153]], some Starfleet vessels began carrying detachments of [[MACO]]s, an Earth [[military]] service. This practice was a reaction to the devastating Xindi attack on Earth and the dangers encountered during the resulting mission into the [[Delphic Expanse]]. The decision to carry these units was left up to individual starship captains and was not a formal policy of Starfleet Command at the time. In 2154, [[Jonathan Archer]] advised the captain of {{NX|02}}, [[Erika Hernandez]], to ask for a [[squad]] of MACOs. ''Enterprise'' had MACO {{dis|unit|military}}s assigned to its mission as late as [[2161]]. ({{ENT|The Expanse|Home|These Are The Voyages...}})
+
+Article 14, Section 31, of the original Starfleet Charter made allowances for certain rules to be bent during times of extraordinary threat. This clause was the seed for the rogue organization known as [[Section 31]]. ({{ENT|Affliction|Divergence}}; {{DS9|Inquisition}})
+
+{{bginfo|In "Inquisition", [[Luther Sloan]] describes Section 31 as being part of the "original" Starfleet Charter, implying the existence of multiple charters. This is consistent with the speculative notion that the United Earth Starfleet was eventually re-chartered as the Federation Starfleet, also supported by a [[:File:Historical archive, Starfleet (production resource).jpg|historical archive]] visible in {{ENT|In A Mirror, Darkly, Part II}}. In {{DS9|Tacking Into the Wind}}, [[Julian Bashir]] says that Section 31 had managed to stay hidden for "over three hundred years." Therefore, the United Earth Starfleet should have been chartered before [[2075]]. This seems to contradict the [[2130s]] time frame established by ''Enterprise'' for Starfleet's founding. ({{ENT|Vox Sola|Horizon|Twilight}}) Ronald D. Moore, who wrote the DS9 episode, states the three hundred years figure was a mistake on his part. {{AOLchat|Ronald D. Moore|ron130|1999}}|The Latin phrase on the pre-Federation Starfleet seal is "'''''Ad Astra Per Aspera'''''" (which translates roughly as "to the stars through hardships"). It is a modified version of the [[NASA]] motto "'''''Per Aspera Ad Astra'''''" ("through hardships to the stars"). It is also the current-day state motto of Kansas. It may also be related to the RAF motto "''''Per Ardua Ad Astra''''" ("through adversity to the stars").}}
+
+Starfleet built its first [[starbase]], [[Starbase 1]], around [[seed pod]]s containing forests and other natural environments which had been sent into space to preserve them during [[World War III]] and were now too large to bring home. ({{SNW|Strange New Worlds}})
+
+=== Federation ===
+[[File:Starfleet Command insignia, 2256.svg|thumb|2250s logo]]
+[[File:Starfleet Command insignia, 2261.svg|thumb|2261 logo]]
+[[File:Starfleet Command logo, 2372.svg|thumb|2370s logo]]
+[[File:Starfleet Command insignia, 2390s.png|thumb|2390s logo]]
+[[File:Starfleet Command insignia, 2400.svg|thumb|2400s logo]]
+{{pna-incomplete}}
+With the formation of the {{Federation}} in 2161, Starfleet, MACO, and the deep space and defensive services of the other member worlds were folded together under the authority of the Federation. ({{DS9|Inquisition}}; {{ENT|Detained|Divergence}}; {{film|13}}) That same year, Starfleet was given a charter "''to boldly go where no man has gone before.''" ({{ENT|In A Mirror, Darkly, Part II}}, [[:File:Historical archive, Starfleet (production resource).jpg|computer readout]])
+
+{{bginfo|This seems to be adapted from a similar phrase spoken by [[Zefram Cochrane]] in [[2119]]. ({{ENT|Broken Bow}})}}
+
+Until as late as the [[2290s]], some Starfleet operations fell at least partly under the jurisdiction of UESPA. By the mid-[[24th century]], however, Starfleet operations were regulated solely by Starfleet Command, answering to the [[Federation President]] and the [[Federation Council]]. ({{TOS|Charlie X|Tomorrow is Yesterday}}; {{film|4}}; et al.)
+
+{{bginfo|UESPA was mentioned early in {{s|TOS}} before producers finally settled upon "Starfleet" and the Federation as the ''Enterprise'' crew's operating authorities. It was found in background details in {{s|ENT}} and on the [[dedication plaque]] of the {{USS|Enterprise|NCC-1701-B|-B}} in {{film|7}}.}}
+
+By [[2384]], Starfleet was stretched extremely thin by the [[Romulan]] evacuation, the damaged fleets from the [[living construct]] attack, and [[A500]] androids barely keeping member worlds going. ({{PRO|Ascension, Part I}})
+
+Starfleet was infiltrated by members of a [[Romulan]] secret cabal within the [[Tal Shiar]] known as the [[Zhat Vash]]. Under the command of [[Commodore]] [[Oh]], the [[Attack on Mars]] took place in 2385, which led to the total [[ban on synthetics|ban on synths and all forms of artificial life]] enacted by the Federation Council. ({{PIC|Maps and Legends|The End is the Beginning}}) In addition, Starfleet pulled out of the Romulan evacuation and ceased all exploration in favor of planetary defense. [[Starfleet Academy]] was also closed for the foreseeable future, ({{PRO|Ouroboros, Part II}}) although it would eventually reopen by [[2401]]. ({{PIC|The Star Gazer}})
+
+Five years later, Oh issued a [[black flag directive]] to Captain [[Alonzo Vandermeer]] of the {{USS|Ibn Majid}}, which led to the deaths of the [[Coppelius android]]s [[Beautiful Flower]] and [[Jana]]. The ban on synthetics was eventually repealed after the truth about the attack was revealed. ({{PIC|Maps and Legends|The End is the Beginning|Broken Pieces|Et in Arcadia Ego, Part 2}})
+
+Following [[The Burn]], the United Federation of Planets was reduced to 38 member worlds by [[3189]], from a maximum of 350 member worlds, but several Starfleet vessels and facilities were still in use. One such installation was a Federation [[Sahil's relay station|relay station]], administered for forty years by a non-commissioned Federation [[Liaison officer]] named [[Aditya Sahil]]. Sahil eventually encountered [[Michael Burnham]] and was commissioned as [[acting communications chief]] to aid Burnham's search for the {{USS|Discovery}} and the remnants of the Federation. ({{DIS|That Hope Is You, Part 1}})
+
+After the revelation of the truth behind the Burn, member worlds started rejoining the Federation, including {{dis|Trill|planet}}, ({{DIS|That Hope Is You, Part 2}}) [[Ni'Var]], ({{DIS|All Is Possible}}) and [[Earth]] with Starfleet's defense of Earth when it was threatened by the [[Dark Matter Anomaly]] playing a role in the planet's decision to return. ({{DIS|Coming Home}}) [[Starfleet Academy]] was reopened for the first time since the Burn and the Federation began experimenting with a new [[pathway drive]] which eventually started replacing warp drive on Starfleet ships. ({{DIS|Kobayashi Maru|Red Directive|Lagrange Point|Life, Itself}})
+
+By the [[33rd century]], Starfleet had rebuilt itself completely and was thriving once more. ({{DIS|Life, Itself}})
+
+== Representative species ==
+[[File:Enterprise rec deck crew.jpg|thumb|Many Starfleet members of various species]]Starfleet has historically been a multiracial organization, integrating personnel from diverse species and cultures. This approach was a foundational principle even before Starfleet's incorporation into the [[United Federation of Planets]]. ({{ENT|Broken Bow}} et al.; {{PIC|Võx}})
+
+While originally operating under the authority of [[United Earth]], and later the Federation, Starfleet service was never limited to [[Humans]] or Federation citizens. Individuals from non-member worlds could enlist, though their admission typically required a recommendation from a command-level Starfleet officer. ({{DS9|Heart of Stone}}; {{ST|The Brightest Star}}; {{DIS|The Sound of Thunder|An Obol for Charon}})
+
+Throughout its history, Starfleet has even included individuals from former adversaries among its ranks, including [[Klingon]]s, [[Romulans]], or liberated [[Borg]] drones. ({{DS9|The Way of the Warrior}}; {{TNG|The Drumhead}}; {{PIC|Stardust City Rag}})
+
+:'''See also:''' [[Starfleet species|List of Starfleet species]]
+
+== Organization ==
+[[File:Starfleet chain of command, suspected Changeling infiltration.jpg|thumb|Overview of command structure]]
+The [[president of the United Federation of Planets]] was the supreme authority of all Federation forces, including Starfleet. ({{DS9|Homefront|Paradise Lost|Extreme Measures}}, {{film|6}})
+
+In addition, the [[Federation Council]], the Federation's legislature, had much sway over Starfleet's budget and operations. ({{TNG|Force of Nature|The Defector}})
+
+=== Commander in chief ===
+The [[commander in chief]] (abbreviated C-in-C or CNC) was the head and senior-most [[officer]] of Starfleet. The CNC was responsible for directing the organization's day-to-day operations, overseeing Starfleet Command, and granting [[Officer#Commission|commissions]] to officers. The commander in chief directly reported to the [[President of the United Federation of Planets|Federation president]]. ({{film|6}})
+
+{|class="grey"
+!width="100"|Portrait!!Commander in Chief!!Tenure!!Reference
+|-style="text-align:center;"
+|||{{small|[[Fleet Admiral]]}}<br>'''{{dis|Gene Roddenberry|23rd century}}'''||{{abbr|circa|ca.}} [[2240s]]&ndash;{{abbr|circa|ca.}} [[2293]]||{{DIS|The Vulcan Hello}}
+|-style="text-align:center;"
+|[[File:Bill (Admiral).jpg|100px]]||{{small|[[Fleet Admiral]]}}<br>'''{{dis|Bill|Admiral}}'''||[[2293]]||{{film|6}}
+|-style="text-align:center;"
+|[[File:Shanthi.jpg|100px]]||{{small|[[Fleet Admiral]]}}<br>'''[[Taela Shanthi]]'''||[[2368]]||{{TNG|Redemption II}}
+|-style="text-align:center;"
+|[[File:Jaresh-Inyo.jpg|100px]]||{{small|[[President of the United Federation of Planets|President]]}}<br>'''[[Jaresh-Inyo]]'''||[[2370]]||{{DS9|Paradise Lost}}
+|-style="text-align:center;"
+|[[File:Kirsten Clancy.jpg|100px]]||{{small|[[Fleet Admiral]]}}<br>'''[[Kirsten Clancy]]'''||[[2399]]||{{PIC|Maps and Legends}}
+|-style="text-align:center;"
+|[[File:Charles Vance.jpg|100px]]||{{small|[[Fleet Admiral]]}}<br>'''[[Charles Vance]]'''||[[3189]]||{{DIS|Die Trying}}
+|}
+
+=== Starfleet Command ===
+The [[Starfleet Command]] was the senior leadership of Starfleet. Starfleet Command assigned missions to officers and supervised the sector commands as well as other constituent services of Starfleet such as [[Starfleet Academy]]. Noticeable positions included the [[Commander, Starfleet]], the commanding officer of Starfleet Command (such as [[Robert L. Comsol]]), the [[chief of staff]] and the [[chief of Starfleet Operations]]. ({{film|3}}; {{TOS|The Menagerie, Part I}}; {{film|4}}; {{film|5}})
+
+{{bginfo|It is unclear precisely what exact functions these positions involved. Nor is it known, precisely, how they related to each other in terms of command authority.}}
+
+=== Sector commands ===
+The sector commands oversaw Starfleet operations within sectors of Federation space. There were at least 23 sector commands. [[Sector commander]]s reported to Starfleet Command, and commanding officers of service vessels operating within these sectors reported to them. Starbases and outposts located in the sector likewise fell under the purview of the sector command. ({{TNG|Power Play|The Measure Of A Man}}, {{DS9|Whispers}})
+
+=== Operational forces ===
+The operational forces were the main component of Starfleet. They primarily consisted of exploratory and military [[spacecraft]]. The [[starship]]s of Starfleet comprised [[enlisted|enlisted personnel]], charged with executing orders, and [[officer|commissioned officers]], charged with issuing orders (although enlisted officers in supervisory positions and commissioned officers in non-supervisory positions also existed). [[Flag officer]]s usually did not command individual starships. Starfleet vessels were led by a [[commanding officer]] (CO) or a [[first officer]] (XO) if the CO was unavailable.
+
+While Starfleet often operated ships individually on solo missions, ships were also organized into larger [[fleet]]s, most often during times of [[war]]. Fleets usually consisted of several hundred ships and were typically commanded by a [[vice admiral]], although it appears to have been standard form to refer to a vice admiral in command of a fleet as a "[[fleet admiral]]", regardless of their actual rank. ({{TNG|Redemption II|Chain Of Command, Part I}})
+
+{{Bginfo|Vice admirals who have been referred to as "fleet admiral", apparently through virtue of their position, include admirals [[Alynna Nechayev]] and [[Shanthi]].}}
+
+Sub-units within fleets, such as [[attack wing]]s, were often commanded by an admiral or a senior [[captain]]. Captain {{dis|Bennet|Captain}} was one such junior officer to command a tactical wing, commanding the [[Seventh Tactical Wing]] after being promoted to the position by Admiral [[William Ross]]. It was standard practice for a tactical wing commander to be assigned an [[adjutant]]. ({{DS9|Behind the Lines|Favor the Bold}})
+
+=== Starfleet Academy ===
+[[File:Starfleet Academy logo variant, 2372.svg|thumb|Starfleet Academy seal]]
+[[Starfleet Academy]] was an institution maintained for the training of its officers. Prospective officers received extensive training at this facility for four years, some serving aboard starships near the end of their education. Undergraduates attending the facility were called [[cadet]]s and were also known as [[Midshipman|midshipmen]] for a time in the [[23rd century]]. Successful graduates were commissioned as Federation Starfleet officers. ({{TOS|Court Martial}}; {{TNG|Tapestry}}; {{DIS|Will You Take My Hand?}}; {{SNW|Strange New Worlds}})
+
+=== Branches and agencies ===
+There were a number of branches and agencies that made up the organizational substructure of Starfleet Command in the administration of the service.
+
+* [[Judge Advocate General]]
+* [[Office of the Inspector General]]
+* [[Spaceframe Development]]
+* [[Starfleet Administration]]
+* [[Starfleet Advanced Technologies]]
+* [[Starfleet Bureau of Information]]
+* [[Starfleet Cartography]]
+* [[Starfleet Corps of Engineers]]
+* [[Starfleet Diplomatic Corps]]
+* [[Exploratory Division]]
+* [[Starfleet Intelligence]]
+** [[Department of Internal Affairs]]
+* [[Starfleet Materiel Supply Command]]
+* [[Starfleet Medical]]
+** [[Division 14]]
+** [[Starfleet Medical Academy]]
+* [[Starfleet Mission Operations]]
+* [[Starfleet Operational Support Services]]
+* [[Starfleet Operations]]
+** [[Administrative Operations]]
+* [[Starfleet Orbital Operations]]
+* [[Starfleet Research]]
+* [[Starfleet Shipyards Operations]]
+* [[Starfleet Science]]
+* [[Starfleet Security]]
+* [[Stellar Imaging Division]]
+* [[Starfleet Tactical]]
+
+== Personnel ==
+Starfleet personnel were organized, using a [[Starfleet ranks|naval-derived rank structure]], into a [[chain of command]]. ({{TNG|A Matter Of Honor}}, etc.) Personnel were in either of two groups: [[enlisted|enlisted personnel]] and [[officer]]s. ({{TNG|Family}}, etc)
+
+Some personnel formally committed to the service by taking the [[Starfleet oath]].
+
+Starfleet had minimum medical requirements for service which could be detected by a [[medscan]]. ({{PIC|Maps and Legends}})
+
+=== Officers ===
+In the 22nd century, Starfleet was a civilian organization acting as a successor to various Earth-based space agencies such as NASA, the [[International Space Agency]], and others. Its primary function was scientific development and exploration of space.
+
+Starfleet officers functioned as commanders and directors of the service's operations at all levels. The most senior officers ranks were known as [[flag officer]] ranks. Officers holding these ranks functioned at the highest levels of command in the service. Flag officer ranks, in descending order of the chain of command, were as follows:
+
+* [[Fleet admiral]]
+* [[Admiral]]
+* [[Vice admiral]]
+* [[Rear admiral]]
+* [[Commodore]]
+
+Sector commanders, the superintendent of Starfleet Academy, the Commander of Starfleet, the Starfleet chief of staff and chief of Starfleet Operations, and the commander in chief, were all flag officers. ({{film|3}}; {{film|4}}; {{film|5}}; {{TNG|Ménage à Troi|The First Duty}})
+
+Below flag officer ranks were other officer ranks. Officers holding these ranks usually served in field command positions, such as [[commanding officer]]s and [[senior staff]] on the service's vessels. These ranks, in descending order of the chain of command, were as follows:
+
+* [[Captain]]
+* [[Commander]]
+* [[Lieutenant commander]]
+* [[Lieutenant]]
+* [[Lieutenant junior grade]]
+* [[Ensign]]
+
+Graduates of Starfleet Academy were commissioned to the rank of ensign, the most junior officer rank, and were promoted to higher ranks throughout their time in the service. Physicians who graduated from [[Starfleet Medical Academy]] in the 24th century were commissioned to the rank of lieutenant junior grade. ({{DS9|Emissary}}, etc.)
+
+=== Enlisted personnel ===
+These personnel functioned under the command of the officers, usually serving aboard Starfleet vessels or other facilities. Instead of officers' training, enlisted personnel received basic training for whatever position they served in. ({{VOY|Good Shepherd}}, et al.) A known school for training enlisted personnel was the [[Starfleet Technical Services Academy]] on [[Mars]]. ({{LD|Reflections}}) The most junior enlisted rank was that of [[crewman]]. The service's enlisted rank structure, in descending order of the chain of command, was as follows:
+
+* [[Master chief petty officer]]
+* [[Senior chief petty officer]]
+* [[Chief petty officer]]
+* [[Petty officer]]
+** 1st class
+** 2nd class
+** 3rd class
+* [[Crewman]]
+
+The enlisted ranks above that of crewmen were not commissioned officer ranks. To distinguish them from commissioned officer ranks, the term '[[non-commissioned officer]]' was used. It was also common to refer to any enlisted Starfleet member in the generic title of "Crewman", while also substituting the terms "Specialist" and "Technician" when mentioning the said crewman in a [[Captain's log|log entry]]. ({{TOS|Space Seed}})
+
+All enlisted personnel were subordinate to commissioned officers in the chain of command, however, senior enlisted personnel were occasionally assigned junior officers as specialists and technicians. ({{TNG|Clues}})
+
+It was also possible for an enlisted Starfleet member to be appointed as a department head, in which case they were designated the same authority as a fully commissioned officer, including staffs of both officers and enlisted under their command. ({{TNG|The Wounded|Redemption II}}, {{DS9|Emissary|The Ship}})
+
+In addition to their actual ranks, Starfleet enlisted personnel also held titles known as "rates" which were used to describe an occupational specialty. Some rates in use during the [[23rd century]] were the rates of [[Yeoman]] and [[Engineer's mate]]. It was also possible for an enlisted crewman to hold a grade or class, such as [[John B. Watkins]], who was an [[Engineer|Engineer, Grade 4]], as well as [[Tina Lawton]], who was a Yeoman, 3rd Class. The use of rates continued into the [[24th century]], with [[Tal Celes]] holding the rating of [[Sensor analyst]], Grade 3 while serving onboard the {{USS|Voyager}}. ({{TOS|Charlie X|A Taste of Armageddon|That Which Survives}}, {{VOY|Good Shepherd}})
+
+{{bginfo|The use of Starfleet rates was confined mainly to ''Star Trek: The Original Series'', with "Yeoman" by far being the most commonly mentioned rate throughout the series. By the time of ''Star Trek: The Next Generation'', little mention is made of enlisted rates, although through the development of the [[Miles O'Brien]] character, who was an expert in transporter technology, it is clear Starfleet still specialized enlisted personnel within certain career fields.}}
+
+=== Career progression ===
+Career advancement within Starfleet was very much up to the individual Starfleet member, based on their own personal motivations, career plans, and future goals. Although there were certain promotions and assignments, such as that of [[Commanding officer|starship commander]], which were considered highly prestigious and competitive, in most cases a Starfleet member advanced through their career by requesting certain assignments in their particular field of interest. In the case of [[starship]] duty, a Starfleet member would "sign on" to a particular starship, with some ships having long waiting lists for those wishing to serve. ({{TOS|Space Seed}}, {{TNG|Ensign Ro}})
+
+Starfleet members who committed serious errors or infractions while on duty could be reprimanded, and oftentimes this would prevent advancement into higher postings or promotion to senior ranks. Such was the case of [[Lieutenant Commander]] [[Benjamin Finney]], who was sent to the bottom of the [[promotion list]] after leaving a circuit open to an [[atomic matter pile]]. ({{TOS|Court Martial}})
+
+Officers could also refuse promotion, as was often the case of starship captains, as well as department level [[commander]]s onboard larger vessels, who felt that promotion to higher rank, or transfer to a lesser-known ship, would be less beneficial to their careers. [[William T. Riker]], who eventually served as captain of the {{USS|Titan|NCC-80102}}, had turned down three previous promotion offers to captain smaller vessels. ({{TNG|The Arsenal of Freedom|The Icarus Factor|The Best of Both Worlds}})
+
+In the [[23rd century]], a procedure existed that if a Starfleet Admiral took command of a single starship, they would revert to the rank of Captain, displacing the current Captain who then reverted to the rank of Commander. By [[2285]], this practice appears to have no longer been in place, given that when [[Admiral]] [[James T. Kirk]] assumed command of the {{USS|Enterprise|NCC-1701}}, he continued to be addressed as an Admiral and wear a flag officer's uniform, this having not been the case when he similarly had assumed command of the same ship in the [[2270s]]. ({{film|1}}, {{film|2}})
+
+By the 24th century, Starfleet allowed some career fields to "set their own pace" and if an officer wished, they could remain in a lower rank and position for decades. [[Jean-Luc Picard]] witnessed this in an alternate timeline where, with no career goal, he had remained a [[lieutenant junior grade]] and [[assistant astrophysics officer]] apparently for over forty years. Starfleet enlisted positions could also be used by civilians wishing to gain practical space experience, without any thought of promotion or advancement, such as in the case of [[Crewman]] [[Mortimer Harren]]. ({{TNG|Tapestry}}, {{VOY|Good Shepherd}})
+
+Promotions of junior officers onboard starships were often based on the availability of open positions, such as that of duty [[operations officer]], which allowed a qualified [[ensign]] to assume the rank of lieutenant. On some starships, lieutenants so promoted were permitted to have their own quarters. ({{TNG|Lower Decks}})
+
+=== Uniforms ===
+In the 22nd century, the same basic [[Starfleet uniform (2140s-early 2160s)|uniform]] was worn by all Starfleet officers, with differences in insignia and color-coded elements designed to distinguish [[rank]] and departmental function. Starfleet departments included [[Starfleet Operations]] and [[Starfleet Security]]. ({{ENT|Broken Bow}})
+
+Starfleet personnel wore distinctive [[Starfleet uniform|uniforms]] while on duty. These uniforms generally displayed the department color of the department/division the enlisted person or officer served in, and also the rank insignia.
+
+Wearing a Starfleet uniform when not actually a member of Starfleet would put one at risk of being charged with [[impersonating a Starfleet officer]]. ({{DS9|Chrysalis}})
+
+== Bases and installations ==
+Aside from its headquarters, located on Earth, the Federation's capital world, Starfleet also maintained installations throughout Federation territory.
+
+=== Starbases ===
+[[File:Starbase 375 task force-2.jpg|thumb|[[Starbase 375]]]]
+[[Starbase]]s were facilities set aside for resupply of the service's vessels and the relaxation of vessel crews, were maintained in all sectors of Federation space. In addition, the service also maintained facilities beyond Federation territory. The most well-known of these is [[Deep Space 9]], in the [[Alpha Quadrant]]. ({{s|DS9}})
+
+By [[2385]], there were major starbases in the Alpha, [[Beta Quadrant|Beta]], and [[Gamma Quadrant]]s. ({{PRO|Ouroboros, Part I}})
+{{clear}}
+
+=== Shipyards ===
+[[File:Utopia Planitia Fleet Yards.jpg|thumb|The Utopia Planitia Fleet Yards]]
+The service also maintained a number of [[Federation shipyards|shipyards]] at which it constructed its vessels and designed and tested new vessels and vessel types. Among the most famous of these shipyards were:
+
+* The [[Utopia Planitia Fleet Yards]], located in orbit around [[Mars]]
+* The [[San Francisco Fleet Yards]], located in orbit around Earth
+* The [[Beta Antares Ship Yards]], located in the [[Antares sector]]
+
+({{TNG|Parallels|Eye of the Beholder|Night Terrors|The Wounded}}; {{film|1}}; {{VOY|Message in a Bottle}})
+
+=== Training facilities ===
+[[File:Relva VII surface.jpg|thumb|Relva VII testing facility]]
+Apart from Starfleet Academy, the service also maintained several training facilities for both officers and enlisted personnel. These included a number of Academy annexes, located in different systems. Known annexes were [[Starfleet Academy (Beta Aquilae II)]], [[Starfleet Academy (Beta Ursae Minor II)]], and [[Starfleet Academy (Psi Upsilon III)]]. ({{TNG|Eye of the Beholder}})
+
+The service also maintained at least one testing facility to evaluate prospective Starfleet Academy undergraduates for admission into the academy. This facility was located on the planet [[Relva VII]]. ({{TNG|Coming of Age}})
+
+Starfleet Academy also had a training program for enlisted personnel. ({{TNG|The Drumhead}}; {{DS9|Trials and Tribble-ations}})
+
+In addition, at least one other such facility was located on [[Mars]], known as the [[Starfleet Technical Services Academy]]. ({{TNG|Eye of the Beholder}})
+
+== Vessels ==
+=== Starships ===
+[[File:Federation fleet prepares to engage Dominion fleet.jpg|thumb|left|A task force of Starfleet starships prepares for battle]]
+The backbone of the operation of Starfleet was its fleet of [[starship]]s. These [[warp-capable]] vessels helped to carry out the service's mandates: exploration, the defense of the [[United Federation of Planets|Federation]], and support of the Federation's worlds, colonies and outposts. A large range of [[starship classes]] existed. Some were multi-purpose and others were designed for a specific use. ({{DS9|The Search, Part I}}; {{VOY|Caretaker|Equinox}}; {{LD|An Embarrassment Of Dooplers}}; {{PIC|The Next Generation}}; {{PRO|Ouroboros, Part II}})
+
+Throughout its history, Starfleet vessels usually operated independently, and it was common for a single ship to be the only one in range of an unfolding crisis - whether near the [[Federation]] core or on its frontier. Reinforcements could often be days or weeks away, even at high warp speeds. ({{TNG|The Best of Both Worlds}}; {{film|1}}; {{Film|7}}; {{film|10}}; {{PIC|Disengage}})
+
+In large-scale conflicts or as a response to an impending threat, Starfleet would, however, often organize its ships in battle groups, task forces and entire fleets. ([[Star Trek: Deep Space Nine|DS9]]: {{e|Favor the Bold}}, {{e|Sacrifice of Angels}}, et al.; {{VOY|Endgame}}; {{DIS|The Vulcan Hello}}; {{PRO|Supernova, Part 1|Supernova, Part 2}}; {{PIC|Et in Arcadia Ego, Part 2|The Star Gazer}}; {{Film|8|10}}; {{Film|10}})
+
+=== Fleet composition ===
+==== Starship classes ====
+[[File:USS Enterprise-D, TNG Season 3-7.jpg|thumb|''Galaxy''-class]]Starfleet usually operated starships that shared a design with other vessels. Such groups were known as a [[ship class]]. A class often included a dozen or more starships built to exact or very similar standards. ({{LD|The Stars At Night}}; {{PIC|The Last Generation}}) Usually a ship class was named after a [[prototype]] vessel. ({{DS9|The Search, Part I}}; {{PRO|Ouroboros, Part II}}; {{Film|3}})
+
+Starfleet ship classes often represented significant technological advancements at the time of their introduction. ({{ENT|Broken Bow}}; {{DIS|Context Is for Kings}}; {{DS9|The Search, Part I}}; {{VOY|Caretaker}}; {{PIC|The Star Gazer}}) Many ship classes were thus representative of a specific era in Starfleet's history, such as the {{Class|NX}} for the mid-[[22nd century|22nd]] century or the {{Class|Walker}} for the early [[23rd century]]. ({{ENT|Broken Bow|These Are The Voyages...}}; {{SNW|Those Old Scientists}}; {{DIS|The Vulcan Hello|Battle at the Binary Stars}}) Some classes, however, were in use for several decades or even over a century, such as the ''[[Oberth class|Oberth]]''-, ''[[Miranda class|Miranda]]''-, ''[[Excelsior class|Excelsior]]''- and {{Class|Magee}}. ({{DIS|Battle at the Binary Stars}}; {{DS9|Favor the Bold}} et al.; {{ST|Children of Mars}}; {{Film|2}}; {{Film|3}})
+
+Starfleet occasionally [[refit]]ted older ships with new technologies. These changes could be limited to internal components, but often refits also altered the visual appearance of a ship and sometimes even resulted in the creation of new ship classes, such as the {{Class|Constitution II}} or the {{Class|Constitution III}}. ({{Film|1}}; {{DS9|Homefront|Paradise Lost}}; {{PIC|The Next Generation|3=Võx|4=The Last Generation}}; {{DIS|Scavengers}})
+
+At various times, different ship classes were considered the most prestigious or sophisticated of their respective era. This was the case for the {{Class|Constitution}} in the [[2250s]], the {{class|Galaxy}} in the [[2360s]] and the {{Class|Inquiry}} by [[2399]]. ({{TOS|The Cage}}; {{DIS|Will You Take My Hand?|Brother}}; {{TNG|Lonely Among Us|Contagion}}; {{DS9|Valiant}}; {{PIC|Et in Arcadia Ego, Part 2}})
+
+By the early [[25th century]], Starfleet had undertaken a significant modernization effort, with all active starships now being interconnected. The roster of ship classes at the time primarily included the [[Akira class|''Akira-'']], [[Alita class|''Alita-'']], [[Defiant class|''Defiant-'']], [[Duderstadt class|''Duderstadt-'']], [[Echelon class|''Echelon-'']], [[Edison class|''Edison-'']], [[Excelsior II class|''Excelsior II-'']], [[Gagarin class|''Gagarin-'']], ''Inquiry-'', [[Luna class|''Luna-'']], [[Odyssey class|''Odyssey-'']], [[Nova class|''Nova-'']], [[Pathfinder class|''Pathfinder'']]-, [[Reliant class|''Reliant-'']], [[Ross class|''Ross'']]-, [[Sagan class|''Sagan-'']], [[Sovereign class|''Sovereign-'']], [[Steamrunner class|''Steamrunner-'']], and [[Sutherland class|''Sutherland'']]-classes. ({{PIC|3=Võx|4=The Last Generation|Imposters|The Bounty}}){{Bginfo|Older mainstays of Starfleet, such as the ''Galaxy''-class, [[Miranda class|''Miranda''-class]], [[Nebula class|''Nebula''-class]], and [[Excelsior class|''Excelsior''-class]], were apparently no longer active by 2401. However, several newer ship types bore a strong resemblance to these vessels and might have been intended to be refits and replacements. |Such was the background story for most of the new ships shown in the second and third season of ''Star Trek: Picard'' which originated in ''[[Star Trek Online]]'', including the ''Pathfinder''-, ''Ross''-, ''Reliant-'', or ''Sutherland''-class. Only the ''Alita''-class appeared alongside the ''Akira''-class, which it was said to have been a retrofit of in ''Star Trek Online'' lore.}}
+
+The [[31st century]] saw Starfleet nearly collapse after [[the Burn]] of 3069, which destroyed most vessels with active [[warp core]]s across the [[Milky Way Galaxy|galaxy]]. By the [[32nd century]], Starfleet and the Federation had barely recovered from this loss, still mostly relying on ship types that had survived the cataclysm a century earlier. ({{DIS|People of Earth|Unification III}})
+
+==== Fleet and task force organization ====
+In some cases, for temporary or ad hoc missions, Starfleet vessels could be formed into battle groups. [[Star Fleet Battle Group Omega|Battle Group Omega]] was one such formation, created to stop a [[Reman]] attack on Earth. In the [[23rd century]], temporary forces of this nature were known simply as ''attack forces''. By the [[24th century]], the term [[task force|''task force'']] had become more common to describe smaller groups of this nature. ({{Film|Star Trek Nemesis}}, {{TOS|The Ultimate Computer}}, {{TNG|Redemption II}})
+
+During the [[Dominion War]], Starfleet operated a number of [[Starfleet Fleets|fleets]], some of which, such as the [[Ninth Fleet]], were combined allied fleets containing ships from both Starfleet and the [[Klingon Defense Force]]. Within fleets were various units known as [[attack wing]]s or tactical wings. ({{DS9|Behind the Lines|Favor the Bold}})
+{{Federation Alliance Fleets}}
+
+==== Additional starship classification ====
+Starfleet used a number of different [[starship classification]] systems to describe and differentiate its forces. Notably, the fleet made a distinction between [[capital ship]]s, like the {{Class|Luna}}, and [[support ship]]s, such as {{Class|California}} vessels. ({{LD|Mining The Mind's Mines|Trusted Sources|An Embarrassment Of Dooplers|Strange Energies}})
+
+Many Starfleet ships were officially or informally considered [[exploration vessel]]s, including starships of the [[Galaxy class|''Galaxy''-]], ''[[Intrepid class|Intrepid-]]'', [[Protostar class|''Protostar''-]], and {{Class|Constitution III}}. ({{TNG|Legacy|Time's Arrow, Part II}}; {{VOY|Prototype|Drone}}; [[Star Trek: Picard|PIC]]: {{e|Disengage}}; {{PRO|Ouroboros, Part II}}) Other ships were similarly regarded as [[Science vessel|science and research vessels]], such as ships of the [[Crossfield class|''Crossfield''-]], [[Oberth class|''Oberth''-]]'', [[Nova class|Nova-]]'', or {{Class|Lamarr}}. ({{film|3}}; {{VOY|Equinox}}; {{DIS|Context Is for Kings}}; {{PRO|Into the Breach, Part I}})
+
+By the mid-24th century, Starfleet had developed a stance in opposition to the use of [[warship]]s. Despite this, several ostensible battleships and warships were developed and brought into service during the [[2360s]] and 2370s in response to the Borg and [[Dominion]] threats, most notably vessels of the {{Class|Defiant}}. ({{DS9|The Search, Part I}})
+
+While the term [[flagship]] usually described the lead ship of an armada or task force, Starfleet also used it as a honorific to describe exemplary ships representing the entire fleet, such as the {{USS|Enterprise|NCC-1701}} and the {{USS|Enterprise|NCC-1701-D|-D}}. ({{SNW|Ghosts of Illyria}}; {{TNG|The Icarus Factor|4=Remember Me|5=Ensign Ro}}, et al.; {{film|7}})
+
+Some individual Starfleet ships were considered [[legendary vessel]]s, among them many of the starships displayed at the [[Fleet Museum]]. ({{PIC|The Bounty}})
+
+During the [[Temporal Wars|temporal wars]] of the [[29th century]], Starfleet operated [[timeship]]s which allowed its crews to traverse through [[time]] and safeguard the [[timeline]] from [[temporal incursion]]s of opposing factions. ({{ENT|Future Tense}}; {{VOY|Future's End|Future's End, Part II|Relativity}}) By the [[32nd century]], all time travel technology was banned and destroyed. ([[Star Trek: Discovery|DIS]]: {{e|That Hope Is You, Part 1}})
+
+==== Other vessels ====
+Aside from its starships, the service also operated other vessels. Among these were several types of [[shuttlecraft]], which were typically used to transport personnel over relatively short distances, such as from a starship orbiting a planet down to the planet's surface. ({{ENT|Chosen Realm}}, et al.)
+
+Starfleet shuttlecraft of the 23rd and 24th centuries also were equipped with limited warp capability, allowing transport of personnel within a range of several light years from the starship. ({{VOY|Initiations|Tsunkatse|Good Shepherd}})
+
+=== Fleet size ===
+[[File:Borg-controlled_Federation_fleet_in_attack_formation.jpg|thumb|Almost all ships of the early 25th century Starfleet gather for Frontier Day in 2401.]]From its humble beginnings in the [[22nd century]], Starfleet operated hundreds of [[capital ship]]s two centuries later. ({{ENT|Broken Bow|Storm Front, Part II}}; {{DS9|Favor the Bold}} et al.; {{PIC|Vox|The Last Generation}})
+
+In [[2257]], [[Control]] stated that there were approximately 7,000 active ships in Starfleet. ({{DIS|Perpetual Infinity}})
+
+{{Bginfo|The statement by Control seems to be at odds with the later sizes of Starfleet during the 24th and 25th century. It seems likely that the number includes not just capital ships but also other types of vessels, such as [[shuttlecraft]], [[transport]]s or [[support ship]]s.}}
+
+In [[2367]], the [[Battle of Wolf 359]] destroyed 39 starships and killed over 11,000 personnel. The loss critically weakened Starfleet, with full recovery initially estimated to take at least a year. ({{TNG|The Best of Both Worlds|The Best of Both Worlds, Part II|The Wounded}}) Similarly, the loss of over 20 starships during the [[Battle of Sector 001]] in [[2373]] strained Starfleet's capacity, especially in light of escalating tensions with the [[Dominion]]. ({{Film|8}}; [[Star Trek: Deep Space Nine|DS9]]: {{e|In Purgatory's Shadow}}, {{e|By Inferno's Light}})
+
+During the [[Dominion War]], losses mounted. Of 112 ships of the [[Seventh Fleet]] sent to defend the [[Tyra system]] in [[2374]], only 14 survived. ([[Star Trek: Deep Space Nine|DS9]]: {{e|A Time to Stand}}, {{e|Inquisition}}) Later that year, [[Operation Return]] assembled over 600 Federation starships from the [[Second Fleet|Second]], [[Fifth Fleet|Fifth]], and [[Ninth Fleet|Ninth]] Fleets to retake [[Deep Space Nine]], alongside a comparable [[Klingon Defense Force|Klingon]] force. ({{DS9|Favor the Bold|Sacrifice of Angels}}) The [[Second Battle of Chin'toka]] in [[2375]] saw the loss of 312 allied ships, many Starfleet vessels among them. The defeat halted most major offenses against the [[Dominion]] until the end of the war. ({{DS9|The Changing Face of Evil|When It Rains...}})
+
+Doctor [[Lewis Zimmerman|Zimmerman]] stated that there were 675 [[Emergency Medical Holographic program|EMH Mark I]] installations active in Starfleet before they were taken off duty in the mid-2370s, suggesting at least as many equipped ships or facilities. ({{VOY|Life Line}})
+
+In [[2378]], [[Starfleet Command]] scrambled a fleet of 27 ships to respond to the opening of a Borg [[transwarp conduit]] in the vicinity of the [[Sol system]]. 18 starships assembled directly, with nine more en-route to the engagement. After {{USS|Voyager}} emerged from the conduit, most of the fleet escorted the vessel home to [[Earth]]. ({{VOY|Endgame}})
+
+Before the [[Battle in the Bassen Rift]], Starfleet diverted [[Star Fleet Battle Group Omega|Battle Group Omega]], consisting of eight starships, to rendezvous with the {{USS|Enterprise|NCC-1701-E|-E}} near the [[Romulan Neutral Zone|Neutral Zone]]. ({{Film|10}})
+
+{{Bginfo|Ronald D. Moore once stated that "[he] wouldn't be surprised if Starfleet had 30,000 ships or so." This was based on reasoning that the {{USS|Hood|Excelsior class}} has a registry of NCC-42296 while the {{USS|Voyager}} is NCC-74656. {{AOLchat|Ronald D. Moore|ron065|1997}} |Most fleet sizes provided on-screen consistently point to a significantly smaller core of fully crewed capital starships, especially before and after the Dominion War. Even beyond the loss of life, the Battle of Wolf 359 and the Battle of Sector 001 were implied to put heavy stresses on the readiness and deployment levels of Starfleet, which implies that the destroyed vessels in each case represented a significant portion of the entirety of the fleet.  |Licensed materials, such as novels, books and video games, have suggested that Dominion War fleet sizes were bolstered by mothballed ships, partially completed vessels, and under-crewed assets, including old [[Miranda class|''Miranda''-class]] and rushed [[Galaxy class|''Galaxy''-class]] hulls.}}
+
+In [[2381]], [[Beckett Mariner]] summoned all {{class|California}} vessels to fight against the rogue AI-controlled {{class|Texas}}. Alongside {{USS|Cerritos}}, 32 ships joined the battle. ({{LD|The Stars At Night}}) With two other ''California''-class vessels having been destroyed in the preceding year, 35 ships of the class are known to have been commissioned. ({{LD|Much Ado About Boimler|No Small Parts}})
+
+In [[2384]], Starfleet assembled a large task force for the [[Battle near Gamma Serpentis]], composed primarily of ''[[Akira class|Akira]]''-, ''[[class|Centaur]]''-, ''[[Defiant class|Defiant]]''-, and ''[[Sovereign class|Sovereign]]-''class vessels. The fleet was compromised by the [[Living construct]] aboard the {{USS|Protostar}}, causing most Starfleet ships to begin firing upon each other. Although ultimately won for Starfleet, the engagement resulted in heavy casualties and great damage to the fleet, and left, among others, the {{dis|USS Enterprise|NCC-1701-E|USS ''Enterprise''-E}} adrift. ({{PRO|Supernova, Part 1|Supernova, Part 2}})
+
+In the mid-2380s, Starfleet redirected resources to [[Romulan]] evacuation efforts, spearheaded by Admiral [[Jean-Luc Picard]]. During the [[Attack on Mars]] in [[2385]], 20,000 vessels of the [[rescue armada]] were lost when the [[Utopia Planitia Fleet Yards]] were destroyed. In the aftermath, Starfleet completely suspended major exploration. Most vessels shifted to defense, and were ordered to patrol Federation worlds. Ships built purely for science and exploration, including the newly constructed [[Protostar class|''Protostar''-class]], faced [[decommissioning]]. Only the {{USS|Prodigy}} was spared after Admiral [[Kathryn Janeway|Janeway's]] protest. ({{PIC|Maps and Legends}}; {{PRO|Ouroboros, Part II}})
+
+{{Bginfo|Most of the 20,000 vessels lost during the Attack on Mars were likely [[Wallenberg class|''Wallenberg''-class]] ships that were part of the Romulan evacuation armada. While significant resources were diverted in the 2380s to build that fleet, the vessels themselves were transports, not capital ships of Starfleet.|The novel ''[[The Last Best Hope]]'' suggests exploration missions were already suspended for a decade before the Utopia Planitia disaster, fueling political tensions and Federation instability.}}
+
+In [[2399]], Captain [[William T. Riker]] led an armada of advanced {{Class|Inquiry}} starships to the [[Defense of Coppelius]]. ({{PIC|Et in Arcadia Ego, Part 2}})
+
+In [[2401]], during that year's [[Frontier Day]], 339 starships participated in a demonstration of [[Fleet formation mode]] in [[Earth]] orbit, with a few more vessels being present during the celebrations. Commodore [[Geordi La Forge]] and Captain Riker described this unprecedented assembly as "all" or "almost all" of Starfleet. The event was later revealed to be a trap orchestrated by rogue [[changeling]]s and remnants of the [[Borg Collective]], resulting in the catastrophic [[Battle of Frontier Day]]. ({{PIC|The Next Generation|The Bounty|Võx|The Last Generation}})
+
+{{Bginfo|Over 90  [[Inquiry class|''Inquiry''-class]] vessels were seen over Coppelius in 2399. Two years later, only 22 starships of this class participated during Frontier Day celebrations. This might indicate that at least some ships of this class were deployed elsewhere or had been otherwise put out of commission. Perhaps some were still undergoing the apparent [[refit]] of the class at the time. |If the statements of (almost) all of Starfleet appearing in Earth orbit during Frontier Day are taken literally, this suggests a much smaller, more consolidated post-Dominion War fleet. While it seems unlikely that the assembly consisted of every single deployed starship, it may still be representative of the core of Starfleet's active [[capital ship]]s at the time. }}
+
+== General Orders and Regulations ==
+The service maintained a set of regulations, known as [[General Orders and Regulations]]. These governed all aspects of service operations and covered all possible situations it was thought that personnel might encounter, from protocol to situations of [[first contact]] with unknown species.
+
+The most important of these was termed General Order Number One, but was more commonly referred to as the [[Prime Directive]].
+
+Not all of the general orders and regulations were intended for general personnel knowledge. At least one, known as the [[Omega Directive]], was a top secret of the highest order and was known only to officers ranking captain or any flag officer rank. This was due to the extreme sensitivity and danger posed by the subject the directive dealt with. ({{VOY|The Omega Directive}})
+
+== Opinions ==
+Serving in Starfleet was perceived by some as leaving no room for romance. [[Erika Hernandez]] considered both herself and [[Jonathan Archer]] to be [[marriage|married]] to Starfleet. ({{ENT|Home}})
+
+An unstable [[Janice Lester]] accused [[James T. Kirk]] of having no time for her due to his career, or as she explained, "''Your world of starship captains doesn't admit women.''" ({{TOS|Turnabout Intruder}})
+
+''According to {{NIR|Christopher Pike}}, as of [[2255]], Starfleet had become too cautious. In a conversation with {{NIR|James T. Kirk}}, the [[Captain]] compared Kirk to his [[George Kirk (alternate reality)|father]], recalling, "''You know, that [[instinct]] to leap without looking, that was his nature too, and in my opinion, it's something Starfleet's lost.''" ({{film|11}})''
+
+{{Pna-section}} <!-- Let's get some non-romance-related opinions in here. Maybe some of the criticisms from LD: "Reflections". And maybe some positive opinions too, like pride in exploration, or duty to the service? -->
+
+== Appendices ==
+=== See also ===
+* [[Starfleet insignia]]
+* [[Starfleet ranks]]
+* [[Starfleet personnel]]
+* [[Starfleet uniform]]s
+* [[Starfleet captains]]
+* [[Starfleet flag officers]]
+* [[Starfleet yearbook]]
+* [[Federation starships]]
+* [[Federation starship classes]]
+* [[Federation shuttlecraft]]
+* [[Federation shuttlecraft classes]]
+* [[Federation Naval Patrol]]
+* [[Merchant Marine]]s
+* [[Starfleet Mission Control]]
+* [[NX test program]]
+
+=== Background information ===
+The first episode whose production incorporated the terms "Starfleet" and "Starfleet Command" was {{TOS|Court Martial}}. However, the final draft and a revised final draft of that episode's script (dated [[26 September|26]] and {{d|29|September|1966}} respectively) used the term "Galactic Command" instead of "Starfleet Command". By comparison, the term "Starfleet" was extensively used in the final draft script of "The Menagerie" (issued in [[October 1966]]). In terms of air date too, that name as well as "Starfleet Command" debuted in {{e|The Menagerie, Part I}} (which aired {{d|17|November|1966}}), though the term "Star Service" and "Spacefleet Command" were later used in {{e|The Conscience of the King}} (broadcast on 29 September 1966) and {{e|The Squire of Gothos}} (aired {{d|12|January|1967}}) respectively, before the initial airing of "Court Martial" (on {{d|2|February|1967}}). Another early variant of the organization's name was "Space Central" in {{e|Miri}}, which preceded all those episodes in both airing and production order (broadcast on {{d|27|October|1966}}).
+
+Additional early nomenclature used to describe Starfleet included: Space Command in {{TOS|The Man Trap}} and {{e|Court Martial}}, and Space Service in {{TOS|Balance of Terror}}.
+
+==== Military ====
+The extent to which Starfleet may be considered a [[military organization]] is somewhat questionable. [[Nicholas Meyer]] remarked of Starfleet's militarism, "''It existed to some extent in [[TOS|the [original] television series]] but [[Gene Roddenberry]] was very adamant that the Starfleet was not a military or a militaristic operation [...] I thought it was at least as militaristic as, say, the Coast Guard.''" ([[audio commentary]], [[Star Trek VI: The Undiscovered Country (Special Edition)|''Star Trek VI: The Undiscovered Country'' (Special Edition)]] [[DVD]]) Meyer also wrote about these ideological differences in his autobiographical book ''[[The View from the Bridge]]''. Therein, he recalled, "''[Roddenberry] was emphatic that Starfleet was not a military organization but something akin to the Coast Guard. This struck me as manifestly absurd, for what were Kirk's adventures but a species of [[gunboat diplomacy]] wherein the Federation (read [[United States of America|America]], read the Anglo-Saxons) was always right and aliens were &ndash; in Kipling's queasy phrase &ndash; 'lesser breeds'? Yes, there was lip service to minority participation, but it was clear who was driving the boat.''" (''The View from the Bridge'', hardcover ed., p. 81) In another instance, Meyer observed that beginning with {{film|2}} (which Meyer himself directed), later ''[[Star Trek]]'' productions placed more emphasis on the militaristic perspective of Starfleet than the original series had. ([[audio commentary]], [[Star Trek VI: The Undiscovered Country (Special Edition)|''Star Trek VI: The Undiscovered Country'' (Special Edition)]] [[DVD]]) However, in {{s|TNG}}, Roddenberry was determined to downplay the more militaristic aspects of Starfleet. (''[[Star Trek: The Next Generation - The Continuing Mission]]'', p. 36) Those who were uncomfortable about Starfleet being depicted in a militaristic fashion in ''Star Trek II'' included not only Roddenberry but also Uhura actress [[Nichelle Nichols]]. In her book ''[[Beyond Uhura]]'' (hardcover ed., p. 248), she stated, "''Portraying Starfleet as a military organization flew in the face of everything ''Star Trek'' stood for [...] At one point I forcefully but tactfully reminded Meyer and [[Harve Bennett|Harve [Bennet]]] that Starfleet was the philosophical descendant of [[NASA]], not the [[air force|Air Force]].''"
+
+Regardless of Roddenberry's non-militaristic intent, it had been abundantly obvious that he ''did'' pattern his Starfleet, both in organization and in traditions, after the real world, militaristic [[United States Navy]] (''[[The Making of Star Trek]]'', p. 112, et al.; ''[[These Are the Voyages: TOS Season One]]'', 1st ed, pp. 28-29; see also in this respect: ''[[Aircraft carrier]]'' & ''[[Federation starship classes#Background information|Federation starship class naming conventions]]''), something he, the World War II [[United States Army Air Forces|USAAF]] veteran, reaffirmed in a later 1973 radio interview where he had declared that he had always been "fascinated by the Navy". {{YouTube|type=v|k77gMo8ifh4}} {{el|smithsonianmag.com/arts-culture/oral-history-star-trek-180958779}} Incidentally, Roddenberry's right hand on the ''Original Series'', [[Robert H. Justman]], and who had helped him to beef out the Starfleet concept, had served in the US Navy during the war.
+
+A line included in the script for {{film|6}} but not in the actual film was to have established that Starfleet was under civilian control, such that certain interstellar choices (for instance, whether to aid the Klingon Empire in avoiding economic collapse or to hamper the Empire, eventually causing them to become subservient to Starfleet) were entirely political rather than military decisions.
+
+Ronald D. Moore commented, "''I've always felt that Starfleet is the military / exploratory / scientific arm of the UFP.''" {{AOLchat|Ronald D. Moore|ron050|1997}} However, the Federation has never been shown to have a standing army. In {{e|Peak Performance}}, Captain Picard states, "''Starfleet is not a military organization, its purpose is exploration.''". Moore also explicitly compared it to a military: "''Say Starfleet isn't the military all you want, it fails the duck test &ndash; looks like, walks like, sounds like, etc.''" {{AOLchat|Ronald D. Moore|ron020|1997}}
+
+Remarking on a Starfleet [[Judge Advocate General|JAG]] getting involved with a civilian case with [[Richard Bashir]], Moore said, "''Starfleet is more than just a military entity and seems to have police and/or judicial functions.''" {{AOLchat|Ronald D. Moore|ron059|1997}}
+
+Writers [[Roberto Orci]], [[Alex Kurtzman]], and [[Damon Lindelof]] tackled the theme of militarization head on in {{film|12}}. "''After what happened to {{NIR|Vulcan}}, after Earth gets attacked, would Starfleet say, 'well, we dodged that bullet, back to exploration?' Or would they say 'we have to prepare ourselves if this ever happens again.' What would a more militarized Starfleet look like? Ultimately, the story would be about that, and for the soul of Starfleet.''" {{st.com|article/exclusive-interview-damon-lindelof}}
+
+==== Trivia ====
+A developmental note, handwritten by [[Jeri Taylor]] and dated {{y|30|July|1993}}, concerned Starfleet's role in {{s|VOY}}. It read, "''Messages to Starfleet &ndash; one way.''" (''[[Star Trek: Voyager - A Vision of the Future]]'', p. 175)
+
+In the [[reference works|reference book]] ''[[Beyond the Final Frontier]]'' (p. 381), critics [[Mark Jones]] and [[Lance Parkin]] observed how Starfleet was depicted in {{s|ENT}}; they commented, "''The sense of Starfleet being made up of pioneering, rather cocky test pilots is something that the show could use more of.''"
+
+=== External links ===
+* {{mbeta|Federation Starfleet}}
+* {{mbeta|United Earth Starfleet}}
+* {{wikipedia}}
+
+[[Category:Starfleet| ]]
+
+[[bg:Звезден флот]]
+[[ca:Flota Esteŀlar]]
+[[cs:Hvězdná flotila]]
+[[de:Sternenflotte]]
+[[es:Flota Estelar]]
+[[fr:Starfleet]]
+[[it:Flotta Stellare]]
+[[ja:宇宙艦隊]]
+[[nl:Starfleet]]
+[[pl:Gwiezdna Flota]]
+[[pt:Frota Estelar]]
+[[ro:Federaţia Unită a Planetelor#Flotă Stelară]]
+[[ru:Звездный флот]]
+[[sr:Звјездана флота]]
+[[sv:Stjärnflottan]]
+[[zh:星际舰队]]

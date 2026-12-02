@@ -1,0 +1,77 @@
+id: source.memory-beta-gabrielle-burnham
+type: source
+title: 'Memory Beta: Gabrielle Burnham'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-gabrielle-burnham
+    revision_id: 971066
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Gabrielle Burnham
+    url: https://memory-beta.fandom.com/wiki/Gabrielle_Burnham
+    revision_id: 971066
+    retrieved: '2026-12-01'
+    pageid: 122926
+    timestamp: '2026-07-03T01:41:48Z'
+    categories:
+    - Federation citizens
+    - Humans
+    - Humans (23rd century)
+    - Humans (32nd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Qowat Milat members
+    - Religious leaders
+    - Scientists
+    - Section 31 associates
+    - Time travellers
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        alias: Red Angel
+        species: Human
+        gender: female
+        affiliation: Federation, Section 31; Qowat Milat
+        icon1: ''
+        marital status: widowed
+        spouse(s): Mike Burnham
+        children: Michael Burnham
+        occupation: astrophysicist; operative
+        temporal displacement: 2236-3186 2257-3189
+        other relatives: Cleveland Booker (son-in-law); Leto Booker (grandson)
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Gabrielle Burnham", revision 971066
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/gabrielle-burnham.wiki

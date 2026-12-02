@@ -1,0 +1,194 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Tholian", revision 981118. https://memory-beta.fandom.com/wiki/Tholian?oldid=981118
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{species
+| Species Name = Tholian
+| Image = tholian.jpg
+| Planet = [[Tholia]]
+| Affiliation = [[Tholian Assembly]], [[Tholian Republic]]
+| Warp capable = yes
+| Classification = [[crystal]]line hexaped
+| Environmental = high [[temperature]]s, 450+°[[Kelvin]]
+| Lifespan = long-lived
+| Sexes = unisex
+| Telepathy = yes
+| type = tho
+| altimage = tholian 2150s.jpg
+}}
+The '''Tholians''' were an extremely [[xenophobia|xenophobic]], non-[[humanoid]] [[civilization]] native to the [[planet]] [[Tholia]] in the [[Alpha Quadrant]]. The Tholian interstellar [[nation-state|state]] was the [[Tholian Assembly]], which neighbored the [[Klingon Empire]] and the [[United Federation of Planets]]. ({{e|TOS|The Tholian Web}})
+
+==History and specifics==
+===Physiology===
+There are few accounts of [[Federation]] observers actually coming face-to-face with a Tholian, with the vast majority of encounters taking place across a [[viewscreen]], in the heat of [[war|combat]], or carefully controlled [[diplomacy]]. From these encounters, it can be determined that the Tholians are a [[crystal]]line species with an outer carapace through which a fluid can be seen circulating murkily. Other distinguishing features are the faceted mantis-like heads where two triangular [[eye]]s can be seen. Analysis of Tholian remains has left [[Starfleet]] to conclude that the species are a [[silicon]]-based form of [[lifeform|life]]. ({{rpg|Decipher RPG|Aliens}})
+
+[[biology|Biologically]], the Tholians were almost living [[mineral]] formations with their cells being mostly crystalline although they were believed to contain a [[liquid|fluid]] medium which carried out metabolic processes. Their [[skin]]s were mostly faceted with each Tholian seemingly bearing a unique color scheme with an infinite variety of tones being present amongst them. ({{n|TLE|The Sundered}}) There were some noted similarities between the crystalline physiology of the Tholians and the crystal-lattice structure in a [[Shedai]] body. ({{n|VAN|Reap the Whirlwind}}) Laser weapons did not render the species temporarily unconscious but instead Tholians typically recovered quickly from any such stun effect employed against them. ({{n|TOS|The Star to Every Wandering}})
+
+One appearance of the species had noted the race being hexapedal in shape with two mantis-like [[arm]]s. ({{e|ENT|In a Mirror, Darkly}})
+
+Some witness accounts, however, had noted some Tholians possessing eight limbs which were radially placed around the trapezohedral body. However, whether these artificial manipulator arms or simply hallucinations brought upon by stress through entry into chaotic space is unknown. ({{rpg|Decipher RPG|Aliens}}) Generally, the Tholians were a race known for not wasting time on excessive amounts of movement. This was because their physiology did not allow for easy mobility on the confines of their homeworld after millennia of evolution. As such, this combined with the life support of their ships had conditioned their race to conserve their energy for only the most appropriate of occasions. ({{eb|SCE|Interphase, Part One|Interphase, Part Two}})
+
+:''The appearance of the Tholians is much more different in the {{c|TNG|War and Madness}} where they appear to be crystalline beings but with a humanoid shaped body, as opposed to their [[canon]]ical appearance in ''[[ENT]]'' where they are shown to be a hexapedal race. It is possible that limb configuration varies based on caste lineage or other factors in the species, or that they simply used a bipedal exo-frame at the time. Technological advances made later to accommodate their forms more adequately in the 25th Century.''
+
+Tholians' biology meant that they breathe through a form of anaerobic respiration with a methane-chlorine mixture being used. ({{rpg|Decipher RPG|Aliens}}) Their atmosphere also provides them with their physical nourishment. ({{n|VAN|{{nd|Precipice}}}}) In addition to this, the average body temperature of the race was 257 °C. While their [[cell]]s' functions resemble those of humanoid cells, Tholian cells contain an [[electricity|electrical]] charge in each cell nucleus. ({{r|TOS|Star Fleet Medical Reference Manual}}) The Tholians also possessed some form of [[electromagnetism|electromagnetic]] organelle within their bodies. ({{n|DS9|Time's Enemy}})
+
+The unique nature of their evolution has meant that Tholians require a harsh hot environment in order to function and live. This temperature was essential for their survival as colder temperatures were capable of compromising their crystal carapace leading it to fracture and eventually bring about the Tholian's death. ({{e|ENT|In a Mirror, Darkly}}) These volatile conditions made boarding Tholian ships a near impossibility by enemy marines, the majority of nearby races being humanoids accustomed to far cooler environments. ({{g|TOS|Klingon Academy}})
+
+Tholians communicated through a series of chirps and screeches that could be translated by other races. They can also use their crystal bodies as living communicators which could resonate a harmonic signal for others of their kind to detect. This made them quite dangerous captives as they could easily call assistance if the enemy ship was journeying through Tholian space. ({{e|ENT|In a Mirror, Darkly}})
+
+Tholian consciousness had very long life spans. The Tholian [[Loskene]] encountered the original {{USS|Enterprise|NCC-1701}} in [[2267]] and a century later the {{USS|Enterprise|NCC-1701-D|-D}} in [[2367]]. He had believed that the crew of the ''Enterprise''-D was the same crew of the ship under the command of a "lying Vulcan named [[Spock]]." ({{n|TNG|Vendetta}}) However, their physical life span was generally six to eight months from birth to maturation and natural death, passing their knowledge and consciousness from one generation to the next through a form of crystal memory upload. This allowed newly-matured Tholians to continue the works of their predecessors with minimal level of learning required. This was believed to be the source of the famed Tholian punctuality. ({{n|TLE|The Sundered}})
+
+The Tholians possessed a form of networked intelligence in addition to their sentience as individuals which almost made it appear as if they had a hive intellect. Whilst they did share their memories between generations or familial structures, the process did not create a ''"hive mind"''. In addition, the Tholian in question was capable of choosing whom they wished to share their memories. Furthermore, there was a kind of shared memory archive for their species known as the ''[[Lattice]]'' though it contained more general species specific knowledge and history which operated on an almost instinctual level. The various castes spent a significant time of their short lives immersed in the Lattice though its brainwave frequencies were believed to be incompatible with a [[Vulcan mind meld]]. ({{n|TLE|The Sundered}}) Despite the incompatability, they were noted for being touch telepaths. ({{n|VAN|Reap the Whirlwind}})
+
+====Carapace====
+It's been noted that in every confirmed Tholian sighting that the mysterious species were encased in an outer carapace similar to those seen on [[Terran]] insects but with the exception of it being made completely of crystal which was similar to quartz. However, whether this crystal carapace was a natural product of Tholian biology or a sophisticated exoskeletal suit is unknown. What has been seen, however, is that the carapace explosively disintegrates when a killing blow was dealt on a Tholian such as those experienced by low-temperature plasma. This made it difficult for the Federation to study these carapaces as they were typically destroyed or badly damaged upon the Tholian's death. 
+
+There are a number of abilities that the carapace provides its user, such as a natural armor that absorbs impacts made upon it from either kinetic or energy attack as well as provides an accelerated response rate for the Tholian. In addition to this, the carapace is equipped with a pressor beam that projects an entangling beam that disables an enemy. Furthermore, the carapace projects an image of itself that's slightly offset from reality which affects the Tholian's perception by other races, providing it a defensive advantage. Another noted trait from the carapace was its ability to filter out all forms of poisons from the air and water sources around it with speculation being made that it might serve as a rebreather in order to provide a steady flow of chlorine-methane compound to the Tholian. Finally, the crystal carapace provides its user the capacity to remotely access any system on its ship which cannot be blocked by known technology. ({{rpg|Decipher RPG|Aliens}})
+
+===History===
+:''See main article: '''[[Tholian history]]'''.''
+According to the Tholians, they were not the only intelligent species on their world though they were the dominant one with their starfaring capabilities, they were less advanced than those of the [[Federation]], allowed them to become a major interstellar power for several sectors in every direction. ({{n|TLE|The Sundered}})
+
+The Tholians were engineered by the [[Shedai]] from a lesser species. The Shedai found their physical telepathy to be a unique and useful characteristic so changed them to function as part of their communication Conduits. They were then enslaved by the Shedai for a countless period of time until that species voluntarily went into hibernation. Tholians remain fearful of the Shedai as well as superstitious regarding their space and technology within the [[Taurus Reach]]. ([[VAN]])
+
+===Culture===
+The Tholians were extremely xenophobic. Their borders were not fixed as they adjusted them every eight [[cycle]]s to account for the movement of [[star system]]s and astronomical objects within their rule. In early relations with [[Starfleet]] and the [[Federation]], this was not understood by the nearby [[humanoid]]s, who became victims of Tholian aggression over this territory. This led to a prolonged period of conflict, which the Federation dubbed the [[Tholian expansionist programs]], with many truces broken on the basis of misunderstood territory. ({{e|ENT|{{ed|Future Tense}}}}; {{c|EV|{{cd|The Fallen}}|Nor Iron Bars a Cage}} et al.)
+
+Whilst there were stories of Tholian explorations of the galaxy which dated back to their earliest recorded history, most of the species tended to harbor an intrinsic distrust of aliens, with whom they found it distasteful to interact. This meant that the territories annexed in neighboring systems were often forced to become servile provinces of the Tholian Assembly with any bipedal species such as [[Humanoid]]s being forced into the lower echelons. However, even these individuals were subservient to the lower ranking member of Tholian society. ({{n|VAN|Summon the Thunder}})
+
+Members of the species were believed to possess a hive culture with a hive mind present amongst them. It was also known that the Tholians modified members of their race at birth in order to perform a specific purpose when they reached adulthood. This brought about a number of specialized outer body configurations with warrior, ruler, and builder classes identified within their culture with a possibility of many more being present. ({{r|ST|The Worlds of the Federation}})
+
+Individual Tholians were apparently bred for specific societal functions similar to Terran ants or caste societies on Earth. ({{ss|TOS|Fracture}}) Due to their caste system, mutiny was almost a foreign concept on their starships. This was because their society had designated castes with roles where every Tholian knew of their genetic and social destiny from the first moment of their solidification. ({{n|VAN|Reap the Whirlwind}}) This created a rigid caste system where most of them were generationally mandated though there were a rare few cases of inter-caste unions that allowed for some crossovers in the offspring. ({{n|TLE|The Sundered}}) 
+
+The most prominent of the castes was that of the warriors with the politicals being another important position as they ran the machinery of the government as well as the Assembly's subject territories. ({{n|TLE|The Sundered}}) The leadership caste was responsible for guiding other members of their species by making command decisions. ({{n|VAN|Reap the Whirlwind}}) In addition, there was the diplomatic caste which sought to keep the other castes as well as neighboring species mollified in order to prevent the Tholian Assembly from plunging into war. There was also a caste that encompassed the scientists, engineers, and mathematicians though it was considered one of the lower castes which partially explained the slow development of Tholian technology. A medical caste was also present which was capable of examining the bodies of other races. ({{n|TLE|The Sundered}}) One position within the caste based system held the title of a [[Mage]]. ({{ss|TOS|Fracture}})
+
+Tholian mating practices were organized in triads with one of the three members serving as a breeder that bore the group's offspring. This served as the ultimate goal of their mating as it was the manifestation of a complete full life. The loss of a breeder led to a substitute being added but the continued survival of a wounded sterile breeding partner meant that they could not be replaced. A sterile breeder led to a life without purpose or desire in the triad. ({{n|TOS|Recovery}})
+
+Their society also possessed dissidents that were hostile to their government, such as the [[Children of the Lost Ones]]. ({{ss|TOS|Fracture}})
+
+The [[Federation]] [[scientist]] found that the Tholians of his time, circa [[2677]]<ref name="Vorgon Conclusions">{{sTO|sub=Future Proof|Vorgon Conclusions}}</ref>, were just as opportunistic and xenophobic as those of [[2410]]. ({{sTO|sub=Future Proof|Stormbound}}) 
+
+:''See also: [[Tholian language]] and [[Tholian silk]].''
+
+===Technology===
+Tholian starships are grown via the crystallization of hull segments from dissolved materials in a superhot fluid. Layered duranium, Tholian silk, and other common hull materials are sandwiched together to create a material that is similar to ablative armor but more efficient. 
+
+Graviton generators are laced with Tholian silk to give them extra durability. High energy density impulse drives use helium fusion unlike the hydrogen fusion process of other spacefaring civilizations. Tholian warp drives use a trilateral coil layout which gives Tholian ships the ability to rapidly change warp velocity, though losing the ability to quickly change course.
+
+As of the 24th century, Tholian ships have used more automation resulting in a reduction in crew size. Which came about by nanoscale weaving of high temperature superconductors into the computers' crystalline structure.<ref>{{rpg|Star Trek Adventures RPG|Alpha Quadrant Sourcebook}}.</ref>
+
+==Known Tholians==
+{{categoried|Tholians}}
+:[[Alkene]] • [[Azrene]] • {{mu|Azrene}} • "[[Bright Eyes]]" • [[Corskene]] • [[Destrene]] • [[Dlyax]] • [[Erask]] • [[Eskrene]] • [[Falstrene]] • [[Hirskene]] • {{dis|Iskel|Tholian}} • [[Kasrene]] • [[Kmmta]] • [[Lanra]] • [[Larskene]] • [[Ledron]] • [[Lokara]] • [[Loskene]] • [[Loskene (Kelvin timeline)]] • [[Lykene]] • [[Melene]] • [[Mernox]] • [[Mosrene]] • [[Narskene]] • [[Naskeel]] • [[Nethrax]] • [[Nezrene]] • [[Nostrene]] • [[Nreskene]] • [[Nezrene]] • [[Pozrene]] • [[Pyzstrene]] • [[Radkene]] • [[Senise]] • [[Sesrene]] • [[Silyk]] • [[Taghrex]] • [[Tashrene]] • [[Tethor]] • [[Tezrene]] • [[Tolrene]] • [[Tozrene]] • [[Tozskene]] • [[Velrene]] • [[Vorene]] • [[Yazkene]] • [[Yeskene]] • [[Yilskene]] • [[Yirikene]]
+
+==Gallery==
+<gallery>
+tholian (STO, Hot Lead).jpg
+tholian (STO, Power Source).jpg
+tholian (STO, Scheduled Self Destruct).jpg
+tholian (STO, Transdimensional Tactics).jpg
+tholian (STO, Web Access).jpg
+tholians (Star Trek Next Generation Vol 2 71).jpg
+tholian EV Suit II (STO).jpg|Tholian EV Suit.
+tholian EV Suit.jpg|Tholian EV Suit.
+</gallery>
+
+==Appendices==
+===References===
+<references />
+*{{e|DS9|{{ed|Defiant}}}}
+*{{e|DS9|Life Support}}
+*{{e|DS9|The Way of the Warrior}}
+*{{e|DS9|Indiscretion}}
+*{{e|DS9|Homefront}}
+*{{e|DS9|For the Cause}}
+*{{e|DS9|{{ed|Call to Arms}}}}
+*{{n|DS9|The Search}}
+*{{n|DS9|The 34th Rule}}
+*{{n|DS9|{{nd|Twilight}}}}
+*{{n|DS9|Lesser Evil}}
+*{{n|DS9|Fearful Symmetry}}
+*{{n|DS9|Legends of the Ferengi}}
+*{{n|DS9|The Fall of Terok Nor}}
+*{{n|DS9|Inferno}}
+*{{n|DS9|Station Rage}}
+===Appearances===
+'''[[2155]] ([[Mirror universe]])'''
+* {{e|ENT|In a Mirror, Darkly}}
+'''[[2262]] ([[Kelvin timeline]])'''
+* {{c|TOS|The Tholian Webs, Part 1}}
+* {{c|TOS|The Tholian Webs, Part 1}}
+'''[[2265]]'''
+* {{n|VAN|{{nd|Harbinger}}}}
+* {{n|VAN|Summon the Thunder}}
+'''[[2266]]'''
+* {{n|VAN|Reap the Whirlwind}}
+* {{n|VAN|Open Secrets}}
+'''[[2267]]'''
+* {{n|VAN|Open Secrets}}
+* {{n|VAN|{{nd|Precipice}}}}
+'''[[2268]]'''
+* {{n|VAN|What Judgments Come}}
+* {{e|TOS|The Tholian Web}}
+* {{n|VAN|Storming Heaven}}
+'''[[2260s]]'''
+* {{ss|TOS|sub=Constellations|Fracture}}
+'''[[2270]]'''
+* {{n|VAN|What Judgments Come}}
+* {{n|VAN|Storming Heaven}}
+* {{c|TOS|Year Five, Issue 1}}
+* {{c|TOS|Year Five, Issue 2}}
+* {{c|TOS|Year Five, Issue 3}}
+* {{c|TOS|Year Five, Issue 4}}
+* {{c|TOS|Year Five, Issue 5}}
+* {{c|TOS|Year Five, Issue 6}}
+* {{c|TOS|Year Five, Issue 7}}
+* {{c|TOS|Year Five, Issue 8}}
+* {{c|TOS|Year Five, Issue 11}}
+* {{c|TOS|Year Five, Issue 12}}
+* {{c|TOS|Year Five, Issue 14}}
+* {{c|TOS|Year Five, Issue 15}}
+* {{c|TOS|Year Five, Issue 16}}
+* {{c|TOS|Year Five, Issue 20}}
+* {{c|TOS|Year Five, Issue 21}}
+* {{c|TOS|Year Five, Issue 22}}
+* {{c|TOS|Year Five, Issue 23}}
+* {{c|TOS|Year Five, Issue 24}}
+* {{c|TOS|Year Five, Issue 25}}
+'''c. [[2290]]-[[2291]]'''
+* {{c|TOS|Captain's Log: Sulu}}
+'''[[2298]]'''
+* {{n|TLE|The Sundered}}
+'''[[2367]]'''
+* {{n|TNG|Vendetta}}
+'''[[2371]]'''
+* {{c|TNG|sub=War and Madness|The First Casualty}}
+* {{c|TNG|sub=War and Madness|A Handful of Dust}}
+* {{c|TNG|sub=War and Madness|The Dying of the Light}}
+* {{c|TNG|sub=War and Madness|Ceremony of Innocence}}
+* {{c|TNG|sub=War and Madness|Cry Havoc}}
+'''[[2376]]'''
+* {{n|SCE|Interphase, Part One}}
+* {{n|SCE|Interphase, Part Two}} 
+'''[[2378]]'''
+* {{c|ST|Pleroma, Part 3}}
+'''[[2381]]'''
+* {{n|ST|sub={{st|Destiny}}|Mere Mortals}}
+* {{n|ST|sub={{st|Typhon Pact}}|Rough Beasts of Empire}}
+'''[[2382]]'''
+* {{n|ST|sub={{st|Typhon Pact}}|Rough Beasts of Empire}}
+* {{n|ST|sub={{st|Typhon Pact}}|Zero Sum Game}}
+* {{n|ST|sub={{st|Typhon Pact}}|Plagues of Night}}
+'''[[2383]]'''
+* {{n|ST|sub={{st|Typhon Pact}}|Plagues of Night}}
+* {{n|ST|sub={{st|Typhon Pact}}|Raise the Dawn}}
+'''[[3191]]'''
+* {{ss|DSC|Work Worth Doing}}
+
+==External link==
+* {{memoryalpha}}
+
+[[category:non-humanoid species]]
+[[category:races and cultures]]
+[[category:alpha Quadrant races and cultures]]
+[[category:telepathic species]]

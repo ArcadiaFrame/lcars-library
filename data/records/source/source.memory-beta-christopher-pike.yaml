@@ -1,0 +1,111 @@
+id: source.memory-beta-christopher-pike
+type: source
+title: 'Memory Beta: Christopher Pike'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-christopher-pike
+    revision_id: 982974
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Christopher Pike
+    url: https://memory-beta.fandom.com/wiki/Christopher_Pike
+    revision_id: 982974
+    retrieved: '2026-12-01'
+    pageid: 3364
+    timestamp: '2026-11-20T18:20:56Z'
+    categories:
+    - 2219 births
+    - Articles with spoilers
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta pages needing citation
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Aldrin (23rd century) personnel
+    - USS Discovery personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Yorktown (Constitution class) personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: Christopher Richard Pike
+        gender: male
+        species: Human
+        born: '2219'
+        died: '2320'
+        father: Charlie Pike/Josh Pike
+        mother: Willa McKinnies
+        other relatives: Heston Prescott (stepfather); Hobelia Pike (adoptive)
+        marital status: married
+        spouse(s): Vina
+        children: Phillip Pike
+        affiliation: Federation, Starfleet
+        prevassign: CO, USS Enterprise (NCC-1701)
+        finalassign: inspection of Class-J cadet ship
+        rank: fleet captain
+        insignia: 110px|Uniform rank insignia.
+        height: 6 feet
+        weight: 175 lbs.
+        eye color: blue
+        hair color: black
+    sections:
+    - Biography
+    - Early life
+    - Early career
+    - Captain of the Enterprise
+    - The Talosians
+    - Later missions
+    - Captain of Discovery
+    - Return to the Enterprise
+    - Fleet Captain Pike
+    - Tragedy and new life
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances and references
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Christopher Pike", revision 982974
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/christopher-pike.wiki

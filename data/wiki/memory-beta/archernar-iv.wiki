@@ -1,0 +1,62 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Archernar IV", revision 906942. https://memory-beta.fandom.com/wiki/Archernar_IV?oldid=906942
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{planetInfobox
+| Bodytype = planetoid
+| Planet Name = Archernar IV
+| Image = archernar-IV-exterior.jpg
+| Caption = Exterior of Archernar IV in [[2270]].
+| Classification = [[planetoid]] / [[generational ship]] with [[class M]] analogous interior
+| Icon1 = {{icon|alphaQuadrant.jpg|Alpha Quadrant}} {{icon|faction non-aligned.png|Non-aligned}}
+| Location = [[Archernar]] [[star]] [[system]], [[the galaxy]]'s [[Alpha Quadrant]], [[coordinates]] 4029.27, mark 1329
+| Population = millions
+| altimage = archernar-IV-interior.jpg
+| altcaption = Interior of Archernar IV in [[2264]].
+}}
+'''Archernar IV''' is an artificial [[planetoid]] originally constructed as a type of [[explorer]] [[starship]]. In the [[23rd century]], it acted as a [[generational ship]] inhabited by sentient [[spider]]-like [[Archernarian]]s and [[Crawler]]s, as well as a variety of other [[insectoid]] [[species]]. 
+
+==History and specifics==
+The interior was completely terraformed and full of [[jungle]] [[plant]] and [[animal]] [[life]].
+
+Its diameter was described as comparable to [[Luna]], somewhat near 2,160 [[mile]]s. The vessel's hull blocked [[subspace communication]] and [[transporter]] [[beam]]s. [[Tricorder]] scans were blocked by [[radiation]] within the superstructure.
+
+Its engineering core was powered by [[quadraphasic radiation]] and capable of providing nearly limitless energy both a means of transport and a [[weapon]]s delivery platform.
+
+==History==
+[[Millions of years ago]], an unspecified race of giants constructed the [[worldship]] as a vessel for interstellar and/or inter-[[dimension]]al exploration. For unknown reasons, the ship was abandoned in the [[Archernar]] system. Over [[time]], [[insect]]s living within the interior [[evolution|evolved]] to sentience, accelerated by long-term exposure to quadraphasic radiation.
+
+In the [[2260s]], Archernarians launched a [[warp drive|warp]]-driven [[starship]] from Archernar IV, which led to the instigation of [[Federation]] [[first contact]] procedures. [[Starfleet]] then constructed an observation post on Archernar IV. For six months, [[Captain]] [[Elizabeth Cassady]] commanded a survey team that discreetly studied the world and its inhabitants.
+
+In [[2264]], the crew of the {{uSS|Enterprise|NCC-1701}} visited Archernar IV to make contact with the Archernarians. Joining with Cassady, the [[shuttlecraft]] {{ship||Niagara|shuttlecraft}} and {{ship||Sutherland|shuttlecraft}} made a formal landing within the terraformed interior. While there, [[Spock]] realized the potential benefits and dangers of the vessel's engineering core. ({{c|TOS|Mission's End, Issue 1}})
+
+Between [[2264]] and [[2270]], the [[Archernar IV contact station]] was installed in orbit. Its staff of 13 included [[Ambassador]] Cassady and [[Bill Hadley]]. A docking station with an [[airlock]] was also added to the hull of Archernar IV to simplify entry and exit.
+
+In [[2270]], following a petition with the [[Federation Council]], the ''Enterprise'' returned to Archernar IV for a ceremony to make Archernar IV a Federation Protectorate. As a [[landing party]] approached in the [[shuttlecraft]] {{ship||Columbus|NCC-1701/2}}, the high administrator's son [[Kel-M]] [[rebel]]ed and engaged planetary defenses — an [[Omega-weapon]] that destroyed the contact station, killing eleven people. A small [[quantum singularity]] formed in the wake of the explosion, and [[Montgomery Scott]] was forced to eject the ''Enterprise''{{'}}s [[warp core]], which drove the singularity out of the system. Kirk rammed the ''Columbus'' into the Archernarian control chamber, killing Kel-M and rescuing the high administrator. Kirk nominated Scott for a [[prantares Ribbon|Pentares Ribbon of Commendation]] for his actions. ({{c|TOS|Mission's End, Issue 2}})
+
+A rescheduled signing ceremony near Archernar IV's [[Heart of God]] was disrupted when an organized [[slavery|slave]] [[rebellion]] of [[Crawler]]s ran off with a section of the engineering core, which triggered an [[auto-destruct]] cycle. ({{c|TOS|Mission's End, Issue 3}})
+
+Damage to the core began to produce a rift in [[pan-dimensional space]]. After the [[civil war]] was ended by the high administrator, and the pieces of the core restored, the engineering core powered up for a dimensional jump outside the [[prime universe]]. The remaining [[Starfleet]] [[officer]]s left the station and fled the area alongside the ''Enterprise''. A fleet of [[Orion]] interceptors remained and were caught in the wake as Archernar IV vanished into another dimension. ({{c|TOS|Mission's End, Issue 5}})
+
+==Species==
+* [[Archernarian]]
+* [[Crawler]]
+* {{dis|Dragon|Archernar IV}}
+
+==Technology==
+* [[graviton]] [[force field]]
+* [[Heart of God]]
+* [[omega-weapon]]
+* [[sensor]]
+* [[viewscreen]]
+
+==Appendices==
+===Connections===
+{{nCC-1701 planets (2265-2270)}}
+
+===Appearances and references===
+====Appearances====
+* ''[[Mission's End]]''
+
+[[category:planets]]
+[[category:generational ships]]
+[[category:worldships]]

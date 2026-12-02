@@ -1,0 +1,30 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Dol'drm", revision 3496391. https://memory-alpha.fandom.com/wiki/Dol'drm?oldid=3496391
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler SNW}}
+{{sidebar species
+| image     = Bioscan of a Dol'drm.png
+| caption   = A bioscan of a typical Dol'drm
+| type      = [[Arachnid]]
+| language  = Unknown
+| planet    = {{dis|Dol'drm|planet}}, [[Sol system]]
+| quadrant  = [[Alpha Quadrant]]
+}}
+The '''Dol'drm''' were a [[pre-warp]] [[spacefaring civilization|spacefaring]] [[arachnid]] [[species]], [[native]] to the [[planet]] {{dis|Dol'drm|planet}} in the [[Sol system]].
+
+== History ==
+[[Distant past#65 million years ago|65 million years ago]], the Dol'drm were in open conflict with the {{dis|Martian|prehistoric}}s.
+
+Dol'drm possessed spacecraft, which allowed them to travel at least as far as [[Mars]] and [[Earth]].
+
+At one point, a Dol'drm ship crashed onto Mars. The occupants left the wreck and began "feeding" on the planet. The only way the Martians could figure out to stop the incursion was to physically tear away the land around the site, at the cost of some two million Martian lives. This action left a massive scar across the planet, in what would become known as [[Valles Marineris]].
+
+Another Dol'drm ship was discovered by an [[away team]] from the [[time-travel]]ing {{USS|Enterprise}} to have crash-landed on Earth. It was speculated by the away team that it was a colony vessel.
+
+The Martian [[Cassell]] destroyed the Dol'drm homeworld, decimating the Dol'drm population. The ultimate fate of the species remains uncertain.
+
+The Dol'drm were entirely unknown to [[human]]ity until the USS ''Enterprise'' time-traveled 65 million years in the past, from [[2262]]. After their return, all information regarding what the ''Enterprise'' had learned was [[classified]]. ({{SNW|Valles Marineris}})
+
+== Individuals ==
+*[[Unnamed Dol'drm]]
+[[Category:Species]]

@@ -1,0 +1,66 @@
+id: source.memory-alpha-boreth
+type: source
+title: 'Memory Alpha: Boreth'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-boreth
+    revision_id: 3508462
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Boreth
+    url: https://memory-alpha.fandom.com/wiki/Boreth
+    revision_id: 3508462
+    retrieved: '2026-12-01'
+    pageid: 8812
+    timestamp: '2026-09-05T23:33:06Z'
+    categories:
+    - Moons
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Boreth
+        orbital: Boreth, 2257.jpg
+        ocaption: Boreth and companion
+        surface: Boreth, 2369.jpg
+        scaption: The Boreth Monastery in 2369
+        type: Planetary body
+        class: M
+        satellites: A companion body
+        affiliation: Klingon Empire
+        status: Habitable
+        location: Boreth system; Beta Quadrant
+        datestatus: '3196'
+    sections:
+    - Astronomical data
+    - History
+    - Inhabitants
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Boreth", revision 3508462
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/boreth.wiki

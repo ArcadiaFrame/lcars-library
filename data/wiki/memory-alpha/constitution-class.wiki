@@ -1,0 +1,735 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Constitution class", revision 3522979. https://memory-alpha.fandom.com/wiki/Constitution_class?oldid=3522979
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{Sidebar starship class
+|name       = ''Constitution'' class
+|dt         = ''Constitution'' class
+|tab1       = 2254
+|tab2       = 2262
+|tab3       = 2267
+|t1image    = USS Enterprise profile view, 2254-R.jpg
+|t2image    = Constitution Class 2262.jpg
+|t3image    = Constitution Class 2267.jpg
+|t1caption  = The USS ''Enterprise'' in 2254
+|t2caption  = The  USS ''Enterprise'' in 2262
+|t3caption  = The USS ''Enterprise'' in 2267
+|owner      = {{Federation}}
+|t1owner    = {{Federation}}<br>[[Terran Empire]]
+|operator   = [[Starfleet]]<br>[[Imperial Starfleet]]
+|type       = {{class|Starship}}<br>[[Class I heavy cruiser]]
+|t1active   = [[2240s]]&ndash;[[2270s]]
+|t2active   = [[2240s]]&ndash;[[2270s]]
+|t3active   = [[2240s]]&ndash;[[2270s]]
+|length     = 288.6 [[meter]]s<sup>[[#footnote 2|2]]</sup>
+|t2length   = 442 [[meter]]s<sup>[[#footnote 2|2]]</sup>
+|beam       = 127.1 meters
+|t2beam     = 201 meters
+|height     = 72.6 meters
+|t2height   = 93 meters
+|mass       = Nearly 1,000,000 [[gross ton]]s
+|t2mass     = 190,000 [[metric ton]]nes (gross tonnage)
+|decks      = 22
+|t1crew     = 203
+|t2crew     = 203 {{small|(2261)}}
+|t3crew     = 430
+|speed      = [[Warp factor|Warp 6]] {{small|(max. safe [[cruising speed]])}}<br>Warp 8 {{small|([[emergency speed]])}}
+|t1speed    = [[Warp factor|Warp 7]]
+|armament   = 6 [[phaser emitter]]s<br>2 fore [[torpedo launcher]]s<br>Aft torpedoes<br>[[Antimatter charge]]s
+|t2armament = 6x [[Phaser bank]]s {{small|(total output ~1.61E26W)}}<br> 2x [[Photon torpedo]] [[Torpedo launcher|tubes]]
+|defenses   = [[deflector shield|Hull deflector shields]]
+|t2defenses = [[deflector shield|Hull deflector shields]]
+|t1image2   = 
+|t1caption2 = The  USS ''Enterprise'' in 2254
+|t2image2   = USS Enterprise 2260 Bottom.jpg
+|t2caption2 = The USS Enterprise in 2260
+|t3image2   = USS Defiant orbiting Earth, 2155.jpg
+|t3caption2 = The USS Defiant
+|t3image3    = 
+|t3caption3  = 
+|t3decks=23}}
+
+{{disambiguation link}}
+The '''''Constitution''-class''' was a [[Federation]] {{class|Starship}}, [[Class I heavy cruiser]] that was utilized as premier exploratory [[Starfleet]] [[starship|vessels]] during the mid-[[23rd century]].
+
+They were designed for long duration exploration and patrol missions with minimal outside support and were best known for their celebrated missions of galactic exploration and [[diplomacy]]. These starships were capable of operating on [[five-year mission]] cycles, with an operating endurance of eighteen years. ({{s|TOS}}; {{s|TAS}}; {{s|SNW}}; {{DIS|Brother}} ''display graphic'')
+
+== Design ==
+[[File:USS Enterprise details and specs.jpg|thumb|Specifications of the USS ''Enterprise'']]
+During the mid-23rd century, at least twelve ''Constitution''-class starships were commissioned by Starfleet. ({{TOS|Tomorrow is Yesterday}}) Construction of these starships occurred at [[Earth]]'s [[San Francisco Fleet Yards]], [[California]], and [[Luna]]'s [[Tranquility Base]]. ({{TAS|The Counter-Clock Incident}}; {{ENT|In A Mirror, Darkly}}; {{DIS|Brother}} ''display graphic'') During construction, many of the same unit components for the ''Constitution'' class were also used in other ships built around same time such as the {{class|Sombra}}. ({{SNW|All Those Who Wander}})
+[[File:USS Cayuga CGI Wireframe.jpg|thumb|Specifications of the USS ''Cayuga'']]
+The ''Constitution''-class was generally designed for the roles of [[exploration]], [[patrol]], and sometimes [[defense]] when necessary. ({{TOS|The Cloud Minders}}) Within [[Federation space]], these vessels were viewed as having the role of protector within the [[civilian]] community. ({{TOS|Mudd's Women|The Conscience of the King|The Trouble with Tribbles}})
+
+Two of the most notable [[designer]]s and contributors to the Constitution-Class design were [[Larry Marvick]], whose work included designing the controls for [[engineering]], ({{TOS|Is There in Truth No Beauty?}}) and [[Doctor]] [[Richard Daystrom]], who was responsible for the basic design of the [[computer]]s used aboard this class. ({{TOS|The Ultimate Computer}}) In the [[2260s]], one brilliant engineer not involved with the construction became familiar with the design. As a result, Constitution-class [[Captain]] [[James T. Kirk]] of the {{USS|Enterprise|NCC-1701}} stated that his [[chief engineer]], [[Lieutenant Commander]] [[Montgomery Scott]] "''knew everything about that ship there is to know. More than the men who designed it.''" ({{TOS|The Apple}}) Indeed, Scotty even once [[bet]] Marvick himself that "''a [[bottle]] of [[scotch]] says you can't handle the controls you designed.''" ({{TOS|Is There in Truth No Beauty?}})
+
+When the concept was initially created, the designers imagined the class to be built in modular components that could be swapped out for upgrades and to extend the lifespan of the class ships. This was especially important because these ships were often on the front lines. ({{SNW|Strange New Worlds}}; {{TOS|Where No Man Has Gone Before|The Corbomite Maneuver}}; {{film|1}})
+
+Despite the successes of the class, exemplified by the performance of the ''Enterprise'', under Captain [[James T. Kirk]], the mission parameters for the ''Constitution''-class also meant that the vessels of the class operated under highly dangerous circumstances, resulting in a relatively high loss rate, and that being assigned to one was hazardous at best.
+
+
+=== Mirror universe versions ===
+The ''Defiant'' emerged in the [[22nd century]] [[mirror universe]], where the Tholians of that universe had created the interphase rift by detonating a [[tricobalt]] warhead within the [[gravity well]] of a dead [[star]]. The ''Defiant'' was initially captured by the Tholians, but later taken over by the [[Terran Empire]] with control of the ship finally passing to {{mu|Hoshi Sato}}. ({{ENT|In A Mirror, Darkly|In A Mirror, Darkly, Part II}})
+
+[[File: USS Defiant Terran.jpg|thumb|The ''Defiant'' as modified by the Terran Empire]]
+In [[2256]] the {{USS|Discovery}} became inadvertently trapped in the mirror universe, where its crew discovered that the ''Defiant'' had in the meantime undergone substantial modifications while it had been in the service of the Terran Empire. ({{DIS|Despite Yourself}}) Upon her return to the prime universe however, their findings became part of all the intelligence pertaining to the USS ''Discovery'' that was sequestered by [[Starfleet Command]] as strictly classified after the ship had disappeared yet again in 2258. ({{DIS|Such Sweet Sorrow, Part 2}}) It explained why the command crew of the USS ''Enterprise'' was not aware of ''Defiant''{{'}}s fate when it chanced upon her derelict hulk in 2268, shortly before she transited into the mirror universe, also unbeknownst to the ''Enterprise'' command crew at the time. ({{TOS|The Tholian Web}})
+
+In 2267, the {{ISS|Enterprise|NCC-1701}} was a ''Constitution''-class starship of the Imperial {{mu|Starfleet}} identical in configuration to the prime ''Enterprise'', as was discovered by ''her'' command crew when they too became inadvertently trapped on the mirror universe version of their ship. ({{TOS|Mirror, Mirror}}) They were unaware of the fact that she had been based off the USS ''Defiant'' whose transition into the mirror universe they would only witness the following year, although remaining unable to connect the dots.
+
+== History ==
+=== 2240s - Construction & launch ===
+The ''Constitution''-class was planned and launched in earnest in the 2240s, with future ''Enterprise'' captain, [[Robert April]], present when the ship's unit components were built. ({{TAS|The Counter-Clock Incident}}) 
+
+The first ship, the {{USS|Constitution}}, was tested and launched sometime prior to April 2245, with the {{USS|Enterprise|NCC-1701}} launching on [[April|April 11]], [[2245]], ({{DIS|Brother}} ''display graphic''; {{SNW|Strange New Worlds}} ''[[Enterprise dedication plaque]]'') and followed by the {{USS|Constellation|NCC-1017}} and the {{USS|Cayuga}}, which launched later the same year. ({{PIC|The Star Gazer}} ''commemorative plaque'', {{SNW|Hegemony}} ''display graphic'')
+
+{{bginfo|During the conception of ''Star Trek'', the producer's original intent was that the "''Enterprise''-class [sic] starships have been in existence for about forty years," according to the reference book ''[[The Making of Star Trek]]'' (p. 203). Author [[Stephen Whitfield]], who had full access to production sources and staff (p. 12), wrote the book during the production of [[TOS Season 2|season two]] in 1967, narrowing the class launch window down to the mid-2220s, as the ''Original Series'' showrunners had placed their series exactly three-hundred years into the future from the production year of the underlying series season (p. 209).}}
+
+=== 2250s - First contacts & Klingon War ===
+Many discoveries and additions to Federation space were made during the early 2250s, with some major notable events.
+
+During the early [[2250s]], the ''Constitution''-class starship, USS ''Enterprise'', made [[first contact]] with the [[Talosian]]s on [[Talos IV]]. This combined with her numerous other discoveries and achievements made her the Federation [[flagship]]. ({{TOS|The Cage}})
+
+By this point the ''Constitution''-class starships were considered Starfleet's premier vessels, as they were usually on the front lines patrolling [[Federation space]] and exploring uncharted areas just within the Federation's borders. ({{TOS|The Cage}}; {{DIS|Will You Take My Hand?}})
+
+Around the latter half of [[2254]], ''Constitution''-class vessels were outfitted with the latest technology. ({{TOS|The Cage}}; {{DIS|Will You Take My Hand?}}; {{SNW|Spock Amok}})
+
+In 2256, a war broke out with the newly reunited Klingon Empire after nearly a century. During this time, ''Constitution-''class starships were ordered off the front lines to patrol other regions of space while warships and other parts of the fleet were diverted to the war. This order took a toll on their crews. 
+
+[[File:USS Discovery rendezvousing with USS Enterprise.jpg|thumb|left|''Enterprise'' rendezvous with the ''Discovery'', 2257]]
+During the {{dis|Federation-Klingon War|2256-57}} most ''Constitution''-class ships were kept as a unit of last resort. At the time, the {{USS|Defiant|NCC-1764}} was assigned to patrol [[Sector 006]], while the {{USS|Enterprise|NCC-1701}} was ordered to continue its then five-year mission under Captain [[Christopher Pike]]. ({{DIS|Despite Yourself|Brother}}) However, the {{USS|Constitution}} had engaged four {{class|D7|2256}} class warships at the [[Battle of Zeta Reticuli]]. ({{SNW|Orders of Magnitude}}) During this time, with the ships out away on their five-year missions, it was rare to see a ''Constitution''-class ship at all. ({{DIS|Despite Yourself|Brother}})
+
+During the war and with resources being diverted to emergency fleet repairs, ''Constitution'' class starships were not a priority to keep refitted, with other ships more important to the war effort such as the {{class|Crossfield}} with its [[spore drive]] receiving more attention to increase the chances of winning. ({{DIS|Will You Take My Hand?|Through the Valley of Shadows}})
+
+After the war, Starfleet began slowly modernizing the fleet in 2258, with personnel uniforms first. Aboard the ''Enterprise'', new colorful [[Starfleet uniform (late 2230s-2250s)#Type B|Starfleet uniforms]] were adopted before some other ships. These uniforms did away with the dark blue color, reintroducing the division colors of gold for the command division, a slightly lighter blue and white for the sciences, along with red for the operations division, replacing the silver for the sciences and copper for the operations division. ({{DIS|Brother}})
+
+=== 2260s - Post-war ===
+[[File:USS Enterprise, 2259.jpg|thumb|The USS ''Enterprise'', ''Constitution''-class, circa 2259]]
+The late 2250s and 2260s were a time of Starfleet returning to their roots of exploration after the war, with several milestones of discovery such as the 5 year mission under Captain James T Kirk.
+
+After the war, Starfleet began fleet wide upgrades to most vessels, especially ''Constitution''-class starships and other ships built with the same components such as the ''Sombra'' class. After the USS ''Enterprise'' had sustained major damage in late 2258 destroying part of her front saucer, the ''Enterprise'' and many other ships in the fleet received any of the same refits and hull adjustments. Upgrades were also applied internally such as the main artificial intelligence and transporters systems. At this time, holographic communication systems were dropped and removed, at least for the time being, from the class. ({{DIS|Such Sweet Sorrow, Part 2}}; {{SNW|Strange New Worlds}})
+
+In 2259, the class' USS ''Enterprise'', which was responsible, helped clean up the mess at the planet [[Kiley 279]] due to the battle with [[Control]] accidentally being nearby and affecting the planet. As a result of [[General Orders and Regulations|general order 1]] being violated, it was renamed the "[[Prime Directive]]". ({{SNW|Strange New Worlds}})
+
+In 2259, the ''Constitution''-class USS ''Enterprise'' was the first Federation vessel to make contact with Gorn ships, participating in several skirmishes and battles with them. ({{SNW|Memento Mori}})
+
+In 2265, with more advancements in ship technology over the last half decade, ships of the ''Constitution'' class along with others in the fleet such as the {{type|Antares type}} began being upgraded and extensively refitted over the next few years. The ''Constitution''-class starship, the ''Enterprise'' was at least one of the first to receive these extensively refits around 2265 in preparation for her first five-year mission under [[James T. Kirk]]. ({{TOS|Where No Man Has Gone Before|The Ultimate Computer}})
+
+[[File:USS Enterprise leaving galactic barrier.jpg|thumb|left|The unique configuration of the ''Enterprise'' in 2265]]
+Many ''Constitution''-class vessels continued their exploration missions during the late 2260s, and the ''Enterprise'' went on perhaps the greatest mission to date under the command of James T Kirk, discovering and making contact with many new species. ({{TOS|Where No Man Has Gone Before|The Corbomite Maneuver|Turnabout Intruder}}; {{TAS|Beyond the Farthest Star}})
+
+By the year [[2267]], many ''Constitution''-class starships had been upgraded. An example of this was when a gathering of the class when a large group was assembled at [[Starbase 11]] for refitting and repairs, with all having the same modern components and exterior hull appearance. By this time the ''Enterprise'' had also been fully repaired, with new upgraded warp and impulse engines along with a new layout of interior areas that had previously been severely damaged such as the bridge and the [[Captain's ready room|ready/briefing room]]. ({{TOS|Court Martial}})
+
+In 2267, [[Commodore]] [[Matt Decker]]'s ship fell victim to what has become known as the "[[doomsday machine]]" when it was on a routine survey mission near system [[L-374]], and both the ship and crew were lost, however the Doomsday machine gave the federation valuable insight into potential future uses of [[Neutronium-alloy fiber|neutronium]] for alloys. ({{TOS|The Doomsday Machine}})
+
+One major encounter with a new and unexpected lifeform occurred in [[2268]] when the [[Vulcan]]-manned USS ''Intrepid'' was lost with its entire crew in a fatal encounter with a huge [[space amoeba|simple cellular being]] in [[star system]] [[Gamma 7A system|Gamma 7A]] of [[Sector 39J]]. The ''Enterprise'' responded, managing to resolve the situation by eliminating the threat. ({{TOS|The Immunity Syndrome}})
+
+The late 2260s also provided valuable insight into potential Federation medicine. The USS ''Exeter'' became infected with an unknown virus from a residue from [[Biological weapon|biological warfare]] which had raged on [[Omega IV]] and which the ship was orbiting, again killing her entire crew, save for its captain, [[Ronald Tracey]]. While undamaged, the contaminated ship was for the time being left adrift. When the ''Enterprise'' responded, the crew was able to find a way to get their responding crew off the surface and find an answer and solution to curing the virus. ({{TOS|The Omega Glory}})
+
+''Constitution''-class vessels participated in new technology advancements during this time, such as in late [[2268]], when the starships ''Excalibur'', ''Hood'', ''Lexington'', and ''Potemkin'' gathered together and took part in the disastrous testing of the [[M-5 multitronic unit]]. The new computer had been placed in control of the ''Enterprise'' due to their role of occasional experimental testing, with an example being of adopting and testing new equipment and uniforms before the rest of the fleet at times. During the confrontation, the ''Excalibur'' was severely damaged, with all hands lost. The ''Lexington'' also was brutally assaulted by the M-5 computer when the unit became unstable. ({{TOS|The Ultimate Computer}})
+
+More notable areas of other explorations, plus strange encounters, was when the ''Defiant'' responded to a distress call from an unexplored sector of space, claimed by the [[Tholian Assembly]]. Shortly upon entering the region, the ''Defiant'' crew began experiencing sensory distortion, and insanity quickly spread throughout the ship. The ship's surgeon was unable to determine what was happening, and eventually, the insanity induced by the phenomenon led the crew to kill each other. ({{TOS|The Tholian Web}})
+
+[[File:USS Defiant in Tholian drydock, 2155.jpg|thumb|left|The ''Defiant'' in a Tholian drydock facility]]
+Three weeks later, Starfleet ordered the ''Enterprise'' to mount a search mission to locate the ''Defiant''. On stardate 5693.2, the ''Enterprise'' located her adrift, finding ''Defiant'' lost between universes in a space warp. As a result of a later [[phaser]] exchange between the ''Enterprise'' and two {{dis|Tholian ship|23rd century}}s, a hole was created through the [[spatial interphase]], pushing the ''Defiant'' into the [[mirror universe]]. ({{TOS|The Tholian Web}})
+
+=== The refit of the 2270s and conversion to the ''Constitution II'' class ===
+Following a proud and full decade of achievements and discoveries, it was time for the latest upgrades and extreme advancements to be applied. In the early [[2270s]], the ''Constitution'' class, with the ''Enterprise'' first, underwent massive refitting and redesign which was so radically different from previous iterations that it would be known as the {{class|Constitution II}}. After this point, nearly all ''Constitution I'' class vessels were decommissioned or relegated to the back lines as training vessels in favor of the upgraded ships from the new class. At least one of the ''Constitution I'' class ships was retired to the fleet museum, in memory of the class' important legacy ({{film|1}}; {{PIC|The Bounty}})
+
+== Legacy ==
+[[File:Connie, 2384.jpg|thumb|A computer image of a ''Constitution''-class ship]]
+In [[2384]], {{dis|Kathryn Janeway|hologram|Hologram Janeway}} was able to [[hologram|holographically]] change the {{USS|Protostar}}'s [[control console]]s to those of a mid-23rd century ''Constitution''-class [[starship]] so that the [[Enderprizian]] &ndash; who were familiar with the consoles of the {{USS|Enterprise|NCC-1701}} from that era &ndash; could help pilot the ''Protostar''. ({{PRO|All the World's a Stage}})
+
+An [[animation|animated]] [[image]] of a ''Constitution''-class ship was used in ''[[Temporal Mechanics 101]]'', as presented by [[Doctor]] [[Erin Macdonald]] of [[Starfleet Academy]]. ({{PRO|Temporal Mechanics 101}})
+
+By [[2401]], the original ''Constitution'' class had been completely phased out, though a few remained as training vessels. At least one ''Constitution''-class starship retaining its original design, the {{USS|New Jersey}}, was preserved in the [[Fleet Museum]] in its late 2260s configuration. ({{TNG|Relics}}; {{PIC|The Bounty}})
+
+The time-displaced Commander [[Rayner]] from [[3191]] used the fact that [[Lieutenant]] [[Gen Rhys|Rhys]]'s favorite kind of starship was the 23rd century ''Constitution'' class as proof that he knew the man in the future. Rhys had told Rayner that he loved the ship's curves, something that Rayner himself agreed with. ({{DIS|Face the Strange}})
+
+== Technical data ==
+=== Physical arrangement ===
+[[File:Constitution class schematics profile.jpg|thumb|Profile schematic: [[bridge]], [[shuttlecraft hangar]], [[secondary hull]], [[main sensor]], [[sensor array]] top/bottom]]
+[[File:Constitution class schematics, NCC-1700.jpg|thumb|Dorsal schematic: [[phaser bank]] [[port|p]]/[[starboard|s]], [[impulse power]], [[space/warp propulsion unit|space/warp propulsion 2 units]], [[primary hull]] ]]
+The ''Constitution''-class featured the [[saucer section]]-[[engineering section]]-[[warp nacelle]] layout common to most Starfleet vessels. All ship configurations of the class of the appeared to be identical at first glance, but closer inspection revealed minor detail differences on certain vessels. ({{TOS|The Cage|The Ultimate Computer}}; etc.)
+
+The modular design of the ''Constitution'' class allowed for component separation in times of crisis. If an emergency was confined to the [[nacelle|warp engine nacelles]], it was theoretically possible to disengage and jettison the secondary hull while keeping the bulk of the vessel's main section intact. Any hull separation was considered a dangerous procedure and not always an option. ({{TOS|The Apple|The Savage Curtain}})
+
+Though not an aerodynamic craft, in emergencies, ''Constitution''-class vessels were able to break orbit and enter a [[class M]] [[planet]]'s upper [[atmosphere]] (and maintain altitude control while passing through it) for a limited period of time, conditional on the ship's ability to re-achieve escape velocity. ({{TOS|Tomorrow is Yesterday}}; {{SNW|Strange New Worlds}})
+
+=== Propulsion systems ===
+==== Warp engines ====
+[[File:USS Enterprise at warp.jpg|thumb|The ''Enterprise'' at warp]]
+The main engine of ''Constitution''-class starships was a [[warp drive]] engine unit. This unit was powered by a [[warp core]] reactor unit that mixed [[deuterium]] and [[antimatter]] together in order to create the vast amounts of energy in the form of [[electro-plasma]] required for the warp engines to function. This electro-plasma was then sent up into the [[warp coil]]s located in the ship's engine nacelles on the secondary hull, allowing the warp coils and the [[warp field generator]] to work together to create a [[warp bubble]] to bend the fabric of spacetime behind the ship and contract it in front allowing the ship to move faster than the speed of light while also using [[subspace]].
+
+The ''Constitution'' class of starship were [[lithium]]-, and later [[dilithium]]-{{dis|power|physics}}ed [[warp engine]]s that fueled a [[matter]]/[[antimatter]] [[propulsion system]] over its service lifetime. ({{TOS|Where No Man Has Gone Before|Mudd's Women}}; {{DIS|Brother}} ''display graphic'') Altogether this allowed the class to spec a maximum safe [[cruising speed]] of [[Warp factor|warp 6]] (or 384{{var|[[speed of light|c]]}}) and an [[emergency speed]] of warp 8 (or 512{{var|c}}). ({{TOS|Amok Time|Obsession}}; {{TAS|One of Our Planets Is Missing}}; {{DIS|Brother}} ''display graphic'')
+
+[[File:Constitution Class Nacelle Control.jpg|thumb|Nacelle control room]]
+During the mid-2250s the ship was more than capable of operating nominally at warp 7. ({{TOS|The Cage}}) By the 2260s such a speed was unusual; Kirk's order of warp 7 in pursuit of an unknown ship after the destruction of [[Cestus III]] surprised the bridge crew, and both [[Spock]] and Scott advised against sustaining the speed. ({{TOS|Arena}})
+
+The ''Enterprise'' infrequently reached warp 8; Kirk's order for the speed during the above pursuit alarmed Spock and Scott. ({{TOS|Arena}}) Scott confirmed, when asked if the ship could be capable of warp 8, that he could, and offered "''maybe a wee bit more,''" even offering to, "''sit on the warp engines myself and nurse them,''" if needed. ({{TOS|That Which Survives}}) While the ''Enterprise'' had once engaged at warp 9 to escape the [[Romulan Neutral Zone]], ({{TOS|The Enterprise Incident}}) doing so was highly discouraged because it was an unsafe velocity, as was noted following when the ship was taken over by the [[Beta XII-A entity]]. ({{TOS|Day of the Dove}})
+
+With further modifications or influences, the ''Enterprise'' managed to even push beyond warp 9 on more than one occasion, once following modifications made by [[Lokai]], it exceeded warp 10, and again achieved warp 10 when it was drawn into the [[creation point]]. ({{TOS|Let That Be Your Last Battlefield}}; {{TAS|The Magicks of Megas-Tu}})
+
+The ''Enterprise'' was also twice modified to achieve a speed of warp 11. The first time was when the probe ''[[Nomad]]'' increased the ship's engine efficiency by 57% in [[2267]] and allowed the ship to reach warp 11, but Kirk persuaded ''Nomad'' to reverse its "repairs" because the ship's structure could not stand the stress of that much power, and it would eventually destroy the ship. ({{TOS|The Changeling}}) The second time followed when more extensive modifications were made to the ship by the [[Kelvan]]s in [[2268]], who were able to produce velocities that were far beyond the reach of Federation science, allowing the ''Enterprise'' to safely maintain a cruising speed of warp 11 while traveling through the intergalactic void. These upgrades would later be removed, and helped Starfleet make advancements for much faster warp in the [[Constitution II class]]. ({{TOS|By Any Other Name}}; {{film|1}})
+
+The maximum warp speed recorded for this class by itself was warp 14.1, achieved by the ''Enterprise'' due to sabotage to the vessel's [[warp drive]] system. While the ship itself was not structured to take that speed for any length of time, the ''Enterprise'' was able to maintain that velocity for nearly fifteen minutes. ({{TOS|That Which Survives}})
+
+The ''Enterprise'' artificially maintained stability at warp 22 while tractored to a ship going warp 32. ({{TAS|The Counter-Clock Incident}})
+
+If the reserves for the [[antimatter engine]] ever dropped of the [[indicator]] below two [[anti-kilo]]s, the engines would no longer [[regenerate]]. ({{TAS|One of Our Planets Is Missing}})
+
+===== Bussard collectors =====
+[[File:Constitution class Bussard collecting deuterium.jpg|thumb|Bussard collector collecting a vast amount deuterium from a nebula]]
+The ''Constitution'' class was equipped with [[Bussard collector]]s at the front of the [[Nacelle|warp nacelles]]. The primary purpose of Bussard collectors was that they could be used to collect interstellar hydrogen (in the form of [[deuterium]]) as fuel, and other various particles as needed for the ship. In times of emergency, Bussard collectors could also be used to expel these gases, along with the vessel's [[Electro-plasma|warp drive plasma]]. Bussard collectors were very useful for when these ships passed through a hydrogen rich nebula, as it allowed them to pull in hydrogen more efficiently than out in regular space. Hydrogen deuterium collected was used as the primary fuel source for the constitution class starship and their [[warp core]]s. Bussard collectors on ''Constitution'' vessels had rotating intake impellers to help draw the gases in, though these would be unable to function if the [[warp drive]] system went offline, or if power was diverted to a specific system. ({{TOS|The Cage|Where No Man Has Gone Before|The Corbomite Maneuver}}; {{DIS|Context Is for Kings|Will You Take My Hand?}}; {{SNW|Strange New Worlds|Lost in Translation}})
+{{clear}}
+
+==== Impulse Drive ====
+[[File:USS Enterprise maintaining impulse thrust.jpg|thumb|A close-up of the impulse drive assembly in 2266]]
+The main sub light drive on ''Constitution''-class starships was an [[impulse drive]], located at the back of the saucer/primary hull section of the ship and was where fusion exhaust propelled the ship. The impulse drive was capable of going to at least warp factor 1 at full speed, though vessels of the class needed to use their warp drive engines to go faster.
+
+A fusion explosion equivalent to at least 97.835 [[megaton]]s would result if the impulse engines were overloaded in 2267. ({{TOS|The Doomsday Machine}})
+
+=== Tactical systems ===
+While the ''Constitution'' class was never meant as a [[warship]], the vessel was adequately well-armed for dealing with various threats. Exercising Federation defense policy and if need be, sustained conflict was built into them. Thus, they carried an array of weapons thus allowing them to hold their own against even [[D7 class|dedicated]] warships of its day. ({{TOS-R|Errand of Mercy}}, et al.)
+
+===== Laser cannons =====
+[[File:USS Enterprise firing phasers.jpg|thumb|USS ''Enterprise'' firing her main batteries]]
+[[File:USS Enterprise firing phasers in 2259.jpg|thumb|...and seen firing a single beam]]
+During the early [[2250s]] when they were launched, ''Constitution''-class heavy cruisers were armed with a complement of [[directed energy weapon]] laser cannons. Laser cannons were an upgrade over the phase cannons on previous ships in Starfleet, and were most notably used during the {{dis|Federation-Klingon War|2256-57}} in 2256. Laser cannons possessed enough {{dis|power|physics}} to destroy half a [[continent]] in a concentrated bombardment. ({{TOS|The Cage|The Menagerie, Part I|The Menagerie, Part II}})
+
+By 2258, laser cannons were replaced with phaser banks on most starships due to upgrades. ({{TOS|The Cage}}; {{DIS|Such Sweet Sorrow, Part 2}}; {{SNW|Lift Us Where Suffering Cannot Reach}}; {{TOS|Balance of Terror}})
+{{bginfo|According to the ''[[Star Trek Spaceflight Chronology]]'' (p. 164), the advanced ship-board laser banks used by ''Constitution''-class starships were upgraded to phaser banks four years after the ''Enterprise'' had visited [[Talos IV]] in "The Cage".}}
+
+===== Phaser banks =====
+[[File:Phaser Control Room.jpg|thumb|left|Phaser control room]]
+In 2258, laser cannons were replaced with the newer phaser banks. These phasers offered a greater increase in weapon power and flexibility. In order to prepare the ship for firing, the main phasers needed to be energized, primed, and brought to full power. ({{TOS|The Corbomite Maneuver|Balance of Terror|Arena}}) 
+
+[[Phaser tracking control]]s were also used in phaser operation. ({{TOS|The Tholian Web}})
+
+Phaser banks had a range of approximately ninety thousand [[kilometer]]s. ({{TOS|The Corbomite Maneuver|Balance of Terror|Arena}})
+
+An output of approximately 1.61E26 watts. ({{SNW|New Life and New Civilizations}})
+
+The ''Constitution''{{'}}s [[main phaser]]s were targeted via [[directional beam]] produced by the [[navigator]] or [[helmsman]], or [[chief tactical officer]] at the tactical bridge station. Phasers could be supported via a direct line of communication with [[phaser crew]]s located in the [[phaser control room]], who managed the phasers and other tactical systems during a skirmish to make sure everything was working properly.  ({{TOS|The Corbomite Maneuver|Balance of Terror|Arena}})
+{{bginfo|In the early episodes of TOS, phasers needed to be fired by phaser gun crews. This was later retconned in later episodes and shows where the helmsman, navigator, or chief tactical officer would instead fire the weapons without needing to contact the phaser crews. Instead, the phaser crews were responsible for the maintenance and ensuring the phasers were working out of and during combat.}}
+[[File:Constitution II class phaser bank diagram.jpg|thumb|Diagram of forward phaser bank]]
+These ship-mounted phasers were capable of being adjusted to a rate as low as 1/100th power, and like hand phasers were capable of [[stun]], heat, or disintegrate targets, including objects or beings in space or on a planet's surface. ({{TOS|The Ultimate Computer|A Piece of the Action}}) The focus could be adjusted from a narrow to a wide beam. ({{TOS|Who Mourns for Adonais?|Whom Gods Destroy|The Paradise Syndrome|A Piece of the Action}}) Targeting was typically done visually, but could also be accomplished on [[motion sensor]]s at a loss of accuracy. When only motion sensor readings were available, the ship's phasers could be set for [[proximity blast]] or a 100% dispersal pattern. ({{TOS|Balance of Terror|Errand of Mercy}})
+
+{{dthumb|USS Enterprise phasers blue remastered.jpg|USS Defiant (NCC-1764) firing aft phasers.jpg|USS ''Enterprise'' firing forward phasers|...and the USS ''Defiant'' firing aft phasers|left}}
+By [[2257]], this class of ship had a standard complement of six [[phaser emitter]]s. ({{DIS|Brother}} ''display graphic'') This included placements at port, starboard, and mid-ship, among which were two to (up to) four forward phaser banks. ({{TOS|Balance of Terror|The Paradise Syndrome}}) There were also two banks each on the port and starboard on the dorsal surface of the primary hull. Two banks covered both flanks.({{TNG|Datalore}} {{display|Constitution class schematics, NCC-1700.jpg}})
+
+By the late 2260s, the ship also had aft banks located above and below the [[shuttlebay]] on the [[secondary hull]]. ({{ENT|In A Mirror, Darkly, Part II}})
+
+{{bginfo|Based on dialogue from "The Paradise Syndrome", there were four forward phasers, though the visual effects in that episode depict two phasers firing on each discharge, suggesting a battery of eight forward phaser emitters.|In a scene description from the final draft script of "In a Mirror, Darkly, Part II", the aft phaser was said to be "beneath the hangar deck." However, the location of the aft phaser is shown on-screen to be above the hangar deck.}}
+
+===== Ground-based laser cannons =====
+In 2254, ''Constitution'' vessels carried on board [[laser cannon]]s that were [[energy]]-[[Energy beam|fed remotely]] from the ship. These were later decommissioned with the introduction of phasers. ({{TOS|The Cage|The Menagerie, Part I|The Menagerie, Part II}})
+
+==== Torpedo systems ====
+[[File:USS Enterprise fires photon torpedo.jpg|thumb|Torpedo launcher in 2267]]
+''Constitution''-class ships had [[torpedo tube]]s located on the underside of the saucer section, and at least one aft tube mounted at the end of the secondary hull. ({{TOS|Arena}}; {{ENT|In A Mirror, Darkly, Part II}}) When launching multiple Starfleet photon torpedoes in the late 2260s, this combined arsenal was powerful enough to destroy the entire surface of a planet. ({{TOS|A Taste of Armageddon}})
+
+The standard complement for launching torpedoes consisted of two forward [[torpedo launcher]]s, as well as aft torpedoes. ({{DIS|Brother}}; {{ENT|In A Mirror, Darkly, Part II}})
+
+{{bginfo|According to a line of dialogue from {{TOS|Journey to Babel}}, Kirk ordered his crew to "''fire photon torpedoes two, four, and six''", indicating that the first three torpedoes in the "even" launcher were fired. Further dialogue in scene from {{TOS|Elaan of Troyius}}, in which all tubes were brought to bear, the full spread of torpedoes from the forward tubes consisted of six photon torpedoes, again indicating two tubes capable of rapidly firing three torpedoes at one time.|Dialogue from {{TAS|More Tribbles, More Troubles}} suggests that the first tube was identified as through the command/reply: "fire one"/"one fired".|Dialogue from "A Taste of Armageddon" states that the ''Enterprise'' possessed a complement of at least "a few dozen." According to the apocryphal ''[[Star Trek Spaceflight Chronology]]'' (p. 164), in the late 2260s configuration the ship carried a total of four hundred photon torpedoes.}}
+
+==== Defensive systems ====
+The ''Constitution''-class starship had two types of [[defensive system]]s, consisting of [[deflector screen]]s and [[deflector shield|shields]]. The shield grid was divided into four segments, referred to as "number one shield", "number two shield", etc. ({{TOS|Journey to Babel|Elaan of Troyius}}) At full power, with the warp reactor tied into the shield system, it was capable of absorbing and repulsing a bombardment of energy impacts equal to the detonation of 360 [[photon torpedo]]es of the type the ''Enterprise'' was equipped with at the time, before the shielding power was completely lost. In [[2267]], for example, the ''Enterprise'' survived an attack from the ''[[Nomad]]'' probe. ''Nomad'' fired four powerful bolts of [[energy]], each with the equivalent force of ninety photon torpedoes. The first hit reduced shielding power only by twenty percent. After being hit with the equal force of 270 photon torpedoes, warp maneuvering power was lost. Shields were lost with the fourth hit. ({{TOS|The Changeling}}) A ship was not capable of firing full phasers with its screens up. ({{TOS|A Taste of Armageddon}})
+
+The deflector shield grid was much more vulnerable to intense standard [[phaser]] bombardment. In [[2268]], an [[Orion scout ship]] was able to cause buckling in some of the shields of the ''Enterprise'' after it had made just five attack runs on the ship. On the seventh run, the ''Enterprise'' lost one of its four shields. ({{TOS|Journey to Babel}}) Other more powerful weaponry could take the shields down even more easily, the [[planet killer]] for example could completely deplete a ''Constitution''-class starship's shielding power with only three hits with its [[antiproton beam]]. ({{TOS|The Doomsday Machine}})
+
+The diversion of all but [[emergency maintenance power]] to the shields had the adverse effect of reducing phaser power by fifty percent. ({{TOS|The Tholian Web}}) A single detonation of a [[nuclear warhead]] less than a hundred meters away could cause internal overloads on the ship and leak [[radiation]] through the shields to the outer regions of the ship. ({{TOS|Balance of Terror}}) Without the warp reactor to power the shields, the system was not very effective in protecting the ship. With only the [[impulse reactor]]s powering the shields, a {{class|D7}} [[Klingon]] [[battle cruiser]] could deplete a ''Constitution''-class starship's shielding power with only few passes of [[disruptor]] fire. ({{TOS|Elaan of Troyius}})
+
+=== Navigational deflector ===
+[[File:USS Enterprise fires deflector beam.jpg|thumb|The navigational deflector dish]]
+The navigational deflector dish on ''Constitution''-class vessels was mounted at the front of the secondary hull. It was mainly used to deflect/repel debris and other objects.
+
+In [[2268]] the USS ''Enterprise'' used a [[deflector beam]] to attempt to shift a large [[asteroid]] off course when it threatened the [[planet]] [[Amerind]]. The attempt failed and caused damage to the ship's power. ({{TOS|The Paradise Syndrome}})
+
+{{bginfo|[[Stephen E. Whitfield]] and [[Gene Roddenberry]]'s ''[[The Making of Star Trek]]'' (p. 191) stated of the vessel's prominent dish: "''The starship's main sensor-deflector (a parabolic sensor and asteroid-deflector) is located at the front end of the secondary hull.''" In accordance with this, [[Franz Joseph]]'s ''[[Star Trek Blueprints]]'' labeled it as the "''main sensor and navigational deflector,''" although Joseph's ''[[Star Fleet Technical Manual]]'' omitted the latter and referred to it only as the "main sensor." Some [[Matt Jefferies]] concept sketches of the ship had earlier included a dome-shaped nosecone "sensor" in place of, or perhaps covering, the dish. (''[[Star Trek: The Original Series Sketchbook]]'', p. 68; ''[[The Art of Star Trek]]'', p. 9)}}
+
+== Interiors ==
+{{see-list|Constitution class decks||''Constitution''-class decks}}
+
+The color scheme implemented aboard ''Constitution''-class ships was predominantly red-orange accents alongside white paneling. These colors were accented with soft white light or multicolored lights installed in floor and wall paneling, and later, in the ceiling. This color scheme was put in and kept from the ''Constitution''-class refit of the mid-2250s to the early [[2270]]s. ({{s|SNW}}, {{s|TOS}})
+
+<gallery>
+File:USS Enterprise corridor 2259.jpg|A typical corridor on the ''Constitution''-class, late 2250s
+File:Constitution Class Bulkheads.jpg|Standard doors and bulkheads, 2260s
+</gallery>
+
+=== Main bridge ===
+==== Overview ====
+Located at deck 1 atop of the [[primary hull]], the ''Constitution''{{'}}s [[main bridge]] directly supervised all primary mission operations and coordinated all departmental activities. Due to the age and variety of configurations of the ''Constitution'' class, bridge configurations varied from mission to mission and ship to ship.
+
+<gallery>
+File:USS Enterprise bridge dome.jpg|The translucent bridge dome
+File:USS Enterprise Bridge, 2253.jpg|Bridge of the USS ''Enterprise'' in 2253
+File:Constitution class bridge 2250s.jpg|Bridge of the USS ''Enterprise'' in 2254
+File:USS Enterprise bridge, 2258.jpg|Bridge of the USS ''Enterprise'' in 2258
+File:USS Enterprise bridge, 2259.jpg|Bridge of the USS ''Enterprise'' in 2259
+File:USS Enterprise bridge, 2267.jpg|Bridge of the USS ''Enterprise'' in 2267
+File:USS Enterprise bridge overview, 2269.jpg|Bridge of the USS ''Enterprise'' in 2269
+File:USS Enterprise bridge wide, 2269.jpg|Bridge of the USS ''Enterprise'' in 2270
+</gallery>
+
+{{bginfo|Multiple sets were used to represent the bridge of the original ''Constitution'' class. In {{s|TNG}}, a partial set was faithfully recreated for {{e|Relics}}, a full set was created for {{e|Trials and Tribble-ations}}, a new set with a slightly altered appearance was built for the two-part {{e|In A Mirror, Darkly}} and {{e|In A Mirror, Darkly, Part II}}, and starting with {{e|Such Sweet Sorrow}}, a completely new set, with updated design, bigger overall diameter, and a blend of touchscreen and classic jelly bean controls was introduced.}}
+
+==== Command chair ====
+The [[command chair]] was located in the recessed area at the center of the room, where consequently, the captain could be immediately updated on the condition of the vessel or its crew during missions, and orders could be given clearly with a minimum of effort. The chair was mounted on a circular pillar, attached to a rectangular footplate that was directly anchored to the deck. It was designed to swivel on the support so that the captain could turn to any member of the bridge crew.
+
+<gallery>
+File:Constitution command chair, 2254.jpg|The original gooseneck viewer in the mid-2250s
+File:USS Exeter command chair.jpg||A typical captain's chair during the mid-2260s
+File:Bob Wesley aboard Lexington.jpg|A high-back captain's chair during the late 2260s
+</gallery>
+
+The command chairs featured three slightly different versions of the same command chair. Most, such as the one on the {{USS|Enterprise|NCC-1701}}, featured a backrest that only reached the mid-back. The [[2250s]] and [[2260s]] version of this chair had a "gooseneck viewer" on the right armrest. ({{TOS|The Cage|Where No Man Has Gone Before}}) A few, such as that of the {{USS|Lexington|NCC-1709}}, had a full backrest. ({{TOS|The Ultimate Computer}})
+
+{{bginfo|The full backrest used for the ''Lexington'' helped visually distinguish between the bridges of that ship and the ''Enterprise''. The same full backrest was used on the set redress of the bridge for the [[mirror universe]] {{ISS|Enterprise|NCC-1701}} in the episode {{TOS|Mirror, Mirror}}.}}
+
+[[File:Captain's chair controls.jpg|thumb|The captain's chair controls]]
+The command chair also had {{dis|button|electronics}}s on either of the arm rests used to operate the [[command console]]. The left side contained the button for [[companel]], and the right side contained buttons for manually placing the ship on [[red alert|red]] or [[yellow alert]], as well as one to jettison [[ion pod|pods]]. ({{TOS|Court Martial}}) The gooseneck viewer was eliminated by [[2266]], but the other console controls remained. ({{TOS|The Corbomite Maneuver}})
+
+==== Bridge stations ====
+The command chair was position was equidistant from all the [[control console]]s that operated specific bridge stations.
+
+Piloting and navigation functions were carried out at the [[helm console]], located in the center of the room, positioned in front of the command chair. This panel consisted of three main sections.
+
+On the left was a compartment which opened automatically to permit operation of the targeting scanner. Next to this was the main control panel, which operated maneuvering [[thruster]]s, [[impulse]] engines, and fired the ship's weapons. Directly below this panel was a row of eight flip-switches provided to set warp flight speeds.
+
+The central section of the conn panel was fitted with a number of sensor monitor lights and was dominated by two main features: the alert indicator and the [[astrogator]], which was used for long-range course plotting. The [[navigation console]] had a control panel for entering the course and heading data and the flight path indicator and supplied information on any deviations or course corrections in progress. It also had controls for the weapons systems.
+
+<gallery>
+File:Constitution Tactical.jpg|Tactical station
+File:Constitution Science.jpg|Science station
+</gallery>
+
+[[File:Constitution class bridge console, 2258.jpg|thumb|left|A duotronic-based data-input bridge console]]
+Other stations on the bridge were provided for [[communications station]], [[engineering station]], [[weapons control]], [[gravity control]], [[damage control]], [[environmental engineering]], [[Science station|science]] and [[library computer]], and internal security. ({{TOS|This Side of Paradise|The Ultimate Computer}}, et al.) All computer systems aboard the ''Constitution''-class were [[duotronic]]-based. ({{TOS|The Ultimate Computer}}; {{DS9|Trials and Tribble-ations}}) During the mid-2260s, these consoles were [[203-R]] compatible. ({{TOS|Where No Man Has Gone Before}})
+
+==== Ready Room ====
+The ''Constitution'' class had at least two [[briefing room]]s, one of which was located on Deck 1 adjacent to the bridge, and the other on Deck 14. ({{s|SNW}}, {{s|TOS}}; {{TOS|Mudd's Women}})
+
+<gallery>
+File:Constitution Class Briefing Room 2250s.jpg|A standard briefing room, 2250s
+File:Constitution Class Briefing Room.jpg|The main ready room on deck one in 2261
+</gallery>
+
+{{clear}}
+
+==== Additional features ====
+[[File:USS Enterprise viewscreen, 2259.jpg|thumb|The viewscreen aboard the USS ''Enterprise'' in 2259]]
+Mounted into the room's forward bulkhead was the main [[viewscreen]]. Visual sensor pickups located at various points on the ''Constitution'' class' outer hull were capable of image magnification and allowed a varied choice of viewing angles. ({{TOS|The Corbomite Maneuver|Balance of Terror}}, et al.)
+
+[[File:Automatic bridge defense system.jpg|thumb|left|The automatic bridge defense system deployed]]
+In the late [[2260s]], along with the added turbolift, the bridge design changed from a segmented flat-panel peripheral station configuration to a completely circular design, including curved overhead viewscreens, and railings and steps which matched the arc of the circumference. At the same time, an [[automatic bridge defense system]] was also installed atop the ceiling. ({{TAS|Beyond the Farthest Star}})
+
+{{bginfo|According to production designer Matt Jefferies, dramatic necessity required the turbolift to be moved from its planned center-line position (as seen on the ''Enterprise'' model). This offset placement allowed characters to walk onto the bridge and enter scenes without being blocked by actors sitting in the command chair.|However, from new developments in Star Trek Discovery and Strange new worlds, the rotated bridge angle has been retconned, as the turbo lift now turns to go down the shaft at the back of the bridge, with room for an extra turbolift next to it which means the bridge does in fact face forward instead of being at an angle.}}
+
+=== Main engineering ===
+{{Gallery box
+| per_row = 1 / 2 / 1
+| image1 = USS Enterprise Engineering 2259.jpg
+| caption1 = USS ''Enterprise'' main engineering, 2259
+| image2 = Constitution class engineering, 2266.jpg
+| caption2 = USS ''Enterprise'' main engineering, 2266
+| image3 = Constitution class engineering, 2268.jpg
+| caption3 = USS ''Enterprise'' main engineering, 2268
+| image4 = Constitution class warp core, 2269.jpg
+| caption4 = USS ''Enterprise'' main engineering, 2269
+| image5 = Constitution class main engineering dilithium chamber.jpg
+| caption5 = USS ''Enterprise'' [[dilithium chamber]], 2269
+}}
+[[Main engineering]] was from where the ship's warp was controlled. All thrust and power systems were primarily controlled from this site, and it is also where the main dilithium crystal reactor/warp core was located for most of the ship's life. Life support was controlled separately from Deck 6. ({{TOS|The Ultimate Computer|The Corbomite Maneuver|The Naked Time|The Enemy Within|The Conscience of the King}}, {{e|Day of the Dove}})
+
+In 2259, the warp core was located in main engineering. The matter and antimatter were directed down into the reaction chamber where the dilithium crystals were and then the resulting electro-plasma was directed through unseen conduits into the warp conduits on the walls in the back of the engineering room to the warp nacelles. ({{SNW|Strange New Worlds|Ghosts of Illyria}})
+
+In 2266, the warp core was moved to a separate room called the dilithium crystal energizer room, where the main warp reaction occurred horizontally. The warp plasma conduits to the nacelles remained in main engineering but were secured being a grate. ({{TOS|The Alternative Factor}}) In 2268, the warp core was moved back to Engineering, with the dilithium crystals and main reaction occurring in a dilithium crystal converter. The matter anti-matter reaction still happened horizontally at this time and was still directed into unseen conduits beneath the engineering deck. In late 2269, a new vertical component of the warp core was added to the dilithium crystal converter. ({{TAS|The Terratin Incident}})
+
+=== Transporter rooms ===
+Extravehicular transporter to and from the ship could be accomplished by a number of transporter systems besides the airlocks, which allowed personnel or equipment to be transported over large ranges. The transporter platform featured six small pads, which were numbered clockwise, beginning with the right front. ({{SNW|Strange New Worlds}}, {{TOS|The Cage|Where No Man Has Gone Before}}) A large section in the middle of the transporter could be used to transport large cargo. ({{TOS|Dagger of the Mind}})
+
+A door in the standard transporter room wall led to a staging area where landing parties prepared for transporter. ({{TOS|The Cage}})
+
+The transporter room was also outfitted with a food replicator. ({{TOS|Tomorrow is Yesterday}})
+
+<gallery>
+File:Constitution transporter 2250s.jpg|Inward view of a [[transporter room]] from the late [[2250s]]
+File:Constitution transporter room, 2259.jpg|Inward view of a [[transporter room]] in [[2259]]
+File:Constitution class transporter room, 2268.jpg|Inward view of a transporter room, ca. [[2268]]
+File:Constitution class transporter room, 2269.jpg|Inward view of a transporter room, ca. [[2269]]
+File:Constitution transporter room from pad, 2269.jpg|View from transporter pad, ca. 2269
+File:Constitution class transporter, 2266.jpg|[[Transporter pad]]
+File:Constitution class transporter console, 2267.jpg|[[Transporter console]]
+File:Constitution class transporter room food slot.jpg|[[Replicator|Food slot]]
+</gallery>
+
+=== Science labs ===
+[[File:Constitution class science lab, 2261.jpg|thumb|''Constitution''-class science lab in 2261]]
+Various science labs, numbering fourteen in all, were located in the primary hull in the class' configuration in the 2260s. ({{TOS|Operation -- Annihilate!}})
+
+{{clear}}
+
+=== Landing bay and cargo facilities ===
+The aft [[landing bay]] provided personnel in small craft with a means of entering or exiting the vessel.
+
+The 2260s configuration of the ''Constitution''-class carried a standard complement of 4 [[shuttlecraft]], some of which were [[Class F shuttlecraft|Class F]]. ({{TOS|The Omega Glory}})
+
+The class contained at least five [[cargo hold]]s. ({{TAS|Beyond the Farthest Star}})
+
+{{bginfo|This may have varied per ship, as while the {{USS|Exeter|NCC-1672}} was specifically stated to just have four, the {{USS|Enterprise|NCC-1701}} was seen with one Class F and three other shuttles in its shuttlebay in {{TAS|Mudd's Passion}}. The same ship was also seen to have at least two Class F shuttles earlier in {{TOS|The Galileo Seven}}, so its shuttle load-out may have varied over time as well.}}
+
+<gallery>
+File:Constitution class shuttle bay, 2259.jpg|External view, 2259
+File:Galileo approaches USS Enterprise from Vulcan.jpg|External view, 2267
+File:Galileo and Columbus on hangar deck.jpg|Internal view
+File:Enterprise shuttlebay, 2269.jpg|Internal view with full complement of shuttles
+</gallery>
+
+=== Sickbay ===
+[[File:Constitution class sickbay, 2259.png|thumb|''Constitution''-class sickbay in 2259]]
+[[File:Constitution class sickbay, 2270.jpg|thumb|Biobeds in sickbay]]
+On the ''Constitution''-class starships in the late 2260s, a [[sickbay]] facility was located on Deck 6, which featured an examination room, a nursery, the [[chief medical officer]]'s office and a medical lab. At least one other medical lab was located elsewhere on the vessel, and was used for biopsy, among other things. Sickbay was considered the safest place to be on the ship during combat. ({{TOS|The Naked Time|Elaan of Troyius}}) Many of the tools used in the sickbay aboard the USS ''Enterprise'', following her launch, were designed by her first [[medical officer]], [[Doctor]] [[Sarah April]], as life aboard required frequent improvisation. ({{TAS|The Counter-Clock Incident}})
+
+{{bginfo|The sickbay set of the pilot episode {{e|Where No Man Has Gone Before}} underwent considerable changes following the shooting of the episode for the remainder of the series.}}
+
+=== Crew lounge and recreation facilities ===
+The crew/officers lounge on ''Constitution''-class starships offered an officers' lounge, adored by multiple viewpoints and with tables and a seating area.
+
+In the late 2260s, the crew lounge was located at the front of the saucer section, just above the three windows below it. ({{SNW|Strange New Worlds}})
+
+In the late 2260s due to smaller spaces from an increased crew capacity, the crew lounge was removed and split into at least six recreation rooms. These rooms usually contained [[three-dimensional chess]], [[food synthesizer]]s, and tables. By 2270 a [[Recreation room|holographic rec room]] was added, which was the predecessor of the [[holodeck]]. Aboard the ship were various other rooms as well such as an [[arboretum]], [[galley]], [[gymnasium]], a [[bowling alley]], a theater, and a [[chapel]]. ({{TOS|Charlie X|The Naked Time|The Conscience of the King|Is There in Truth No Beauty?}})
+
+<gallery>
+File:USS Enterprise officer's lounge 2259.jpg|Officers' lounge on a ''Constitution''-class vessel in 2259
+File:USS Enterprise bar 2259.jpg|A bar on a ''Constitution''-class
+File:Constitution class recreation room.jpg|A typical recreation room (2260s)
+File:Constitution class mess hall.jpg|[[Mess hall]]
+</gallery>
+
+=== Crew quarters ===
+Crew quarters were located throughout the saucer section &ndash; keeping with [[Starfleet]] tradition, Deck 5 housed the senior officers' quarters.
+
+From the 2250s to at least 2265, officers' quarters on a ''Constitution''-class were larger than in the latter half of the 2260s due to an increase in a ''Constitution'' class' crew compliment size from 203 to 450. ({{TOS|The Cage}}; {{DIS|Brother|Such Sweet Sorrow, Part 2}}; {{SNW|Strange New Worlds|Children of the Comet|Spock Amok}}; {{TOS|The Enemy Within}})
+
+{{bginfo|In "The Cage", Pike claims to be responsible for 203 lives. In "Brother", set three years later, scans still show 203 crew members, which was explicitly called the vessel's "entire complement." This crew count originated from Gene Roddenberry's original March 1964 ''[[Star Trek is...]]'' pitch (p. 9), whereas he had revised the number upwards to 430, "approximately one-third of them female", in the 17 April 1967 third draft of the series' "The Writer's Bible", aka ''{{dis|The Star Trek Guide|production document}}'' (p. 7).|The number of personnel assigned to the ship, as noted in numerous TOS episodes, including {{e|The Ultimate Computer}}, which was set a decade later, establihsed a crew compliment of 430. This number was later adopted by Franz Joseph for his 1975 ''Technical Manual'', whose "Class I Heavy Cruiser &ndash;  ''Constitution'' Class Starships" specifications in turn became the source a [[:File:USS Enterprise details and specs.jpg|display graphic]] that was erroneously featured in "Brother", stating the larger crew size found under Kirk's command, specifically a crew compliment of 430 (43 [[officer]]s, 387 [[enlisted]]).|In the DS9 episode "Trials and Tribbilations", Dax made said "''They really packed them in on these old ships''", referencing the changes in smaller spaces to accommodate larger crews from the late 2260s onward till some point in the late mid 24th century.}}
+
+From the late 2260s onward, the typical quarters of an officer featured two areas, separated partly by a wall fragment. One area was allocated as sleeping area, featuring a comfortable bed, and another as work area, including a desk and computer terminal. Entrance to a bathroom was provided through the quarter's sleeping area. Both areas could be configured to personal preference. ({{ENT|In A Mirror, Darkly, Part II}}; {{TOS|The Enemy Within}})
+
+{{bginfo|On the original series, several "different" crew quarters were seen, but always the same set was used, changed by different lighting designs and furniture configuration.}}
+
+<gallery>
+File:Christopher Pike on his bed, remastered.jpg|Captain's quarters, 2254
+File:Pike's quarters, 2259.jpg|Captain's quarters, 2259
+File:Michael Burnham in Spock's quarters.jpg|[[Crew quarters]], 2250s
+File:Constitution class quarters, 2269.jpg|Crew quarters, 2260s
+File:Jonathan Archer (mirror) in a wraparound tunic.jpg|Senior officers' quarters, 2260s
+</gallery>
+
+=== Turbolifts ===
+[[File:Constitution Class Turbolift Topdown.jpg|thumb|left|Turbolift car interior, 2260s]]
+There were at least seven [[turbolift]]s that serviced the primary and secondary hulls. ({{TOS|The Man Trap}})
+
+{{clear}}
+
+=== Other internal ship features ===
+''Constitution''-class starships had a variety of other equipment that it could use for both science and other functions, used in specific scenarios.
+
+Scanning pods were attached to at least the aft end of the ship and could be deployed to investigate different space phenomena. The nature of these pods however was that they contained sensitive equipment that could unintentionally interact with the rest of the ship and cause damage, so they were designed to be jettisoned in the event of an emergency upon activating a red alert during hazardous events, such as an ion storm. ({{TOS|Court Martial}})
+
+When not using the transporter as the primary means of transport on and off the ship for extra-vehicular activities outside in space, ''Constitution''-class vessels utilized a series of airlocks. These airlocks were usually kept protected underneath hull armor plating doors which needed to be opened in order for personnel to access the actual external door of the airlock to exit the ship. ({{DIS|Such Sweet Sorrow}}; {{SNW|Memento Mori|Spock Amok}}; {{film|1}})
+
+''Constitution-''class starships had a series of docking ports located through the vessel, most prevalent on the secondary hull and with some on the primary hull as well. These could be used to dock with other starships and smaller craft such as [[escape pod]]s and {{dis|travel pod|23rd century}}s. Docking ports had extending tubes in order to dock with larger craft, though the tubes did not need to be extended if other vessels were using theirs. ({{DIS|Such Sweet Sorrow}}; {{SNW|Memento Mori}}; {{film|1}})
+
+''Constitution-''class starships contained [[escape pod]]s, also known as lifeboats, to escape the ship in the event of an emergency such as a warp core breach or if the ship was severely damaged and rendered unusable. These escape pods were hidden under the ship's armor like many vessels of the 23rd century and were able to be used after the armored hull plates had moved out of the way, similar to the airlocks and docking ports, then were able to be launched to safety. ({{TOS|Where No Man Has Gone Before}})
+
+== Ships in class ==
+;Named <sup>[[#footnote 3|3]]</sup>
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+! Name                                             !! Registry   !! Notes                   !! Status   !! Date
+|-
+| {{USS|Cayuga}} || NCC-1557 || Destroyed at [[Parnassus Beta]] || Destroyed || 2259
+|-
+| {{USS|Constellation|NCC-1017}} || NCC-1017 || Destroyed by unknown [[Planet killer|antiproton weapon]] || Destroyed || 2267
+|-
+| {{USS|Constitution}} || NCC-1700 || Class prototype || Active || 2267
+|-
+| {{USS|Defiant|NCC-1764}} || NCC-1764 || Lost in spatial interphase || Missing || 2268
+|-
+| {{USS|Enterprise|NCC-1701}} || NCC-1701 || Destroyed at {{dis|Genesis|planet}} || Destroyed || 2285
+|-
+| {{USS|Excalibur|NCC-1664}} || NCC-1664 || Wrecked by friendly fire; Providing medical assistance || Active || 2384
+|-
+| {{USS|Exeter|NCC-1672}} || NCC-1672 || Abandoned over [[Omega IV]] || Abandoned || 2268
+|-
+| {{USS|Griffin}} || NCC-1067 || Lost in mysterious circumstances || Wreck recovered || 2262
+|-
+| {{USS|Hood|NCC-1703}} || NCC-1703 || || Active || 2268
+|-
+| {{USS|Intrepid|NCC-1631}} || NCC-1631 || Consumed by space borne amoeba || Destroyed || 2268
+|-
+| {{USS|Lexington|NCC-1709}} || NCC-1709 || || Active || 2268
+|-
+| {{USS|New Jersey}} || NCC-1975 || Preserved at [[Fleet Museum]] || Preserved || 2401
+|-
+| {{USS|Potemkin|NCC-1657}} || NCC-1657 ||  || Active || 2293
+|}
+
+;Mirror universe
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+! Name                                             !! Registry   !! Notes                   !! Status   !! Date
+|-
+| {{ISS|Enterprise|NCC-1701}} || NCC-1701 || Pulled into prime universe; Currently in storage || Mothballed || 3191
+|-
+|}
+
+;Alternate/Other
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+! Name                                             !! Registry   !! Notes                   !! Status   !! Date
+|-
+| {{UEF|Enterprise}} ||  || Existed in an alternate timeline visited by [[La'An Noonien-Singh]] || Ceased to exist || 2259
+|-
+| {{USS|Ravenous}} || - || Fictional starship depicted in commercial for [[Tribbles]] [[cereal]] || - || 2250s
+|}
+
+;Uncertain
+{|class="grey sortable" style="width:100%" cellspacing="2" cellpadding="2" align="center"
+|- class="infoboxheader"
+! Name                                             !! Registry   !! Notes                   !! Status   !! Date
+|-
+| [[NCC-1685]] || NCC-1685 || Underwent layover at [[Starbase 11]] || Active || 2267
+|-
+| [[NCC-1697]] || NCC-1697 || Underwent layover at [[Starbase 11]] || Active || 2267
+|-
+| [[NCC-1718]] || NCC-1718 || Underwent layover at [[Starbase 11]] || Active || 2267
+|-
+| {{USS|Kongo}} || NCC-1710 ||  || Active || 2293
+|-
+| {{USS|Republic}} || NCC-1371 || [[Starfleet Academy]] training vessel || Active || 2374
+|-
+| {{USS|Valiant|2259}} || NCC- || Listed on fleet deployment chart near Klingon space || Active || 2259
+|-
+| {{USS|Yorktown|23rd century}} || NCC- ||  || Active || 2293
+|-
+|}
+
+;Unnamed
+* [[Constitution unnamed 000|Unnamed ''Constitution''-class starships]]
+
+== Appendices ==
+=== Appearances ===
+The ''Constitution''-class ''Enterprise'' appeared in every episode of [[SNW]], [[TOS]], and [[TAS]] (except for {{e|The Slaver Weapon}}). Episodes featuring other ''Constitution''-class vessels, or the ''Enterprise'' for other series, are listed below.
+<div class="appear">
+* {{TOS}}
+** {{e|Court Martial}} {{small|(remastered only)}}
+** {{e|The Doomsday Machine}}
+** {{e|The Ultimate Computer}}
+** {{e|The Omega Glory}}
+** {{e|The Tholian Web}}
+* {{Star Trek films}}:
+** {{film|1}} {{small|(painting)}}
+** {{film|2}} {{small|(display graphic)}}
+** {{film|3}} {{small|(display graphic)}}
+** {{film|4}} {{small|(display graphic)}}
+** {{film|7}} {{small|(painting)}}
+** {{film|8}} {{small|(model)}}
+** {{film|10}} {{small|(model)}}
+* {{TNG}}
+** {{e|The Naked Now}} {{small|(display graphic)}}
+** {{e|Haven}} {{small|(model)}}<!--which version?-->
+** {{e|Datalore}} {{small|(display graphic)}}
+** {{e|Booby Trap}} {{small|(model)}}
+** {{e|The First Duty}} {{small|(model)}}
+** {{e|Relics}} {{small|(holographic recreation of bridge)}}
+* {{DS9}}
+** {{e|The Nagus}} {{small|(display graphic)}}
+** {{e|Trials and Tribble-ations}}
+** {{e|What You Leave Behind}} {{small|(corridor in montage scene)}}
+* {{VOY|In the Flesh}} {{small|(wall display)}}
+* {{ENT}}
+** {{e|In A Mirror, Darkly}}
+** {{e|In A Mirror, Darkly, Part II}}
+** {{e|These Are The Voyages...}} {{small|(archive footage)}}
+* {{DIS}}
+** {{e|Despite Yourself}} {{small|(display graphic)}}
+** {{e|Will You Take My Hand?}}
+** {{e|Brother}}
+** {{e|If Memory Serves}} {{small|(archive footage)}}
+** {{e|Such Sweet Sorrow}}
+** {{e|Such Sweet Sorrow, Part 2}}
+* {{ST|Ephraim and Dot}}
+* {{PIC}}
+** {{e|Maps and Legends}} {{small|(hologram)}}
+** {{e|The Star Gazer}} {{small|(display graphic)}}<!--which version?-->
+** {{e|The Bounty}}
+** {{e|Vox}}
+** {{e|The Last Generation}}
+* {{LD}}
+** {{e|An Embarrassment Of Dooplers}} {{small|(photograph)}}
+** {{e|Crisis Point 2: Paradoxus}} {{small|(display graphic)}}<!--which version?-->
+* {{PRO}}
+** {{e|Starstruck}} {{small|(hologram)}}<!--which version?-->
+** {{e|All the World's a Stage}} {{small|(stageplay backdrop; holographic recreation of consoles)}}
+* {{SNW}}
+** {{e|Spock Amok}}
+** {{e|A Quality of Mercy}}
+** {{e|Among the Lotus Eaters}}
+** {{e|Subspace Rhapsody}} {{small|(interior only)}}
+** {{e|Hegemony}}
+</div>
+
+=== Background information ===
+==== Name {{anchor|footnote 1}} ====
+For information on the origin of the ''Constitution'' class designation, please see {{class|Starship}}.
+
+==== Interiors ====
+{{See-list|Constitution class sets||''Constitution''-class sets}}.
+
+==== Size {{anchor|footnote 2}} ====
+{| class="wiki-sidebar"
+|-
+| colspan="2" align="center" |[[File:USS Enterprise NCC-1701 finalized plan.jpg|360px]]
+|-
+| colspan="2" |<center>Jefferies' detailed size plan views he created for AMT</center>
+|-
+| colspan="1" align="center" |[[File:D7-class and Enterprise scale drawings.jpg|180px]]
+| colspan="1" align="center" |[[File:Constitution-D7 class comparison.jpg|180px]][[File:Constitution-D7 class comparison 2.jpg|180px]]
+|-
+| class="even" |<center>Jefferies' size comparison graphics production art...</center>
+| class="even" |<center>...as featured in "The Enterprise Incident"</center>
+|}
+The length of the ''Constitution'' class had for over half a century been accepted as being 947 feet (289 meters) long, a figure once propagated across nearly all contemporaneous [[reference works]] dealing with the subject, beginning with [[Stephen Edward Poe]]'s [[reference book]], ''[[The Making of Star Trek]]'', p. 178. The origin of the graphic used was designer [[Matt Jefferies]], who had originally produced the graphic in 1967 not for the actual ''Original Series'' production, but as a reference for Poe's employer, [[Star Trek model kits|model kit]] company [[Aluminum Metal Toys]] (AMT) for their 1968 second edition retooled USS ''Enterprise'' model kit, No. S951 &ndash; where the graphic was displayed on the side of the box. Prior to this, a specific length for the starship had not been solidly defined as producer [[Gene Roddenberry]]'s memo of 24 August 1964 evidenced, "''We anticipate a final design might see the ship as 200 feet in length, and thus even a 1&frac12;-inch scale would give us quite a huge [[Studio model|miniature]].''" This early estimate, initially accompanied with an intended crew complement of 203, would more or less stand until Jefferies utilized his engineering background to recalculate the figures for his design three years later (''[[The Making of Star Trek]]'', pp. 89, 134).
+
+The first brief onscreen indication of scale occurred when two ship size comparison graphics were featured in the ''Original Series'' [[TOS Season 3|third season]] episode {{e|The Enterprise Incident}}. The two computer console graphics, also created by Jefferies, showed a ''Constitution''-class vessel in comparison with the {{class|D7}}, along with a barely discernible yardstick. Careful measurement of the production art using that yardstick produces a figure close to but not entirely congruent with other sources, placing the ''Constitution''-class vessel as depicted here at 900 feet (274 meters). Jefferies later sold this original art, including that created for AMT, in the [[Profiles in History]] ''[[The Star Trek Auction]]'' of 12 December 2001, in order to raise funding for the {{w|Motion Picture & Television Fund}} charity.
+
+In 2005 the ''Constitution''-class {{USS|Defiant|NCC-1764}} was featured in {{ENT|In A Mirror, Darkly, Part II}}. A scene on the bridge briefly depicts the ship's [[schematic]]s on the [[Viewscreen#Constitution-class|viewscreen]] by means of a wireframe-styled cutaway drawing (by artist [[Doug Drexler]]). As the drawing is zoomed-in and panned onscreen it is possible to see, sequentially, a side view with the full length of the ship, a detailed view of the [[nacelle pylon]]s, some [[Class F shuttlecraft]], and an [[Officer#Starfleet|officer]] standing in the [[shuttlebay]]. Starting from the officer and the shuttlecraft, the proportions to the other references can be used to estimate the width and the height of the pylons and the full length of the ship. This approximation would suggest the length of the ship to be in excess of 400 meters.
+
+{{dthumb|File:USS Enterprise details and specs.jpg|File:Paul Stamets at USS Discovery's bridge engineering station.jpg|The excised ''Enterprise'' specs graphic shot in "Brother"...|...partially visible, but legible, elsewhere in the episode}}
+With the return of the class to the limelight as redesigned for its {{s|DIS}} and {{s|SNW}} appearances, a new set of specific dimensions were established onscreen in a recurring manner for the first time. Most easily seen during {{SNW|Memento Mori}}, a length of 442 meters (1,450 feet), width of 201 meters, and height of 93 meters can be identified on the [[dedication plaque]] of the ''Constitution''-class USS ''Enterprise'' as it was in 2259. Of the 53% increase from the prior reference material figures, ''Discovery'' Production Designer [[Tamara Deverell]] said following its debut, "''Overall, I think we expanded the length of it to be within the world of our ''Discovery'', which is bigger, so we did cheat it as a larger ship.''" {{TrekMovie.com|2018/03/24/7-things-we-learned-about-star-trek-discovery-season-2-at-wondercon-visionaries-panel}} In the redesign's debut episode {{e|Brother}}, Deverall intended to leave behind what she called an "Easter egg for the fans" in the form of a {{USS|Discovery}} bridge display screen which stated the prior reference dimensions of 288.6 meters long, 127.1 meters wide, and 72.6 meters high, taken from [[Franz Joseph]]'s ''[[Star Fleet Technical Manual]]''. A full view establishing shot of the complete graphic on a freestanding bridge monitor screen, featuring these figures, was filmed but eventually trimmed from the episode as aired. However, the graphic remained partially visible on two other ''Discovery'' bridge station computer screens; [[Joann Owosekun]]'s [[ops station]] and [[Paul Stamets]]' [[engineering station]], {{TrekMovie.com|2019/02/10/star-trek-discovery-designers-show-concept-art-and-talk-changing-sets-uss-enterprise-and-more}} legible in the latter case.
+
+[[File:USS Cayuga CGI Wireframe.jpg|thumb|The ''Constitution''-class USS ''Cayuga'']]
+The revised class dimensions continue to be referenced in later appearances, such as in {{SNW|All Those Who Wander}} on a [[:File:USS Peregrine file.jpg|graphic]] for the {{class|Sombra}} derivative, which used the same space frame as the ''Constitution''. On 12 August 2023, the database graphic appearing in {{SNW|Hegemony}} for the {{USS|Cayuga}} was posted with clarity by Motion Graphics Designer [[Tim Peel]] on his Twitter account, establishing that ''Constitution''-class ship as being 442 meters long, 192 meters wide, and 93 meters high. {{Twitter|timothypeel1/status/1690360805903007744}} A length of 442.06 meters for the USS ''Enterprise'' was cited within the [[Eaglemoss Collections]] reference publications as well.
+
+==== Ships of the class {{anchor|footnote 3}} ====
+After the [[TOS Season 1|first season]] had concluded its run, it dawned upon ''Original Series'' producers [[Robert H. Justman]] and [[D.C. Fontana]] that a need had arisen to keep track of the already mentioned ''Constitution''-class starships for future production reference. After some corresponding with suggestions to and fro, a definitive name list of vessels belonging to the then still called Starship-class was agreed upon by the producers (dutifully carried over to the decal sheet of AMT's 1968 re-issue USS ''Enterprise'' model kit) at the start of the series' second season, and comprised the following vessels (''[[The Making of Star Trek]]'', pp. 163-165):
+{| class="grey" width="100%"
+! <center>D.C. Fontana's<ref>Aside from the remarks behind several of the names, Fontana further annotated on her memo, "''Alternates include the names of some famous fighting ships of the past, plus a couple of international variations we might consider, Star Fleet being composed of a united service.''"</ref> proposal 8 August 1967</center>
+! <center>Justman's<ref>Justman noted in his memo, "''I think there would be several other candidates, such as ''Saratoga'' and perhaps another English [[Aircraft carrier|carrier]], a {{w|French aircraft carrier La Fayette (R96)|French carrier}}, a Russian carrier and certainly a Japanese carrier ''[note: though the ultimately chosen {{wt|Japanese battleship Kongō|Kongo}} was in reality a World War I and II -era Japanese battleship, as were the British {{w|HMS Hood (51)|HMS ''Hood''}} and Russian {{wt|Russian battleship Potemkin|Potemkin}}, whereas, with the exception of the ''Excalibur'' and the ''Endeavor'', all other by Justman proposed names were those of World War II aircraft carriers, the {{wt|USS Constellation (CV-64)|Constellation}} being an at the time recent US post-war carrier]''. In addition, I think a name ought to be made up that would be of Vulcan origin ''[note: though not adopted, some of Justman's notion was carried over to having the ''Intrepid'' a crew that was almost entirely composed of Vulcans].''"''</ref> proposal 9 August 1967</center>
+! <center>Definitive list as utilized at the start of Season 2</center>
+|-
+| width="33%" valign="top" |
+* ''Enterprise''
+* ''Exeter''
+* ''Essex''
+* ''Excalibur''
+* ''Lexington''
+* ''Yorktown''
+* ''Endeavor''
+* ''El Dorado''
+* ''Excelsior''
+* ''Saratoga''
+* ''Constellation'' (destroyed in "Doomsday Machine"; presumably replaced by Starfleet)
+* ''Hornet''
+* ''Wasp''
+* ''Farragut'' (mentioned as destroyed in "Obsession")
+* ''Hood''
+* ''Bonhomme Richard''
+* ''Monitor'' or ''Merrimac'', depending upon your loyalties
+* ''Tori'' ("bird" [note: in Japanese])
+* ''Lafayette''
+* ''Ari'' ("lion" [note: in Hebrew])
+* ''Krieger'' ("warrior" [note: in German])
+| width="33%" valign="top" |
+* ''Enterprise''
+* ''Essex''<ref name="almost">Remarkably, the vessel nearly made the final cut as it was already referenced to in first script draft dialogue treatment, dated 30 September 1967, page 64, for the second season episode {{e|Journey to Babel}}, which contained a line having [[Lieutenant]] [[Uhura]] state, "''[[Starfleet Command]] confirms alien attack on the other starships, sir. The enemy was defeated. Starships ''Essex'' and ''Eagle'' suffered heavy damage, but will make base.''" The reference to the ''Essex'' and the ''Eagle'' though, was dropped from the episode as aired, indicating that it was not until after September 1967 that the final list was composed. {{el|trekplace.com/article10.html}} {{USS|Eagle}} however, resurfaced as a {{class|Constitution II}} vessel a quarter of a century later in {{film|6}}, referenced on the "[[Operation Retrieve]]" briefing charts, courtesy of [[Michael Okuda]].</ref>
+* ''Excalibur''
+* ''Lexington''
+* ''Yorktown''
+* ''Endeavor''
+* ''Eagle''<ref name="almost" />
+* ''Constellation''
+* ''Hornet''
+* ''Wasp''
+* ''Lafayette''
+| width="33%" valign="top" |
+* ''Enterprise''
+* ''Exeter''
+* ''Excalibur''
+* ''Lexington''
+* ''Yorktown''
+* ''Potemkin''
+* ''Republic''
+* ''Hood''
+* ''Constitution''<ref name="unreferenced">The ''Constitution'' and ''Kongo'' were the only vessels on the final list that have not been referenced to in any form or format in the ''Original/Animated Series'' beyond their inclusion on the list and, obviously, besides the class designation itself. However, a "NCC-1700" registry, presumed to be ''Constitution''{{'}}s as the class vessel by fanon ever since (most conspicuously by [[Gregory Jein]] in his influential "[[The Case of Jonathan Doe Starship]]" article), had been referenced in the prior episode {{e|Court Martial}}, but the name/registry combination has since been established in [[canon]] in the [[SNW Season 4|Strange New Worlds fourth season]] episode {{e|Orders of Magnitude}}.</ref>
+* ''Kongo''<ref name="unreferenced" />
+* ''Constellation''
+* ''Farragut''<ref>It was until 2022 generally assumed by both production staff and reference book authors alike (Michael Okuda among them in all editions of his {{ste}}) that ''Farragut'' was a class member. That notion became ultimately dispelled in canon in 2022 when the {{class|Bellerophon}} {{USS|Farragut|NCC-1647}} was shown as belonging to an altogether different starship class in the {{s|SNW}} [[SNW Season 1|first season]] episode {{e|A Quality of Mercy}}. Incidentally, after having been featured in later ''Star Trek'' live-action productions, the ''Cayuga'', ''Defiant'' and ''New Jersey'' became subsequent confirmed class additions in canon, as was NCC-1700 for that matter &ndash; albeit without a corresponding name in the latter case.</ref>
+* ''Valiant''
+* ''Intrepid''
+|}
+{{small|<references />}}
+
+==== Saucer separation ====
+A [[saucer separation]] capability for the ''Constitution''-class was suggested as early as the second season of the ''Original Series'' in the original script of its episode {{e|The Apple}}, but was never produced as no ''Original Series'' script ever actually called for one. The capability was however envisioned by the producers, "''Designed to operate separately from the rest of the ship, the saucer therefore contains all elements necessary for independent operation.''" (''[[The Making of Star Trek]]'', p. 171) The intent made it even into the official series' internal writer's guide, ''{{dis|The Star Trek Guide|production document}}'' (third revision, page 15 of the supplement and generally dubbed the "''Writer's Bible''"), where the saucer section was described to be "''in fact a completely self-sustaining unit which can detach itself from the galaxy drive units and operate on atomic impulse power for short range solar system exploration.''" {{el|leethomson.myzen.co.uk/Star_Trek/1_Original_Series/Star_Trek_TOS_Writer's_Guide.pdf}}
+
+==== Retconned design ====
+[[File:USS Enterprise profile view, 2254-R.jpg|thumb|The ''Constitution'' class as it appears in TOS-R "The Cage"]]
+There have been three different renditions of the original design:
+
+The [[Constitution class model (original)|first model]], used in the original pilot "The Cage", featured a larger bridge dome and sensor/deflector dish, and spikes on the Bussard collectors, among other minor differences. The second configuration, used in the second pilot, and throughout the rest of the series due to footage being reused, was similar to the first version, with the addition of running lights, additional markings, and a grille pattern on the rear of each engine nacelle.
+
+[[File:USS Enterprise (NCC-1701), ENT.jpg|thumb|left|The ''Constitution'' class as it appears in TOS-R]]
+''The version used for the production of the regular series had a smaller bridge dome, a smaller sensor/deflector dish, and lighting effects in the Bussard collectors, which had their antenna spikes removed. The remastered edition of TOS replaced the anomalous stock shots in later episodes with the proper configuration.''
+
+[[File:USS Enterprise, 2257.jpg|thumb|The ''Constitution'' class as it appears in DIS]]
+A new, more radically [[Constitution class model (retcon)|redesigned model]] for the ''Constitution''-class USS ''Enterprise'' was introduced in "Will You Take My Hand?". After briefly considering a radical departure from previous depictions, the designers of this new model instead aimed "''to get as close as possible to the original''", yet add "''the sleek, unique ''Discovery'' look to it.''" While ''Discovery'' used this new model for all "current" depictions of the class, the "previously on" opening sequence of the ''Discovery'' episode "If Memory Serves" however, utilized an original shot of the ''Original Series'' version (instead of the actual pilot version) for the events of "The Cage" and ''not'' the newly redesigned one. A holographic image of the ''Discovery'' version of the ''Enterprise'' was later featured in the {{s|PIC}} episode {{e|Maps and Legends}} as well.
+
+The ''Enterprise'' was redesigned for {{s|DIS}} to look more up to date for a modern television audience. The designers first increased the [[#Size|size of the ship]] to better match with the ''Discovery'' so it wouldn't look too small. The team then began redesigning by drawing ten sketches of the ship to show how the ship could be altered. The final product was an ''Enterprise'' that fitted with the new aesthetic of ''Discovery'', but kept close to the original.
+
+The two ''Star Trek'' veteran re-designers of the new ''Enterprise'', [[John Eaves]] and [[Scott Schneider]], theorized that their new ''Enterprise'' could be refitted to become the original, as they had designed the new ship to look less advanced than the TOS series production version from the 1960s. {{trekmovie.com|2019/03/24/how-the-uss-enterprise-was-redesigned-for-star-trek-discovery}}
+
+While the ''Discovery'' series itself has shied away from explaining in canon the in-universe visual configuration differences of ''Enterprise'' between "The Cage" and the ''Original Series'', an attempt was made to do so in the 2019 officially licensed in-universe reference book ''[[Star Trek: The USS Enterprise NCC-1701 & 1701-A Illustrated Handbook]]'', where it followed the reasoning of the two co-redesigners by implying that the upgrades were a temporary measure to meet the crisis situation if the ship was called upon to perform as a "last resort" in the Federation-Klingon War. Page 34 had it stated that "''[m]any of the ''Enterprise''{{'}}s systems had been augmented and enhanced for the mission, to ensure the ship was capable of withstanding any exceptional and extreme conditions in the extreme regions it was exploring,''" continuing to explain the alterations. Page 54 further implied &ndash; rather implausibly, as Kirk's mission was every bit as "exceptional" and "extreme" as Pike's had been &ndash; that these alterations were no longer deemed necessary for the subsequent five-year mission under Kirk, and that the ship was therefore returned to the "The Cage"-era configuration, though some upgrades under Pike were "retained", which included the dispensing with of the "spikes" on the Bussard collector caps and the smaller deflector dish.
+
+Shortly before its introduction in the [[DIS Season 1|season one]] closing episode {{e|Will You Take My Hand?}} though, Executive Producer [[Alex Kurtzman]] implied that, despite the [[canon]] appearances of the classic design in both {{DIS|Despite Yourself|If Memory Serves}} (albeit as a mirror universe adapted wireframe graphic only in the former case), the redesigned ''Constitution''-class was henceforth the canonnical one and therefore intended as the definitive replacement of Matt Jefferies' classic design
+<blockquote>
+Obviously ''[Discovery]'' looks more modern than ''The Original Series'', because we are in a modern world now and if we made the show look that way people would not feel that it was worth the money. That being said, every prop and costume design is filtered through what existed at the time. And do we create the new version of it or do we augment the original design in very subtle ways or do we just leave it alone? And when I say every prop and design choice I mean ''every'' ''[note: "every" emphasized]'' prop and design choice. So, I think you will see a lot of tips of the hat to devices to ''The Original Series'' and the timeline. But, obviously we wanted to create a more modern experience and that necessitated certain adjustments. {{TrekMovie.com|2017/10/06/exclusive-alex-kurtzman-on-pushing-edges-of-canon-and-planting-seeds-for-star-trek-discovery-season-2}}
+</blockquote>
+[[File:Ephraim and the USS Enterprise.jpg|thumb|Kirk's retconned ship in "Ephraim and Dot"]]
+Pursuant the introduction Production Designer Tamara Deverell has added more specifically, "''For the ''Enterprise'', we based it initially off of ''The Original Series''. We were really drawing a lot of our materials from that. And then we particularly went to more of the Star Trek movies, which is a little bit fatter, a little bit bigger. Overall, I think we expanded the length of it to be within the world of our Discovery, which is bigger, so we did cheat it as a larger ship.''" {{TrekMovie.com|2018/03/24/7-things-we-learned-about-star-trek-discovery-season-2-at-wondercon-visionaries-panel}} The showrunner's implied intent had already accrued credence when the redesign appeared as Kirk's ''Original Series'' ship in the {{s|ST}} episode {{e|Ephraim and Dot}} shortly before its holographic reappearance, for all intent and purposes the first actual [[retcon]]ning of the ship in canon &ndash; which, incidentally, was all the more remarkable as the interiors shown in that episode adhered more closely to the ones as seen in ''The Original Series''.
+
+When redesigning the ''Enterprise'' for ''Strange New Worlds'', the designers overhauled the windows on the saucer section because at the end of ''Star Trek: Discovery'' the front of the saucer section had been destroyed during the battle against Control. The overall majority of the model was kept the same, though the bridge window was reduced in size to not be so big and exposed. {{el|filmandfurniture.com/2022/08/exclusive-the-star-trek-strange-new-worlds-enterprise-fuses-midcentury-design-with-scifi-futurism-part-1}}
+
+Yet, it was the [[PIC Season 3|season three]] showrunners of {{s|PIC}}, staunch [[Trekkie|''Original Series'' fans]] to a man, who rendered moot whatever intentions there might have been, if any, for the classic ''Original Series'' Jefferies design, by visually inserting it into the episodes {{PIC|The Bounty|Võx}}, and {{e|The Last Generation}} in the guise of {{USS|New Jersey}}. By doing so, they effectively validated the theory retcon designers Eaves (who had worked in a similar capacity on ''Picard'' as well) and Schneider had put forward four years earlier.
+
+==== Studio models ====
+For further information on both original, and retcon redesign ''Constitution''-class [[studio model]]s, please see respectively,
+* [[Constitution class model (original)|''Constitution''-class model (TOS)]]
+* [[Constitution class model (retcon)|''Constitution''-class model (Discovery)]]
+
+=== Apocrypha ===
+[[File:Star Trek blueprints, sheet 1.jpg|thumb|Joseph's alternatives for the 14 ''Original Series'' "Connies"]]
+Although not considered canon, several sources have produced a long list of ''Constitution''-class starships. The main source was Franz Joseph's aforementioned ''Star Fleet Technical Manual'', which listed over one hundred ''Constitution''-class ships divided into subclasses: ''Constitution'', ''Bonhomme Richard'', ''Achernar'', and ''Tikopai''. Ships of the class were later expanded by other publications such as ''[[Ships of the Star Fleet]]'' which included the ''Endeavour'', ''Enterprise'', and ''Enterprise'' (II) subclasses. It should be noted that Joseph incorporated all the ship names the ''Original Series'' producers had originally proposed at the start of the second season, and had only these listed in his ''[[Star Trek Blueprints]]'' companion publication.
+
+''Constitution''-class vessels are prominently featured in [[fan film]] productions like ''[[w:c:stexpanded:Star Trek: Phase II|Star Trek: Phase II]]'', ''[[w:c:stexpanded:Starship Exeter|Starship Exeter]]'' (where the USS ''Kongo'' has actually performed a saucer separation in its second episode), ''[[w:c:stexpanded:Starship Farragut|Starship Farragut]]'', and ''[[w:c:stexpanded:Star Trek: Of Gods and Men|Of Gods and Men]]''.
+
+=== External links ===
+* {{mbeta||''Constitution''-class}}
+* {{wikipedia||''Constitution''-class}}
+* {{Forgotten Trek|designing-the-first-enterprise|Designing the First ''Enterprise''|external}} &ndash; article on Matt Jefferies' design of the ''Enterprise'' for ''The Original Series''
+* {{Datalink|art/1701.html|Designing the Starship ''Enterprise''|external}}
+* {{eas|articles/jefferies.htm|Where are the Jefferies Tubes?|external}}
+
+{{featured|date=February 2005|id=62803|re-date=February 2018|re-id=2161540}}
+[[Category:Federation starship classes]]
+[[Category:Starship classes (mirror)]]
+{{DEFAULTSORT:Constitution 01}}
+
+[[cs:Třída Constitution]]
+[[de:Constitution-Klasse]]
+[[es:Clase Constitution]]
+[[fr:Classe Constitution]]
+[[ja:コンスティチューション級]]
+[[nl:Constitution klasse]]
+[[ru:Конституция класс]]

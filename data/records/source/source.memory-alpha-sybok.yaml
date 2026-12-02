@@ -1,0 +1,66 @@
+id: source.memory-alpha-sybok
+type: source
+title: 'Memory Alpha: Sybok'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-sybok
+    revision_id: 3511177
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Sybok
+    url: https://memory-alpha.fandom.com/wiki/Sybok
+    revision_id: 3511177
+    retrieved: '2026-12-01'
+    pageid: 7701
+    timestamp: '2026-09-14T04:49:59Z'
+    categories:
+    - Vulcans
+    redirects_from:
+    - Xaverius
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Vulcan
+        affiliation: V'tosh ka'tur; Galactic Army of Light
+        status: Deceased
+        datestatus: '2287'
+        died: '2287'
+        partner: ''
+        father: Sarek
+        mother: A Vulcan princess
+        sibling: Spock (half-brother); Michael Burnham (foster sister)
+        relative: Skon (grandfather); Solkar (great-grandfather); Selek (cousin); (cousin); Sasak (cousin); Cleveland
+          Booker (adoptive brother-in-law); (adoptive nephew)
+        actor: Laurence Luckinbill (primary); Unknown performer; Ethan Peck (illusion)
+    sections:
+    - Early life
+    - Quest
+    - Illusions
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Sybok", revision 3511177
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/sybok.wiki

@@ -1,0 +1,102 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Talos IV", revision 3373469. https://memory-alpha.fandom.com/wiki/Talos_IV?oldid=3373469
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name            = Talos IV
+| orbital         = Talos_IV,_2257.jpg
+| surface         = Surface_of_Talos_IV,_2257.jpg
+| class           = [[Class M|M]]
+| type            = [[Planet]]
+| satellites      = None
+| species         = [[Talosian]]s<br>[[Talosian singing plant]]
+| location        = [[Talos system]]<br>[[Talos star group]]<br>[[Alpha Quadrant]]<br>~2 [[light year]]s from [[Starbase 11]]
+| affiliation     = Non-aligned
+|status           = Habitable
+|datestatus       = 2328
+}}
+
+{{Mirror disambiguation|Talos IV (mirror)}}
+{{aquote|No vessel under any condition, emergency or otherwise, is to visit Talos IV.|[[Starfleet]] [[General Order 7]]|2267|The Menagerie, Part I}}
+
+'''Talos IV''' was the [[inhabited planets|inhabited]] [[class M|M-class]] [[fourth planets|fourth]] [[planet]] of the [[Talos system]]. The planet was located in the [[Talos star group]], a [[stellar cluster]] of the [[Alpha Quadrant]], and was approximately 2 [[light year]]s away from [[Starbase 11]]. ({{DIS|If Memory Serves}})
+
+The planet was the [[homeworld]] of the [[Talosian]]s, a [[telepathic]] [[humanoid]] [[species]], as well as of the [[Talosian singing plant]]. The planet had an atmosphere of [[oxygen]]-[[nitrogen]] and a [[gravity]] that was 0.9 of [[Earth]] standard. ({{TOS|The Cage|The Menagerie, Part I}})
+
+== History ==
+Talos IV had a thriving [[Warp drive|warp-capable]] population, until [[Distant past|hundreds of thousands of years]] before [[2254]] when a [[nuclear war]] caused a near-[[extinction-level event]]. ({{DIS|If Memory Serves}}; {{TOS|The Cage}})
+
+=== 23rd century ===
+[[File:Talos IV, The Cage remastered.jpg|thumb|Talos IV in 2254]]
+Talos IV regained its ability to support surface life by the mid-[[23rd century]]. The planet's deep underground had been inhabited by the Talosians, who had [[evolve]]d as an old and weakened species with enormous mental powers. In [[2254]], the planet was visited by the [[Federation]] [[starship]] {{USS|Enterprise|NCC-1701}} &ndash; under the command of [[Captain]] [[Christopher Pike]] &ndash; after receiving a [[distress call]] faked by the Talosians supposedly from the {{SS|Columbia}}, that had [[crash land]]ed on the planet in [[2236]]. However, the only survivor of this crash was [[Vina]], a female [[Human]]. ({{TOS|The Cage|The Menagerie, Part I}})
+
+{{bginfo|In an ultimately unused line of dialogue from the script of "The Cage", it was estimated that Talos IV couldn't have sustained the survivors from the ''Columbia'' for more than "a few months" before they would have starved to death.}}
+
+[[File:Talos IV surface.jpg|thumb|left|The surface of Talos IV in 2254]]
+The Federation imposed [[General Order 7]] on Talos IV at some point after Pike's original visit. This order prevented anyone from approaching or making contact with the planet, under [[penalty of death]]. ({{TOS|The Menagerie, Part I}}, {{DIS|If Memory Serves}})
+
+In [[2257]], [[Michael Burnham]] discovered that a sequence of numbers [[Spock]] had been obsessively writing for the past few weeks were actually the coordinates of Talos IV. She subsequently laid in a course, hoping to find answers to Spock's condition there. ({{DIS|Light and Shadows}})
+
+[[File:Talos IV remastered.jpg|thumb|Talos IV in 2267]]
+In [[2267]], Talos IV was revisited by the ''Enterprise'' while commandeered by Spock, in order to deliver Captain Pike there. Though Pike had been crippled by [[delta radiation|delta-particle radiation poisoning]], he was able to live a normal life on the planet, together with Vina. ({{TOS|The Menagerie, Part II}})
+
+=== 24th century ===
+In [[2328]], Talos IV was the destination for passengers traveling from [[Triskelion Orbital Station]] via commercial [[transport]]. {{dis|Ryan Adams|24th century}}, [[Wynsdey Adams]], {{dis|Loren Bivens|passenger}}, and [[Svetlana Reeves-Stevens]] traveled on the {{SS|Kogin}}, and [[Mike Echols]] traveled on the {{SS|Wisconsin}}. ({{TNG-R|Inheritance}}, [[Commercial transport database|okudagram]])
+
+{{bginfo|This might imply that General Order 7 was rescinded before 2328.}}
+
+[[Lieutenant]] {{dis|Adele Simmons|Lieutenant}}, a [[crewmember]] aboard both the {{USS|Enterprise|NCC-1701-D|-D}} and {{USS|Voyager}}, was born on this [[non-Federation]] [[planet]]. In [[2369]], her planet of origin was listed on the chart "USS ''Enterprise'' Personnel Database", which was seen on [[Jean-Luc Picard]]'s {{PADD}}. ({{TNG|The Chase}}, ''[[okudagram]]'')
+
+== Stellar cartography ==
+[[File:Talos star group map.jpg|thumb|left|The location of Talos IV]]
+In [[2254]], the position and [[orbit]]al path of Talos IV in an inner system map was displayed on the bridge of the {{USS|Enterprise|NCC-1701}}. This planet, located three [[astronomical unit]]s from the stars at the system's center, had a highly inclined orbit. ({{TOS|The Cage|The Menagerie, Part I}}, ''production art'')
+
+In [[2257]], the [[coordinates]] of Talos IV were noted as 7-4-9 Mark 1-4-8. ({{DIS|Light and Shadows}})
+
+{{bginfo|The digits of these coordinates are given in the [[FASA]] [[Star Trek: The Role Playing Game|RPG]] book ''[[The Federation]]'' on page 31, where they are instead arranged as 7.49S 1.48E, placing the star group 74.9 parsecs to the south and 14.8 to the east of the center of Federation space.}}
+
+In [[2293]], the location of this planet was labeled in a [[star chart]] found on the [[navigation console]] of the {{USS|Enterprise|NCC-1701-B|-B}}. ({{film|7}})
+
+{{Talos system}}
+
+== Appendices == 
+=== Appearances === 
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}}
+** {{e|The Menagerie, Part I}}
+** {{e|The Menagerie, Part II}}
+* {{DIS|If Memory Serves}}
+</div>
+
+=== Background information ===
+In the original story outline for {{e|The Cage}} (as fully reprinted in the [[reference works|reference book]] ''[[The Making of Star Trek]]'', pp. 47-65), Talos IV was named '''Sirius IV''' and was inhabited by [[crab]]-like aliens who kidnapped Captain [[Robert April]]. The outline additionally described the surface of Sirius IV as "arid, rocky" and "the arid waste."
+
+Near the end of {{m|August|1964}}, Gene Roddenberry wrote a memo to his production manager, [[Jim Paisley]], which asked such questions as, "''Regarding the surface of planet Talos IV, does the present description of the planet seem practical as regards available locations? Is the description and action presently in the rough draft suited for matching set construction, i.e. stage shooting of the more complicated dialogue portions of these Talos IV planet surface scenes.''" (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 205)
+
+In the script of "The Cage", Talos IV was described as "a violet-orange planet."
+
+The set used for Talos IV's surface was built on [[Desilu Culver Stage 16|Stage 16]] of [[Desilu]]'s Culver City lot. {{el|http://startrekhistory.com/cagepage.html}} The set was designed by art directors [[Franz Bachelin]] and [[Pato Guzman]]. It included a massive painted backdrop that greatly enlarged the set's apparent size. Although the sky pictured in the backdrop was a cloudy gray, Director of Photography [[William E. Snyder]] and the production crew gave the sky a slight greenish tint using colored lights, thereby making the planetscape seem more alien. ({{e|The Menagerie, Part II}} [[text commentary]], [[TOS Season 1 DVD]]) The Talosian elevator created as part of the set was built on a platform, allowing the lift to descend without necessitating excavation below the soundstage's floor. ({{e|The Menagerie, Part I}} [[text commentary]], [[TOS Season 1 DVD]]) Underground interiors of Talos IV were filmed on [[Desilu Culver Stage 15]]. {{el|http://startrekhistory.com/cagepage.html}}
+
+[[File:Talos IV.jpg|thumb|Talos IV as it originally appeared in "The Cage" and "The Menagerie"]]
+By {{d|14|September|1964}}, a budget of US$6,400 had been allocated for creation of the special effects necessary to show the exterior of Talos IV in "The Cage". (''[[Star Trek Creator: The Authorized Biography of Gene Roddenberry]]'', p. 206) To portray the planet as seen from the ''Enterprise'' upon approach in the original version of {{e|The Menagerie, Part II}}, footage of Talos IV was reused from "The Cage". The film clip was upgraded and matted into the ''Enterprise''{{'}}s bridge viewscreen. ({{e|The Menagerie, Part II}} [[text commentary]], [[TOS Season 1 DVD]]) The {{y|2006}} [[remaster]]ed versions of {{e|The Menagerie, Part I}} and "The Menagerie, Part II", as well as the {{y|2008}} remastered version of "The Cage", feature several updated, [[CGI|CG]] shots of Talos IV.
+
+In the ''[[Star Trek: Star Charts]]'' (p. 34), Talos IV was described as a quarantined and non-aligned planet. Information on the planet's official name, [[government]], [[capital city]] and [[population]] were not available to the [[Federation]] in the late [[24th century]]. The Talosians were [[warp-capable]] [[500,000 years ago]].
+
+=== Apocrypha ===
+In the ''[[Star Trek Maps]]'' (chart D), Talos IV had two moons named Mone and Toh.
+
+In ''[[The Worlds of the Federation]],'' (p. 132), the indigenous name of the planet was Clesik. It was stated further that Starfleet declared any distress signal or other communication supposedly originating from anywhere in the entire Talosian region to be assumed false, with no exceptions.
+
+=== External link ===
+* {{mbeta}}
+* {{eas|inconsistencies/tos_planets1.htm|Planets in TOS and TOS Remastered|external}}
+
+[[de:Talos IV]]
+[[es:Talos IV]]
+[[fr:Talos IV]]
+[[it:Talos IV]]
+[[ja:タロス4号星]]
+[[pl:Talos IV]]
+[[ru:Талос IV]]
+[[Category:Planets|Talos 04]]
+[[Category:Homeworlds]]

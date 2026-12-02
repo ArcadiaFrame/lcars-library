@@ -1,0 +1,86 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Illyrian", revision 3470546. https://memory-alpha.fandom.com/wiki/Illyrian?oldid=3470546
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar species
+| image      = Illyrian captain.jpg
+| caption    = A [[male]] [[Illyrian captain 001|Illyrian]]
+| image2     = Number One, 2258.jpg
+| caption2   = [[Una Chin-Riley]], a [[female]] Illyrian
+| type       = [[Humanoid]]
+| planet     = Illyrian homeworld
+| quadrant   = [[Beta Quadrant]]
+| language   = Illyrian 
+}}
+
+{{aquote|My people were never motivated by domination. Illyrians seek collaboration with nature.|[[Una Chin-Riley]]''', to '''[[La'An Noonien-Singh]]<nowiki/>|2259|Ghosts of Illyria}}
+The '''Illyrians''' were a [[spacefaring]] [[humanoid]] [[species]] from the [[Beta Quadrant]]. 
+
+Their original [[settlement]] of [[Illyria]] was located in the [[Vaultera Nebula]], though they also had [[colonies]] across a wide swath of [[space]], including one located at [[Hetemit IX]].
+
+== History ==
+In [[2154]], while traveling through the [[Delphic Expanse]], the [[Starfleet]] vessel {{EnterpriseNX}} &ndash; badly damaged by the recent [[Battle of Azati Prime]] &ndash; was assisted in its repair efforts by an [[Illyrian starship]] that had been disabled by an anomaly field. ''Enterprise'' helped the Illyrians in turn. They were unwilling, however, to trade their [[warp coil]] because not having it would mean a three-year journey home. Needing the warp coil in order to save [[Earth]] from the [[Xindi]], [[Captain]] [[Jonathan Archer]] and several [[MACO]]s boarded the Illyrian craft and [[Pirate|stole]] their warp coil, leaving the Illyrians stranded. ({{ENT|Damage}})
+
+[[File:Illyrian language.png|thumb|left|The Illyrian language, compared to English.]]
+Due to the ban on genetic [[augment]]ations in the [[United Federation of Planets]], in the [[23rd century]], they were considered outcasts in the Federation. Illyrians could not join the Federation or [[Starfleet]], and there was a [[directive]] against mixing Human and Illyrian [[blood]]. The Federation also banned the use of any Illyrian medical technology. ({{SNW|Ghosts of Illyria}})
+
+The Illyrian language was taught at [[Starfleet Academy]] in the [[32nd century]]. ({{SA|Kids These Days}})
+{{clear}}
+== Physiology ==
+[[File:Illyrian children.jpg|thumb|left|Illyrian children with various genetic modifications]]
+Illyrians were avid practitioners of [[genetic engineering]]; they believed in [[bioforming|adapting their bodies]] to the new planets they settled, rather than [[terraforming|changing the planet]] to suit themselves. As a result, Illyrians varied widely in appearance as well as in capabilities.
+Some Illyrians were externally indistinguishable from [[Human]]s, while others exhibited various traits such as [[cranial ridge]]s, [[web]]bed [[hand]]s, pointed [[ear]]s, and differently structured [[eye]]s.
+
+Some Illyrians, like [[Una Chin-Riley]], were also modified with enhanced strength and an [[immune system]] that could literally burn out [[infection|infectious agent]]s from the body rather than rely on [[antibodies]]. Transfusions of Una's blood [[plasma]] gave Captain [[Marie Batel]]'s body the strength that it needed to survive the otherwise deadly infections that she suffered as a consequence of a procedure to remove [[Gorn]] [[hatchling]]s from her body. ({{ENT|Damage}}; {{SNW|Ghosts of Illyria|Hegemony, Part II|Wedding Bell Blues}})
+{{bginfo|The Illyrians' [[cranial ridge]]s in {{ENT|Damage}} resemble that of the [[Tanugan]]s. Those Illyrians were not identified by name on-screen, but rather identified in the episode's [[script]].}}
+
+== People ==
+;Named
+* [[Una Chin-Riley]]
+* [[Ivan Ketoul]]
+* [[Neera Ketoul]]
+
+;Unnamed
+* [[Illyrian unnamed 000|Unnamed Illyrians]]
+
+== Appendices ==
+=== Appearances ===
+{{bginfo|Note: All episodes marked with an {*} denote appearances made only by Una Chin-Riley.}}
+<div class="appear">
+* {{TOS}}
+** {{e|The Cage}}*
+** {{e|The Menagerie, Part I}}* {{small|(archive footage)}}
+** {{e|The Menagerie, Part II}}* {{small|(archive footage)}}
+* {{ENT|Damage}}
+* {{DIS}}
+** {{e|An Obol for Charon}}*
+** {{e|If Memory Serves}}* {{small|(archive footage)}}
+** {{e|Such Sweet Sorrow}}*
+** {{e|Such Sweet Sorrow, Part 2}}*
+* {{ST}}
+** {{e|Q&A}}*
+** {{e|Ask Not}}*
+* {{SNW}}* {{small|(every episode)}}
+** {{e|Ghosts of Illyria}}
+** {{e|Ad Astra per Aspera}}
+* {{VST|Holiday Party}}*
+</div>
+
+=== Background information ===
+Asked whether the Illyrians who appeared in {{ENT|Damage}} are the same species as those in {{s|SNW}}, {{e|Ghosts of Illyria}} co-writer [[Bill Wolkoff]] stated: ''"I think that's consistent with what happened in the episode. There is another scene where Una researched potential Illyrian modifications, and on the viewscreen we caught a glimpse of what some of those look like. I saw one Illyrian with webbed hands and feet, another with spiky eyebrows... I'd certainly believe Illyrians could have bumpy foreheads too! And if Una had researched long enough, she might have found a file on those Illyrians."'' {{el|https://www.inverse.com/entertainment/strange-new-worlds-una-illyrian}}
+
+=== Apocrypha ===
+Illyrians originate in the novel ''[[Vulcan's Glory]]'', by {{s|TOS}} writer [[D.C. Fontana]], which identified [[Una Chin-Riley|Number One]] as an Illyrian, with a numerical designation instead of a name. In the novel ''[[Child of Two Worlds]]'', it was revealed that their government was a meritocracy, with aptitude testing used to select its officials.
+
+In [[IDW Publishing]]'s {{S|SNW}}'s [[Star Trek: Strange New Worlds (IDW)|miniseries]], ''[[Star Trek: Strange New Worlds - The Illyrian Enigma|The Illyrian Enigma]]'', it was revealed that during their first contact with the Vulcans, they learned how to carry out genetic modifications to themselves.
+
+=== External link ===
+* {{mbeta}}
+
+[[bg:Илирианци]]
+[[de:Illyrianer]]
+[[fr:Illyrien]]
+[[nl:Illyrian]]
+[[pl:Illyrianie]]
+
+[[Category:Species]]
+[[Category:Delphic Expanse]]

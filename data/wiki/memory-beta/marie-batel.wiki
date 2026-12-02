@@ -1,0 +1,63 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Marie Batel", revision 974422. https://memory-beta.fandom.com/wiki/Marie_Batel?oldid=974422
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses|Marie}}{{characterbox
+| Rank = [[captain]]
+| Species = former [[Human]]; artificial Human-[[Gorn]] [[hybrid]]; [[Beholder]]
+| Born = [[23rd century]]
+| Gender = female
+| Affiliation = [[United Federation of Planets|Federation]] [[Starfleet]], [[Judge Advocate General's Office]]
+| Occupation = [[spacecraft]] [[crew]] [[officer]]
+| Marital Status = dating [[Christopher Pike]]
+| PrevAssign = [[CO]], {{uSS|Cayuga}} (''circa'' [[2259]]/[[2260]])
+| Insignia = [[file:2230s yel capt.png|110px|Uniform sleeve rank insignia image.]]
+| Icon1 = {{iconUFP|2250s}} {{icon|enterprise cmd insignia.jpg|Starfleet}}
+| Image = batel.jpg
+| altimage = batelsnw10.jpg
+| type = fed}}
+'''Marie Batel''' was a [[23rd century]] [[Human]] woman, a career [[officer]] in the [[Federation]]'s [[Starfleet]].
+
+==Biography==
+Batel's specialty in the [[2250s]] [[decade]] was as a [[starship]] [[commanding officer]] and also as an associate of Starfleet's [[JAG]] division. ({{e|SNW|{{ed|Strange New Worlds}}|A Quality of Mercy|Ad Astra Per Aspera}})
+
+By the [[year]] [[2259]], she was a ship's [[captain]], [[commanding officer]] of the {{uSS|Cayuga}}. ({{e|SNW|Among the Lotus Eaters|Subspace Rhapsody|{{ed|Hegemony}}}})
+
+{{stub-sfcaptain}}
+
+===Legacy===
+By [[3195]], she would be listed as one of the luminaries of [[Starfleet Academy]] on the {{USS|Athena}}'s [[USS Athena commemoration wall|commemoration wall]]. ({{e|SA|Kids These Days}})
+
+==Appendices==
+===Connections===
+{{Starfleet captains (2240s-2265)}}
+
+===Appearances and references===
+====Appearances====
+* {{e|SNW|{{ed|Strange New Worlds}}}}
+* {{e|SNW|A Quality of Mercy}}
+* {{e|SNW|{{ed|Ad Astra Per Aspera}}}}
+* {{e|SNW|Among the Lotus Eaters}}
+* {{e|SNW|Subspace Rhapsody}}
+* {{e|SNW|{{ed|Hegemony}}}}
+* {{e|SNW|Wedding Bell Blues}}
+* {{e|SNW|Shuttle to Kenfori}}
+* {{e|SNW|Through the Lens of Time}}
+* {{e|SNW|What Is Starfleet?}}
+* {{e|SNW|Four-and-a-Half Vulcans}}
+* {{e|SNW|New Life and New Civilizations}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Batel, Marie}}
+[[category:humans]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet captains]]
+[[category:starfleet starship personnel]]
+[[category:starfleet JAG personnel]]
+[[category:humans (23rd century)]]
+[[category:23rd century births]]
+[[category:gorn]]
+[[category:genetic hybrids]]
+[[category:starfleet command personnel]]

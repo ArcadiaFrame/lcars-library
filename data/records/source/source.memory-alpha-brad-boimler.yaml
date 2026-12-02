@@ -1,0 +1,96 @@
+id: source.memory-alpha-brad-boimler
+type: source
+title: 'Memory Alpha: Brad Boimler'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-brad-boimler
+    revision_id: 3506633
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Brad Boimler
+    url: https://memory-alpha.fandom.com/wiki/Brad_Boimler
+    revision_id: 3506633
+    retrieved: '2026-12-01'
+    pageid: 258055
+    timestamp: '2026-08-30T16:01:28Z'
+    categories:
+    - Bioreplicants
+    - Humans
+    - Starfleet command personnel
+    - USS Cerritos personnel
+    - USS Titan (NCC-80102) personnel
+    redirects_from:
+    - Boims
+    - Boimy
+    - Brad Boimler (hologram)
+    - Bradward Boimler
+    - Bradward Boimler (hologram)
+    - Mr. Falls-Out-of-His-Bunk
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2382'
+        tab2: '2381'
+        tab3: '2380'
+        species: Human
+        weight: 61.2 kilograms
+        affiliation: Federation Starfleet
+        rank: Lieutenant junior grade
+        occupation: First officer (provisional); USS Cerritos
+        status: Active
+        datestatus: '2382'
+        born: Before 2356; Modesto, California; Earth; Duplicated in 2381; Karzill IV
+        died: 2381, Corazonia; Resurrected by T'Ana
+        mother: Boimler's mother
+        relative: Boimler's grandfather; Grandmama ; William Boimler (transporter duplicate)
+        actor: Jack Quaid
+    sections:
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - USS Cerritos
+    - USS Titan and duplication incident
+    - Return to the Cerritos
+    - Legacy
+    - Physical condition
+    - Personal interests
+    - Relationships
+    - Friendships
+    - Beckett Mariner
+    - Jack Ransom
+    - Family
+    - William Boimler
+    - Romances
+    - Barbara Brinson
+    - Interests & Hobbies
+    - Key dates
+    - Alternate realities and timelines
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Brad Boimler", revision 3506633
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/brad-boimler.wiki

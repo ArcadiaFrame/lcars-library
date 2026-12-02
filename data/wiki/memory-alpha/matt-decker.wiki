@@ -1,0 +1,115 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Matt Decker", revision 3503480. https://memory-alpha.fandom.com/wiki/Matt_Decker?oldid=3503480
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Sidebar individual
+|image         = Matt Decker.jpg
+|caption       = Matthew Decker
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Commodore]]
+|occupation    = [[Commanding officer]], {{USS|Constellation|NCC-1017}}
+|status        = [[Deceased]] ([[KIA]])
+|datestatus    = 2267
+|died          = [[2267]]
+|actor         = [[William Windom]]
+}}
+{{disambiguation|the music editor|Matt Decker (music editor)}}
+{{aquote|The [[Commanding officer|commander]] is responsible for the lives of his crew, and for their [[death]]s. Well, I should have died with mine.|Matt Decker''' to [[James T. Kirk]]'''<nowiki/>|2267|The Doomsday Machine}}
+
+[[Commodore]] '''Matthew "Matt" Decker''' was a [[23rd century]] [[Human]] [[male]] [[Starfleet]] [[flag officer]] assigned as the [[commanding officer]] of the {{USS|Constellation|NCC-1017}}.
+
+== Starfleet career ==
+In [[2245]], [[Captain]] Decker was assigned to the newly launched USS ''Constellation'' as her commanding officer. He saw the ship through three [[five-year mission]]s. ({{PIC|The Star Gazer}} {{twitter|bl=1|DaveBlass/status/1501055817088335873|commemorative plaque}})
+
+In [[2261]], the {{USS|Enterprise|NCC-1701}} was scheduled to rendezvous with the ''Constellation'' to deliver a [[vaccine]] to the colonists on [[Epsilon Indi III]] who were fighting off a [[pandemic]]. However, they were delayed by a rescue mission for Lieutenant [[Erica Ortegas]]. Captain [[Christopher Pike]] ordered [[Una Chin-Riley]] to contact Decker and inform him that the ''Enterprise'' had an emergency situation, but planned to rendezvous with the ''Constellation'' on schedule. ({{SNW|Terrarium}})
+
+After being [[promote]]d to commodore in [[2263]], Decker chose to remain in command of the ''Constellation''. ({{PIC|The Star Gazer}} ''commemorative plaque'')
+
+=== Facing the planet killer ===
+[[File:Matt Decker on the Bridge.jpg|thumb|Commodore Decker assumes command of the ''Enterprise'' per Starfleet regulations]]
+In 2267, he was on a routine [[survey mission]] near [[star system|system]] [[L-374]] when the ship encountered an [[alien]] [[planet killer]] systematically destroying the [[planet]]s of the system. During the encounter, Decker's ship became hopelessly damaged, rendering all power plants dead. Decker remained on board to confront the machine, [[beam]]ing his entire [[crew]] to what he believed was safety on [[L-374 III]], the [[third planets|third planet]] of the L-374 system. When the alien machine destroyed that planet, and further damaged the ''Constellation'', Decker was the only survivor.
+
+Decker was later discovered by the {{USS|Enterprise|NCC-1701}}, which transported him aboard from his broken ship. He initially resisted the effort to do so, stating that he had never lost a command before. Consumed with [[grief]] over his actions, and with an almost reckless desire for revenge, Decker seized command of the ''Enterprise'' after losing [[communications|contact]] with the ''Constellation'', leaving Captain [[James T. Kirk|Kirk]] stranded aboard the ''Constellation''.
+
+[[File:Einstein shuttle.jpg|thumb|left|Decker steals the shuttlecraft ''Einstein'' in an attempt to destroy the planet killer]]
+Decker then launched an attack on the planet killer in an attempt to stop it from reaching "the most densely [[population|populated]] [[sector]] of [[Milky Way Galaxy|our galaxy]]." His attack turned out to be a futile move which resulted in severe damage to the ''Enterprise''. When communications were restored with the ''Constellation'', Captain Kirk gave [[Commander]] [[Spock]] a direct order to relieve Decker, on Kirk's personal authority, as captain of the ''Enterprise''. Decker submitted to Spock's relieving him of command after being threatened with [[arrest]] if he did not comply. Decker subsequently [[stole]] the ''Enterprise'' [[shuttlecraft]] ''{{dis|Einstein|2267}}'', piloting it into the maw of the machine, in a [[suicide]] attack.
+
+[[File:Matt Decker's final moments.jpg|thumb|Matt Decker's final moments]]
+Decker was killed in the attempt. While the attack failed to cause significant damage &ndash; the planet killer had lost a small amount of {{dis|power|physics}} &ndash; it did demonstrate to the ''Enterprise'' crew how to disable the machine. Kirk drove the ''Constellation'' into the maw of the planet killer, which [[died]] when it was unable to handle the [[energy]] released by the ''Constellation''{{'}}s exploding [[impulse engine]]s. Following the battle, Captain Kirk noted in {{dis|captain's log, USS Enterprise|NCC-1701|his log}} that Decker had given his life in the [[line of duty]]. ({{TOS|The Doomsday Machine}})
+
+== Legacy ==
+[[File:Federation Judicial Code.jpg|thumb|Decker's name on an [[LCARS]] display]]
+Following the incident, Decker was later noted in the [[Federation Judicial Code]], which specifically stated:
+<blockquote>
+''ORDER 104, SECTION B: Starfleet order that deals with [[chain of command]]. Commodore Matt Decker quoted regulation 104-B to Spock when taking command of the ''Enterprise'' in 2267.''
+</blockquote>
+In [[2376]], Captain [[Kathryn Janeway]] reviewed the [[Legal parlance|legal precedents]] in [[Federation law]] for granting [[Commanding officer|command positions]] to [[hologram]]s, and was reading the entry on Decker in her [[ready room]] when [[Chakotay]] entered. ({{VOY|Tinker Tenor Doctor Spy}} ''[[okudagram]]'')
+
+== Awards and honors ==
+[[File:Starfleet database, decorated captains.jpg|thumb|left|Decker's recognition]]
+In [[2256]], Decker was considered one of the most [[decoration|decorated]] in Starfleet [[history]], and ranked among other legends such as [[Robert April]], [[Jonathan Archer]], [[Philippa Georgiou]] and [[Christopher Pike]]. ({{DIS|Choose Your Pain}})
+
+== Memorable dates ==
+* [[2245]]: Appointed captain of the USS ''Constellation''
+* [[2263]]: Promoted to [[Commodore]]
+* [[2267]]: Killed in action by the [[Doomsday machine]]
+
+== Memorable quotes ==
+"''They say there's no devil, Jim, but there is. Right out of hell, I saw it!
+:- '''Matthew Decker''' to '''James T. Kirk''', describing the doomsday machine. ({{TOS|The Doomsday Machine}})
+
+
+"''I am aware of the Rigel system's population, Commodore, but we are only one ship. Our deflector shields are strained, our subspace transmitter is useless. Logically, our primary duty is to survive in order to warn Starfleet Command.''"<br>
+"''Our primary duty is to maintain life and safety of Federation planets.''"
+:- '''Spock''' and  '''Matthew Decker''' on primary duties. ({{TOS|The Doomsday Machine}})
+
+
+"''I've been prepared for death ever since I, ever since I killed my crew.''"
+:- '''Matthew Decker''' prior to his death ({{TOS|The Doomsday Machine}})
+
+== Appendices ==
+=== Background information ===
+Matt Decker was played by actor [[William Windom]].
+
+The character of Matt Decker was devised by writer [[Norman Spinrad]]. The producers of {{s|TOS}} initially asked him to write a part for [[Robert Ryan]]. Intending to take inspiration for the plot of {{e|The Doomsday Machine}} from the story of ''[[Moby Dick]]'', Spinrad developed the role as being similar to Captain [[Ahab]]. The character was intentionally made less intense after William Windom was instead cast as Matt Decker. Stated Spinrad, "''Things had to be adjusted. I had to make him a little softer, and I think it might have taken some of the edge off of the story. In the original version, Commodore Decker was much stronger. They don't find him slumped over in the ruined ship. Instead, they find him staring out the [[viewscreen]] and in a ''very'' bad mood. There was also the feeling that a guest star with that kind of presence would overshadow Captain Kirk, and therefore his character had to be toned down and his lines reduced.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 48)
+
+In the second revised final draft script of "The Doomsday Machine", this character was called "Curt Decker" in the cast list, and "Matt Decker" in the rest of the script.
+
+In an excerpt from the writer's guide to {{film|1}} featured in ''[[The Making of Star Trek: The Motion Picture]]'' &ndash; [[Susan Sackett]] and [[Gene Roddenberry]]'s book about the movie &ndash; Matt Decker is established as the father of [[Will Decker]]. Similarly, for the entry about Williard Decker in the {{ste|4|1|191}}, he is identified as the son of Matt Decker. In a background note for this entry, the authors state that [[Paramount Pictures|Paramount]] publicity materials for the first movie suggested the existence of this relationship.
+
+=== Apocrypha ===
+In [[James Blish]]'s [[Star Trek 3|adaptation]] of "The Doomsday Machine", Decker's first name is "Brand" and, in common with the episode's majority of earlier script drafts, he doesn't pilot the shuttlecraft into the planet killer. In addition, after Decker orders Dr. [[Leonard McCoy|McCoy]] off the [[bridge]] with the statement, "''Mr. Spock knows his duties under regulations, [[Doctor]]... do ''you''?''" Blish gives McCoy one final retort: "''Yes, sir &ndash; go to [[sickbay]] and wait for the casualties you're about to send me.''"
+
+The [[role playing game]] supplement ''[[Star Trek IV Sourcebook Update]]'' gives his full name as "Matthew Brand Decker".
+
+In the {{novel}} ''[[Vendetta]]'' &ndash; essentially a "sequel" to both "The Doomsday Machine" and the {{s|TNG}} episode {{e|The Best of Both Worlds}} &ndash; it is revealed that [[Jean-Luc Picard]] was assigned to research Matt Decker's career while he was at [[Starfleet Academy]]. Due to the limited available details of the conflict with the planet killer, Picard assumes from his research that Decker took the ''Constellation'' into the planet killer himself, rather than his failed attempt to attack it with a shuttlecraft inspiring Kirk to use the ''Constellation'' himself.
+
+The comic ''[[Star Trek: Voyager - Planet Killer]]'' features USS ''Voyager'' encountering another Planet Killer in the Delta Quadrant, during which [[Harry Kim]] gives a report on Kirk's own encounter with the first planet killer, including an accurate record of Decker's role in the crisis such as his death in the shuttle.
+
+Several other members of the Decker family are featured in the {{dis|Star Trek: Starfleet Academy|comic|''Starfleet Academy'' comic book series}}.
+
+In the book ''[[Star Trek: Federation - The First 150 Years]]'' by [[David A. Goodman]], the eighty-year-old ''Marshall''-class ship USS ''Patton'' was taken out of mothballs, refitted and re-armed, and placed under the command of then-Lieutenant Commander Matthew Decker as a part of a Starfleet scout mission protecting the Asteroid Prospectors Association (APA) in the Disputed Area near [[Klingon space]]. On [[Donatu V|the fifth planet of the Donatu star system]] within the Disputed Area, the APA discovered a rich deposit of [[dilithium]] in [[2242]], and a prospecting station was set up. This drew the attention of three [[Klingon]] ships under the command of Captain Klaar, who was bent on removing the Federation presence on Donatu V. Outgunned, Decker, aboard the ''Patton'', and Commodore [[José I. Mendez]], commanding the USS ''Eisenhower'', dove their ships in and out of Donatu V's heavily [[cloud]]ed [[atmosphere]] at [[warp speed]]s, firing multiple volleys at the unsuspecting Klingons. This brilliant attack bought just enough time for two ''Baton Rouge''-class ships to arrive and help chase the Klingons away, and was the decisive action which convinced the [[Federation Council]] to commission a [[fleet]] of twelve ''Constitution''-class starships, conceived and proposed by [[Robert April]].
+
+Decker's first meeting with Kirk is detailed in ''[[The Brave and the Bold, Book One]]'', as the ''Enterprise'' and ''Constellation'' join forces to combat a deadly [[plague]].
+
+Decker's [[mirror universe]] {{mb|Matthew Decker (mirror)|counterpart}} appears in ''[[The Sorrows of Empire]]'', succeeding the mirror [[Garth of Izar]] as Grand Admiral of the {{mu|Starfleet|Imperial Starfleet}}, with the ISS ''Constellation'' (which survives long enough to be refitted, like the ''Enterprise'') as his [[flagship]]. He is killed in a [[mutiny]] instigated by {{mu|Spock}} in [[2277]].
+
+[[File:Mattl Decker (alternate reality).jpg|thumb|Matt Decker of the alternate reality]]
+The {{NIR}} version of Matt Decker appears in the [[Star Trek - Green Lantern: The Spectrum War Issue 3|third issue]] of the comic crossover mini-series ''[[Star Trek - Green Lantern: The Spectrum War]]'', though his last name is spelled "Dekker." In [[2262]], he has the ''Constellation'' surveying the border of the [[Alpha Quadrant|Alpha]] and [[Delta Quadrant]]s when it is suddenly attacked and destroyed, killing Dekker and the entire crew by the [[Gorn]] Glocon, who was chosen by a [[w:c:greenlantern:Red Lantern Power Ring|Red Lantern Power Ring]] that had crossed over from another universe to be its bearer and started being trained in the use of its power by [[w:c:greenlantern:Atrocitus|Atrocitus]], leader of the [[w:c:greenlantern:Red Lantern Corps|Red Lantern Corps]] who came from the same universe as the ring, with Glocon proclaiming his attack on the ''Constellation'' as a declaration of war between the Federation and the [[Gorn Hegemony]].
+
+=== External link ===
+* {{mbeta|Matthew Decker}}
+
+{{DEFAULTSORT:Decker, Matt}}
+[[Category:Humans]]
+[[Category:Starfleet personnel (23rd century)]]
+[[Category:Starfleet command personnel]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet flag officers]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+
+[[de:Matt Decker]]
+[[es:Matthew Decker]]
+[[fr:Matt Decker]]
+[[ja:マット・デッカー]]
+[[ru:Мэтт Декер]]

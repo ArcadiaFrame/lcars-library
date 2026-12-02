@@ -1,0 +1,98 @@
+id: source.memory-alpha-leonard-mccoy
+type: source
+title: 'Memory Alpha: Leonard McCoy'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-leonard-mccoy
+    revision_id: 3528452
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Leonard McCoy
+    url: https://memory-alpha.fandom.com/wiki/Leonard_McCoy
+    revision_id: 3528452
+    retrieved: '2026-12-01'
+    pageid: 22794
+    timestamp: '2026-11-25T22:41:01Z'
+    categories:
+    - Human authors
+    - Medical practitioners
+    - Starfleet Academy personnel
+    - Starfleet flag officers
+    - Starfleet personnel (24th century)
+    - Starfleet sciences personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    redirects_from:
+    - Leonard H. McCoy
+    - Sawbones
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2364'
+        tab2: '2293'
+        tab3: '2269'
+        tab4: '2268'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Admiral
+        occupation: Doctor; Flag officer
+        status: Retired
+        datestatus: '2364'
+        born: 2227; Georgia, United States of America, Earth
+        died: 2267; Shore Leave Planet; resurrected
+        father: David McCoy
+        mstatus: Divorced, remarried, and separated
+        spouse: Unknown (divorced); Natira (wife; separated)
+        children: Joanna McCoy (daughter)
+        relative: McCoy's great-great-granddaddy; McCoy's great-great-great-great-grandfather
+        actor: DeForest Kelley
+    sections:
+    - Early life
+    - Starfleet career
+    - The five-year mission
+    - As an "old country doctor" in the 23rd century
+    - Return to Starfleet
+    - Training cruise aboard the Enterprise
+    - Hosting Spock's "soul"
+    - Saving Earth
+    - Chief medical officer of the USS Enterprise-A
+    - Later career
+    - Legacy
+    - Fictional or exaggerated stories about McCoy
+    - Honors
+    - Family and relationships
+    - Friendship
+    - Nicknames
+    - Memorable quotes
+    - About McCoy
+    - By McCoy
+    - See also
+    - Chronology
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Leonard McCoy", revision 3528452
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/leonard-mccoy.wiki

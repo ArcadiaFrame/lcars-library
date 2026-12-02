@@ -1,0 +1,91 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Illyrian", revision 931342. https://memory-beta.fandom.com/wiki/Illyrian?oldid=931342
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{otheruses}}
+{{species
+| Species Name = Illyrian
+| Image = Chin-RileyIDWSNW4RI-2.jpg
+| Planet = [[Illyria]]
+| Warp capable = yes
+| Classification = [[mammal]]ian [[humanoid]]
+| Environmental = [[class M]] conditions
+| Distinctive Features = varied, depending on genetic augmentations
+|Caption=[[Number One|Una Chin-Riley]], an Illyrian female|altimage=Da-Kil.jpg|altcaption=[[Da-Kil]], an Illyrian male}}
+'''Illyrians''' were an interstellar [[humanoid]] [[civilization]] native to the [[planet]] [[Illyria]].
+
+==History and specifics==
+Illyrians were known to practice selective breeding of a type that bordered on [[genetic engineering]]. ({{n|TOS|Child of Two Worlds}})
+
+By the 23rd century they used actual genetic augmentations to enhance their capabilities and to adapt to new environments as an alternative to [[terraforming]]. ({{e|SNW|Ghosts of Illyria}}) 
+
+Their [[government]] was a meritocracy, with aptitude testing used to select its officials. Illyrian citizens highly valued excellence, both mentally and physically. ({{n|TOS|Child of Two Worlds}})
+
+Set in the [[14th century]], the backstory of the [[Boralian]] fantasy [[holonovel]] ''[[The Skull and the Sword]]'' involved Illyrian, [[Thracian]] and [[Thuringian]] [[soldier]]s at the [[Battle of Greystone Dales]]. ({{rpg|Last Unicorn RPG|{{rpgd|Holodeck Adventures}}}})
+
+In [[2154]], the [[Earth Starfleet]] vessel {{ship||Enterprise|NX-01}} encountered an [[Illyrian starship]] in the [[Delphic Expanse]]. [[Captain]] [[Jonathan Archer]] hoped to trade with its [[crew]] for a [[warp coil]], but the Illyrians couldn't spare one. Desperate to stop the [[Xindi]] threat to [[Earth]], Archer took their coil anyway, stranding them with [[foods and beverages|food]] and some [[trellium]] in compensation. ({{e|ENT|Damage}}, {{n|ENT|sub=Rise of the Federation|Uncertain Logic}})
+
+In [[2255]], [[Saru]] was familiar with Illyrians and described them generally as vegetarian, pacifist and non-predatory. ({{n|DSC|Desperate Hours}})
+
+[[Number One]] claimed to be a [[Human]] raised on Illyria and became known for her Illyrian mental conditioning. ({{n|TOS|Vulcan's Glory}}, {{n|DSC|Desperate Hours}})
+
+In reality, Una was an Illyrian who outwardly appeared Human and hid her real origin due to the Federation ban on genetic augmentations. Several other Illyrians also appeared as humans and although Starfleet was ignorant to this fact, it housed several other Illyrians alongside Una that were pretending to be human. ({{e|SNW|Ghosts of Illyria}}; {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 1|Issue 1}}|{{a|The Illyrian Enigma, Issue 2|Issue 2}}}})
+
+==Biology==
+Illyrians were avid practitioners of genetic engineering; they believed in adapting their bodies to the new planets they settled, rather than changing the planet to suit themselves. As a result, Illyrians varied widely in appearance as well as in capabilities. Some Illyrians were externally indistinguishable from Humans. ({{e|SNW|Ghosts of Illyria}})
+
+Other Illyrians exhibited differing traits such as cranial ridges. ({{e|ENT|Damage}})
+
+Besides the cranial difference, their traits include webbed hands, pointed ears, and differently structured eyes.
+
+Some Illyrians, like Una Chin-Riley, were also modified with enhanced strength and an immune system that could literally burn out infectious agents from the body rather than rely on antibodies. ({{e|SNW|Ghosts of Illyria}})
+
+==Notable Illyrians==
+* [[Da-Kil]]
+* [[Honordon]]
+* [[Hudek]]
+* [[Ivan Ketoul]]
+* [[Leighton]]
+* [[Neera Ketoul]]
+* [[Number One]]
+* [[Usarn]]
+
+==Appendices==
+===Appearances and references===
+====Appearance====
+* {{e|ENT|Damage}}
+* {{e|Short Treks|Q&A}}
+* {{e|Short Treks|Ask Not}}
+* {{e|TOS|The Cage}}
+* {{e|DSC|An Obol for Charon}}
+* {{e|DSC|Such Sweet Sorrow}}
+* {{e|SNW|{{ed|Strange New Worlds}}}}
+* {{e|SNW|Children of the Comet}}
+* {{e|SNW|Ghosts of Illyria}}
+* {{e|SNW|Memento Mori}}
+* {{e|SNW|Spock Amok}}
+* {{e|SNW|Lift Us Where Suffering Cannot Reach}}
+* {{e|SNW|The Serene Squall}}
+* {{n|SNW|The High Country}}
+* {{e|SNW|The Elysian Kingdom}}
+* {{e|SNW|All Those Who Wander}}
+* {{e|SNW|A Quality of Mercy}}
+* {{e|SNW|The Broken Circle}}
+* {{e|SNW|Ad Astra Per Aspera}}
+
+====References====
+* {{n|TOS|Vulcan's Glory}}
+* {{n|TOS|The Children of Kings}}
+* {{rpg|Last Unicorn RPG|{{rpgd|Holodeck Adventures}}}}
+* {{n|TOS|sub={{dis1|Starfleet Academy|2010s book series}}|The Assassination Game}}
+* {{n|ENT|sub=Rise of the Federation|Uncertain Logic}}
+* {{n|TOS|sub=Legacies|Captain to Captain}}
+* {{n|TOS|Child of Two Worlds}}
+* {{n|DSC|Desperate Hours}}
+* {{c|SNW|sub=The Illyrian Enigma|{{a|The Illyrian Enigma, Issue 1|Issue 1}}|{{a|The Illyrian Enigma, Issue 2|Issue 2}}}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:races and cultures]]
+[[category:alpha and Beta Quadrant races and cultures]]
+[[category:humanoid species]]

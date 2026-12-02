@@ -1,0 +1,56 @@
+id: source.memory-alpha-joanna-mccoy
+type: source
+title: 'Memory Alpha: Joanna McCoy'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-joanna-mccoy
+    revision_id: 3445021
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Joanna McCoy
+    url: https://memory-alpha.fandom.com/wiki/Joanna_McCoy
+    revision_id: 3445021
+    retrieved: '2026-12-01'
+    pageid: 11690
+    timestamp: '2026-02-23T14:02:26Z'
+    categories:
+    - Humans
+    redirects_from: []
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        father: Leonard McCoy
+        mother: Unnamed; Natira (stepmother)
+        relative: Joanna's great-great-great-grandfather; David McCoy (paternal grandfather)
+        status: Active
+        datestatus: '2259'
+    sections:
+    - Appendices
+    - Background information
+    - Apocrypha
+    - Trivia
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Joanna McCoy", revision 3445021
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/joanna-mccoy.wiki

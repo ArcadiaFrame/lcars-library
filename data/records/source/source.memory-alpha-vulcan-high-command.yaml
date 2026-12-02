@@ -1,0 +1,70 @@
+id: source.memory-alpha-vulcan-high-command
+type: source
+title: 'Memory Alpha: Vulcan High Command'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-vulcan-high-command
+    revision_id: 3480068
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Vulcan High Command
+    url: https://memory-alpha.fandom.com/wiki/Vulcan_High_Command
+    revision_id: 3480068
+    retrieved: '2026-12-01'
+    pageid: 4225
+    timestamp: '2026-06-09T21:41:12Z'
+    categories:
+    - Governments
+    - Military organizations
+    - Vulcan agencies
+    redirects_from: []
+    infobox:
+      template: Sidebar government
+      fields:
+        name: Vulcan High Command
+        founded: Before 1957
+        location: Vulcan space, Alpha Quadrant
+        affiliation: United Federation of Planets
+        capital: ''
+        head of state: Administrator
+        major species: Vulcans
+        military: Vulcan military forces
+        intelligence: Vulcan Intelligence; V'Shar
+        language: Vulcan language
+    sections:
+    - History
+    - Organizations
+    - Education
+    - High command officials
+    - High council
+    - Ministers
+    - Diplomats
+    - Others and unknown
+    - See also
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Vulcan High Command", revision 3480068
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/vulcan-high-command.wiki

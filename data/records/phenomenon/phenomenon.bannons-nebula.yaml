@@ -1,0 +1,27 @@
+id: phenomenon.bannons-nebula
+type: phenomenon
+title: Bannon's Nebula
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-bannons-nebula
+    revision_id: 3524571
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Alpha Quadrant
+  kind: nebula
+facts:
+- id: ma-status
+  claim: 'Bannon''s Nebula: Intact (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-bannons-nebula
+      revision_id: 3524571
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-bannons-nebula (Arcadia approved creating the proposals).
+  Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

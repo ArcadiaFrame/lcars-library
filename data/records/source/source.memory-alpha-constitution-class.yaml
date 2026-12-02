@@ -1,0 +1,139 @@
+id: source.memory-alpha-constitution-class
+type: source
+title: 'Memory Alpha: Constitution class'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-constitution-class
+    revision_id: 3522979
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Constitution class
+    url: https://memory-alpha.fandom.com/wiki/Constitution_class
+    revision_id: 3522979
+    retrieved: '2026-12-01'
+    pageid: 113290
+    timestamp: '2026-10-25T16:31:56Z'
+    categories:
+    - Federation starship classes
+    - Starship classes (mirror)
+    redirects_from:
+    - Constitution class (refit)
+    infobox:
+      template: Sidebar starship class
+      fields:
+        name: Constitution class
+        dt: Constitution class
+        tab1: '2254'
+        tab2: '2262'
+        tab3: '2267'
+        t1image: USS Enterprise profile view, 2254-R.jpg
+        t2image: Constitution Class 2262.jpg
+        t3image: Constitution Class 2267.jpg
+        t1caption: The USS Enterprise in 2254
+        t2caption: The USS Enterprise in 2262
+        t3caption: The USS Enterprise in 2267
+        owner: United Federation of Planets
+        t1owner: United Federation of Planets; Terran Empire
+        operator: Starfleet; Imperial Starfleet
+        type: Starship class; Class I heavy cruiser
+        t1active: 2240s–2270s
+        t2active: 2240s–2270s
+        t3active: 2240s–2270s
+        length: 288.6 meters2
+        t2length: 442 meters2
+        beam: 127.1 meters
+        t2beam: 201 meters
+        height: 72.6 meters
+        t2height: 93 meters
+        mass: Nearly 1,000,000 gross tons
+        t2mass: 190,000 metric tonnes (gross tonnage)
+        decks: '22'
+        t1crew: '203'
+        t2crew: 203 (2261)
+        t3crew: '430'
+        speed: Warp 6 (max. safe cruising speed); Warp 8 (emergency speed)
+        t1speed: Warp 7
+        armament: 6 phaser emitters; 2 fore torpedo launchers; Aft torpedoes; Antimatter charges
+        t2armament: 6x Phaser banks (total output ~1.61E26W); 2x Photon torpedo tubes
+        defenses: Hull deflector shields
+        t2defenses: Hull deflector shields
+        t1caption2: The USS Enterprise in 2254
+        t2image2: USS Enterprise 2260 Bottom.jpg
+        t2caption2: The USS Enterprise in 2260
+        t3image2: USS Defiant orbiting Earth, 2155.jpg
+        t3caption2: The USS Defiant
+        t3decks: '23'
+    sections:
+    - Design
+    - Mirror universe versions
+    - History
+    - 2240s - Construction & launch
+    - 2250s - First contacts & Klingon War
+    - 2260s - Post-war
+    - The refit of the 2270s and conversion to the Constitution II class
+    - Legacy
+    - Technical data
+    - Physical arrangement
+    - Propulsion systems
+    - Warp engines
+    - Bussard collectors
+    - Impulse Drive
+    - Tactical systems
+    - Laser cannons
+    - Phaser banks
+    - Ground-based laser cannons
+    - Torpedo systems
+    - Defensive systems
+    - Navigational deflector
+    - Interiors
+    - Main bridge
+    - Overview
+    - Command chair
+    - Bridge stations
+    - Ready Room
+    - Additional features
+    - Main engineering
+    - Transporter rooms
+    - Science labs
+    - Landing bay and cargo facilities
+    - Sickbay
+    - Crew lounge and recreation facilities
+    - Crew quarters
+    - Turbolifts
+    - Other internal ship features
+    - Ships in class
+    - Appendices
+    - Appearances
+    - Background information
+    - Name
+    - Interiors
+    - Size
+    - Ships of the class
+    - Saucer separation
+    - Retconned design
+    - Studio models
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Constitution class", revision 3522979
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/constitution-class.wiki

@@ -1,0 +1,90 @@
+id: source.memory-alpha-qonos
+type: source
+title: 'Memory Alpha: Qo''noS'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-qonos
+    revision_id: 3513962
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Qo'noS
+    url: https://memory-alpha.fandom.com/wiki/Qo'noS
+    revision_id: 3513962
+    retrieved: '2026-12-01'
+    pageid: 11041
+    timestamp: '2026-09-25T13:29:44Z'
+    categories:
+    - Homeworlds
+    - Klingonese
+    - Locations (alternate reality)
+    - Mirror universe
+    - Planets
+    - Qo'noS
+    redirects_from:
+    - Kling
+    - Klingon homeworld
+    - Klinzhai
+    - Kronos
+    - Qo'NoS
+    - Qo'noS III
+    - Qonos
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Qo'noS
+        aka: Kling, Klingon homeworld, Kronos, Qo'noS III
+        orbital: Qo'noS in 2257.jpg
+        surface: First City, Qo'noS.jpg
+        class: M
+        type: Planet
+        satellites: Praxis
+        species: Klingons
+        location: Qo'noS system; Klingon space; Qo'noS sector; Omega Leonis sector block (); Klingon Zone (32nd
+          century); Beta Quadrant
+        affiliation: Klingon Empire
+        status: Devastated
+        datestatus: '3069'
+    sections:
+    - Astronomical data
+    - Planetary features
+    - History
+    - Mirror universe
+    - Alternate reality
+    - Confederation of Earth timeline
+    - Further information
+    - Geographical
+    - Flora and fauna
+    - Appendices
+    - Appearances
+    - Additional references
+    - Background information
+    - Establishing the homeworld
+    - The alternate reality
+    - Naming the homeworld
+    - Location of Qo'noS and the Empire
+    - Trivia
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Qo'noS", revision 3513962
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/qonos.wiki

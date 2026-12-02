@@ -1,0 +1,94 @@
+id: source.memory-beta-brad-boimler
+type: source
+title: 'Memory Beta: Brad Boimler'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-brad-boimler
+    revision_id: 967435
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Brad Boimler
+    url: https://memory-beta.fandom.com/wiki/Brad_Boimler
+    revision_id: 967435
+    retrieved: '2026-12-01'
+    pageid: 131669
+    timestamp: '2026-05-17T03:19:59Z'
+    categories:
+    - 24th century births
+    - Articles with spoilers
+    - Grand Eternal Matrix of Lore personnel
+    - Humans
+    - Humans (24th century)
+    - LSS Cerritos personnel
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from video games
+    - Memory Beta incomplete articles
+    - Starfleet command officers
+    - Starfleet command personnel
+    - Starfleet ensigns
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (24th century)
+    - Starfleet technicians
+    - Time travellers
+    - USS Cerritos personnel
+    - USS Titan personnel
+    redirects_from:
+    - Bradward Boimler
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: male
+        eye color: black
+        hair color: purple (dyed)
+        born: 2350s decade
+        affiliation: Federation, Starfleet
+        occupation: command division officer
+        prevassign: USS Titan
+        assign: USS Cerritos
+        rank: lieutenant JG
+        insignia: 110px|Uniform collar rank insignia image.
+        icon1: ''
+        birthplace: Modesto, California, Earth
+        sibling(s): William Boimler (clone duplicate)
+        serial number: 656-201-03
+    sections:
+    - Biography
+    - Later service
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Brad Boimler", revision 967435
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/brad-boimler.wiki

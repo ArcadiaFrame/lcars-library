@@ -1,0 +1,63 @@
+id: source.memory-alpha-roger-korby
+type: source
+title: 'Memory Alpha: Roger Korby'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-roger-korby
+    revision_id: 3515293
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Roger Korby
+    url: https://memory-alpha.fandom.com/wiki/Roger_Korby
+    revision_id: 3515293
+    retrieved: '2026-12-01'
+    pageid: 6233
+    timestamp: '2026-09-28T17:51:58Z'
+    categories:
+    - Humans
+    - Professors
+    - Scientists
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        occupation: Archaeologist
+        status: Deceased
+        died: 2261; Exo III
+        datestatus: '2261'
+        mstatus: Engaged
+        partner: Christine Chapel (fiancée)
+        actor: Michael Strong; Cillian O'Sullivan; (as a dog)
+    sections:
+    - Biography
+    - Early career
+    - Exo III
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Roger Korby", revision 3515293
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/roger-korby.wiki

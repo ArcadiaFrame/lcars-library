@@ -1,0 +1,40 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Archernarian", revision 909744. https://memory-beta.fandom.com/wiki/Archernarian?oldid=909744
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Species
+| Species Name = Archernarian
+| Image = [[File:Archernarian.jpg|200px]]
+| Planet = [[Archernar IV]]
+| Affiliation = [[United Federation of Planets]]
+| Classification = Insectoid
+| Environmental = [[Class M]] conditions
+| Warp capable = n/a
+| Lifespan = 
+| Telepathy = 
+| Blood = 
+| Distinctive Features = 
+| Racial = 
+| altimage = 
+}}
+{{categoried|Archernarians}}
+The '''Archernarians''' were an [[insectoid]] species native in the [[Alpha Quadrant]]. They are characterized with features of a [[spider]]. ({{c|TOS|Mission's End}})
+
+==History==
+The Archernarians were natives to [[Archernar IV]], a huge ancient space station. They evolved millions of years ago after the giants, known as divine builders, that were on the station abandoned it, leaving its life support system on. They, along with the other insects, evolved into sentient beings, developing a unique culture and science.
+
+In [[2264]], the Archernarians started to run experimental warp flights to a neighboring star system. This made them prime candidates for contact with the [[United Federation of Planets]]. Contact was made with the Federation when Captains [[James T. Kirk]] and [[Elizabeth Cassady]] made first contact with them. In [[2270]], the Archernarians were to become part the Federation. However, after a brief [[Coup d'etat|coup]] and an uprising by the [[Crawler]]s, they then decided to return to the builders' dimension, leaving the galaxy. ({{c|TOS|Mission's End}})
+
+==Physiology==
+Like spiders on Earth, the Archernarians had eight limbs: a pair of arms and three pairs of legs. They also had two pairs of eyes. ({{c|TOS|Mission's End}})
+
+==Notable Archernarians==
+<gallery>
+kel-M.jpg|[[Kel-M]].
+high Administrator.jpg|[[unnamed Archernarians|High Administrator]].
+high Administrator son.jpg|The [[unnamed Archernarians|High Administrator's son]] and [[unnamed Archernarians|his bodyguard]].
+</gallery>
+
+[[Category:Insectoid races and cultures]]
+[[Category:Races and cultures]]
+[[Category:Alpha Quadrant races and cultures]]
+[[Category:Non-humanoid species]]

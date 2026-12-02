@@ -1,0 +1,524 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Charles Tucker III", revision 3526835. https://memory-alpha.fandom.com/wiki/Charles_Tucker_III?oldid=3526835
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar individual
+|image=Trip Tucker, 2161.jpg
+|caption=Commander Charles "Trip" Tucker III as he appeared in 2161
+|tab=2161
+|image2=Trip Tucker, 2154.jpg
+|caption2=Commander Charles "Trip" Tucker in 2154
+|species=[[Human]]
+|affiliation=[[United Earth]] [[Starfleet]]
+|rank=[[Commander]]
+|occupation=[[Chief engineer]], {{EnterpriseNX}}
+|status=[[Deceased]]
+|datestatus=2161
+|born=[[2121]]<br>[[North America]], [[Earth]]
+|died=[[2154]], [[resurrect]]ed by [[Organian]]s<br>2161, {{EnterpriseNX}}
+|father=[[Charles Tucker II|Charles Tucker, Jr.]]
+|mother=[[Tucker's mother 001|Trip's mother]]
+|sibling=[[Elizabeth Tucker]] ([[sister]])<br>At least one [[Tucker's brother 001|brother]]
+|relative=[[Charles Tucker I]] (paternal [[grandfather]])<br>[[Cyrus]] ([[great-grandfather]])<br>[[Sim]] ([[Mimetic simbiot|clone]])<br>[[Tucker's grandma 001|Trip's grandmother]]<br>At least one [[Tucker's nephew 001|nephew]]
+|mstatus=Single
+|children=[[Elizabeth]] ([[binary clone]] with [[T'Pol]]/"[[daughter]]")<br>[[Lorian]] ([[son]], [[alternate timeline]])
+|actor=[[Connor Trinneer]] (primary)<br>[[Adam Taylor Gordon]]<br>[[Shane Sweet]]
+|tab2=2154|tab3=2151|image3=Trip Tucker, 2151.jpg|caption3=Commander Charles "Trip" Tucker in 2151|image4=Trip Tucker, 2143.jpg|caption4=Lieutenant Charles "Trip" Tucker in 2143|tab4=2143}}
+{{mirror disambiguation}}
+{{aquote|I tell you, I wouldn't trade my time on ''Enterprise''. Not for anything. I've seen things I could never imagine [[Florida|back home]]. I saw the [[Great Plume of Agosoria]] and I saw the [[ringed moons of M'talas Prime]]. And I stood on an [[asteroid]] [[crater]] twice as high as [[Mount Everest|Everest]], and went [[diving]] in the [[ice]] [[cave]]s of [[Etheenia]]. Rode in a {{dis|Suliban cell ship|spherical}}. Spent the night, I spent the night with [[Kaitaama|a princess]]. Oh, and I even got [[pregnant]] once. Now there's a story. I'm sure you have stories, too. That's why we chose this life, right? See things we've never seen before. Hell of a ride, though. Hell of a ride.|Trip Tucker|2152|Dawn}}
+[[Commander]] '''Charles Tucker III''', known affectionately as '''"Trip" Tucker''', was a [[22nd century]] [[Human]] [[male]] [[Starfleet]] [[officer]]. He served for ten years as the [[chief engineer]] and [[Second officer]] of [[Earth]]'s first [[Warp five engine|warp 5]]-capable [[starship]], {{EnterpriseNX}}, under the command of his best friend, [[Captain]] [[Jonathan Archer]]. ({{ENT|Broken Bow|These Are The Voyages...|Cold Front|Affliction|Divergence}}). He was the first human male to be impregnated.
+
+== Childhood ==
+Born in [[2121]], Charles Tucker III grew up in [[Panama City]], Florida. ({{ENT|Strange New World|Fusion}}) He was born with a [[birthmark]] on the right side of his body. ({{ENT|Similitude}}) Tucker acquired the nickname "Trip" because he was the third (the "triple") Tucker to be named "Charles", after his [[Charles Tucker II|father]] and [[Charles Tucker I|grandfather]]. ({{ENT|First Flight}})
+
+{{bginfo|In the final draft script of "Similitude", Tucker's birthmark was said to be "over his left shoulder blade," rather than "on his right side."}}
+[[File:Young Trip Tucker.jpg|left|thumb|Tucker when he was young]]
+As a child, Tucker read ''[[The War of the Worlds]]'' with [[Tucker's mother 001|his mother]]. Growing up, he always wanted to be a [[starship]] captain, but his father thought he should be an [[engineer]] while his mother thought he should be an [[architect]]. ({{ENT|Similitude}})
+
+{{bginfo|In the final draft script of "Similitude", Tucker was established as having fixed his father's [[ocean skimmer]], pointing out to his father that an out-of-phase [[suspensor coil]] had been the reason why the craft hadn't been working properly.}}
+
+At the [[2128|age of seven]], Tucker's mother bought him a copy of ''[[Emory Erickson: Father of the Transporter]]'', and he made her read it to him every night for a month. It was his childhood admiration for [[Emory Erickson]] that made him finally decide that he wanted to be an engineer. ({{ENT|Daedalus}}) As Tucker later recalled, he was extremely skilled at taking things apart, but not so good at putting them back together. ({{ENT|Observer Effect}})
+
+Tucker used to take his younger sister, [[Elizabeth Tucker|Elizabeth]], to a [[movie theater]] near their house. He later remembered that she would "scream like a banshee" if he didn't take her. ({{ENT|The Expanse}}) Tucker once put a garden [[snake]] in his sister's doll house, and his family once had a large [[dog]] named [[Bedford]]. ({{ENT|Similitude}})
+
+On several occasions, Tucker went on camping trips with his friends. They would spend half the night looking up at the [[star]]s and wondering what [[Earth]]'s [[Sol|sun]] would look like from a distant [[planet]]. ({{ENT|Strange New World}})
+
+During his early childhood, Tucker attended [[Bayshore Elementary]], where he attended his first dance. He knew before the event that [[Melissa Lyles]], a girl who he had a crush on, would be there, and spent weeks practicing dance steps with [[Tucker's brother 001|his brother]] in preparation for the event. On the night of the dance, Melissa wore a red dress, and Tucker believed she was the prettiest girl there. He desperately wanted to ask her to dance with him, but he was not courageous enough to approach her. Tucker caught the girl looking at him a few times, but he eventually ended up standing in a corner with his friends. Twenty years later, he still regretted not asking the girl to dance. ({{ENT|Fusion}})
+
+[[File:Charles Tucker 17.jpg|thumb|right|Tucker as he appeared at age seventeen]]
+In Tucker's [[tenth grade]] [[biology class]], a [[Vulcan]] [[scientist]] who the children referred to as "Mr. [[Velik]]" came to teach the class about life on other worlds. Tucker, who had never seen a Vulcan up close before, was terrified of the teacher. Velik often reminded his students, "''Challenge your preconceptions or they'll challenge you.''" Tucker went on to associate this advice with his memory of Velik. ({{ENT|Strange New World}})
+
+During the late [[2130s]], Tucker used to drive his [[car]] out to [[Chatkin Point]], park along the shoreline, and stare at [[Luna|the moon]] with his girlfriend. He later compared the size of his first car to that of a [[Retellian escape pod]]. ({{ENT|Precious Cargo}})
+
+According to Tucker, his grandmother taught him to never judge a [[species]] by their eating habits. ({{ENT|Broken Bow}}) His personal favorite [[food]] was pan-fried [[catfish]] with hushpuppies. ({{ENT|Unexpected|Dead Stop|These Are The Voyages...}}) Tucker had no [[Allergy|allergies]] that he knew of. ({{ENT|Unexpected}})
+
+== Starfleet Career ==
+=== Early career ===
+Trip was self-taught, having learned [[engineering]] from working on [[boat]] engines. Tucker first joined [[Starfleet]] in [[2139]], at which time he lived in [[Sausalito]], a few blocks from the [[Vulcan Compound]]. He subsequently recalled that he "got into a lot of trouble" at [[Starfleet Training Command]]. ({{ENT|These Are The Voyages...|Broken Bow|Unexpected|Observer Effect}})
+
+[[File:Trip Tucker, 2143.jpg|thumb|left|[[Lieutenant]] Tucker in [[2143]]]]
+By [[2143]], Tucker was a member of Captain [[Jefferies]]' engineering team, with the [[rank]] of [[lieutenant]]. After the destruction of [[warp factor|warp-2]] [[prototype]] vessel ''[[NX-Alpha]]'' in that year, Tucker met [[Commander]] [[Jonathan Archer]]. He later assisted Archer and [[A.G. Robinson]] in stealing a backup warp-2 prototype vessel, the ''[[NX-Beta]]'', in an attempt to prove to [[Starfleet Command]] that the engine design was sound. ({{ENT|First Flight}}) Shortly thereafter, Tucker taught Archer how to scuba dive off the coast of [[Florida]]. ({{ENT|These Are The Voyages...}})
+
+Tucker did his survival training during two weeks in the [[Australia]]n Outback in a group that included Archer. ({{ENT|Desert Crossing}}) Additional Starfleet training simulations familiarized Tucker with mind-altering agents. ({{ENT|Strange New World}})
+
+In [[2147]], Tucker was on [[Titan]] as part of the [[Omega training mission]], together with Archer. A malfunction with Tucker's [[environmental suit]] occurred on Titan's surface, so Tucker desperately tried to take off his helmet, but Archer saved his life by preventing him from doing so. ({{ENT|Strange New World|Unexpected}})
+
+{{bginfo|[[Brannon Braga]] once commented about Trip's pre-''Enterprise'' career, "''Trip's never been to an alien world. Trip's never been to an alien civilization.''" ({{STTM|2|7|20}})}}
+
+=== Year one ===
+By [[2151]], Tucker held the rank of [[commander]]. Renowned as a gifted [[orbital engineer]], he first served aboard the starship {{EnterpriseNX}} as [[chief engineer]]. His quarters were on [[NX class decks|B Deck]], in one of the starboard sections. ({{ENT|Broken Bow|Shockwave, Part II|Cogenitor|Precious Cargo}})
+
+He experienced existence in a weightless environment when [[Ensign]] [[Travis Mayweather]] showed him the "[[sweet spot]]" on ''Enterprise''. Aboard the starship, one of Tucker's self-appointed responsibilities was overseeing [[movie night]]. Tucker took part in the efforts to return the [[Klingon]] [[Klaang]] to his [[Qo'noS|homeworld]] with information that could avert a [[civil war]], and he and the rest of the crew came into conflict with the {{dis|Cabal|Suliban}}, who were attempting to ignite a war on orders from a [[Humanoid Figure|strange humanoid from the future]]. The mission was successful. ({{ENT|Broken Bow}})
+
+Tucker was part of the [[away team]] that became infected by the [[pollen]] of the plant life on a [[Archer IV|deserted planet]] ''Enterprise'' was exploring. The pollen caused paranoid and delusional behavior in the away team; Tucker thought that each member was trying to kill him. ({{ENT|Strange New World}})
+
+[[File:Ah'len examines Trip.jpg|thumb|Tucker's pregnancy]]
+In the course of [[first contact]] with the [[Xyrillian]]s, Tucker boarded their ship to fix their engines. The physical environment was considerably different from his usual and Tucker found acclimatisation difficult. During his stay on their ship, he developed a relationship with [[Ah'len]], an engineer. After the ship left, Tucker discovered he was pregnant. Although he had not knowingly had a sexual encounter, a game he and Ah'len played that enabled them to read each other's minds may have served as a medium to transfer genetic material. While Tucker was the first [[Human]] male to become pregnant, as well as the first known Human participant in [[interspecies reproduction]], [[Doctor]] [[Phlox]] said the [[embryo]] was not technically Tucker's child, but that he was simply serving as a host. When the ship was tracked down, [[Xyrillian embryo 001|the embryo]] was successfully transferred to another host. ({{ENT|Unexpected}})
+
+{{bginfo|[[Brannon Braga]] believed Tucker's difficulty with adapting to conditions aboard the Xyrillian ship helped show him as different to characters from later in ''[[Star Trek]]'' chronology, Braga commenting, "''That's the kind of stuff you would never see a [[William T. Riker|Riker]] do, because they're just too seasoned.''" ({{STC|139|23}})}}
+
+While visiting a [[Vulcan]] [[monastery]] at [[P'Jem]], Tucker, along with Captain Archer and [[Sub-Commander]] [[T'Pol]], became involved in a dispute between the [[Andorian]]s and Vulcans. He was held [[hostage]] along with the others until they were rescued by [[Lieutenant]] [[Malcolm Reed]]. It was {{dis|discovery|observation|discovered}} that the monastery was a front for a [[listening post]] operated by the Vulcans. ({{ENT|The Andorian Incident}})
+
+Tucker gave a tour of ''Enterprise'' to a group of [[Borothan]] pilgrims that included [[Silik]], who was in disguise and tried to [[sabotage]] the ship. ({{ENT|Cold Front}})
+
+On a mission to [[Coridan]], Tucker and Reed attempted to rescue Archer and T'Pol from rebel forces but were captured themselves. They were freed by the Andorian {{Shran}} and his men, who helped Tucker and Reed rescue T'Pol and Archer. ({{ENT|Shadows of P'Jem}})
+
+Tucker and Reed became stranded in a {{dis|shuttlepod|22nd century}} after they mistakenly believed ''Enterprise'' was destroyed when they found [[debris]] at the coordinates where they were supposed to meet the ship. In reality, the debris was from another ship, the crew of which ''Enterprise'' had rescued and was transporting back to their planet. With their air running out, Tucker jettisoned the [[impulse engine]]s as a flare, which ''Enterprise'' saw and thus was able to come to their rescue. ({{ENT|Shuttlepod One}})
+
+The [[Ferengi]] [[hijack]]ed ''Enterprise'' after rendering the crew unconscious. Tucker, who was in a sealed compartment, was not affected. He woke T'Pol, and both worked to play the Ferengi against each other, trapping them and regaining control of the ship. ({{ENT|Acquisition}})
+
+Tucker was captured by a symbiotic creature that had stowed away on ''Enterprise''. The creature integrated Tucker's nervous system along with other crewmembers it captured into its system, but after the crew learned that the creature wished to return home to reunite with its main host, it released Tucker and the others. ({{ENT|Vox Sola}})
+
+Tucker, as part of an away team to salvage an abandoned ship on a planet, found that there was a settlement there. They were called the [[Kantare]]; after their ship crashed, they were stranded on the planet. Tucker became romantically involved with [[Liana]], but it was discovered that the settlement was a [[hologram]] created by Liana's father, [[Ezral]], to keep his daughter company. ({{ENT|Oasis}})
+
+Tucker and Archer, after helping to repair [[Zobral]]'s ship, were invited to visit his village. Zobral was a rebel fighting against an oppressive government, and when the village was attacked, Tucker and Archer became stranded in a vast desert until they were rescued with help from Zobral. ({{ENT|Desert Crossing}})
+
+[[File:Trip and Reed in underwear.jpg|thumb|left|Tucker and Reed, after being robbed on Risa]]
+While on [[shore leave]] on [[Risa]], Tucker and Reed were robbed by two beautiful aliens who turned out to be morphs using their disguises to lure their victims. ({{ENT|Two Days and Two Nights}})
+
+When ''Enterprise'' was captured by Silik and the [[Suliban]], and Archer was transported to the future by {{dis|Daniels|Crewman}}, Tucker helped retake [[engineering]], restore the [[timeline]], and return Archer to his own time. Required to build [[quantum beacon]]s, Tucker was forced to learn [[quantum mechanics|quantum engineering]] at a level beyond his training. ({{ENT|Shockwave|Shockwave, Part II}})
+
+[[File:Tucker and Reed beamed to bridge.jpg|thumb|Tucker on the floor of the bridge of ''Enterprise'' with Reed]]
+
+== Year two 2152-2153 ==
+While attempting to discover the powers of an automated repair station ''Enterprise'' had entered, Tucker was transported off the station back to ''Enterprise'' to stop the investigation. He later discovered that the station was using [[humanoid]] lifeforms to power its computer. ([[Star Trek: Enterprise|ENT]]: {{E|Dead Stop}})
+
+Tucker trained miners in self-defense on a planet the Klingons were pillaging. He befriended a young child on the planet, and gave him a tour of ''Enterprise''. ([[Star Trek: Enterprise|ENT]]: {{E|Marauders}})
+
+[[File:Tucker with cloaked appendage.jpg|thumb|left|Tucker with a cloaked appendage]]
+Tucker rescued Archer and Reed from a planet that had given them a death sentence and modified a {{Dis|Suliban cell ship|spherical}} with a [[cloaking device]] to save them. While doing so, however, he accidentally "cloaked" his [[Appendage|right forearm]]. ([[Star Trek: Enterprise|ENT]]: {{E|The Communicator}})
+
+Tucker was affected by a [[black hole]]'s radiation, and became obsessed with fixing Archer's [[captain's chair]]. ([[Star Trek: Enterprise|ENT]]: {{E|Singularity}})
+
+[[File:Tucker and Zho Kaan sweat.jpg|thumb|Tucker and Zho'Kaan on the moon's surface]]
+Tucker saved an alien princess, [[Kaitaama]], from kidnappers, and had a brief romantic relationship with her during the rescue. ([[Star Trek: Enterprise|ENT]]: {{E|Precious Cargo}})
+
+When three aliens who boarded ''Enterprise'' warned that a deadly neutronic wavefront was quickly approaching and the crew needed to take shelter to be protected from the storm's deadly radiation, Tucker suggested that the one heavily shielded place on board that might suffice for the eight-day ordeal was the cramped quarters of the [[catwalk]], the maintenance shaft that ran the length of each [[nacelle]]. While they were in the catwalk, alien intruders attempted to steal ''Enterprise'', and Tucker helped drive them off. ({{ENT|The Catwalk}})
+
+Tucker became stranded on a barren moon with an [[Arkonian]] who had tried to shoot his shuttle down. At first, they tried to kill each other but realized that the only way they could survive was to cooperate. [[Zho'Kaan]]'s dehydration was causing cellular breakdown, which made using the [[transporter]] not an option. Tucker refused to leave him and cared for him until a modified Arkonian shuttle rescued them. ([[Star Trek: Enterprise|ENT]]: {{E|Dawn}})
+
+During a stop at a medical conference, Tucker met [[Feezal]], Phlox's wife. Feezal became attracted to him and tried to seduce him, and when Tucker told Phlox about this, he was told by Phlox that he should have taken advantage of Feezal's offer. While assembling a [[neutron microscope]] Feezal delivered, Tucker bragged he could put back together just about any equipment he had ever met. ([[Star Trek: Enterprise|ENT]]: {{E|Stigma}})
+
+The Vulcans and Andorians were again involved in a dispute over a planet, [[Weytahn]]. While Archer tried to mediate the dispute, Tucker, commanding ''Enterprise'', stopped the ships of both sides from engaging in battle when he steered ''Enterprise'' between the two fleets, giving Archer time to settle the dispute. ([[Star Trek: Enterprise|ENT]]: {{E|Cease Fire}})
+
+Later, Tucker and Reed discovered that a derelict ship ''Enterprise'' salvaged was from the future. Even the few papers he read on [[Geometry|spatial geometry]] could not explain the ship's dimensions. ([[Star Trek: Enterprise|ENT]]: {{E|Future Tense}})
+
+Tucker and Archer were unjustly sentenced to the penal colony of [[Canamar]]. A prisoner, [[Kuroda]], took over the ship and enlisted Tucker and Archer's help in escaping. His plan was to [[transport]] off the ship to another he was meeting, and crash the ship along with the other prisoners and guards. Tucker and Archer foiled his plan, and were rescued by ''Enterprise''. ([[Star Trek: Enterprise|ENT]]: {{E|Canamar}})
+
+While investigating an alien ship, Tucker's body was invaded by an alien wisp that began to control his actions. They planned to take over the bodies of the crew and steal ''Enterprise''. ([[Star Trek: Enterprise|ENT]]: {{E|The Crossing}})
+
+Tucker led an away team to rescue three [[Denobulan]] [[geologist]]s from the planet {{Dis|Xantoras|planet}}. The government had ordered all aliens to leave their world immediately, and Tucker had to persuade the geologists to leave. ([[Star Trek: Enterprise|ENT]]: {{E|The Breach}})
+
+Tucker's encounter with the [[Vissian]]s proved costly. The Vissians used a [[cogenitor]], a third gender, to reproduce; these cogenitors were treated as an inferior class with no rights. After meeting with a cogenitor, Tucker found that it had the same mental capabilities as the other Vissians, and took it upon himself to convince the cogenitor he met to fight for her rights. He also secretly taught the cogenitor how to read, play [[go]], and educated it about its rights as an individual. The cogenitor chose the name "Charles" for itself, in honor of Tucker. Later, it asked for [[Political asylum|asylum]] on ''Enterprise'', which, after several meetings, was denied. Archer finally decided that granting asylum would ruin any chance of Starfleet making successful trade with the Vissians. Several days later, Tucker was informed that the cogenitor had killed itself and blamed himself for the suicide. ([[Star Trek: Enterprise|ENT]]: {{E|Cogenitor}})
+
+=== The third year 2153-2154 : the Xindi mission ===
+[[File:Tucker considers loss.jpg|thumb|left|Tucker's sleepless nights begin]]
+Tucker was devastated to learn that his sister, [[Elizabeth Tucker|Elizabeth]], was killed in the [[Xindi]] attack on [[Earth]]. ({{ENT|The Expanse}})  Tucker became bitter after his sister's death and was full of hatred and revenge. His mental state led to many sleepless nights. Phlox tricked Tucker into taking [[Vulcan neuro-pressure]] from T'Pol; this helped him sleep properly, and moved his relationship with T'Pol to another level. Tucker's first contact with the Xindi occurred at a mining camp where a Xindi, [[Kessick]], was rescued. Kessick was killed in the escape but gave the coordinates of the [[Xindus|Xindi homeworld]] before he died. ([[Star Trek: Enterprise|ENT]]: {{E|The Xindi}})
+
+[[File:Trip Tucker, 2153.jpg|thumb|Commander Tucker in 2153]]
+An away team consisting of Captain Archer, T'Pol, Lieutenant Reed, and [[Ensign]] [[Hoshi Sato]] was endangered on the homeworld of the extinct [[Loque'eque]] race when a [[virus]] left on the planet mutated Archer, Reed and Sato into the lost species. When another alien race landed on the planet, determined to exterminate any of these species, Tucker led a [[MACO]] team to stop the alien exterminators and rescue the away team. ({{ENT|Extinction}})
+
+Tucker and T'Pol tried to replicate [[trellium-D]], a substance that would protect ''Enterprise'' from the [[Delphic Expanse]]'s deadly anomalies. The attempt ended in an explosion. ({{ENT|Rajiin}})
+
+{{bginfo|}}
+
+Tucker attempted to "rewrite the book on [[warp theory]]" once he realized the [[Cochrane equation]] wasn't constant in the Expanse, with spatial gradients destabilizing the warp field. Eventually, he succeeded, as he rerouted the system taps, compressing the [[antimatter]] stream before it entered the [[antimatter injector|injectors]], thus stabilizing the warp field. ({{ENT|Anomaly (ENT)|Similitude}})
+
+{{bginfo|}}
+
+Tucker was badly injured, ending up in a [[coma]], due to a [[primary injector flare]] during an encounter with a [[polaric field]]. He was [[clone]]d using a [[mimetic simbiot]] in an attempt to harvest [[brain]] tissue from the clone to save his life. The clone, [[Sim]], attempted to escape ''Enterprise'' to save his own life but decided against it at the last minute and allowed Phlox to transplant the tissue even though it meant his death. ({{ENT|Similitude}})
+
+{{bginfo|}}
+
+After recovering a small craft in the Expanse with an unknown alien in it, Tucker determined that the alien was a test subject to see what effects the atmosphere would have on it. This was the first indication that an [[Sphere-Builder|alien force]] was behind the Xindi and their attack on Earth. ({{ENT|Harbinger}})
+
+After coming in contact with a [[Xindi-Insectoid]] ship, Tucker questioned Captian Archer's ability to captain the ''Enterprise'' after Archer had been infected with a toxin that made him believe he was the caretaker to the eggs of the Xindi-Insectoids and was endangering the mission. Tucker led the crew in a [[mutiny]] to retake the ship from Archer before he could be cured. ({{ENT|Hatchery}})
+
+{{bginfo|}}
+
+Tucker piloted a captured Xindi-Insectoid shuttle and discovered the location of the [[Xindi weapon]]. In the battle of [[Azati Prime]], ''Enterprise'' is was attacked by Xindi ships took heavy damage  and lost eighteen crewmen. ([[Star Trek: Enterprise|ENT]]: {{E|Azati Prime}} ")[[File:Tucker evacuates engineering.jpg|thumb|Tucker during the [[Battle of Azati Prime]]]]
+Tucker helped steal the [[primary warp coil]] of an [[Illyrian]] ship to replace ''Enterprise''<nowiki/>'s after it was damaged in the Battle of Azati Prime.  ([[Star Trek: Enterprise|ENT]]: {{E|Damage}})
+
+{{bginfo|}}
+
+Tucker was terribly affected, and it did not help when he had to compose letters to the families of the slain crewmembers, a task that reminded him of his sister's death. To make matters even worse for Tucker, he found it extremely difficult to forgive [[Degra]], one of the Council members of the Xindi who had designed the Xindi weapon, and had a couple of tension-filled encounters with him, as Archer was trying to gain Degra's trust. Eventually, however, the experience of consoling others helped Tucker finally deal with Elizabeth's death.. ([[Star Trek: Enterprise|ENT]], {{E|The Forgotten}})
+
+After an accident using Xindi [[subspace corridor]]s, ''Enterprise'' met its future counterpart. ''Enterprise''{{'}}s counterpart was captained by [[Lorian]], the son of Tucker and T'Pol. The crew of the future ''Enterprise'' helped ''Enterprise'' keep an appointment with Degra, so peace could be discussed. ({{ENT|E²}})
+
+[[File:Trip uses scope.jpg|thumb|left|Tucker destroys one of the Delphic Expanse Spheres]]
+Tucker played a large role in the final battle with the Xindi. He destroyed one of the spheres that disrupted the energy field that the [[Sphere-Builder]]s, who were behind the Xindi attack, were using to help the Xindi; this gave time for Archer and the MACOs to board the weapon, destroy it and save Earth. ({{ENT|Countdown|Zero Hour}})  After [[time travel|traveling back in time]] to [[1944]], Tucker was assaulted by [[Silik]], who stole a [[shuttle]]. The time shift was part of the [[Temporal Cold War]]. Tucker and Maywather returned to [[Earth]] to try and rescue Captian Archer but were captured by [[Nazi]]s and their alien allies, the [[Na'kuhl]]. The Na'kuhl were trying to change history by helping the Nazis win [[World War II]]. Fortunately, the plot was foiled, and the [[timeline]] was restored. ({{ENT|Storm Front|Storm Front, Part II}})
+
+=== The return home ===
+''Enterprise finally returns to Earth'' after which Tucker her crewmates arrived at [[Starfleet Headquarters]] in San Francisco, where they were welcomed as heroes  On returning home to a hero's welcome, Tucker faced heartbreak when he traveled to {{dis|Vulcan|planet}} and witnessed [[T'Pol]]'s marriage to [[Koss]]. ({{ENT|Home}})  He also gave an interview where he stated he couldn't see himself serving on any other [[starship]] other than the ''Enterprise''. ({{ENT|Affliction}})
+
+== Year four ==
+[[File:Trip Tucker, 2154.jpg|thumb|Trip Tucker, 2154.jpg]]
+In [[May]] [[2154]], the [[Augment]] crisis began. Dr. [[Arik Soong]] had [[genetically-engineered]] [[Human]] embryos; reaching adulthood, these Augments attacked a [[Klingon]] ship and killed the crew. When the Klingons demanded justice, [[Enterprise (NX-01)|''Enterprise'']] was dispatched to capture the Augments, with Soong on board to help them. After T'Pol was captured by the [[Orion]]s and sent to a slave market, Tucker was able to decode a neural restraint and free her. He discovered that the Augments had captured [[Cold Station 12]], where other Augment embryos were stored, and took part in the operation to retake the Augments' ship and stop the threat. ({{ENT|Borderland|Cold Station 12|The Augments}})
+[[File:Sato and Tucker under Organian control.jpg|thumb|Under the control of [[Organian]]s, [[Hoshi Sato]] and Trip Tucker discover they are being watched]]
+Following the destruction of Earth's embassy on Vulcan, Archer and T'Pol searched for the [[Syrrannite]]s, who were believed to be the perpetrators, on Vulcan's surface, leaving Tucker temporarily in command of ''Enterprise''. With help from [[Ambassador]] [[Soval]], Tucker uncovered a conspiracy in which the [[Vulcan High Command]] attempted to cover up the bombing as well as launching a preemptive strike against the Andorians, who they believed had constructed a devastating weapon based on [[Xindi]] technology. Tucker warned [[Thy'lek Shran|Shran]], and participated in the engagement between the Vulcan and Andorian fleets. ({{ENT|The Forge|Awakening|Kir'Shara}})
+Tucker was infected with a [[silicon-based virus]] while part of a [[landing party]] on a planet's surface, looking for salvage amongst Klingon waste. Although Tucker initially died due to the virus, he was resurrected by two [[Organian]] observers, who were watching the crew's reaction to the virus. ([[Star Trek: Enterprise|ENT]]: {{E|Observer Effect}})
+
+On [[November|November 12]], 2154, ''Enterprise'' was escorting a group of [[Tellarite]]s to a conference with the Andorians to settle long-standing disputes. However, the Andorian ship was destroyed by what appeared to be a Tellarite ship. Among the survivors was Shran. The Tellarites denied any involvement, and then ''Enterprise'' was attacked by an Andorian ship. In reality, the ship was a [[Romulan]] drone ship piloted by a [[neural interface]]. This was an attempt by the Romulans to start a war among potential allies. Tucker and Reed [[transport]]ed over to the ship and discovered that it was unmanned. They attempted to sabotage the ship and after doing so, ejected out into space where they could be transported back aboard ''Enterprise''. Tucker built a [[telepresence]] unit for ''Enterprise'' to prepare it for battle against the Romulan drone ships. The Romulans' plot was foiled with the cooperation of Humans, Tellarites, and Andorians; this would be the foundation for a [[United Federation of Planets|federation of planets]]. ([[Star Trek: Enterprise|ENT]]: {{E|Babel One}}, {{E|United}}, {{E|The Aenar}})
+
+=== Chief engineer of the ''Columbia'' NX-02 ===
+Tucker transferred from ''Enterprise'' to {{ColumbiaNX}} due to his feelings for T'Pol. He later returned to ''Enterprise'' to help them deal with the Klingons, who faced extinction due to a genetic virus caused by their experiments with Augment [[DNA]]. ({{ENT|Affliction}})
+
+=== Return to ''Enterprise'' ===
+Tucker transferred back to ''Enterprise'' permanently shortly after an encounter with [[Orion]] females who attempted to take over the ship by influencing the minds of the male crew; he proved to be immune due to his new-found psychic bond with T'Pol. ([[Star Trek: Enterprise|ENT]]: {{E|Bound}})
+
+[[Terra Prime]], a [[Xenophobia|xenophobic]] terrorist faction led by [[John Frederick Paxton]], threatened to disrupt a conference to form a [[Coalition of Planets|coalition of planets]] and had created a [[clone]] using the DNA of Tucker and T'Pol, with the plan of using the child to stir anti-alien feelings. When Tucker and T'Pol tried to infiltrate Terra Prime, they were captured and taken to a secret base on [[Mars]]. From there, Paxton threatened to attack [[Starfleet Headquarters]] with a laser cannon unless all aliens left the [[Sol system]]. Tucker tried to sabotage the weapons system but was discovered and thrown into a cell. He escaped and was able to meet with a team from ''Enterprise'' who had come to rescue him and T'Pol. Tucker led them to Paxton's complex where they were able to deactivate his weapon and end his threat. Sadly, the child, whom T'Pol named "[[Elizabeth]]" after Tucker's deceased sister, died due to a flaw in the procedure used in her creation. It was initially believed that the ''causa mortis'' was an incompatibility between the Vulcan and Human DNA, a hypothesis Doctor [[Phlox]] shortly afterward determined to be wrong. ([[Star Trek: Enterprise|ENT]]: {{E|Demons}}, {{E|Terra Prime}})
+
+=== Later career and 'death'  ===
+[[File:Trip Tucker, 2161.jpg|thumb|218x218px|A [[holographic]] representation of {{Dis|Charles Tucker III|hologram}} in [[2161]]]]
+Six years ago Tucker continued serving as chief engineer aboard ''Enterprise'' until [[2161]], when the ship was scheduled to be decommissioned before the signing of the [[Federation Charter]]. En route to [[Earth]] to attend the [[Federation Founding Ceremony|founding ceremony]] of the alliance that would give birth to the [[United Federation of Planets]], ''Enterprise'' made a detour to [[Rigel X]] to rescue Shran's daughter, [[Talla]]. Tucker participated in the rescue operation. Knowing Archer's importance to the upcoming ceremony, he attempted to persuade Archer to remain aboard ''Enterprise'', as it was safer, but Archer insisted on joining the mission. Ironically, it was Tucker himself who was nearly killed on the mission when the catwalk he was on was shot out from under him. Fortunately, Archer was there to save him, and the mission was successful.  [[File:Trip Tucker dies.jpg|thumb|right|A holographic representation of Tucker's final moments]]
+Unfortunately, according to Starfleet's official history, the victory ultimately came at the cost of Tucker's life. Shortly after ''Enterprise'' left Rigel X, Talla's abductors somehow managed to board the ship. When the alien trespassers threatened Archer, it is believed Tucker quickly thought up a plan to lure the aliens away from Archer. Despite orders from Archer to remain quiet, he insisted and persuaded one of the aliens to render Archer unconscious. With his captain safe and no longer in the way, Tucker lured the aliens away to a nearby plasma junction, which he claimed was a communications system that he would use to contact Shran to bring him to the aliens. With the intruders fooled, Tucker rigged the junction to explode, killing the alien trespassers. It is believed Tucker was also critically injured in the explosion and he ultimately died, having sacrificed himself for his captain. ({{ENT|These Are The Voyages...}})
+
+=== Tucker's legacy ===
+Following Tucker's sacrifice, Archer ultimately went on to be an instrumental figure in the formation of the United Federation of Planets.
+
+In [[2370]], [[Commander]] William T. Riker of the {{USS|Enterprise|NCC-1701-D|-D}} used historical records of the events surrounding Tucker's death in a [[holodeck]] simulation to help sort through a personal moral crisis related to the {{USS|Pegasus}}, a ship he once served on. The historical events used in the program included the mission to [[Rigel X]] to save Shran's daughter and Talla's former captors storming ''Enterprise''. After seeing Tucker give his life to save Captain Archer, disobeying Archer's orders in the process, Riker decided he, too, would do the right thing regardless of the cost. ({{ENT|These Are The Voyages...}})
+
+Ensign [[Brad Boimler]] mentioned Tucker in [[2380]], comparing him to Lieutenant [[Jet Manhaver]], specifically, that Manhaver was "like a [[James T. Kirk|Kirk]] [[sundae]] with Trip Tucker [[sprinkles]]." ({{LD|Cupid's Errant Arrow}})
+
+{{bginfo|The [[Star Trek: Starfleet Corps of Engineers]] novel ''[[The Future Begins]]'' has the [[Starfleet Corps of Engineers]] headquarters named the {{mb|Tucker Memorial Building}} in his honor.}}
+
+In [[3195]], he was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Personal interests ==
+[[File:Pecan pie and Trip.jpg|thumb|left|Tucker often looked forward to the days when Chef served pecan pie]]
+Tucker had many likes and interests, ranging from personal to professional, especially in the [[engineering]] field. He often enjoyed studying alien engines, or even certain [[Human]] ones. In [[2151]], Tucker was in awe of the Vulcan ship ''[[Ti'Mur]]'' and its ringed-engine drive. Unfortunately, Vulcan engine schematics were classified. Later that year, Tucker was interested in visiting the legendary [[Coridanite]] Fleet Yards, rumored to build starships capable of [[warp factor|warp 7]]. Other alien species with engines he was particularly amazed by were those of [[Zobral's species]] and the [[Vissian]]s. ({{ENT|Breaking the Ice|Shadows of P'Jem|Desert Crossing|Cogenitor}})
+
+Tucker was also interested in seeing the {{ECS|Horizon}}'s [[warp core]] in hopes that the rumors that [[Zefram Cochrane]] had personally signed the inside of the frame were true. ({{ENT|Horizon}})
+
+Tucker's favorite dessert was [[pecan pie]]. After a long day of work, Tucker said it was all worthwhile to come to the [[mess hall]] for a slice of it. He even suggested that T'Pol might like it. ({{ENT|Breaking the Ice}}) On a separate occasion, he noted that his favorite dessert was [[key lime pie]]. ({{ENT|Similitude}})
+
+Tucker's favorite food was pan-fried [[catfish]]. His mother made it perfectly and if anyone asked his favorite food, Tucker would say that she would "give you the recipe for pan-fried catfish and not let you leave until you promised to cook it right." ({{ENT|Silent Enemy|Dead Stop|These Are The Voyages...}})
+
+Another of Tucker's favorite foods was [[Georgia]] [[peach]]es. Before leaving for the [[Delphic Expanse]] in [[2153]], he made sure to take a crate of them aboard, and also suggested that T'Pol might enjoy them as well. ({{ENT|Extinction}})
+
+Tucker occasionally watched [[water polo]] with Captain Archer, who seemed to have gotten him hooked on the sport as he didn't like it so much at first. ({{ENT|Vox Sola|The Seventh}}) He enjoyed playing the [[harmonica]] in his spare time as well. ({{ENT|Precious Cargo}})
+
+Another of Tucker's interests was ancient [[movie|cinema]]. Upon signing on to ''Enterprise'', he suggested they have a "[[movie night]]," which often served to help crew morale. Although, since he chose the movies, some of the crew often complained about his selecting what seemed like the same movie plots over and over, often from the middle of the [[20th century]]. ({{ENT|The Catwalk|Cogenitor}})
+
+[[File:Frankenstein's monster, action figure.jpg|thumb|Frankenstein's monster figure]]
+Tucker's favorite [[film]] was ''{{dis|Frankenstein|film}}'' and its two sequels, ''[[Bride of Frankenstein]]'' and ''[[Son of Frankenstein]]'', which he deemed the "three greatest [[horror story|horror]] movies ever." He even kept an [[action figure]] of [[Frankenstein's monster]] in his quarters. ({{ENT|Horizon|These Are The Voyages...}})
+
+Hailing from Florida, Tucker went [[diving]] in the ocean before he joined [[Starfleet]]. He kept a picture of himself scuba diving in his quarters, as well as an old-style skin-diving suit helmet. ({{ENT|These Are The Voyages...}})
+
+Some of the ancient books (on [[paper]]) Tucker kept copies of in his quarters included ''[[Gulliver's Travels]]'', ''[[The Gorilla Hunters]]'', and ''[[A Pictorial History of the American Indian]]''. He was an experienced player of an ancient [[Chinese]] [[game]] called [[go]]. ({{ENT|Cogenitor}})
+
+{{bginfo|In an ultimately unused line of dialogue from the first draft script of {{ENT|Fortunate Son}}, Tucker admitted, "''I do love a challenge,''" regarding the task of synthesizing some [[valve seal]]s.}}
+
+== Personal relationships ==
+=== Friendships ===
+Tucker's initial job as [[first officer]] was to be the liaison between the captain and the crew. Even though the position was later given to Sub-Commander T'Pol, Tucker was still well-liked by most of his shipmates.
+
+On the first day of ''Enterprise''{{'}}s voyage, some friends in the [[mess hall]] invited him to sit with them for dinner, but he reminded them that he had plans: dinner with Captain Archer in the [[captain's mess]]. ({{ENT|Broken Bow}})
+
+==== Jonathan Archer ====
+[[File:Tucker pours a drink.jpg|thumb|Tucker pours Archer a drink in memory of Henry Archer]]
+The two officers met when Jonathan Archer was a [[commander]] in the [[NX Program]] and Tucker was a [[lieutenant]] on Captain Jefferies' engineering team. After the first [[NX class|NX]] prototype, the ''NX-Alpha'', was destroyed and the project was going to be canceled, Tucker and Archer teamed up with Commander [[A.G. Robinson]] to save the program. They launched the ''[[NX-Beta]]'', the second NX prototype, without permission, and were ultimately successful. ({{ENT|First Flight}})
+
+Tucker and Archer began to develop a strong bond of friendship, enduring harsh survival training in the [[Australia]]n Outback together and saving each other's lives many times. During an Omega training mission on [[Titan]], Tucker's EV pack froze up and he got nitrogen narcosis. He tried to remove his helmet, but Archer ordered him to keep it on. Later, in [[2152]], Archer saved a delirious Tucker from heatstroke when they were stranded in the [[Torothan]] desert. Likewise, Tucker rescued and saved Archer's life quite a few times. He saved him from execution on a [[pre-warp civilization|pre-warp]] alien planet after Archer and Lieutenant Malcolm Reed tried to find a [[communicator]] left behind. Tucker also rescued Archer from bounty hunters who wished to turn Archer over to the [[Klingon]]s. ({{ENT|Desert Crossing|The Communicator|Bounty}})
+
+Tucker was always there when the captain needed cheering up. When Archer was depressed about ''Enterprise''{{'}}s botched [[first contact]] with the [[Kreetassan]]s, his chief engineer lightened the mood with a data module of the Stanford versus Texas [[water polo]] match. They ate their meals together and shared many interests. ({{ENT|Vox Sola}})
+
+{{bginfo|A note in the final draft script of "Vox Sola" remarked, "''Trip always has a way of cheering his friend up, despite the circumstances.''"}}
+
+This did not mean that their relationship was always stress-free. Tucker once interfered with the Vissians' customs; the Vissians used a third gender, called a [[cogenitor]], for reproduction, and Tucker persuaded one such being that it was being treated unfairly. Archer was furious and told Tucker that he was in no position to judge the fairness of the Vissians' culture. When the cogenitor was later denied asylum on ''Enterprise'' and committed [[suicide]], Archer told Tucker that he hoped he had learned his lesson about interfering. ({{ENT|Cogenitor}})
+
+{{bginfo|Regarding Tucker's bond with Archer, [[Rick Berman]] noted, "''I think in a lot of ways [Tucker] reminds Archer of himself as a young man.''" ({{STTM|2|7|20}})|In the final draft script of {{e|Dawn}} but not in the final version of that episode, Tucker admitted that he regretted not having told Archer how much he admired him.}}
+
+==== Malcolm Reed ====
+[[File:Trip and Reed in Shuttlepod 1.jpg|thumb|left|Tucker and Reed bond]]
+Tucker and [[Lieutenant]] [[Malcolm Reed]] formed an unlikely friendship. They were polar opposites: Reed was stuffy and all work as opposed to Tucker's zest for life. When the duo was stranded in a damaged {{dis|shuttlepod|22nd century}} for several days, they initially clashed but discovered that they had more in common than they thought. At one point, Tucker even tried to sacrifice himself so that Reed would have a better chance of survival. Luckily, they were both rescued by ''Enterprise''. ({{ENT|Shuttlepod One}})
+
+Tucker and Reed shared a unique [[shore leave]] on the pleasure planet [[Risa]] when the two went in search of fun at a [[Risian]] nightclub and picked up two beautiful aliens. The women turned out to be morphs who robbed them, not only taking their money but also their clothes. Tucker and Reed managed to escape but promised not to tell their fellow crewmembers about the incident. ({{ENT|Two Days and Two Nights}})
+
+==== Hoshi Sato ====
+Tucker was always jealous of how [[Ensign]] [[Hoshi Sato]] was able to hear only a few words of a language and suddenly speak it fluently. He and Sato got to know each other a little better while stuck in the [[decontamination chamber|decon chamber]] for several hours while infected with a [[silicon-based virus]] in [[2154]]. ({{ENT|Observer Effect}})
+
+Tucker claimed that Sato was his wife when ''Enterprise'' was boarded by [[Ferengi]] raiders. ({{ENT|Acquisition}})
+
+=== Family ===
+Tucker was named after his father, [[Charles Tucker II|Charles Tucker, Jr.]], and his grandfather, [[Charles Tucker I|Charles Tucker, Sr.]] Both of his parents were alive as of [[2161]], living in [[Mississippi]]. ({{ENT|Home|These Are The Voyages...}})
+
+[[Tucker's grandma 001|His grandma]] was known for doling out at least one piece of advice to her grandson during his lifetime, specifically to "''never to judge a species by their eating habits.''" ({{ENT|Broken Bow}})
+
+Tucker practiced the [[two-step]] with [[Tucker's brother 001|his brother]] for [[week]]s in preparation for a school dance. ({{ENT|Fusion}})
+
+Tucker stated in [[2151]] that his grandfather saw the first [[transmission]]s from [[Terra Nova]] as a [[child]], sometime around [[2078]]. ({{ENT|Terra Nova}})
+{{bginfo|It was not specified in "Terra Nova" if he was referring to Charles Tucker I or his mother's father.|In ultimately omitted dialogue from the final draft script of {{e|Dawn}}, Tucker mentioned that he regretted not having visited his mother more often before he departed from Earth aboard ''Enterprise''.}}
+
+Also in 2151, Tucker had [[Tucker's nephew 001|a nephew]] in the [[fourth grade]], whose class sent drawings to the ''Enterprise'' crew. ({{ENT|Breaking the Ice}})
+
+{{bginfo|It is loosely implied, though not specifically stated, that this was the same class as [[Miss]] {{dis|Malvin|22nd century}}'s fourth-grade class in [[Kenmare]], [[County Kerry]], [[Ireland]] that sent drawings and letters and that a transmission answering questions was sent back later, though it could have simply been two different classes. It's not unreasonable to assume that schools across the planet were also doing this.}}
+
+==== Elizabeth "Lizzie" Tucker ====
+[[File:Trip Elizabeth and Armadillo.jpg|thumb|left|A photo Tucker kept of himself and his sister, [[Elizabeth Tucker|Elizabeth]]]]
+Tucker was very close to his younger sister, [[Elizabeth Tucker|Elizabeth]] ("Lizzie"), and was traumatically affected by her death in the [[Xindi]] attack in [[2153]]. ({{ENT|The Expanse|The Xindi}}) He later recalled he had been so profoundly affected by her death that there were times when he just wanted to close up and retreat inside himself. ({{ENT|Daedalus}})
+{{bginfo|In the final draft script of {{e|Daedalus}}, Tucker admitted that retreating into himself "just made it worse", though he doesn't state this in the final version of the episode.}}
+
+When [[Crewman]] [[Jane Taylor]] was killed in the Battle of Azati Prime, Tucker found it was his responsibility to write a letter to her family. While writing it, he kept transferring his feelings of loss from Lizzie to Jane, and mentioned how she "died too young." Eventually, Tucker was able to overcome this and finish the letter. ({{ENT|The Forgotten}})
+
+==== Elizabeth ====
+[[File: Trip seeing baby Elizabeth.jpg|thumb|Seeing his daughter]]
+[[File:Tears.jpg|thumb|Mourning the baby's death]]
+Upon learning about the existence of his and T'Pol's daughter, Trip was initially surprised, but eventually warmed to the idea, noting that his father had always wanted a granddaughter. He demanded to see her when Paxton informed him the child was safe.
+
+Later, after being informed of little Elizabeth's [[terminal illness|terminal]] [[genetic]] condition, he approved T'Pol's choice to [[namesake|name]] the baby Elizabeth after his sister, saying she would have liked that. He stood with T'Pol by Elizabeth's [[incubator]] until the child's death, after which he mourned her with tears. ({{ENT|Terra Prime}})
+
+==== Lorian ====
+{{Pna-incomplete}}
+
+=== Romance ===
+{{bginfo|In an ultimately discarded line of dialogue from the writers' second draft script of {{e|Breaking the Ice}}, Tucker admitted to having had "a couple" of long-distance relationships that had "ended badly."|When he noticed a story note on a board in the writing staff's offices which stated, "''Phlox/Trip/Trisexual''", Tucker actor [[Connor Trinneer]] was extremely worried that Tucker would be depicted as having an affair with Phlox. Trinneer was meanwhile unaware Tucker was instead intended to have a relationship with a [[cogenitor]] in the episode {{e|Cogenitor}}, which was what the note referred to. (''[[Beyond the Final Frontier]]'', p. 380)}}
+
+==== Natalie ====
+Before ''Enterprise'' was launched, Tucker was dating a woman named [[Natalie]], from Florida. He was unable to say goodbye to her before the ship launched, but wished he would have gotten the chance to, face to face, after receiving a [[Dear John letter]]. He said maybe he would get a chance to, when ''Enterprise'' headed home after being rendered defenseless by a mysterious alien vessel. ({{ENT|Silent Enemy}})
+
+==== Ah'len ====
+In mid-[[2151]], Tucker had a brief, unintentional sexual encounter with a [[Xyrillian]] female named [[Ah'len]], which resulted in Tucker's inadvertent impregnation. Ah'len assumed that Tucker would be physically incompatible with her people. Tucker became the first [[Human]] male to become pregnant, as well as the first known Human participant in [[interspecies reproduction]]. ({{ENT|Unexpected}})
+
+==== Liana ====
+Tucker had a brief encounter with the [[Kantare]] female [[Liana]]. ({{ENT|Oasis}})
+
+==== Kaitaama ====
+Tucker had a brief encounter with [[Kaitaama]], the newly selected [[First Monarch]] of [[Krios Prime]]. He rescued her from kidnappers, and during the escape, they became romantically involved. ({{ENT|Precious Cargo}})
+
+==== Amanda Cole ====
+[[Corporal]] [[Amanda Cole]] became attracted to Tucker, who had given [[Vulcan neuro-pressure]] to her because of headaches. Cole attempted to tell [[T'Pol]] that she had a great deal in common with Tucker and was very fond of him. ({{ENT|Harbinger}})
+
+==== T'Pol ====
+[[File:T'Pol performing neuro-pressure on Trip.jpg|thumb|left|A neuro-pressure session]]
+When his sister died in the Xindi attack on Earth in [[2153]], Tucker experienced difficulty sleeping due to nightmares about the event. He was assisted in recovering from these difficulties by Sub-Commander T'Pol's application of [[Vulcan neuro-pressure]]. Throughout their neuro-pressure sessions, Tucker began to develop feelings for T'Pol. They finally admitted it to one another in [[January]] [[2154]], though T'Pol later denied her emotions. ({{ENT|The Xindi|Harbinger|E²}})
+
+After ''Enterprise'' was heavily damaged at [[Azati Prime]] in [[February]] 2154, Tucker threw himself into repairing the ship, going two straight days with no sleep until [[Doctor]] [[Phlox]] forced him to take a few hours' rest. He was haunted by visions of Crewman Jane Taylor, a member of his engineering team who had died in the battle with the Xindi. Tucker was supposed to be writing a letter of consolation to her parents but was unable to do so, as Jane reminded him so much of his sister. Finally, with T'Pol's help, Tucker was able to work his way through the grief he felt concerning both his sister and Crewman Taylor. ({{ENT|The Forgotten}})
+
+When ''Enterprise'' returned to Earth, Tucker accompanied T'Pol on a visit to {{dis|Vulcan|planet}} and her mother, [[T'Les]]. While on Vulcan, he was forced to put his emotions aside and watch T'Pol marry [[Koss]] for political reasons. Even when Koss later [[divorce]]d T'Pol, Tucker was torn as she showed no interest in rekindling their relationship. ({{ENT|Home|Kir'Shara}})
+
+[[File:T'Pol kisses Trip.jpg|thumb|[[T'Pol]] kissing Tucker in [[December]] [[2154]]]]
+In [[November]] 2154, Tucker decided that his unrequited feelings for T'Pol were interfering with the performance of his duties. He left ''Enterprise'', accepting a request from Captain [[Erika Hernandez]] to join the crew of {{ColumbiaNX}}, which was launching behind schedule due to engine trouble. With his help, the ship was ready to go in a few days. ({{ENT|The Aenar|Affliction}}) Shortly after, Tucker transferred back to ''Enterprise'', at the same time as discovering that he and T'Pol shared a psychic bond as a result of their previous mating - which he stated wasn't that big of a deal, although he did insist until she admitted that she wanted him back. ({{ENT|Bound}})
+
+In January [[2155]], Tucker and T'Pol discovered that they had a daughter that was created with their stolen [[DNA]] by [[Terra Prime]]. ({{ENT|Demons}}) After rescuing her from Terra Prime, they decided to call her "[[Elizabeth]]", after Tucker's late sister, but they were heartbroken when it was discovered that there was a flaw in the procedure used in creating Elizabeth, and she died. ({{ENT|Terra Prime}})
+
+{{bginfo|In ultimately excised dialogue from the final draft script of {{e|Dawn}}, Tucker mentioned that he regretted not having learned T'Pol's age, during ''Enterprise''{{'}}s voyage (up to that point).|[[Brannon Braga]] was pleased with how Tucker's relationship with T'Pol develops in the episode "Harbinger", believing "the Trip-T'Pol arc" in that episode "is super-sexy and surprising." The dynamic between Tucker and T'Pol in "E²" was also a highlight in Braga's opinion. ({{STC|151|32 & 34}})}}
+
+== Alternate realities and timelines ==
+[[File:Trip Tucker, 2165 - alternate timeline.jpg|thumb|Captain Tucker in 2165]]
+In an [[alternate timeline]] where [[Jonathan Archer]] was relieved of command in [[2153]] due to an infection by [[interspatial parasite]]s, [[T'Pol]] became the captain of Enterprise. She turned over command to Tucker in [[2156]], when the ship reached [[Ceti Alpha V]] with the last surviving [[Human]]s. He was killed in [[2165]], when a [[Xindi]] assault destroyed ''Enterprise''{{'}}s bridge. ({{ENT|Twilight}})
+
+{{bginfo|In the final draft script of "Twilight", the 2165 version of Tucker was described thus; "''He's not the same easy-going officer we remember. He's been in command of ''Enterprise'' for almost a decade, and has the air of a seasoned and experienced Starfleet Captain.''"}}
+
+In a different alternate timeline where ''Enterprise'' was stranded in the year [[2037]], Tucker married [[T'Pol]] in a traditional [[Vulcan]] ceremony; it took Tucker weeks to learn how to pronounce the vows. Afterward, they honeymooned in Cargo Bay 3, which had been filled with sand gathered from an [[asteroid]] and a palm tree manufactured by Tucker. They had a son named [[Lorian]], but unfortunately, Tucker died when his son was only fourteen years old. ({{ENT|E²}})
+
+In an alternate reality, Trip was married to T'Pol for 63 years, resulting in her becoming an expert in Human emotions. ({{LD|Fissure Quest}})
+
+== Memorable quotes ==
+"''I assume you were watching the attack - calculating the blast yields. Boy, you must have been pretty damned excited. I mean, that beam cut one hell of a swath through Florida. That's the name of one of the places you destroyed, Florida. Did you actually see the cities burning, the houses, the people being vaporized? You know, I had a sister there...''"
+
+:- '''Tucker''', to '''Degra''', before he is cut off by Captain '''Archer''' entering the room ({{ENT|The Forgotten}})
+
+"''Every time I start, I hear myself saying what a fine young woman she was - how smart and full of potential. And I realize, I'm not thinking about Taylor at all, I'm thinking about [[Elizabeth Tucker|Elizabeth]].''"
+
+:- '''Tucker''', to '''T'Pol''', finally realizing why he is having so much trouble writing a letter to Crewman Taylor's parents ({{ENT|The Forgotten}})
+
+"''You can all go straight to Hell!''"
+
+:- '''Trip''' to the alien criminals before he blows them up ({{ENT|These Are The Voyages...}})
+
+== Key dates ==
+* [[2121]]: Born in [[Panama City]], [[Florida]] on [[Earth]] to [[Charles Tucker II]] and Mrs. Tucker
+* [[2139]]: Enlisted in [[Starfleet]]
+* [[2151]]-[[2161]]: Chief engineer of the ''Enterprise'' NX-01
+* [[2154]]: Temporarily leaves ''Enterprise'' to become chief engineer of the {{NX|02}}
+* [[2161]]: Dies by sacrificing himself to save [[Jonathan Archer]]
+
+{{Enterprise chief engineers}}
+{{Enterprise 1st officers}}
+{{Enterprise 2nd officers}}
+{{Enterprise COs}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{ENT}}
+** {{e|Broken Bow}}
+** {{e|Fight or Flight}}
+** {{e|Strange New World}}
+** {{e|Unexpected}}
+** {{e|Terra Nova}}
+** {{e|The Andorian Incident}}
+** {{e|Breaking the Ice}}
+** {{e|Civilization}}
+** {{e|Fortunate Son}}
+** {{e|Cold Front}}
+** {{e|Silent Enemy}}
+** {{e|Dear Doctor}}
+** {{e|Sleeping Dogs}}
+** {{e|Shadows of P'Jem}}
+** {{e|Shuttlepod One}}
+** {{e|Fusion}}
+** {{e|Rogue Planet}}
+** {{e|Acquisition}}
+** {{e|Oasis}}
+** {{e|Detained}}
+** {{e|Vox Sola}}
+** {{e|Fallen Hero}}
+** {{e|Desert Crossing}}
+** {{e|Two Days and Two Nights}}
+** {{e|Shockwave}}
+** {{e|Shockwave, Part II}}
+** {{e|Carbon Creek}}
+** {{e|Minefield}}
+** {{e|Dead Stop}}
+** {{e|A Night In Sickbay}}
+** {{e|Marauders}}
+** {{e|The Seventh}}
+** {{e|The Communicator}}
+** {{e|Singularity}}
+** {{e|Vanishing Point}}
+** {{e|Precious Cargo}}
+** {{e|The Catwalk}}
+** {{e|Dawn}}
+** {{e|Stigma}}
+** {{e|Cease Fire}}
+** {{e|Future Tense}}
+** {{e|Canamar}}
+** {{e|The Crossing}}
+** {{e|Judgment}}
+** {{e|Horizon}}
+** {{e|The Breach}}
+** {{e|Cogenitor}}
+** {{e|Regeneration}}
+** {{e|First Flight}}
+** {{e|Bounty}}
+** {{e|The Expanse}}
+** {{e|The Xindi}}
+** {{e|Anomaly (ENT)}}
+** {{e|Extinction}}
+** {{e|Rajiin}}
+** {{e|Impulse}}
+** {{e|Exile}}
+** {{e|The Shipment}}
+** {{e|Twilight}}
+** {{e|North Star}}
+** {{e|Similitude}}
+** {{e|Chosen Realm}}
+** {{e|Carpenter Street}}
+** {{e|Proving Ground}}
+** {{e|Stratagem}}
+** {{e|Harbinger}}
+** {{e|Doctor's Orders}}
+** {{e|Hatchery}}
+** {{e|Azati Prime}}
+** {{e|Damage}}
+** {{e|The Forgotten}}
+** {{e|E²}}
+** {{e|The Council}}
+** {{e|Countdown}}
+** {{e|Zero Hour}}
+** {{e|Storm Front}}
+** {{e|Storm Front, Part II}}
+** {{e|Home}}
+** {{e|Borderland}}
+** {{e|Cold Station 12}}
+** {{e|The Augments}}
+** {{e|The Forge}}
+** {{e|Awakening}}
+** {{e|Kir'Shara}}
+** {{e|Daedalus}}
+** {{e|Observer Effect}}
+** {{e|Babel One}}
+** {{e|United}}
+** {{e|The Aenar}}
+** {{e|Affliction}}
+** {{e|Divergence}}
+** {{e|Bound}}
+** {{e|Demons}}
+** {{e|Terra Prime}}
+** {{e|These Are The Voyages...}} {{small|(hologram)}}
+* {{VST}}
+** {{e|Holograms All the Way Down}} {{small|(hologram)}}
+</div>
+
+=== Background information ===
+Charles Tucker III was played by [[Connor Trinneer]] in all ninety-eight episodes of {{s|ENT}}. [[Adam Taylor Gordon]] played eight-year-old Tucker in a {{dis|flashback|story device}} scene in {{e|The Xindi}} (though that boyhood version of the character was scripted to be twelve years old, rather than eight) as well as Young Sim in {{e|Similitude}}.
+
+The character of Tucker was invented by ''Star Trek: Enterprise'' creators and Executive Producers [[Rick Berman]] and [[Brannon Braga]]. Regarding how the character was conceived, Berman noted, "''We picked a young country boy.''" ({{STTM|2|7|20}}) Braga added, "''We knew we wanted a southern guy who is a brilliant engineer but who doesn't have a clue as to how to handle himself with alien races.''" ({{STTM|2|9|21}})
+
+Tucker's nickname was initially planned to be "Spike". ("Broken Bow" [[audio commentary]], [[ENT Season 1 DVD]]) At one early stage, he was also intended to hold the rank of lieutenant. A character description of Tucker was meanwhile written into the series bible for {{s|ENT}}, referring to him as having the nickname "Spike" and the rank of lieutenant. The document elaborated by describing him thus; "''Chief Engineer. Early 30s. A Southerner who enjoys using his 'country' persona to disarm people. He has an offbeat, often sarcastic sense of humor. Although Spike is a brilliant engineer and an outstanding officer, he has very little first-hand experience with alien cultures, and he's often a 'fish out of water' when dealing with new civilizations.''" While Tucker's nickname was still to have been "Spike" though his rank had changed to commander, a character breakdown sheet that [[Paramount Pictures|Paramount]] sent to talent agents, upon seeking an actor to assume the role, largely matched this text from the series bible, apart from a couple of formatting tweaks. {{TrekToday|news/040301_01.shtml}} However, the series bible went further, elaborating, "''As a young man, he spent time deep sea diving in the Florida Keys, working on an ocean reclamation project. Bold and fearless, this thrill-seeker didn't stop there. His skills at working in a hostile environment, with no gravity, dependant on artificial life-support, would eventually lead to a career in Orbital Engineering, building starships at Utopia Planetia, where he earned a reputation as a trouble-shooter who would take on challenges that most engineers think impossible [...] Spike is a part of our 'troika' [along with Archer and T'Pol].''"
+
+Since there was a character on ''Buffy the Vampire Slayer'' with the name "Spike", this ENT character's nickname was altered before the series pilot {{e|Broken Bow}} first aired. The change of nickname was just before "the very end" (in Brannon Braga's words) of the development process. ({{e|Broken Bow}} [[audio commentary]], [[ENT Season 1 DVD]]/[[ENT Season 1 Blu-ray|Blu-ray]]) The nickname was changed to "Charlie", and the alteration was listed as one of six revisions of character names in a one-page "script note" at the start of the final draft teleplay of "Broken Bow" (the page was dated {{d|1|May|2001}}).
+
+In the revised final draft script of "Broken Bow" (dated [[11 May]] 2001), the notion of this character's name being the third consecutive iteration of "Charles Tucker" was not yet established (he was still referred to as having the nickname "Charlie"). When introduced in the same teleplay, he was characterized as being in his "early 30s". The script went on to comment, "''[He] is a Southerner who enjoys using his offbeat, often sarcastic sense of humor to disarm people [...] He likes to get a rise out of people.''" {{st-minutiae|resources/scripts/ent001.txt}} Only later was the character given the full name "Charles Tucker III" and the nickname "Trip".
+
+Immediately upon seeing Connor Trinneer audition to play Charles Tucker III, Rick Berman and Brannon Braga were impressed by him and believed he was right for the part. ({{e|Broken Bow}} [[audio commentary]], [[ENT Season 1 DVD]]/[[ENT Season 1 Blu-ray|Blu-ray]])
+
+The role of Tucker ultimately came down to Trinneer and another actor, Eric Close. Close was the studio's preferred choice, due to his work on the short-lived [[CBS Studios|CBS]] series ''Now and Again'', but Braga preferred Trinneer, who ultimately won the role. (''[[To Boldly Go: Launching Enterprise]]'')
+
+He found that an early challenge of portraying Tucker was dealing with all the [[technobabble]] the role required. ({{STTM|2|7|20}})
+
+The way Tucker was depicted was influenced by the casting of Connor Trinneer. Regarding how the actor made an impact on the character, Brannon Braga explained, shortly after [[ENT Season 1]] began, "''Connor Trinneer is so [...] much funnier than we thought he would be. And he's funnier not when he's making a wisecrack, but when he's put in uncomfortable situations, which we didn't know until he got the role.''" ({{STTM|2|9|22}})
+
+Charles Tucker III was an early favorite ENT main character of the writing staff. Shortly following the start of the first season, Brannon Braga commented, "''I think now we're finding, at least early on, that Trip is really a character that's popping out and with whom we're really having a lot of fun.''" (''{{dis|Broken Bow|novel}}'', paperback ed., p. 253)
+
+Brannon Braga continued to approve of how Tucker further developed. Following [[ENT Season 2]], Braga stated, "''It's fun to put Trip into awkward situations. You can't go wrong with him because Connor Trinneer's such a talented actor.''" ({{STC|145|26}}) Concerning how the character is portrayed in [[ENT Season 3]], Braga pointed out, "''Trip embodies the idea of people who lost people back on Earth; he's a microcosm of that.''" ({{STC|151|33}})
+
+Ultimately, Rick Berman was extremely pleased with Connor Trinneer's portrayal of Tucker. "''As the years went by, he just got better and better,''" Berman enthused. ({{e|Broken Bow}} [[audio commentary]], [[ENT Season 1 DVD]]/[[ENT Season 1 Blu-ray|Blu-ray]])
+
+=== Apocrypha ===
+Despite the events depicted in "These Are The Voyages...", Charles Tucker III continues - alive and well - in the [[Pocket Books]] "[[Pocket ENT|relaunch]]" of {{s|ENT}} of {{y|2006}} to {{y|2017}}.
+
+As teased in [[Andy Mangels]]' and [[Michael A. Martin]]'s ''[[Last Full Measure]]'', the ''Enterprise'' novel ''[[The Good That Men Do]]'' (also by Mangels and Martin) reveals Tucker's "real" fate. In the novel, an imminent threat forces Tucker to ally himself with [[Section 31]] to prevent a [[Romulan]] attack on the soon-to-be-formed [[Coalition of Planets]]. With the help of Archer, [[Malcolm Reed]], and [[Doctor]] [[Phlox]], Tucker fakes his death like what is shown in the ''Enterprise'' finale, only six years earlier. With his life on ''Enterprise'' behind him, Tucker infiltrates Romulan space to prevent interstellar war. This storyline continues in Mangels and Martin's ''{{dis|Kobayashi Maru|novel}}''.
+
+In addition to upgrading Tucker's status from dead to alive, the novels also expand upon the engineer's background. In ''The Good That Men Do'', Tucker's family life is revealed, with scenes involving his parents Charles "Charlie" and Elaine "Gracie" Tucker. The book also mentions Tucker's brother Albert and Albert's husband, as well as provides him with a middle name: Anthony. The novel ''Last Full Measure'' depicts an aged Tucker, mentoring a young [[Larry Marvick]], designer of the {{USS|Enterprise|NCC-1701| (NCC-1701)}}, and, in the final chapter, making his first visit to the Starfleet War Memorial at the same time as 9-year-old [[George Samuel Kirk|Sam]] and 5-year-old [[James T. Kirk|Jimmy Kirk]].
+
+In {{y|2017}}, ''[[Star Trek Online]]'' introduced the ''Tucker'' class Tactical Miracle Worker Cruiser, named in honor of Trip Tucker. {{el|www.playstartrekonline.com/en/news/article/10731294}}
+
+=== External links ===
+* {{mbeta}}
+* {{wikipedia}}
+
+{{DEFAULTSORT:Tucker, Charles III}}
+
+[[bg:Чарлс Тъкър III]]
+[[ca:Charles Tucker III]]
+[[cs:Charles Tucker III]]
+[[de:Charles Tucker III]]
+[[es:Trip Tucker]]
+[[fr:Charles Tucker III]]
+[[it:Charles Tucker III]]
+[[ja:チャールズ・タッカー三世]]
+[[nl:Charles Tucker III]]
+[[pl:Charles Tucker III]]
+[[pt:Charles Tucker III]]
+[[ro:Charles „Trip" Tucker al III-lea]]
+[[ru:Чарльз Такер III]]
+[[sr:Чарлс Такер III]]
+[[zh:查尔斯·塔克三世]]
+[[Category:Humans]]
+[[Category:Starfleet operations personnel]]
+[[Category:Starfleet command personnel]]
+[[Category:Enterprise (NX-01) personnel]]
+[[Category:Columbia personnel]]

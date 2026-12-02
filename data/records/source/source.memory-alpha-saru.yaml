@@ -1,0 +1,99 @@
+id: source.memory-alpha-saru
+type: source
+title: 'Memory Alpha: Saru'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-saru
+    revision_id: 3514893
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Saru
+    url: https://memory-alpha.fandom.com/wiki/Saru
+    revision_id: 3514893
+    retrieved: '2026-12-01'
+    pageid: 226263
+    timestamp: '2026-09-27T02:33:43Z'
+    categories:
+    - Ambassadors
+    - Kelpiens
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet flag officers
+    - Starfleet sciences personnel
+    - USS Discovery personnel
+    - USS Shenzhou personnel
+    redirects_from:
+    - Saru (hologram)
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '3191'
+        species: Kelpien
+        affiliation: United Federation of Planets
+        rank: Admiral
+        occupation: Ambassador
+        status: Active
+        datestatus: '3191'
+        born: Before 2230s, Kaminar
+        father: Aradar
+        mother: Saru's mother
+        sibling: Siranna (sister)
+        relative: Su'Kal (legal ward)
+        mstatus: Married
+        spouse: T'Rina
+        actor: Doug Jones
+        tab2: '2256'
+        tab3: '2239'
+    sections:
+    - Early life
+    - Starfleet career
+    - Science officer of the USS Shenzhou
+    - The Federation-Klingon War
+    - First officer of the USS Discovery
+    - Mirror universe and captain of USS Discovery
+    - Return to the War
+    - Post War
+    - The Red Bursts
+    - The Vahar'ai
+    - Search for the Red Angel
+    - 32nd century
+    - Dark Matter Anomaly
+    - Resignation from Starfleet
+    - Federation Ambassador
+    - Personal interests
+    - Professional development
+    - Relationships
+    - Romance
+    - T'Rina
+    - Friendships
+    - Michael Burnham
+    - Sylvia Tilly
+    - Key dates
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Saru", revision 3514893
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/saru.wiki

@@ -1,0 +1,88 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Federation Starfleet", revision 975839. https://memory-beta.fandom.com/wiki/Federation_Starfleet?oldid=975839
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+:''"Starfleet" redirects here. You may also be looking for the [[United Earth Starfleet]].''
+:''For the [[mirror universe]] counterpart, see [[Imperial Starfleet]] and [[Starfleet (Galactic Commonwealth)]].''
+{{armed force
+| type = fed
+| service name = Federation Starfleet
+| emblem image = starfleet Command logo.jpg
+| allegiance = [[United Federation of Planets]]
+| service type = space service
+| active = from [[2161]]
+| headquarters = [[Starfleet Headquarters]]: [[San Francisco]], [[Earth]]
+| primary missions = peaceful exploration, Federation defense, [[science|scientific]] research, [[diplomacy]], humanitarian aid, peacekeeping 
+| motto = ''Ex Astris, Scientia'' ("From the Stars, Knowledge")
+| flagship = {{uSS|Enterprise|NCC-1701-F| (NCC-1701-F)}} ([[25th century]])}}
+The '''Federation Starfleet''', also known simply as '''Starfleet''' or '''Star Fleet''', was the exploratory and defensive force of the [[United Federation of Planets]].
+
+==History and specifics==
+Starfleet's function was to explore unknown territory on the behalf of the Federation government, to defend the Federation and its allies from threats, to further Federation policies and interests throughout interstellar space, and, when applicable, to initiate [[first contact]] with newly-discovered worlds and to engage in diplomatic negotiations on the behalf of the Federation. Per its mandate of deep-space exploration, its personnel were frequently brought into contact with cultures and sentient species whose existences were unknown to the Federation. Starfleet officers therefore acted as official representatives of the Federation in these cases. Starfleet vessels were also frequently used to ferry ambassadors on diplomatic missions. ({{g|ST|Birth of the Federation}}; {{n|TOS|Final Frontier}}; {{e|TNG|The Outcast}}; {{e|ENT|These Are the Voyages...}})
+
+===History===
+:''See main article: '''[[Starfleet history]]'''.''
+The Federation Starfleet was chartered in the [[year]] [[2161]] with the founding of the [[Federation]]. A charter was written and an institution for the training of the Federation Starfleet officer corps, [[Starfleet Academy]], was established. The Federation Starfleet was created from the space and science programs and militaries of the Federation's founding Member States, including the [[United Earth Starfleet]] (founded only about twenty to thirty years earlier), the [[Andorian Imperial Guard]], the [[Vulcan Space Council]] and the military forces of [[Tellarite]] and [[Alpha Centauri]]. [[Starfleet Headquarters]], the primary hub of [[Starfleet Command]], was built near the Presidio in [[San Francisco]] on [[Earth]], as the United Earth Starfleet Command complex had been, as was the Academy. {{minicite}}
+
+After the destruction of the [[Borg Collective]], Starfleet had lost forty percent of its fleet. ({{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+By the [[29th century]], Starfleet had apparently fused with the civillian [[Federation Department of Temporal Investigations]] and was called [[Timefleet]]. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}})
+
+By the [[31st century]], Starfleet was called [[Galfleet]]. ({{eb|DTI|The Collectors}})
+
+It had reverted to its original name before the late [[32nd century]], however. ({{e|DSC|Die Trying}})
+
+As of [[12263]], it was referred to as [[Universal Fleet]]. ({{ss|ST|Our Million-Year Mission}})
+
+===Senior officers===
+The senior-most officer of Starfleet was the [[Commander-in-Chief of the Federation Starfleet]] (C-in-C), who served as a military advisor to the [[Federation President]] and [[Council of the United Federation of Planets|Council]], and had operational authority over the whole of the Federation Starfleet. ({{n|ST|sub={{st|Destiny}}|Gods of Night}})
+
+Beneath the C-in-C was the [[Commanding Officer, Starfleet Command]], who was the Starfleet flag officer who commanded [[Starfleet Command]]. ({{e|TOS|The Menagerie}})
+
+The [[Chief of Staff for the Federation Starfleet]] ranked below the Commanding Officer, Starfleet Command, but did not report to that officer in all matters. [[Free Agent]]s fell under this officer's authority. ({{rpg|FASA RPG|Star Trek IV Sourcebook Update}}; {{n|TOS|{{nd|Triangle}}}})
+
+The [[Federation Starfleet Liaison to the Office of the President]] was responsible for communicating and coordinating with the [[President of the United Federation of Planets]], reporting to the President regarding the activities of Starfleet and the orders of the C-in-C, and relaying the President's orders back to Starfleet. ({{n|ST|Articles of the Federation}})
+
+==Insignia==
+A symbol of Starfleet is sometimes included in the uniform wear of Starfleet personnel, although some uniform designs forgo any Starfleet symbol badge with instead a marking depicting the individual assignment or mission of the wearer.
+
+In the early days of the [[Federation]], [[United Earth Starfleet]] personnel wore uniforms with a patch Starfleet insignia on the right shoulder and an [[assignment patch]] on the opposite shoulder. (''[[Star Trek: Enterprise]]'')
+
+By the [[2230s]] [[decade]], some Starfleet personnel wore a delta-shield shaped embroidery. The delta-shield shape had been devised based on [[Zefram Cochrane]]'s graphed equation of warp fields, and had previously been used as a symbol by [[UESPA]] on the [[Friendship One]] [[space]] [[probe]]. Crew assigned to the {{USS|Kelvin|NCC-0514}} wore an outline of that insignia on their uniforms. ({{n|ST|Federation}}, {{e|TOS|Charlie X}},{{mnc|TOS|{{dis1|Star Trek|2009}}}})
+
+By the uniform designs of the [[2240s]], Starfleet personnel wore assignment insignia based on their vessel assignments. Some such mission patch designs included the delta shield, and Starfleet also adopted a more stylized version of the insignia, elongated and presented sideways as it had been on the Earth Starfleet's patch, in the pennant designation of fleet vessels. This version was also used in some vessels' assignment patches. (''[[Star Trek: The Original Series]]''; ''{{com|Crew}}''; {{e|ENT|In a Mirror, Darkly|These Are the Voyages...}})
+
+In the [[2270s]], Starfleet Command adopted the mission patch of the {{USS|Enterprise|NCC-1701}} as the insignia for its own assignment patch and as the symbol of Starfleet on vessel pennants. Individual mission patches fell into disuse a few years later, with all personnel adopting the delta shield as their badge of uniform. ({{r|TOS|Mr. Scott's Guide to the Enterprise}}, {{mnc|TOS|The Motion Picture|The Wrath of Khan}})
+
+The badge would be utilized as a [[communicator badge]] in the [[24th century]], and redesigned as the various communicators used in the [[2350s]], [[2370s]] and eventually, the [[2380s]]. (''[[Star Trek: The Next Generation]]''; {{e|TNG|Yesterday's Enterprise|Family}}; {{mnc|TNG|Generations}}; ''[[Star Trek: Countdown]]''; {{g|ST|Star Trek Online}})
+
+<gallery widths="185">
+Starfleet 2270s cmd insignia.jpg|[[2270s]] badge.
+Starfleet 2280s insignia.jpg|[[2270s]]-[[2340s]] badge.
+Starfleet 2360s insignia.jpg|[[2340s]]-[[2370]] badge.
+Starfleet 2370s insignia.jpg|[[2370s]]-[[2380s]] badge.
+Starfleet badge 1.jpg|[[2380s]]-[[2400s]] badge.
+</gallery>
+
+===Authority===
+Federation officers of any rank held automatic authority over all members of planetary reserve forces, such as the [[Andorian Reserve Fleet]]. ({{n|TOS|Death Count}})
+
+===Divisions===
+{{Starfleet agencies}}
+
+===Fleets and units===
+: ''See [[:Category:Starfleet units|list of Starfleet units]].''
+
+==Appendices==
+===Connections===
+{{spaceforces}}
+{{starfleet incarnations}}
+
+===References===
+* {{r|ST|Star Trek Chronology}}
+
+===External link===
+* {{memoryalpha|Starfleet}}
+* {{sfu-wiki|Star Fleet|Star Fleet}}
+
+[[category:starfleet| Federation Starfleet]]
+[[category:military organizations]]

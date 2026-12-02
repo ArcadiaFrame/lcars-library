@@ -1,0 +1,81 @@
+id: source.memory-alpha-enterprise-nx-01
+type: source
+title: 'Memory Alpha: Enterprise (NX-01)'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-enterprise-nx-01
+    revision_id: 3519940
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Enterprise (NX-01)
+    url: https://memory-alpha.fandom.com/wiki/Enterprise_(NX-01)
+    revision_id: 3519940
+    retrieved: '2026-12-01'
+    pageid: 1640
+    timestamp: '2026-10-13T19:21:27Z'
+    categories:
+    - Earth starships
+    redirects_from:
+    - USS Enterprise (NX-01)
+    infobox:
+      template: sidebar starship
+      fields:
+        name: USS Enterprise
+        dt: Enterprise (NX-01)
+        class: NX class (refit)
+        registry: NX-01
+        owner: United Earth
+        operator: Starfleet
+        status: Preserved
+        datestatus: '2402'
+    sections:
+    - History
+    - Development
+    - Launch and early missions
+    - Brief cancellation and missions afterward
+    - Search for the Xindi weapon (2153–2154)
+    - After returning home
+    - The Augment crisis
+    - The Vulcan reformation
+    - The Babel Crisis
+    - Later missions
+    - Legacy
+    - Achievements
+    - Command crew
+    - Alternate timelines
+    - 2153 through 2165
+    - '2037'
+    - Alternate reality
+    - Appendices
+    - Appearances
+    - Background information
+    - Name
+    - Concept origins
+    - Impact of identity
+    - Depicting the ship
+    - Other notes
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Enterprise (NX-01)", revision 3519940
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/enterprise-nx-01.wiki

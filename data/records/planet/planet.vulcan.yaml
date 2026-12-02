@@ -1,0 +1,109 @@
+id: planet.vulcan
+type: planet
+title: Vulcan
+aliases:
+- 40 Eridani A II
+- 40 Eridani II
+- Keid II
+- Ko'vel II
+- Minshara
+- Nevasa II
+- Ni Var
+- Ni'Var
+- Ni'Var (planet)
+- Ni'Var (word)
+- Omicron-2 Eridani A II
+- Omicron-2 Eridani II
+- Planet Vulcan
+- Planet Vulcanis
+- T'Khasi
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-nivar
+    revision_id: 3485725
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  designations:
+  - Vulcan
+  location: In orbit of 40 Eridani A; Vulcan system; Vulcan space; Vulcan sector; Beta Quadrant; ~16 light years
+    from Sol
+  class: M
+  native_species:
+  - species.vulcan
+  - species.romulan
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Ni''Var: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-nivar
+      revision_id: 3485725
+      section: infobox
+- id: mb-alternate-name
+  claim: Ni'Var is also called Minshara, Vulcan II, Vulcanis A II, T'Khasi, Ti'Valka'ain, 40 Eridani A II, Nevasa
+    II, Ni'Var.
+  field: /designations
+  value:
+  - Minshara
+  - Vulcan II
+  - Vulcanis A II
+  - T'Khasi
+  - Ti'Valka'ain
+  - 40 Eridani A II
+  - Nevasa II
+  - Ni'Var
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-nivar
+      revision_id: 982078
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Ni''Var location: Vulcan system, Vulcan sector, the galaxy''s Beta Quadrant.'
+  field: /location
+  value: Vulcan system, Vulcan sector, the galaxy's Beta Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-nivar
+      revision_id: 982078
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Ni''Var: class arid world, class M planet.'
+  field: /class
+  value: arid world, class M planet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-nivar
+      revision_id: 982078
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Ni'Var is home to Vulcans, Romulans, Romulo-Vulcans, underliers.
+  field: /native_species
+  value:
+  - species.vulcan
+  - species.romulan
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-nivar
+      revision_id: 982078
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-nivar, import.memory-beta-nivar (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

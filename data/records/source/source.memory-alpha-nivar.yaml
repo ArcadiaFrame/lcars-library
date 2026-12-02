@@ -1,0 +1,94 @@
+id: source.memory-alpha-nivar
+type: source
+title: 'Memory Alpha: Ni''Var'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-nivar
+    revision_id: 3485725
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Ni'Var
+    url: https://memory-alpha.fandom.com/wiki/Ni'Var
+    revision_id: 3485725
+    retrieved: '2026-12-01'
+    pageid: 701
+    timestamp: '2026-06-13T23:06:38Z'
+    categories:
+    - Homeworlds
+    - Mirror universe
+    - Planets
+    - Vulcan
+    redirects_from:
+    - Ni Var
+    - Ni'Var (word)
+    - Vulcan (planet)
+    - Vulcanis
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Ni'Var
+        aka: Vulcan
+        orbital: Vulcan, 2285.jpg
+        surface: HMS Bounty leaves Vulcan.jpg
+        class: M
+        type: Planet
+        species: Vulcan; Romulan
+        location: In orbit of 40 Eridani A; Vulcan system; Vulcan space; Vulcan sector; Beta Quadrant; ~16 light
+          years from Sol
+        affiliation: Vulcan High Command; Coalition of Planets; United Federation of Planets (3196); Ni'Var Government
+        satellites: None
+        status: Habitable
+        datestatus: '3196'
+    sections:
+    - Planetary features
+    - Cities and regions
+    - Points of interest
+    - Land features and formations
+    - Vulcan biota
+    - Animals
+    - Plants
+    - History
+    - Mirror universe
+    - Alternate reality
+    - Inhabitants
+    - Stellar cartography
+    - Appendices
+    - Appearances
+    - Background information
+    - Establishing Vulcan
+    - Initial reappearances
+    - First film portrayal
+    - Writing the planet into the film
+    - Physical appearance in first film
+    - Revision for Director's Edition
+    - Appearances in later films
+    - Spin-off appearances
+    - Sister planet
+    - Location
+    - Miscellaneous
+    - Ni'Var
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Ni'Var", revision 3485725
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/nivar.wiki

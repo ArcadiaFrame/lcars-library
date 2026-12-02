@@ -1,0 +1,13 @@
+# expect: loops back to itself
+id: category.loop
+type: category
+title: Loop
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  kind: topic
+  parents: [category.loop]

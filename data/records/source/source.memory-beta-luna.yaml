@@ -1,0 +1,91 @@
+id: source.memory-beta-luna
+type: source
+title: 'Memory Beta: Luna'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-luna
+    revision_id: 930597
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Luna
+    url: https://memory-beta.fandom.com/wiki/Luna
+    revision_id: 930597
+    retrieved: '2026-12-01'
+    pageid: 5901
+    timestamp: '2025-05-24T19:47:05Z'
+    categories:
+    - Alpha Quadrant moons
+    - Beta Quadrant moons
+    - Class D planets
+    - Federation worlds
+    - Luna
+    - Memory Beta articles sourced from Fleet Command
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from magazines
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Moons
+    - Planetoids
+    - Sol system
+    redirects_from:
+    - Sol IIIa
+    - The moon
+    infobox:
+      template: planetInfobox
+      fields:
+        type: fed
+        bodytype: moon
+        alternate name: The Moon
+        classification: class D
+        affiliation: United Earth Lunar Colonies, United Federation of Planets
+        location: In orbit of Earth, Sol system
+        species: Human
+        population: 50.2 million
+        capital: Tycho city
+    sections:
+    - History
+    - First splinter timeline
+    - Geography
+    - Bodies of water
+    - Regions
+    - Cities
+    - Other landmarks
+    - Appendices
+    - Appearances
+    - Connections
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Luna", revision 930597
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/luna.wiki

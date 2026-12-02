@@ -1,0 +1,180 @@
+id: person.erica-ortegas
+type: person
+title: Erica Ortegas
+aliases:
+- Ortegas
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-erica-ortegas
+    revision_id: 3525660
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  species:
+  - species.human
+  born:
+    year: 2233
+  affiliations:
+  - org.united-federation-of-planets
+  - org.starfleet
+  occupation: Flight instructor
+  name:
+    full: Erica Ortegas
+facts:
+- id: ma-rank
+  claim: 'Erica Ortegas''s rank (latest shown on the wiki): Captain.'
+  tags:
+    sources:
+    - source: source.memory-alpha-erica-ortegas
+      revision_id: 3525660
+      section: infobox
+- id: ma-father
+  claim: 'Erica Ortegas, father: Ortegas'' father.'
+  tags:
+    sources:
+    - source: source.memory-alpha-erica-ortegas
+      revision_id: 3525660
+      section: infobox
+- id: ma-mother
+  claim: 'Erica Ortegas, mother: Ortegas'' mother.'
+  tags:
+    sources:
+    - source: source.memory-alpha-erica-ortegas
+      revision_id: 3525660
+      section: infobox
+- id: ma-sibling
+  claim: 'Erica Ortegas, sibling: Fabola Ortegas; Beto Ortegas (brother).'
+  tags:
+    sources:
+    - source: source.memory-alpha-erica-ortegas
+      revision_id: 3525660
+      section: infobox
+- id: ma-status
+  claim: 'Erica Ortegas: Active (as of 2263).'
+  tags:
+    sources:
+    - source: source.memory-alpha-erica-ortegas
+      revision_id: 3525660
+      section: infobox
+- id: mb-species
+  claim: Erica Ortegas is Human.
+  field: /species
+  value:
+  - species.human
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-born
+  claim: Erica Ortegas was born 2233.
+  field: /born
+  value:
+    year: 2233
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-gender
+  claim: Erica Ortegas is Female.
+  field: /gender
+  value: Female
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-affiliation
+  claim: Erica Ortegas is affiliated with Federation, Starfleet.
+  field: /affiliations
+  value:
+  - org.united-federation-of-planets
+  - org.starfleet
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-rank
+  claim: 'Erica Ortegas''s rank (latest shown on the wiki): lieutenant.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-parents
+  claim: 'Erica Ortegas, parents: M. Ortegas, N. Ortegas.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-siblings
+  claim: 'Erica Ortegas, sibling(s): Beto Ortegas (brother), Fabola Ortegas.'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-other-relatives
+  claim: 'Erica Ortegas, other relatives: Luciana Ortegas (great-grandaunt), Ernesto Ortegas (grandfather).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-assign
+  claim: 'Erica Ortegas, assignment: helmsman, USS Enterprise (NCC-1701).'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+relations:
+- type: served-aboard
+  target: ship.enterprise-ncc-1701
+  note: Assignment
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-erica-ortegas
+      revision_id: 975955
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-erica-ortegas, import.memory-beta-erica-ortegas
+  (Arcadia approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington
+  theory says otherwise (Arcadia, Dec 1).

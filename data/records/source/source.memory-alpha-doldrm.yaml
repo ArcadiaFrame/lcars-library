@@ -1,0 +1,51 @@
+id: source.memory-alpha-doldrm
+type: source
+title: 'Memory Alpha: Dol''drm'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-doldrm
+    revision_id: 3496391
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Dol'drm
+    url: https://memory-alpha.fandom.com/wiki/Dol'drm
+    revision_id: 3496391
+    retrieved: '2026-12-01'
+    pageid: 322278
+    timestamp: '2026-07-26T18:52:49Z'
+    categories:
+    - Species
+    redirects_from: []
+    infobox:
+      template: sidebar species
+      fields:
+        type: Arachnid
+        language: Unknown
+        planet: Sol system
+        quadrant: Alpha Quadrant
+    sections:
+    - History
+    - Individuals
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Dol'drm", revision 3496391
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/doldrm.wiki

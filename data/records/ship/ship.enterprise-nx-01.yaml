@@ -1,0 +1,88 @@
+id: ship.enterprise-nx-01
+type: ship
+title: Enterprise (NX-01)
+aliases:
+- Enterprise NX-01
+- SS Enterprise (NX-01)
+- USS Enterprise (NX-01)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-enterprise-nx-01
+    revision_id: 3519940
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  registry: NX-01
+  operator: org.starfleet
+  name: Enterprise
+facts:
+- id: ma-class
+  claim: Enterprise (NX-01) is NX class (refit).
+  tags:
+    sources:
+    - source: source.memory-alpha-enterprise-nx-01
+      revision_id: 3519940
+      section: infobox
+- id: ma-status
+  claim: 'Enterprise (NX-01): Preserved (2402).'
+  tags:
+    sources:
+    - source: source.memory-alpha-enterprise-nx-01
+      revision_id: 3519940
+      section: infobox
+- id: mb-registry
+  claim: Enterprise (NX-01)'s registry is NX-01.
+  field: /registry
+  value: NX-01
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-enterprise-nx-01
+      revision_id: 881720
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-class
+  claim: Enterprise (NX-01) is NX class (2151–56); Columbia class (2156–61).
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-enterprise-nx-01
+      revision_id: 881720
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-launched
+  claim: Enterprise (NX-01) was launched 16 April 2151.
+  field: /launched
+  value:
+    year: 2151
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-enterprise-nx-01
+      revision_id: 881720
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-status
+  claim: 'Enterprise (NX-01): decommissioned (2161).'
+  field: /fate
+  value:
+    what: decommissioned (2161)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-enterprise-nx-01
+      revision_id: 881720
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-enterprise-nx-01, import.memory-beta-enterprise-nx-01
+  (Arcadia approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington
+  theory says otherwise (Arcadia, Dec 1).

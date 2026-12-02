@@ -1,0 +1,62 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Joanna McCoy", revision 3445021. https://memory-alpha.fandom.com/wiki/Joanna_McCoy?oldid=3445021
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{disambiguation|the similarly named actress|Johanna McCloy}}
+{{sidebar individual
+|species       = [[Human]]
+|father        = [[Leonard McCoy]]
+|mother        = Unnamed<br>[[Natira]] ([[stepmother]])
+|relative      = [[McCoy's great-great-granddaddy 001|Joanna's great-great-great-grandfather]]<br>[[David McCoy]] ([[paternal]] [[grandfather]])
+|status        = Active
+|datestatus    = 2259
+}}
+
+'''Joanna McCoy''' was the [[daughter]] of [[Starfleet]]'s Dr. [[Leonard McCoy]], and the [[granddaughter]] of [[David McCoy]].
+
+Joanna McCoy had attended [[school]] on the [[planet]] [[Cerberus]]. She was there in [[2259]] when Cerberus experienced a [[crop failure]] and the entire [[population]] was in jeopardy of [[famine|starvation]]; fortunately, they were saved by [[Carter Winston]]'s philanthropy. 
+
+In [[2269]], when her [[father]], Leonard, met Winston, he wanted to personally thank the [[philanthropist]] for his role in saving both the planet and Joanna. ({{TAS|The Survivor}})
+
+== Appendices ==__NOTOC__
+=== Background information ===
+Joanna was created as the result of a conversation between [[D.C. Fontana]] and [[DeForest Kelley]] between the [[TOS Season 1|first]] and [[TOS Season 2|second]] seasons of ''[[Star Trek: The Original Series|The Original Series]]''. Fontana proposed that McCoy could have an estranged son, to which Kelley replied that he thought the doctor should instead have a daughter. Consequently, Joanna was added to the series bible. (''Writer's Notebook: D.C. Fontana'', [[TOS Season 2 DVD]] special features)
+
+In ''[[The Making of Star Trek]]'' (p.241) by [[Stephen E. Whitfield]] and [[Gene Roddenberry]], which was written before the original series' third season had aired, Gene Roddenberry is quoted as saying "''In a future story we will bring McCoy's daughter Joanna aboard. She will be a lovely girl, and Captain Kirk, of course, is going to be involved with her. Dr. McCoy is suddenly going to discover he is a father viewing Kirk from a father's perspective. An interesting and sometimes angry new McCoy-Kirk relationship will be seen.''"
+
+In the original draft of {{e|The Way to Eden}}, the character of [[Irina Galliulin]] was originally written to be Joanna McCoy, and to be a love interest for [[James T. Kirk|Captain Kirk]] (the episode's original title was "[[Joanna]]"), but that script was ultimately rejected. 
+
+The ''[[Star Trek Concordance]]''{{page cite}}  by [[Bjo Trimble]] adds to Joanna's biography, stating that she was twenty years old (born c. [[2249]]) and was in training to become a [[nurse]]; and that although they write each other often, Dr. McCoy's duties aboard the {{USS|Enterprise|NCC-1701}} kept the two apart.
+
+In an early draft of the {{TAS|The Eye of the Beholder}} script, [[Randi Bryce|Randi]] was McCoy's daughter.
+
+=== Apocrypha ===
+''[[Star Trek II: Biographies]]'' gives her full name as Joanna Lee McCoy.
+
+[[File:Crisis on centaurus cover.jpg|thumb|Joanna (center)]]
+In the {{novel}} ''[[Crisis on Centaurus]]'', Joanna was a nurse in Centaurus' capital city.
+
+[[David Gerrold]]'s novelization of ''{{dis|Encounter at Farpoint|novel}}'' mentions Joanna as still being alive in [[2364]], and having at least one great-grandchild (the great-great-grandchild of Leonard McCoy).
+
+According to the novel ''[[Shadows on the Sun]]'' by [[Michael Jan Friedman]], Joanna had a son named {{mb|Conner McCoy|Conner}}. The boy was stated to be twelve years old in [[2293]], placing his birth circa [[2281]].
+
+In the ''[[Crucible|Star Trek - Crucible]]'' novel ''[[Provenance of Shadows]]'', Joanna is depicted working in a medical facility on the [[Verillian]] [[homeworld]].
+
+In the ''[[Star Trek: Myriad Universes]]'' story ''[[A Less Perfect Union]]'', in an alternate timeline, Joanna's mother dies a month after her birth and she is raised by Leonard as a single father, bringing them closer together.
+
+Joanna plays a large role in the ''[[Star Trek: Legacies]]'' novels ''[[Best Defense]]'' and ''[[Purgatory's Key]]''. She is sent to the {{mb|Jatohr}}'s universe via the {{mb|Transfer key}} along with [[Ambassador]] [[Sarek]], then-Councilor [[Gorkon]], and others.
+
+In the comics ''[[Furlough to Fury]]'' and ''[[World Beneath the Waves]]'', McCoy has a daughter named Barbara. She is a xenozoologist at Urey University. She may or may not be the same person as Joanna.
+
+=== Trivia ===
+Joanna appears in the [[Marvel Comics]] ''Star Trek'' comic story, ''[[All the Infinite Ways]]'', part of the series which depicts adventures after the events of The Motion Picture. At the time, Marvel's contract only allowed the use of characters featured or established in the movie; the use of a character such as Joanna, who was neither, was unusual.
+
+=== External link ===
+* {{mbeta}}
+
+{{DEFAULTSORT|McCoy, Joanna}}
+
+[[de:~/Person/TAS/1x06/2]]
+[[fr:Joanna McCoy]]
+[[ja:ジョアンナ・マッコイ]]
+
+[[Category:Humans]]

@@ -1,0 +1,143 @@
+id: source.memory-beta-pavel-chekov
+type: source
+title: 'Memory Beta: Pavel Chekov'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-pavel-chekov
+    revision_id: 967708
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Pavel Chekov
+    url: https://memory-beta.fandom.com/wiki/Pavel_Chekov
+    revision_id: 967708
+    retrieved: '2026-12-01'
+    pageid: 69635
+    timestamp: '2026-05-20T12:16:16Z'
+    categories:
+    - 2245 births
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    - Pavel Chekov
+    - Starfleet Academy personnel
+    - Starfleet Command personnel
+    - Starfleet admirals
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet commanders
+    - Starfleet commanders in chief
+    - Starfleet ensigns
+    - Starfleet first officers
+    - Starfleet lieutenants
+    - Starfleet navigators
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Starfleet security chiefs
+    - Starfleet security officers
+    - Starfleet security personnel
+    - Starfleet tactical officers
+    - Starfleet tactical personnel
+    - Time travellers
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    - USS Reliant personnel
+    redirects_from:
+    - Pavel A. Chekov
+    - Pavel Andreievich Chekov
+    infobox:
+      template: characterbox
+      fields:
+        name: Pavel Andreievich Chekov
+        alias: Pavel Alexandrovitch Chuikov
+        serial number: 656-5827D
+        gender: male
+        species: Human
+        born: 6 March 2245
+        affiliation: Federation, Starfleet
+        father: Andrei Dimitrievich Chekov
+        mother: Larisa Irinova Chekov
+        sibling(s): none
+        other relatives: Nina Popov (cousin)
+        marital status: single
+        children: Kim Chekov, Anton Chekov
+        height: 167.64cm
+        weight: 70 kg.
+        eye color: brown
+        hair color: brown
+        occupation: officer, Federation Starfleet (retired)
+        prevassign: instructor, Starfleet Academy
+        finalassign: Starfleet Command
+        rank: grand admiral (retired)
+        insignia: 110px|Uniform collar rank insignia image.
+        icon1: ''
+        type: fed
+    sections:
+    - Biography
+    - Early life
+    - Starfleet Academy
+    - USS Enterprise (NCC-1701)
+    - Mission to Modala
+    - Julia Crandall
+    - Respected officer
+    - Security career
+    - Second five-year mission
+    - Belle Terre
+    - Aboard the USS Reliant
+    - Aboard the USS Enterprise (NCC-1701-A)
+    - Peacekeeper
+    - Temporary assignment to Excelsior
+    - Mission to Sanctuary
+    - 'Sidetracked: Those Believed Lost'
+    - The USS Excelsior
+    - Later career
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Background
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Pavel Chekov", revision 967708
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/pavel-chekov.wiki

@@ -1,0 +1,258 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Joseph M'Benga", revision 3525532. https://memory-alpha.fandom.com/wiki/Joseph_M'Benga?oldid=3525532
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar individual
+|tab           = 2268
+|image         = M'Benga, 2268.jpg
+|caption       = Joseph M'Benga in 2268
+|tab2          = 2259
+|image2        = M'Benga, 2259.png
+|caption2      = Chief Medical Officer M'Benga in 2259
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Commander]]
+|occupation    = [[Physician]], {{USS|Enterprise|NCC-1701}}
+|serial number = [[Serial number|09876-908634]]
+|status        = Active
+|datestatus    = 2268
+|born          = [[December|December 29]], [[2223]],<br>[[Nakuru]], [[Kenya]], [[Earth]]
+|father        = [[Gichinga M'Benga]]
+|mother        = [[Wangera M'Benga]]
+|sibling       = [[Nicolas M'Benga]] ([[brother]])<br>[[Nyawira Ochambo]] ([[sister]])<br>[[Sikudhani M'Benga]] (sister)
+|relative      =
+|mstatus       =
+|partner       = [[Debra]] ([[wife]] or ex-wife)<br>[[Unnamed individuals (23rd century)#M'Benga's ex-wives|Three or four other ex-wives]]
+|children      = [[Rukiya]] ([[daughter]])
+|actor         = [[Booker Bradshaw]]<br>[[Babs Olusanmokun]]
+}}
+
+{{aquote|I prefer saving lives to taking them.|Joseph M'Benga|2250s|Under the Cloak of War}}
+[[Doctor]] '''Joseph M'Benga''' was a [[male]] [[Human]] [[Starfleet]] [[officer]] and [[physician]] who lived during the mid-[[23rd century]].
+
+== Early life ==
+[[File:Joseph M'Benga's personnel file.jpg|thumb|Joseph M'Benga's personnel file]]
+Joseph M'Benga was born on [[December|December 29]], [[2223]] in [[Nakuru]], [[Kenya]] on [[Earth]] to [[Wangera M'Benga|Wangera]] and [[Gichinga M'Benga]]. He had a [[brother]], [[Nicolas M'Benga|Nicolas]], and two [[sister]]s, [[Nyawira Ochambo|Nyawira]] and [[Sikudhani M'Benga|Sikudhani]]. [[Swahili language|Swahili]] was his first language. ({{SNW|Under the Cloak of War|New Life and New Civilizations}})
+
+When he was 12 years old, M'Benga was attacked on a colony. He was forced to kill his [[Unnamed individuals (23rd century)#M'Benga's attacker|attacker]] in [[self-defense]]. It was the first time he took a life. ({{SNW|New Life and New Civilizations}})
+
+M'Benga conducted his medical [[internship]] on {{dis|Vulcan|planet}}, an experience that made him particularly skilled in treating [[Vulcan|members of that species]]. ({{TOS|A Private Little War}}) During all of his time studying Vulcan [[medicine]], M'Benga never had an opportunity to deal with a [[katric transfer]]. ({{SNW|Spock Amok}})
+
+M'Benga had a relationship with a woman named [[Debra]]. In [[2248]], she bore a daughter, [[Rukiya]]. ({{SNW|Ghosts of Illyria|Lift Us Where Suffering Cannot Reach|The Elysian Kingdom}})
+
+He had three ex-wives, as well as a fourth marriage that was invalidated by an [[annulment]]. ({{SNW|Shuttle to Kenfori}})
+
+== Starfleet career ==
+=== Early career ===
+At some point prior to [[2259]], M'Benga served aboard the {{USS|Cuyahoga|23rd century}} and a {{class|Sombra}} [[unnamed Sombra class starships|starship]]. ({{SNW|Memento Mori|All Those Who Wander}})
+
+At some point before the [[Klingon War]] of [[2256]]&ndash;[[2257|57]], M'Benga served as a [[Starfleet special forces]] operative, known as "The Ghost", with the most confirmed hand-to-hand kills. He also developed the combat drug known as [[Protocol 12]]. ({{SNW|Under the Cloak of War}})
+
+During the [[Federation-Klingon cold war]], M'Benga served on the {{USS|Constitution}} as the [[Chief Medical Officer]]. During the [[Battle of Zeta Reticuli]], Captain [[Simon Reeger]] was incapacitated and [[George Kirk]] took over as [[acting captain]]. After the battle, Reeger altered the logs to make himself out to be the hero and ruined Kirk's career while his own soared. M'Benga was aware of the truth, but Kirk asked him and the crew to keep quiet, since Reeger was already being lauded as a hero by the time that the ship returned home, and Kirk was concerned that a scandal would crush Starfleet morale at what was considered a pivotal time. ({{SNW|Orders of Magnitude}})
+{{bginfo|See [[Battle of Zeta Reticuli|here]] for notes on dating the Battle of Zeta Reticuli.}}
+
+At some point before serving aboard the USS ''Enterprise'', M'Benga was stationed on the planet [[Ulget]]. When a seperatist faction attack the hospital he was working at, he defended the hospital by killing all members of the faction who posed a direct threat.  ({{SNW|A Case of Chiaroscuro}})
+
+=== Klingon War of 2256-2257 ===
+[[File:Joseph M'Benga 2250s.png|thumb|M'Benga during the Klingon War]]
+During the [[Klingon War]] of [[2256]]&ndash;[[2257|57]], [[Commander]] M'Benga served on the front lines under Starfleet's [[Asymmetric Warfare Division]]. He was stationed on [[J'Gal]] and was present at the [[Battle of ChaKana]] and the [[Battle of J'Gal]]. By this time, he considered himself "just a doctor" and initially refused to take part in further special operations. ({{SNW|The Broken Circle|Under the Cloak of War|What Is Starfleet?}})
+
+After witnessing the atrocities of General [[Dak'Rah]], who commanded the [[Klingon]] forces and gave the order to indiscriminately slaughter civilians on J'Gal, and the death of special forces commanding officer [[Va'Al Trask]] and his people, M'Benga broke his desire to avoid combat. He took Trask's captured ''[[d'k tahg]]'' off his body, ingested Protocol 12, and departed to attempt to finish Trask's mission personally. M'Benga succeeded in killing General [[Gra'val]], Commander [[Kiff]] and Captain [[Ruh'lis]], but failed to assassinate General Dak'Rah. This inadvertently led to Dak'Rah being given credit for the slaying of his own generals, and being given the moniker "The [[Butcher of J'Gal]]". M'Benga would keep the ''d'k tahg'' as a reminder of what he had done. ({{SNW|Under the Cloak of War}})
+
+=== Service aboard the USS ''Enterprise'' ===
+==== 2259 ====
+By 2259, M'Benga was assigned to the {{USS|Enterprise|NCC-1701}} as [[chief medical officer]] under [[Captain]] [[Christopher Pike]], taking over for interim CMO Doctor [[Phil Boyce]]. ({{SNW|Strange New Worlds|Off-Hour}})
+
+After his daughter Rukiya developed [[cygnokemia]], he secretly kept her in the [[transporter buffer]] of the ''Enterprise'' so she could stay in [[stasis]]. Sometimes, he brought her out to [[read]] her a [[book]]. One favorite was ''[[The Kingdom of Elysian]]'' by [[Benny Russell]]. ({{SNW|Ghosts of Illyria|Lift Us Where Suffering Cannot Reach|The Elysian Kingdom}})
+
+When the ''Enterprise'' investigated [[Hetemit IX]], the away team inadvertently brought a [[light virus]] back with them to the ship. Dr. M'Benga led the medical response to the outbreak. During the outbreak, he became one of the first to learn of [[Una Chin-Riley]]'s true nature as an [[Illyrian]]. However, before a cure could be developed, M'Benga also contracted the [[virus]], and suggested [[Nurse]] [[Christine Chapel]] sedate him, leaving synthetizing the cure to her. ({{SNW|Ghosts of Illyria}})
+
+[[File:Joseph M'Benga uniform.jpg|thumb|M'Benga on Starfleet Remembrance Day]]
+On [[Starfleet Remembrance Day]] 2259, Dr. M'Benga wore a pin commemorating his time on the USS ''Cuyahoga'', and shipmates from that vessel who had been lost. Later that day, the ''Enterprise'' was attacked, leaving several major systems offline, leaving [[sickbay]] unable to properly care for the wounded who were coming in. He and Nurse Chapel resorted to using 'archeological medical techniques', such as stitches. When a critically wounded Una Chin-Riley refused the last bag of plasma needed for an infusion, in favor of using it for another crewmember, M'Benga resorted to giving his own [[blood]] to Una. ({{SNW|Memento Mori}})
+
+When the Enterprise docked at [[Starbase 1]] to negotiate with the [[R'ongovian]]s, much of the crew was granted shore leave on the station. M'Benga used his to go [[fly fishing]], and to meet with a colleague, Dr. [[Berroa]], who had traveled a long distance to share data with him. Later during his leave, he was recalled back to the ''Enterprise'' sickbay, to help [[Spock]] and [[T'Pring]], who had swapped bodies. M'Benga came up with an experimental technique to reverse the katric transfer, which proved successful. ({{SNW|Spock Amok}})
+
+While the ''Enterprise'' was performing a cartographic survey of [[Majalan system]], the ''Enterprise'' rescued a shuttle that was under attack, and M'Benga treated those who were rescued, including a young boy who was to become the [[First Servant]] of [[Majalis]], and became enthralled with the concept of [[Majalan]] medical technology, which appeared to far exceed that possessed by the Federation, realizing it could cure his daughter - however, the Majalans had laws prohibiting the sharing of their technologies with unaffiliated species. After the ascension of the First Servant, the boy's devastated father decided to share some medical knowledge he was able to acquire with M'Benga anyways, though it was made clear that that it was not enough to create a complete cure. ({{SNW|Lift Us Where Suffering Cannot Reach}})
+
+When the USS Enterprise was hosting "Dr. [[Aspen]]", M'Benga was one of the senior staff invited to dinner with Captain Pike and "Aspen". Not long after, the ''Enterprise'' was commandeered by [[pirate]]s, and much of the [[crew]] - including M'Benga - were captured and taken to the [[Serene Squall]]. M'Benga helped Captain Pike stir up a mutiny aboard the pirate ship, eventually managing to escape. ({{SNW|The Serene Squall}})
+
+[[File:The Elysian Kingdom characters.png|thumb|M'Benga as King Ridley]]
+As the ''Enterprise'' was surveying the [[Jonisian Nebula]], M'Benga found himself and the rest of the crew in a surrealistic recreation of ''The Kingdom of Elysian'', which was lifted from Rukiya's [[mind]] by a [[sentient]] [[non-corporeal lifeform]]. M'Benga himself took on the form of King [[Ridley]], with him and [[Hemmer]] being the only people aware of their real identities. Eventually, Rukiya and M'Benga decided she would be better off staying with the alien entity, named {{dis|Debra|entity}} by Rukiya, as pure [[consciousness]] rather than [[risk]] [[time]] running out while M'Benga searched for a cure.  ({{SNW|The Elysian Kingdom}})
+
+M'Benga attended {{dis|Duke|Lieutenant}}'s [[pip ceremony]], which also served as a celebration of the end of the ''Enterprise'''s current cadet cruise. After the event had ended, M'Benga, along with several other members of the senior staff, were informed of a mission that had just been assigned - to follow up on the {{USS|Peregrine}}. M'Benga explained that he was familiar with the {{class|Sombra}}, which the ''Peregrine'' belonged to, which contributed to his being selected for the away team. onboard the ''Perigrine'', the team located some survivors, who M'Benga attended to. He quickly became protective of one of them, a young girl named [[Oriana]], who strongly reminded him of his daughter Rukiya. M'Benga was unable to save some of the landing party and survivors, but was able to protect Oriana from the Gorn on the ship, carrying her through the ''Peregrine'' until they were able to be rescued by the ''Enterprise''.  ({{SNW|All Those Who Wander}})
+
+[[File:Protocol 12.jpg|thumb|M'Benga proposes Protocol 12]]
+After the Gorn encounter on the ''Peregrine'', M'Benga prescribed Spock music therapy. That day, when a mission to rescue La'An was blocked by Admiral April, M'Benga went along with Spock's plan to steal the ''Enterprise'' and fly to [[Cajitar IV]]. Upon arriving, M'Benga began medical treatments almost immediately, but he and Nurse Chapel were abducted shortly after. They were taken to the reconstructed [[NCC-1279]], where M'Benga was forced to attend to a Klingon's wounds. After the Klingons left, M'Benga produced a vial of [[Protocol 12]] from his medkit, which he and Chapel used to fight their way out of captivity, but not before the ship launched. In a last-ditch effort to escape, M'Benga and Chapel rigged a transponder signal, then vented themselves inot space. Fortunately, the ''Enterprise'' was also to detect them before they froze to death, and beamed them back aboard. ({{SNW|The Broken Circle}})
+
+[[File:Joseph M'Benga, dress uniform.png|thumb|left|M'Benga testifies]]
+During Una Chin-Riley's trial, M'Benga was called as a character witness, during which M'Benga provided only praise for his shipmate. ({{SNW|Ad Astra per Aspera}})
+
+M'Benga was known to practice martial arts, including [[Mok'bara]], and sometimes sparred with La'An Noonien-Singh. ({{SNW|Tomorrow and Tomorrow and Tomorrow|Under the Cloak of War}})
+
+When the ''Enterprise'' was redirected to [[Rigel VII]] to investigate a case of cultural contamination Captain Pike selected Dr. M'Benga and La'An Noonien-Singh to go down to the planet and assess the situation, leaving behind any technology and attempting to blend in with the locals. The group began experiencing strange symptoms almost immediately, including tinnitus, disorientation, and memory loss - which led to their capture by the local [[Kalar]]. They were brought before the Kalar King [[Zacarias]], who turned out to be the Starfleet officer [[Zac Nguyen]], whom had been left for dead on the planet five years ago. Nguyen explained how the planet caused the loss of memories, and that he would enjoy watching them suffer. Not long after, M'Benga and his companions awoke in a Kalar village with near-total amnesia. The trio fought for their escape, though La'An was wounded in the effort. While caring for La'An, Pike and M'Benga were told a Kalar legend of the Palace Kalar, who kept the memories of all in a sealed casket. Pike swore he would restore their memories, and M'Benga and Pike fought their way into Zacarias's palace, during whcih time M'benga was grazed by phaser fire. M'Benga instructed Pike to go on ahead, while he kept the Kalar guards at bay. After apprehending Nguyen, and regaining his memories, Pike brought M'Benga and La'An in to the shielded temple, so they could regain their memories as well. ({{SNW|Among the Lotus Eaters}})
+
+When Spock was rendered fully human by the [[Kerkhovian]]s, Dr. M'Benga assisted Nurse Chapel in attempting to concoct a reversal treatment for Spock. M'Benga also constructed prosthetic ears so Spock could appear Vulcan to his guests. ({{SNW|Charades}})
+
+During the ''Enterprise'''s mission in [[Bannon's Nebula]], Dr. M'Benga evaluated [[Nyota Uhura]] for various symptoms, including hallucinations, which he incorrectly ascribed to [[deuterium]] poisoning and exhaustion. A second individual was found expressing a more severe set of the same symptoms - [[Saul Ramon]]. Wile trying to question him, Ramon attacked M'Benga, slashing him across the chest, causing a severe enough wound M'Benga required surgery. ({{SNW|Lost in Translation}})
+
+[[File:Joseph M'Benga, two-dimensional.jpg|thumb|M'Benga feels 'two-dimensional' after having an Orion Hurricane on Pike's birthday.]]
+When the ''Enterprise'' picked up time-displaced Starfleet officer [[Brad Boimler]], the young officer enjoyed examining M'Benga's tricorder, and gave information about its likeliness to explode that made M'Benga concerned. Soon after Boimler was returned home, M'Benga joined festivities for Captain Pike's birthday, during which the attendees enjoyed authentic [[Orion hurricane]]s. This bevrage caused the drinker to feel two-dimensional, which further concerned the Doctor. ({{SNW|Those Old Scientists}})
+
+When the ''Enterprise'' was assigned to transport [[Ambassador]] [[Dak'Rah]] from the [[Prospero system]] to [[Starbase 12]], Dr. M'Benga was immediately put on edge by the presence his old war enemy from J'Gal, and the memories of his own actions there, causing him to experience [[PTSD]]-like symptoms. Nurse Chapel, who had also been at J'Gal, was similarly troubled, and the two leaned on each other for support. Following a troublesome dinner with the other senior staff and the ambassador, M'Benga agreed to fight Dak'Rah in a Mok'bara match, during which Dak'Rah suggested to M'Benga that he come to work for the Klingon to push the cause of peace. After Captain Pike ordered a change of course, Dak'Rah came to sickbay, ostensibly to say farewell to the Doctor, who at that moment was reminiscing over mementos from J'Gal, including a ''[[d'k tahg]]'' he had slain Dak'Rah's Generals with. Bringing up J'Gal again, Dak'Rah pushed the issue, despite M'Benga's protests, working the Doctor into a rage, until M'Benga explained how and why he know the true course of events of J'Gal and what exactly he had done there, leading to M'Benga attacking the Ambassador with the ''d'k tahg'', killing him. Nurse Chapel, who had only seen the final moments of the confrontation, testified to Captain Pike she had witnessed the entire conflict, and that M'Benga was not the aggressor. Analysis by the ''Enterprise'' computer found the blood of all of the Klingon warlords killed by the '[[Butcher of J'Gal]]' still on it, along with both Dak'Rah's and M'Benga's [[fingerprint]]s. Pike stated there would be an inquiry, but was confident M'Benga would be cleared of any wrongdoing. ({{SNW|Under the Cloak of War}})
+
+==== 2260 ====
+In [[2260]], the ''Enterprise'' investigated a [[subspace fold]], and came under the influence of a [[quantum uncertainty field]], leading to the entire crew, including M'Benga, breaking out into song. This troubled M'Benga, as he stated that he does not sing. He then discussed possible solutions to the subspace fold issue with the rest of the senior staff.  After Una drew the conclusion that a large group finale number might be enough to break the effects of the field, M'Benga begrudgingly took part in it, and it succeeded in bringing an end to the phenomenon. ({{SNW|Subspace Rhapsody}})
+
+{{pna-incomplete}}
+
+In 2260, M'Benga was amongst the Starfleet personnel captured by the [[Gorn]], but he and the others escaped thanks to [[La'An Noonien-Singh]]. ({{SNW|Hegemony|Hegemony, Part II}})
+
+==== 2261 ====
+After several months, M'Benga was still managing [[Marie Batel]]'s [[Gorn infection]], which he believed he had reduced down almost complete. He benefited from the aid of short-term transfer Nurse [[Dana Gamble]] enough that he requested the Nurse be fully assigned to the ''Enterprise''. 
+
+When the ''Enterprise'' and its crew berthed at Starbase 1 for the [[Federation Day]] Centennial, M'Benga joined his crewmates for drinks in the galley, and met Chapel's new romantic partner, [[Roger Korby]]. That night, [[Trelane]] altered reality so that Spock and Christine Chapel were to be married, and the next morning, M'Benga took part in Spock and Chapel's wedding rehearsal, and Spock's bachelor party. The next day, he was in attendance of the wedding, and, when reality was restored, the Centennial celebrations, where he expressed interest in trying [[Alanni rye]], before being informed it would be lethal to him. ({{SNW|Wedding Bell Blues}})
+
+A few months later, when Captain Batel's Gorn infection fully returned, M'Begna accompanied Pike on an unauthorized mission to [[Kenfori]] in a restricted zone from the {{dis|Federation-Klingon War|2256-57|Klingon War}}. Pike was dismayed to learn that M'Benga intended to save Batel by using the [[chimera blossom]] to turn her into a [[Human]]-[[Gorn]] [[hybrid]]. In the midst of fighting [[zombie]]s, Pike and M'Benga were cornered by Klingons led by [[Bytha]], the daughter of [[Dak'Rah]], who sought to kill M'Benga in ritual combat to reclaim the [[House of Ra'Ul]]'s [[honor]] which had been stained by Dak'Rah. With Pike's life in danger, M'Benga finally admitted that he really did murder Dak'Rah in cold blood, but he was unrepentant. M'Benga defeated Bytha, but chose not to kill her as it was unnecessary. Facing a fate worse than death with her defeat, Bytha chose to sacrifice herself so that Pike and M'Benga could escape while she died with honor. Afterwards, Pike told his friend that as the mission was off-the-books, he would not report M'Benga's murder confession. However, Pike stated that if he had to file a report, he would simply say that M'Benga had told Bytha what she had wanted to hear, which put Pike's morals in question also. ({{SNW|Shuttle to Kenfori}})
+
+During a mission to assist the [[Lutani]], the ''Enterprise'''s 'cargo', a [[Jikaru]], was attacked by a [[Lutani scout ship]], and the ''Enterprise'' rescued the occupant, Dr. [[Gyud]]. Despite his best efforts, M'Benga waws unable to save Guyd. Later during the same mission, M'Benga placed Spock in an induced coma, to assist in his recovery from his injuries. M'Benga then assisted Uhura in establishing a mental link with the Jikaru. 
+
+As part of his documentary ''[[What is Starfleet?]]'', [[Beto Ortegas]] was granted access to M'Benga's personnel file and questioned him about M'Benga's history with [[Protocol 12]], as [[The Ghost]], his service in the {{dis|Federation-Klingon War|2256-57}} and if M'Benga had ever scrubbed the security footage for sickbay. M'Benga lied that he did not recall to each question. ({{SNW|What Is Starfleet?}})
+
+==== 2262 ====
+In [[2262]], M'Benga joined Captain Pike and Lieutenant La'An Noonien-Singh on an away mission to [[Tulaxar]] which involved delivering medical supplies. On this mission, he demonstrated his ability to ride a [[horse]]. 
+
+On the ship's next mission, the ''Enterprise'' was observing an [[interstellar squall]], during which the ship and its crew - including M'Benga - were transported [[65 million years ago|65 million years into the past]], where he learned the true history of [[Mars]], the [[Dol'drm]], and the [[Chicxulub asteroid]]. After returning back to his home time, M'Benga, along with the rest of the crew, were instructed to keep the knowledge they had learned about the past a secret. ({{SNW|Valles Marineris}})
+
+Later that year, M'Benga saw to the recovery of James Kirk, after Kirk, Spock, and La'An were rescued from the {{USS|Griffin}}. M'Benga confirmed to Pike that with his care, Kirk would be physically completely fine. However, he expressed concerns about the trio's psychological states. M'Benga also discussed Pike's reporting of the incident to [[Division 12]]. ({{SNW|The Griffin Incident}})
+
+En route to host and mediate peace talks regarding the [[Rodaxian]] [[civil war]], it was decided that recent events had left the crew of the ''Enterprise'' too highly stressed, so the decision was made to stop at the resort world [[Cesnar]], which was along the ship's path. After arriving, M'Benga fell under the effects of the planet's intoxicating atmosphere almost immediately, and spent his time at the resort acting as a [[bartender]]. Upon returning to the ''Enterprise'', M'Benga attended the peace talks. ({{SNW|Human Best Friend}})
+
+Dr. M'Benga was chosen to be part of an away team - alongside Commander Una Chin-Riley and Nyota Uhura - sent to retrieve the [[Angelo-1]] probe, which had drifted into [[Klingon space]]. To avoid detection by a Klingon warship, the away team landed on [[Mat'Aar XII]], which they quickly realized was under strict Klingon occupation. As it was Uhura's first mission that required her to go undercover, she felt extremely worried about trying to blend in, what to say, and how to act. Dr. M'Benga reassured her, and gave her advice for being undercover, including keeping lies close to the truth, which made them more believable and easier to keep track of. When an opportunity to escape presented itself, M'Benga urged Una not to stay, as this was not her fight. After Una realized she was the [[doppelgänger]] of [[Mat'Aaran resistance]] leader and Klingon double agent [[Nevette]], she embraced the role, and M'Benga was given forged identity documents and an armband so that he could pass as a collaborator, which helped protect him until their escape. ({{SNW|A Case of Chiaroscuro}})
+
+Recent events had left Dr M'benga questinoging his place in Starfleet, and requested former CMO Dr Boyce to return to the ''Enterprise''. Shortly after, the ''Enterprise'' got sucked into a [[slipstream wormhole]], the action of which disrupted ship systems including [[inertial dampener]]s and [[artificial gravity]]. During these disruptions, M'Benga was nearly bisected by a operating table, a wound that computer analysis considered lethal. Dr Boyce took over as acting CMO, and order Nurse Chapel to leave M'Benga to die, an order she refused. Chapel was eventually able to save M'Benga using a novel treatment based on the [[fringe science]] concept of [[strong force neutrino]]s. ({{SNW|Off-Hour}})
+
+When Admiral Simon Reeger commandeered the ''Enterprise'' for a personal vendetta, M'Benga found himself caught between the unstable Reeger and Kirk's efforts to stop him from committing mass murder. M'Benga initially refused to get involved, citing medical confidentiality. After Kirk spiked Reeger's coffee with [[cordrazine]], M'Benga declared the out-of-control admiral unfit for duty and relieved him of command. In the aftermath, M'Benga chose to take the fall, claiming responsibility for the incident, rather than let Reeger ruin Kirk's career as he did George Kirk's. M'Benga then confirmed to Kirk what really happened during the Battle of [[Zeta Reticuli]], and what Reeger had done to his father. Nurse Chapel criticized M'Benga for using this as an opportunity to leave Starfleet. ({{SNW|Orders of Magnitude}})
+
+==== 2263 ====
+M'Benga began spending increasing time off of the ship on {{dis|Vulcan|planet}}, leaving [[Phil Boyce]] and [[Leonard McCoy]] in charge. Chapel thought that M'Benga might end up transferring to Vulcan permanently. ({{SNW|Tomorrow's Enterprise}})
+
+==== 2265 ====
+By [[2265]], he had been succeeded as chief medical officer by Doctor [[Mark Piper]]. ({{TOS|Where No Man Has Gone Before}})
+
+==== 2268 ====
+By the [[2260s]], M'Benga was serving on the ''Enterprise'' as a general physician, under CMO Doctor [[Leonard McCoy]]. In the event of McCoy's absence, M'Benga served as the ranking medical officer.
+
+In [[2268]], M'Benga treated Commander [[Spock]] for a serious [[gunshot wound]] received on [[Neural]]. He had to [[slap]] Spock violently to bring him out of his Vulcan [[healing]] [[self-hypnosis|state]]. ({{TOS|A Private Little War}})
+
+Later that year, Dr. M'Benga supervised his colleague Dr. [[Sanchez]] as the latter performed an [[autopsy]] of [[Ensign]] [[Wyatt]], who had [[died]] after {{dis|Losira|hologram}} merely touched him. M'Benga reported that Wyatt's entire body had suffered [[cellular disruption]]: the touch had "blasted" every {{dis|cell|biology}} in his body from the inside out. In reply to Spock's inquiry regarding the incident, M'Benga explained that Sanchez had found that no known [[disease]]-causing [[organism]] had been responsible for the death.
+
+He later reported that [[engineering]] [[Technician]] [[John B. Watkins]] had also died from a similar cellular disruption. ({{TOS|That Which Survives}})
+
+== Legacy ==
+In [[3195]], he was listed with other luminaries of [[Starfleet Academy]] on a [[USS Athena commemoration wall|commemoration wall]] in the {{USS|Athena}}. ({{SA|Kids These Days}} ''set decoration'')
+
+== Relationships ==
+=== Family ===
+M'Benga had been married four times. Three of the marriages ended in divorce and one in annulment. ({{SNW|Shuttle to Kenfori}})
+
+==== Rukiya ====
+[[File:Rukiya2.png|thumb|Rukiya in the Enterprise sickbay]]
+[[Rukiya]] was the daughter of M'Benga and Debra. She was kept in the transporter buffer of the Enterprise to slow down the progression of terminal cygnokemia.
+
+=== Friendships ===
+==== Christopher Pike ====
+[[File:Pike and M'Benga.jpg|thumb|Pike and M'Benga hugging]]
+Prior to 2259, M'Benga was previously acquainted with [[Christopher Pike]], with Pike having guided M'Benga through his home of [[Mojave]], [[California]] and M'Benga having guided Pike through Kenya. ({{SNW|Strange New Worlds}})
+
+==== Christine Chapel ====
+M'Benga first met Chapel when she was assigned as a head nurse to the [[Mobile Combat Surgical Unit]] on [[J'Gal]] he served in as a doctor during the [[Klingon War]]. ({{SNW|Under the Cloak of War}})
+
+== Alternate timeline ==
+[[File:Joseph M'Benga (alternate 2266).jpg|thumb|Dr. M'Benga in an alternate 2266]]
+In an [[alternate timeline]] where Captain Pike avoided his exposure to [[delta radiation]] and remained in command of the ''Enterprise'' during the [[Neutral Zone Incursion]] of [[2266]], Dr. M'Benga was still serving as CMO. When he and the other bridge officers discussed an attack that the Romulans had launched on Starfleet outposts, M'Benga was one of the staunchest proponents for maintaining peace, arguing against the more aggressive stance that [[Erica Ortegas]] took on the matter. ({{SNW|A Quality of Mercy}}) {{clear}}
+
+== Key dates ==
+* [[2223]]: Born in [[Nakuru]], [[Kenya]], [[Earth]] on December 29th.
+* [[2256]]&ndash;[[2257]]: Participates in the [[Klingon War]]
+* c. [[2259]]: assigned to the {{USS|Enterprise|NCC-1701}} as [[chief medical officer]]
+
+{{Enterprise CMOs}}
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS}}
+** {{e|A Private Little War}}
+** {{e|That Which Survives}}
+* {{SNW}}
+** {{e|Strange New Worlds}}
+** {{e|Ghosts of Illyria}}
+** {{e|Memento Mori}}
+** {{e|Spock Amok}}
+** {{e|Lift Us Where Suffering Cannot Reach}}
+** {{e|The Serene Squall}}
+** {{e|The Elysian Kingdom}}
+** {{e|All Those Who Wander}}
+** {{e|A Quality of Mercy}}
+** {{e|The Broken Circle}}
+** {{e|Ad Astra per Aspera}}
+** {{e|Tomorrow and Tomorrow and Tomorrow}}
+** {{e|Among the Lotus Eaters}}
+** {{e|Charades}}
+** {{e|Lost in Translation}}
+** {{e|Those Old Scientists}}
+** {{e|Under the Cloak of War}}
+** {{e|Subspace Rhapsody}}
+** {{e|Hegemony}}
+** {{e|Hegemony, Part II}}
+** {{e|Wedding Bell Blues}}
+** {{e|Shuttle to Kenfori}}
+** {{e|A Space Adventure Hour}}
+** {{e|Through the Lens of Time}}
+** {{e|The Sehlat Who Ate Its Tail}}
+** {{e|Valles Marineris}}
+** {{e|The Griffin Incident}}
+** {{e|Human Best Friend}}
+** {{e|A Case of Chiaroscuro}}
+** {{e|Off-Hour}}
+** {{e|Orders of Magnitude}}
+</div>
+
+=== Background information ===
+Doctor Joseph M'Benga was played by [[Booker Bradshaw]] in ''The Original Series'' and [[Babs Olusanmokun]] in ''Strange New Worlds''.
+
+This character was actually created by [[Darlene Hartman]], in her purchased (but never produced) TOS script entitled "[[Shol]]". The notes for that script give Dr. M'Benga's first name as "Joseph" (confirmed in canon only in {{SNW|The Elysian Kingdom}}), and stated that he was originally a native of Uganda. His brother, Commander Simon M'Benga, was the [[first officer]] of USS ''Hope'', a Federation hospital ship, in the planned-but-never-developed ''Star Trek'' spinoff ''[[Undeveloped Star Trek projects#1960s|Hopeship]]''. {{el|tumblr.theyboldlywent.com/post/123563302341/shol-was-an-undeveloped-episode-written-by}}
+
+An early draft of the script for {{e|Obsession}} (dated {{d|6|September|1967}}) included a character by the name of "Nurse M'Benga". However, in research notes submitted for that episode (on [[29 September]] 1966), [[de Forest Research]] noted the redundancy,  stating that  "''M'Benga is the name of a doctor in 'A Private Little War'.''"
+
+In a later inter-department communication between [[Gene Roddenberry]] and [[John Meredyth Lucas]] (dated {{d|2|October|1967}}), Roddenberry noted that regarding "''Nurse M'Benga. There is no such Nurse existing on our spaceship. If we need a Nurse, we use our semi-regular Nurse Chapel.''"
+
+The first draft script for "That Which Survives" misspelled this character's name "Mboya".
+
+M'Benga's rank of commander was confirmed when it appeared on his personal locker that appeared in "Under the Cloak of War".
+
+=== Apocrypha ===
+[[Jean Lorrah]]'s {{novel}} ''[[The IDIC Epidemic]]'' gave his first name as "Geoffrey". Meanwhile, [[David Mack]]'s ''{{dis|Harbinger|novel}}'' established his first name as "Jabilo", a word for "healer" in the Luo language of Kenya, {{el|davidmack.pro/harbinger_annotations.html}} and set his assignment before the ''Enterprise'' as [[Starbase 47]], also known as "Vanguard". The novella ''[[Shattered Light|The Tears of Eridanus]]'', set in an alternate universe, gives his full name as Jabilo Geoffrey M'Benga.
+
+''[[The Vulcan Academy Murders]]'' presented M'Benga's time at the Vulcan Academy hospital and McCoy's subsequent recruitment of M'Benga for ''Enterprise''. Tying into this, ''[[The Klingon Gambit]]'', by [[Robert E. Vardeman]], established that his internship on Vulcan lasted four years.
+
+{{mb|Andrea M'Benga}}, a [[great-granddaughter]] of this character, is portrayed in several novels written by [[William Shatner]].
+
+M'Benga's [[mirror universe]] counterpart appeared in the novel ''[[The Sorrows of Empire]]''. Following {{mu|Leonard McCoy}}'s death from [[xenopolycythemia]] in [[2269]], he succeeded him as the [[chief medical officer]] of the {{ISS|Enterprise|NCC-1701}}. He continued to serve in that position until at least [[2287]]. The novel likewise stated that his first name was "Jabilo".
+
+[[File:Jabilo M'Benga (alternate reality).jpg|thumb|Jabilo M'Benga of the alternate reality]]
+M'Benga's {{NIR}} counterpart appeared in the mobile game ''[[Star Trek: Fleet Command]]''. He spent many years on {{NIR|Vulcan}} before its [[Destruction of Vulcan|destruction]] at the hands of [[Nero]] in [[2258]]. By [[2263]], M'Benga had close ties to the [[Vulcan Science Academy]] on [[New Vulcan]] and worked with Doctor {{NIR|Leonard McCoy}} aboard the {{USS|Enterprise|NCC-1701 alternate reality}} as part of the medical staff. The game likewise also stated that his first name was "Jabilo".
+
+=== External links ===
+* {{mbeta}}
+
+{{DEFAULTSORT:MBenga, Joseph}}
+[[Category:Humans]]
+[[Category:Starfleet sciences personnel]]
+[[Category:USS Enterprise (NCC-1701) personnel]]
+[[Category:Medical practitioners]]
+
+[[de:Joseph M'Benga]]
+[[fr:Joseph M'Benga]]
+[[it:M'Benga]]
+[[Category:USS Constitution (NCC-1700) personnel]]

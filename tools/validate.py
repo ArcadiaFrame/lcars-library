@@ -32,12 +32,14 @@ PREFIX_TO_TYPE = {
     "org": "organization", "class": "ship-class",
     "event": "event", "mission": "mission-brief", "theory": "theory",
     "publication": "publication", "award": "award", "source": "source", "ruling": "ruling",
+    "category": "category", "disambig": "disambiguation", "import": "wiki-import",
+    "planet": "planet", "region": "region", "phenomenon": "phenomenon",
 }
 # Prefixes reserved for entity types that get schemas in later phases (spec §5.1).
 # References to these may dangle for now: they become stubs, reported as warnings.
 FUTURE_PREFIXES = {
-    "family", "region", "planet", "station", "site", "registry", "era",
-    "timeline", "episode", "work", "chapter", "session", "tech", "phenomenon", "language",
+    "family", "station", "site", "registry", "era",
+    "timeline", "episode", "work", "chapter", "session", "tech", "language",
     "assignment",
 }
 ALL_PREFIXES = set(PREFIX_TO_TYPE) | FUTURE_PREFIXES
@@ -148,7 +150,8 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
 
         # Every string that looks like a record id must resolve.
         for loc, s in walk_strings(rec):
-            if loc == "/id" or not REF_RE.match(s):
+            # proposed_id names a record that doesn't exist yet, by design.
+            if loc in ("/id", "/data/proposed_id") or not REF_RE.match(s):
                 continue
             target, _, fact = s.partition("#")
             prefix = target.split(".", 1)[0]
@@ -191,8 +194,34 @@ def validate_files(files: list[Path], registry, entities, continuities, report: 
                 if top not in data_props:
                     report.error(rel, f"/facts/{f['id']}/field: '{top}' is not a {rec['type']} data field")
 
+        # Categories must be category.* records; nesting must not loop.
+        for c in rec.get("categories", []) + rec["data"].get("parents", []) if rec["type"] == "category" else rec.get("categories", []):
+            if c in records and records[c][1]["type"] != "category":
+                report.error(rel, f"categories: '{c}' is not a category record")
+        if rec["type"] == "category":
+            seen, todo = set(), list(rec["data"].get("parents", []))
+            while todo:
+                c = todo.pop()
+                if c == rid:
+                    report.error(rel, "/data/parents: category nesting loops back to itself")
+                    break
+                if c in seen or c not in records:
+                    continue
+                seen.add(c)
+                todo += records[c][1]["data"].get("parents", [])
+
+        # Wiki imports: the source must be the wiki page they claim to be, at the same revision.
+        if rec["type"] == "wiki-import":
+            src = records.get(rec["data"]["source"])
+            if src:
+                w = src[1]["data"].get("wiki", {})
+                if w.get("site") != rec["data"]["site"] or w.get("page") != rec["data"]["page"]:
+                    report.error(rel, f"/data/source: {rec['data']['source']} is not {rec['data']['site']} page '{rec['data']['page']}'")
+                elif w.get("revision_id") is not None and w["revision_id"] != rec["data"]["revision_id"]:
+                    report.warn(rel, f"revision {rec['data']['revision_id']} is older than the source's {w['revision_id']}: re-import")
+
         # Sources that point at a file in the repo must point at a real one.
-        if rec["type"] == "source" and rec["data"].get("path", "").startswith("archive/"):
+        if rec["type"] == "source" and rec["data"].get("path", "").startswith(("archive/", "data/wiki/")):
             if not (ROOT / rec["data"]["path"]).exists():
                 report.error(rel, f"/data/path: {rec['data']['path']} does not exist")
 

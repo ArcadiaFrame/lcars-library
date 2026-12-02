@@ -1,0 +1,52 @@
+id: source.memory-alpha-essof-iv
+type: source
+title: 'Memory Alpha: Essof IV'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-essof-iv
+    revision_id: 3443648
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Essof IV
+    url: https://memory-alpha.fandom.com/wiki/Essof_IV
+    revision_id: 3443648
+    retrieved: '2026-12-01'
+    pageid: 244807
+    timestamp: '2026-02-23T12:02:24Z'
+    categories:
+    - Colonies
+    - Planetoids
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Essof IV
+        orbital: Essof IV.jpg
+        type: Planetoid
+        affiliation: Section 31 (formerly)
+        status: Habitable
+        datestatus: 32nd century
+    sections: []
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Essof IV", revision 3443648
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/essof-iv.wiki

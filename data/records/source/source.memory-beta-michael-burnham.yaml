@@ -1,0 +1,129 @@
+id: source.memory-beta-michael-burnham
+type: source
+title: 'Memory Beta: Michael Burnham'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-michael-burnham
+    revision_id: 972097
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Michael Burnham
+    url: https://memory-beta.fandom.com/wiki/Michael_Burnham
+    revision_id: 972097
+    retrieved: '2026-12-01'
+    pageid: 112979
+    timestamp: '2026-07-14T05:13:12Z'
+    categories:
+    - 2226 births
+    - Articles with spoilers
+    - Couriers
+    - Humans
+    - Humans (23rd century)
+    - Humans (32nd century)
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta stubs
+    - Spaceport Devaloka residents
+    - Starfleet Medal of Honor recipients
+    - Starfleet admirals
+    - Starfleet captains
+    - Starfleet chief science officers
+    - Starfleet command personnel
+    - Starfleet commanders
+    - Starfleet first officers
+    - Starfleet flag officers
+    - Starfleet lieutenants
+    - Starfleet officers
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (32nd century)
+    - Starfleet personnel (33rd century)
+    - Starfleet science officers
+    - Starfleet sciences personnel
+    - Starfleet specialists
+    - Starfleet tactical officers
+    - Starfleet tactical personnel
+    - Time travellers
+    - USS Discovery personnel
+    - USS Shenzhou personnel
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Human
+        gender: female
+        born: '2226'
+        affiliation: Vulcan Science Academy; Federation Starfleet; Terran Empire, Imperial Starfleet (undercover;
+          briefly); Courier network
+        mother: Gabrielle Burnham
+        father: Mike Burnham
+        sibling(s): Spock, Sybok (foster brothers)
+        marital status: married
+        occupation: Starfleet officer
+        serial number: SC0064-0974SHN
+        prevassign: science officer, USS Discovery
+        assign: CO, USS Discovery
+        rank: admiral
+        temporal displacement: 2257-3188
+        icon1: ''
+        insignia: x75px|Uniform badge rank insignia image. 110px|Rank insignia.
+        spouse(s): Cleveland Booker
+        children: Leto Booker
+        parents: Amanda Grayson, Sarek (foster parents)
+        homeworld: Earth, Vulcan (adoptive)
+        eye color: brown
+        hair color: black
+        died: late 2230s (resurrected by Sarek), Vulcan Learning Center, Vulcan; 2257 (resuscitated by Hugh Culber),
+          Essof IV
+        other relatives: (father-in-law), Zar (foster nephew)
+    sections:
+    - Biography
+    - Starfleet career
+    - USS Shenzhou
+    - Encounter with the Klingons
+    - USS Discovery
+    - Into the future
+    - 32nd century
+    - Arrival and adventures
+    - Renewed Starfleet career
+    - Captain of Discovery
+    - 33rd century
+    - Service record
+    - Quotes
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Michael Burnham", revision 972097
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/michael-burnham.wiki

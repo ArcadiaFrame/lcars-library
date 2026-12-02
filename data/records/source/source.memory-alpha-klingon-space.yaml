@@ -1,0 +1,56 @@
+id: source.memory-alpha-klingon-space
+type: source
+title: 'Memory Alpha: Klingon space'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-klingon-space
+    revision_id: 3527693
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Klingon space
+    url: https://memory-alpha.fandom.com/wiki/Klingon_space
+    revision_id: 3527693
+    retrieved: '2026-12-01'
+    pageid: 104727
+    timestamp: '2026-11-21T04:53:02Z'
+    categories:
+    - Qo'noS
+    - Regions
+    redirects_from:
+    - Klingon territory
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Klingon space
+        aka: Klingon territory
+        type: Territorial region
+        location: Alpha and Beta Quadrants
+        affiliation: Klingon Empire
+    sections:
+    - Expansion
+    - Notable incursions
+    - Collapse
+    - See also
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Klingon space", revision 3527693
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/klingon-space.wiki

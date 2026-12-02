@@ -1,0 +1,99 @@
+id: source.memory-beta-carol-marcus
+type: source
+title: 'Memory Beta: Carol Marcus'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-carol-marcus
+    revision_id: 800241
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Carol Marcus
+    url: https://memory-beta.fandom.com/wiki/Carol_Marcus
+    revision_id: 800241
+    retrieved: '2026-12-01'
+    pageid: 7495
+    timestamp: '2022-02-09T23:41:57Z'
+    categories:
+    - 2230s births
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Scientists
+    - Starbase 47 personnel
+    - Starfleet cadets
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Vanguard residents
+    - Vault personnel
+    redirects_from:
+    - Carol Kirk
+    - Carol Wallace
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        character name: Carol Marcus
+        species: Human
+        gender: female
+        height: 5'5"
+        weight: 117 lbs.
+        hair color: Blonde
+        eye color: Blue
+        born: 2230s
+        died: '2376'
+        affiliation: United Federation of Planets; formerly Starfleet
+        father: Alexander Marcus
+        mother: June Marcus
+        marital status: Single
+        children: David Marcus (son)
+        occupation: molecular biologist/geneticist
+        prevassign: science officer, USS Eagle (NCC-956)
+        rank: Lieutenant
+        insignia: File:2250s sci officer sleeve.png
+    sections:
+    - Starfleet career
+    - Scientist
+    - The Genesis disaster
+    - Later life
+    - Alternate timeline
+    - Appendices
+    - Connections
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Carol Marcus", revision 800241
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/carol-marcus.wiki

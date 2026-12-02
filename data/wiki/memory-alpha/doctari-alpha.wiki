@@ -1,0 +1,57 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Doctari Alpha", revision 3526218. https://memory-alpha.fandom.com/wiki/Doctari_Alpha?oldid=3526218
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar planet
+| name           = Doctari Alpha
+| orbital        = Doctari Alpha orbit - Vulcan skill dome.jpg
+| ocaption       = Displayed (reversed) on a Vulcan learning sphere
+| surface        = Doctari Alpha surface.jpg
+| scaption       = Human-Vulcan outpost on Doctari Alpha
+| type           = [[Planet]]
+| satellites     = At least one
+| location       = [[Beta Quadrant]]
+| status         = Habitable
+| datestatus     = 3196
+| affiliation    = [[Vulcan]] {{small|([[2236]])}}<br/>Independent {{small|([[3196]])}}
+}}
+
+'''Doctari Alpha''' was an [[inhabited planets|inhabited]] [[planet]] in the [[Beta Quadrant]]. This planet was located in a multiple star system with at least two [[star|sun]]s and had at least one [[natural satellite]]. The planet surface was dark [[red]] in [[color]] (not unlike [[Mars]]). ({{DIS|Perpetual Infinity}})
+
+== History ==
+In the [[23rd century]], this planet was home to the [[Doctari Alpha Research Outpost]], a [[Vulcan]] [[colony]] and [[Human]]-Vulcan [[research facility]].
+
+In [[2236]], the nearby star [[Alpha Lupi]] was scheduled to go [[supernova]]. Three [[day]]s before the event, a [[Klingon]] [[terrorism|terror]] [[raid]] targeted the outpost.
+
+As the attack took place, [[Mike Burnham|Mike]] and [[Gabrielle Burnham]] hid [[Michael Burnham|their daughter]] in a {{dis|cabinet|furniture}}. The Klingons entered the dwelling despite her father's effort to barricade the [[door]], and killed him almost immediately, but fought with her mother before killing her. They then sat down to the [[family]]'s [[table]] and ate their [[dinner]]. ({{DIS|The Vulcan Hello|Lethe|Will You Take My Hand?}})
+
+[[Michael Burnham]] believed that both of her [[parent]]s were killed and that they had only stayed because she had asked them to postpone a [[vacation]] to [[Mars]] to see the supernova. ({{DIS|Will You Take My Hand?}})
+
+However, in reality, the Burnhams were stationed on the planet because they were working on a secret [[Section 31]] [[time travel]] research project named "the [[Daedalus Project]]". The Klingons attacked the station in pursuit of a [[time crystal]] that had been obtained by Operative [[Leland]] on the [[Orion]] [[black market]]. ({{DIS|The Red Angel|Perpetual Infinity}})
+
+[[File:Doctari Alpha surface - Vulcan skill dome.jpg|thumb|left|Visual record of the Doctari Alpha colony]]
+Vulcan [[ambassador]] [[Sarek]] took in Michael Burnham as his [[legal ward]] following the attack. ({{DIS|Lethe}}) Later, during her Vulcan [[school]]ing, a [[skill dome]] elicited an [[emotion]]al response from Burnham by asking questions about the [[raid]] on Doctari Alpha and number of [[survivor]]s, showing images of the attack. ({{DIS|The Vulcan Hello}})
+
+When the [[Venari Ral]] laid [[Omega-47 mine]]s around the core of [[Federation space]] in [[3196]], this planet was on the edge of being within the potential blast radius of one of the mines. ({{SA|300th Night|Rubincon}})
+
+== Stellar cartography ==
+{{Map|Section 31 map|Doctari Alphaon a star chart}}
+In [[2259]], the location of this planet was labeled on a [[stellar cartography]] chart that was seen on the {{USS|Enterprise|NCC-1701}}'s [[ready room]] [[viewscreen]]. This planet's symbol had a {{dis|blue|color}} [[color]], indicating that it was affiliated with the {{Federation}}. ({{SNW|Strange New Worlds|Children of the Comet|Spock Amok}})
+
+Later that year, the location of Doctari Alpha was displayed on a [[star chart]] on a [[PADD]], used to plot a potential course through the [[Chantico Nebula]]. ({{SNW|Under the Cloak of War}})
+
+In the early [[24th century]], the location of Doctari Alpha was labeled on a star chart used during a [[Section 31]] {{dis|Alpha Team|Section 31}} [[briefing]]. ({{film|14}})
+
+The planet's location was labeled in a [[Federation star charts#Commander-in-Chief's office, 2399|Federation star chart]] that was in [[Fleet Admiral]] [[Kirsten Clancy]]'s [[office]] at [[Starfleet Headquarters]] in [[2399]] and on the [[bridge]] of the {{USS|Titan|NCC-80102-A|-A}} in [[2401]]. Doctari Alpha was in or near to neutral space. ({{PIC|Maps and Legends|The Next Generation|Disengage}})
+
+In [[3189]], the location of Doctari Alpha was denoted on a [[holographic]] star chart of the galaxy at [[Federation Headquarters]]. ({{DIS|Die Trying}})
+
+In [[3196]] the location of Doctari Alpha was depicted on star charts and readouts used across several locations on the {{USS|Athena}} to locate, monitor, and respond to the Omega-47 mines laid by the Venari Ral. ({{SA|300th Night|Rubincon}})
+
+{{bginfo|While the outpost was described as a Human-Vulcan science outpost in {{e|The Vulcan Hello}} and {{e|Will You Take My Hand?}}, in {{e|Lethe}} Burnham described it simply as a Vulcan outpost, and a caption in {{e|Perpetual Infinity}} called it a Vulcan colony.}}
+
+[[de:Doctari Alpha]]
+[[fr:Doctari Alpha]]
+[[ru:Доктари Альфа]]
+
+[[Category:Planets]]
+[[Category:Outposts]]

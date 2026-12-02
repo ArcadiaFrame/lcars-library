@@ -1,0 +1,90 @@
+id: source.memory-alpha-sarek
+type: source
+title: 'Memory Alpha: Sarek'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-sarek
+    revision_id: 3513988
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Sarek
+    url: https://memory-alpha.fandom.com/wiki/Sarek
+    revision_id: 3513988
+    retrieved: '2026-12-01'
+    pageid: 278117
+    timestamp: '2026-09-25T13:55:33Z'
+    categories:
+    - Ambassadors
+    - Vulcan government officials
+    - Vulcans
+    redirects_from:
+    - Sarek (alternate timeline)
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2366'
+        species: Vulcan
+        affiliation: United Federation of Planets
+        occupation: ambassador to Earth
+        status: Deceased
+        datestatus: '2368'
+        born: '2165'
+        died: 2368, (aged 203)
+        father: Skon
+        mstatus: Widower/Remarried
+        spouse: Amanda Grayson (deceased); Perrin (widowed)
+        children: Sybok (with Vulcan princess); Spock (with Amanda Grayson); Michael Burnham (foster daughter)
+        relative: Solkar (forefather); Selek, , and Sasak (cousins); Amanda's mother (mother-in-law); Cleveland
+          Booker (adoptive son-in-law); (adoptive grandson)
+        blood type: T-negative
+        actor: Mark Lenard (primary); Jonathan Simpson; James Frain (primary)
+        tab2: '2268'
+        tab3: '2249'
+        tab4: '2237'
+    sections:
+    - Biography
+    - Role in the Federation-Klingon War
+    - Control crisis
+    - Reminiscences by Spock
+    - Coridan involvement and reconciliation
+    - Later career
+    - Later years
+    - Legacy
+    - Alternate timelines and realities
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Identifying actors
+    - Casting and first episodes
+    - Initial film appearances
+    - Depictions in TNG and final film
+    - Interim
+    - Renewal
+    - Wives
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Sarek", revision 3513988
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/sarek.wiki

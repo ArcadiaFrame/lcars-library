@@ -1,0 +1,91 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Sybok", revision 3511177. https://memory-alpha.fandom.com/wiki/Sybok?oldid=3511177
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoiler SNW}}
+{{sidebar individual
+|image         = Sybok.jpg
+|caption       = Sybok in 2287
+|image2        = Sybok, 2259.jpg
+|caption2      = Sybok in 2259
+|species       = [[Vulcan]]
+|affiliation   = ''[[V'tosh ka'tur]]''<br>[[Galactic Army of Light]]
+|status        = [[Deceased]]
+|datestatus    = 2287
+|died          = 2287,<br>{{dis|Sha Ka Ree|planet}}
+|partner       = {{dis|Angel|Captain}}
+|father        = [[Sarek]]
+|mother        = A [[Vulcan 23rd century princess|Vulcan princess]]
+|sibling       = [[Spock]] ([[half-brother]])<br>[[Michael Burnham]] ([[Fosterage|foster]] [[sister]])
+|relative      = [[Skon]] ([[grandfather]])<br>[[Solkar]] ([[great-grandfather]])<br>[[Selek]] ([[cousin]])<br>{{dis|T'Pel|wife of Sasak}} (cousin)<br>[[Sasak]] (cousin)<br>[[Cleveland Booker]] ([[adopt]]ive [[brother-in-law]])<br>{{dis|Leto|33rd century}} (adoptive [[nephew]])
+|actor         = [[Laurence Luckinbill]] (primary)<br>[[Unknown performer]]<br>[[Ethan Peck]] (illusion)
+}}
+
+{{aquote|Share your pain. Share your pain with me &ndash; and gain strength from the sharing.|Sybok|2287|5}}
+
+'''Sybok''' was the [[firstborn]] [[son]] of the [[Vulcan]] [[ambassador]] [[Sarek]] and a [[Vulcan 23rd century princess|Vulcan princess]] during the first half of the [[23rd century]], and was the elder half-brother of [[Starfleet]] [[officer]] [[Spock]]. Sybok was a revolutionary, one of the ''[[V'tosh ka'tur]]'', who sought experience and knowledge that were forbidden by Vulcan beliefs. At one time, when he was confined to a rehabilitation center, he was known by the alias "'''Xaverius'''". ({{SNW|The Serene Squall}})
+
+== Early life ==
+Sybok was born sometime before [[2230]]. ({{film|13}}) Though his father [[Sarek]] was married to [[Amanda Grayson]], a Human [[school]] [[teacher]], he was born [[illegitimate child|out]] of [[wedlock]] to a [[Vulcan 23rd century princess|Vulcan princess]]. After the [[death]] of his mother, Sybok was raised by Sarek as a [[half-brother]] to Spock. As a young student, Sybok was considered to be exceptionally gifted, possessing great intelligence, and it was assumed that he would one day take his place among the great scholars of {{dis|Vulcan|planet}}.
+
+{{bginfo|It was stated in {{TNG|Sarek}} that Sarek's first wife was from Earth, a clear reference to [[Amanda Grayson]]. This indicated that Sarek was never married to Sybok's Vulcan mother (which ''Star Trek V'' never explicitly states). {{SNW|The Serene Squall}} confirms that Sybok was born out of wedlock, though it is unclear if Sarek was married to Amanda Grayson at the time.}}
+
+However, Sybok rejected his logical upbringing and chose to embrace emotion like his ancestors, believing that the key to self-knowledge was emotion, not logic. When Sybok encouraged others to follow him, he was banished, never to return. For this reason, he was considered a ''V'tosh ka'tur'', and eventually, his half-brother was told to avoid Sybok "at all costs." ({{film|5}}; {{SNW|The Serene Squall}})
+
+In [[2259]], he was confined to the [[Ankeshtan K'til]] [[Vulcan]] [[criminal rehabilitation center]], on the [[Omicron Lyrae moons 001|third moon]] of [[Omicron Lyrae]], under the [[alias]] "Xaverius" to protect Ambassador [[Sarek]]'s reputation. Here, agents of the [[El-Keshtanktil]] (including [[T'Pring]], Spock's [[Engagement|betrothed]]) attempted to rehabilitate Sybok and other criminals by showing them the true path of Vulcan logic. Around this time, he was romantically involved with {{dis|Angel|Captain}}, the leader of a band of [[pirate]]s operating outside of [[United Federation of Planets|Federation]] space. Angel sought to free their lover by capturing the {{USS|Enterprise|NCC-1701}} and holding Spock as hostage, using his relationship with T'Pring as leverage. However, this plan ultimately failed thanks to the efforts of Spock and [[Christine Chapel]]. ({{SNW|The Serene Squall}})
+
+As of [[2262]], he remained [[incarceration|incarcerated]]. ({{SNW|Like Chronitons Through the Hourglass}})
+
+== Quest ==
+During his studies, Sybok received visions given to him by an entity whom he believed to be [[God]] himself, and began a journey for a place in [[Vulcan mythology]] known as "[[Sha Ka Ree]]," from where all of existence was said to have originated. In [[2287]], Sybok's visions led him to [[Nimbus III]].
+
+During his travels, Sybok gained allies by asking the people he encountered to "share their pain" with him; he used the [[telepathic]] abilities inherent to his Vulcan heritage to help them relive traumatic experiences in their lives, allowing them to face and subsequently overcome their most deep-seated regrets.
+
+These were very intense, powerful experiences that could sometimes be witnessed and shared by other people (as was the case with {{Captain}} [[James T. Kirk|Kirk]], Spock, and [[Dr.]] [[Leonard McCoy|McCoy]]). The recipients of Sybok's "therapy" were always thankful to be healed of their psychological trauma, and would readily join Sybok's quest out of gratitude toward him. This allowed Sybok to amass a large group of followers who dubbed themselves the [[Galactic Army of Light]], and to easily capture [[Paradise City]].
+
+[[File:Spock and Sybok say farewell.jpg|left|thumb|Sybok bids farewell to his brother]]
+[[File:Sybok death.jpg|thumb|Sybok confronts "God"]]
+In an effort to gain access to a [[starship]], Sybok subsequently kidnapped three [[ambassador]]s to Nimbus III &ndash; [[St. John Talbot]] of the [[Federation]], [[General]] [[Korrd]] of the [[Klingon Empire]], and [[Caithlin Dar]] of the [[Romulan Star Empire]] &ndash; and successfully manipulated them into joining him. This eventually led to a failed rescue attempt by the crew of the {{USS|Enterprise|NCC-1701-A|-A}}, wherein Sybok was reunited with his brother, Spock. Commandeering the ''Enterprise'', Sybok had the crew set a course for the center of the [[Milky Way Galaxy|galaxy]], where he believed Sha Ka Ree existed, beyond the [[Great Barrier]].
+
+Although Kirk insisted that the ''Enterprise'' would be destroyed attempting to penetrate the Barrier, Sybok was eventually vindicated when the ship was able to do so without incident, and discovered a planet on the other side. Traveling to the surface with Kirk, Spock, and McCoy, Sybok was eventually confronted with the fact that the being which had given him his visions was not, in fact, God, but rather {{dis|God|Sha Ka Ree|a malevolent alien entity}} who had been imprisoned within the Great Barrier, and who had manipulated Sybok into providing him with a starship with which he might escape. Realizing that he had made a terrible mistake, Sybok confronted this being, sacrificing his own life to save the crew of the ''Enterprise''. ({{film|5}})
+
+== Illusions ==
+[[File:Sybok (illusion).png|right|thumb|Trelane's illusion of Sybok]]
+An [[illusion]] of Sybok featured in ''[[Days of the Enterprise]]'', a [[soap opera]] scenario conjured by [[Trelane]] for the {{USS|Enterprise|NCC-1701}} in [[2262]]. This version combined elements from Spock's memory with standard soap opera tropes to create a character who was Spock's passionate yet dangerous identical [[twin]].
+
+Within the story, [[La'An Noonien-Singh]] [[kidnap]]ped Sybok out of prison because he was a suitable [[donor]] for Spock, who needed a "[[living heart transplant]]". En route back to the ''Enterprise'', Sybok freed himself and engaged in a romantically charged back-and-forth with Noonien-Singh, before ultimately choosing of his own free will to lay down his life for his estranged brother. Although the [[surgery]] saved Spock, Sybok perished. ({{SNW|Like Chronitons Through the Hourglass}})
+
+== Appendices ==
+=== Appearances ===
+* {{film|5}}
+* {{SNW}}
+** {{e|The Serene Squall}}
+** {{e|Like Chronitons Through the Hourglass}} {{small|(illusion)}}
+
+=== Background information ===
+In ''Star Trek V'', Sybok was played by [[Laurence Luckinbill]]. In {{SNW|The Serene Squall}}, the role of a younger Sybok was played by an [[unknown performer]]. In {{e|Like Chronitons Through the Hourglass}}, the illusory Sybok was played by [[Ethan Peck]].
+
+In the original story outline, Sybok was named "Zar". {{ml|discovereddocuments/095}} The role of Sybok was written for popular actor [[Sean Connery]]; however, this did not come to be. Nevertheless, the {{ste|4|2|288}} asserts that Connery's name in alluded to in the final film, by the mythical name "Sha Ka Ree".
+
+According to the {{ste|c|2|38}} and the {{ste|4|2|349}}, Sybok was born in [[2224]], based on conjecture that [[Spock]] was born in [[2230]]. Sybok is Spock's older half-brother despite the fact that Laurence Luckinbill was more than three years younger than [[Leonard Nimoy]].
+
+In an interview with Screenrant, Luckinbill recalled discussing the role with [[William Shatner]]: "''Hold on very hard to the idea that this is a man who really wanted to change the world that he knew to a better one, to a better world. And I've told the story before, but when Bill [Shatner] said, 'Let's meet to talk about how you see the role,' we were supposed to have dinner, but we ended up at an orange juice bar with [us] standing in the corner. And he said, 'Well, how do you see the part?' and I said, 'Lenin.' And he said, 'John?' And I said, 'No Vladimir Ilyich.' And he said, 'Wait a minute, this isn't a commie movie.' I said, 'No, no, that's not my intention.'''
+
+''My intention is the fact that all of these reformers start with the intention of making things better for people, for Humans, freedom, equality, justice, all those things. But when they reach obstacles, and there are many people who don't want the kind of government that the guy is projecting, then they start to get dictatorial. And that's what happened when Sybok decided the key thing was to steal the Enterprise, which was a criminal act, and he knew that. But if you recall the ending, which I'm very, very fond of, where Leonard and I became brothers, and then I sacrificed myself for the community.''
+
+''And so, I would tell anyone who's got the new Sybok robes to remember, really, that his impulse is good, is really good. He is not a villain. He is someone who has made mistakes. You and I might make those mistakes. And in terms of trying to change your family or hold the community better, or something like that, you might get nuts and say, 'No, you will do it this way.' But the impulse [is] to make things better, and really, at its heart, is let me take your pain away. Let me make life better for you. So, that was what that is. That is my take on it. And I resisted the idea of being the villain. And I told Bill that. I said he's not a villain. He's a heroic guy. And he's just, he's just in the way of the legal stuff, you know. That's what I would say.''"{{El|https://screenrant.com/star-trek-laurence-luckinbill-sybok-advice-strange-new-worlds/}}
+
+There were rumors that Nimoy wanted to play both Spock ''and'' Sybok, but Shatner vetoed it. {{El|https://screenrant.com/star-trek-v-leonard-nimoy-wanted-spock-sybok-roles-rumor/}}
+
+=== Apocrypha ===
+The {{novel}}ization of ''{{dis|Star Trek V: The Final Frontier|novel}}'' and the novel ''{{dis|Sarek|novel}}'' both name Sybok's mother as {{mb|T'Rea}}, a ''[[Kolinahr]]'' adept who had been bonded to Sarek in childhood. She rose to become [[Vulcan master|High Master]], whereupon &ndash; per ''Kolinahr'' tradition, requiring the severing of emotional ties &ndash; her marriage to Sarek was annulled, explaining why Amanda is considered his "first" wife. The novelization goes on to explain that Sybok was banished from Vulcan for violating the mind of a Watcher in the Hall of Ancient Thought in order to locate the receptacle of his mother's ''katra'', and discover the location of Sha Ka Ree.
+
+=== External links ===
+* {{mbeta}}
+* {{wikipedia|List of Star Trek characters (N&ndash;S)#Sybok|Sybok}}
+
+[[bg:Сайбок]]
+[[de:Sybok]]
+[[fr:Sybok]]
+[[it:Sybok]]
+[[ru:Сибок]]
+[[Category:Vulcans]]

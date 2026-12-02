@@ -1,0 +1,144 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Brad Boimler", revision 967435. https://memory-beta.fandom.com/wiki/Brad_Boimler?oldid=967435
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoilers}}{{characterbox
+| type = fed
+| Image = boimsLD3.jpg
+| altimage = brad Boimler.jpg
+| Species = [[Human]]
+| Gender = male
+| Eye Color = black
+| Hair Color = purple {{small|(dyed)}}
+| Born = [[2350s]] [[decade]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| Occupation = [[command division]] [[officer]]
+| PrevAssign = {{uSS|Titan}}
+| Assign = {{uSS|Cerritos}}
+| Rank = [[lieutenant JG]]
+| Insignia = [[file:2380s-UFP-SF-LTJG-Cmd-Collar.png|110px|[[Uniform]] collar [[rank]] [[insignia]] image.]]
+| Icon1 = {{iconUFP}} {{icon|starfleet 2370s insignia.jpg|Starfleet}}
+| Birthplace = [[Modesto]], [[California]], [[Earth]]
+| Sibling(s) = [[William Boimler]] (clone duplicate)
+| Serial number = 656-201-03}}
+'''Bradward''' "'''Brad'''" '''Boimler''' was a [[24th century]] [[Human]] man, an [[officer]] of [[Starfleet]] in the [[2380s]] [[decade]]. ({{e|LD|{{ed|Second Contact}}}})
+
+==Biography==
+His most privately embarrassing moment ever was once calling one of his [[teacher]]s "snookums". ({{g|LD|The Badgey Directive}} mission: "Visionless")
+
+Boimler graduated from [[Starfleet Academy]] in [[2379]] and was assigned to the [[Federation]] [[starship]] {{uSS|Cerritos}} as an [[ensign]] by the [[year]] [[2380]]. 
+
+During a [[zombie|viral outbreak]] [[stardate]] 57436.2, [[Ensign]] Boimler was part of an [[away team]]. Later, he befriended the newly arrived Ensign [[D'Vana Tendi]], and [[Beckett Mariner]] declared herself his [[mentor]]. ({{e|LD|{{ed|Second Contact}}}})
+
+After the ''Cerritos'' was rescued from the [[Pakled]]s, in part because of the {{uSS|Titan}}, Boimler was offered a promotion to the ''Titan''. ({{e|LD|{{ed|No Small Parts}}}})
+
+Brad Boimler's [[serial number]] was 656-201-03. ({{g|LD|The Badgey Directive}} episode: "Pain of Command")
+
+===Later service===
+In [[2411]], Boimler and three other ''Cerritos'' crewmen were available as [[duty officer]]s to [[Khitomer Alliance]] starships. ({{sTO|sub=Season 20: House Divided|Free Lower Decks Duty Officers!}})
+
+{{incomplete}}
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || [[2370s]] || [[cadet]] || [[file:starfleet 2370s insignia.jpg|60px|Assignment [[combadge]] image.]] || [[file:2370s cmd cadet basic.png|110px|[[Uniform]] collar [[rank]] [[insignia]] image.]]
+|-
+| {{uSS|Cerritos}} || junior [[officer]] || [[2379]]-[[2380]] || [[ensign]] || [[file:starfleet badge 1.jpg|60px|Assignment [[combadge]] image.]] || [[file:2380s-UFP-SF-ENS-Cmd-Collar.png|110px|[[Uniform]] collar [[rank]] [[insignia]] image.]]
+|-
+| {{uSS|Titan}} || bridge [[officer]] || [[2380]]-[[2381|81]]||[[lieutenant, junior grade]]||[[file:starfleet 2370s insignia.jpg|60px|Assignment image.]]||[[file:2370s cmd ltjg.png|110px|insignia image.]]
+|-
+| {{uSS|Cerritos}}
+| junior officer
+| [[2381]]
+| ensign || [[file:starfleet badge 1.jpg|60px|Assignment [[combadge]] image.]] || [[file:2380s-UFP-SF-ENS-Cmd-Collar.png|110px|[[Uniform]] collar [[rank]] [[insignia]] image.]]
+|}
+{{personal log|{{PAGENAME}}}}
+
+==Appendices==
+===Connections===
+{{uSS Cerritos personnel}}
+{{uSS Titan personnel}}
+{{starfleet flight controllers (2373-2387)}}
+
+===Appearances and references===
+====Appearances====
+{{Scroll box|
+;[[2380]]:
+:* {{e|LD|{{ed|Second Contact}}}}
+:* {{e|LD|Envoys}}
+:* {{e|LD|Temporal Edict}}
+:* {{e|LD|Moist Vessel}}
+:* {{e|LD|Cupid's Errant Arrow}}
+:* {{e|LD|Terminal Provocations}}
+:* {{e|LD|Much Ado About Boimler}}
+:* {{e|LD|{{ed|Veritas}}}}
+:* {{e|LD|Crisis Point}}
+:* {{e|LD|No Small Parts}}
+;[[2381]]
+:* {{e|LD|Strange Energies}}
+:* {{e|LD|Kayshon, His Eyes Open}}
+:* {{e|LD|We'll Always Have Tom Paris}}
+:* {{e|LD|Mugato, Gumato}}
+:* {{e|LD|An Embarrassment of Dooplers}}
+:* {{e|LD|The Spy Humongous}}
+:* {{e|LD|Where Pleasant Fountains Lie}}
+:* {{e|LD|I, Excretus}}
+:* {{e|LD|wej Duj}}
+:* {{e|LD|First First Contact}}
+:* {{e|LD|Grounded}}
+:* {{e|LD|The Least Dangerous Game}}
+:* {{e|LD|Mining the Mind's Mines}}
+:* {{e|LD|Room for Growth}}
+:* {{e|LD|{{ed|Reflections}}}}
+:* {{e|LD|Hear All, Trust Nothing}}
+:* {{e|LD|A Mathematically Perfect Redemption}}
+:* {{e|LD|Crisis Point 2: Paradoxus}}
+:* {{e|LD|Trusted Sources}}
+:* {{e|LD|The Stars at Night}}
+:* {{e|SNW|Those Old Scientists}}
+:* {{e|LD|Twovix}}
+:* {{e|LD|I Have No Bones Yet I Must Flee}}
+:* {{e|LD|In the Cradle of Vexilon}}
+:* {{e|LD|Something Borrowed, Something Green}}
+:* {{e|LD|Empathological Fallacies}}
+:* {{e|LD|Parth Ferengi's Heart Place}}
+:* {{e|LD|A Few Badgeys More}}
+:* {{e|LD|Caves}}
+:* {{e|LD|The Inner Fight}}
+:* {{e|LD|Old Friends, New Planets}}
+;* {{e|LD|Dos Cerritos}}
+;[[2382]]
+:* {{e|LD|Shades of Green}}
+:* {{e|LD|The Best Exotic Nanite Hotel}}
+:* {{e|LD|A Farewell To Farms}}
+:* {{e|LD|Starbase 80?!}}
+:* {{e|LD|Of Gods and Angles}}
+:* {{e|LD|Fully Dilated}}
+:* {{e|LD|Upper Decks}}
+:* {{e|LD|Fissure Quest}}
+:* {{e|LD|The New Next Generation}}
+;[[2411]]
+:* {{sTO|sub=House Divided|Free Lower Decks Duty Officers!}}}}
+
+===External links===
+* {{memoryalpha|Bradward Boimler}}
+* {{stowiki|Brad_Boimler|Brad Boimler}}
+
+{{DEFAULTSORT:Boimler, Bradward}}
+[[category:humans]]
+[[category:humans (24th century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet ensigns]]
+[[category:starfleet lieutenants]]
+[[category:starfleet command personnel]]
+[[category:starfleet command officers]]
+[[category:starfleet technicians]]
+[[category:uSS Cerritos personnel]]
+[[category:uSS Titan personnel]]
+[[category:24th century births]]
+[[category:time travellers]]
+[[Category:Grand Eternal Matrix of Lore personnel]]
+[[Category:LSS Cerritos personnel]]

@@ -1,0 +1,90 @@
+id: source.memory-alpha-malcolm-reed
+type: source
+title: 'Memory Alpha: Malcolm Reed'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-malcolm-reed
+    revision_id: 3514888
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Malcolm Reed
+    url: https://memory-alpha.fandom.com/wiki/Malcolm_Reed
+    revision_id: 3514888
+    retrieved: '2026-12-01'
+    pageid: 58337
+    timestamp: '2026-09-27T02:24:20Z'
+    categories:
+    - Enterprise (NX-01) personnel
+    - Humans
+    - Section 31 personnel
+    - Starfleet operations personnel
+    redirects_from:
+    - Malcolm Reed (hologram)
+    - Stinky
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2161'
+        species: Human
+        affiliation: United Earth Starfleet; Section 31
+        rank: Lieutenant
+        occupation: Tactical officer
+        serial number: 4767M6701DK1
+        status: Active
+        datestatus: '2161'
+        born: September 2
+        father: Stuart Reed
+        mother: Mary Reed
+        sibling: Madeline Reed (sister)
+        relative: Archie (uncle); Two spinster aunts (one possibly named )
+        actor: Dominic Keating
+        tab2: '2154'
+        tab3: '2151'
+    sections:
+    - Early life and family
+    - Starfleet career
+    - Enterprise
+    - The first year 2151-2152
+    - The second year 2152-2153
+    - 'The third year 2153-2154 : the Xindi mission'
+    - The fourth year 2154-2155
+    - Later years
+    - Legacy
+    - Personal interests
+    - Technical advances
+    - Personal relationships
+    - Friends
+    - Charles "Trip" Tucker
+    - Romance
+    - Alternate timeline
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Reception
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Malcolm Reed", revision 3514888
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/malcolm-reed.wiki

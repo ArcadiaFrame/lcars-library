@@ -1,0 +1,110 @@
+id: source.memory-beta-charles-tucker-iii
+type: source
+title: 'Memory Beta: Charles Tucker III'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-charles-tucker-iii
+    revision_id: 956634
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Charles Tucker III
+    url: https://memory-beta.fandom.com/wiki/Charles_Tucker_III
+    revision_id: 956634
+    retrieved: '2026-12-01'
+    pageid: 3024
+    timestamp: '2026-01-25T17:47:22Z'
+    categories:
+    - 2121 births
+    - 23rd century deaths
+    - Columbia (NX-02) personnel
+    - Earth Starfleet personnel
+    - Enterprise (NX-01) personnel
+    - Humans
+    - Humans (22nd century)
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Section 31 associates
+    - Starfleet chief engineers
+    - Starfleet commanders
+    - Starfleet engineers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (22nd century)
+    - Time travellers
+    - USS Pioneer (NCC-63) personnel
+    - V'Shar personnel
+    redirects_from:
+    - Charles Tucker
+    - Trip
+    - Trip Tucker
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        character name: Charles Tucker III
+        name: Charles Anthony "Trip" Tucker III
+        alias: Cunaehr it'Ra'tleihfi tr'Mandak; Sodok; Albert Sims; Philip Collier; Michael Kenmore
+        species: Human
+        gender: male
+        birthplace: Panama City, Florida, Earth
+        born: '2121'
+        temporal displacement: 2158-2160
+        died: officially recorded as 2161, still alive as of 2238
+        affiliation: United Earth; United Earth Starfleet; Section 31; Federation; Starfleet
+        icon1: 45px|UFP emblem image.
+        father: Charles Tucker II
+        mother: Elaine Tucker
+        sibling(s): Elizabeth Tucker (sister) (deceased); Albert Tucker (brother)
+        marital status: Married
+        spouse(s): T'Pol
+        children: Elizabeth T'Les Tucker (deceased), , Lorian
+        other relatives: Charles Tucker I (paternal grandfather); Owen Salazar-Tucker (nephew)
+        occupation: engineer, Section 31 operative, gardener
+        prevassign: chief engineer/second officer
+        finalassign: chief engineer, USS Pioneer
+        rank: commander (inactive)
+        insignia: 50px|Assignment patch image. Uniform rank insignia.
+        homeworld: Earth
+    sections:
+    - History
+    - Early life
+    - Early career
+    - Enterprise
+    - '"Death" and Subsequent Activity'
+    - In service to the Federation
+    - Later life
+    - Legacy
+    - Appendices
+    - Connections
+    - Appearances
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Charles Tucker III", revision 956634
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/charles-tucker-iii.wiki

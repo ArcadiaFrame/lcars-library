@@ -1,0 +1,109 @@
+id: source.memory-beta-constitution-class
+type: source
+title: 'Memory Beta: Constitution class'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-constitution-class
+    revision_id: 983675
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Constitution class
+    url: https://memory-beta.fandom.com/wiki/Constitution_class
+    revision_id: 983675
+    retrieved: '2026-12-01'
+    pageid: 39804
+    timestamp: '2026-11-29T00:56:36Z'
+    categories:
+    - 23rd century Federation starship classes
+    - Constitution class starships
+    - Federation cruiser classes
+    - Federation heavy cruiser classes
+    - Federation starship classes
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Mirror universe starship classes
+    - Terran Empire starship classes
+    redirects_from:
+    - Constitution Class
+    infobox:
+      template: starship class
+      fields:
+        type: heavy cruiser., light cruiser., Explorer.
+        class name: Constitution-class
+        affiliation: Federation, Starfleet; Khitomer Alliance; Imperial (mirror universe)
+        icon1: ''
+        service period: 2245.-2410s; 3060s-3190s ().; 2155.-2293 (mirror universe)
+        length: 288.6 meters
+        width: 127.1 meters
+        height: 72.6 meters
+        mass: 190,000 metric tons
+        decks: '23'
+        crew: 435 (crew) ; 235 (passengers) ; 3500 (evacuation limit)
+        maxspeed: Warp 8 (old scale) for 12 hours
+        cruspeed: Warp 6 (old scale)
+        armaments: 7 dual emitter phaser banks, 2 photon torpedo launchers
+        defences: Deflector shields
+        auxiliary craft: 5-7 shuttlecraft
+    sections:
+    - History
+    - Development
+    - Refit
+    - Later service
+    - Specification
+    - Internal layout
+    - Subclasses
+    - Tactical summary
+    - Known vessels
+    - Various Constitution configuration
+    - Constitution (mk I)
+    - Pergamum Nebula-optimized model
+    - Bonhomme Richard (Constitution mk II)
+    - Achernar (Constitution mk III)
+    - Tikopai (Constitution mk IV)
+    - Various Enterprise (Constitution II) configuration
+    - Enterprise (mk I Constitution II)
+    - Enterprise (mk II Constitution II)
+    - Enterprise (mk III Constitution II)
+    - Mirror universe
+    - Appendices
+    - Connections
+    - Appearances
+    - References and notes
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Constitution class", revision 983675
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/constitution-class.wiki

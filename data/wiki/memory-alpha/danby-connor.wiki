@@ -1,0 +1,49 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Danby Connor", revision 3442921. https://memory-alpha.fandom.com/wiki/Danby_Connor?oldid=3442921
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{sidebar individual
+|image         = Danby Connor.jpg
+|caption       = Danby Connor (2256)
+|species       = [[Human]]
+|affiliation   = [[Federation]] [[Starfleet]]
+|rank          = [[Ensign]]
+|occupation    = [[Ops officer]], {{USS|Shenzhou}}
+|status        = [[Deceased]] ([[KIA]])
+|died          = [[May|May 11]], [[2256]],<br>{{USS|Shenzhou}}
+|datestatus    = 2256
+|actor         = [[Sam Vartholomeos]]
+}}
+
+{{mirror disambiguation}}
+{{Aquote|Why are we [[Battle of the Binary Stars|fighting]]? We're [[Starfleet]]. We're [[explorer]]s, not [[soldier]]s.|Danby Connor|2256|Battle at the Binary Stars}}
+__NOTOC__
+[[Ensign]] '''Danby Connor''' was a [[male]] [[Human]] [[Starfleet]] [[officer]] who lived during the mid-[[23rd century]]. He served aboard the {{USS|Shenzhou}} under [[Captain]] [[Philippa Georgiou]] as the ship's [[ops officer]] in [[2256]]. ({{DIS|The Vulcan Hello}})
+
+During the initial phase of the [[Battle of the Binary Stars]], Connor was injured when his console exploded. At first, Connor told Georgiou that he could make it to [[sickbay]], then left the bridge. He quickly became confused and disoriented due to his injuries, and wandered the ship in a daze, eventually finding himself in the ship's [[brig]], where [[Commander]] [[Michael Burnham]] had earlier been restricted. After expressing confusion to Burnham that she wasn't on the bridge for the battle and that [[Starfleet]] was at war despite being an exploratory organization, Connor was killed by [[explosive decompression]] when a hit from a [[Klingon]] ship [[hull breach|breached]] the ''Shenzhou''{{'}}s hull, exposing the brig to [[space]]. ({{DIS|Battle at the Binary Stars}})
+
+Following the {{USS|Discovery}}'s visit to the [[mirror universe]], and after Burnham had uncomfortably observed {{mu|Danby Connor|Connor's mirror counterpart}}, {{mu|Gabriel Lorca}} questioned if she knew him, and she explained that "''He was my Ops officer on the ''Shenzhou''. I watched him die at the Battle of the Binary Stars. I knew we'd encounter familiar faces. But is this what it's gonna be like here?''" ({{DIS|Despite Yourself}})
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+*{{DIS}}
+**{{e|The Vulcan Hello}}
+**{{e|Battle at the Binary Stars}}
+**{{e|Despite Yourself}} {{small|(flashback)}}
+</div>
+
+=== Background information ===
+Connor was portrayed by [[Sam Vartholomeos]]. He remarked, "''I always thought of him as an ambitious, career-driven ensign who just wanted to move up and learn.''" When he later arrived to portray the mirror-universe version of the character, Vartholomeos was under the assumption that he would be asked to reprise the prime-timeline Connor, even when he saw black everywhere in the wardrobe department while [[Gersha Phillips]] was accompanying him there. "''I'm like, 'Are they mourning Connor, still?{{'}}''" he reflected, "''because I was.''" It was only then that Phillips clarified the situation for the actor. Nonetheless, he used the ensign version of the character as a basis for his portrayal of the Mirror Connor. ({{AT|Despite Yourself}})
+
+=== External links ===
+* {{Mbeta}}
+
+{{DEFAULTSORT|Connor, Danby}}
+
+[[cs:Danby Connor]]
+[[de:Danby Connor]]
+[[fr:Danby Connor]]
+
+[[Category:Humans]]
+[[Category:Starfleet operations personnel]]
+[[Category:USS Shenzhou personnel]]

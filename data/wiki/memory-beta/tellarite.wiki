@@ -1,0 +1,212 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Tellarite", revision 896482. https://memory-beta.fandom.com/wiki/Tellarite?oldid=896482
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{species
+| type = fed
+| Species Name = Tellarite
+| Image = tellarite-st4srcbk.jpg
+| Caption = A Tellarite man.
+| Planet = [[Tellar]]
+| Affiliation = [[United Planets of Tellar]]<br>[[United Federation of Planets]]
+| Warp capable = Yes
+| Borg =
+| Classification = [[porcine]] [[humanoid]]
+| Environmental = [[class M planet]] conditions
+| Lifespan = Approximately 90 [[year]]s
+| Sexes = Male<br>Female
+| Telepathy =
+| Blood =
+| Distinctive Features = porcine features
+| Racial =
+| altimage = Tellarite woman.jpg
+| altcaption = A Tellarite woman.
+| Icon1 = {{icon|Tellarite insignia.jpg}} {{iconUFP}}
+}}
+The '''Tellarites''' were a sturdy [[humanoid]] species from the planet [[Tellar]] (or "Tellar Prime" or as they call it "[[Miracht]]"), and one of the founding races of the [[United Federation of Planets]]. They were distinguished by their porcine features and engineering aptitude. ({{e|ENT|Zero Hour}}; {{r|ST|The Worlds of the Federation}})
+
+==Biology==
+Tellarites were a porcine species whose facial features are somewhat [[pig]]-like. They had black pupils set in deep eye sockets and large snouts. Their skin was pinkish-brown and coarse, and normally heavily covered with hair. Tellarite blood is purple. ({{n|ST|Avenger}})
+
+They had average heights of: 1.8 meters (male) 2.2 meters (female) and a life expectancy of 87 years (male) 93 years (female). 
+
+[[File:homo cygni physiology.jpg|thumb|Tellarite internal physiology.]]
+Tellarite legs ended in two-toed feet with hooves, and their femur was notable for its missing the third tochanter, and that their fibula was vestigial. Their digestive system was designed for plants, and as such they had two stomachs which utilized [[bacteria]] to break down the food before entering their single intestine. Despite this, [[canine]]s were a delicacy on Tellar Prime.
+
+The Tellarite sense of smell and hearing was advanced for a humanoid, while their eyesight was sub par. ({{r|ST|Star Fleet Medical Reference Manual}}) Their poor vision was due to evolving on a world with soft, seasonless [[fog|mists]]. ({{n|TOS|{{nd|Prime Directive}}}})
+
+Tellarites were almost always born in groups of six, as they approach [[puberty]] they developed a bristly yellow mane of hair. They reach adulthood by the age of twelve Earth years. Virtually all are ambidextrous. ({{r|ST|The Worlds of the Federation}}; {{n|DS9|Devil in the Sky}})
+
+==Culture==
+Tellarites were well known for their engineering skills with their talent being renowned throughout the Federation. The basis for this trait was due to the necessity that their ancestors had in finding sources of fresh water and thus involved the use of deep drilling. This allowed them to construct large scale irrigation projects that increased the amount of agricultural land available to them which further allowed for the construction of massive hydroponic farms in order to support their large settlements. These traits made them skilled miners and builders with them being able to find not only industrial minerals but even precious metals in locations that other engineers were incapable of conceiving. ({{rpg|Decipher RPG|Worlds}})
+
+Their argumentative skills even encompassed their politics and surprisingly provided for a peaceful government. The planetary ruling body consisted of a congress of delegates which represented the various traditionally based nation states. There was no executive branch within the Tellarite government which meant that all important matters were resolved by simple majority vote amongst the delegates. However, such votes often involved extensive debates even before the process began which consisted of loud, though never violent, arguments. Once the matter was settled, the arguments were quickly forgotten and business continued within the government. ({{rpg|Decipher RPG|Worlds}})
+
+Tellarites, like many other species, had multiple layers of formality and politeness to their speech, but ironically enough, the "[[Civil Conversation]]" that is used to greet translates to an escalation of insults between the involved parties. ({{n|TOS|{{nd|Prime Directive}}}}, {{n|ST|sub={{st|Myriad Universes}}|The Tears of Eridanus}}, {{e|ENT|Babel One}})
+
+In terms of religion, the wolf-like [[Krognik demon]] was the equivalent of the [[Devil]]. ({{g|TOS|25th Anniversary}})
+
+A notable sacred text was also seen in the [[Scroll of Eternal Feasting]]. ({{n|DS9|Devil in the Sky}}) 
+
+Tellarite priests, or ''[[throg]]'', were referred to as "sin eaters". ({{n|VAN|{{nd|Harbinger}}}})
+
+===Food and drink===
+*[[Tellarite linguine]]
+*[[volcanic spew]]
+
+==History==
+The Tellarites were a very technically apt people, almost a race of engineers. The basis for this trait came due to the difficulty the species had in finding sources of fresh water and thus forced them to develop the necessary skill as engineers where they began deep mining of the surface of their planet in order to find water. This later allowed for the development of irrigation and later hydroponic farms to support their population as well as their large cities. ({{rpg|Decipher RPG|Worlds}}) And, as engineers, they like to put a process on everything, and make everything as efficient as possible. Several centuries before the [[24th century]] many Tellarites went to the process, separately, of streamlining language, trying to find the most efficient way of communication. This then led to engineering a process figuring out the best way to think. 
+
+In short time many of the separate nations declared that they had figured out the best way to speak and think, and that everyone should conform to their standard. The world was then quickly engrossed in the [[Voice Wars]], as each nation tried to get everyone else to conform to their standard. The Wars were ended, however, from the inside out. Various groups of people within the warring nations saw the devastation the Voice Wars were creating, and thought "Well, this surely can't be the most streamlined way of thinking, it's leading to genocide!" They reasoned that diversity was, in fact, the most efficient process, and any one mode of thinking would lead to stagnation; machines need parts that do different things. Resistance against the Voice Wars grew, until those who tried to force their methods on others were either gone, or realized just how foolish they were. ({{rpg|Last Unicorn RPG|{{a|The Price of Freedom (RPG)|The Price of Freedom}}}})
+
+The Voice Wars resulted in the formation of a new ethic; Tellarites became profoundly argumentative. They valued other ideas and other points of view, and love argument and discussion so much that they would often take the devil's advocate position even when they believe in what they are arguing against. They believed that without ample discussion, voices may be quieted, and that must not be allowed to happen again. Debate became the primary form of entertainment on Tellar. ({{rpg|Last Unicorn RPG|{{a|The Price of Freedom (RPG)|The Price of Freedom}}}}; {{r|ST|The Worlds of the Federation}})
+
+The species developed space travel in a relatively early period in their history and by the [[20th century]] they were using [[impulse]] drives to explore their home system of Pangeos. It was in [[1967]] that [[Garas]] developed the first working [[warp drive]] engine prototype which catapulted his people into an interstellar power. From that moment on, the Tellarites kept a distinctive edge in creating the best propulsion technology which they held with pride. As they began to travel through space, they began to make contact with a number of other space faring species. ({{rpg|Decipher RPG|Worlds}})
+
+: ''This source from [[Decipher]]'s "Worlds" sourcebook contradicts [[ENT]] "Carbon Creek" as that episode indicated that a Tellarite warp ship was present in the [[1950s]].''
+
+During diplomatic contact with the [[Andorian]]s, the inhabitants of the planet [[Andoria]] decided to showcase the [[ColAndor Scrolls]] - these documents served as an inspiration on how their race had formed a government in the hopes that it would likewise envoke such a reaction amongst the Tellarites. However, [[High Councillor to the First Seat of Tellar|High Councillor]] [[Ger]] removed the five scrolls from the Andorian delegates and kept them on Tellar, a move which became a source of conflict between the Andorians and the Tellarites. This incident almost led to a war but a truce was maintained which led to the colAndor Scrolls remaining on Tellar. ({{n|TNG|sub={{st|Gateways}}|Doors Into Chaos}})
+
+In [[reference stardate]] 0/3008.03, first contact was made between the Tellarites and [[Rigellian (furred)|Rigellian]] traders. Through them, the Tellarites later learned of the great wealth of the [[Orion Colonies]], in stardate 0/3109. ({{rpg|FASA RPG|The Federation}})
+
+==Technology==
+During the [[22nd century]], Tellarites armed their torpedo warheads with [[sirillium]]. ({{n|ST|sub={{st|Destiny}}|Gods of Night}})
+
+Tellarites (just as [[Cardassian]]s) have been [[warp drive]]-capable since at least the [[1950s]].
+({{e|ENT|{{ed|Carbon Creek}}}}; {{r|ST|Star Charts}})
+
+==Insignia==
+<gallery>
+United Planets of 61 Cygni.jpg|[[United Planets of 61 Cygni]] insignia. ({{r|TOS|Star Fleet Technical Manual}}; {{m|TOS|The Wrath of Khan}})
+File:Tellarite insignia.jpg|Tellarite insignia. ({{rpg|Decipher RPG|Starfleet Operations Manual}}; {{e|PRD|Masquerade}})
+File:Tellarite flag.jpg|Tellarite flag. ({{e|DSC|Will You Take My Hand?}}; {{e|PIC|The Star Gazer}})
+Tellarites.png|Tellarite flag insignia ({{c|TOS|sub=Year Five|{{a|Year Five, Issue 24|Issue 24}}}}) 
+Tellarite combadge.png|Tellarite insignia combadge. ({{STO}})
+</gallery>
+
+==Tellarites==
+{{categoried|Tellarites}}
+<div style="-moz-column-count:3; column-count:3;">
+* [[Agram]]
+* [[Rif jav Balkar]]
+* [[Sagar bav Balkar]]
+* [[Barc]]
+* [[Dvoriv B'bargalah]]
+* [[Bolek]]
+* [[Bur'Gun]]
+* [[Candar]]
+* [[Glal blasch Cheg]]
+* [[Colv]]
+* [[Croth]]
+* [[Rugast Dagran]]
+* [[Garggash Dlumppheg]]
+* [[Dorkin]]
+* [[Dronn]]
+* [[Evesh]]
+* [[Freara]]
+* [[Fronch]]
+* [[F'xaq]]
+* [[Gaavrin]]
+* [[Gallar]]
+* [[Gann]]
+* [[Gartiv]]
+* [[Gav]]
+* [[Gavar]]
+* [[Gavron (Tellarite)]]
+* [[Varech jav Gek]]
+* [[Gerva]]
+* [[Gett'Ipher]]
+* [[Brek chim Glamok]]
+* [[Bera chim Gleer]]
+* [[Glev]]
+* [[Glissa]]
+* [[Thur chim Gliv]]
+* [[Glorak]]
+* [[Efrak chim Gorsach]]
+* [[Jarv Gouthar]]
+* [[Jankom Pog]]
+* [[Gral (mirror)]]
+* [[Emrik glasch Gral]]
+* [[Gora bim Gral]]
+* [[Gralless]]
+* [[Greshlahrigm]]
+* [[Grev]]
+* [[Brother Grishnash]]
+* [[Pral glasch Haaj]]
+* [[Tor glasch Hok]]
+* [[Khund (Tellarite)]]
+* [[Loak]]
+* [[Nem chim Loak]]
+* [[Chab jav Lorg]]
+* [[Gom glasch Moar]]
+* [[Bersh glov Mog]]
+* [[Muso]]
+* [[Noum]]
+* [[Gaff chim Nak]]
+* [[Sem glasch Pak]]
+* [[Prev]]
+* [[Ragaav]]
+* [[Win lorin Ren]]
+* [[Runkaar]]
+* [[E. Santara]]
+* [[Raela hr'Sassish]]
+* [[Shav]]
+* [[Skalaar]]
+* [[Teg]]
+* [[Mor glasch Tev]]
+* [[Thantora]]
+* [[Thantos]]
+* [[Theloss]]
+* [[Tregaar]]
+* [[Tuuk]]
+* [[Kav glasch Vokrak]]
+* [[Molan lek Xav]]
+* [[Haros glasch Yov]]
+* [[Zarv]]
+* [[Zeblon]]
+* [[Zhag]]
+</div>
+
+==Notes==
+
+:''the novellization of the [[Star Trek: The Animated Series]] episode [[The Time Trap]] names the Tellarites "Tallerines" instead.Other Alien species names, such as the [[Gorn]] ("Gorin"), [[Kzinti]] ("Berikazin") and [[Andorian]]s ("Edoan") names were altered as well for reasons unknown.''
+
+===See also===
+* [[unnamed Tellarites]]
+==Appendices==
+===Appearances and references===
+====Appearances====
+*{{e|TOS|Journey to Babel}}
+*{{n|DS9|{{nd|The Siege}}}}
+*{{n|DS9|Devil in the Sky}}
+*{{n|DS9|Wrath of the Prophets}}
+*{{n|DS9|Trial by Error}}
+*{{n|DS9|{{nd|Twilight}}}}
+*{{n|DS9|Lesser Evil}}
+*{{n|DS9|Fearful Symmetry}}
+*{{n|DS9|Sacraments of Fire}}
+*{{n|DS9|Ascendance}}
+*{{n|DS9|The Long Mirage}}
+*{{n|DS9|sub={{st|Day of Honor}}|{{nd1|Honor Bound|DS9 novel}}}}
+*{{e|ENT|{{ed|Bounty}}}}
+*{{e|ENT|{{ed|Borderland}}}}
+*{{e|ENT|Babel One}}
+*{{e|ENT|United}}
+*{{e|ENT|In a Mirror, Darkly}}
+*{{e|ENT|Demons}}
+*{{e|ENT|Terra Prime}}
+* {{n|PIC|{{nd|Firewall}}}}
+====References====
+*{{e|DS9|The Way of the Warrior}}
+*{{e|DS9|Apocalypse Rising}}
+*{{e|DS9|In the Cards}}
+*{{e|DS9|{{ed|Call to Arms}}}}
+*{{n|DS9|Inferno}}
+
+==External link==
+* {{memoryalpha}}
+[[category:Humanoid species]]
+[[category:Races and cultures]]
+[[category:Alpha Quadrant races and cultures]]
+[[category:Federation races and cultures]]
+[[Category:Mammalian races and cultures]]

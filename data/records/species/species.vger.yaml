@@ -1,0 +1,60 @@
+id: species.vger
+type: species
+title: V'ger
+aliases:
+- V'Ger
+- Vejur
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-vger
+    revision_id: 3480181
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Artificial lifeform (until the 2270s); Non-corporeal lifeform (after the 2270s)
+  homeworld: planet.earth
+facts:
+- id: ma-planet
+  claim: The V'ger homeworld is Earth.
+  tags:
+    sources:
+    - source: source.memory-alpha-vger
+      revision_id: 3480181
+      section: infobox
+- id: mb-class
+  claim: V'Ger is living machine., evolved probe..
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-vger
+      revision_id: 942413
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-launched
+  claim: V'Ger was launched 1999 ()..
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-vger
+      revision_id: 942413
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-status
+  claim: 'V''Ger: active (2411)..'
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-vger
+      revision_id: 942413
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-vger, import.memory-beta-vger (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

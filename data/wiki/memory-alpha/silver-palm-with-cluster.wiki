@@ -1,0 +1,20 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Silver Palm with Cluster", revision 3499449. https://memory-alpha.fandom.com/wiki/Silver_Palm_with_Cluster?oldid=3499449
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler|SNW}}
+[[File:Rose Harper personnel file.png|thumb|The award noted on Rose Harper's file]]
+The '''Silver Palm with Cluster''' was a [[medal]] for [[valor]] presented to deserving [[Starfleet]] personnel in the [[23rd century]]. 
+
+Sometime during his service in Starfleet, [[Christopher Pike]] was awarded this medal. This medal, along with other awards, was listed in the [[commendation]]s section of Pike's [[personnel file]]. ({{DIS|Brother}})
+
+During her service career, sometime before [[2253]], [[Rose Harper]] earned this award. ({{SNW|The Griffin Incident}})
+
+This medal was mentioned in the personnel file of [[Una Chin-Riley]]; she earned her award while serving aboard the {{USS|Enterprise|NCC-1701}}. ({{SNW|Ad Astra per Aspera}})
+
+[[Captain]] [[James T. Kirk]] received the Silver Palm with Cluster prior to his [[court martial]] in [[2267]]. ({{TOS|Court Martial}}; {{PIC|The Bounty}})
+
+== External link ==
+* {{mbeta}}
+
+[[ja:宇宙艦隊銀勲章]]
+[[Category:Awards]]

@@ -1,0 +1,23 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Starfleet Citation for Conspicuous Gallantry", revision 3499448. https://memory-alpha.fandom.com/wiki/Starfleet_Citation_for_Conspicuous_Gallantry?oldid=3499448
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler|SNW}}
+[[File:Riker personnel file 1 remastered.jpg|thumb|Citation for Conspicuous Gallandry in Riker's service record]]
+The '''Starfleet Citation for Conspicuous Gallantry''' was an [[award]] declaring an act of particular heroism by a member of [[Starfleet]]. 
+
+During her service career, sometime before [[2253]], [[Rose Harper]] earned this award. ({{SNW|The Griffin Incident}})
+
+During her time on the {{USS|Enterprise|NCC-1701}}, [[Una Chin-Riley]] was awarded this award. It, along with other awards, was listed in her [[personnel file]], in the section "USS ''Enterprise'' &ndash; NCC-1701 Medals and Decorations". ({{SNW|Ad Astra per Aspera}})
+
+[[Captain]] [[James T. Kirk]] received this citation prior to his [[court martial]] in [[2267]]. ({{TOS|Court Martial}})
+
+=== Holodeck Simulation &ndash; Captain Riker ===
+In [[2367]], while exploring a cavern on [[Alpha Onias III]], [[Commander]] [[William T. Riker]] was rendered unconscious by [[gas]]es. While unconscious, [[neural scanner]]s scanned his [[brain]] and used elements of Riker's reality to constructed a [[simulation]] with those elements interspersed throughout, so that it felt real to him. What Riker wanted, the scanners made possible.
+
+In one of these simulations, on [[stardate]] 51692, at the conclusion of the [[Praetor Campaign]], [[Captain]] Riker of the {{USS|Titan|NCC-80102}} was awarded the Citation of Conspicuous Gallantry. In the campaign, the ''Titan'' detected and prevented a [[Romulan]] preemptive strike into the [[Gamma Hydra sector]] by the [[Romulan]]s. In [[2383]], this award was mentioned in Riker's [[personnel file|service record]] that was on display in his [[quarters]] on the ''Enterprise''-D. ({{TNG|Future Imperfect}}, ''[[okudagram]]'')
+
+{{bginfo|For the remastered episode of "Future Imperfect", the original text of Riker's service record was replaced.|The award was misspelled as '''Citation of Conspicuous Gallandry''' in the remastered text.}}
+
+== External link == 
+* {{Mbeta}}
+[[Category:Awards]]

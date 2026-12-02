@@ -1,0 +1,95 @@
+id: source.memory-beta-section-31
+type: source
+title: 'Memory Beta: Section 31'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-section-31
+    revision_id: 981034
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Section 31
+    url: https://memory-beta.fandom.com/wiki/Section_31
+    revision_id: 981034
+    retrieved: '2026-12-01'
+    pageid: 3931
+    timestamp: '2026-10-29T05:28:21Z'
+    categories:
+    - Conspiracies and cabals
+    - Federation agencies
+    - Intelligence agencies
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta featured articles
+    - Section 31
+    - Starfleet
+    - United Earth agencies
+    redirects_from:
+    - Section 31 (alternate reality)
+    infobox:
+      template: armed force
+      fields:
+        type: fed
+        allegiance: Starfleet / United Federation of Planets
+        service type: covert operations
+        active: from 2151
+        headquarters: Federation Embassy on Qo'noS, Io station (Kelvin timeline)
+        primary missions: sabotage, intelligence gathering, coup d'états
+        flagship: USS Vengeance (Kelvin timeline) (Kelvin timeline)
+    sections:
+    - History and specifics
+    - Aliases
+    - Organization
+    - History
+    - Origins
+    - 22nd century
+    - 23rd century
+    - Daedalus Project
+    - Control malfunction
+    - The Omega Molecule and the Lantaru Disaster
+    - Kelvin timeline
+    - The Khitomer Conflict
+    - The 24th century
+    - The Tzenkethi
+    - Chiaros IV
+    - USS Voyager
+    - Julian Bashir
+    - The Son'a
+    - 25th century
+    - First Splinter timeline
+    - Sindorin
+    - Min Zife and Tezwa
+    - Known agents
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Section 31", revision 981034
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/section-31.wiki

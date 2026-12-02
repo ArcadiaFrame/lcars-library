@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/wiki-import.schema.json",
+  "title": "Wiki import (candidate facts)",
+  "description": "Step 1 of the adjudication queue (spec 02). One file per imported wiki page and revision: what the importer read, mapped onto our fields as candidate facts with default status, waiting to be merged into the target record. Never edited by hand except 'state' and 'review_notes'.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "wiki-import"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^import\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "site": {
+          "enum": [
+            "memory-alpha",
+            "memory-beta"
+          ]
+        },
+        "page": {
+          "type": "string"
+        },
+        "revision_id": {
+          "type": "integer"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^source\\.[a-z0-9][a-z0-9-]*$"
+        },
+        "target": {
+          "$ref": "../common/id.schema.json",
+          "description": "Existing record this page describes, if matched."
+        },
+        "proposed_type": {
+          "type": "string",
+          "description": "Record type the page would become if there is no target yet."
+        },
+        "proposed_id": {
+          "$ref": "../common/id.schema.json"
+        },
+        "match": {
+          "enum": [
+            "source-link",
+            "wiki-title",
+            "title",
+            "alias",
+            "none"
+          ],
+          "description": "How the target was found."
+        },
+        "state": {
+          "enum": [
+            "pending",
+            "merged",
+            "partly-merged",
+            "rejected",
+            "superseded"
+          ]
+        },
+        "era": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "integer"
+            },
+            "to": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false,
+          "description": "In-universe years the page covers, from its infobox and year categories. [Guess] heuristic, used for scope."
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Proposed category.* ids (mapped from wiki categories)."
+        },
+        "candidate_facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "field": {
+                "type": "string",
+                "pattern": "^(/[^/]*)+$"
+              },
+              "value": {},
+              "from": {
+                "type": "string",
+                "description": "Where on the page: 'infobox:born', 'category:2265 deaths', 'section:Final mission'."
+              },
+              "raw": {
+                "type": "string",
+                "maxLength": 300,
+                "description": "The wiki's own short field value, for checking the mapping."
+              },
+              "tags": {
+                "$ref": "../common/tags.schema.json#/$defs/partial"
+              }
+            },
+            "required": [
+              "id",
+              "claim",
+              "from"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "candidate_relations": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/relation.schema.json"
+          }
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "resolved": {
+              "type": "array",
+              "items": {
+                "$ref": "../common/id.schema.json"
+              },
+              "description": "Outgoing wiki links that match a record."
+            },
+            "unresolved": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Outgoing wiki links with no record yet: the next import candidates."
+            }
+          },
+          "additionalProperties": false
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "field": {
+                "type": "string"
+              },
+              "ours": {},
+              "theirs": {},
+              "existing_fact": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "field",
+              "note"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Where a candidate disagrees with what the target already says. Step 2 of the queue."
+        },
+        "review_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "site",
+        "page",
+        "revision_id",
+        "source",
+        "state"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

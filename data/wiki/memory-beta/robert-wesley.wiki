@@ -1,0 +1,104 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Robert Wesley", revision 974409. https://memory-beta.fandom.com/wiki/Robert_Wesley?oldid=974409
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{mirror counterpart}}
+{{otheruses|Wesley}}
+{{Characterbox
+| type = fed
+| Image = bobWesley.jpg
+| Caption = [[Commodore]] Robert Wesley in [[2268]].
+| Name = Robert Wesley
+| Species = [[Human]]
+| Gender = Male
+| Birthplace = [[Limerick, Ireland, Earth]]
+| Born = [[2216]]
+| Affiliation = [[United Federation of Planets]]
+| Marital Status = married
+| Spouse(s) = [[Fiona Wesley]]
+| Children = [[Katie Wesley]]<br>[[Robert Wesley Jr.]]<br>[[Bruce Wesley]]<br>[[Roger Wesley]]
+| Occupation = [[Federation Starfleet]] [[officer]]
+| PrevAssign = [[commanding officer]], {{USS|Lexington|NCC-1709}}
+| Assign = [[Governor]] of [[Mantilles]]
+| Rank = [[commodore]]
+| Insignia = [[File:Yel Comm 2266.png]]
+| Office = [[Governor]] of [[Mantilles]]
+| InOffice = from 2269
+| HomeMemberState = [[Mantilles]]}}
+'''Robert "Bob" Wesley''' was a male [[Human]] and a much respected [[Starfleet]] [[officer]] who served during the [[23rd century]]. Wesley also had a distinguished political career as [[governor]] of [[Mantilles]].
+
+==Biography==
+Wesley was born in [[2216]] in [[Limerick]], [[Ireland]] on [[Earth]]. He attended [[Starfleet Academy]], [[graduation|graduating]] in [[2238]]. His first assignment was as a [[junior tactical officer]] of the {{USS|Glasgow|23rd century}}, under the command of [[Captain]] [[Hart]], and he served on several [[landing party]] assignments during his first [[year]]. Promoted to [[lieutenant]] later on, in [[2241]] he transferred to the {{USS|Sulaco}} as [[chief tactical officer]], under the command of Captain {{dis|Hicks|Captain}}. He also coordinated [[Federation]] forces during the [[Battle of Donatu V]] in [[2242]]. Several [[senior officer]]s aboard the ''Sulaco'' were killed in the battle; Wesley was promoted to [[lieutenant commander]] and named [[second officer]]. ({{g|ST|Starship Creator}})
+
+By [[2246]], he was assigned as [[helmsman]] of the {{USS|Aldrin|23rd century}} under Captain [[Kamnach]]. That [[year]], when [[first officer]] [[Christopher Pike]] attempted to relieve Kamnach of duty, Wesley refused to yield control of the [[helm]]. He was ultimately forced to do so by [[science officer]] [[Renkova]]. Following the incident, Wesley invited Renkova to dinner. ({{n|TOS|Burning Dreams}})
+
+:''Although the character was only referred to as '''Wesley''' during the story, it was later confirmed by [[Keith R.A. DeCandido]] and [[Margaret Wander Bonanno]] as being Robert Wesley.''
+
+:''Contradicting information from the video game ''[[Starship Creator]]'' puts Wesley as first officer of the {{USS|Enterprise|NCC-1701}} under Captain [[Robert April]].''
+
+In [[2251]], Wesley was promoted to captain of the the {{USS|Beowulf|NCC-1605}}. He commanded the ''Beowulf'' for two [[five-year mission]]s from 2251 to [[2262]]. Beowulf returned to [[spacedock]] for major overhaul in 2262; Wesley was promoted to [[commodore]] and was placed in command of the {{USS|Constitution|NCC-1700}}. ({{g|ST|Starship Creator}})
+
+In [[2258]], his [[daughter]] [[Katie Wesley]] was born. ({{e|TAS|One of Our Planets Is Missing}})
+
+By [[2264]], Wesley had assumed command of the {{USS|Lexington|NCC-1709}} after Captain [[Mark Rousseau]] retired. As a [[starship]] commander, Wesley had earned the reputation of wanting the best team working for him, and often used his charm to woo other [[officer]]s to work under his command. ({{n|TOS|The Better Man|The Disinherited}})
+
+That year, Wesley was on the board that was considering naming [[James T. Kirk]] as the new captain of the {{USS|Enterprise|NCC-1701}} following the promotion and reassignment of her previous captain, Christopher Pike. Wesley was the lone member to vote against Kirk, citing his lack of command experience. Ultimately, Wesley was outvoted and Kirk was given command of the ''Enterprise''. ({{n|TOS|The Disinherited}})
+
+In [[2267]], Wesley was ordered to try and establish communications with the [[Xaridian]]s of the [[Xaridian system]]. Previous attempts to communicate with them had failed, but Lieutenant [[Nyota Uhura]] of the ''Enterprise'' was assigned to help him. Together the two were able to establish relations with the Xaridians and Wesley tried to persuade Uhura to remain aboard the ''Lexington'', but she decided her home was aboard the ''Enterprise''. ({{n|TOS|The Disinherited}})
+
+Also in 2267, Wesley took the ''Lexington'' into [[Romulan]] territory while responding to a distress call. This nearly led to a war as the {{pre|ChR|Revoth}} pursued the ''Lexington'', but Wesley was able to talk his way out of the situation. ({{n2|ST|The First Peer}})
+
+In [[2268]], Commodore Wesley was called to attend a secret meeting along with [[Aaron Stone]], [[Phil Waterston]], [[Nick Silver]], and [[José Mendez]], by Captain Kirk to discuss the activities of [[Section 31]]. ({{n|TOS|sub=S31|{{nd|Cloak}}}})
+
+Sometime prior to [[2269]], Wesley retired from Starfleet and settled into civilian life on [[Mantilles]] with Katie. He was so respected by the local people that he was [[election|elected]] governor shortly after. A few [[month]]s into his governorship, Mantilles faced destruction from a [[Cosmic cloud|cloud-like entity]] that was heading straight for them. Fortunately his old friend, [[James T. Kirk]], and the ''Enterprise'' were able to solve the crisis and save Mantilles. ({{e|TAS|One of Our Planets Is Missing}})
+
+Not long after this crisis, Wesley returned to Starfleet, and was once again in command of the ''Lexington'' when that vessel responded to a [[distress call]] from the {{USS|Lovell}} in the [[Delta Triangle]] region. ({{eb|SCE|Where Time Stands Still}})
+
+In early [[2270]], Wesley and the ''Lexington'' had [[shore leave]] at [[Starbase 25]]. After repeated requests, Wesley met Kirk at [[the Roadhouse]], a watering hole at the [[starbase]]. They caught up and their conversation focused on Wesley's governorship of Mantilles, the [[M-5 computer]], and Kirk's rumored promotion to a higher grade. ({{n|TOS|Allegiance in Exile}}}
+
+As of [[2270]], Wesley and the ''Lexington'' were assigned to [[Sector 90.4]] to defend the [[planet]] {{planet|Gateway}} and the [[Guardian of Forever]] located on the planets surface. Shortly after, the ''Lexington'' crew, with assistance from Captain Kirk and the ''Enterprise'', fought off a [[Romulan]] attack on Gateway, led by [[Commander]] [[Che'srik Tal|Tal]]. ({{n|TOS|sub=The Yesterday Saga|Yesterday's Son}})
+
+In [[2293]], Wesley attended James T. Kirk's [[memorial service]] that was held in the grounds of [[Starfleet Academy]]. When speaking of his departed friend, he branded him a "true hero". ({{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+==Partial Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || [[2230s]] || [[cadet]] || align="center" | [[File:Starfleet base insignia.jpg|30px|Assignment patch.]] || [[File:2250s cadet sleeve.png|110px|Uniform sleeve.]]
+|-
+| {{USS|Aldrin|23rd century}} || [[helmsman]] || [[2246]] || junior [[officer]] || || [[File:2250s conn officer sleeve.png|110px|Sleeve rank]]
+|-
+| {{USS|Beowulf|NCC-1605}} || rowspan="3" | [[commanding officer]] || [[2251]] - [[2262]] || [[captain]] || || [[File:2250s conn captain sleeve.png|110px|Sleeve rank]]
+|-
+| {{USS|Constitution|NCC-1700| (NCC-1700)}} || [[2260s]] || rowspan="5" | [[commodore]] || align="center" | [[File:Constitution cmd insignia.png|25px|Assignment patch.]] || rowspan="2" | [[File:Yel Comm 2266.png|110px|Sleeve rank.]]
+|-
+| {{USS|Lexington|NCC-1709| (NCC-1709)}} || [[2264]] - || align="center" | [[File:Starfleet base insignia.jpg|30px|Assignment patch.]]
+|}
+
+==Appendices==
+===Connections===
+{{uSS Aldrin personnel}}
+{{uSS Constitution personnel}}
+{{uSS Lexington personnel}}
+{{Starfleet captains (2240s-2265)}}
+{{Starfleet captains (2265-2270)}}
+
+===External links===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Wesley, Robert}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:governors]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet captains]]
+[[category:starfleet commanders]]
+[[category:starfleet commodores]]
+[[category:starfleet helmsmen and flight controllers]]
+[[category:starfleet lieutenants]]
+[[category:starfleet tactical officers]]
+[[category:starfleet tactical personnel]]
+[[category:uSS Aldrin (23rd century) personnel]]
+[[category:uSS Constitution (NCC-1700) personnel]]
+[[category:uSS Lexington (NCC-1709) personnel]]

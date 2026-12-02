@@ -1,0 +1,106 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "George Samuel Kirk, Jr.", revision 978680. https://memory-beta.fandom.com/wiki/George_Samuel_Kirk,_Jr.?oldid=978680
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|types=mn|George Samuel Kirk, Jr.}}{{characterbox
+| type = fed
+| Image = samuel Kirk 2250.jpg
+| altimage = george Samuel Kirk, 2259.jpg
+| Caption = Samuel Kirk in [[2250]].
+| Species = [[Human]]
+| Gender = male
+| Birthplace = [[Riverside]], [[Iowa]], [[Earth]]
+| Born = [[12 August]] [[2230]]
+| Temporal Displacement = 
+| Died = [[13 April]] [[2267]], aged 36
+| Affiliation = [[Federation]], [[Starfleet]]
+| Father = [[George Samuel Kirk, Sr.]]
+| Mother = [[Winona Kirk]]
+| Sibling(s) = [[James T. Kirk]]
+| Marital Status = married
+| Spouse(s) = [[Aurelan Kirk]]
+| Children = [[Peter Kirk]], [[Alexander Kirk]], [[Julius Kirk]], [[Craig Kirk]]
+| Other Relatives = [[Henry]] (distant uncle), [[Samuel Abraham Kirk]] (great-grandfather), [[Tiberius Kirk]] (paternal grandfather), [[James Davis]] (maternal grandfather), [[James Kirk]] (paternal uncle), [[Frank Davis]] (maternal uncle), [[David Marcus]] (nephew), [[Joseph Kirk]] (nephew), [[Sinjin Kirk]] (grandson)
+| Occupation = [[scientist]] (research [[biologist]])
+| PrevAssign = [[science officer]], {{uSS|Enterprise|NCC-1701}} 
+| Rank = [[lieutenant]]
+| Eye Color = hazel
+| Hair Color = brown|altcaption=Lt. Kirk in [[2259]].}}
+'''George Samuel "Sam" Kirk, Jr.''', the eldest son of [[Winona Kirk|Winona]] and [[George Samuel Kirk, Sr.]], and brother of [[James T. Kirk]], was born on [[12 August]] [[2230]].
+{{family|Kirk}}
+
+==Biography==
+Unlike James, he was a [[scientist]], a research [[biologist]], and mainly worked and lived on the planet [[Deneva]] with his wife [[Aurelan Kirk|Aurelan]] and three sons [[Peter Kirk|Peter]], [[Alexander Kirk|Alexander]], and [[Julius Kirk|Julius]]. ({{n|TOS|The Last Roundup}}, {{web|ST|StarTrek.com}})
+
+In the late [[2240s]], George was already an accomplished scientist, and spent some time on [[Ganjitsu]] where he and Winona became good friends with [[Hikaru Sulu]] and his parents [[Hosato Sulu]] and [[Shimizu Hana]]. ({{n|TOS|Enterprise: The First Adventure}})
+
+He was afraid of [[fire]]. ({{eb|TOS|Shadow of the Machine}})
+
+===Starfleet career===
+Following in the footsteps of both his father and younger brother, George joined [[Starfleet]] in the 2250s. In [[2259]] George was posted to the {{uSS|Enterprise|NCC-1701}} under the command of Captain [[Christopher Pike]]. An old friend of Pike's, the Captain specifically requested George be posted to the ''Enterprise''. By then he held the rank of [[Lieutenant]] and worked in the life sciences department, reporting to [[Spock|Mr. Spock]]. ({{e|SNW|{{ed|Strange New Worlds}}}})
+
+===Final years===
+George traveled from colony to colony aboard an old [[Andorian]] merchant ship he owned, later sending for his family once he had established and set up their new home. ({{eb|TOS|sub=Mere Anarchy|Shadows of the Indignant}})
+
+In [[2264]], Kirk visited [[Earth]], for him and his mother to attend the change of command ceremony of the {{uSS|Enterprise|NCC-1701}} from [[Captain]] [[Christopher Pike]] to James. ({{n|TOS|Enterprise: The First Adventure}})
+
+Unfortunately, George and Aurelan died on [[Deneva]] in [[2267]], following the invasion of [[neural parasite]]s. However, he was survived by his three sons. ({{en|TOS|sub=Star Trek 2|Operation -- Annihilate!}})
+
+Among those at Sam’s [[funeral]] were James T. Kirk, son Peter, [[Carol Marcus]] and [[David Marcus]]. ({{c|TOS|sub=Year Four|{{a|The Enterprise Experiment, Part 3|Part 3}}|sub2={{a|Year Four: The Enterprise Experiment|The Enterprise Experiment}}}})
+
+===Alternate timeline===
+In an alternate timeline created by Pike avoiding his crippling accident, Kirk was still serving aboard the {{uSS|Enterprise|NCC-1701}} in [[2266]]. In that year he was reunited with his brother, James, who was captain of the {{uSS|Farragut|NCC-1647}}. ({{E|SNW|A Quality of Mercy}})
+
+==Appendices==
+===Connections===
+{{uSS Enterprise (NCC-1701) sciences personnel}}
+
+===Background===
+According to "[[Echoes of Yesterday]]" in the third TOS [[DC Comics]] special, George was born [[7 September]] [[2229]], and his death took place on [[13 April]] [[2267]].
+
+As [[James T. Kirk]] "reflects" on having lost a brother (referring to [[Spock]]'s death), George's reflection is in the viewport of the {{uSS|Enterprise|NCC-1701-A|-A}}. ({{c|TOS|Star Trek V: The Final Frontier}})
+
+===Images===
+<gallery>
+george Samuel Kirk Jr..jpg|Kirk after his [[2267]] death.
+y4E3-Sam-funeral.jpg|Samuel's funeral.
+</gallery>
+
+===Appearances and references===
+====Appearances====
+{{Scroll box|
+;[[2259]]
+:* {{e|SNW|{{ed|Strange New Worlds}}}}
+:* {{e|SNW|Children of the Comet}}
+:* {{e|SNW|Lift Us Where Suffering Cannot Reach}}
+:* {{e|SNW|All Those Who Wander}}
+:* {{e|SNW|{{ed|Charades}}}}
+:* {{e|SNW|Lost in Translation}}
+;[[2260]]
+:*{{e|SNW|Subspace Rhapsody}}
+:*{{E|SNW|{{ed|Hegemony}}}}
+:*{{c|SNW|sub=The Scorpius Run|{{a|The Scorpius Run, Issue 2|Issue 2}}|{{a|The Scorpius Run, Issue 3|Issue 3}}|{{a|The Scorpius Run, Issue 4|Issue 4}}}}
+;[[2261]]
+:*{{e|SNW|Wedding Bell Blues}}
+:*{{e|SNW|Through the Lens of Time}}
+;[[2266]]
+:* {{e|SNW|A Quality of Mercy}} ([[alternate timeline]])
+;[[2267]]
+:* {{en|TOS|sub=Star Trek 2|Operation -- Annihilate!}}
+}}
+
+===External link===
+* {{memoryalpha|George Samuel Kirk}}
+
+{{DEFAULTSORT:Kirk, George Samuel Jr.}}
+[[category:humans]]
+[[category:starfleet personnel (23rd century)]]
+[[category:scientists]]
+[[category:starfleet lieutenants]]
+[[category:starfleet personnel]]
+[[category:starfleet sciences personnel]]
+[[category:starfleet science officers]]
+[[category:denevans]]
+[[category:2230 births]]
+[[category:2267 deaths]]
+[[category:humans (23rd century)]]
+[[category:uSS Enterprise (NCC-1701) personnel]]

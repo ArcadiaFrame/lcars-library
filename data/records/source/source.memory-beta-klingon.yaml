@@ -1,0 +1,101 @@
+id: source.memory-beta-klingon
+type: source
+title: 'Memory Beta: Klingon'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-klingon
+    revision_id: 955280
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Klingon
+    url: https://memory-beta.fandom.com/wiki/Klingon
+    revision_id: 955280
+    retrieved: '2026-12-01'
+    pageid: 758
+    timestamp: '2026-01-13T02:43:03Z'
+    categories:
+    - Beta Quadrant races and cultures
+    - Humanoid species
+    - Klingonoid races and cultures
+    - Klingons
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Starfleet Command
+    - 'Memory Beta articles sourced from Starfleet Command: Orion Pirates'
+    - Memory Beta articles sourced from Starfleet Command II
+    - Memory Beta articles sourced from Starfleet Command III
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Memory Beta pages needing citation
+    - Races and cultures
+    redirects_from:
+    - Klingons
+    - Rufflefur
+    infobox:
+      template: Species
+      fields:
+        type: kling
+        species name: Klingon
+        classification: Humanoid
+        planet: Qo'noS
+        environmental: Class M conditions
+        warp capable: 930 AD
+        affiliation: Klingon Empire
+        lifespan: 150 years
+        sexes: Male and Female
+        racial: Varied skin colouration and ridge formations
+        distinctive features: Forehead, spine and foot ridges
+        blood: Red/pink
+        borg: Species 5008
+    sections:
+    - History and specifics
+    - Biology
+    - Medical conditions
+    - Splinter species
+    - Culture
+    - Beliefs
+    - Family
+    - Funerary customs
+    - Behavior
+    - Rituals
+    - Recreation
+    - Foods and drink
+    - Perception by others
+    - List of common weaponry
+    - History
+    - Language
+    - Images
+    - Appendices
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Klingon", revision 955280
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/klingon.wiki

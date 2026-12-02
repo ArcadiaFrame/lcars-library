@@ -1,0 +1,839 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Montgomery Scott", revision 976568. https://memory-beta.fandom.com/wiki/Montgomery_Scott?oldid=976568
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts}}
+{{spoilers}}{{characterbox
+| type = fed
+| Image = scotty2370s.jpg
+| Caption = [[Captain]] Montgomery Scott in [[2369]].
+| Name = Montgomery Christopher Jorgensen Scott
+| Occupation =[[Starfleet]] officer, [[engineer]]
+| Serial number = SE 19754 T
+| Alias = "Scotty"
+| Gender = male
+| Species = [[Human]]
+| Homeworld = [[Earth]]
+| Birthplace = [[Scotland]], [[Earth]]
+| Born = [[2222]]
+| Temporal Displacement = [[2294]] to [[2369]], using a [[transporter]] [[pattern buffer]] as an emergency stasis chamber
+| Died = MIA [[2383]], presumed deceased
+| Father = [[Vaughn Scott]]{{small| (aka Robert Burns Scott)}}
+| Mother = [[Arlyne Jorgensen Scott]]{{small| (aka Mary Darnley)}}
+| Sibling(s) = [[Robert Scott]]{{small| (aka James McNeil Scott)}}; [[Clara Preston]]{{small| (aka Fran Preston/Kristen Scott/Linda Preston/Mary Darnley Scott)}}; five other brothers {{small|(two biological; four adopted)}}
+| Grandfather = [[Clifford]]
+| Other Relatives = [[Katarina Scott]] (great granddaughter), [[Peter Preston]] (nephew), {{dis|Brian|nephew}} (nephew)
+| Marital Status = divorced
+| Spouse(s) = [[Glynnis Campbell]] (divorced, [[2285]])
+| Affiliation = [[Federation]], [[Starfleet]]
+| PrevAssign = [[chief engineer]], {{uSS|Theseus}} / [[Starfleet Corps of Engineers]]
+| FinalAssign = [[Starfleet Corps of Engineers]] mission specialist, {{uSS|Challenger|NCC-71099}}
+| Rank = [[captain]] (retired)
+| Insignia = [[file:2370s cmd capt.png|110px|Collar rank insignia.]]
+| altimage = scottyprime.jpg
+| altcaption = [[Lieutenant Commander]] Montgomery Scott in [[2267]].}}
+'''Montgomery Christopher Jorgensen Scott''' was a [[Human]] man, a [[Starfleet]] officer in the [[23rd century|23rd]] and [[24th century|24th centuries]], who served as [[chief engineer]] of the {{uSS|Enterprise|NCC-1701}} and {{uSS|Enterprise|NCC-1701-A|-A}} under [[Captain]] [[James T. Kirk]]. He was presumed dead for 75 years until he was rescued from a [[pattern buffer]] by the {{uSS|Enterprise|NCC-1701-D|-D}}. He later became the head of the [[Starfleet Corps of Engineers]].
+
+==Biography==
+===Early life and career===
+Montgomery Christopher Jorgensen Scott, son of [[Arlyne Jorgensen Scott]], and [[Vaughn Scott]] was born in [[Scotland]], [[Earth]] in [[2222]]. Scott also had a younger brother named [[Robert Scott|Robert]], a younger sister named [[Clara Preston|Clara]], and a niece and nephew, [[Dannan Stuart]] and [[Peter Preston]]. ({{e|TNG|Relics}}; {{ss|TOS|sub=Strange New Worlds VI|Bum Radish: Five Spins on a Turquoise Reindeer}}; {{c|TOS|Furlough to Fury}}; {{n1|TOS|The Search for Spock}}; {{m|TOS|The Wrath of Khan}})
+
+:''Scotty's sister is named "Fran" in {{c|TOS|Who's Who in Star Trek, Issue 2}} and {{c|TOS|{{cd|Retrospect}}}}. Other sources give her name as "Kristen" or "Mary".''
+
+Montgomery Scott was the eldest son of an eldest son, and inherited a targe (round shield) and broadsword that had been handed down in his family for centuries. Scott's mother lived in [[Linlithgow]], West Lothian, Scotland, and therefore Scott may have been born there. ({{n|TOS|Vulcan's Glory}})
+
+:''Other possible birthplaces for Scott include Aberdeen, where Scotty was a "pub crawler" ({{e|TOS|Wolf in the Fold}}); Elgin (named by [[James Doohan]] in a 1970s interview); Inverness ({{n1|DS9|Trials and Tribble-ations}}) and Glasgow ({{c|TOS|Who's Who in Star Trek, Issue 2}}). The town of Linlithgow claims that Scotty will be born at Annet House, a merchant's dwelling built in 1787.''
+
+[[Clifford Scott]], Montgomery's grandfather, once said to him that "men make their own luck". He never saw himself as more than an engineer, no matter his rank. ({{n1|TNG|Relics}})
+
+Having met [[Leonard McCoy]] in [[Aberdeen]] at age 9, this attitude was influenced when the two exchanged words while Scott was in the captain's chair, such as during the [[Eminiar VII|Eminiar]]/[[Vendikar]] War. While experiencing the effects of rapid aging orbiting [[Gamma Hydra]], Scotty accidentally referred to the [[doctor]] on the sickbay intercom as "[[Captain]]". ({{ss|TOS|Bum Radish: Five Spins on a Turquoise Reindeer}}, {{e|TOS|A Taste of Armageddon}}, {{e|TOS|The Deadly Years}})
+
+Montgomery learned to play the [[bagpipes]] from his grandfather, from whom he inherited his heirloom instrument. Both his grandfather and grandmother hoped he would become a piper, but he was not sufficiently talented. For many years Scott played the bagpipes twice a year, on his grandparents' birthdays. ({{n|TOS|sub=Fortunes of War|Dreadnought!}})
+
+Scott's grandmother read him stories about the [[fairy]] folk from a [[book]] of folklore. ({{n|TOS|Home Is the Hunter}})
+
+Scotty's sister Clara eventually became a sculptor. When they were teenagers, Scotty told her that he could build a machine that could make figurines just like hers. They both made figures of their father, but Scotty's didn't ''feel'' right the way Clara's did. That was when he understood the difference between art and science and knew that he was destined for science. ({{n|TNG|A Time for War, A Time for Peace}})
+
+Montgomery first met his future wife [[Glynnis Campbell]] in [[2229]], when he was seven and she was five. In [[2237]] Montgomery reluctantly agreed to take Glynnis to the county fair, where they won a dancing trophy. ({{c|TOS|{{cd|Retrospect}}}})
+
+From a young age, Montgomery proved to be adept at engineering principles and practicality. In [[2238]] he disproved the [[Perera Theory]] regarding the detonation of [[photon torpedo]]es after he linked seven [[field generator]]s together to simulate the multiship field system used by the [[Klingon]]s. His experiment became known as the [[Aberdeen Solution]] and was printed in ''[[The Encyclopedia of Engineering Development and Design]]''. ({{n|TOS|The Kobayashi Maru}})
+
+As a young man, Montgomery enjoyed [[hang gliding]], a pastime to which he was introduced by an uncle on his mother's side. ({{n1|TNG|Relics}})
+
+After graduating from high school, Montgomery began to work aboard [[freighter]]s to learn many new engineering skills and work in space. He began working aboard freighters at age 17, and served for over a year aboard the freighter S.S. ''Deirdre''. ({{c|TOS|Who's Who in Star Trek, Issue 2}})
+
+===Early Starfleet career===
+Scott was living on [[Earth]] with his girlfriend Glynnis, still working aboard civilian freighters, when he received confirmation of his acceptance to [[Starfleet Training School]]. The couple parted ways amicably when Glynnis realized that Scott was determined to work with starships, while Glynn wanted to stay on Earth. ({{c|TOS|{{cd|Retrospect}}}})
+
+After his success at his [[Starfleet Academy]] classes, [[Cadet]] Scott graduated and attended [[Starfleet Command School]] in obedience to his parents' wishes and out of a feeling of obligation to become a [[command division]] [[officer]]. Although his work was sufficient, several of his tutors realized that what Scott wanted the most was to be a starship engineer. Scott completed command officer certifications but was eventually transferred to [[Starfleet Engineering School]] after he nearly stalemated the [[Kobayashi Maru scenario|''Kobayashi Maru'' test]] by using an [[engineer]]'s trick to fool the [[computer]]s running the simulation. ({{n|TOS|The Kobayashi Maru}})
+
+:''The'' {{c|TOS|{{cd|Retrospect}}}} ''states that Scott is "several years older" than most Academy recruits, contradicting the dates established in other sources{{minicite}}.''
+
+Among Scott's Academy friends were [[Joshua Helmes]] and [[Bill Nygulla]]. ({{c|TOS|Rest and Recreation!}})
+
+Scott studied [[physiology]] at some point, probably at the Academy. ({{c|TOS|The Cosmic Cavemen}})
+
+Scott later re-united with his classmate, [[Garth Flanagan]], in [[2293]] and they discussed their [[2241]] graduation from the [[Starfleet Academy|Academy]]. ({{n|TOS|The Fearful Summons}})
+
+Upon his graduation in [[2242]], he returned home to show off his uniform. He was ridiculed by [[Gregor Campbell]] and [[Sean Toricelli]], two of his friends. ({{n|ST|Engines of Destiny}})
+
+:''[http://www.startrek.com/database_article/scott StarTrek.com] states that Scott was an ensign at Starfleet Academy in 2242 when he started his first starship posting and that was midway through his Academy time.''
+
+Having proved to be an excellent engineer during his time at the Academy, Scott was assigned to the [[San Francisco Fleet Yards]] where he served on the construction teams working on four {{class|Constitution}} [[starship]]s, including the {{uSS|Enterprise|NCC-1701}}. ({{n|TOS|The Galactic Whirlpool}})
+
+Early in his career, Scott also served on ships such as the {{uSS|Gagarin|scout}}, where he served alongside [[Alec MacPherson]] ({{n|TOS|Crisis on Centaurus}}), and the {{uSS|Kumari|23rd century}}. ({{eb|SCE|The Future Begins}})
+
+As a young [[ensign]], he served on a ship that ferried miners and mining equipment to the newly established [[mining colony]] on [[Rigel XII]]. Scott learned much information about mining and mining equipment, such as a [[Mole]]. ({{eb|SCE|Foundations}})
+
+===Aboard the ''Enterprise''===
+====Junior engineer====
+In [[2253]], [[Lieutenant]] Scott signed aboard the ''Enterprise'' as a junior engineer under [[Lieutenant Commander]] [[Caitlin Barry]]. In his early days aboard the ship, he set up a still in main [[engineering]] for producing [[Engine Room Hooch]]. The location of the still combined with Scott's skill in making hooch meant the ''Enterprise'''s version of the beverage was very strong. Despite the popularity of the beverage, it was produced by an illegal still, and Scott along with the other engineers were warned never to produce the beverage again. ({{n|TOS|{{nd|Vulcan's Glory}}}})
+
+By 2260, Scott was serving on board the {{uSS|Stardiver}}. When the Gorn attacked and destroyed the ''Stardriver'', Scotty was left the sole survivor. He was able to escape to Parnassus Beta by using parts from the ''Stardriver'' sensor array to fool the Gorn into thinking the shuttle he flew to Parnassus was one of their own ships. Scott was reunited with some of his former shipmates when the ''Enterprise'' came to effect a rescue. ({{e|SNW|Hegemony}})
+
+By [[2264]], Scott had earned the respect of the crew of the ''Enterprise'' and was awaiting his assignment as [[chief engineer]] following the ''Enterprise''{{'}}s year-long [[refit]] at the [[Utopia Planitia Fleet Yards]]. However, he was summoned to [[Starbase 10]] and was ordered to accompany the [[Starfleet Corps of Engineers]] team aboard the {{uSS|Lovell}} to repair the [[PXK reactor]] of several outposts along the [[Romulan]] [[Neutral Zone]]. Following his return from the assignment, he was appointed as chief engineer aboard the ''Enterprise''. ({{eb|SCE|Foundations}})
+
+By this point Scott had served on nine Starfleet vessels other than the ''Enterprise''. ({{ss|TOS|Ambition}})
+
+====Chief engineer====
+Shortly after Scotty assumed the responsibilities of being chief engineer and was promoted to [[lieutenant commander]], the ''Enterprise'' found itself under the command of [[Captain]] [[James T. Kirk]]. Scott was fiercely loyal to Captain [[Christopher Pike]] and initially he didn't warm up to Kirk as he felt that the young captain could place the ship in jeopardy. Over time, the two officers put their initial differences behind them and became close friends. ({{n|TOS|Enterprise: The First Adventure}})
+
+Scotty once said of Kirk, "You know how the Captain is when his mind's made up. After that, it's the [[Universe]] that'd best bend, for it won't be himsel' that's doing it". ({{n|TOS|My Enemy, My Ally}})
+
+''According to the elder [[Spock]] in {{n1|TOS|{{dis1|Star Trek|2009}}}}, "In both our histories the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit.''
+:* ''It is also possible that Spock may have just been describing the events in {{m|TOS|The Motion Picture}}''.
+
+During a mission to [[Gamma Alpha V]], Scotty beamed Spock out of a collapsing underground cavern where he was feared dead. ({{c|TOS|The Legacy of Lazarus}})
+
+Along with Kirk, Spock and McCoy, Scotty was abducted by the sorcerer [[Chang (sorcerer)|Chang]] and faced off against stone giants and a huge [[robot]] before Chang was vanquished. ({{c|TOS|{{cd|Sceptre of the Sun}}}})
+
+Like his crewmates, Scotty was affected by the unbottled [[emotion]]s of the [[Vulcan]] founders, laughing uncontrollably as Kirk and McCoy fought on [[Pollux II]]. ({{c|TOS|The Brain Shockers}})
+
+Scotty joined Kirk, Spock and McCoy on an undercover mission as [[piracy|pirate]]s to discover the location of a stolen [[dilithium]] supply. During the mission Kirk was forced to betray Spock and Scotty, allowing the pirate captain [[Black Jack Nova]] to send them floating into space to their apparent doom, but in fact they were picked up by the ''Enterprise'' transporter. At some point prior to this adventure Scotty fought armed [[Centuri II savage|savages]] on [[Centuri II]]. ({{c|TOS|The Flight of the Buccaneer}})
+
+Scotty objected to the traveler called [[The Traveler (Nomad)|Nomad]] taking control of the ''Enterprise'', causing Nomad to stun him with a ray from his golden staff. ({{c|TOS|Dark Traveler}})
+
+Scotty was stunned again, this time with a [[phaser]], by a [[Klingon]] duplicate of Captain Kirk when he objected to the duplicate's ordering the ''Enterprise'' to maximum [[warp speed|warp]]. ({{c|TOS|The Enterprise Mutiny}})
+
+In command of the ''Enterprise'' while Kirk, Spock, McCoy and [[Pavel Chekov]] were stranded on a [[Inquisitor planet|medieval planet]], Scotty risked [[court-martial]] by delaying an urgent mission to the [[Sigma Quadrant]] to search for his friends. ({{c|TOS|Day of the Inquisitors}})
+
+During a mission to the primitive planet [[Neesan]], Scotty's romantic feelings for the tribal leader [[Lok (Tol)|Lok-the-Wise]] enabled her to steal his phaser, nearly resulting in a [[Prime Directive]] violation. Fortunately, Kirk and Scotty were able to recover the phaser. ({{c|TOS|The Cosmic Cavemen}})
+
+When Kirk and Spock were unable to leave [[mining]] negotiations on [[Pentam V]], Scotty commanded the ''Enterprise'' as it responded to a [[distress call]] from [[Thraz Outpost]], an [[Andorian]] scientific base. ({{ss|TOS|Ambition}})
+
+When the ''Enterprise'' responded to a distress call from [[Donico II]], Scotty tried to warn the [[Donican]]s of the impending failure of their planetary energy grid and was sentenced to [[death penalty|death]] for sedition. [[Nyota Uhura]] saved Scotty's life by convincing the Donicans to acknowledge the problem. ({{ss|TOS|See No Evil}})
+
+On a visit to the agricultural colony [[Beta Nirobi II]] Scotty encountered Glynnis again and learned she was now married to his former best friend, [[Angus McFarlane]]. ({{c|TOS|{{cd|Retrospect}}}})
+
+At some point Scotty had a romantic relationship with [[Andrea Manning]] which ended badly, with Scotty telling her "there was no room in his life for a woman". ({{c|TOS|... Like a Woman Scorned!}})
+
+''This was apparently after Scotty's relationships with [[Carolyn Palamas]] ({{e|TOS|Who Mourns for Adonais?}}) and [[Mira Romaine]] ({{e|TOS|The Lights of Zetar}}).''
+
+Following Starfleet's decision to [[Ship decommissioning|decommission]] the ''Gagarin'' in 2269, the ''Gagarin''{{'}}s crew were reassigned. Alec MacPherson, who had risen to the chief engineer's position on the ''Gagarin'', contacted Scott and requested a job. He was assigned to the ''Enterprise'' as [[assistant chief engineer]]. Due to his strong working relationship with Scott and the fact that the two engineers would independently devise the same solution to almost any problem, they were nicknamed "the twins" by the ''Enterprise'' crew. During the [[Alpha Centauri IV|Centaurus]] crisis they worked together to keep the ship's systems functioning after a major [[computer]] breakdown. ({{n|TOS|Crisis on Centaurus}})
+
+Scotty was left alone on the ''Enterprise'' when the entire crew beamed down to a location inside the [[Dyson sphere]]-like spacecraft ''[[Chatalia]]''. Commander [[Kulain]] of the Klingon ship {{IKS|Korezima}} beamed onto the ''Enterprise'' and was captured by Scotty, with whom he then began drinking. ({{n|TOS|World Without End}})
+
+When the [[Romulan]] [[Second History]] project radically altered reality, Scott was still a chief engineer in the changed [[timeline]], serving on the [[VSS ShiKahr|VSS ''ShiKahr'']] under Captain Spock. ({{n|TOS|Killing Time}})
+
+Scotty became fond of a young engineer [[Rachel Lanz]] and after her death he was investigated as a suspect in the murder of a Romulan prisoner. ({{n|TOS|Mindshadow}})
+
+During the [[Rittenhouse Scandal|Rittenhouse Crisis]], Scotty sabotaged the [[weapon]]s system of the [[USS Pompeii|USS ''Pompeii'']]. ({{n|TOS|sub=Fortunes of War|Dreadnought!}})
+
+Scotty joined Kirk, McCoy and Lieutenant Commander [[Piper]] aboard the schooner ''Edith Keeler'', from which he and Kirk were escorted to [[Starfleet Headquarters]] for questioning regarding the theft of [[technology]] by [[Lieutenant]] [[Sarda]]. When Scotty's old enemy Dr. [[Samuel Boma]] gassed the ''Enterprise'' crew with a hypnogenetic compound, Scotty returned to the [[bridge]] when he was barely recovered. Later, Scotty visited Piper's [[quarters]], presumably to remonstrate with her about damaging one of the ''Enterprise''{{'}}s [[warp nacelle]]s. ({{n|TOS|Battlestations!}})
+
+After Scotty and McCoy attended a [[biotechnology]] conference on [[Starbase 10|Starbase Ten]], the [[USS Lexington (NCC-1709)|USS ''Lexington'']] dropped them off on [[Denebia]] for the ''Enterprise'' to pick up. They got drunk on [[Denebian slime devil (drink)|Denebian slime devil]]s and engaged in a barroom brawl with some locals and a Klingon named [[Krong]], but afterwards convinced Kirk to ferry Krong to another neutral planet aboard the ''Enterprise''. Scotty kept some Denebian coins for his box of mementos, which he showed to his nephew Peter on his visits to Earth. By this point Scotty had saved civilization four times and died twice. ({{ss|TOS|Where Everybody Knows Your Name}})
+
+During a mission to [[Archernar IV]], Kirk nominated Scotty for the [[Pentares Ribbon of Commendation]] after he saved the ''Enterprise'' from being pulled into a micro-[[black hole]] by jettisoning the ship's [[warp coil]]s. ({{c|TOS|Mission's End, Issue 2}})
+
+====The ''Enterprise'' refit====
+After the ''Enterprise''{{'}}s [[five-year mission]] ended, Scotty remained the ship's Chief Engineer during her complete refit and was given a promotion to the rank of full [[Commander]]. ({{web|ST|StarTrek.com}})
+
+This was the happiest period of Scotty's life. He came to respect [[Will Decker]], the ship's young new captain. ({{n1|TOS|Motion Picture}})
+
+When James T. Kirk again took command of the refitted ''Enterprise'' in response to the threat of [[V'Ger]], Scotty ferried him to the ship by [[travel pod]] because the transporters were malfunctioning. Later, on Kirk's orders Scotty prepared the ship for self-destruct in order to destroy V'Ger from within, but this fortunately proved unnecessary. ({{mnc|TOS|The Motion Picture}})
+
+When the ''Enterprise'' attempted to evacuate the inhabitants of [[Andrea IV]], Scotty burned his hands while heroically battling a transporter malfunction that threatened to kill Kirk, Spock, McCoy and two [[ensign]]s. ({{c|TOS|Tomorrow or Yesterday}})
+
+Scotty was nearly lost, along with Kirk, McCoy, Chekov and [[Hikaru Sulu]], when a shuttlecraft accident left them drifting and helpless in space. Scotty performed a spacewalk in an attempt to repair the problem, during which he suffered a suit breach but made his way back inside. The five men were ultimately rescued by the ''Enterprise''. ({{n|TOS|The Kobayashi Maru}})
+
+When a child was killed by a [[plasma grenade]] during a fight between Klingons and an ''Enterprise'' [[landing party]] on [[Cragon V]], [[Weyland]], the omnipotent ruler of the planet, punished Kirk by sending Scotty, Sulu and Chekov back in [[time]]. Scotty found himself in Scotland in [[1746]] during the Jacobite rebelllion, and blocked out his memories of the [[23rd century]] because of his desire to aid the Scottish cause. He rescued a young man named [[Seamus MacIntyre]] from execution as a [[spy]]. Together they attempted to capture the [[England|English]] cannon at [[Fort Augustus]], but succeeded only in blowing up the magazine. Scotty was badly wounded at the {{w|Battle of Culloden}}. On the point of death, he was returned to the 23rd century by Weyland. ({{n|TOS|Home Is the Hunter}})
+
+Scotty was reunited with Andrea Manning, to the pleasure of neither, when she beamed aboard the ''Enterprise'' as Dr. [[Carl Wentworth]]'s assistant. Desiring vengeance on Scotty, Andrea unleashed psychically materialized monsters on the ''Enterprise'' which left Scotty helplessly terrified, being taken from his own subconscious memories of Scottish folklore. ({{c|TOS|... Like a Woman Scorned!}})
+
+With Kirk, Spock, McCoy and Sulu aboard the runaway starship {{uSS|Icarus|23rd century}}, Scotty gave the order for the ''Enterprise'' to ram the ''Icarus'' to prevent it from colliding with the planet {{planet|Phaeton}} and killing billions. He gathered the entire crew on the [[Recreation deck|Rec Deck]] to inform them of the decision, but disaster was averted when Spock and [[Janice Rand]] gained control of the ''Icarus''. ({{c|TOS|Eclipse of Reason}})
+
+Scotty was trapped on the ''Enterprise'' bridge when an energy beam from [[Zeta Reticuli II]] began to shrink the ship but not its occupants. ({{c|TOS|We Are Dying, Egypt, Dying!}})
+
+On a mission to save the population of [[Goran IV]] from toxic gas, Scotty ordered the antidote released into the planet's [[atmosphere]] as soon as Spock [[radio]]ed it was safe to do so, saying, "In matters o' [[science]], when Mr. Spock says "''Jump''" all I ask is: how high?" ({{c|TOS|The Long Night's Dawn!}})
+
+Scotty and McCoy exchanged harsh words while the ''Enterprise'' was trapped in the [[tractor beam]] from the [[Sustainer]]'s world-ship, but when the Sustainer claimed it was about to destroy the ''Enterprise'', Scotty accepted McCoy's apology and addressed him as "Bones". ({{c|TOS|A Thousand Deaths}})
+
+During tests of the intergalactic [[inversion drive]], a method of propulsion that could move a starship vast distances in zero time, Scotty formed a close friendship with [[K't'lk]], the [[Hamalki]] scientist who had developed the experimental drive. K't'lk was one of the few beings to call Scott by his first name (which she pronounced "Mt'gm'ry") rather than "Scotty". ({{n|TOS|The Wounded Sky}})
+
+K't'lk's esteem for Scott was so high that, when she died and was reborn in her own daughter, she adopted the name "K's't'lk", the added "s" standing for "Scott". [[K's't'lk]] once referred to Scott as "a human engineer with a genius for physical things". ({{n|TOS|Spock's World}})
+
+On the mission to [[Levaeri V]], when [[Subcommander]] [[Tafv]] attempted to take over the ''Enterprise'' Scotty oversaw defense measures against him from the [[Auxiliary control|auxiliary bridge]]. ({{n|TOS|My Enemy, My Ally}})
+
+In [[2274]] Scotty learned on a visit home that Glynnis Campbell was back on Earth, Angus McFarlane having left her for a younger woman. Scotty proposed to Glynnis, who said she might accept his proposal after his next five-year mission. In [[2280]] Scotty and Glynnis signed a five-year wedding contract. ({{c|TOS|{{cd|Retrospect}}}})
+
+===Genesis crisis===
+The relationship between Scotty and his niece, Dannan Stuart, was strained at best. Dannan was also a Starfleet officer, and apparently a maverick. Scotty warned his nephew Peter Preston not to follow the example of "that sister of thine that has been thrown in the brig more times than I can count," even though he admired her greatly. ({{n1|TOS|The Wrath of Khan}})
+
+Peter Preston was killed in battle with [[Khan Noonien Singh]], to Scotty's intense grief. For the funeral of his fallen friend, [[Spock]], Mr. Scott played "Amazing Grace" on the bagpipes. ({{m|TOS|The Wrath of Khan}})
+
+When Scotty returned to Scotland to attend Peter's funeral, he got into an argument with Dannan. She accused her uncle of riding Peter to show his fairness, not realizing that he was actually singling him out. He countered that he was the natural choice to train him, given her disciplinary history. ({{n1|TOS|The Search for Spock}})
+
+Following the beating the ''Enterprise'' took from the captured {{uSS|Reliant|NCC-1864}}, the ''Enterprise'' was scheduled for decommissioning by Admiral [[Harrison Morrow]], and Scott was transferred to the new {{uSS|Excelsior|NX-2000}} as captain of engineering, in preparation for the ship's [[transwarp]] trials. His assignment was short-lived, however, as he took advantage of his position to help steal the ''Enterprise'' and disable the ''Excelsior'' to stop it from pursuing the ''Enterprise''. Along with his crewmates, Scotty grieved for the destruction of the original ''Enterprise'' and was present for Spock's ''[[fal-tor-pan]]'' on [[Vulcan (planet)|Vulcan]]. ({{m|TOS|The Search for Spock}})
+
+While Kirk's crew was reassigned to the ''Excelsior'', Scotty visited [[Starbase 7|Starbase VII]] on leave. With the help of a young [[cadet]] named [[Gulder]], he foiled a plot by his old friend Joshua Helmes to smuggle narcotic [[barbit crystal]]s and saved the [[starbase]] from destruction. ({{c|TOS|Rest and Recreation!}})
+
+Shortly before the ''Enterprise'' crew's departure for the [[Genesis Planet]], Glynnis and Scotty decided not to renew their marriage contract, which was due to expire in three months. Glynnis died in [[2286]] in a shuttlecraft accident. Scotty, exiled on Vulcan at the time, did not learn of her death until some months later. ({{c|TOS|{{cd|Retrospect}}}})
+
+In 2286, Scotty traveled back in time to 1986 with his former colleagues from the ''Enterprise'' senior staff. While in the past, he beamed [[George]] and [[Gracie]], two adult [[humpback whale]]s, into twin tanks along with sea water. The most massive payload he transported in his career to that date was +400 tons. ({{m|TOS|The Voyage Home}})
+
+Shortly after the crew's return to the twenty-third century with the whales, Scotty helped cure George and Gracie of a mysterious disease. ({{ss|TOS|sub=Strange New Worlds IV|Scotty's Song}})
+
+Later that year, the renegade [[Vulcan]] [[Sybok]] took over the ''Enterprise'' and used the ship to penetrate the [[Great Barrier]] to find the legendary planet [[Sha Ka Ree]]. Scotty finally came to terms of peace with his familial pains through the powers of [[Sybok]], whom he called a "''sin eater''", of old [[Scotland|Scottish]] legend. It was at this time that Uhura confessed her affections toward Scotty while the two were alone. Even though her emotions were uninhibited on this occasion, he kept composed and decided to maintain a Platonic relationship. Scott, however, had told her she was one of the most understanding women (besides the ''Enterprise'') he had known. ({{n1|TOS|The Final Frontier}})
+
+===Kirk's death and retirement===
+Scott, Kirk and [[Pavel Chekov|Chekov]] were aboard the {{uSS|Enterprise|NCC-1701-B|-B}} on its shakedown cruise and subsequent encounter with the [[Nexus]] energy ribbon. Kirk was presumed dead after the energy ribbon struck the deck of the ship where he was located. ({{m|TNG|Generations}})
+
+Scott led an intensive search of the sector where the Nexus had appeared, using experimental sensors capable of detecting individual molecules. While finding several [[El-Aurian]] bodies, he was unable to locate Kirk's. ({{n|TNG|The Return}})
+
+[[Captain]] Scott retired soon after Captain [[James T. Kirk|Kirk's]] apparent death. He briefly lived with his [[Clara Preston|sister]] and her [[Hamish Preston|husband]] in [[Cromarty]] before finding his own place in [[Glasgow]]. Besieged by nightmares of Kirk's death, he did very little consulting work. After about a year, he briefly met [[Guinan]] before befriending [[Ensign]] [[Matt Franklin]]. The newly-graduated ensign convinced him to travel with him on the {{uSS|Jenolen}} to [[Norpin V]], where Scott was to retire. ({{n|ST|Engines of Destiny}})
+
+According to another account, Scott met Ensign Franklin while onboard the ''Jenolen''. ({{n1|TNG|Relics}})
+
+The ''Jenolen'' crashed on a [[Dyson sphere]], leaving Scott and Franklin as the only survivors. They rigged the [[transporter]] to keep them alive indefinitely. ({{e|TNG|Relics}})
+
+===The 24th century===
+Scott was eventually rescued by the ''Enterprise-D'' in [[2369]], though Franklin's signal had degraded beyond recovery. He helped the ''Enterprise'' escape from the [[Dyson sphere]] and was "loaned" the [[shuttlecraft]] {{ship||Goddard|NCC-1701-D/15}}. Another, more successful [[transporter]] miracle Scotty performed was beaming himself and [[Geordi La Forge]] off the {{uSS|Jenolen}} while the [[shields]] were raised, a feat Scott accomplished with critical time to spare, as the ship held the sphere open long enough for the ''Enterprise'' to exit. ({{e|TNG|Relics}})
+
+Not long afterwards, Scotty was reunited with fellow temporal-displaced Captain [[Morgan Bateson]]. ({{ss|TOS|Ancient History}})
+
+Feeling out of place in the twenty-fourth century and blaming himself for the deaths of Kirk and Franklin, Scott aimlessly wandered aboard the ''Goddard''. One day in early [[2370]], Scott detected a [[distress call]] and traced it to a Federation shuttlecraft carrying two escaped [[Narisians]], being chased by [[Proctor]]s from their homeworld of [[Narisia]]. [[Garamet]] and [[Wahlkon]] mistook Scott for a Wise One after beaming them off their shuttle. Scott initially requested assistance from Starfleet, and Captain [[Buck Stratton]] and the {{uSS|Yandro}} were to assist, but Scott used the old shuttlecraft to draw away a chasing vessel long enough to return to the vessel the two had fled, a {{class|B'rel}} [[Klingon bird-of-prey]]. Intending to utilize the ship to go back in time and save Kirk, Scott contacted the ''Enterprise'' and rendezvoused with it in order to pore over the logs from the original crew, specifically looking for Spock's time travel equations. Guinan met him with Saurian brandy, but he turned her away, and although she alerted Captain Picard to a feeling of unease around Scott, he still was able to escape without notice. Using the {{ship||Bounty 2}} and the [[Arhennius]] star, he was successful in returning to 2293 and beaming Kirk off the ''Enterprise''-B at the moment of his supposed death, but the actions altered the timeline for him - and the ''Enterprise''-D which had followed him into the past - to a universe where the [[Borg]] now controlled some of the [[Alpha Quadrant]], including the [[Sol system]].
+
+Kirk and Scott were picked up by the [[Sarek]] of the altered timeline, now [[Supreme Arbiter of the Alliance|leader]] of the interstellar [[Alliance]]. Originally, Kirk suspected that Sarek was part of a plot to deceive him, but after being presented with sensor recordings of the ''Goddard'' appearing out of nowhere, came to the realization that they were in an alternate universe. After Kirk saved Sarek's life from an assassination attempt, they came to trust each other, and Kirk suggested they could consult the [[Guardian of Forever]] to determine where the timelines diverged and how to correct it. After Picard and the ''Enterprise''-D rendezvoused with Sarek's ship, and the Borg started to seek out Picard to kill him, Kirk suspected it was his death that would save the timeline; however, [[Guinan]] insisted he could not die, but must be returned to the Nexus. Scott was able to work another miracle, and helped La Forge modify the ship's deflector shield grid to block sensor scans rather than weapons fire and routed a holographic projection through the grid to confuse the sensors of a pursing Borg fleet. The ''Enterprise'' was able to avoid destruction long enough to return Kirk to the Nexus, and the timeline returned to normal. ({{n|Star Trek|Engines of Destiny}})
+
+Later that year, Scotty inspected the restoration of the old ''Enterprise''-museum ship. He was escorted around the ship by [[Robin Lefler]], when the Klingon [[Koloth]] arrived to finish an old honor debt with the engineer. ({{c|TNG|Old Debts}})
+
+In [[2371]], Scotty stole the {{class|Constitution}} {{uSS|Yorktown|Constitution class}} from the [[Starfleet Museum]] in an attempt to rescue [[Ambassador]] [[Spock]] from a [[Romulan]] prison on [[Constanthus]]. ({{n|TNG|{{nd|Crossover}}}})
+
+====Return to the Fleet====
+Later that year, Scotty was visiting [[Argelius II]] when he encountered [[Burgoyne 172]], assistant chief engineer of the {{uSS|Excalibur|NCC-26517}}. Burgoyne's comments caused Scott to re-enlist in Starfleet. After taking some refresher courses, Scott was stationed on [[Starbase 12]], where he worked under Captain Morgan Bateson in the construction of the {{class|Sovereign}} starship, the {{uSS|Honorius}}. ({{n|NF|The Two-Front War}}; {{ss|NF|{{ssd|Through the Looking Glass}}}}; {{n|TNG|Ship of the Line}}; {{eb|SCE|The Future Begins}})
+
+Later that year, Scotty attended the sixtieth wedding anniversary of Admiral [[John Harriman]] and his wife [[Amina Sasine]], when they learned of [[Tolian Soran]]'s plot to destroy [[Amargosa]]. Scotty later learned of the real death of [[James T. Kirk]] and the destruction of the ''Enterprise''-D. Shortly thereafter, the ''Honorius'' was re-designated the {{uSS|Enterprise|NCC-1701-E|-E}}. ({{ss|TNG|Solemn Duty|{{ssd|Full Circle}}}}; {{n|TNG|Ship of the Line}}; {{eb|SCE|The Future Begins}})
+
+In [[2370]], Scotty recommissioned the {{uSS|Theseus|NX-1987}}. Using technologies of his own design, Scott began rebuilding the ship. ({{c|ST|sub=Godshock|{{a|Godshock, Part 1|Part 1}}}})
+
+In 2372, Scotty served as chief engineer of the ''Enterprise''-E's maiden voyage under Captain Bateson before command was turned over to Captain [[Jean-Luc Picard]]. He then spent some time with Bateson on the {{uSS|Bozeman|NCC-1941-A|-A}}. ({{n|TNG|Ship of the Line}}; {{eb|SCE|The Future Begins}})
+
+Following that, Scotty served a tour of duty as chief engineer of the {{uSS|Sovereign|prototype}}, testing new technologies for possible implementation on all ''Sovereign''-class vessels. ({{n|TOS|Spectre}}; {{eb|SCE|The Future Begins}})
+
+In [[2378]], Scotty, at the request of Jean-Luc Picard, turned over command of the ''Theseus'' to [[Benjamin Sisko]], recently returned to corporeal existence, to carry out a mission given to him by the [[Prophets]], Scott remaining aboard as the ship's [[chief engineer]]. ({{c|ST|sub=Godshock|{{a|Godshock, Part 1|Part 1}}}})
+
+===Corps of Engineers (First Splinter timeline)===
+[[file:futureBegins.jpg|thumb]]
+In April [[2375]], after Scott's tour on the ''Sovereign'' ended, [[Admiral]] [[William Ross]] offered Scotty the position of head of the [[Starfleet Corps of Engineers]]. Scotty accepted, though only on an interim basis, until Ross could find someone better suited for the position. He disliked the administrative aspects of the job, and spent as much as time as possible out of the office doing hands-on tasks, delegating his responsibilities to Commander [[Leland Lynch]]. ({{eb|SCE|sub=Have Tech, Will Travel|The Belly of the Beast}}; {{eb|SCE|sub=What's Past|The Future Begins}})
+
+One of those trips was to repair a communications array on [[Tsugh Kaidnn]]. Another was a month-long inspection tour with Admiral [[Leonard McCoy]] in the [[runabout]] {{ship|USS|Hudson|Danube class}}. Scotty and McCoy were on the ''Hudson'' when word came of the [[Breen]] attack on [[Earth]] during the [[Dominion War]]. Once he returned to Earth, Scott threw himself into the reconstruction wholeheartedly. ({{eb|SCE|The Future Begins}}; {{ss|TOS|Safe Harbors}})
+
+Soon after, Scotty was manipulated by Admiral [[Alynna Nechayev]] into assisting in the theft of a captured [[Breen]] vessel from a prospective Federation member, the [[Kropaslin]]. This set off a chain of events that led to the rejection of the [[Kropaslin]] request for membership, and the eventual disintegration of the planet's infrastructure. Scotty resigned from Starfleet in protest. ({{eb|SCE|The Future Begins}})
+
+====Risa====
+After tendering his resignation, Scotty was hired by the government of [[Risa]] to rebuild that planet's weather modification net. Once that job was completed, he was offered and accepted a position as a greeter at the [[El Dorado Hotel]]. Scotty rejected numerous attempts by Admiral Ross to convince him to rejoin Starfleet, as Scotty was convinced that Starfleet was not the same organization that it was in his youth. 
+
+While at the El Dorado, Scotty, [[Lieutenant]] [[Robin Lefler]], and her mother [[Morgan Primus]] stopped an attempt by a criminal named [[Rafe Viola]] to sabotage the resort's computers.
+
+Soon after this incident, Ross offered Scotty the opportunity to help re-build Kropasar if he returned as head of SCE. With this incentive, Scotty finally accepted the offer and returned to Starfleet and the SCE. ({{eb|SCE|The Future Begins}}, {{n|NF|Renaissance|Restoration}})
+
+====Post-war challenges====
+Scotty saw the SCE through the [[Gateways Crisis]] and the reconstruction efforts around the Federation following the war. (''{{ST|Gateways}}'' series; ''[[Star Trek: Corps of Engineers]]'' series)
+
+In [[2377]], Scotty was part of a covert mission to the [[Watraii]] homeworld aboard the {{uSS|Alliance|Excelsior class}} to rescue the captive Admiral [[Pavel Chekov]]. ({{n|TOS|sub=Vulcan's Soul|{{dis1|Exiles|Vulcan's Soul}}}})
+
+In [[2379]], Scotty volunteered to be a part of an inspection team reviewing the crew of the ''Enterprise''-E, fearing that Starfleet's choices for the other inspectors were dubious at best. ({{n|ST|sub=A Time to...|A Time for War, A Time for Peace}})
+
+Later that year, Scotty, at the request of [[Jean-Luc Picard]], turned the ''Theseus'' over to [[Benjamin Sisko]] in his quest to prevent a galactic deicide. When Sikso boarded, Scott turned over captaincy of the ship to him. ({{c|ST|sub=Godshock|{{a|Godshock, Part 1|Part 1}}}})
+
+====''Challenger''====
+As of [[2382]] Captain Scott was in command of the {{uSS|Challenger|NCC-71099}} which had become a personal engineering project for him. He commanded the ship during an investigation of the derelict {{class|NX}} [[Intrepid (NX-07)|''Intrepid'']] where he and his crew also discovered evidence of a new type of propulsion technology called [[Trans-slipstream]]. Scott was severely injured during an attempt to recover the ''Intrepid'' after it was stolen by Mission Specialist [[Berlinghoff Rasmussen]] and his partner, the [[Ferengi]] [[Bok]]. The ''Challenger'' was able to rescue the crew of the ''Intrepid''; however, the ship was unable to be recovered and was lost. Due to his injuries, Doctor [[Alyssa Ogawa]] informed Scotty that he would no longer be able to command the ''Challenger'' as he did not meet the minimum health requirements for starship command. Before he could be removed he retired from his position and recommended that [[Geordi La Forge]] replace him as the Captain of the ''Challenger''. 
+
+As of [[2383]], Scotty was still aboard the ''Challenger'' as a civilian mission specialist working in Engineering. Scotty was aboard the ship when it was assigned to investigate the recently discovered Trans-slipstream wake. After the ''Challenger'' was pulled into the galaxy [[NGC 4414]], Scotty was severely injured and was unable to continue his 48 hour required cellular regeneration treatments due to the damage to the ''Challenger''. When the {{uSS|Hera|NCC-62006}} was discovered, Scotty agreed to lead the away team to the vessel to ascertain its status and to protect his Captain from the emotional consequences of such a mission. During this Scotty became more and more frail due to the damage caused to his heart by being suspended in the transporter system of the ''Jenolen'' for so long - which was the reason behind his regenerative treatments. Upon the away team's recovery it was already too late for the Captain to resume treatment. Knowing he did not have long to survive, Scotty returned to the ''Challenger'' in order to seal the rift preventing the ''Challenger'' crew and the {{IRW|Tomalak's Fist}} from returning to the [[Alpha Quadrant]]. Using the ''Challenger'' to seal the rift, Scotty disabled the drive systems of the ship and opened the doorway for the other vessel to return home. He was last seen on the bridge of the ''Challenger'' as the vessel was crushed inside the closing rift. A memorial service was held in his honor aboard the USS ''Enterprise''-E. ({{n|TNG|Indistinguishable from Magic}})
+
+:''It is possible that Scotty somehow survived due to his presence in the 25th century novel ''[[Engines of Destiny]]'' and Geordi La Forge's later command of the same {{uSS|Challenger|NCC-71099}} that was lost during the events of this novel; it is even proposed by Spock at Scotty's memorial service that Scotty was one of the few people who could find a way to survive such an event.''
+
+===25th century===
+In the year [[2422]], the [[Montgomery Scott Engineering Sciences Building]] opened on the grounds of [[Starfleet Academy]] on the date of Scotty's 200th birthday. Scotty himself was present, and cut the ribbon. ({{n|ST|Engines of Destiny}})
+
+===Legacy===
+At some point prior to [[2387]] Scotty developed the theory of [[transwarp beaming]], which allowed long-distance transport between a planet and a starship. He perfected the field equation for this process, which relied on the key insight of treating space as moving, rather than the transported object or person. When Spock was exiled to the [[Kelvin timeline|alternate reality]] created by [[Nero (Romulan)|Nero]] of [[Romulus]] he carried this knowledge with him, and shared it with the {{kt|Montgomery Scott}} of that reality, who had not yet perfected the theory. ({{m|TOS|{{dis1|Star Trek|2009}}}})
+
+====Relatives====
+Scotty also has a great-granddaughter, [[Katarina Scott]], who was present in the [[Exomorph Crisis]] in [[2380]] and who used the very same technique that saved his life on the [[Dyson sphere]]; namely storing a person's pattern in a transporter buffer. Whether Scotty has had any contact with her is unknown. ({{g|ST|Elite Force II}})
+
+===Alternate timelines===
+[[file:scotty Early Voyages.jpg|thumb|Scotty in an [[alternate timeline]].]]
+In an [[alternate timeline]] created when [[Yeoman]] [[J. Mia Colt]] was sent forward in time from [[2254]] to [[2293]] after her [[tricorder]] scans released the [[tachyon]] energy contained in an [[Algolian]] artifact known as a Keepsake,
+Scotty served as the chief engineer of the commercial freighter ''[[Bounty (ship)|Bounty]]'', which was under the command of his fellow former Starfleet officer [[James T. Kirk]], for over twenty years. He was married to the ship's [[first officer]] and [[tactical officer]] [[Zhota]].
+
+In 2293, he was killed by a [[Klingon]] on the surface of [[Algol II]] while he and his crew were helping Colt to reach the Well of Tomorrows so that she could return to to 2254. His sacrifice made it possible for her to do so and she was therefore able to restore the proper timeline. ({{c|EV|{{cd|Future Tense}}|{{dis1|Futures|EV 14}}|Now and Then}})
+
+In another alternate timeline in which [[John Frederick Paxton]] destroyed [[Starfleet Command]] and ended the talks for the [[Coalition of Planets]] in [[2155]], Scott served as chief engineer aboard the {{pre|UESS|Enterprise}} under the command of [[Captain]] [[Christopher Pike]] during the early [[2260s]]. 
+
+He frequently told the captain that the ''Enterprise'' needed to return to [[Spacedock]] in order to undergo complete repairs and that this had been the case since before he had become chief engineer. While Pike agreed with this assessment, his efforts to convince Starfleet Command of it were unsuccessful. ({{n|TOS|sub={{st|Myriad Universes}}|A Less Perfect Union}})
+
+When {{dis|Nero|Romulan}} and [[Ambassador]] [[Spock]] were sent back to the [[23rd century]], causing what was called the [[Kelvin timeline]] after Nero's assault of the {{uSS|Kelvin|NCC-0514}}, a photo of Scotty and [[uSS Enterprise (NCC-1701-A) personnel|Spock's crewmates]] aboard the {{uSS|Enterprise|NCC-1701-A|-A}} was among the personal effects bequeathed to the alternate {{kt|Spock}} after Ambassador Spock passed away in the [[year]] [[2263]]. ({{m|TOS|Star Trek Beyond}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || until [[2242]] || [[cadet]] || align="center" | [[file:starfleet base insignia.jpg|45px|Assignment patch.]] || [[file:2250s cadet sleeve.png|110px|Uniform sleeve.]]
+|-
+| rowspan="6" | {{uSS|Enterprise|NCC-1701| (NCC-1701)}} || [[engineer]] || [[2250]]-[[2260s]] || [[lieutenant junior grade]] || rowspan="4" align="center" | [[file:enterprise ops insignia.jpg|30px|Assignment patch.]] || rowspan="2" | [[file:2250s ops officer sleeve.png|110px|Sleeve rank.]]
+|-
+| rowspan="5" | [[chief engineer]]/[[second officer]] || rowspan="3" | [[2265]]-[[2270s]] || rowspan="2" | [[lieutenant commander]]
+|-
+| [[file:red Lt Cmdr 2266.png|110px|Sleeve rank.]]
+|-
+| rowspan="3" | [[commander]] || [[file:red Cmdr 2266.png|110px|Sleeve rank.]]
+|-
+| rowspan="2" | [[2273]]-[[2285]] || align="center" | [[file:enterprise 2270s eng insignia.jpg|40px|Assignment insignia.]] || [[file:2270s eng cmdr.png|110px|Epaulet insignia.]] [[file:2270s cmdr sleeve.png|110px|Sleeve insignia.]]
+|-
+| rowspan="3" align="center" | [[file:starfleet 2280s insignia.jpg|75px|Badge insignia.]] || [[file:2270s-2350 flight cmdr.png|110px|Epaulet insignia.]]
+|-
+| {{uSS|Excelsior|NCC-2000}} || rowspan="2" | [[captain]] of [[engineering]] || [[2285]]-[[2286]] || rowspan="4" | [[captain]] || rowspan="2" | [[file:2270s-2350 flight capt.png|110px|Epaulet insignia.]] [[file:2285 Capt Ep Whi.png|110px|Epaulet insignia.]]
+|-
+| {{uSS|Enterprise|NCC-1701-A| (NCC-1701-A)}} || [[2286]]-[[2293]]
+|-
+| rowspan="2" | [[Starfleet Corps of Engineers]] || rowspan="2" | || rowspan="2" | [[2370s]] || rowspan="2" align="center" | [[file:starfleet 2370s insignia.jpg|40px|Badge insignia.]] || [[file:yel Capt 2364.png|110px|Collar insignia.]] [[file:yel Capt 2371.png|110px|Collar insignia.]]
+|-
+| [[file:yel Capt 2373.png|110px|Collar insignia.]] [[file:2370s cmd capt.png|110px|Collar insignia.]]
+|}
+
+==See also==
+* [[Aberdeen Solution]]
+* [[Katarina Scott]]
+
+==Appendices==
+===Connections===
+{{scroll box|
+{{uSS Enterprise (NCC-1701) senior staff}}
+{{uSS Enterprise (NCC-1701) engineering personnel}}
+{{excelsior personnel}}
+{{hMS Bounty personnel}}
+{{uSS Enterprise (NCC-1701-A) personnel}}
+{{uSS Enterprise (NCC-1701-E) senior staff}}
+{{uSS Enterprise (NCC-1701-E) engineering personnel}}
+{{enterprise second officers}}
+{{enterprise chief engineers}}
+{{uESS Enterprise personnel}}
+{{uSS Theseus personnel}}
+{{starfleet captains (2278-2299)}}
+{{starfleet captains (2373-2387)}}}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+* {{stt}}
+;[[2231]]
+:* {{ss|TOS|Bum Radish: Five Spins on a Turquoise Reindeer}}
+;[[2253]]
+:* {{n|TOS|{{nd|Vulcan's Glory}}}}
+;[[2260]]
+:* {{e|SNW|{{ed|Hegemony}}}}
+;[[2261]]
+:* {{e|SNW|Wedding Bell Blues}}
+:* {{e|SNW|Shuttle to Kenfori}}
+:* {{e|SNW|A Space Adventure Hour}}
+:* {{e|SNW|Through the Lens of Time}}
+:* {{e|SNW|The Sehlat Who Ate Its Tail}}
+:* {{e|SNW|Four-and-a-Half Vulcans}}
+:* {{e|SNW|New Life and New Civilizations}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+:* {{c|TOS|All Those Years Ago...}} {{small|(flashback)}}
+:* {{c|TOS|The Legacy of Lazarus}}
+:* {{c|TOS|The Brain Shockers}}
+:* {{c|TOS|{{cd|Sceptre of the Sun}}}}
+:* {{n|TOS|Strangers from the Sky}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|Captain's Peril}}
+;[[2265]]
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{eb|TOS|Things Fall Apart}}
+:* {{e|TOS|Where No Man Has Gone Before}}
+:* {{n|TOS|{{nd|Republic}}}}
+:* {{n|TOS|{{nd|Constitution}}}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+:* {{n|TOS|War Dragons}}
+:* {{c|TOS|Dark Traveler}}
+;[[2266]]
+:* {{e|TOS|The Corbomite Maneuver}}
+:* {{ss|TOS|The Landing Party}}
+:* {{e|TOS|Mudd's Women}}
+:* {{e|TOS|The Enemy Within}}
+:* {{e|TOS|The Man Trap}}
+:* {{e|TOS|The Naked Time}}
+:* {{n|TOS|Present Tense}}
+:* {{n|TOS|{{nd|Future Imperfect}}}}
+:* {{n|TOS|{{nd|Past Prologue}}}}
+:* {{e|TOS|Charlie X}}
+:* {{n2|TOS|The First Artifact}}
+:* {{c|TOS|{{dis1|The Choice|TOS comic}}}}
+:* {{e|TOS|Balance of Terror}}
+:* {{c|TOS|{{cd|Child's Play}}}}
+:* {{c|TOS|Prophet of Peace}}
+:* {{n|TOS|Shadow Lord}}
+:* {{c|TOS|The Enterprise Mutiny}}
+:* {{c|TOS|The Devil's Isle of Space}}
+:* {{c|TOS|Dwarf Planet}}
+:* {{c|TOS|A Bomb in Time}}
+:* {{c|TOS|Furlough to Fury}}
+:* {{c|TOS|The World Beneath the Waves}}
+:* {{c|TOS|The Animal People}}
+:* {{c|TOS|The Trial of Captain Kirk}}
+:* {{c|TOS|Prince Traitor}}
+:* {{c|TOS|The Evictors}}
+:* {{c|TOS|The PsychoCrystals}}
+:* {{c|TOS|World Against Time}}
+:* {{c|TOS|One of Our Captains Is Missing!}}
+:* {{c|TOS|Spore of the Devil}}
+:* {{c|TOS|Invasion of the City Builders}}
+:* {{c|TOS|Ice Journey}}
+:* {{c|TOS|When Planets Collide}}
+:* {{c|TOS|The Empire Man!}}
+:* {{c|TOS|Mr. Oracle}}
+:* {{c|TOS|The Haunted Asteroid}}
+:* {{c|TOS|Museum at the End of Time}}
+:* {{c|TOS|Destination... Annihilation!}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{e|TOS|What Are Little Girls Made Of?}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{n|TOS|Killing Blow}}
+:* {{n|TOS|{{nd|River of Blood}}}}
+:* {{e|TOS|Dagger of the Mind}}
+:* {{e|TOS|Miri}}
+:* {{c|TOS|And a Child Shall Lead Them}}
+:* {{e|TOS|The Conscience of the King}}
+;[[2267]]
+:* {{e|TOS|The Galileo Seven}}
+:* {{c|TOS|What Fools These Mortals Be..}}
+:* {{e|TOS|Court Martial}}
+:* {{c|TOS|Sport of Knaves}}
+:* {{e|TOS|The Menagerie, Part I}}
+:* {{e|TOS|The Menagerie, Part II}}
+:* {{c|TOS|The Perfect Dream}}
+:* {{e|TOS|Shore Leave}}
+:* {{c|TOS|The Mummies of Heitius VII}}
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|The Squire of Gothos}}
+:* {{e|TOS|Arena}}
+:* {{e|TOS|The Alternative Factor}}
+:* {{c|TOS|The Youth Trap}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|The Return of the Archons}}
+:* {{e|TOS|A Taste of Armageddon}}
+:* {{e|TOS|Space Seed}}
+:* {{n|TOS|The Joy Machine}}
+:* {{e|TOS|This Side of Paradise}}
+:* {{e|TOS|The Devil in the Dark}}
+:* {{e|TOS|Errand of Mercy}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{e|TOS|Operation -- Annihilate!}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|{{ed|Metamorphosis}}}}
+:* {{c|TOS|The Hijacked Planet}}
+:* {{c|TOS|{{cd|No Time Like the Past}}}}
+:* {{c|TOS|The Brain-Damaged Planet}}
+:* {{c|TOS|Death of a Star}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{c|TOS|The Mimicking Menace}}
+:* {{e|TOS|The Doomsday Machine}}
+:* {{e|TOS|Wolf in the Fold}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Changeling}}
+:* {{c|TOS|Operation Con Game}}
+:* {{c|TOS|Siege in Superspace}}
+:* {{e|TOS|The Apple}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{c|TOS|A Warp in Space}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{e|TOS|The Trouble with Tribbles}}
+:* {{e|DS9|Trials and Tribble-ations}}
+:* {{e|TOS|Bread and Circuses}}
+:* {{n|TOS|Twilight's End}}
+:* {{e|TOS|Journey to Babel}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+:* {{n|TOS|The IDIC Epidemic}}
+;[[2268]]
+:* {{e|TOS|A Private Little War}}
+:* {{e|TOS|The Gamesters of Triskelion}}
+:* {{e|TOS|Obsession}}
+:* {{n|TOS|Treaty's Law}}
+:* {{n|TOS|The Rings of Tautee}}
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{e|TOS|A Piece of the Action}}
+:* {{c|TOS|Day of the Inquisitors}}
+:* {{e|TOS|By Any Other Name}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Return to Tomorrow}}
+:* {{e|TOS|Patterns of Force}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|The Omega Glory}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Spectre of the Gun}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{e|TOS|The Paradise Syndrome}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{c|TOS|The Flight of the Buccaneer}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There In Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{e|TOS|The Empath}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{e|TOS|Plato's Stepchildren}}
+:* {{n|TOS|First Frontier}}
+:* {{e|TOS|Wink of an Eye}}
+:* {{c|TOS|Planet of No Life}}
+:* {{e|TOS|That Which Survives}}
+:* {{n|TOS|{{nd|One Small Step}}}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|Whom Gods Destroy}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+:* {{e|TOS|The Mark of Gideon}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{e|TOS|The Cloud Minders}}
+:* {{c|TOS|This Tree Bears Bitter Fruit}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|The Way to Eden}}
+:* {{e|TOS|Requiem for Methuselah}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{e|TOS|{{ed|All Our Yesterdays}}}}
+:* {{n|TOS|Faces of Fire}}
+:* {{e|TOS|Turnabout Intruder}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|Yesteryear}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Survivor}}
+:* {{e|TAS|The Lorelei Signal}}
+;[[2270]]
+:* {{e|TAS|The Infinite Vulcan}}
+:* {{e|TAS|Once Upon a Planet}}
+:* {{e|TAS|Mudd's Passion}}
+:* {{e|TAS|The Magicks of Megas-tu}}
+:* {{e|TAS|The Terratin Incident}}
+:* {{e|TAS|The Time Trap}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|The Ambergris Element}}
+:* {{e|TAS|The Pirates of Orion}}
+:* {{e|TAS|The Jihad}}
+:* {{e|TAS|Albatross}}
+:* {{e|TAS|The Practical Joker}}
+:* {{e|TAS|How Sharper Than a Serpent's Tooth?}}
+:* {{e|TAS|The Counter-Clock Incident}}
+:* {{e|TAS|The Eye of the Beholder}}
+:* {{e|TAS|Bem}}
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{c|TOS|A World Against Itself}}
+:* {{c|TOS|To Err Is Vulcan}}
+:* {{n|TOS|The Price of the Phoenix}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+;[[2271]]
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+;[[2272]]
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+;[[2273]]
+:* {{m|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+;[[2274]]
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+;[[2275]]
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+;[[2276]]
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+;[[2278]]
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+;[[2279]]
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+;[[2280]]
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+;[[2281]]
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+;[[2284]]
+:* {{n|TOS|Strangers from the Sky}}
+;[[2285]]
+:* {{n|TOS|Time for Yesterday}}
+:* {{m|TOS|The Wrath of Khan}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Who Is... Enigma?}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{m|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|The Tantalus Trap!}}
+:* {{c|TOS|Masquerade!}}
+:* {{c|TOS|The Beginning of the End...}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|Rest and Recreation!}}
+:* {{c|TOS|All Those Years Ago...}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|Around the Clock}}
+:* {{c|TOS|The Last Word}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+;[[2286]]
+:* {{m|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Paradise Lost!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Devil Down Below!}}
+:* {{c|TOS|Getaway}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Aspiring to be Angels}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+;[[2287]]
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{m|TOS|The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|... Let's Kill All the Lawyers!}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+;[[2288]]
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Great Expectations!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|God's Gauntlet}}
+:* {{c|TOS|{{cd|The Last Stand}}}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{c|TOS|Raise the Defiant}}
+:* {{n1|SA|{{nd|Starfleet Academy}}}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|The Tree of Life, the Branches of Heaven}}
+:* {{c|TOS|Echoes of Yesterday}}
+:* {{c|TOS|Debt of Honor}}
+;[[2293]]
+:* {{m|TOS|The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Sarek}}}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+:* {{n|TOS|War Dragons}}
+:* {{m|TOS|Generations}}
+;[[2369]]
+:* {{en|TNG|Relics}}
+;[[2370]]
+:* {{n|TNG|Engines of Destiny}}
+:* {{c|TNG|Out of Time}}
+:* {{c|TNG|Old Debts}}
+:* {{ss|TOS|Ancient History}}
+;[[2371]]
+:* {{n|TNG|{{nd|Crossover}}}}
+:* {{ss|TNG|Solemn Duty}}
+:* {{ss|TNG|{{ssd|Full Circle}}}}
+:* {{ss|NF|{{ssd|Through the Looking Glass}}}}
+;[[2372]]
+:* {{n|TNG|Ship of the Line}}
+;[[2374]]
+:* {{n|TOS|Spectre}}
+:* {{n|TOS|Dark Victory}}
+:* {{ss|DS9|Dorian's Diary}}
+;[[2375]]
+:* {{n|TOS|Dark Victory}}
+:* {{n|TOS|{{nd|Preserver}}}}
+:* {{n|TOS|Double or Nothing}}
+;[[2376]]
+:* {{n|NF|Renaissance}}
+:* {{eb|SCE|The Belly of the Beast}}
+:* {{eb|SCE|Fatal Error}}
+:* {{eb|SCE|{{ebd|Interphase}}}}
+:* {{eb|SCE|Cold Fusion}}
+:* {{eb|SCE|Invincible}}
+:* {{n|TNG|Doors Into Chaos}}
+:* {{n|DS9|Demons of Air and Darkness}}
+:* {{eb|SCE|Some Assembly Required}}
+:* {{eb|SCE|No Surrender}}
+:* {{eb|SCE|Caveat Emptor}}
+:* {{eb|SCE|Past Life}}
+:* {{eb|SCE|Foundations}}
+:* {{eb|SCE|Enigma Ship}}
+:* {{eb|SCE|Breakdowns}}
+:* {{eb|SCE|Aftermath}}
+:* {{eb|SCE|Ishtar Rising}}
+:* {{eb|SCE|Grand Designs}}
+:* {{eb|SCE|Failsafe}}
+:* {{eb|SCE|Paradise Interrupted}}
+;[[2377]]
+:* {{eb|SCE|The Art of the Comeback}}
+:* {{eb|SCE|Signs from Heaven}}
+:* {{eb|SCE|{{ebd|Ghost}}}}
+;[[2383]]
+:* {{n|TNG|Indistinguishable from Magic}}}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Scott, Montgomery}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:humans (24th century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet cadets]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[category:starfleet engineers]]
+[[category:starfleet chief engineers]]
+[[category:starfleet second officers]]
+[[category:sCE personnel]]
+[[category:uSS Challenger personnel]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:uSS Enterprise (NCC-1701-E) personnel]]
+[[category:uSS Excelsior personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Lovell personnel]]
+[[category:uSS Sovereign personnel]]
+[[category:scientists]]
+[[category:time travellers]]
+[[category:2222 births]]
+[[category:uSS Theseus personnel]]
+[[category:grand Eternal Matrix of Lore personnel]]

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/category.schema.json",
+  "title": "Category",
+  "description": "A browsable grouping, like a wiki category or a Kanka tag. Categories nest (parents), so 'Starfleet personnel (23rd century)' sits under 'Starfleet personnel'. Computed categories are filled by the build from a rule; hand categories are listed on records.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "category"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^category\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "topic",
+            "computed",
+            "maintenance"
+          ],
+          "description": "topic: hand-assigned on records. computed: filled by the build from 'rule'. maintenance: editorial queues (needs ruling, needs source)."
+        },
+        "parents": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^category\\.[a-z0-9][a-z0-9-]*$"
+          }
+        },
+        "applies_to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Record types this category is meant for."
+        },
+        "rule": {
+          "type": "object",
+          "description": "For computed categories. 'field' is a JSON Pointer into data; the build adds every record whose effective value matches.",
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "field": {
+              "type": "string"
+            },
+            "equals": {},
+            "exists": {
+              "type": "boolean"
+            },
+            "status": {
+              "$ref": "../common/status.schema.json"
+            },
+            "relation": {
+              "type": "string"
+            },
+            "target": {
+              "$ref": "../common/id.schema.json"
+            }
+          },
+          "additionalProperties": false
+        },
+        "wiki": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "site": {
+                "enum": [
+                  "memory-alpha",
+                  "memory-beta"
+                ]
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "site",
+              "name"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Wiki categories that map onto this one. The importer proposes this category for any page in them."
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

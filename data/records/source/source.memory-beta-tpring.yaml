@@ -1,0 +1,75 @@
+id: source.memory-beta-tpring
+type: source
+title: 'Memory Beta: T''Pring'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-tpring
+    revision_id: 956276
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: T'Pring
+    url: https://memory-beta.fandom.com/wiki/T'Pring
+    revision_id: 956276
+    retrieved: '2026-12-01'
+    pageid: 16976
+    timestamp: '2026-01-22T20:43:59Z'
+    categories:
+    - 2230s births
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta continuity database
+    - Vulcans
+    redirects_from:
+    - T'Pring (alternates)
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        species: Vulcan
+        gender: female
+        father: Sevet
+        mother: T'Pril
+        sibling(s): Senak, 3 other brothers
+        marital status: married
+        spouse(s): Stonn
+        children: T'Ariis
+        other relatives: Srell (grandson)
+        affiliation: El-Keshtanktil
+        birthplace: ''
+        born: '2230'
+    sections:
+    - Biography
+    - Alternate realities
+    - Appendices
+    - Appearances & References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "T'Pring", revision 956276
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/tpring.wiki

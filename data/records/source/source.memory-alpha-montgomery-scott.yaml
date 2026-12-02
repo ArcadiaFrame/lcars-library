@@ -1,0 +1,112 @@
+id: source.memory-alpha-montgomery-scott
+type: source
+title: 'Memory Alpha: Montgomery Scott'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-montgomery-scott
+    revision_id: 3515298
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Montgomery Scott
+    url: https://memory-alpha.fandom.com/wiki/Montgomery_Scott
+    revision_id: 3515298
+    retrieved: '2026-12-01'
+    pageid: 108904
+    timestamp: '2026-09-28T18:12:53Z'
+    categories:
+    - Human authors
+    - Scientists
+    - Starfleet Academy personnel
+    - Starfleet captains
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    redirects_from:
+    - M. Scott
+    - Montgomery Scott (hologram)
+    - Scott'Ee
+    infobox:
+      template: sidebar individual
+      fields:
+        tab: '2369'
+        tab2: '2270'
+        tab3: '2266'
+        tab4: '2260'
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Captain (retired)
+        occupation: Chief engineer; Officer
+        serial number: SE 19754 T
+        status: Active
+        datestatus: '2369'
+        born: 2222; Scotland, Earth
+        died: 2267; resurrected by Nomad; USS Enterprise (NCC-1701) bridge
+        sibling: Six brothers, one sister
+        relative: Peter Preston (nephew); Scott's grandmother
+        actor: James Doohan; Matthew Wolf (voice); Martin Quinn; Carlos Alazraqui (voice)
+    sections:
+    - Early life
+    - Starfleet career
+    - Starfleet Academy
+    - Early postings and assignments
+    - Service aboard the Stardiver
+    - Service aboard the Enterprise
+    - Fighting the Gorn
+    - Serving under Captain Pike
+    - Early service under Kirk
+    - The five-year mission
+    - Refitting the Enterprise
+    - Battle with Khan
+    - Stealing the Enterprise
+    - Traveling back to 1986
+    - Chief engineer of the USS Enterprise-A
+    - The Sybok incident
+    - Stopping a conspiracy
+    - Retirement
+    - Maiden voyage of the Enterprise-B
+    - En route to the Norpin colony
+    - Reemergence in the 24th century
+    - Legacy
+    - Family and personal life
+    - Friendships
+    - Romantic relationships
+    - Carolyn Palamas
+    - Kara
+    - M'Ress
+    - Mira Romaine
+    - Nyota Uhura
+    - Holograms
+    - Alternate timelines
+    - Key dates
+    - Memorable quotes
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - very Short Treks
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Montgomery Scott", revision 3515298
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/montgomery-scott.wiki

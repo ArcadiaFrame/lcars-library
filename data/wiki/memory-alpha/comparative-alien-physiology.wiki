@@ -1,0 +1,12 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Comparative Alien Physiology", revision 2479892. https://memory-alpha.fandom.com/wiki/Comparative_Alien_Physiology?oldid=2479892
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+'''''Comparative Alien Physiology''''' was a [[medicine|medical]] [[textbook]] written by [[Doctor]] [[Leonard McCoy]]. Considered a "[[classic]]" of the field, it was included in the [[medical library]] of {{USS|Voyager}}. 
+
+In [[2374]], [[Harry Kim]] downloaded the book, along with ''[[Gray's Anatomy]]'' and other seminal medical literature into his [[Emergency Medical Hologram Replacement Program|EMH Replacement Program]], in case [[The Doctor]] did not return from the [[Alpha Quadrant]]. ({{VOY|Message in a Bottle}})
+
+{{bginfo|In {{e|Ashes to Ashes}}, [[Seven of Nine]] included time for study of this topic on the [[Borg]] [[children]]'s activity schedule. While it was never expressly stated, this is likely the text they would have used.}} 
+
+{{DISPLAYTITLE|''Comparative Alien Physiology''}}
+[[de:Vergleichende Physiologie von fremden Wesen]]
+[[Category:Scientific literature]]

@@ -1,0 +1,621 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Nyota Uhura", revision 976570. https://memory-beta.fandom.com/wiki/Nyota_Uhura?oldid=976570
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Uhura}}{{alternate counterparts}}
+{{spoilers}}{{characterbox
+| type = fed
+| Image = uhuraCatalystofSorrows.jpg
+| Caption = Admiral Uhura.
+| Gender = female
+| Species = [[Human]]
+| Born = [[2239]]
+| Father = [[Alhamisi Uhura]]
+| Mother = [[M'Umbha Uhura]]
+| Sibling(s) = [[Malcolm Uhura]], Uaekundu Uhura aka Samara Uhura
+| Marital Status = single
+| Affiliation = [[Federation]], [[Starfleet]]
+| PrevAssign = [[CO]], {{uSS|Hermes|NCC-10376}}
+| Assign = [[Starfleet Intelligence]]
+| Rank = [[admiral]]
+| Insignia = [[file:2370s flag cmd sleeve.png|110px|[[Uniform]] sleeve image.]]
+| altimage = uhuraY4-6b.jpg
+| altcaption = Nyota Uhura in the [[2260s]].}}
+'''Nyota Uhura''' was a [[Human]] female best known as an influential [[officer]] in the [[Federation]] [[Starfleet]] in the [[23rd century|23rd]] and [[24th century|24th centuries]]. Uhura was one of only a small group of servicemen who served under the [[CO|command]] of [[Captain]] [[James T. Kirk]] continuously from his ascent to the captaincy of the {{uSS|Enterprise|NCC-1701}} until the end of her 23rd century career, decades later.
+
+==Biography==
+===Early life===
+Nyota Uhura was born in the year [[2239]] in the [[United States of Africa]] on [[Earth]]. ({{r|ST|Star Trek Chronology}})
+
+The daughter of [[Alhamisi Uhura|Alhamisi]] and [[M'Umbha Uhura]], she was born in [[Kitui Province]], [[Kenya]]. Her family's name is derived from the [[Swahili]] word ''Uhuru'', which translates to "freedom", and her given name means "star". ({{e|TOS|Is There in Truth No Beauty?|The Man Trap}}; {{n|TOS|The Starless World|Uhura's Song}}; {{n1|TAS|The Slaver Weapon}})
+
+:''Some translations have "uhura" translating into "truth". ({{n|TOS|The Starless World}})''
+
+As a child, Uhura lived with her parents in the coastal [[city]] of [[Mombasa]] where she was enrolled in several after-school classes, such as [[music]] and [[dance]], [[swimming]], gymnastics and [[language]]s. Once a [[year]] just after her birthday in [[January]], she stayed for a month in the country with her grandparents and cousins. ({{n|TLE|Catalyst of Sorrows}})
+
+At some time in her childhood, Uhura attended [[Public School 29]] in [[Nairobi]], where her teacher was Ms. [[Yemada]]. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+In the summer of [[2249]], at the age of 10, Uhura learned sign language from her deaf cousin, [[Epala]], while visiting her in [[Koyo]]. ({{n|TOS|The Disinherited}})
+
+Also in 2249, Uhura was a student at the [[Institute for Advanced Mathematics]], where her roommate was a girl named [[T'iana]]. There was a fire in their dorm room and T'iana was trapped under a fallen beam, and Uhura was lit ablaze. Uhura was unable to save T'iana before succumbing to the effects of the heat and fire. For years afterwards, Uhura would have [[dream]]s about T'iana's death and Uhura's subsequent rescue by adults. The fear recurred most vividly in [[2269]] when Uhura was part of the ''Enterprise'' crew facing a deadly heat effect that began in the [[Beta Castelli]] [[star system]]. ({{n|TOS|The Three-Minute Universe}})
+
+In [[2255]], just after her 16th birthday, Uhura traditionally killed an automated [[lion]] with a [[spear]] in East Africa. ({{n1|TAS|The Slaver Weapon}})
+
+Shortly before Uhura entered the Academy, her father, Alhamisi, disappeared while on a deep space mission. ({{n|TOS|The Starless World}})
+
+Her parents were teachers at the [[University of Nairobi]]. They and Nyota's brother were both killed in a shuttle accident. ({{e|SNW|Children of the Comet}})
+
+===Starfleet Academy===
+Uhura entered [[Starfleet Academy]] in [[2257]] (''[[Star Trek Chronology]]''), and studied at the [[Starfleet College of Communications]]. There, she learned spatial navigation, [[Duotronic]]s, and cryptography skills under [[Lieutenant Commander]] [[Benjamin Finney]].{{minicite}}
+
+[[file:nyota Uhura 2250.jpg|thumb|[[Cadet]] Uhura.]]
+Uhura's time as a [[cadet]] crossed over with the Academy career of [[James T. Kirk]]. When the Academy campus was locked down with an accusation of misconduct by [[Captain]] [[Matthew Decker]], Uhura agreed to break curfew with Kirk and a group of other cadets to investigate the problem. They discovered that Decker's accusation was false, and had been planted in the computer as a test to see how the cadets would perform under pressure. Decker later congratulated the class for working together to prove their innocence, without fighting amongst themselves. ({{c|TOS|Starfleet Academy!}})
+
+[[Cadet]] Uhura's roommate at the Academy was an [[Orion]] girl. The Orion girl's attitude did not impress Uhura, who later said the Orion was "full of it". Uhura remembered this quality of Orion women when she was involved in a fight with the Orion {{dis|Emerald Empress|Imperial Elite}} in an [[alternate reality]]. ({{c|TOS|sub={{a|Star Trek—Legion of Super-Heroes|Legion of Super-Heroes}}|{{a|Star Trek—Legion of Super-Heroes, Issue 3|Issue 3}}}})
+
+:''In another [[Kelvin timeline|alternate reality]], {{kt|Nyota Uhura}}'s Orion roommate was {{dis|Gaila|Orion}}. Presuming Uhura's life was approximately parallel to that reality, there is a good possibility that the unnamed roommate in this reference was a [[prime reality]] counterpart to Gaila.''
+
+Uhura's dear friend [[Trent Ojuremi]] failed to enter the Academy, and Uhura lost contact with him by her second year. However, she subconsciously retained her strong affections for him, which in [[2266]] were sensed by the [[M-113 creature]]. It thus took on a telepathic form of him and communicated in Swahili, telling her that it could feel her missing his presence. ({{n|TOS|Across the Universe}}; {{e|TOS|The Man Trap}})
+
+In [[2259]], Uhura won the [[Jovian Triathlon]]. ({{n|TOS|Assignment: Eternity}})
+
+She graduated from the academy in [[2261]]. ({{web|ST|StarTrek.com}})
+
+===Starfleet career===
+====First post====
+Uhura's first command was at a location called [[Two Dawns]]. Here she met a Junior Diplomat from [[Eeiauo]] named [[Sunfall of Ennien]]. ({{n|TOS|Uhura's Song}})
+
+====Aboard the ''Ahriman'' and ''Potemkin''====
+Uhura graduated from the Academy in [[2261]] and was assigned to the {{class|Saladin}} [[destroyer]], {{uSS|Ahriman}}, as junior communications officer. While on a mission to [[Wynet V]] later that year, the ''Ahriman''s [[commanding officer]] was killed. Shortly after, Uhura was promoted to [[lieutenant junior grade]]. ({{n|TOS|The Tears of the Singers}})
+
+Shortly after, Lieutenant Uhura transferred to the {{class|Constitution}} {{uSS|Potemkin|NCC-1657}} as junior communications officer. ({{g|ST|Star Trek: Starship Creator}})
+
+====Aboard the ''Enterprise'' (NCC-1701)====
+Uhura transferred aboard the {{uSS|Enterprise|NCC-1701}} in [[2262]] as Chief Communications Officer, under the command of [[Captain]] [[Christopher Pike]]. Like the rest of the ''Enterprise'' crew at that time, she developed fierce loyalty for Captain Pike. So, when [[James T. Kirk]] assumed command in [[2264]], she was unsure about the young captain. A skilled singer, she sometimes performed music and improv with [[Lieutenant]] j.g. [[Spock]] (a skilled lyre player) on the crew rec deck. Six years later, in [[2270]], [[Lieutenant]] [[Arex]], a harpist, joined. One of Uhura's favorite songs was "The Moon's a Window to Heaven". ({{n|TOS|Enterprise: The First Adventure}}, {{e|TAS|The Practical Joker}}, {{m|TOS|The Final Frontier}}, {{e|TOS|Charlie X}}; {{rpg|WizKids|Attack Wing}})
+
+Nevertheless, Uhura's first conversation with Kirk saw him praise her father and express regret over his loss, thus earning Uhura's respect. ({{n|TOS|The Starless World}})
+
+''According to the elder Spock in {{n1|TOS|{{dis1|Star Trek|2009}}}}, "In both our histories the same crew found its way onto the same ship in a time of ultimate crisis." This may imply that there is an untold story set in the prime timeline in which Kirk's crew faced an extremely serious challenge while still a new and untested unit.''
+
+Following the three-month voyage around the [[Federation Phalanx]] in 2264, Uhura was temporarily re-assigned, leaving Lt. Commander [[Daniel Alden]] to assume her former post. She returned to the ''Enterprise'' in [[2265]] when Alden transferred off the ship. This [[2265|period]] just before the exchange of duties saw her relationship with [[Kabaka Buganda]]. ({{n|TOS|{{nd|Enterprise}}}}, {{c|TOS|The D'Artagnan Three}})
+
+In her first assignment back aboard the ''Enterprise'', Uhura commandeered a shuttlecraft so that she could rescue Captain Kirk and a [[landing party]] from a group of [[Klingon]]s that had captured them. It was around this occasion her department colors switched from gold to red. ({{c|TOS|Uhura's Story}}) Uhura also helped adjust the [[Universal translator]] during the initial [[First contact]] with the [[Archernarian]]s of [[Archernar IV]] just before she, Capts. Kirk, [[Elizabeth Cassady|Cassady]], and an away team appeared before them. ({{c|TOS|Mission's End, Issue 1}})
+
+Shortly after the ''Enterprise''{{'}}s first encounter with [[Harcourt Fenton Mudd]], Uhura went to Captain Kirk and requested to be reassigned from the [[command division]] to the [[engineering]] and services division. Kirk was not happy with this decision and grilled her about throwing away her command abilities and leadership potential, however, despite his disappointment, he approved her transfer. ({{n|TOS|The Fire and the Rose}})
+
+Later that year, following the Romulan attack on the [[Neutral Zone]] outposts, she was promoted to full [[Lieutenant]], after she deciphered the [[Romulan]] [[micropulse code]]. ({{n1|TOS|Balance of Terror}})
+
+The start of [[2267]] marked Uhura's stint on ''Enterprise'' with being complimented as a Nubian (of ancient [[Egypt]]) by the [[Q]] called [[Trelane]]. ({{e|TOS|The Squire of Gothos}}) Weeks afterwards, she was temporarily re-assigned to the {{uSS|Lexington|NCC-1709}}, under the command of [[Commodore]] [[Robert Wesley]], to aid with communications with an alien race from the [[Gamma Xaridian system]]. ({{n|TOS|The Disinherited}})
+
+Later on in 2267, Uhura was reunited with Trent Ojuremi on the [[planet]] [[Merope IV]], when the ''Enterprise'' transported survivors from the ''[[Stephen Hawking]]'' to the planet. ({{n|TOS|Across the Universe}}) Towards the end of this year, Uhura's memory was erased, by the [[Nomad]]/[[Tan-Ru]] probe. A natural fast learner, she was re-educated from her mother-tongue of Bantu Swahili back to [[English]]. ({{e|TOS| The Changeling}})
+
+In [[2268]], Uhura was instrumental in finding a cure for the [[ADF syndrome]] that had struck the planet [[Eeiauo]]. Remembering songs that she and an [[Eeiauoan]] friend sang at the Academy, she directed the ''Enterprise'' to the planet [[Sivao]], which was the long-forgotten homeworld of the Eeiauoans. ({{n|TOS|Uhura's Song}})
+
+The culmination of her trust and respect for [[James T. Kirk|Kirk]] over the past half decade surfaced when she admitted to him how the sound of his voice calmed her in times of shipboard crisis. ({{e|TOS|Plato's Stepchildren}}, {{n|TOS|Ex Machina}}) Though it was never made public, the two may have shared a relationship on the border between professional and intimate. An example of this is when Kirk was quick to defend her, while she was assaulted by a [[thrall]] on [[Triskelion]]. ({{e|TOS|The Gamesters of Triskelion}}) One of her lesser-known (and quite embarrassing) moments was her inadvertently seeing Kirk's "birthday suit". This happened, of course, while she made a special errand to Kirk's quarters on [[March]] 22nd. ({{ss|TOS|Surprise!}})
+
+Uhura finally got a shot at command in [[2269]]. After all of the male ''Enterprise'' crewmembers were lured down to {{dis|Taurus II|Taurean system}} by the enchanting women on the planet, Uhura was forced to assume command. ({{n1|TAS|The Lorelei Signal}}) She assumed command once again during the ship's conflict with the [[Crusaders]] on [[Ephrata IV]] when Kirk, Spock and Sulu were trapped on the planet and Scotty was seriously injured in an attack, leaving Uhura the highest-ranking bridge officer. Despite her initial fears, Uhura not only won a game of 'chicken' with Crusader [[Sokis]] when he threatened to use a gravity beam to make the ''Enterprise'' crash into the planet (Correctly deducing that Sokis needed ''Enterprise'' too much to actually destroy it), but was able to devise a plan to defeat the Crusaders' brainwashing. ({{n|TOS|The Weight of Worlds}})
+
+====Return to Earth and the second five year mission====
+When the ''Enterprise'' returned to Earth in [[2270]], following the completion of the [[five-year mission]], Uhura took a post at Starfleet Academy teaching special communications. ({{n|TOS|The Lost Years|Traitor Winds}})
+
+In [[2271]], Uhura was promoted to [[Lieutenant Commander]] and re-assigned to the newly-refitted ''Enterprise'' as chief communications officer. She also used an updated version of [[linguacode]], first ciphered by [[Hoshi Sato]], in the 22nd Century. ({{mnc|TOS|The Motion Picture}}, {{web|ST|StarTrek.com}})
+
+Uhura was assigned to cadet training and [[Starfleet Command]] Communications in [[2277]]. ({{web|ST|StarTrek.com}})
+
+In [[2285]], Uhura was promoted to full [[Commander]]. Later that same year, she received much criticism for choosing a posting at [[Earth]] [[spacedock]]'s [[transporter]] room and communication ops. Her eager assistant, "[[Scott Heisenberg|Mr. Adventure]]" was one to question her choice, which had appealed to her desire for more "peace and quiet" after the recent events of the [[Genesis]] affair. This may have been her first calling to covert operations, as this was all a stage to grant [[Admiral]] Kirk's party safe passage back to the de-commissioned ''Enterprise''. She later made rendezvous with them on [[Vulcan]], having used the transporter system to travel to the Vulcan Embassy on Earth. At the behest of Ambassador [[Sarek]], they were all granted clemency and asylum from [[Starfleet]] jurisdiction for rescuing his son [[Spock]] from a non-sanctioned [[Klingon]] incursion to the [[Genesis]] planet, a galactic controversy of its time. ({{web|ST|StarTrek.com}}, {{mnc|TOS|The Search for Spock}})
+
+====Assignment to the ''Excelsior''====
+Following the destruction of the ''Enterprise'' in [[2285]], Captain Kirk and the command staff are reassigned to the {{uSS|Excelsior|NCC-2000}}, Uhura joins them and is assigned as Chief Communications Officer. ({{c|TOS|Masquerade!}})
+
+Shortly after, Uhura accompanies Sulu and Lt. [[William Bearclaw]] to investigate the smuggling of [[dilithium|dilithium crystals]]. The party discovered that the smugglers were also slavers, and managed to engineer the smugglers capture. ({{c|TOS|The D'Artagnan Three}})
+
+====Assignment to the ''Enterprise'' (NCC-1701-A)====
+Following the [[Cetacean Probe]] crisis on [[2286]], Commander Uhura was assigned to the newly-launched {{uSS|Enterprise|NCC-1701-A|-A}}. ({{n1|TOS|The Voyage Home}})
+
+Later that year, Uhura joined with the renegade [[Vulcan]] [[Sybok]], when he took over the ''Enterprise'' and used the ship to penetrate the [[Great Barrier]], to find the legendary planet [[Sha Ka Ree]]. It was at this time she confessed her affections toward [[Montgomery Scott]], while the two were alone. Even though her emotions were uninhibited on this occasion, he kept composed and decided to maintain a [[Plato]]nic relationship. Scott, however, had told her she was one of the most understanding women (besides ''Enterprise'') he had known. ({{mnc|TOS|The Final Frontier}})
+
+=====Mission to the Quatrin system=====
+In [[2287]], while on shore leave in the [[Quatrain system]], Uhura and Sulu witnessed a multiple murder. Fortunately, one of the victims survived and was beamed aboard the ''Enterprise'' for treatment. The [[Quatrain]] security agency began to investigate the murders and insisted that Uhura and Sulu appear before a board of inquiry to give evidence.
+
+Meanwhile, the Quatrain security director learned that the survivor identified one of his men as the murderer to Captain Kirk, and ordered his second-in-command to kill Uhura and Sulu before they could beam back to the ''Enterprise''. Sulu managed to stop the killer, but was wounded in the attempt, and Uhura managed to steal a shuttlecraft and headed to the nearby ice planet, [[Beta]], with Sulu.
+
+After arriving on Beta, Uhura headed off to find medical help for Sulu, and encountered a group of [[Betan]] rebels who lent assistance and treated Sulu, in exchange for Uhura's help with their communications equipment. At the Betan encampment, Uhura was captured by the security forces, but managed to get a message to the ''Enterprise'' and Commander Chekov and a security team rescued her. ({{c|TOS|{{cd|Veritas}}|Sacrifices and Survivors|Danger...On Ice|Cold Comfort}})
+
+===After the ''Enterprise''===
+Following the [[Praxis]] incident in [[2293]], Uhura once again began teaching at Starfleet Academy. A few months later Uhura joined Captain Spock and Dr. McCoy on a diplomatic mission to [[Qo'noS]] to improve relations, and began working with Klingon musicians and singers to exchange musical ideas and theories. ({{n|TOS|The Last Roundup}})
+
+Also in [[2293]], Uhura left [[Starfleet]] and became the Senior Vice President in charge of Procurement and Delivery for [[Inter-Galactic Systems]]. She was happily stationed somewhere between [[Earth]] and [[Mars]] when [[James T. Kirk]] enlisted her to help save [[Hikaru Sulu]]. She had no future intention of re-joining [[Starfleet]]. She even went so far as to state that the only reason she joined the rescue party was out of loyalty to [[James T. Kirk]]. ({{n|TOS|The Fearful Summons}})
+
+:''The events and timeframes of ''[[The Last Roundup]]'' and ''[[The Fearful Summons]]'' may not be entirely compatible; in such a case one may represent an alternate continuity.''
+
+In [[2294]], Captain Spock assumed command of the {{class|Oberth}} {{uSS|Intrepid II|Oberth class}}, and Commander Uhura came aboard as [[first officer]], for the ship's shakedown cruise. Following the diversion to the planet {{planet|Obsidian}}, Spock resigned his Starfleet commission, and Uhura was promoted to captain and given command of the ''Intrepid II''. ({{n|TOS|{{nd|Vulcan's Forge}}}})
+
+At some point afterwards that year, Uhura tracked down her former crewmate, Montgomery Scott, and asked him gently to move on with life and quit blaming himself following the loss of Captain Kirk, and expressed her condolences and her regret at being unable to make it to the memorial. ({{n|ST|Engines of Destiny}})
+
+In the early [[24th century]], Uhura [[command]]ed the {{uSS|Leondegrance}}. ({{e|PIC|{{ed|Remembrance}}|The Star Gazer}}, {{n|DS9|The Autobiography of Benjamin Sisko}})
+
+By the [[2300s]], Captain Uhura was in command of the {{uSS|Hermes|NCC-10376}}, and in [[2310]], the ''Hermes'' took aboard Doctors [[Gillian Taylor]] and [[Carol Marcus]], who planned to test an experimental [[Genesis Device]] on the planet [[Pacifica]]. However, Marcus and Taylor encountered intelligent life in Pacifica's ocean and the plan was abandoned. ({{ss|TOS|The Hero of My Own Life}})
+
+===Starfleet Intelligence===
+[[file:uhuraCatalystofSorrows.jpg|thumb|Admiral Uhura.]]
+Uhura was first approached by operatives of [[Starfleet Intelligence]] on [[Khitomer]] following the attempted assassination of [[Federation President]] [[Ra-ghoratreii]] in [[2293]]. They offered her a spot in S.I., which Uhura accepted.
+
+For the rest of her Starship career, even when she commanded the ''Hermes'', she was passing on things that she heard on to Starfleet Intelligence. She never spied on Starfleet personnel, only passing on information that she heard on the [[subspace]] frequencies. ({{n|TLE|Catalyst of Sorrows}})
+
+In the years that followed Uhura gradually made her way up the chain of command at Starfleet Intelligence, eventually making her way to the top of the department. She maintained the rank of captain, in part to retain a low profile, but had security clearances higher than some admirals.
+
+In the year [[2343]], Captain Uhura traveled to [[Starbase 47 (24th century)|Starbase 47]] in the midst of the [[Betreka Nebula Incident]] to personally assign operative [[Elias Vaughn]] to assess the situation on [[Raknal IV]]. ({{n|TLE|The Art of the Impossible}})
+
+In [[2344]], Uhura made an unofficial request to Commander [[Saavik]] of the {{uSS|Armstrong|NCC-19212}} to travel to [[Romulus]] and bring back [[Spock]], who had answered a summons sent by a Romulan officer named [[Charvanek]]. ({{n|TOS|Vulcan's Heart}})
+
+In [[2360]], Admiral Uhura sent a team that included Lieutenants [[Benjamin Sisko]], [[Selar]] and [[Tuvok]] on a covert mission behind the borders of the [[Romulan Star Empire]] to gather intelligence on the virulent disease called the [[gnawing]] that had been afflicting the Empire. ({{n|TLE|Catalyst of Sorrows}})
+
+Admiral Uhura remained working in Starfleet Intelligence throughout the [[Dominion War]] and the [[Watraii]] affair of [[2377]]. As of 2377, she is 138 years old. ({{n|TOS|sub=Vulcan's Soul|{{nd|Exodus}}|{{dis1|Exiles|Vulcan's Soul}}}})
+
+===Personal life===
+In [[2360]], Uhura lived alone in a house built into a hillside overlooking the [[Muir Woods]] in [[California]] on [[Earth]]. ({{n|TLE|Catalyst of Sorrows}})
+
+====Friendships and relationships====
+=====Kimara Cretak=====
+Uhura met [[Kimara Cretak]] at the [[Khitomer Conference]] in [[2293]] when the [[Romulan]] was serving as an aide to [[Senator]] [[Pardek]]. Although they never met face-to-face again, they kept in touch via specially coded [[subspace signal]]s. ({{n|TLE|Catalyst of Sorrows}})
+=====Scott Heisenberg=====
+[[Lieutenant junior grade]] [[Scott Heisenberg]] was unceremoniously locked in a closet at phaser-point in the [[Old City Station]] [[transporter room]] by Uhura in [[2285]]. Months later in [[2286]], Uhura ran into Heisenberg at [[Starfleet Headquarters]] where he admitted to her that it wasn't the [[phaser]] she'd pointed at him that scared him, but rather the look she gave him after he called her a "space veteran" and remarked that "her career was winding down". Despite this rather rocky start, the two became friends and Heisenberg ended up working for Uhura in [[Starfleet Intelligence]]. ({{n|TLE|Catalyst of Sorrows}})
+=====Curzon Dax=====
+By [[2360]], Uhura and [[Curzon Dax]] were very good friends. In fact, Curzon wanted a little more than just friendship and actively flirted with Uhura, mostly to no avail. ({{n|TLE|Catalyst of Sorrows}})
+
+===Legacy===
+When {{dis|Nero|Romulan}} and [[Ambassador]] [[Spock]] were sent back to the [[23rd century]], causing what was called the [[Kelvin timeline]] after Nero's assault of the {{uSS|Kelvin|NCC-0514}}, a photo of Uhura and [[uSS Enterprise (NCC-1701-A) personnel|Spock's crewmates]] aboard the {{uSS|Enterprise|NCC-1701-A|-A}} was among the personal effects bequeathed to the alternate {{kt|Spock}} after Ambassador Spock passed away in the [[year]] [[2263]]. ({{m|TOS|Beyond}})
+
+In stories by [[Benny Russell]], Uhura was a character created by Russell. ({{ss|DS9|The Dreamer and the Dream}})
+
+==Starfleet service record==
+{| class="chart"
+|-
+! location !! assignment !! dates !! rank or rate !! assignment insignia !! rank insignia
+|-
+| [[Starfleet Academy]] || student [[officer]] || [[2257]]-[[2261]] || [[cadet]] || align="center" | [[file:starfleet base insignia.jpg|45px|Assignment patch.]] || [[file:2250s cadet sleeve.png|100px|Uniform sleeve.]]
+|-
+| {{uSS|Ahriman}} || rowspan="3" | junior [[communications officer]] || [[2261]] || [[ensign]] || rowspan="2" | || rowspan="4" | [[file:2250s ops officer sleeve.png|100px|Uniform sleeve.]]
+|-
+| {{uSS|Potemkin|NCC-1657}} || rowspan="2" | [[2262]] || rowspan="2" | [[lieutenant junior grade]]
+|-
+| rowspan="4" | {{uSS|Enterprise|NCC-1701| (NCC-1701)}} || align="center" rowspan="3" | [[file:enterprise ops insignia.jpg|30px|Assignment patch.]]
+|-
+| rowspan="3" | chief [[communications officer]] || rowspan="2" | [[2262]]-[[2270]] || rowspan="2" | [[lieutenant]]
+|-
+| [[file:red Lt 2266.png|100px|Sleeve rank.]]
+|-
+| [[2271]]-[[2279]] || rowspan="3" | [[lieutenant commander]] || align="center" | [[file:enterprise 2270s gold insignia.jpg|40px|Assignment insignia.]] || [[file:2273 Lt Comm Ep Gol.png|100px|Epaulet insignia.]] [[file:2273 Lt Cmdr Bei.png|100px|Sleeve insignia.]]
+|-
+| {{uSS|Asimov|NCC-1652}} || chief [[science officer]] || [[2279]] || align="center" rowspan="9" | [[file:starfleet 2280s insignia.jpg|75px|Badge insignia.]] || rowspan="2" | [[file:2285 Lt Cmdr Ep Grey.png|100px|Epaulet insignia.]] [[file:2270s-2350 lcdr sleeve.png|100px]]
+|-
+| rowspan="2" | {{uSS|Enterprise|NCC-1701| (NCC-1701)}} || rowspan="4" | chief [[communications officer]] || rowspan="2" | [[2279]]-[[2285]]
+|-
+| rowspan="4" | [[commander]] || rowspan="4" | [[file:rank starfleet 2270s-2350s sciences-operations commander shoulder.png|100px|Epaulet insignia.]] [[file:2270s-2350 cmdr sleeve.png|100px]]
+|-
+| {{uSS|Excelsior|NCC-2000}} || [[2285]]-[[2286]]
+|-
+| {{uSS|Enterprise|NCC-1701-A| (NCC-1701-A)}} || [[2286]]-[[2293]]
+|-
+| rowspan="2" | {{uSS|Intrepid II|Oberth class}} || [[first officer]] || [[2294]]-[[2296]]
+|-
+| rowspan="2" | [[commanding officer]] || [[2296]] || rowspan="3" | [[captain]] || rowspan="3" | [[file:2285 Capt Ep Whi.png|100px|Epaulet insignia.]] [[file:2270s-2350 capt sleeve.png|100px]]
+|-
+| {{uSS|Hermes|NCC-10376}} || [[2300s]]
+|-
+| rowspan="3" | [[Starfleet Intelligence]] || rowspan="3" | intelligence [[officer]] || circa [[2340s]]
+|-
+| rowspan="2" | circa [[2360s]]–[[2370s]] || rowspan="2" | [[Admiral]] || align="center" | [[file:starfleet 2360s insignia.jpg|45px|Assignment badge.]] || [[file:2350s flag cmd sleeve.png|100px|[[Uniform]] sleeve image.]]
+|-
+| align="center" | [[file:starfleet 2370s insignia.jpg|45px|Assignment badge.]] || [[file:2370s flag cmd sleeve.png|100px|[[Uniform]] sleeve image.]]
+|}
+{{Personal log|{{PAGENAME}}}}
+
+==Appendices==
+===Connections===
+{{Scroll box|
+{{USS Enterprise (NCC-1701) senior staff}}
+{{USS Enterprise (NCC-1701) communications personnel}}
+{{hMS Bounty personnel}}
+{{USS Lexington personnel}}
+{{USS Enterprise (NCC-1701-A) personnel}}
+{{Intrepid personnel}}
+{{starfleet captains (2278-2299)}}
+{{Starfleet Academy personnel}}
+{{UESS Enterprise personnel}}}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|
+* {{stt}}
+;[[2259]]
+:* {{e|SNW|{{ed|Strange New Worlds}}}}
+:* {{e|SNW|Children of the Comet}}
+:* {{e|SNW|Ghosts of Illyria}}
+:* {{e|SNW|Memento Mori}}
+:* {{e|SNW|Spock Amok}}
+:* {{e|SNW|Lift Us Where Suffering Cannot Reach}}
+:* {{e|SNW|The Elysian Kingdom}}
+:* {{e|SNW|All Those Who Wander}}
+:* {{e|SNW|A Quality of Mercy}}
+:* {{e|SNW|The Broken Circle}}
+:* {{e|SNW|Ad Astra per Aspera}}
+:* {{e|SNW|Tomorrow and Tomorrow and Tomorrow}}
+:* {{e|SNW|Among the Lotus Eaters}}
+:* {{e|SNW|{{ed|Charades}}}}
+:* {{e|SNW|Lost in Translation}}
+:* {{e|SNW|Those Old Scientists}}
+:* {{e|SNW|Under the Cloak of War}}
+:* {{e|SNW|Subspace Rhapsody}}
+;[[2260]]
+:* {{e|SNW|{{ed|Hegemony}}}}
+;[[2261]]
+:* {{e|SNW|Wedding Bell Blues}}
+:* {{e|SNW|Shuttle to Kenfori}}
+:* {{e|SNW|A Space Adventure Hour}}
+:* {{e|SNW|Through the Lens of Time}}
+:* {{e|SNW|The Sehlat Who Ate Its Tail}}
+:* {{e|SNW|What Is Starfleet?}}
+:* {{e|SNW|Four-and-a-Half Vulcans}}
+:* {{e|SNW|{{ed|Terrarium}}}}
+:* {{e|SNW|New Life and New Civilizations}}
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+:* {{c|TOS|All Those Years Ago...}} {{small|(flashback)}}
+;[[2266]]
+:* {{e|TOS|The Corbomite Maneuver}}
+:* {{e|TOS|Mudd's Women}}
+:* {{e|TOS|The Man Trap}}
+:* {{e|TOS|The Naked Time}}
+:* {{e|TOS|Charlie X}}
+:* {{e|TOS|Balance of Terror}}
+:* {{e|TOS|What Are Little Girls Made Of?}}
+:* {{e|TOS|Dagger of the Mind}}
+:* {{e|TOS|The Conscience of the King}}
+;[[2267]]
+:* {{e|TOS|The Galileo Seven}}
+:* {{e|TOS|Court Martial}}
+:* {{e|TOS|The Menagerie, Part I}}
+:* {{e|TOS|The Menagerie, Part II}}
+:* {{e|TOS|Shore Leave}}
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|The Squire of Gothos}}
+:* {{e|TOS|Arena}}
+:* {{e|TOS|The Alternative Factor}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|The Return of the Archons}}
+:* {{e|TOS|A Taste of Armageddon}}
+:* {{e|TOS|Space Seed}}
+:* {{n|TOS|The Joy Machine}}
+:* {{e|TOS|This Side of Paradise}}
+:* {{e|TOS|Errand of Mercy}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{e|TOS|Operation -- Annihilate!}}
+:* {{n|TOS|Ishmael}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{e|TOS|{{ed|Metamorphosis}}}}
+:* {{e|TOS|Friday's Child}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{e|TOS|Amok Time}}
+:* {{n|TOS|Gemini}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Changeling}}
+:* {{c|TOS|Siege in Superspace}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{e|TOS|The Deadly Years}}
+:* {{e|TOS|I, Mudd}}
+:* {{n|TOS|The Case of the Colonist's Corpse}}
+:* {{n|TOS|The Galactic Whirlpool}}
+:* {{e|TOS|The Trouble with Tribbles}}
+:* {{en|DS9|Trials and Tribble-ations}}
+:* {{e|TOS|Bread and Circuses}}
+:* {{n|TOS|Twilight's End}}
+:* {{e|TOS|Journey to Babel}}
+:* {{n|TOS|The Vulcan Academy Murders}}
+:* {{n|TOS|The IDIC Epidemic}}
+;[[2268]]
+:* {{e|TOS|A Private Little War}}
+:* {{e|TOS|The Gamesters of Triskelion}}
+:* {{e|TOS|Obsession}}
+:* {{n|TOS|Treaty's Law}}
+:* {{n|TOS|The Rings of Tautee}}
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{e|TOS|A Piece of the Action}}
+:* {{e|TOS|By Any Other Name}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{e|TOS|Return to Tomorrow}}
+:* {{e|TOS|Patterns of Force}}
+:* {{n|TOS|Uhura's Song}}
+:* {{e|TOS|The Ultimate Computer}}
+:* {{e|TOS|The Omega Glory}}
+:* {{e|TOS|{{ed|Assignment: Earth}}}}
+:* {{e|TOS|Spectre of the Gun}}
+:* {{e|TOS|Elaan of Troyius}}
+:* {{n|TOS|Double, Double}}
+:* {{e|TOS|The Enterprise Incident}}
+:* {{e|TOS|And the Children Shall Lead}}
+:* {{n|TOS|Dreams of the Raven}}
+:* {{e|TOS|Spock's Brain}}
+:* {{n|TOS|How Much for Just the Planet?}}
+:* {{e|TOS|Is There In Truth No Beauty?}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{e|TOS|The Tholian Web}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|sub=S31|{{nd|Cloak}}}}
+:* {{e|TOS|For the World is Hollow and I Have Touched the Sky}}
+:* {{e|TOS|Day of the Dove}}
+:* {{e|TOS|Plato's Stepchildren}}
+:* {{n|TOS|First Frontier}}
+:* {{e|TOS|Wink of an Eye}}
+:* {{e|TOS|That Which Survives}}
+:* {{n|TOS|{{nd|One Small Step}}}}
+:* {{n|TOS|Mudd in Your Eye}}
+:* {{e|TOS|Let That Be Your Last Battlefield}}
+:* {{e|TOS|Whom Gods Destroy}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+:* {{e|TOS|The Mark of Gideon}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{e|TOS|The Cloud Minders}}
+:* {{n|TOS|Crisis on Centaurus}}
+:* {{e|TOS|Requiem for Methuselah}}
+:* {{e|TOS|The Savage Curtain}}
+:* {{n|TOS|Faces of Fire}}
+:* {{n|TOS|Assignment: Eternity}}
+:* {{n|TOS|Spock Must Die!}}
+:* {{n|TOS|Spock, Messiah!}}
+:* {{n|TOS|Planet of Judgment}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|The Starless World}}
+:* {{n|TOS|Trek to Madworld}}
+:* {{n|TOS|World Without End}}
+:* {{n|TOS|Devil World}}
+:* {{n|TOS|Perry's Planet}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Trellisane Confrontation}}
+:* {{n|TOS|Killing Time}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|The Cry of the Onlies}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|The Great Starship Race}}
+:* {{n|TOS|The Patrian Transgression}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Lorelei Signal}}
+;[[2270]]
+:* {{e|TAS|The Infinite Vulcan}}
+:* {{e|TAS|Once Upon a Planet}}
+:* {{e|TAS|The Magicks of Megas-tu}}
+:* {{e|TAS|The Terratin Incident}}
+:* {{e|TAS|The Time Trap}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|Albatross}}
+:* {{e|TAS|The Practical Joker}}
+:* {{e|TAS|How Sharper Than a Serpent's Tooth?}}
+:* {{e|TAS|The Counter-Clock Incident}}
+:* {{e|TAS|Bem}}
+:* {{e|TAS|The Slaver Weapon}}
+:* {{n|TOS|The Tears of the Singers}}
+:* {{n|TOS|From the Depths}}
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 1}}
+:* {{n|TOS|The Rise and Fall of Khan Noonien Singh, Volume 2}}
+:* {{n|TOS|The Price of the Phoenix}}
+:* {{n|TOS|The Fate of the Phoenix}}
+:* {{n|TOS|Black Fire}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|{{nd|Corona}}}}
+:* {{n|TOS|Mindshadow}}
+:* {{n|TOS|{{nd|Demons}}}}
+:* {{n|TOS|Chain of Attack}}
+:* {{n|TOS|Bloodthirst}}
+:* {{n|TOS|The Final Nexus}}
+:* {{n|TOS|The Entropy Effect}}
+:* {{n|TOS|The Final Reflection}}
+:* {{n|TOS|{{nd|Garth of Izar}}}}
+:* {{n|TOS|Yesterday's Son}}
+:* {{n|TOS|sub=Fortunes of War|Dreadnought!}}
+:* {{n|TOS|sub=Fortunes of War|Battlestations!}}
+;[[2271]]
+:* {{n|TOS|The Lost Years}}
+:* {{n|TOS|Traitor Winds}}
+;[[2272]]
+:* {{n|TOS|A Flag Full of Stars}}
+:* {{n|TOS|Recovery}}
+;[[2273]]
+:* {{m|TOS|The Motion Picture}}
+:* {{n|TOS|Ex Machina}}
+:* {{n|TOS|Pawns and Symbols}}
+:* {{n|TOS|The Kobayashi Maru}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Enemy Unseen}}
+:* {{n|TOS|Firestorm}}
+2274
+:* {{n|TOS|Ice Trap}}
+:* {{n|TOS|{{nd|Shell Game}}}}
+:* {{n|TOS|Death Count}}
+:* {{n|TOS|The Prometheus Design}}
+:* {{n|TOS|{{nd|Triangle}}}}
+2275
+:* {{n|TOS|The Wounded Sky}}
+:* {{n|TOS|My Enemy, My Ally}}
+:* {{n|TOS|{{nd|Doctor's Orders}}}}
+:* {{n|TOS|Spock's World}}
+:* {{n|TOS|The Better Man}}
+2276
+:* {{n|TOS|The Covenant of the Crown}}
+:* {{n|TOS|Timetrap}}
+:* {{n|TOS|The Romulan Way}}
+:* {{n|TOS|Swordhunt}}
+:* {{n|TOS|Honor Blade}}
+:* {{n|TOS|The Empty Chair}}
+2278
+:* {{n|TOS|{{nd|Rules of Engagement}}}}
+:* {{n|TOS|Deep Domain}}
+2279
+:* {{n|TOS|Wagon Train to the Stars}}
+:* {{n|TOS|{{nd|Belle Terre}}}}
+:* {{n|TOS|Rough Trails}}
+2280
+:* {{n|TOS|The Flaming Arrow}}
+:* {{n|TOS|Thin Air}}
+:* {{n|TOS|{{nd|Challenger}}}}
+:* {{n|TOS|Chainmail}}
+2281
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+2284
+:* {{n|TOS|Strangers from the Sky}}
+2285
+:* {{n|TOS|Time for Yesterday}}
+:* {{m|TOS|The Wrath of Khan}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Who Is... Enigma?}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{m|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Deadly Reflection!}}
+:* {{c|TOS|The Tantalus Trap!}}
+:* {{c|TOS|Masquerade!}}
+:* {{c|TOS|Behind Enemy Lines!}}
+:* {{c|TOS|The Beginning of the End...}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|All Those Years Ago...}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|Around the Clock}}
+:* {{c|TOS|The Last Word}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Vicious Circle!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+;[[2286]]
+:* {{m|TOS|The Voyage Home}}
+:* {{c|TOS|Choices!}}
+:* {{c|TOS|When You Wish Upon a Star...!}}
+:* {{c|TOS|Mudd's Magic!}}
+:* {{c|TOS|What Goes Around...}}
+:* {{c|TOS|The Corbomite Effect!}}
+:* {{c|TOS|Past Perfect}}
+:* {{c|TOS|Getaway}}
+:* {{c|TOS|Idol Threats}}
+:* {{c|TOS|The Stars in Secret Influence}}
+:* {{c|TOS|Haunted Honeymoon}}
+:* {{c|TOS|Hell in a Handbasket}}
+:* {{c|TOS|You're Dead Jim}}
+:* {{c|TOS|Old Loyalties}}
+:* {{c|TOS|Finnegan's Wake!}}
+:* {{n|TNG|The Light Fantastic}}
+;[[2287]]
+:* {{n|TOS|To Reign in Hell: The Exile of Khan Noonien Singh}}
+:* {{m|TOS|The Final Frontier}}
+:* {{n|TOS|In the Name of Honor}}
+:* {{c|TOS|{{cd|Homeworld}}}}
+:* {{c|TOS|The Return!}}
+:* {{c|TOS|The Sentence}}
+:* {{c|TOS|{{cd|Death Before Dishonor}}}}
+:* {{c|TOS|{{dis1|Repercussions|TOS comic}}}}
+:* {{c|TOS|Fast Friends}}
+:* {{c|TOS|Cure All}}
+:* {{c|TOS|Not... Sweeney!}}
+:* {{c|TOS|Going, Going...}}
+:* {{c|TOS|... Gone!}}
+:* {{c|TOS|The First Thing We Do...}}
+:* {{c|TOS|... Let's Kill All the Lawyers!}}
+:* {{c|TOS|Trial and Error!}}
+:* {{n|TOS|{{nd|Probe}}}}
+:* {{n|TOS|The Rift}}
+;[[2288]]
+:* {{c|TOS|So Near the Touch}}
+:* {{c|TOS|A Rude Awakening!}}
+:* {{c|TOS|Tomorrow Never Knows!}}
+:* {{c|TOS|Partners?}}
+:* {{c|TOS|Partners?, The Startling Conclusion!}}
+:* {{c|TOS|Once a Hero!}}
+:* {{c|TOS|God's Gauntlet}}
+:* {{c|TOS|{{cd|The Last Stand}}}}
+:* {{c|TOS|Mission: Muddled}}
+:* {{c|TOS|The Sky Above...The Mudd Below}}
+:* {{c|TOS|Target: Mudd!}}
+:* {{c|TOS|Raise the Defiant}}
+:* {{n1|SA|{{nd|Starfleet Academy}}}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Where There's a Will}}
+:* {{c|TOS|Secrets}}
+:* {{c|TOS|Truth or Treachery}}
+:* {{c|TOS|The Price of Admission!}}
+:* {{c|TOS|Echoes of Yesterday}}
+:* {{c|TOS|Debt of Honor}}
+:* {{c|TOS|{{cd|Veritas}}}}
+:* {{c|TOS|Sacrifices and Survivors}}
+:* {{c|TOS|Danger...On Ice}}
+:* {{c|TOS|Cold Comfort}}
+;[[2293]]
+:* {{m|TOS|The Undiscovered Country}}
+:* {{n|TOS|Best Destiny}}
+:* {{n|TOS|{{nd|Sarek}}}}
+:* {{n|TOS|{{nd|Mind Meld}}}}
+:* {{n|TOS|Shadows on the Sun}}
+:* {{n|TOS|The Last Roundup}}
+:* {{n|TOS|The Ashes of Eden}}
+:* {{n|TOS|The Fearful Summons}}
+:* {{n|TOS|War Dragons}}}}
+
+====References====
+;[[2407]]
+:* {{c|ZP|{{a|Zero Point, Ashcan Issue 1|Ashcan Issue 1}}}}
+
+===External link===
+* {{memoryalpha}}
+{{DEFAULTSORT:Uhura, Nyota}}
+[[category:humans]]
+[[category:musicians]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet operations division personnel]]
+[[category:starfleet command division personnel]]
+[[category:starfleet communications personnel]]
+[[category:starfleet cadets]]
+[[category:starfleet ensigns]]
+[[category:starfleet lieutenants]]
+[[category:starfleet commanders]]
+[[category:starfleet captains]]
+[[category:starfleet admirals]]
+[[category:uSS Potemkin personnel]]
+[[category:uSS Lexington (NCC-1709) personnel]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Excelsior personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:uSS Intrepid II (Oberth class) personnel]]
+[[category:starfleet Intelligence personnel]]
+[[category:time travellers]]
+[[category:2239 births]]
+[[category:singers]]
+[[category:humans (23rd century)]]
+[[category:humans (24th century)]]

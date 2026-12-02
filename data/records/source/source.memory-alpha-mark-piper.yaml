@@ -1,0 +1,59 @@
+id: source.memory-alpha-mark-piper
+type: source
+title: 'Memory Alpha: Mark Piper'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-mark-piper
+    revision_id: 3154910
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Mark Piper
+    url: https://memory-alpha.fandom.com/wiki/Mark_Piper
+    revision_id: 3154910
+    retrieved: '2026-12-01'
+    pageid: 8999
+    timestamp: '2024-05-28T21:17:28Z'
+    categories:
+    - Humans
+    - Medical practitioners
+    - Starfleet sciences personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Officer
+        occupation: Physician, USS Enterprise (NCC-1701)
+        status: Active
+        datestatus: '2265'
+        actor: Paul Fix
+    sections:
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Mark Piper", revision 3154910
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/mark-piper.wiki

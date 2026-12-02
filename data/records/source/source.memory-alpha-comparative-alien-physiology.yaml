@@ -1,0 +1,42 @@
+id: source.memory-alpha-comparative-alien-physiology
+type: source
+title: 'Memory Alpha: Comparative Alien Physiology'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-comparative-alien-physiology
+    revision_id: 2479892
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Comparative Alien Physiology
+    url: https://memory-alpha.fandom.com/wiki/Comparative_Alien_Physiology
+    revision_id: 2479892
+    retrieved: '2026-12-01'
+    pageid: 20544
+    timestamp: '2020-03-14T19:36:26Z'
+    categories:
+    - Scientific literature
+    redirects_from: []
+    sections: []
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Comparative Alien Physiology", revision 2479892
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/comparative-alien-physiology.wiki

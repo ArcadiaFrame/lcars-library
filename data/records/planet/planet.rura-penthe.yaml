@@ -1,0 +1,65 @@
+id: planet.rura-penthe
+type: planet
+title: Rura Penthe
+aliases:
+- Beta Penthe VI
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-rura-penthe
+    revision_id: 3507137
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Beta Penthe star system; Sector 21166; Klingon Zone; Beta Quadrant
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Rura Penthe: Habitable (as of 3196).'
+  tags:
+    sources:
+    - source: source.memory-alpha-rura-penthe
+      revision_id: 3507137
+      section: infobox
+- id: mb-alternate-name
+  claim: Rura Penthe is also called The Alien's Graveyard.
+  field: /designations
+  value:
+  - The Alien's Graveyard
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rura-penthe
+      revision_id: 956560
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-location
+  claim: 'Rura Penthe location: Beta Penthe star system, Qu''Vat sector, Omega Leonis sector block, Beta Quadrant.'
+  field: /location
+  value: Beta Penthe star system, Qu'Vat sector, Omega Leonis sector block, Beta Quadrant
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rura-penthe
+      revision_id: 956560
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-species
+  claim: Rura Penthe is home to Klingon.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-rura-penthe
+      revision_id: 956560
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-rura-penthe, import.memory-beta-rura-penthe (Arcadia
+  approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory
+  says otherwise (Arcadia, Dec 1).

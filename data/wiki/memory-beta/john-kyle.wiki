@@ -1,0 +1,163 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "John Kyle", revision 958339. https://memory-beta.fandom.com/wiki/John_Kyle?oldid=958339
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+:''For the [[mirror universe]] counterpart, see [[Winston Kyle (mirror)]].''
+{{Characterbox|
+type=fed|
+family=no|
+Character Name = John Kyle|
+Image = [[File:John_Kyle.jpg|200px]]|
+Name = John Kyle|
+Gender = Male|
+Species = [[Human]]|
+Marital Status = divorced|
+Spouse(s) = [[Rebecca Kyle]]|
+Children = [[Susan Kyle]] and [[Dawn Kyle]]|
+Affiliation = [[Federation Starfleet]]|
+PrevAssign = [[Communications officer]], [[USS Reliant (NCC-1864)|USS ''Reliant'' (NCC-1864)]]|
+Assign = [[First officer]], [[USS Hood (NCC-1703)|USS ''Hood'' (NCC-1703)]]|
+FinalAssign = |
+Rank = [[Commander]]|
+Insignia = [[File:Rank starfleet 2270s-2350s sciences-operations commander shoulder.png]]|
+|altimage = [[file:25573-18157.jpg|220px]]}}
+'''John Kyle''' (also known as '''Thomas Kyle''' or '''Winston Kyle''') was a male [[human]] [[Starfleet]] [[officer]] who served in the [[23rd century]]. Throughout the bulk of his career, he was a [[transporter]] and [[operations officer]] whose most famous posting was aboard the {{USS|Enterprise|NCC-1701}}.
+
+==Biography==
+[[file:john Kyle 2250.jpg|thumb|[[Starfleet Academy]] [[Cadet]] Kyle.]]
+Kyle was born in [[Sydney]], [[Australia]], on [[Earth]] in [[2241]]. At the [[2259|age of 18]] he entered [[Starfleet Academy]] in [[San Francisco]], and graduated in [[2263]]. [[Ensign]] Kyle was then assigned as a [[transporter chief|transporter technician]] aboard the [[USS Bull Run|USS ''Bull Run'']]. While aboard the ''Bull Run'' he continued to study for his [[starship pilot certificate]], which he completed in [[2264]], and earned a promotion to [[lieutenant, junior grade]]. ({{n|TOS|Traitor Winds}} and {{g|ST|Starship Creator}})
+
+Very shortly prior to his posting aboard the ''Enterprise'', Kyle participated in a dangerous exploratory recovery mission of a crashed, irradiated [[Klingon]] cargo vessel on planet [[Archanis IV]]. ({{n|TOS|That Which Divides}})
+
+===Aboard the ''Enterprise''===
+In [[2265]], Kyle transferred to the ''Enterprise'' where he served until [[2270]] as primary transporter chief, [[engineering]] assistant, and relief [[helmsman]]. (''[[Star Trek: The Original Series]]'' and ''[[Star Trek: The Animated Series]]'')
+
+In [[2267]], Kyle was on duty in the transporter room when the ''Enterprise'' discovered the [[planet]] [[Gateway (planet)|Gateway]]. He had to determine whether it was safe to send a [[landing party]] down to the surface with all the time currents emanating out from the planet, but was knocked out by a crazed [[Leonard McCoy]] as he was completing his computations. ({{e|TOS|The City on the Edge of Forever}}, {{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+===Later career===
+In late [[2273]], Kyle was once again serving aboard the refit USS ''Enterprise'' following the [[Star Trek: The Motion Picture|V'Ger incident]], as [[bridge]] [[science officer]], during such missions as the incident on planet [[Agena|Agena IV]] on [[stardate]] 7323.5. ({{c|TOS|The Expansionist Syndrome}})
+
+John Kyle eventually transferred to the [[USS Reliant (NCC-1864)|USS ''Reliant'']], where he served as communications officer until the ship was hijacked by [[Khan Noonien Singh]]. ({{m|TOS|Star Trek II: The Wrath of Khan}}; {{rpg|WizKids|{{st|Attack Wing}}}})
+
+In [[2293]], Kyle attended [[James T. Kirk]]'s memorial service in the grounds of [[Starfleet Academy]], along with many other former ''Enterprise'' crewmembers. ({{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+:''The [[Cadet's Orientation Sourcebook]] names this character Winston Kyle.''
+:''[[Who's Who in Star Trek, Issue 1]] lists this character as Thomas Kyle.''
+
+==Appendices==
+===Connections===
+{{USS Enterprise (NCC-1701) engineering personnel}}
+{{USS Enterprise (NCC-1701) flight control personnel}}
+{{USS Hood personnel}}
+{{uSS Reliant personnel}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|width=100%|content=
+;[[2264]]
+:* {{n|TOS|Enterprise: The First Adventure}}
+;[[2265]]
+:* {{n|TOS|{{nd|Constitution}}}}
+:* {{n|TOS|{{nd|Enterprise}}}}
+;[[2266]]
+:* {{n|TOS|Present Tense}}
+:* {{n|TOS|{{nd|Past Prologue}}}}
+:* {{n|TOS|The Edge of the Sword}}
+:* {{n|TOS|Killing Blow}}
+:* {{n|TOS|{{nd|River of Blood}}}}
+;[[2267]]
+:* {{n|TOS|Heart of the Sun}}
+:* {{e|TOS|Tomorrow is Yesterday}}
+:* {{n|TOS|Web of the Romulans}}
+:* {{e|TOS|Space Seed}}
+:* {{n|TOS|Seeds of Rage}}
+:* {{n|TOS|Demands of Honor}}
+:* {{c|TOS|sub=New Visions|{{cd|Sam}}}}
+:* {{e|TOS|The City on the Edge of Forever}}
+:* {{c|TOS|sub=The Modala Imperative|A Little Seasoning}}
+:* {{c|TOS|sub=The Modala Imperative|Tools of Tyranny}}
+:* {{c|TOS|sub=The Modala Imperative|{{cd|The Price of Freedom}}}}
+:* {{c|TOS|sub=The Modala Imperative|For Whom the Bell Tolls}}
+:* {{n|TOS|The Disinherited}}
+:* {{e|TOS|Catspaw}}
+:* {{n|TOS|Crisis of Consciousness}}
+:* {{n|TOS|First Strike}}
+:* {{e|TOS|Who Mourns for Adonais?}}
+:* {{n|TOS|Gemini}}
+:* {{e|TOS|The Doomsday Machine}}
+:* {{e|TOS|Wolf in the Fold}}
+:* {{n|TOS|Across the Universe}}
+:* {{e|TOS|The Apple}}
+:* {{e|TOS|Mirror, Mirror}}
+:* {{n|TOS|sub=Legacies|Captain to Captain}}
+:* {{c|TOS|The Argon Affair!}}
+;[[2268]]
+:* {{e|TOS|The Immunity Syndrome}}
+:* {{c|TOS|sub=New Visions|{{cd|Strange New Worlds}}}}
+:* {{n|TOS|The Klingon Gambit}}
+:* {{n|TOS|Mutiny on the Enterprise}}
+:* {{n|TOS|A Choice of Catastrophes}}
+:* {{c|TOS|sub=New Visions|Time's Echo}}
+:* {{c|TOS|sub=New Visions|1971/4860.2}}
+:* {{c|TOS|sub=New Visions|{{cd|Robot}}}}
+:* {{c|TOS|The Dream Walkers}}
+:* {{n|TOS|Ghost-Walker}}
+:* {{n|TOS|{{nd|Legacy}}}}
+:* {{n|TOS|The Starship Trap}}
+:* {{n|TOS|Windows on a Lost World}}
+:* {{n|TOS|{{nd|Sanctuary}}}}
+;[[2269]]
+:* {{e|TOS|The Lights of Zetar}}
+:* {{n|TOS|The Weight of Worlds}}
+:* {{n|TOS|Faces of Fire}}
+:* {{n|TOS|Vulcan!}}
+:* {{n|TOS|That Which Divides}}
+:* {{n|TOS|Death's Angel}}
+:* {{n|TOS|The Three-Minute Universe}}
+:* {{n|TOS|{{nd|Renegade}}}}
+:* {{n|TOS|{{nd|Memory Prime}}}}
+:* {{n|TOS|{{nd|Prime Directive}}}}
+:* {{e|TAS|Beyond the Farthest Star}}
+:* {{e|TAS|One of Our Planets Is Missing}}
+:* {{e|TAS|The Survivor}}
+:* {{e|TAS|Bem}}
+:* {{e|TAS|More Tribbles, More Troubles}}
+:* {{e|TAS|Mudd's Passion}}
+:* {{e|TAS|The Terratin Incident}}
+;[[2270]]
+:* {{n|TOS|Crossroad}}
+:* {{n|TOS|The Antares Maelstrom}}
+:* {{n|TOS|The Abode of Life}}
+:* {{n|TOS|Bloodthirst}}
+;[[2273]]
+:* {{c|TOS|The Expansionist Syndrome}}
+:* {{n|TOS|Home Is the Hunter}}
+:* {{n|TOS|Firestorm}}
+;[[2275]]
+:* {{n|TOS|My Enemy, My Ally}}
+;[[2279]]
+:* {{n|TOS|Living Memory}}
+;[[2285]]
+:* {{m|TOS|The Wrath of Khan}}
+;[[2293]]
+:* {{n|TOS|{{nd|Mind Meld}}}}
+|}}
+
+====References====
+* {{n|TOS|A Contest of Principles}}
+
+===External links===
+* {{memoryalpha|Kyle}}
+
+{{DEFAULTSORT:Kyle, John}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet commanders]]
+[[category:starfleet engineers]]
+[[category:starfleet lieutenants]]
+[[category:starfleet transporter chiefs]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:uSS Hood (NCC-1703) personnel]]
+[[category:uSS Reliant personnel]]
+[[Category:USS Shenzhou personnel]]

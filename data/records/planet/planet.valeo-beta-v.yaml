@@ -1,0 +1,41 @@
+id: planet.valeo-beta-v
+type: planet
+title: Valeo Beta V
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-valeo-beta-v
+    revision_id: 3170056
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  location: Coordinates 2755.9753; Alpha or Beta Quadrant
+  class: L
+  kind: planet
+facts:
+- id: ma-status
+  claim: 'Valeo Beta V: Intact (as of 2259).'
+  tags:
+    sources:
+    - source: source.memory-alpha-valeo-beta-v
+      revision_id: 3170056
+      section: infobox
+- id: mb-location
+  claim: 'Valeo Beta V location: Valeo Beta star system.'
+  field: /location
+  value: Valeo Beta star system
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-valeo-beta-v
+      revision_id: 847548
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-valeo-beta-v, import.memory-beta-valeo-beta-v (Arcadia
+  approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory
+  says otherwise (Arcadia, Dec 1).

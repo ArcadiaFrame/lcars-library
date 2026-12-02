@@ -1,0 +1,20 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Karagite Order of Heroism", revision 3037962. https://memory-alpha.fandom.com/wiki/Karagite_Order_of_Heroism?oldid=3037962
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+The '''Karagite Order of Heroism''' was a [[Starfleet]] [[Medals and awards|insignia]] awarded to new members of the Karagite Order. This order recognized [[officer]]s who demonstrated exceptional valor and heroism.
+
+[[Captain]] [[James T. Kirk]] was nominated and accepted for a Karagite Order of Heroism in the mid-[[23rd century]]. ({{TOS|Court Martial}})
+
+=== Holodeck simulation &ndash; Captain Riker ===
+[[File:Riker personnel file 2 remastered.jpg|thumb|Karagite Order of Heroism on Riker's service record]]
+In [[2367]], while exploring a [[cavern]] on [[Alpha Onias III]], [[Commander]] [[William T. Riker]] was rendered unconscious by [[gas]]es. While unconscious, [[neural scanner]]s scanned Riker's [[brain]]. The scanners used elements of Riker's reality and constructed a [[holodeck simulation]] with those elements interspersed throughout, so that it felt real to him. What Riker wanted, the scanners made possible.
+
+In one of these simulations, on [[stardate]] 58384, Captain Riker was nominated for the Karagite Order of Heroism for his role in capturing a [[Romulan]] [[warship]], while this ship was attempting the capture of 47 Starfleet [[officer]]s. In the simulated [[2383]], this insignia was mentioned in Riker's service record that was on display in his [[quarters]] on the ''Enterprise''-D. ({{TNG-R|Future Imperfect}}, ''[[okudagram]]'')
+
+{{bginfo|For the remastered episode of "Future Imperfect", the original text of Riker's service record was replaced.}}
+
+==External link==
+*{{mbeta}}
+
+[[de:Karagite-Orden für Heldentum]]
+[[Category:Awards]]

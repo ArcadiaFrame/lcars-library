@@ -1,0 +1,85 @@
+id: ship.uss-discovery
+type: ship
+title: USS Discovery
+aliases:
+- NCC-1031
+- NCC-1031-A
+- USS Discovery (NCC-1031)
+- USS Discovery (NCC-1031-A)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-uss-discovery
+    revision_id: 3514142
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  registry: NCC-1031(original,finalmission);NCC-1031-A(post-refit)
+  operator: org.starfleet
+  fate:
+    what: Reported destroyed (2258); Active (3196); Abandoned in deep space (33rd century)
+  name: Discovery
+  prefix: USS
+facts:
+- id: ma-class
+  claim: USS Discovery is Crossfield class (refit).
+  tags:
+    sources:
+    - source: source.memory-alpha-uss-discovery
+      revision_id: 3514142
+      section: infobox
+- id: mb-registry
+  claim: USS Discovery's registry is NCC-1031, NCC-1031-A.
+  field: /registry
+  value: NCC-1031,NCC-1031-A
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-discovery
+      revision_id: 983082
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-class
+  claim: USS Discovery is Crossfield class.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-discovery
+      revision_id: 983082
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-launched
+  claim: USS Discovery was launched 2256..
+  field: /launched
+  value:
+    year: 2256
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-discovery
+      revision_id: 983082
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-status
+  claim: 'USS Discovery: reported destroyed (2257); active (3191); abandoned (43rd century).'
+  field: /fate
+  value:
+    what: reported destroyed (2257); active (3191); abandoned (43rd century)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-uss-discovery
+      revision_id: 983082
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-uss-discovery, import.memory-beta-uss-discovery
+  (Arcadia approved creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington
+  theory says otherwise (Arcadia, Dec 1).

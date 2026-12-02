@@ -1,0 +1,82 @@
+id: source.memory-alpha-where-no-man-has-gone-before-episode
+type: source
+title: 'Memory Alpha: Where No Man Has Gone Before (episode)'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-where-no-man-has-gone-before-episode
+    revision_id: 3479993
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Where No Man Has Gone Before (episode)
+    url: https://memory-alpha.fandom.com/wiki/Where_No_Man_Has_Gone_Before_(episode)
+    revision_id: 3479993
+    retrieved: '2026-12-01'
+    pageid: 21
+    timestamp: '2026-06-09T21:39:03Z'
+    categories:
+    - TOS episodes
+    redirects_from: []
+    infobox:
+      template: sidebar episode
+      fields:
+        '1': ''
+        writer: Samuel A. Peeples
+        director: James Goldstone
+        date: 1312.4–1313.8 (2265)
+    sections:
+    - Summary
+    - Teaser
+    - Act One
+    - Act Two
+    - Act Three
+    - Act Four
+    - Log entries
+    - Memorable quotes
+    - Background information
+    - The second pilot
+    - Story and script
+    - Production
+    - Sets and props
+    - Cast and characters
+    - Effects
+    - Preview
+    - Reception
+    - Apocrypha
+    - Remastered information
+    - Production timeline
+    - Video and DVD releases
+    - Links and references
+    - Starring
+    - Also starring
+    - Guest stars
+    - Featuring
+    - Uncredited co-stars
+    - Stunt doubles
+    - References
+    - S/COMS references
+    - Unused references
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Where No Man Has Gone Before (episode)", revision
+      3479993
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/where-no-man-has-gone-before-episode.wiki

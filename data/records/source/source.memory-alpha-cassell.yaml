@@ -1,0 +1,50 @@
+id: source.memory-alpha-cassell
+type: source
+title: 'Memory Alpha: Cassell'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-cassell
+    revision_id: 3496158
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Cassell
+    url: https://memory-alpha.fandom.com/wiki/Cassell
+    revision_id: 3496158
+    retrieved: '2026-12-01'
+    pageid: 322265
+    timestamp: '2026-07-25T13:33:23Z'
+    categories:
+    - Martians
+    redirects_from: []
+    infobox:
+      template: Sidebar individual
+      fields:
+        species: ''
+        rank: Battle commander
+        status: Deceased
+        datestatus: 65 million years ago
+        actor: Saffron Burrows
+    sections: []
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Cassell", revision 3496158
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/cassell.wiki

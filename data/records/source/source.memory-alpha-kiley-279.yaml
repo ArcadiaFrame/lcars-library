@@ -1,0 +1,59 @@
+id: source.memory-alpha-kiley-279
+type: source
+title: 'Memory Alpha: Kiley 279'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-kiley-279
+    revision_id: 3524044
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Kiley 279
+    url: https://memory-alpha.fandom.com/wiki/Kiley_279
+    revision_id: 3524044
+    retrieved: '2026-12-01'
+    pageid: 280218
+    timestamp: '2026-11-01T01:28:56Z'
+    categories:
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Kiley 279
+        orbital: USS Enterprise at Kiley 279.jpg
+        class: M
+        type: Planet
+        affiliation: United Federation of Planets
+        status: Habitable
+        datestatus: '3196'
+        satellites: At least 5 moons
+        species: Kiley
+        location: Kiley system; Kiley Local sector; Alpha Quadrant
+        surface: Kiley 279 city.jpg
+    sections:
+    - Astronomical data
+    - History
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Kiley 279", revision 3524044
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/kiley-279.wiki

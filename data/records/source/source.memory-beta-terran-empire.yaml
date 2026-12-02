@@ -1,0 +1,80 @@
+id: source.memory-beta-terran-empire
+type: source
+title: 'Memory Beta: Terran Empire'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-terran-empire
+    revision_id: 968182
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Terran Empire
+    url: https://memory-beta.fandom.com/wiki/Terran_Empire
+    revision_id: 968182
+    retrieved: '2026-12-01'
+    pageid: 4707
+    timestamp: '2026-05-26T05:45:13Z'
+    categories:
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from video games
+    - Mirror universe states
+    - States
+    - Temporal Liberation Front members
+    - Terran Empire
+    redirects_from:
+    - Terran Federation
+    - United Empire of Planets
+    sections:
+    - History
+    - Origins
+    - 22nd century
+    - 23rd century
+    - Fall of the Empire
+    - Spock's plan
+    - 24th century
+    - Origins
+    - 23rd century
+    - Spock's defeat
+    - The Empire Lives
+    - Invasion of the prime reality
+    - Excelsior crossover
+    - Dark Mirror
+    - Fearful Symmetry
+    - Q&A
+    - 25th century
+    - Second Fall of the Empire
+    - Subjugated species
+    - Appendices
+    - Connections
+    - Background
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Terran Empire", revision 968182
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/terran-empire.wiki

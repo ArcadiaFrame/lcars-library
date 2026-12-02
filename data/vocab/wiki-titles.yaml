@@ -1,0 +1,28 @@
+# Record id -> page title on each wiki, where our title differs from the
+# wiki's (spec 07). The importer matches pages to records by: this map, then
+# the wiki page a record already cites as a source, then title, then aliases.
+# A missing site key means "same as our title". `null` means "no page there".
+# [Guess] titles below were picked by hand; the importer reports any that
+# come back missing or as disambiguation pages.
+
+event.battle-of-the-binary-stars: { memory-alpha: Battle of the Binary Stars, memory-beta: Battle of the Binary Stars }
+event.klingon-war:                { memory-alpha: Federation-Klingon War (2256-57), memory-beta: Federation-Klingon War of 2256-2257 }
+event.galactic-barrier-crossing-2265: { memory-alpha: Where No Man Has Gone Before (episode), memory-beta: null }
+event.treaty-of-armens-2255:      { memory-alpha: Treaty of Armens, memory-beta: Treaty of Armens }
+event.tycho-iv-2257:              { memory-alpha: Tycho IV, memory-beta: Tycho IV }
+event.red-angel-2257:             { memory-alpha: Red Angel, memory-beta: Red Angel }
+award.starfleet-decoration-for-valor: { memory-alpha: Decoration for Valor, memory-beta: null }
+award.starfleet-surgeons-decoration:  { memory-alpha: Starfleet Surgeons, memory-beta: null }   # [Guess] may be the society, not the award
+award.grankite-order-of-tactics:  { memory-alpha: Grankite Order of Tactics, memory-beta: Grankite Order of Tactics }
+person.connor:   { memory-alpha: Danby Connor, memory-beta: Danby Connor }
+person.leland:   { memory-alpha: Leland, memory-beta: Leland }
+system.sol:      { memory-alpha: Sol system, memory-beta: Sol }
+award.prantares-ribbon-of-commendation: { memory-alpha: Preantares Ribbon of Commendation, memory-beta: Prantares Ribbon }
+award.legion-of-honor:            { memory-beta: null }
+award.medal-of-honor:             { memory-beta: Starfleet Medal of Honor }
+award.palm-leaf-of-axanar-peace-mission: { memory-beta: Palm Leaf of Axanar }
+person.eddie-leslie:  { memory-alpha: Leslie, memory-beta: null }
+person.john-kyle:     { memory-alpha: Kyle }
+person.vinci-desalle: { memory-alpha: DeSalle, memory-beta: Vincent DeSalle }
+ship.farragut:        { memory-alpha: USS Farragut (NCC-1647), memory-beta: USS Farragut (NCC-1647) }
+person.garrovick:     { memory-beta: Stephen Garrovick (I) }   # MB "Garrovick" is a disambiguation page

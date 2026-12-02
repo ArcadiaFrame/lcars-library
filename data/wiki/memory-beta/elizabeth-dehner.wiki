@@ -1,0 +1,59 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Elizabeth Dehner", revision 778456. https://memory-beta.fandom.com/wiki/Elizabeth_Dehner?oldid=778456
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{alternate counterparts|Elizabeth Dehner}}
+{{characterbox
+| type = fed
+| Character Name = Elizabeth Dehner
+| Image = [[file:elizabeth Dehner.jpg|220px|Cover image.]]
+| Gender = female
+| Species = [[Human]]
+| Died = [[2265]]
+| Temporal Displacement =
+| Father = [[Gerald Dehner]]
+| Sibling(s) =
+| Marital Status = single
+| Spouse(s) =
+| Children =
+| Height = 5'10"
+| Weight = 141 lbs.
+| Eye Color = Blue
+| Hair Color = Blonde
+| Affiliation = [[Federation]], [[Starfleet]]
+| PrevAssign =
+| Assign =
+| FinalAssign = [[psychiatry]], {{uSS|Enterprise|NCC-1701}}
+| Rank =
+| Insignia = [[file:enterprise sci insignia.jpg|25px|Assignment image.]] [[file:2250s sci officer sleeve.png|Sleeve image.]]
+}}
+[[Doctor]] '''Elizabeth Dehner''' was a [[Starfleet]] [[psychiatrist]] who served aboard the {{uSS|Enterprise|NCC-1701}} in the mid-[[2260s]].
+
+==Biography==
+Elizabeth Dehner, the daughter of [[Gerald Dehner]], was born in [[Delman]], [[Newstate]] on [[stardate|stardate 1089.5]]. ({{e|TOS|Where No Man Has Gone Before}}. {{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+She wrote her thesis based on herself regarding her [[Duke-Heidelburg Quotient]] and [[Esper]] abilities.  This helped earn her degree in psychiatry.  Dehner then worked on postgraduate studies at the [[Vega IV Institute]], showing that some natives had esper abilities such as [[telekinesis]], pyrokinesis and could change the weather with their minds. ({{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+By [[2264]], Dehner was in residence at the [[Federation]] colony on [[Aldebaran III]]. In early [[2265]], Dehner accepted a posting to the USS ''Enterprise'', under the command of [[Captain]] [[James T. Kirk]], for a long-term study of the affect of space duty on the human psyche (particularly in crisis situations), using the ''Enterprise'' crew as an example. ({{n|TOS|Strangers from the Sky}}, {{c|TOS|Who's Who in Star Trek, Issue 1}})
+
+However, a few months after Dehner's posting to the ''Enterprise'', the ship was ordered to patrol beyond the [[galactic barrier]] to rescue a [[message buoy]] from the {{pre|SS|Valiant}}. While breaching the barrier, Dehner and 10 other officers were effected by a strange phenomena, but only Dehner and [[Lieutenant Commander]] [[Gary Mitchell]] survived. While Dehner seemed initially unaffected by the field, Mitchell began to exhibit god-like abilities, which was discovered to be linked to the ESP ratings of the crew, with Mitchell and Dehner having the highest ratings. With Mitchell becoming more powerful and placing the ''Enterprise'' at risk, Captain Kirk decided to abandon him on [[delta Vega I|Delta Vega]].
+
+While on Delta Vega, Dehner began to exhibit the same powers and freed Mitchell so they could both rule the planet. However, Captain Kirk was able to appeal to her sense of duty, and Dehner attacked Mitchell and drained his powers so Kirk could kill him. In doing this, she sacrificed her life and died on Delta Vega. ({{en|TOS|sub=Star Trek 8|Where No Man Has Gone Before}})
+
+The avatar of the {{dis|Totality|Andromeda}}, [[Norinda]], briefly assumed Dr Dehner's form during an attempt to bring Captain Kirk into the Totality. ({{n|TOS|Captain's Glory}})
+
+==Connections==
+{{uSS Enterprise (NCC-1701) medical personnel}}
+
+==External links==
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Dehner, Elizabeth}}
+[[category:Humans]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (23rd century)]]
+[[category:Starfleet medical personnel]]
+[[category:USS Enterprise (NCC-1701) personnel]]
+[[category:Starfleet casualties]]
+[[category:2265 deaths]]
+[[category:Doctors]]
+[[Category:Humans (23rd century)]]

@@ -1,0 +1,209 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Saavik", revision 983503. https://memory-beta.fandom.com/wiki/Saavik?oldid=983503
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler}}
+{{mirror counterpart}}
+{{characterbox
+| type = fed
+| Image = saavik.jpg
+| Gender = female
+| Species = half-[[Romulan]]/half-[[Vulcan]]
+| Born = [[2264]]
+| Father = [[Sivak]] (biological), [[Sarek]] (adoptive)
+| Mother = [[T'Pala]] (biological), [[Amanda Grayson]] (adoptive)
+| Marital Status = married
+| Spouse(s) = [[Spock]]
+| Affiliation = [[Federation]], [[Starfleet]]
+| PrevAssign = [[CO]], {{uSS|Alliance|Excelsior class}}
+| Assign = [[chief engineer]], {{USS|Endeavour}}
+| Icon1 = {{iconUFP|24th}} {{icon|starfleet 2370s insignia.jpg|Starfleet}}
+| Occupation = [[space]] [[officer]]
+| Rank = [[captain]] ([[2379]])
+| Insignia = [[file:2373 cmd sleeve.png|110px|Uniform sleeve image.]] [[file:2370s cmd capt.png|110px|Uniform collar rank insignia image.]] [[file:2373 cmd dress sleeve.png|110px|Dress uniform sleeve image.]] [[file:2370s cmd capt dress.png|110px|Dress uniform collar rank insignia image.]]
+| altimage = saavik TWoK.jpg
+| altcaption = Saavik ([[2285]]).
+|Other Relatives=[[Michael  Burnham]] (adoptive sister-in-law)}}
+'''Saavik''' was a half-[[Romulan]]/half-[[Vulcan]] woman who overcame her difficult childhood to become a successful [[Starfleet]] officer and wife to [[Ambassador]] [[Spock]].
+{{family2|Spock}}
+
+==Biography==
+===Early years===
+Saavik was born on the [[planet]] [[Hellguard]] in [[2264]]. Saavik had a harsh childhood living on Hellguard, a planet which bordered the Romulan [[Neutral Zone]]. In the [[Romulan language]], her name means "little [[cat]]." Her life changed in [[2274]] when the [[Vulcan]] vessel ''[[Symmetry]]'' arrived and she was rescued by [[Commander]] [[Spock]]. Spock took a leave of absence and began to teach Saavik the Vulcan way of life, but had great difficulty with her. After a year of living on [[Dantria IV]], Spock decided to take Saavik to [[Vulcan (planet)|Vulcan]] where he would care for her with the help of [[Sarek]] and [[Amanda Grayson|Amanda]]. ({{n|TOS|The Pandora Principle}}; {{c|TOS|sub=Untold Voyages|Worlds Collide}})
+
+In accordance with Vulcan traditions, Sarek arranged for Saavik to be bonded to a young Vulcan boy named [[Xon]], whose original bond-mate had tragically died in an accident. ({{c|TOS|sub=Saavik's Story|Pon Far!}})
+
+Saavik was given an excellent upbringing on Vulcan and soon embraced the Vulcan way of life, but decided that she wanted to follow Spock into Starfleet and entered [[Starfleet Academy]] in [[2281]], assigned to live in [[Residence Complex Three]]. Her time at the Academy was not the easiest, and many of her classmates viewed her as an enemy, but she became a valuable resource for Starfleet in interpreting intelligence data and putting many myths to rest about Romulan psychology. She also forged a friendship with Cadet [[Peter Preston]], whom she tutored in Advanced Theoretical Mathematics. ({{n|TOS|The Pandora Principle|The Captain's Daughter}}; {{n1|TOS|The Wrath of Khan}})
+
+===Starfleet career===
+[[File:Saavik TVH.jpg|thumb|left|Saavik in [[2286]]]]
+Saavik was granted her commission while still studying at Starfleet Academy. In [[2285]], as a [[Lieutenant, junior grade]], she served as navigator of the {{USS|Enterprise|NCC-1701}} under [[Admiral]] [[James T. Kirk]] on their mission to recover the [[Genesis Device]]. ({{mnc|TOS|Star Trek II: The Wrath of Khan}}) 
+
+After Spock's death, she replaced him as science officer on board the ''Enterprise''. Kirk had some trouble in dealing with this change, treating her differently because of his grief. After they both conversed with Dr McCoy on the matter, Kirk relented his attitude towards Saavik, allowing her to acompany him on an away team to investigate a wormhole stabilised by the Klingons. There they found a highly-armed [[Klingon space station]]. ({{c|TOS|The Wormhole Connection}}) Finding that the Klingon leadership had been influenced into attacking the Federation by [[Excalbian]]s, Saavik acompanied Kirk to [[Organia]], where he persuaded the Excalibians to release their influence on the galactic leadership and fight the [[Organian]]s instead. ({{c|TOS|Deadly Allies}})
+
+Soon after, Saavik began to feel the effects of ''[[pon farr]]'', the Vulcan mating urge. She sought out Xon, who was working undercover for [[Starfleet Intelligence]] with the [[Romulan Star Empire]], to the [[galactic barrier]] where the Romulans were trying to duplicate the experiment that gave [[Gary Mitchell]] his [[god]]-like powers. With the assistance of the ''Enterprise'', Saavik and Xon defeated the Romulan plot. With the needs of their ''Pon-Farr'' sated, Saavik and Xon returned to their respective assignments. ({{c|TOS|sub=Saavik's Story|{{cd|Blood Fever}}}})
+
+That same year, she transferred to the {{USS|Grissom|NCC-638}}, along with [[Doctor]] [[David Marcus]]. The two discovered the reborn and rapidly maturing Spock on the surface of the [[Genesis Planet]], where they were stranded after the destruction of the ''Grissom'' by [[Klingon]]s. Saavik helped guide the young Spock through the ''[[pon farr]]'', and accompanied him, and the former crew of the ''Enterprise'', back to Vulcan to be rejoined with his ''[[katra]]''. ({{mnc|TOS|Star Trek III: The Search for Spock}}) Saavik remained on Vulcan following Spock's departure, wishing Kirk well on his journey back to Earth. ({{mnc|TOS|Star Trek IV: The Voyage Home}}) 
+
+:''In the novelizations of ''[[Star Trek II: The Wrath of Khan]]'' and ''[[Star Trek III: The Search for Spock]]'' Saavik had started a romantic relationship with Dr Marcus which led to her transferring to the USS ''Grissom.''
+:''The ''[[Strange New Worlds II]]'' story "[[The First Law of Metaphysics]]" has Saavik remaining on Vulcan from 2285 until at least [[2293]], teaching at the [[Institute for the Transmission of Vulcan Culture]]. This is contradicted by several other stories which have her as part of the crew of the {{USS|Enterprise|NCC-1701-A|-A}}.
+:''Early draft scripts for ''The Voyage Home'' included dialogue that Saavik was carrying Spock's child due to the pon far-related events of ''The Search for Spock''. This, however, was dropped from the final film and was not directly referenced in the novelization. [[Harve Bennett]] did, however, claim that at least one scene related to the pregnancy was filmed.
+
+In 2289, Saavik participated in a secret, extralegal mission aboard the USS ''Enterprise'' NCC-1701-A involving [[Kor|Commander Kor]] of the [[Klingon Empire]] and a representative of the [[Romulan Star Empire]], in an attempt to end the threat of an [[Extragalactic races and cultures|extragalactic]] life-form responsible for the destruction of the [[USS Farragut (NCC-1647)|USS ''Farragut'']] some thirty-two years earlier ({{c|TOS|Debt of Honor}}). The following year, [[2290]], following the promotion of [[Hikaru Sulu]] to Captain of the {{USS|Excelsior|NCC-2000}}, Saavik rejoined the ''Enterprise'' crew, this time serving on the ''Enterprise''-A full time. ({{c|TOS|Tests of Courage}})
+
+On stardate 8625.2, Lieutenant Saavik and Captain Spock were part of a diplomatic mission to [[Mardelva]]. During an attempted coup on the planet, their shuttle was caught in the crossfire and crashed on the planet's surface. ({{c|TOS|Coup d'État}})
+
+On stardate 8748.4, Saavik was assigned an undercover mission into Romulan space to retrieve Professor [[David Erikson]], who was attempting to defect from the Federation. ({{c|TOS|{{cd|Renegade}}}})
+
+At some point prior to [[2290]], Saavik served aboard the {{USS|Whipple}}, where the starship encountered stellar energy pulse phenomena on several occasions. Also, before 2291, Saavik had also briefly served on the {{class|Oberth}} starship {{USS|Tinian}}. ({{c|ST|{{cd|Runaway}}|A Question of Loyalty}})
+
+In the year [[2291]], she was present when the ''Enterprise''-A was sent to the planet [[Mestiko]] to retrieve a weapon stolen by a local terrorist group called the [[Torye]]. ({{eb|TOS|sub=Mere Anarchy|The Blood-Dimmed Tide}})
+
+She served on the ''Enterprise-A'' for two years before a disagreement with Spock about his new protégé, [[Valeris]], prompted her to request a transfer. ({{c|TOS|A Question of Loyalty}})
+
+:''According to the novelization of ''[[Star Trek VI: The Undiscovered Country]]'', Saavik met Valeris at a governmental office in [[shi'Kahr]], and was responsible for her sponsorship with Spock.
+
+In [[2293]], Saavik attended [[James T. Kirk]]'s memorial service in the grounds of [[Starfleet Academy]], along with many other former ''Enterprise'' crewmembers. ({{n|TOS|sub=Crucible|The Fire and the Rose}}).
+
+====After the ''Enterprise''====
+Saavik was an eyewitness to the events of the [[Tomed Incident]] in [[2311]]. During that time, a child ran from her in terror at the sight of her "Romulan" features.
+
+Saavik made her way up through the ranks, and by the year [[2329]], Saavik had become the [[first officer]] of the {{USS|Armstrong|NCC-19212}}. She held that post until at least [[2344]]. 
+
+She and Spock had remained close over the years, and their relationship eventually grew beyond camaraderie into something more. In 2329, the couple became ''betrothed'' in a formal ceremony on planet Vulcan that was attended by [[Admiral]] [[Leonard McCoy]] and Lieutenant [[Jean-Luc Picard]].
+
+In [[2344]], she was sent to the Romulan Star Empire on an unofficial assignment by Captain [[Nyota Uhura|Uhura]] of Starfleet Intelligence to retrieve Spock, who had answered a mysterious summons from the Romulan commander [[Charvanek]]. When Saavik arrived on [[Romulus]], she found the Romulan capital in a state of turmoil.
+
+The mad [[Praetor]] [[Draleth]] was planning on launching an unprovoked attack on the [[Klingon]] colony at [[Narendra III]] in order to start a quadrant-wide war. Spock instructed Saavik to leave Romulus and raise the alarm for Narendra while Spock (who was suffering from the beginning stages of ''Pon-Farr'') and his ally [[Ruanek]] took care of Draleth.
+
+Saavik managed to reach the {{USS|Enterprise|NCC-1701-C|-C}}, who went on to defend Narendra, while sending Saavik back to Vulcan, where she was soon reunited with Spock. Soon after, the couple were officially married in another ceremony, this one attended by both McCoy and Uhura. ({{n|TOS|Vulcan's Heart}})
+
+By [[2407]], Saavik was the [[chief engineer]] aboard the {{USS|Endeavour}} under the command of [[Raffaela Musiker]]. ({{c|ST|sub=Zero Point|{{a|Zero Point, Issue 1|Issue 1}}}})
+
+===Alternate realities===
+====First Splinter timeline====
+=====The USS ''Alliance''=====
+Saavik eventually rose to the rank of captain, and was content for a time to command science vessels while the Federation was at peace. When the war with the [[Dominion]] broke out in [[2373]], she requested command of a combat-worthy vessel, and was given command of the {{USS|Alliance|Excelsior class}}.
+
+At some point during the war in [[2374]] she was injured in ship-to-ship combat and transferred to home duty on Vulcan. Her former first officer, Captain {{dis|Howe|Captain}}, sent her a "get well cactus" that she described to Spock as "a superfluous xerophyte". 
+
+While on Vulcan, Saavik accepted command of the planet's defences. ({{ss|ST|Blood Sacrifice}})
+
+In early 2377, she led a diverse convoy of vessels into the space of the mysterious [[Watraii]], who had announced plans for a genocidal war against the Romulan Star Empire. In this first encounter, Admiral [[Pavel Chekov]] was believed to have been killed in a [[transporter]] accident. ({{n|TOS|sub=Vulcan's Soul|{{nd|Exodus}}}})
+
+After it was discovered by Uhura that Chekov had not been killed, but was instead languishing in a Watraii prison cell, Saavik took the ''Alliance'' back into Watraii space for a rescue operation. The effort was successful, but Saavik had to deal with the immediate consequences of the rescue operation. ({{n|TOS|sub=Vulcan's Soul|{{nd1|Exiles|Vulcan's Soul}}|Epiphany}})
+
+As of [[2379]], Saavik was still in command of the ''Alliance''. ({{n|TTN|Taking Wing}})
+
+====Other alternate realities====
+[[File:Early Voyages alternate timeline.jpg|thumb|The crew of the {{USS|Enterprise|NCC-1701-A|-A}} in an [[alternate timeline]]]]
+In an [[alternate timeline]] created when [[Yeoman]] [[J. Mia Colt]] was sent forward in time from [[2254]] to [[2293]] after her [[tricorder]] scans released the [[tachyon]] energy contained in an [[Algolian]] artifact known as a Keepsake, Saavik served as a junior [[science officer]] aboard the {{USS|Enterprise|NCC-1701-A|-A}}.
+
+In [[2293]], she was killed during a battle between the ''Enterprise''-A and a [[Klingon bird-of-prey]] commanded by [[General]] [[Chang]] and three [[Klingon battle cruiser]]s in orbit of [[Algol II]]. Shortly thereafter, Pike activated the [[self-destruct|self-destruct sequence]]. As the ''Enterprise'' was destroyed, Colt entered the Well of Tomorrows on Algol II and was returned to 2254, thereby restoring the proper timeline. ({{c|EV|Future Tense, Part Two|Futures, Part Three|Now and Then}})
+
+==Appendices==
+===Connections===
+{{uSS Enterprise (NCC-1701) personnel}}
+{{uSS Enterprise (NCC-1701) flight control personnel}}
+{{uSS Enterprise (NCC-1701) sciences personnel}}
+{{uSS Grissom personnel}}
+{{hMS Bounty personnel}}
+{{excelsior personnel}}
+{{uSS Enterprise (NCC-1701-A) personnel}}
+
+===Appearances and references===
+====Appearances====
+{{scroll box|content=
+;[[2274]]
+:* {{n|TOS|The Pandora Principle}}
+;[[2275]]
+:* {{c|TOS|Worlds Collide}}
+;[[2278]]
+:* {{c|TOS|{{cd|Odyssey's End}}}}
+;[[2281]]
+:* {{n|TOS|The Pandora Principle}}
+:* {{n|TOS|Dwellers in the Crucible}}
+;[[2282]]
+* {{ss|TOS|Just Another Little Training Cruise}}
+;[[2285]]
+:* {{ss|DS9|sub=The Lives of Dax|{{ssd|Infinity}}}}
+:* {{m|TOS|The Wrath of Khan}}
+:* {{ss|TOS|sub=Strange New Worlds IV|Prodigal Father}}
+:* {{c|TOS|The Wormhole Connection}}
+:* {{c|TOS|... The Only Good Klingon...}}
+:* {{c|TOS|Errand of War!}}
+:* {{c|TOS|Deadly Allies!}}
+:* {{c|TOS|Mortal Gods}}
+:* {{c|TOS|Who Is... Enigma?}}
+:* {{c|TOS|Pon Far!}}
+:* {{c|TOS|{{cd|Blood Fever}}}}
+:* {{m|TOS|The Search for Spock}}
+:* {{c|TOS|... Promises to Keep}}
+:* {{c|TOS|Double Image}}
+:* {{c|TOS|Homecoming...}}
+:* {{c|TOS|The D'Artagnan Three}}
+:* {{c|TOS|All Those Years Ago...}}
+:* {{c|TOS|Wolf on the Prowl}}
+:* {{c|TOS|Wolf at the Door}}
+:* {{c|TOS|Double Blind, Part One}}
+:* {{c|TOS|Double Blind, Part II}}
+:* {{c|TOS|The Trouble with Transporters!}}
+:* {{c|TOS|Uhura's Story}}
+:* {{c|TOS|Maggie's World!}}
+:* {{c|TOS|Judgment Day!}}
+:* {{c|TOS|Death Ship!}}
+:* {{c|TOS|Stand-Off!}}
+:* {{c|TOS|The Apocalypse Scenario!}}
+;[[2286]]
+:* {{m|TOS|The Voyage Home}}
+:* {{n|TOS|Unspoken Truth}}
+;[[2289]]
+:* {{c|TOS|Class Reunion}}
+:* {{c|TOS|Debt of Honor}}
+;[[2290]]
+:* {{c|TOS|Divide...and Conquer}}
+:* {{c|TOS|Battle Stations!}}
+:* {{c|TOS|Consequences!}}
+:* {{c|TOS|{{dis1|Collision Course|TOS comic}}}}
+:* {{c|TOS|Acceptable Risk}}
+:* {{c|TOS|A Little Man-to-Man Talk}}
+:* {{c|TOS|The Peacekeeper}}
+:* {{c|TOS|{{cd|Renegade}}}}
+:* {{c|TOS|Bait...and Switch}}
+;[[2291]]
+:* {{eb|TOS|sub=Mere Anarchy|The Blood-Dimmed Tide}}
+:* {{c|TOS|A Question of Loyalty}}
+;[[2293]]
+:* {{ss|TOS|sub=Strange New Worlds II|The First Law of Metaphysics}}
+;[[2294]]
+:* {{n|TOS|The Captain's Daughter}}
+;[[2329]]
+:* {{n|TOS|Vulcan's Heart}}
+;[[2344]]
+:* {{n|TOS|Vulcan's Heart}}
+;[[2363]]
+:* {{ss|NF|Out of the Frying Pan}}
+;[[2377]]
+:* {{n|TOS|sub=Vulcan's Soul|{{nd|Exodus}}}}
+:* {{n|TOS|sub=Vulcan's Soul|{{dis1|Exiles|Vulcan's Soul}}}}
+:* {{n|TOS|sub=Vulcan's Soul|Epiphany}}
+}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:genetic hybrids]]
+[[category:vulcans]]
+[[category:romulans]]
+[[category:starfleet personnel]]
+[[category:starfleet personnel (23rd century)]]
+[[category:starfleet personnel (24th century)]]
+[[category:starfleet cadets]]
+[[category:starfleet lieutenants]]
+[[category:starfleet captains]]
+[[category:starfleet helmsmen and flight controllers]]
+[[category:uSS Enterprise (NCC-1701) personnel]]
+[[category:uSS Grissom (NCC-638) personnel]]
+[[category:hMS Bounty personnel]]
+[[category:uSS Excelsior personnel]]
+[[category:uSS Enterprise (NCC-1701-A) personnel]]
+[[category:2264 births]]

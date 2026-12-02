@@ -1,0 +1,61 @@
+id: source.memory-alpha-desalle
+type: source
+title: 'Memory Alpha: DeSalle'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-desalle
+    revision_id: 3443167
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: DeSalle
+    url: https://memory-alpha.fandom.com/wiki/DeSalle
+    revision_id: 3443167
+    retrieved: '2026-12-01'
+    pageid: 9142
+    timestamp: '2026-02-23T11:19:31Z'
+    categories:
+    - Humans
+    - Starfleet command personnel
+    - Starfleet operations personnel
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from:
+    - Vincent DeSalle
+    infobox:
+      template: sidebar individual
+      fields:
+        species: Human
+        affiliation: Federation Starfleet
+        rank: Lieutenant
+        occupation: Navigator; Assistant chief engineer
+        status: Active
+        datestatus: '2267'
+        actor: Michael Barrier
+    sections:
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "DeSalle", revision 3443167
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/desalle.wiki

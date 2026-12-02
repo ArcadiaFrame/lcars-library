@@ -1,0 +1,579 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Klingon", revision 3519861. https://memory-alpha.fandom.com/wiki/Klingon?oldid=3519861
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{spoiler|SNW}}
+{{multiple}}
+{{sidebar species
+| image     = Antaak and KVagh.jpg
+| caption  = [[Antaak]] and [[K'Vagh]], Klingon males in [[2154]]
+| type      = [[Humanoid]]
+| language = [[Klingonese]]
+| planet    = [[Qo'noS]], [[Qo'noS system]]
+| quadrant  = [[Beta Quadrant]]
+| image2    = BukaH.jpg
+| caption2 = [[Bu'kaH]], a Klingon female in 2151
+| image3   = Laneth 2154.jpg
+| caption3  = Klingon augments in 2154
+}}
+{{aquote|A Klingon's honor means more to him than his life!|[[Kurn]]|2366|Sins of The Father}}
+{{aquote|Today is a good day to die!|A common Klingon battle cry, originally attributed to [[Kahless the Unforgettable]]||Dragon's Teeth}}
+
+'''Klingons''' ('''''tlhIngan''''' in [[Klingonese]]) were a [[humanoid]] [[warrior]] species that originated from the [[planet]] [[Qo'noS]] (pronounced ''Kronos''), an [[class M|M-class]] [[planet]] in the [[Beta Quadrant]]. One of the [[major power]]s of the [[Milky Way Galaxy|galaxy]], the Klingons were a proud, tradition-bound people who valued [[honor]] and combat. The aggressive Klingon [[culture]] had made them an interstellar [[military]] power to be respected and feared. However, following [[the Burn]], Klingons became an [[endangered species]].
+
+== History and politics ==
+:''Main article: [[Klingon history]]''
+[[File:Kahless (clone).jpg|thumb|A clone of Emperor Kahless]]
+Recorded history begins with the story of the creation of [[Kortar]] and [[Kortar's mate 001|his mate]], who were recognized as the first Klingons. Together they were responsible for destroying the [[god]]s who created them. ({{VOY|Barge of the Dead}})
+
+[[Kahless the Unforgettable]] founded the [[Klingon Empire]] some time in the [[9th century]] through the performance of many heroic feats. He unified the Klingon people when he killed the tyrant [[Molor]]. Kahless came to be revered in Klingon society to the point of near-deification, and many aspects of Klingon culture came to revolve around an emulation of Kahless' life. ({{TNG|Rightful Heir}})
+
+{{bginfo|According to an early draft of "Rightful Heir", [[Data]] gave the exact date of Kahless' death as 1,547 years ago (from [[2369]]), or AD 822. Also, according to {{DS9|Soldiers of the Empire}}, the [[Earth]] calendar year of [[2373]] coincides with the [[year of Kahless]] 999.}}
+
+The warrior ethos had been an important aspect of Klingon society since the time of Kahless, but the warrior aspects became much more dominant beginning in the early [[22nd century]]. Over time, the warrior caste gained greater prominence to the point where the Klingons widely came to be regarded as a "warrior race." ({{ENT|Broken Bow|Judgment}})
+
+[[File:Klingon cranial ridges dissolve.jpg|thumb|A Klingon's cranial ridges dissolving]]
+The Klingons' relationship with [[Human]]s and the [[Federation]] was rocky at best. Following the disastrous [[first contact]] between the two species during in the [[Broken Bow Incident]], tense rivalries and unavoidable conflicts often developed between the two races. ({{ENT|Broken Bow}}; {{TNG|First Contact}}) In the year [[2154]], the Klingons gained access to the genetic material of Human [[Augment]]s and tried to adapt this genetic engineering to improve themselves. The test subjects did gain increased strength and intelligence, but then, their neural pathways started to degrade and they died in agony. One of the subjects suffered from the [[Levodian flu]], which was modified by the Augment DNA to become a fatal, airborne, mutagenic plague that spread rampantly through the Empire, from world to world. In the first stage of [[Klingon augment virus|this plague]], Klingons lost the ridges on their foreheads and began to look more Human. With the help of a Klingon [[scientist]] named [[Antaak]], Dr. [[Phlox]] of the Earth starship {{NX|Enterprise}} was able, using the DNA of [[Captain]] [[Jonathan Archer|Archer]], to formulate a cure that halted the genetic effects of the virus in the first stage. This retained the changes in appearance, along with some minor neural re-ordering. The neural ordering caused changes in the emotional make-up of the Klingons. For example, the infected started to feel fear. Even though the infected did not develop any stage-two characteristics &ndash; such as enhanced strength, speed, or endurance &ndash; they did not die from it. This left millions of Klingons changed. These alterations were even passed on to their children. ({{ENT|Affliction|Divergence}})
+
+In the [[2250s]] and [[2260s]], groups of Klingons with and without ridges had been encountered by the Federation. ({{DIS|The Vulcan Hello}}; {{TOS|Errand of Mercy}}) By the [[2270s]] it had become more commonplace to encounter Klingons with forehead ridges than not. ({{film|1}}, et al.) Klingons did not discuss the circumstances of this mutation with outsiders and, by the [[24th century]], the reason for smooth-forehead Klingons was not widely known outside the Empire. ({{ENT|Affliction|Divergence}}; {{DS9|Trials and Tribble-ations}})
+
+{{bginfo|The true number of Klingons that were afflicted by the virus was unclear, as was the means of cranial restoration. Klingons appearing between [[2154]] and [[2270]] on {{s|ENT}}, {{s|TOS}} and {{s|TAS}} have been shown without the forehead ridges. When the Klingons [[Kang]], [[Koloth]], and [[Kor]] reappeared on {{s|DS9}} and {{s|VOY}}, however, they sported forehead ridges which they did not have during their appearances on ''The Original Series''.|At the same time, all Klingons shown on {{s|DIS}}, set within the same aforementioned timeframe, were bald with ridges. The producers, designers and artists have claimed that they have biologically evolved hairless in order to expose sensory pits (like in a "Python"), which allows them to sense prey.{{TrekMovie.com|/2017/08/03/stlv17-designers-explain-why-star-trek-discovery-klingons-are-bald-and-more/}}{{el|https://www.usatoday.com/story/life/tv/2017/09/25/klingons-get-expert-makeover-star-trek-discovery/689408001/}} The bald tidbit would later be discredited starting in season 2 where Klingons started sport hair again, with the new explanation that they had previously been depicted bald due to a tradition of shaving their heads during time of war.}}
+
+By [[2223]], relations between the Federation and the Klingon Empire degenerated to a point of relentless hostility, which lasted for several decades. ({{film|6}}; {{TNG|First Contact}})
+
+[[File:T'Kuvma.jpg|thumb|[[T'Kuvma]], a Klingon leader in [[2256]]]]
+The lingering tensions between Klingons and Humans continued to rise, eventually leading to the [[Battle of Donatu V]], near [[Sherman's Planet]] in [[2245]] and the [[Battle of the Binary Stars]] in [[2256]], which was provoked by [[T'Kuvma]] in order to unite the squabbling [[Great House]]s against the Federation. ({{TOS|The Trouble with Tribbles}}; {{DIS|Battle at the Binary Stars}}) This resulted in the first {{dis|Federation-Klingon War|2256-57}}, where the Klingon Empire successfully invaded and occupied nearly twenty percent of Federation space. ({{DIS|The War Without, The War Within}})
+
+Later, another conflict erupted into the {{dis|Federation-Klingon War|2267}} of [[2267]]. The [[Organian]]s quickly intervened and ended the war after only four days of fighting. ({{TOS|The Trouble with Tribbles|Errand of Mercy}}) Over the next several decades an uneasy peace developed, broken only by brief but fierce skirmishes and conflicts. ({{film|3}}; {{film|5}}) A true and lasting peace finally came in [[2293]], with the signing of the [[Khitomer Accords]], thanks to the efforts of [[Klingon chancellor|Chancellor]] [[Gorkon]] and the Human [[Starfleet]] officer [[James T. Kirk]]. ({{film|6}}; {{TNG|Unification II}}; {{VOY|Flashback}}; {{DS9|You Are Cordially Invited}}) Since then, despite several periods of rocky relations (see [[Federation-Klingon War (2372-73)]]), the Federation and the Klingon Empire have been steadfast allies, especially in the face of [[Dominion]] aggression in the [[2370s]]. ({{DS9|The Way of the Warrior|By Inferno's Light}})
+
+{{bginfo|Apocryphally, the game ''[[Star Trek: Starfleet Academy (game)|Starfleet Academy]]'' further explores the conflict between the Federation and Klingons in the years leading up to the Khitomer Accords. In the game, a series of border skirmishes are resolved when it is discovered that an unknown alien has been behind attacks on both Federation and Klingon border planets. This then helps to establish the foundation of the Khitomer talks.}}
+
+[[File:Qo'noS burns.jpg|thumb|Qo'noS on fire during the Civil War]]
+The Klingon relationship with the [[Romulan]] people was extremely erratic. The Klingons typically regarded the [[Romulan Star Empire]] as a "blood enemy" since at least the [[23rd century]]. Sporadic Romulan attacks against Klingon [[colony|colonies]], such as the [[Khitomer Massacre]], and interference in Klingon affairs, including the [[Klingon Civil War]], continued to sour relations between the two peoples. ({{TOS|The Enterprise Incident}}; {{TNG|The Neutral Zone|The Enemy|Sins of The Father|Redemption II}})
+
+The Klingons were driven to near-[[extinction]] by [[the Burn]], losing Qo'noS and several other worlds. During the following [[Klingon diaspora]], they rejected help from the Federation and became a race of refugees. In [[3195]], Starfleet was able to locate a new homeworld for the Klingons, [[Faan Alpha]], and helped the Klingons achieve the [[Battle of Faan Alpha|conquest]] they needed to settle there. The Klingons subsequently renamed the planet New Qo'nos. ({{SA|Vox In Excelso|Rubincon}})
+
+=== Parallel universes ===
+In the [[mirror universe]], the Klingons were one of the races subjugated by the [[Terran Empire]]. ({{DIS|Vaulting Ambition}}) By the 24th century Klingons and [[Cardassian]]s founded the [[Klingon-Cardassian Alliance]] and eventually defeated their {{mu|Terran}} occupiers. ({{DS9|Crossover}})
+
+''In the {{NIR}}, in [[2233]], the crew of the {{USS|Kelvin}} briefly considered whether a particular [[lightning]] storm effect, observed by the ''Kelvin'' near the edge of Klingon space, might be Klingon in origin. [[Starfleet]] discarded this possibility. The phenomenon preceded the arrival of the Romulan [[mining vessel]] ''[[Narada]]'' from the prime [[universe]]. The ''Narada'' attacked and obliterated an armada of [[47]] [[Klingon warbird]]s in [[2258]].'' ({{film|11}})
+
+[[File:Klingon patrol officers 1, 2259.jpg|thumb|Klingon patrol officers]]
+''By [[2259]] in the alternate reality, after Starfleet's first contact with the Empire, the Klingons had conquered and occupied two planets known to the Federation and fired on Starfleet ships half a dozen times. Tensions between the two powers were high and an all-out war was considered inevitable. During that year, before surrendering to the Federation, {{NIR|Khan Noonien Singh}} destroyed three {{class|D4}} [[patrol ship]]s on the Klingon homeworld, killing the crews of the vessels.'' ({{film|12}})
+
+''According to {{dis|Daniels|Crewman}}, the Klingons joined the Federation by the [[26th century]] in one possible timeline.'' ({{ENT|Azati Prime}})
+
+== Evolution ==
+=== Origins ===
+[[File:Worf de-evolved.jpg|thumb|Worf's transformation into a de-evolved Klingon]]
+Like their Human, [[Cardassian]], [[Vulcan]], and [[Romulan]] counterparts, Klingons and many of the Milky Way's species all shared a common ancestry back to the [[Progenitor|ancient humanoids]] and the [[DNA]] code they produced and seeded across the galaxy. Though each evolved under separate conditions from each other, their shared DNA allowed these species to remain roughly compatible and viable with each other. ({{TNG|The Chase|Genesis}}; {{VOY|Distant Origin|Threshold}})
+
+Possessing extreme strength and speed, early Klingons - or [[Proto-Klingon]]s - were quite large, weighing up to 200 [[kilogram]]s. They were armored with an [[exoskeleton]], with spines and bony plates protruding from their sides, upper arms, and back, arms that ended in clawed pincers. On their face were [[venom sac]]s, filled with a bio-acidic compound and spitting glands inside their mouth that were used for defense and marking their territory. Along with these sacs, these early Klingons had two mandibles protruding from their lower jaw. ({{TNG|Genesis}}; {{LD|The New Next Generation}})
+
+{{bginfo|The script for "Genesis" more accurately described the de-evolved Worf: "''This is the first time we get a real look at the de-evolved Klingon. His HEAD has been utterly transformed &ndash; his RIDGES are huge and curved, bristling with sharp edges and pointed angles. The ridges extend downward, encasing his entire face. His jaw and mouth region are protected by the same hard, black chitin-like material, and a LARGE MANDIBLE is snapping open and shut. Worf is hunched over, his body bulkier, more powerful, uniform torn in places. This is a Klingon from millions of years ago &ndash; prehistoric and terrifying.''"}}
+
+These prehistoric males used vocalizations to frighten other [[predator]]s, mark their territory, and commence their mating process. These early Klingons mating rituals involving biting its intended mate, to induce [[pheromone]] production in the [[sebaceous gland]]s. Once the mate was ready, the pheromones drew the male Klingon back to its location. ({{TNG|Genesis}}) They are described as "mindless" and "filled with rage", who will attack one another. ({{LD|The New Next Generation}})
+
+=== The Modern Warrior ===
+Modern Klingons developed a varied line of physical attributes, ranging from well pronounced [[cranial ridge]]s to what was best described with the dysphemism "pointy-headed", as coined by {{Harry Mudd}}.
+{{bginfo|The {{y|1977}} [[reference book]] ''[[Starfleet Medical Reference Manual]]'' names the Klingon species as the Klingonoid biped or Homo Sagittarii, from the planet "Klingonii" also known as Epsilon Sagittarii B. The reference book also states that Klingons are bred for efficiency in a strict, government-supervised selective breeding program.}}
+
+==== Anatomy ====
+Like most humanoids, the essence of the Klingon [[anatomy|anatomical form]] consisted of a [[head]], [[neck]], [[torso]], and four [[limb]]s.
+
+Internally, the Klingon anatomy was markedly different from that of other humanoids. There was a great deal more multiple redundancies in their organs, a principle they called ''[[brak'lul]]''. This allowed Klingons to survive severe injuries in battle. They had twenty-three [[rib]]s (making up a honeycomb lattice), two [[liver]]s, an eight-chambered [[heart]], three [[lung]]s, two [[Urination|urinary tracts]], four [[Genitals|testicles]], and even redundant neural function as well as multiple [[stomach]]s. Some geneticists believed that the extra organs, notably the third lung, evolved to give Klingons greater stamina on the battlefield. Klingons had relatively little knowledge of their own biology and their medicine was very poorly developed. This was largely due to their warrior traditions &ndash; a Klingon who was wounded was expected to be left to either survive through his own strength, die, or undergo the ''[[hegh'bat]]'', a form of ritual suicide. ({{TNG|Ethics}}; {{VOY|Lineage}}; {{DIS|Will You Take My Hand?}}; {{SA|The Life of the Stars}}) Conversely, their society having dueled and killed each other for generations taught them what is immediately lethal for their species. ({{TNG|Reunion}}; {{DS9|Tacking Into the Wind}})
+
+<gallery>
+File:Klingon anatomy small.jpg|The anatomy of a standard Klingon male.
+File:Klingon internal organs.jpg|Klingon male torso and chest with [[entrails]] exposed.
+File:Klingon ribcage.jpg|Klingon skeleton with a lattice of ribs, split down the middle by a grievous injury.
+File:Martok's skull.jpg|A male skull
+File:Klingon skull.jpg|Another skull
+File:L'Rell and Kol aboard the Sarcophagus.jpg|Side view of extended ridges causing extended skull shapes
+</gallery>
+
+The most distinctive feature of Klingons were their [[cranial ridge]]s. While typically covering the forehead and the front part of the scalp, these ridges could be as small as taking up only a portion of the forehead and scalp, to as large as wrapping around the entire skull. Typically, the further back the ridges reached, the longer the skull became, resulting in some Klingons having noticeably longer skulls than others. ({{film|1}}, et al.) 
+
+Some Klingons' ridges produced spikes, a feature not usually associated with Klingons. ({{TNG-R|Redemption}}; {{film|6}})
+
+<gallery>
+File:KTal.jpg|Prominent spikes on either side of central ridges
+File:Klingon commandant.jpg|Central row of spikes, with slight ridging on either side
+File:Klingon, Sleepy.jpg|Triple rows of spikes as the only ridges
+</gallery>
+
+Klingon forehead ridges varied significantly individual-to-individual, and were essentially unique, making them an identifying feature. Young Klingons were know to craft keepsakes of their cranial ridges for their parents. ({{TNG|Parallels}})
+
+Klingon cranial ridges could be pierced, allowing jewelry to be worn through them. ({{film|12}})
+
+The cranium, itself, was encased in an exoskeleton, which possessed a feature known as the [[tricipital lobe]]. ({{TNG|Descent}})
+
+<gallery>
+File:LKor.jpg|Klingon cranial ridges..
+File:Kr'Dogh.png|...took the form...
+File:Toq.jpg|...of many...
+File:Maltz.jpg|...different...
+File:Morag.jpg|...shapes...
+File:Klaa.jpg|...sizes...
+File:Kell, 2367.jpg|...layouts...
+File:Klingon patrol leader, 2259.jpg|...textures...
+File:Lursa.jpg|...and configurations
+</gallery>
+
+Klingon noses were typically ridged, though like their cranial ridges, these ridges varied greatly by individual. Some combination of horizontal ridges, vertical ridges, and ridges around the nostril was typical. Klingon nose ridges could connect to their cranial ridges, or be separate. Some Klingons had reduced or negligible nose ridges. ({{TNG|Heart of Glory}}; {{DIS|The Vulcan Hello}}, etc)
+
+<gallery>
+File:T'Kuvma's nose.png|thumb|Nose with vertical and nostril ridging
+File:Greynax.jpg|...with cranial ridges continuing down the nose. 
+File:Vekma.jpg|...with vertical 'crease' ridging
+File:Ty'Gokor towering warrior 1.jpg|...with negligible nose ridging
+</gallery>
+
+Eyebrows tended to grow in a more diagonal direction than other humanoids, but also had noticeably diagonal suborbital ridges where eyebrows otherwise existed.
+
+Klingons ear structures varied in shape, from essentially human-looking, to ridged structures outlining the ear canal, and several stages in between. Other variations have also been observed. Klingons had a more limited range of hearing in the higher frequencies than many other humanoid species. ({{SNW|A Case of Chiaroscuro}})
+
+[[File:Klingon eye.jpg|thumb|left|Klingon eye]]
+Klingon eyes had round pupils, varying colors of iris, and white sclera. Klingons were known to flash more of the whites of their eyes, which they use to intimidate a rival or enemy. ({{TNG|Reunion}}; {{DS9|Tacking Into the Wind}}) While [[Spock]] claimed that Klingons lacked [[tear duct]]s, Klingons such as [[Kurn]] could be seen shedding tears, and Klingon mythology stated that Kahless once filled the [[ocean]] with his tears. ({{film|6}}, {{TNG|Birthright, Part II}}; {{DS9|Sons of Mogh}})
+
+Klingon teeth typically consisted of two sharp incisors, with generally (but not always) crooked or sharpened teeth. Klingons were sometimes known sharpen their teeth, especially before going into battle. ({{VOY|Unimatrix Zero}}; {{ENT|Broken Bow}}; {{DS9|Apocalypse Rising}})
+
+Klingons of both [[gender|sexes]] usually grew [[hair]] on their heads, though it usually left the bulk of the cranial ridges exposed. Male Klingons were known to be able to grown facial hair as well. ({{TOS|Day of the Dove}}; {{TNG|Redemption}}) Hair was typically worn long, and was typically wavy or curly, and could be described as thick and luxuriant. ({{TNG|Schisms}}) Klingon hair was almost always dark in color, though it did turn gray with age. ({{DS9|You Are Cordially Invited}}) 
+Accelerated hair growth was often experienced by Klingons during puberty, or ''[[jak'tahla]]'', along with severe mood swings and unusual aggressive tendencies. ({{film|9}}) Klingon traditions saw them shaving their hair away during wartime, though this tradition became less common into the 24th century and beyond. ({{DIS|Point of Light}}; {{s|DS9}}) Klingons could be bald without the prerequiasite of wartime, however. ({{film|1}}; {{film|6}}; {{film|12}}; {{ENT|Divergence}}; {{TOS|The Trouble with Tribbles|Day of the Dove}}; {{DS9|Trials and Tribble-ations}}) 
+
+Many Klingons possessed vertical ridges on their necks, which could extend as far up as their chins, and sometimes could extend down onto their chests. The back of the Klingon torso had strong ridging around the spinal column. For some cases, this could extend onto the shoulder blades and up onto the back of the head. Some Klingons also possessed ridges on the sides of their abdomens. The [[butt]]ocks region could even be ridged. ({{TNG|Ethics}}; {{DS9|Sons of Mogh}}; {{ENT|Broken Bow}}; {{DIS|The Vulcan Hello|Battle at the Binary Stars|Si Vis Pacem, Para Bellum|Into the Forest I Go}})
+
+After birth, some Klingon infants experienced a pronounced curvature to the spine, a form of scoliosis, which was correctable by surgery. This "defect" tended to run in Klingon families, especially among females. Federation medicine, fortunately, advanced beyond that, allowing an additional choice of treatment involving genetic modification of the fetus. ({{VOY|Lineage}})
+
+<gallery>
+File:Klingon female shoulders and chest.jpg|A female's chest and shoulders
+File:Klingon female side and abdomen.jpg|A female's side and abdomen
+File:Klingon female back.jpg|A female's back
+File:Klingon spine.jpg|A male back and spine
+</gallery>
+
+While most Klingon hands were very similar to human hands, some Klingons seemed to have thick, sharp talon-like claws that encompassed the end of their digits, though it was unclear if these claws were biological or ornamentation. Klingon feet also possessed ridged structures.  ({{TNG|Ethics}})
+
+<gallery>
+File:Kor's hand.jpg|A more typical type of hand
+File:Kol's hand.jpg|Another hand, featuring prominent talons
+File:Klingon feet.jpg|Feet
+</gallery>
+
+[[Skin color]]s ranged from pale tan, to olive, brown, light gray, dark gray, and black. Some Klingons had a slightly pearlescent or metallic sheen on their skin. [[Albino]] Klingons were rare, and often considered outcasts in Klingon society. ({{DIS|Battle at the Binary Stars}})
+
+{{bginfo|For scenes from "Ethics" featuring actor [[Michael Dorn]] as Worf, [[Michael Westmore]] designed Klingon feet and a Klingon spine. He based the spine on the length of Dorn's actual spine, but made each single Klingon vertebra the same size as two Human vertebrae. "''At the base of the spine,''" said Westmore, "''I built a small auxiliary brain, which controlled the lower part of Worf's body [....] The producers [also] wanted me to come up with a makeup device for Worf's feet that would make the Klingon anatomy even more interesting than it already was. So I constructed a series of spines that ran down the front of Worf's feet and built a makeup appliance that looked like a horn [....] the whole effect turned out very well.''" (''[[Star Trek: Aliens & Artifacts]]'', p. 69)}}
+
+==== Physiology ====
+False labor was common among pregnant female Klingons, and when labor did begin, it could sometimes last several days. Like other [[mammal]]ian species, Klingon females were capable of [[Milk|lactating]] to breast-feed infants. ({{TNG|A Matter Of Honor}}, {{VOY|Endgame}})
+
+Klingon children matured far more quickly than Human children. At the age of only one [[Earth]] year, a Klingon child had the appearance a Human child had at about four. By the age of eight Earth years, a Klingon attained the maturity a Human did not reach until about age sixteen. When Klingon children began growing into adults, they went through ''[[jak'tahla]]'', a Klingon form of puberty. ({{TNG|Reunion}}; {{DS9|Sons and Daughters}}; {{film|9}}) 
+
+[[Rop'ngor]] was a common [[childhood disease]] among Klingons. ({{TNG|Up The Long Ladder}})
+
+Klingons tended to live for over 150 years. Even into advanced old age, Klingons were usually still strong enough for combat, but were still susceptible to various mental conditions associated with old age. ({{DS9|Blood Oath|Once More Unto the Breach}})
+
+Klingons were notably stronger than most humanoids, at least as strong as Vulcans. They might have even been stronger, as the half-Klingon [[B'Elanna Torres]] was able to wrestle with the Vulcan [[Vorik]] on equal grounds and eventually defeat him, despite the fact that he was larger than her. However, despite their endurance and general robustness, Klingons had a considerably lower [[tolerance]] to the cold than Humans. ({{VOY|Blood Fever|Displaced}}; {{DS9|Change of Heart|Take Me Out to the Holosuite}})
+
+The Klingon sense of smell was notably acute; in fact, it was powerful enough to be used effectively to track down prey during a hunt. Their sense of smell was also suggested to play an integral role in their mating practices. ({{TNG|Birthright, Part II|Genesis}})
+
+[[Doctor]] [[Julian Bashir]] once sarcastically noted that the natural odor produced by Klingons was comparable to an "earthy, peaty aroma with a touch of [[lilac]]." ({{DS9|Trials and Tribble-ations}}) To Humans and Vulcans alike, Klingon ships smelled bad. ({{film|4}}; {{ENT|Sleeping Dogs}}) For example, [[Leonard McCoy]] once referred to the environment of a Klingon Bird-of-Prey, operated until recently by Klingons, as having a "stench." ({{film|4}})
+
+{{bginfo|During the writing of "Sleeping Dogs", the idea of Klingons being unhygienic was added to with a scripted but ultimately omitted reference to [[Klingon lice]].|Although Co-Producer and former Science Consultant [[André Bormanis]] gave [[Judith Reeves-Stevens|Judith]] and [[Garfield Reeves-Stevens]] (while they were writing {{ENT|Observer Effect}}) a note which stated that a Klingon [[toilet|latrine]] would lose its stench after hundreds of years, Garfield Reeves-Stevens believed an exception could be made for the Klingons. In agreement, [[Michael Okuda]] respectfully disputed Bormanis' note in an [[audio commentary]] for "Observer Effect", based on the comment McCoy makes about the Bird-of-Prey stinking in ''The Voyage Home''. However, Okuda also erroneously attributed the remark to [[Montgomery Scott]].}}
+
+Klingons such as Kurn had the instinctive ability to sense the decision to kill by looking into the [[eye]]s of their opponents. ({{DS9|Sons of Mogh}}) [[Worf]] despite being raised by Humans on Earth, retained this ability when he sensed Martok's warrior spirit returning enough to win their duel without killing Worf. ({{DS9|Soldiers of the Empire}})
+
+[[File:Klingon blood in zero gravity.jpg|thumb|Klingon blood floating in zero gravity]]
+Klingon [[blood]] could contain ribosomes that were compatible for transfusion with a Romulan. ({{TNG|The Enemy}}) Klingon blood varied in color from dark red to more of a lightish pink. ({{film|6}}, {{DIS|Point of Light}})
+
+{{bginfo|Oxygenated Klingon blood has usually appeared red in a class M atmosphere. However, Klingon blood appears pink/violet in {{film|6}}. Pink Klingon blood also reappeared in the {{s|DIS}} season two episode {{e|Point of Light}}, in scenes set on the [[Qo'noS|Klingon homeworld]]. For ''The Undiscovered Country'', in the scenes where free-floating Klingon blood droplets are shown in [[zero gravity]], though, the blood was lit red, in [[red alert]] conditions. The film, as originally written, instead included green Klingon blood, though this was changed due to Vulcan blood commonly being said to be green. ([[audio commentary]], [[Star Trek VI: The Undiscovered Country (Special Edition)|''Star Trek VI: The Undiscovered Country'' (Special Edition)]] [[DVD]]) The Klingon blood was colored lavender specifically for ratings and plot purposes.{{incite|date=February 2023}} In essence, the purple blood was intended to show up as clearly alien. ({{STM|110|62}}) [[Steven-Charles Jaffe]] commented, "''ILM did a wonderful job with the floating CGI blood.''" (''[[Cinefantastique]]'', Vol. 22, No. 5, p. 43) In {{film|6}}, [[Colonel]] {{dis|Worf|Colonel}} was able to visually differentiate Klingon blood from Human blood after [[Colonel]] [[West]], disguised as a Klingon, was identified as an impostor by his crimson colored blood. However, a Klingon-language drinking song featured in {{e|The Way of the Warrior}}, as translated in the script, mentions the [[river Skral]] running [[crimson]] red as a result of a battle that left blood standing ankle deep. With the exception of ''Star Trek VI'' and ''Discovery'', Klingon blood has always been red in every instance that it has been shown, including in {{film|3}}, {{film|7}}, and episodes of all other ''Star Trek'' television series. By way of explanation, [[Larry Nemecek]] posited, "''Perhaps, in hindsight, the blood globs we saw in ''ST:VI'' were interacting in an odd and visible way amid toxins in the malfunctioning atmospheric system of [[Gorkon]]'s [[Kronos One|heavily damaged ship]]!''" ({{STM|110|62}}). One thing the pink blood from ''The Undiscovered Country'' and ''Point of Light'' have in common is that they presumably both appeared in the Klingon's native atmospheric conditions.}}
+
+Klingon nutritional requirements were typical of most humanoids, whereas, Dr. Pulaski once noted that, while their food was considered by most to be unpalatable, usually, "what kills us, kills them." ({{TNG|A Matter Of Honor}}) One exception of this observation was the [[tea]] used in the [[Klingon tea ceremony]], which was toxic to the point of being deadly to Humans, and capable of seriously sickening Klingons, as it did. ({{TNG|Up The Long Ladder}})
+
+Some sounds were inaudible to Klingons. ({{SNW|A Case of Chiaroscuro }})
+
+=== Augment virus ===
+[[File:Marab's anatomy.jpg|thumb|The anatomy of a Klingon male afflicted with the Augment virus]]
+Klingons afflicted with the [[augment virus]], propagated by a mutation of the [[Levodian flu]], was inadvertently created by Klingon [[researcher]]s who were attempting to bio-engineer enhanced warriors using DNA from [[genetic engineering|genetically-modified]] Human [[embryo]]s left over from [[Earth]]'s [[Eugenics Wars]]. These Klingons lost their cranial ridge features, and were in essence, remarkably similar in appearance to modern Humans. ({{ENT|Affliction}}, et al.)
+
+Though the cure for the virus had been distributed throughout the Empire, the afflicted Klingons' DNA had been altered by the virus, and condition was passed onto the descendants of the infected. Initially there were millions of Klingons who had to live with the disfigurement for well over a century. ({{ENT|Divergence}}; {{TOS|Errand of Mercy}}, et al.)
+
+<gallery>
+File:Antaak.jpg|[[Antaak]], an early victim of the virus
+File:Antaak-ridgeless.jpg|Antaak, following the dissolution of his cranial ridges
+File:Kor, 2266.jpg|[[Kor]], still possessing the repercussions over a century later
+</gallery>
+
+Though Human in appearance and distinguishable primarily by [[tricorder]] readings alone, [[tribble]]s were still able to single out and identify these Klingons. ({{TOS|The Trouble with Tribbles}})
+{{bginfo|While [[Kang]], [[Koloth]], and Kor all bore the mark of the augmented Klingons, their inexplicable appearance in {{DS9|Blood Oath}} in the modern Klingon form, as told by [[Michael Westmore]], at that time was "''The producers explained to the actors that Klingons live to be very old and their new look was part of the aging process.''" (''[[Star Trek: Aliens and Artifacts]]'', p. 128)}}
+
+=== Hybridization ===
+Klingon pregnancies normally ran thirty weeks, but with mixed species, gestation times were shorter. As early as seven weeks (at which point a Human [[fetus]] doesn't even have legs) a fetus with a single Klingon grandparent was already able to kick the [[Uterus|uterine]] wall hard enough to be felt externally. ({{VOY|Lineage}})  Klingons were said to have a different setup to their internal and external sex organs, including quadritesticles and two urinary tracts in males, which made male Humans and female Klingons sexually incompatible - or at least, more difficult. ({{DIS|Choose Your Pain}}; [[Star Trek: Discovery|DIS]]: {{E|Will You Take My Hand?}}; {{SA|The Life of the Stars}}) However, basic anatomy does actually appear to align between Humans and Klingons. ({{DIS|Into the Forest I Go}}) Whenever Klingons interbred with other species they showed characteristics of both species.
+{{bginfo|The comment about number and compatiblity of genitalia was stated by Captain Lorca as part of an insult to L'Rell, and may be entirely baseless in fact.}}
+
+The [[odds]] against Klingon-Human conceptions were rather high. However, when successful, Klingon and Human metabolisms sometimes clashed, causing biochemical fluctuations in the mother, which may lead to fainting. Klingon traits remained dominant for several generations, even with a single ancestor; therefore, a child even ¼ Klingon still possessed forehead ridges. It is possible to see the eventual phenotype of a hybrid while the fetus is still gestating using a holographic program and projection. If early enough in development, genetic manipulation can be taken to remove Klingon DNA from the developing fetus. ({{VOY|Lineage}})
+
+[[Hybrid]]ization revealed that Klingon DNA tended to be more dominantly expressive in the physical appearance of their [[offspring]].
+
+<gallery>
+File:Ba'el.jpg|[[Ba'el]]:<br> 50% Klingon (mother) <br> 50% [[Romulan]] (father)
+File:Alexander Rozhenko, 2370.jpg|[[Alexander Rozhenko]]:<br> 75% Klingon (mother and father) <br> 25% [[Human]] (mother)
+File:K'Ehleyr, 2367.jpg|[[K'Ehleyr]]:<br> 50% Klingon (father) <br> 50% Human (mother)
+File:B'Elanna Torres, 2371.jpg|[[B'Elanna Torres]]:<br> 50% Klingon (mother) <br> 50% Human (father)
+File:Miral Paris, 2404.jpg|[[Miral Paris]]:<br> 25% Klingon <br> 75% Human
+File:Nus Braka.png|[[Nus Braka]]:<br> 50% Klingon <br> 50% [[Tellarite]]
+File:Lura Thok, 3195.jpg|[[Lura Thok]]:<br> 50% Klingon (mother) <br> 50% [[Jem'Hadar]] (father)
+</gallery>
+
+This was found to be especially true in the case of [[hair]] [[color]] and appearance of cranial ridges, especially with Humans. ({{VOY|Lineage}}; {{TNG|Reunion}}, et al.) In the case of [[Romulan]]-Klingon hybridization, the ears were the only visible telltale indication of their non-Klingon heritage. ({{TNG|Birthright, Part II}})
+
+<gallery>
+File:Miral Paris hologram.jpg|An extrapolation of [[Miral Paris]] with Klingon DNA...
+File:Miral without ridges.jpg|...and with her Klingon DNA extracted.
+File:Ba'el's ear.jpg|Romulan features on Klingon hybrid, Ba'el
+</gallery>
+
+== Society ==
+{{aquote|Even half drunk, Klingons are among the best warriors in the galaxy.|[[The Doctor]]|2374|The Killing Game, Part II}}
+
+Klingon society was extremely complex. Before its decline in the mid-22nd century and again in the late 23rd century, Klingon society was based on a feudal system organized around traditional [[Great House]]s of noble lineage, to which various parts of the population owed fealty. The Great Houses are traditionally represented in the [[Klingon High Council]], which was led by a [[Klingon chancellor|Chancellor]], replacing the heredity leader of [[Emperor]].
+
+The decline of Klingon culture was demonstrated in the acts of the Klingons themselves. They stopped caring about their weapons to the point that they let them rust and even stopped caring for true honor. ({{ENT|Marauders|Judgment}}) Sometime after the augment virus took hold of the [[Klingon Empire]], a new regime took control, turning the Empire into an authoritarian state that kept tabs on all who served. ({{DIS|Battle at the Binary Stars}}; {{TOS|Errand of Mercy}}) The old ways returned in the latter 23rd and early 24th centuries respectively.
+
+Males traditionally dominated public life in the Empire, assuming the leading roles in politics and the military with only rare exceptions. ({{TNG|Redemption}}) There were three notable exceptions to the prohibition of women serving on the High Council. In [[2257]] [[L'Rell]] rose to High Chancellor and [[Dennas]] served on the High Council. The third instance occurred in [[2293]] when [[Azetbur]] became Chancellor of the High Council after her father, Gorkon, was assassinated ({{film|6}}). Women traditionally dominated the household and the management of the family's affairs. ({{DS9|You Are Cordially Invited}}) Klingon women were treated as equals, except in politics and matters of inheritance. Law prohibited them from serving in the High Council and they could not take control of their Houses unless they had the money and no male successors of the lineage. Otherwise, Klingon women were expected to exhibit the same physical prowess and lust for blood and honor as the men.
+
+Klingon society functioned through a system of family reputation and honor. Tradition was an integral part of their lives and breaking from observances was considered a grievous insult to society, an insult not forgotten easily. An offense usually brought shame to the offender's name for several generations. The highest shame was [[discommendation]], an action by the High Council to officially strip a Klingon of his personal or family honor. Bloodlines and relations were also taken very seriously by any "true" Klingon. Lines comprised more than mere family members. ({{TNG|New Ground}})
+
+The military was integral to Klingon society, as it provides opportunities for warriors to die in battle. For the same purpose, the Empire often seeks to expand through conquest. Discipline was strictly enforced, by one's superiors and subordinates both; the latter may assassinate his superior and take his place. This gives Humans the false impression that there are no rules, but in fact, this can be done only under certain conditions, dereliction of duty and cowardice among them, and the challenge can be made only to a direct superior. ({{TNG|A Matter Of Honor|Sins of The Father}})
+
+An integral part of tradition was the various rituals that marked milestones in a Klingon's life or the history of the Empire. Most notable of the rites was the [[Rite of Succession]], which a future leader of the Empire had to complete with a valid [[Arbiter of Succession]] ([[Captain]] [[Jean-Luc Picard]], in the case of [[Gowron]]) overseeing the proceedings. Before the Rite could begin, there was another elaborate ceremony needed to confirm the death of the previous leader. This was known as the [[Sonchi ceremony]]. ({{TNG|Reunion}})
+
+If the house that an individual Klingon belonged to was dissolved or fell into dishonor, he could be adopted into another house through the [[R'uustai]] or alternative ceremonies that symbolically marked the joining of kinship and allegiance. ({{TNG|The Bonding}}; {{DS9|Sons of Mogh|Soldiers of the Empire|Sons and Daughters}}). The [[Right of Vengeance]], allowed Klingons to seek redress for the deaths of their family members by engaging the one responsible in single combat. The right was so important, that even the discommended could claim it against important political figures, as the discommended Worf was able to challenge Duras (a candidate for the title of Chancellor. ({{TNG|Reunion}})
+
+Klingons were extremely territorial. According to the first known Klingon linguist, there was no such thing as an "insignificant corner of Klingon space". ({{ENT|Bounty}})
+
+{{bginfo|The use of the ''[[darsek]]'' as monetary unit in {{ENT|Bounty}} and {{TNG|Firstborn}} also suggests the Klingon Empire to be a currency-based economy, i.e., a monetary society, to some degree. Illustrator [[Ricardo Delgado]] &ndash; while doing early sketches of key [[Deep Space 9]] sets &ndash; illustrated a [[Ferengi]] ATM machine, for the station's [[Promenade]], which even included a symbol for Klingon currency. (''[[The Making of Star Trek: Deep Space Nine]]'', pp. 157-158)}}
+
+== Religion and tradition ==
+:''See also: [[Klingon religion]]''
+
+[[File:Klingon death ritual.jpg|thumb|Klingon death ritual]]
+Being a warrior and ritual were two very important elements in Klingon society. Before the Burn, individual Klingon warriors were expected to go through the [[Rite of Ascension]] to be recognized as a full adult. ({{TNG|The Icarus Factor}}) After The Burn, a young Klingon can be induct into being a warrior by hunting and killing a prey ({{SA|Vox In Excelso}})
+
+Klingons did not believe in fate; however, they did appear to believe in some form of [[luck]]. ({{DS9|Rules of Engagement|Tears of the Prophets}})
+
+A Klingon who was unable to fight, and hence unable to live as a warrior anymore, had the traditional obligation of committing the ''[[hegh'bat]]'', which was the Klingon ritual suicide. Tradition dictated that the eldest son or a close personal friend must assist. That person's role was to hand the dying Klingon a [[Klingon blade weapons|knife]] so that he could plunge it into his heart, remove it, and then wipe the blood on his own sleeve. ({{TNG|Ethics}})
+
+Klingon rituals included the ''[[R'uustai]]'', a bonding ceremony which joined two people together in a relationship similar to brotherhood. ({{TNG|The Bonding}}) Klingon tradition held that "the son of a Klingon is a man the day he can first hold a blade." ({{TNG|Ethics}})
+
+If a Klingon warrior struck another Klingon with the back of his hand, it was interpreted as a challenge to the death. Klingon warriors spoke proudly to each other; they did not whisper or keep their distance. Standing far away or whispering were considered insults in Klingon society. ({{DS9|Apocalypse Rising}})
+
+According to Worf, taking [[hostage]]s was considered by Klingons to be a cowardly act. Although, there was an incident in which a Klingon aimed his disruptor at the Enterprise-D's warp core, thus taking the ship hostage, in effect. ({{TNG|Heart of Glory}})
+
+When choosing a mate, it was traditional for a female Klingon to bite the male's face, allowing her to taste his blood and get his scent. Males were also known to bite the face of the female they were interested in. ({{VOY|Blood Fever|Prophecy|Infinite Regress}})
+
+A Klingon can divorce their mate by backhanding them across the face and saying "N'Gos tlhogh cha" which means "our marriage is done". ({{DS9|The House of Quark}})
+
+{{bginfo|It was likely that this tradition stems from both a more primitive time in Klingon evolution, and modern Klingon instinct. When Worf was devolving due to [[Barclay's Protomorphosis Syndrome]], he did this to [[Deanna Troi]] and later tracked her down by her [[pheromone]]s. ({{TNG|Genesis}}) [[B'Elanna Torres]], a half-Klingon who preferred Human culture and traditions, did so instinctively to [[Tom Paris]] while under the effects of [[pon farr]], transferred through a [[telepathic mating bond]]. ({{VOY|Blood Fever}}) The fact that instinct drove B'Elanna to do something she normally wouldn't do speaks to how ingrained it was in Klingon biology, far deeper than simple tradition would suggest.}}
+
+[[Worf]] once told [[Wesley Crusher]] that, per [[Klingon mating rituals]], "''Men do not roar. Women roar. Then they hurl heavy objects. And claw at you.''" Of men, Worf said, "''He reads love poetry. He ducks a lot.''" ({{TNG|The Dauphin}}) Klingon daughters traditionally were given a piece of jewelry called a [[jinaq]] when they became old enough to select a mate. ({{TNG|Birthright, Part II}})
+
+{{bginfo|It was at the suggestion of Worf actor [[Michael Dorn]] that Klingon foreplay was represented as rough, as first established in {{TNG|Justice}} and {{e|Hide And Q}}. ({{tngc|3|42}}) Director [[Cliff Bole]] intended for an aggressive behavior he thought up while filming {{TNG|The Emissary}} &ndash; specifically, a female digging her nails into a male lover's hand so much as to draw blood &ndash; to be a typical Klingon mating ritual. "''I was wondering what these people do,''" Bole related, "''and I had the image of bones breaking and felt that's what they do when they get it on.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 182) Writer [[Ronald D. Moore]] further developed Klingon dating in {{DS9|Looking for par'Mach in All the Wrong Places}}, which deeply explored the subject. The considerable strangeness of Klingon mating practices enabled him to emphasize how alien a society the Klingons were. "''I wanted the courting to be non-Human,''" he explained. "''I didn't want it to be something that people could really relate to how they courted. I wanted it to be a fascinating, otherworldly courting relationship that was ritualized and that had all these sort of romantic elements.''" Moore was additionally interested in portraying Klingon courting as having a grand scale and a ferocious intensity. "''It wouldn't just be that uncomfortable situation of two people sitting on a porch together [....] I also wanted to get the violence of their sex in.''" Due to some people having the opinion that this was encouraging violence towards women, though, the ferocity of Klingon mating became somewhat controversial. "''I took a bit of stick for that,''" Moore admitted, "''but my attitude was 'Who cares?' I just thought that was the worst kind of politically correct response [possible] [...] [and] preposterous.''" ({{STTM|1|20|85-86}})|Ronald D. Moore, who has defined much of Klingon culture, has commented at length on Klingon philosophy. When preparing the script for {{e|Sins of The Father}}, he wrote a memo defining his take on the Klingons. He compared them to "the Samurai of feudal Japan, the Vikings, and the {{w|Hell's Angels}}." {{AOLchat|Ronald D. Moore|ron103|1998}} While writing for {{s|DS9}}, he elaborated more. {{AOLchat|Ronald D. Moore|ron032|1997}} {{AOLchat|Ronald D. Moore|ron066|1997}}|See also: [[Klingon mythology]].}}
+
+Long hair was important part of the ancient traditions of Klingons as told in the legend of [[Kahless]]; it was said he took a lock of his long hair thrusting into the caldera of the volcano of Kri'stak, where it began to burn, and then after plunging it into the lake of Lusor, he molded and twisted into his legendary [[Sword of Kahless]], which he used to kill the tyrant Molor, and then gave it the name Bat'leth, the sword of honor. ({{TNG|Rightful Heir}}) To grow a beard was an ancient tradition, to Klingons in the [[24th century]] especially it was a symbol of courage, which they were against shaving (though they were okay with a trim). Klingons did not like having too much hair removed either, letting it continue to grow, and only a little bit of trimming. ({{TNG|The Quality of Life|Schisms|Family}}).
+
+Klingon tradition only allowed them to take a planet by [[conquest]], even when facing [[extinction]] during the [[Klingon diaspora]]. According to [[Obel Wochak]], tradition was all that the Klingons had left by this point and tradition demanded that their potential new homeworld, [[Faan Alpha]], be conquered as Kahless conquered Qo'noS from [[Molor]] rather than the Klingons taking what they saw as Starfleet [[charity]]. ({{SA|Vox In Excelso}})
+
+== Science and education ==
+By the [[2150s]], the warrior caste had a dominant role in Klingon society, causing [[science]] and [[education]] to be neglected virtues. Nevertheless, {{dis|Kolos|Klingon}}' father was a teacher and his mother a [[biology|biologist]] at a [[university]]. [[Antaak]], on the other hand, was disowned by his father when he chose to become a "[[healer]]", i.e., a doctor. In [[2149]], he was an expert in [[metagenics|metagenic research]] and attended an [[Interspecies Medical Exchange]] conference, albeit in disguise, as the Klingons were not invited. By [[2151]], Klingons possessed technology to encrypt intelligence data within an [[Klaang|operative]]'s [[DNA]]. ({{ENT|Broken Bow|Judgment|Affliction}})
+
+As of [[2154]], [[medicine|medical research]] was not considered "a priority" for the Klingon High Council, which was why the Empire did not possess the medical expertise to confront [[Klingon augment virus|the Augment virus]] without [[Phlox|assistance]]. ({{ENT|Affliction}})
+
+By the late [[23rd century]], the Klingon Empire sent out expeditions, one of which made [[first contact]] with the [[Ventaxian]]s in [[2297]]. Hired Klingon craftsmen went on to construct homes on [[Ventax II]]. ({{TNG|Devil's Due}})
+
+As of [[2365]] and onward, Klingon vessels had dedicated [[Science officer|science stations]]. ({{TNG|A Matter Of Honor}}; {{DS9|Soldiers of the Empire}})
+
+In [[2369]], [[Kurak]] was a [[warp field]] specialist from Qo'noS. While she was a brilliant expert in the field of [[subspace morphology]], her efforts went unappreciated by her fellow Klingons. ({{TNG|Suspicions}})
+
+Although the concept of a healer tending a warrior's wounds after a glorious battle was considered sufficiently honorable to be mentioned in [[song]]s (e.g., Dr. [[Julian Bashir|Bashir]] and [[Worf]] at [[Internment Camp 371]]), Klingon medical expertise kept having a bad reputation in the [[24th century]]. In [[2367]], Lt. Cmdr. [[Christopher Hobson|Hobson]] of the {{USS|Sutherland|NCC-72015}} remarked that no one would ever suggest a Klingon to be a good ship's [[counselor]], as he considered them unsuited for such a position. In [[2374]], Klingon General [[Martok]] preferred to be treated by the Human Dr. Bashir, opining that "Klingons make great warriors, but terrible doctors." In [[2376]], when [[Lewis Zimmerman]] was faced being treated by an "obsolete" [[EMH|EMH Mark I]], he claimed he would be "better off being treated by a Klingon [[field medic]]". In one particularly extreme case, the crew of [[Kohlar's battle cruiser]], a Klingon generational ship, lived with the [[Nehret]], a fatal virus, for over a century, without ever even considering it might be an actual illness, instead believing it was simply "[[old age]]" that kills those unlucky enough to not die in combat. ({{TNG|Redemption II}}; {{DS9|By Inferno's Light|A Time to Stand}}; {{VOY|Life Line|Prophecy}})
+
+Chancellor Martok at least seemed willing to utilise native Klingon scientists, ordering Doctor [[K'ruvang|K'Ruvang]], himself the empire's "house geneticist" to find a way to defeat their ancient blood enemy, the [[tribble]]s. He found a way to slow down their absurd reproduction rate, but his experiments went wrong, transforming the tribbles into gigantic [[predator]]y creatures. With the help of [[Rok-Tahk]], a virus was devised to reduce their reproduction rate and size. ({{PRO|A Tribble Called Quest}})
+
+''In the year [[2404]] of an [[alternate timeline]] that diverged in [[2378]], Klingon scientist [[Korath]] created the [[chrono deflector]], a [[time travel]] device. ({{VOY|Endgame}})''
+
+Following the [[Burn]], due to the immense hit to their pride as a people following the destruction of [[Qo'noS]], Klingons began refusing the aid and technology of other species, which included medical technologies like [[dermal regenerator]]s, even in [[life]] and [[death]] scenarios, especially those based on Federation technology. This persisted even into the late [[32nd century]]. ({{SA|Vox In Excelso}})
+
+== Technology ==
+According to [[Quark]], Klingons achieved [[warp drive]] sometime after [[1947]]. By the year [[2152]], Klingon vessels were capable of [[Warp factor|warp 6]]. ({{DS9|Little Green Men}}; {{ENT|Judgment}})
+
+{{bginfo|It was stated in the ''[[Star Trek: Star Charts]]'' (p. 55) that Klingons had achieved warp capability in the year 930, which was a reference to the [[Boreth]] monastery being built shortly after Kahless' death. However, [[Quark]] specifically stated in "Little Green Men" that the [[Ferengi]] would have had warp drive before the Klingons, had he delivered warp technology to [[Ferenginar]] in 1947. However, it is possible that Quark did not actually know when the Klingons developed warp drive. See [[Little Green Men (episode)#Trivia|Little Green Men - Trivia]] for more information.}}
+
+As of the early [[2150s]], Klingon vessels were comparatively advanced. In contrast to their [[Earth]] [[Starfleet]] counterparts, Klingon ships were equipped with [[photon torpedo]]s, [[deflector shield]]s, [[tractor beam emitter]]s, and had thicker [[hull]]s reinforced with a coherent molecular [[alloy]]. However, as of [[2151]], Klingons had no knowledge of [[holodeck]] technology. ({{ENT|Unexpected|Sleeping Dogs|Judgment|The Augments}})
+
+By [[2256]], [[cloaking screen]]s began to be used on Klingon vessels, such as the ''[[Sarcophagus]]'', but Starfleet was quickly able to penetrate them. As of [[2268]], the Klingon [[D7 class]] battlecruiser design was used by the Romulans. In [[2269]], Starfleet assumed at least Cmdr. Kor's {{IKS|Klothos}} to possess effective cloaking capability against their sensors, a technology thought to be uniquely Romulan the previous year. Kor would later reminisce that, when his ship was equipped with a cloak, it was still a new piece of technology for the Klingons, understood only by a handful of [[engineer]]s in the Imperial Fleet. By [[2285]], at least one [[Kruge's Bird-of-Prey|more Klingon ship]] was definitely using a cloaking device. ({{DIS|The Vulcan Hello}}; {{TOS|The Enterprise Incident}}; {{TAS|The Time Trap}}; {{film|3}}; {{DS9|Once More Unto the Breach}})
+
+{{bginfo|In "The Enterprise Incident", [[Spock]] specifically mentions the Romulan cruisers to be of Klingon design. This, as well as the fact that, around the same time, Klingons appeared to have gained effective cloaking capability against Starfleet sensors, a technology previously thought unique to the Romulans, led to speculations about a short-lived [[Romulan-Klingon relations|Romulan-Klingon technology exchange]].}}
+
+As of [[2367]], Klingon [[transporter]] systems had a range of 20,000 ''[[kellicam]]s'', which was a common Klingon unit of length [[measurements|measurement]] as early as [[2285]]. (e.g., {{film|3}}; {{TNG|Redemption}})
+
+=== See also ===
+* [[Klingon starship classes]]
+* [[Klingon starships]]
+* [[Klingon blade weapons]]
+* [[Klingon language]]
+
+== People ==
+;Named
+
+* [[:Category:Klingons|List of Klingons]]
+
+;Unnamed
+
+* [[Klingon unnamed 000|List of unnamed Klingons]]
+
+== Klingon space ==
+{{see-list|Klingon space}}
+
+== Food and beverages ==
+{{see-list|Klingon foods and beverages}}
+
+== Appendices ==
+=== Appearances ===
+A list of all appearances of Klingons (excluding the regular appearances of Worf, B'Elanna Torres, and Jay-Den Kraag).
+<!--This list includes all Klingon appearances, in as far as, where an actor dons Klingon makeup-->
+<div class="appear">
+* {{TOS}}
+** {{e|Errand of Mercy}} ([[TOS Season 1|Season 1]])
+** {{e|Friday's Child}} ([[TOS Season 2|Season 2]])
+** {{e|The Trouble with Tribbles}}
+** {{e|A Private Little War}}
+** {{e|Elaan of Troyius}} ([[TOS Season 3|Season 3]])
+** {{e|Day of the Dove}}
+** {{e|The Savage Curtain}} {{small|([[Excalbian]] recreation only)}}
+* {{TAS}}
+** {{e|More Tribbles, More Troubles}} ([[TAS Season 1|Season 1]])
+** {{e|The Time Trap}}
+* {{Star Trek films}}:
+** {{film|1}}
+** {{film|3}}
+** {{film|4}}
+** {{film|5}}
+** {{film|6}}
+** {{film|7}}
+** {{film|8}} {{small|([[Borg drones]])}}
+** {{film|12}}
+* {{TNG}}
+** {{e|Hide And Q}} {{small|([[illusion]] only)}} ([[TNG Season 1|Season 1]])
+** {{e|Heart of Glory}}
+** {{e|A Matter Of Honor}} ([[TNG Season 2|Season 2]])
+** {{e|The Icarus Factor}} {{small|([[hologram]]s only)}}
+** {{e|The Emissary}}
+** {{e|Shades of Gray}} {{small|(archive footage only)}}
+** {{e|The Offspring}} {{small|(hologram only)}} ([[TNG Season 3|Season 3]])
+** {{e|Sins of The Father}}
+** {{e|Ménage à Troi}}
+** {{e|Reunion}} ([[TNG Season 4|Season 4]])
+** {{e|Future Imperfect}} {{small|(hologram only)}}
+** {{e|The Drumhead}}
+** {{e|The Mind's Eye}}
+** {{e|Redemption}}
+** {{e|Redemption II}} ([[TNG Season 5|Season 5]])
+** {{e|Unification II}}
+** {{e|Unification I}}
+** {{e|New Ground}}
+** {{e|Ethics}}
+** {{e|Cost Of Living}}
+** {{e|Imaginary Friend}}
+** {{e|Rascals}} ([[TNG Season 6|Season 6]])
+** {{e|A Fistful of Datas}}
+** {{e|Aquiel}}
+** {{e|Birthright, Part I}}
+** {{e|Birthright, Part II}}
+** {{e|The Chase}}
+** {{e|Suspicions}}
+** {{e|Rightful Heir}}
+** {{e|Gambit, Part II}} ([[TNG Season 7|Season 7]])
+** {{e|Firstborn}}
+** {{e|Preemptive Strike}}
+* {{DS9}}
+** {{e|Past Prologue}} ([[DS9 Season 1|Season 1]])
+** {{e|Dramatis Personae}}
+** {{e|Invasive Procedures}} ([[DS9 Season 2|Season 2]])
+** {{e|Melora}}
+** {{e|Playing God}}
+** {{e|Blood Oath}}
+** {{e|The Maquis, Part II}}
+** {{e|Crossover}}
+** {{e|The House of Quark}} ([[DS9 Season 3|Season 3]])
+** {{e|Visionary}}
+** {{e|Through the Looking Glass}}
+** {{e|The Way of the Warrior}} ([[DS9 Season 4|Season 4]])
+** {{e|The Sword of Kahless}}
+** {{e|Return to Grace}}
+** {{e|Sons of Mogh}}
+** {{e|Rules of Engagement}}
+** {{e|Shattered Mirror}}
+** {{e|Broken Link}}
+** {{e|Apocalypse Rising}} ([[DS9 Season 5|Season 5]])
+** {{e|Looking for par'Mach in All the Wrong Places}}
+** {{e|Nor the Battle to the Strong}}
+** {{e|Trials and Tribble-ations}}
+** {{e|In Purgatory's Shadow}}
+** {{e|By Inferno's Light}}
+** {{e|Soldiers of the Empire}}
+** {{e|Children of Time}}
+** {{e|Blaze of Glory}}
+** {{e|Call to Arms}}
+** {{e|A Time to Stand}} ([[DS9 Season 6|Season 6]])
+** {{e|Sons and Daughters}}
+** {{e|Favor the Bold}}
+** {{e|Sacrifice of Angels}}
+** {{e|You Are Cordially Invited}}
+** {{e|In the Pale Moonlight}}
+** {{e|His Way}}
+** {{e|The Reckoning}}
+** {{e|Tears of the Prophets}}
+** {{e|Image in the Sand}} ([[DS9 Season 7|Season 7]])
+** {{e|Shadows and Symbols}}
+** {{e|Treachery, Faith and the Great River}}
+** {{e|Once More Unto the Breach}}
+** {{e|The Emperor's New Cloak}}
+** {{e|Chimera}}
+** {{e|Strange Bedfellows}}
+** {{e|The Changing Face of Evil}}
+** {{e|When It Rains...}}
+** {{e|Tacking Into the Wind}}
+** {{e|The Dogs of War}}
+** {{e|What You Leave Behind}}
+* {{VOY}}
+** {{e|Flashback}} ([[VOY Season 3|Season 3]])
+** {{e|Real Life}} {{small|(hologram only)}}
+** {{e|Day of Honor}} {{small|(hologram only)}} ([[VOY Season 4|Season 4]])
+** {{e|The Killing Game}} {{small|(hologram only)}}
+** {{e|The Killing Game, Part II}} {{small|(hologram only)}}
+** {{e|Infinite Regress}} {{small|([[Borg]] drone)}} ([[VOY Season 5|Season 5]])
+** {{e|Someone to Watch Over Me}} {{small|([[photo]] only)}}
+** {{e|Barge of the Dead}} {{small|([[dream]] only)}} ([[VOY Season 6|Season 6]])
+** {{e|Unimatrix Zero}} {{small|(Borg drone)}}
+** {{e|Unimatrix Zero, Part II}} {{small|(Borg drone)}} ([[VOY Season 7|Season 7]])
+** {{e|Flesh and Blood}} {{small|(hologram only)}}
+** {{e|Lineage}}
+** {{e|Prophecy}}
+** {{e|Endgame}}
+* {{ENT}}
+** {{e|Broken Bow}} ([[ENT Season 1|Season 1]])
+** {{e|Unexpected}}
+** {{e|Sleeping Dogs}}
+** {{e|Marauders}} ([[ENT Season 2|Season 2]])
+** {{e|Judgment}}
+** {{e|Bounty}}
+** {{e|The Expanse}}
+** {{e|Borderland}} ([[ENT Season 4|Season 4]])
+** {{e|The Augments}}
+** {{e|Affliction}}
+** {{e|Divergence}}
+* {{DIS}}
+** {{e|The Vulcan Hello}} ([[DIS Season 1|Season 1]])
+** {{e|Battle at the Binary Stars}}
+** {{e|Context Is for Kings}}
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}}
+** {{e|Choose Your Pain}}
+** {{e|Lethe}}
+** {{e|Magic to Make the Sanest Man Go Mad}} {{small|(as Ash Tyler)}}
+** {{e|Si Vis Pacem, Para Bellum}}
+** {{e|Into the Forest I Go}}
+** {{e|Despite Yourself}}
+** {{e|The Wolf Inside}}
+** {{e|Vaulting Ambition}}
+** {{e|The War Without, The War Within}}
+** {{e|Will You Take My Hand?}}
+** {{e|Point of Light}} ([[DIS Season 2|Season 2]])
+** {{e|Perpetual Infinity}}
+** {{e|Through the Valley of Shadows}}
+** {{e|Such Sweet Sorrow, Part 2}}
+* {{ST|The Escape Artist}} ([[ST Season 1|Season 1]])
+* {{LD}}
+** {{e|Envoys}} ([[LD Season 1|Season 1]])
+** {{e|Temporal Edict}}
+** {{e|Kayshon, His Eyes Open}} ([[LD Season 2|Season 2]])
+** {{e|We'll Always Have Tom Paris}}
+** {{e|An Embarrassment Of Dooplers}}
+** {{e|wej Duj}}
+** {{e|The Least Dangerous Game}} ([[LD Season 3|Season 3]])
+** {{e|Mining The Mind's Mines}} {{small|([[nightmare|nightmarish]] illusions only)}}
+** {{e|Room for Growth}}
+** {{e|Reflections}}
+** {{e|Hear All, Trust Nothing}}
+** {{e|The Stars At Night}} {{small|([[sculpture]] only)}}
+** {{e|Twovix}} ([[LD Season 4|Season 4]])
+** {{e|The Inner Fight}}
+* {{PRO}}
+** {{e|Kobayashi}} {{small|(holograms only)}} ([[PRO Season 1|Season 1]])
+** {{e|Crossroads}}
+** {{e|Preludes}}
+** {{e|A Tribble Called Quest}}
+* {{SNW}}
+** {{e|The Broken Circle}} ([[SNW Season 2|Season 2]])
+** {{e|Under the Cloak of War}}
+** {{e|Subspace Rhapsody}}
+** {{e|Shuttle to Kenfori}} ([[SNW Season 3|Season 3]])
+* {{SA}}
+** {{e|Vox In Excelso}} ([[SA Season 1|Season 1]])
+
+</div>
+
+=== Background information ===
+{{see-list|Depicting Klingons}}
+
+The Klingons are the only non-Federation species to have appeared in twelve films. In {{film|1}}, they attempt to attack ''[[V'ger]]'' and are vaporized. They appear in the simulation of the ''[[Kobayashi Maru]]'' test in {{film|2}}. They are the primary villains after the [[Genesis Project|Genesis]] technology in {{film|3}}. In {{film|4}}, the primary vessel is a Klingon [[Klingon Bird-of-Prey|Bird-of-Prey]] and the Klingon ambassador appears early on, to have [[James T. Kirk|Kirk]] [[extradite]]d. In {{film|5}}, a Klingon ambassador is featured again, on [[Nimbus III]], and they also appear as secondary villains, as a young brash Klingon officer chases Kirk for the glory of defeating an infamous enemy of the Empire. In {{film|6}}, [[General]] {{dis|Chang|General}} is the primary villain as a Klingon and they also appear throughout the film during the peace process of the [[Khitomer Accords]].
+
+In all TNG movies, Worf appears despite his commitments to [[Deep Space 9]], and the Duras sisters appear in {{film|7}}. At least three Borg drones seen in {{film|8}} are also of Klingon origin.
+
+{{s|PIC}} is currently the only series in which no members of the Klingon Empire appear (though an image of Klingons from a TNG episode does appear in first episode during a news report). [[Martok]]'s skull appears in season 2; and [[Worf]] appears in Season 3. The Klingon language appears throughout the series.
+
+The Klingon ships once again appear in the ''Kobayashi Maru'' scenario in the film {{film|11}}. Their full appearance was cut from the film, their prevalence up to then leading [[Damon Lindelof]] &ndash; who worked on the movie as a producer and a writer of the film's screenplay &ndash; to remark, "''What ''Trek'' film would be complete without Klingons? The answer is... ours.''" ([[deleted scene]] "Klingons Take Over Narada" [[audio commentary]], {{DVD|Star Trek|Special Edition|(Special Edition}} and [[Star Trek (Three disc Blu-ray)|Three disc Blu-ray)]]) Klingons were shown on [[Ketha Province]] of [[Qo'noS]] in {{film|12}}. Klingons do not appear in {{film|13}} however in ''[[Star Trek Beyond - The Makeup Artistry of Joel Harlow]]'', it is revealed a Klingon was intended to appear in the film, but ultimately cut.
+
+[[Alex Kurtzman]] has explained that if Worf is ever introduced into ''Star Trek: Picard'', he would look the same as he did in previous shows, and explained that Discovery Klingons differences are regional racial differences like the differences between Romulans is explained in Picard.
+:"No, he's got to look the same," Kurtzman says. "We're not changing that. It's funny, because you'll see by the time you get to [''Picard''{{'}}s] third episode, there are different kinds of Romulans that look different, depending on their territories. You'll see some Romulans that are just about the ears, you'll see some with the ears and deeper ridges in their foreheads... so I have to believe that there are different iterations of Klingons, depending on where they are from." {{el|yahoo.com/video/star-trek-picard-ep-worf-003515353.html}}
+
+=== Apocrypha ===
+In the novel ''[[Summon the Thunder]]'', part of the ''[[Star Trek: Vanguard]]'' series, the Klingons who had a Human appearance (descendants of the victims of the Klingon Augment virus) are referred to as "''QuchHa''", or "the unhappy ones". They usually served in their own units although they also were known to mix with the rest of the fleet on occasion.
+
+"[[Against Their Nature]]", the first installment of "[[Star Trek: Klingons - Blood Will Tell]]", an [[IDW Comics]] series which tells the stories of {{e|Errand of Mercy}}, {{e|The Trouble with Tribbles}}, {{e|A Private Little War}}, and {{e|Day of the Dove}} from the Klingon point of view, suggests that, while Phlox and Antaak's cure removed Augment strength and Augment intelligence, those affected retained the superior ambition of Augments, and as such these Klingons were largely responsible for the Empire's expansion in the century between {{s|ENT}} and [[TOS]], eventually becoming powerful enough to achieve a majority on the High Council.
+
+''FASA RPG''  module: ''The Orions: Book of Common Knowledge'' Have certain Orions called Klingons ''Klong'', a deliberate corruption of their name meaning "the Wall", referring to their military might.
+
+In the novel ''[[Pawns and Symbols]]'', Klingons are discovered to be [[color blind]] in the Human sense, unable to distinguish red from black. It is also discovered that their vision extends into the ultraviolet, to 32,000 [[Ångström]]s.
+
+In the novel ''{{dis|Ishmael|novel}}'', the Klingons are described as having been economically conquered and uplifted by the Karsid empire. The Klingons then rebelled and overthrew the Karsids, obtaining their high technology. This was given as one reason for why the Klingons were the way they were, and also how they could have developed star-faring technology given their current social structure.
+
+In ''[[Star Trek Online]]'', most Klingons are once again enemies with the Federation by 2399, having taken advantage of the Romulans by conquering much of their territory in the wake of the death of [[Shinzon]] and then the destruction of [[Romulus]]. The Klingons have also conquered the [[Gorn]], the [[Orion]]s, and the [[Nausicaan]]s. Evidently, Klingons are seen joining Starfleet, if unlocked. The Federation-based mission "Past Imperfect" gives a possible answer to how the Augment virus' alterations was eventually cured by revealing that the mad Klingon Admiral B'Vat had kidnapped [[Miral Paris]] and brought her to the past, where they used her Klingon/Human DNA to manufacture a cure.
+
+In the online game ''[[Star Trek Timelines]]'', includes all three types of Klingons appearing from their various respective eras accurately portraying each character's respective and different physiological differences in appearances. [[Kor]], [[Koloth]], [[Kang]] appear reflecting the 23rd century TOS era "Human-augment" part of the history, [[T'Kuvma]] appears representing the 23rd century era Klingon/Federation war, characters such as Chang, Kruge, Colonel Worf representing the 2270s-90s period, characters such as [[Gowron]], [[Worf]], [[Martok]], [[Alexander]], [[B'Elanna Torres]], and Duras Sisters appear reflecting the 24th century.
+
+The ''Discovery'' related event which introduces T'Kuvma and involves Katherine Janeway (including a 24th century Klingon variant Janeway) is described as such "''The USS ''Shenzhou'' has arrived in the 24th Century, engulfed in a destructive temporal anomaly. Starfleet has yet to make contact with the crew, but the anomaly has brought all manner of things from the Shenzhou's time into the present day...''" {{st.com|article/discovery-a-new-anomaly-launches-in-timelines}}
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+* {{eas|inconsistencies/klingon_evolution.htm|The Evolution of Klingon Foreheads|external}}
+* {{el|klingonsearch.com|KlingonSearch.com}} &ndash; dedicated Klingon search portal
+
+[[Category:Qo'noS]]
+[[Category:Species]]
+
+[[bg:Клингонец]]
+[[ca:Klingon]]
+[[cs:Klingon]]
+[[de:Klingone]]
+[[eo:Klingonoj]]
+[[es:Klingons]]
+[[fr:Klingon]]
+[[it:Klingon]]
+[[ja:クリンゴン]]
+[[nl:Klingon]]
+[[pl:Klingoni]]
+[[pt:Klingon]]
+[[ro:Klingonieni]]
+[[ru:Клингоны]]
+[[sr:Клингонци]]
+[[sv:Klingoner]]

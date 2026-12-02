@@ -1,0 +1,102 @@
+id: source.memory-beta-saavik
+type: source
+title: 'Memory Beta: Saavik'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-saavik
+    revision_id: 983503
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Saavik
+    url: https://memory-beta.fandom.com/wiki/Saavik
+    revision_id: 983503
+    retrieved: '2026-12-01'
+    pageid: 7214
+    timestamp: '2026-11-26T19:10:56Z'
+    categories:
+    - 2264 births
+    - Articles with spoilers
+    - Genetic hybrids
+    - HMS Bounty personnel
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Romulans
+    - Starfleet cadets
+    - Starfleet captains
+    - Starfleet helmsmen and flight controllers
+    - Starfleet lieutenants
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    - USS Grissom (NCC-638) personnel
+    - Vulcans
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        gender: female
+        species: half-Romulan/half-Vulcan
+        born: '2264'
+        father: Sivak (biological), Sarek (adoptive)
+        mother: T'Pala (biological), Amanda Grayson (adoptive)
+        marital status: married
+        spouse(s): Spock
+        affiliation: Federation, Starfleet
+        prevassign: CO, USS Alliance (Excelsior class)
+        assign: chief engineer, USS Endeavour
+        icon1: ''
+        occupation: space officer
+        rank: captain (2379)
+        insignia: 110px|Uniform sleeve image. 110px|Uniform collar rank insignia image. 110px|Dress uniform sleeve
+          image. 110px|Dress uniform collar rank insignia image.
+        other relatives: Michael Burnham (adoptive sister-in-law)
+    sections:
+    - Biography
+    - Early years
+    - Starfleet career
+    - After the Enterprise
+    - Alternate realities
+    - First Splinter timeline
+    - The USS Alliance
+    - Other alternate realities
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Saavik", revision 983503
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/saavik.wiki

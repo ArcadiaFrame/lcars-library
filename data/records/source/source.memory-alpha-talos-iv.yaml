@@ -1,0 +1,66 @@
+id: source.memory-alpha-talos-iv
+type: source
+title: 'Memory Alpha: Talos IV'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-talos-iv
+    revision_id: 3373469
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Talos IV
+    url: https://memory-alpha.fandom.com/wiki/Talos_IV
+    revision_id: 3373469
+    retrieved: '2026-12-01'
+    pageid: 816
+    timestamp: '2025-09-13T00:44:17Z'
+    categories:
+    - Homeworlds
+    - Planets
+    redirects_from: []
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Talos IV
+        orbital: Talos_IV,_2257.jpg
+        surface: Surface_of_Talos_IV,_2257.jpg
+        class: M
+        type: Planet
+        satellites: None
+        species: Talosians; Talosian singing plant
+        location: Talos system; Talos star group; Alpha Quadrant; ~2 light years from Starbase 11
+        affiliation: Non-aligned
+        status: Habitable
+        datestatus: '2328'
+    sections:
+    - History
+    - 23rd century
+    - 24th century
+    - Stellar cartography
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Talos IV", revision 3373469
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/talos-iv.wiki

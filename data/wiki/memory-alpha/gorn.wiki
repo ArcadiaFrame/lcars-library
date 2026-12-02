@@ -1,0 +1,246 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Gorn", revision 3513235. https://memory-alpha.fandom.com/wiki/Gorn?oldid=3513235
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Multiple}}
+{{Sidebar species
+| type = [[Reptilian]] [[humanoid]]
+| planet = [[Gorn homeworld]]
+| quadrant = [[Beta Quadrant]]
+| image = Gorn invader in EV suit.png
+| alt = A representative male Gorn
+| caption = A [[male]] Gorn ([[2259]])
+| image2 = Female Gorn Pilot (2261).jpg
+| alt2 = A representative female Gorn
+| caption2 = A [[female]] Gorn ([[2261]])
+}}
+{{Aquote|Like most Humans, I seem to have an instinctive revulsion to reptiles. I must fight to remember that this is an intelligent, highly advanced individual, the captain of a starship like myself. Undoubtedly, a dangerously clever opponent.|[[Captain]] [[James T. Kirk]]|2267|Arena}}
+The '''Gorn''' were a [[warp-capable]], [[biped]]al [[reptilian]] [[species]] from the [[Beta Quadrant]]. Their interstellar government was known as the [[Gorn Hegemony]] with its [[capital planet]] being the [[Gorn homeworld]].
+
+== Biology ==
+[[File:Gorn skeleton.jpg|thumb|left|A Gorn [[skeleton]]]]
+Gorn were a [[cold-blooded]] species, with [[green]], rubbery [[skin]], [[red]] [[blood]], and an average height of approximately two [[meter]]s. They tended to be many times stronger than most [[humanoid]]s. While young Gorn were very agile and fast, adults tended to be slower and less agile but with greater stamina. Nonetheless, a single adult Gorn was able to dispatch a fully armed [[Starfleet]] landing party with ease. They, like most cold-blooded species, preferred {{dis|heat|physics|warmer}} [[temperature]]s and hated the cold. The Gorn had at least two [[gender]]s: [[male]] and [[female]]. Despite being [[reptilian]], Gorn females appeared to have [[breast]]s, which were generally found on [[mammal]]s. ({{TOS|Arena}}; {{ENT|In A Mirror, Darkly, Part II}}; {{LD|Veritas}}; {{SNW|All Those Who Wander}}; ''et al.'')
+
+Some [[Human]]s had an instinctive revulsion to the Gorn, as they were a type of [[reptile]], and thought them ancient or unintelligent. This was unwise, as the Gorn were at least as intelligent as Humans.
+
+[[File:Gorn vision.jpg|thumb|Through the eyes of a Gorn]]
+Gorn [[ear]]s were simple holes on the sides of their [[skull]]s, while their mouths boasted an impressive array of sharp [[teeth]] and their hands and feet possessed vicious [[claw]]s. ''In the [[mirror universe]], {{mu|Phlox}} quipped that the Gorn were comparable to that of the [[extinct]] ''[[Velociraptor]]'', based on one Gorn's size and bite {{dis|radius|geometry}}.'' ({{ENT|In A Mirror, Darkly, Part II}}) Some Gorn displayed eyes that were silvery and faceted, much like the compound eyes of [[insect]]s, while others had typical humanoid eyes complete with pupils.
+
+{{bginfo|In the remastered edition of "Arena", the Gorn captain was shown to have a primary set of outer eyelids that functioned much like those of a typical humanoid. The same episode's script referred to one of his reactions to a blow from Kirk by stating, "''The creature doesn't even blink.''"}}
+
+They also possessed incredible durability and were able to take an extreme amount of punishment. During a skirmish between [[Captain]] [[James T. Kirk]] and a [[Gorn captain 1|Gorn captain]], Kirk hurled a boulder at his opponent, only for it to bounce off the Gorn's skin. Later, he caused a giant boulder to roll down a mountain and hit the Gorn captain. Though this temporarily stunned him, he was not injured. Kirk finally managed to wound and disable the Gorn with a primitive [[cannon]] comprised of [[rope]]-wrapped [[bamboo]] as a {{dis|barrel|firearms}}, with raw [[diamond]]s as projectiles and a homemade [[gunpowder]] mixture as propellant. ({{TOS|Arena}})
+
+At least some Gorn were able to understand [[Federation Standard]], although they were physically unable to speak the language. ({{SNW|Terrarium}})
+
+=== Life cycle ===
+[[File:Gorn eggs.jpg|thumb|left|External effects of parasitic Gorn eggs]]
+The Gorn hatched from [[parasitic]] [[egg]]s that incubated inside humanoid hosts. The maturation cycle varied depending on the species of the host, lasting months within an [[Orion]] but days within a [[Human]]. When ready, the [[hatchling]]s or younglings would rip their way violently from the body of their host. The incubation severely altered the biochemistry of the host, making the host as dependent upon the hatchlings as they were upon the host, thus creating the perfect host who was seemingly inseparable from the life growing inside of them.
+
+[[File:Gorn hatchling.jpg|thumb|A Gorn youngling]]
+Newly emerged Gorn were white in color; they became green as they fed voraciously and grew rapidly in size, [[molting]] their [[skin]] in the process. The hatchlings were [[quadruped]]al and exceptionally fast and strong, and possessed prehensile [[tail]]s. They were uncontrollably aggressive toward other [[lifeform]]s and even members of their own species, fighting each other for dominance, which ensured that only the strongest and smartest survived. Even before they were fully mature, the hatchlings developed ducts by their mouths that enabled them to spit [[venom]], which not only blinded their prey but also infected additional hosts with eggs. Because of their biological makeup both eggs and hatchlings were invisible to [[sensor]]s. Despite their bestial nature, the hatchlings were highly intelligent and could prevent themselves from being sensed [[telepathic]]ally &ndash; evolutionary advantages that made them dangerous hunters.
+
+{{Bginfo|It's unclear how many of the abilities demonstrated by young Gorn are unique to their life stage or could be applied to the species as a whole. Since it was possible to pick up a grown Gorn with ship's sensors in "In a Mirror Darkly, Part II", the ability to hide from sensors seems only to extend to young Gorn. Whether their resistance to telepathy extends only to their young or all Gorn has not been confirmed yet.}}
+
+The Gorn maintained [[breeding planet]]s where they deposited [[sentient]] beings to be used as [[breeding sac]]s or hunted as [[food]] by the hatchlings. Adult Gorn periodically returned to the planets to harvest their young. ({{SNW|Memento Mori|All Those Who Wander|Hegemony, Part II}})
+
+The Gorn could also become [[pregnant]] with live young, and [[Caesarean section]]s might be indicated. Births of [[Octuplets|eight]] children were known. The infants were apparently highly aggressive even when born in this manner. ({{film|12}})
+
+Although extremely difficult, it was possible to remove the Gorn eggs before they could hatch and kill the host, at least in a [[Human]]. Lieutenant [[Spock]] and Nurse [[Christine Chapel]] were able to devise a successful treatment to save [[Captain]] [[Marie Batel]] in which they satiated the Gorn hatchlings to keep them from coming out, dissolved the hatchlings once they were no longer in defensive mode and then used [[Una Chin-Riley]]'s [[Illyrian]] [[plasma]] to fight the multitude of [[infection]]s that would result from their reabsorption into Batel's body. Three months later, Batel had mostly recovered with the Gorn embryos fully reabsorbed into her body and the medical staff treating her only having to deal with minor aftereffects. However, the [[Gorn infection]] later returned, forcing the crew to embark upon a dangerous plan to use a [[chimera blossom]] to turn Batel into a Human-Gorn [[hybrid]] in an attempt to save her life. ({{SNW|Hegemony, Part II|Wedding Bell Blues|Shuttle to Kenfori}})
+
+== History and culture ==
+[[File:Gorn wedding planet.png|left|thumb|A Gorn wedding ([[2380]])]]
+Like many humanoid [[species]], Gorn got [[married]] in [[wedding]]s, just as [[Human]]s and [[Vulcan]]s did. ({{LD|Veritas}})
+
+Of the Gorn, [[Orion]] [[privateer]] [[Harrad-Sar]] said in [[2154]], "''The less said about them, the better''". However, he did concede that the Gorn brewed the finest [[meridor]] in the [[five systems]]. ({{ENT|Bound}})
+
+Before the [[Vezda]] were sealed inside a prison on [[Vadia IX]], a mutual enmity developed between their species and the Gorn. As a result, those with Gorn [[gene]]tics inside their [[DNA]] had a mental trigger that compelled them to exterminate individuals who [[host]]ed the malevolent [[lifeform]]s on sight. Even when a member of their foes had taken [[humanoid]] bodies, a Gorn could recognise them and would attack, regardless of their previous relationship with the host. The Vezda, in turn, reacted in an aggressive manner when interacting with a Gorn and during a confrontation between [[Zeperez|one]] of them and [[Marie Batel]] &mdash; an artificial Gorn-human hybrid &mdash; the former addressed the latter with the word "''Cali-katchna''". ({{SNW|Through the Lens of Time}})
+
+The Gorn also became familiar with the "[[XCV-100|Destroyer of Worlds]]", a mysterious [[starship]] that had risen to develop an [[evil]] [[reputation]] on planets and populations that dwelt on the [[frontier]] of known [[space]], preying upon others to sustain its avaricious nature. Though their kind had never determined the species of those who crewed this [[bogeyman]], even the Gorn considered them monsters, and this opinion was known to others that colonised the outermost fringes of Federation [[Star chart|star maps]]. ({{SNW|The Sehlat Who Ate Its Tail}})
+
+In [[2256]], [[Captain]] {{mu|Gabriel Lorca}} had a Gorn skeleton in a {{USS|Discovery}} [[laboratory]]. ({{DIS|Context Is for Kings}})
+
+{{bginfo|On {{AT|Context Is for Kings}}, writer [[Aaron Harberts]] confirmed that the skeleton was intended to be a Gorn, while acknowledging that the species was officially unknown to the Federation at this time. According to the same episode of ''After Trek'', the Gorn skeleton was actually a heavily modified Human skeleton, with a seemingly Gorn skull that was custom sculpted and reproduced in translucent resin.}}
+
+[[File:Gorn First Contact.jpg|thumb|left|Unconfirmed First Contact report for the Gorn in the personnel file of La'An Noonien-Singh]]
+Although unconfirmed at the time, the first encounter between the Humans and the Gorn occurred in the [[2230s]] or [[2240s]], when the [[colony ship]] {{SS|Puget Sound}} was captured and the entire ship's complement was deposited on a [[planetary nursery]]. According to [[La'An Noonien-Singh]]'s accounts, the Gorn would eat some of their captives alive, while other captives would have their bodies slit open and used as "breeding sacks," and some captives would be hunted as a sport before being fed to infant Gorn. In accordance with some sort of [[ritual]], the final survivor would be spared, only to be placed in a [[Mark IV liferaft|life raft]] and abandoned in space. The survivor was not expected to live. ({{SNW|Strange New Worlds}})
+
+La'An explained to Captain Pike that there had in fact been multiple contacts with the Gorn by [[2259]] &ndash; including the attack on [[Finibus III]] that the {{USS|Enterprise|NCC-1701}} dealt with in that year &ndash; but they hardly ever left survivors and were therefore still listed as never officially encountered. ({{SNW|Memento Mori}}) That same year, the {{USS|Peregrine}} fell victim to Gorn hatchlings that unexpectedly emerged from [[refugee]]s rescued by the crew. The hatchlings were neutralized by a [[landing party]] from the ''Enterprise''. ({{SNW|All Those Who Wander}})
+
+La'An, who had survived being hunted on one of their planetary nurseries, described the Gorn as "plain evil" and impossible to empathize with or come to an understanding with them, unrelenting when they hunt. Gorn considered [[warm-blooded]] species their prey. They employed ambush tactics and used injured prey as bait to lure in more. For example, they would allow a group of survivors to escape while attacking a [[United Federation of Planets|Federation]] colony so they would call for help and bring in more prospective prey. They were even willing to sacrifice one of their own (or even one of their ships) to force their prey to reveal itself while it was hiding from them. Gorn were also willing to kill their own if they became weak or one of their ships became compromised by an enemy, making sure only the strongest survived. ({{SNW|Memento Mori}})
+
+[[File:Spock resists a Gorn intruder.png|thumb|A Gorn in an [[EV suit]] battles Lt. Spock aboard the USS ''Cayuga'']]
+Later that year, a Gorn attack ship was identified near the [[Galdonterre system]], causing Admiral [[Robert April]] to fear that a war between the Federation and the Gorn was coming. ({{SNW|The Broken Circle}}) This was part of a larger buildup of Gorn forces on their border with the Federation as tensions increased between the Federation and the [[Gorn Hegemony]]. In response, the Federation developed better weapons and technology to combat the Gorn and the [[Gorn Protocol|Gorn protocols]] which Lieutenant [[Erica Ortegas]] dubbed "break in case of Gorn." ({{SNW|Hegemony}})
+
+Eventually, in [[2260]], the Gorn attacked the colony of [[Parnassus Beta]] which was just outside of Federation space, destroying the {{USS|Cayuga}} in the process, although most of the crew were on the planet's surface at the time. The Gorn Hegemony then sent a message to Starfleet Command with a [[demarcation line]] through the system, placing Parnassus Beta on their side of the line. With Starfleet wanting to avoid possibly triggering a war over a planet that was out of their jurisdiction, the ''Enterprise'' snuck a [[landing party]] down by having it play dead amongst the ''Cayuga''{{'}}s debris field. On the surface, La'An noticed that the Gorn were exhibiting strange behavior such as their juveniles cooperating instead of fighting each other for dominance, suggesting that something else was going on beyond usual Gorn activities. The landing party encountered [[Lieutenant junior grade]] [[Montgomery Scott]] who had been aboard the {{USS|Stardiver}} one system over studying [[solar flare]]s when the Gorn had attacked and destroyed the ship. As the system's [[red supergiant]] had begun emitting [[coronal mass ejection]]s right before the Gorn had attacked, Scott suspected that something about the flares had lured them out while [[Sam Kirk]] compared it to [[locust]]s having their swarming instincts triggered by environmental factors. With the Gorn communicating through light, Kirk suggested that they had some kind of an ingrained sensitivity to it that somehow triggered their actions.
+
+Eventually, Lieutenant [[Spock]] and Nurse [[Christine Chapel]] were able to restore comms and transporters by crashing the wrecked [[saucer section]] of the ''Cayuga'' into the [[Gorn tower]]. However, a [[Gorn destroyer]] and several hunters attacked the ''Enterprise'' with more ships on the way. Although the ''Enterprise'' tried to beam out the surviving colonists and the landing party, the Gorn got to them first, leaving Pike with a tough choice as Starfleet ordered the ''Enterprise'' to withdraw immediately. ({{SNW|Hegemony}})
+
+The ''Enterprise'' was able to devise a way to track the Gorn destroyer and followed it to an uncharted binary star system within a [[radiation zone]], believed to contain the Gorn homeworld. Commander [[Una Chin-Riley]] and Ensign [[Nyota Uhura]] determined that stellar activity triggered both periods of aggression and long hibernation in the Gorn with X-class flares and super arcade downflow preceding these hibernation cycles. However, the data also suggested that they were at the beginning of a long cycle of Gorn aggression with the attacks signaling what could be a full-scale Gorn [[invasion]] of [[Federation space]].
+
+Witnessing a massive Gorn armada heading for the Federation, the ''Enterprise'' flew between the binary stars and created an artificial X-class [[coronal mass ejection]] that successfully sent the Gorn into a long hibernation cycle. At the same time, the captured Starfleet personnel were able to escape and hack into the destroyer's systems, finding the [[transporter code]]s and buffer patterns for the Parnassus colonists, allowing the ''Enterprise'' to beam the colonists to safety while the landing party stole a Gorn hunter and escaped. Spock and Chapel were also able to devise a successful treatment to save Batel from the Gorn hatchlings gestating within her. ({{SNW|Hegemony, Part II}})
+[[File:Female Gorn Pilot (2261).jpg|thumb|Female Gorn Pilot]]
+In [[2261]], while exploring an area of space with gravimetric fluctuations, Ortegas fell through a [[wormhole]] and crashed on a toxic moon where she found a Gorn similarly stranded. Rather than killing Ortegas, the Gorn treated her with kindness, saving Ortegas from one of the moon's lifeforms and even providing her with food. Ortegas was able to see past her trauma and befriend the Gorn. Ortegas deduced that like herself, the Gorn was a pilot who had also crashed on the moon. In order to work together, Ortegas rigged a translator that could translate yes or no responses from the [[Gorn language]] and learned that although the Gorn couldn't speak [[Federation Standard]], she could understand her even without a translator. The Gorn revealed that it was to understand her enemy and that she was female like Ortegas. The two played [[chess]] together, as well as a Gorn game.
+
+While Ortegas was able to use the Gorn's comms gear to build a [[distress beacon]], the pilot's leg wound became [[infection|infected]] and she refused Ortegas' help with treating it. Ortegas realized that the pilot believed herself to be too broken to fix which would mean that rescue would be a death sentence for her, but Ortegas suggested that the Gorn come home with her instead. When the power source for the comms array and personal shield shorted out, the two ignited the moon's atmosphere as a signal while protecting themselves with the [[heat shield]] of the Gorn's [[escape pod]]. Having traveled through the wormhole in search of Ortegas, the ''Enterprise'' spotted the signal and sent an away team to find her. However, mistaking the Gorn for an enemy, La'An immediately shot her dead.
+
+After freezing the other Humans mid-beam out, a [[Metron]] revealed itself to Ortegas and explained that they brought the two together to see what could happen if a Human and a Gorn -- two barbaric species each determined to destroy each other -- were forced together with the need to survive. The two were able to work together, with the Gorn's loneliness drawing her to Ortegas who was able to work past her trauma from Ortegas' captivity by the Gorn which caused the Metron to conclude that there was hope for the two species. While Ortegas and the Gorn's cooperation suggested hope for a peaceful future, La'An's violent reaction meant that the Metron needed more data to determine if Humans and the Gorn would ever find peace. The Metron returned Ortegas and the away team to the ''Enterprise'' with no memory of ever meeting them, saying "one day we may need to reset your perception of the Gorn as well". However, Ortegas was allowed to keep her memories of her experiences with the Gorn. To memorialize her friend, Ortegas kept the Gorn's chess piece on a shelf in her quarters next to a picture of [[Beto Ortegas|Beto]]. ({{SNW|Terrarium}})
+
+[[File:Kirk vs. the Gorn.jpg|thumb|left|Kirk fighting the Gorn captain]]
+In [[2267]], the Gorn attacked, with [[Cestus III women-children 001|impunity]], the Federation [[colony]] and [[outpost]] on [[Cestus III]]. The Gorn saw the strike as a preemptive move, since they regarded the Cestus system as part of their territory. The ''Enterprise'' pursued a [[Gorn starship]] from Cestus III into a previously unexplored region of the galaxy, near [[2466 PM]]. There, both [[starship]]s were immobilized by the [[Metron]]s, who transported Captain Kirk and the Gorn captain to a planet's surface where the two captains were instructed to settle their differences in a "contest... of ingenuity against ingenuity, brute strength against brute strength." Although the Gorn captain was physically stronger than Kirk, Kirk was able to construct a makeshift cannon out of materials on the planet's surface and defeat the Gorn. When Kirk showed mercy to his defeated opponent, the Metrons sent both captains back to their respective ships and transported the ''Enterprise'' out of the area. ({{TOS|Arena}})
+
+While on the ''Enterprise'' in [[2268]], [[Benjamin Sisko]] admitted to [[Jadzia Dax]] that he would like to ask Kirk about the fight with the Gorn captain during this encounter. ({{DS9|Trials and Tribble-ations}})
+
+A Gorn served on the [[Elysian Council|ruling council]] of the pocket dimension [[Elysia]], in the late [[23rd century]]. It is unknown how long members of his [[species]] had been trapped in that [[universe]]. ({{TAS|The Time Trap}})
+
+[[File:Mr Krada Leg.jpg|thumb|left|A Gorn chef on Starbase 25]]
+{{bginfo|In [[Alan Dean Foster]]'s [[novels|novelization]] of "The Time Trap", the species name is misspelled "Gorin".|A mention of Cestus III being the site of a Federation colony again in {{DS9|Family Business}} seems to suggest that, by [[2371]], the dispute for the planet might be resolved.}}
+
+[[File:Gorn Hegemony emblem.svg|thumb|Symbol of the Gorn Hegemony in the 24th century]]
+By the [[2380]]s, relations between the Federation and Gorn had seemingly improved. By [[2381]], some Gorn resided on Federation [[Starbase 25]], including a Gorn [[chef]] who operated the restaurant [[Mr. Krada Leg]]. ({{LD|An Embarrassment Of Dooplers}}) In [[2384]], a Gorn starship was among those that came to the aid of Federation vessels hijacked by the [[living construct]]. ({{PRO|Supernova, Part 1|Supernova, Part 2}})
+
+In the wake of [[The Burn]] in [[3069]], the Gorn attempted to artificially create a [[wormhole]], resulting in the destruction of two [[light year]]s of [[subspace]]. ({{DIS|That Hope Is You, Part 1}})
+
+In [[3195]], [[Lieutenant Commander]] [[Lura Thok]] wanted the question of whether the [[Starfleet Academy]] [[calica]] [[team]] {{dis|captain|sports}}cy should go to [[Genesis Lythe]] or [[Darem Reymi]] be decided by them digging each other's [[grave]]s, with the loser having their eyes plucked out by baby Gorn. However, she couldn't get it cleared by the Alumni Association. ({{SA|Vitus Reflux}})
+
+=== Mirror universe ===
+In the [[mirror universe]], a Gorn named [[Slar]] was a slave master working for the [[Tholian Assembly]] in [[2155]]. He was in charge of the workers assigned aboard the {{USS|Defiant|NCC-1764}} until the crew of the {{ISS|Enterprise|NX-01}} took it over following the [[Battle of Vintaak]]. Slar was suspicious of {{mu|Terran}}s and vicious when it came to dealing with them. He was ultimately killed by {{mu|Jonathan Archer}}. ({{ENT|In A Mirror, Darkly, Part II}})
+
+{{bginfo|In the final draft script of "In a Mirror, Darkly, Part II", it was established that the species name "Gorn" was familiar to Archer prior to his encounter with Slar.}}
+
+A century later, in [[2257]], a Gorn skull was on display aboard the {{ISS|Shenzhou}}. ({{DIS|The Wolf Inside}})
+
+=== Alternate reality ===
+In the {{NIR}}, first contact between the Gorn and the Federation had taken place prior to [[2259]], as [[Doctor|Dr.]] {{NIR|Leonard McCoy}} recalled having performed a [[Caesarean section]] on a pregnant Gorn. ({{film|12}})
+{{bginfo|This incident is expanded upon by the non-[[canon]] {{y|2013}} ''{{dis|Star Trek|video game}}'' video game.}}
+
+== Technology ==
+As of the late [[23rd century]], much of Gorn [[technology]] was on par with that of [[Starfleet]]. A Gorn [[ship]] was almost as fast as a {{class|Constitution}} [[starship]], which would have to push its engines to a dangerous point to overtake it.
+
+Their [[weapon]]s were described as "like [[phaser]]s, only worse" by a survivor of the Cestus attack. This description may have been colored by fear, as they were later described as [[disruptor]]s.
+
+[[File:Gorn Communication.png|thumb|Gorn ship-to-ship communication]]
+Gorn ships would employ visual communication in the form of light signals when in visual range of each other. ({{SNW|Memento Mori}})
+
+Gorn [[shields]] were capable of enduring an initial full barrage of phaser and [[photon torpedo]] fire, with little or no appreciable damage.
+
+They had [[transporter]] technology, and possessed voice duplicator equipment that was at least good enough to fool a casual listener.
+
+Gorn ground [[tactical]] units utilized powerful disruptors, capable of completely disintegrating targets at ranges of between 1,200 and 1,500 [[yard]]s. Their [[sensor]] technology may have been less effective than that of the Federation, as they had some difficulty targeting a [[landing party]] during their ambush at Cestus III.
+
+The Gorn were able to home in on signals from a [[tricorder]], allowing them to "bracket" the user with fire. ({{TOS|Arena}}; {{SNW|Memento Mori}})
+
+==== Starship classes ====
+* [[Gorn destroyer]]
+* [[Gorn hunter]]
+* [[Gorn starship]]
+* ''[[Gorn warship]] ([[mirror universe]])''
+
+== People ==
+;Named
+* ''[[Slar]] ([[mirror universe]])''
+
+;Unnamed
+* [[Gorn unnamed 000|Unnamed Gorn]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{TOS|Arena}}
+* {{TAS|The Time Trap}}
+* {{ENT|In A Mirror, Darkly, Part II}}
+* {{DIS}}
+** {{e|Context Is for Kings}} {{small|(skeleton only)}}
+** {{e|The Butcher's Knife Cares Not for the Lamb's Cry}} {{small|(skeleton only)}}
+** {{e|Magic to Make the Sanest Man Go Mad}} {{small|(skeleton only)}}
+* {{LD}}
+** {{e|Much Ado About Boimler}} {{small|(model only)}}
+** {{e|Veritas}}
+** {{e|No Small Parts}} {{small|(model only)}}
+** {{e|Mugato, Gumato}} {{small|(model only)}}
+** {{e|An Embarrassment Of Dooplers}}
+** {{e|The Inner Fight}}
+** {{e|The Best Exotic Nanite Hotel}}
+* {{SNW}}
+** {{e|Memento Mori}} {{small|(ships only; no visual contact)}}
+** {{e|All Those Who Wander}}
+** {{e|Hegemony}}
+** {{e|Hegemony, Part II}}
+** {{e|Wedding Bell Blues}} {{small|(hallucination only)}}
+** {{e|Shuttle to Kenfori}} {{small|(visions only)}}
+** {{e|Terrarium}}
+</div>
+
+=== Background information ===
+[[File:Gorn without costume.jpg|thumb|The original Gorn without its outer costume]]
+The cast list in the final draft script of "Arena" described the Gorn as "''a large (six foot four) lizard-like creature, well-muscled, very strong.''" When the Gorn first appeared in the scripted events of the episode, the description of the alien read, "''It is a lizard, who walks like a man... two-legged, two-armed, a thick glistening scaly hide, the size of a man with outstanding musculature... a wide mouth full of sharp teeth, a ridge of hard plate running down his back, even a prehensile, thick, strong tail. He is wearing a garment like a short robe [....] He does not wear shoes of any sort.''" Detailing other aspects of the Gorn's anatomy, the script later referred to the creature as having shoulder blades as well as eyes that at one point "glitter[ed]" and the script further stated, "''He has two tiny earholes on his head, where a Human being's ears would be.''" The script also described the Gorn's voice, as heard through his Metron [[communicator]], as "harsh, whistling, hissing" and deemed his strength to be comparable to that of a {{w|grizzly bear}}.
+
+The original Gorn was played by several people, including [[Bobby Clark]], [[Gary Combs]], and [[Bill Blackburn]]. The voice was provided by [[Ted Cassidy]].
+
+The Gorn's costume was designed by [[Wah Chang]], who also created the [[M-113 creature]] (aka the "salt vampire"). (''[[The Art of Star Trek]]'', p. 34; ''et al.'') The Gorn captain in "Arena" was intended to not be particularly agile, with the episode's script stating about the Gorn, "''It moves slowly, awkwardly,''" and referring to the creature as "sluggish" and "lumbering". "''He's big and awkward... That all fits the costume,''" said [[Bobby Clark]], who wore the reptilian suit. "''Because the costume was thick rubber, it had big muscles &ndash; you couldn't bend your arms. You couldn't walk fast because the feet would hold you back. You couldn't run, because you'd be walking like you had two swimming fins on your feet. And we were walking in brush a lot, so that was tough... [The producers have] said several times that, in their estimation, it was the slowest fight they'd ever seen. Well, yes, it was slow. If it was fast, it would've been the funniest fight they'd ever seen.''" (''SFX'', issue #200, p. 135) [[Michael Westmore]] attributed the slowness of the alien to the makeup design for what he termed "the lumbering Gorn." Westmore commented, "''For all his mobility in Wah's costume and props, the Gorn, because of the heavy rubber appliances and the thick wet suit, is relatively slow and cumbersome [...] even though the Gorn was a very advanced creation for his time.''" (''[[Star Trek: Aliens & Artifacts]]'', p. 43) [[Dan Curry]] agreed that the Gorn suit "was very bulky and very hard for the actor to move around in." (''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features)
+
+A Gorn appears on the cover of [[A Child's Garden of Lifeforms in Our Galaxy]], a book that was designed by [[Doug Drexler]] for {{DS9|Time's Orphan}}. ({{ds9c|579}})
+
+One day shortly before {{d|14|May|2001}}, someone asked Archer actor [[Scott Bakula]] about the Gorn. "''I hadn't thought about him in a long time, but oh, my gosh, it was just so terrible,''" said Bakula, remembering the relatively primitive special effects used to depict the alien in "Arena". ({{STC|135|25}})
+
+The Gorn were originally planned to be featured as the villains in the {{y|2001}} {{s|ENT}} [[ENT Season 1|first season]] episode {{e|The Andorian Incident}}. One reason why their role in the story was replaced with the [[Andorian]]s was that the Gorn, unlike the Andorians, were considered to be unable to talk. ({{STC|136|37}}) Near the end of ''Enterprise''{{'}}s [[ENT Season 1|first season]], staff writer [[Michael Sussman]] offered, "''Before we decided to have the Andorians, we all talked about doing the Gorn [....] But when we looked at the show, it was decided by [[Rick Berman|Rick [Berman]]] and [[Brannon Braga|Brannon [Braga]]] that it was pretty clear that Captain Kirk's run-in was the first time anyone had seen a Gorn. So, as much as we would love to use them, it doesn't fit with what's been established, so they're kind of off the table for us.''" ({{STTM|2|11|48-49}}) Subsequently, Berman didn't, however, completely rule out the possibility of including the Gorn in ''Enterprise''. On the contrary, he declared, "''The Gorn are certainly a possibility.''" ({{STM|101|18}}) In fact, prior to the Gorn's appearance in {{e|In A Mirror, Darkly, Part II}}, ''Enterprise''{{'}}s writing staff spent much time trying to find some means of including the Gorn into the series without violating continuity. ("In a Mirror, Darkly, Part II" [[audio commentary]], [[ENT Season 4 DVD]]) [[David A. Goodman]] was one production staffer who spent a lot of time developing a Gorn episode of ''Enterprise''. ({{STM|118|15}})
+
+The mirror universe setting of the "In a Mirror, Darkly" two-parter finally allowed for the Gorn's inclusion in ENT. ("In a Mirror, Darkly, Part II" [[audio commentary]], [[ENT Season 4 DVD]]) "''Yeah, we had to get a Gorn in there,''" noted [[Manny Coto]]. "''I always wanted to do a Gorn.''" ("Before Her Time: Decommissioning ''Enterprise'', Part Two: Memorable Voyages", [[ENT Season 4 Blu-ray]] special features) On the other hand, [[Garfield Reeves-Stevens]] remembered, "''The Gorn is the one [alien] they almost didn't have [in the 'In a Mirror, Darkly' two-parter] and we put on an impassioned plea to have it and Manny capitulated. Manny wondered if it was integral to the story and we mounted a defense for it.''" (''[[Cinefantastique]]'', Vol. 37, No. 2, p. 69)
+
+As described in the final draft script of "In a Mirror, Darkly, Part II", the Gorn were "giant reptiles" with three clawed fingers and "razor-sharp teeth." Slar was also scripted to be wearing "the Gorn equivalent of an EV undersuit." As for Gorn language, the script commented that, immediately before being shot by Archer, Slar was "cursing at Archer in his own tongue."
+
+Initially, the production crew were perplexed as to how they would create the Gorn required for "In a Mirror, Darkly, Part II". Michael Westmore explained, "''With the Gorn... in the beginning, they didn't know what direction we were gonna go in. Are you going to put a man in a suit? And if we do, what modifications are you going to make, so it doesn't look like the original one [...] which was very bulky and very hard for the actor to move around in? We played around with the idea, and we all came... Basically, all of us came to the same conclusion. If we want to do something that's new and that's still ''à la'' Gorn, it's going to have to be an optical &ndash; not a man in a suit.''" (''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features) This method of creating the modernized Gorn would allow it to have much more freedom of movement than had been possible with its predecessor in the original series. ([[ENT Season 4 DVD]] [[text commentary]])
+
+A starting point for creating the ENT Gorn was concept artwork by Dan Curry. "'' We looked at the Gorn from the original series,''" he explained, "''and then I did some sketches on how the Gorn might look more reptilian and made anatomical changes in the skin [....] After I did the sketches we turned that over to the makeup department under Mike Westmore's supervision and [[Earl Ellis]] sculpted a maquette of the Gorn.''" (''[[Cinefantastique]]'', Vol. 37, No. 2, p. 69) The maquette created by Ellis &ndash; a sculptor in Westmore's makeup department &ndash; measured eighteen inches and was made from clay. This potential Gorn design was further developed with input from producers Manny Coto, [[Rick Berman]] and [[Brannon Braga]]. Westmore later echoed their advice, saying, "''{{'}}Well, maybe it should be a little bit more of this. The shoulders should be a little bigger. Maybe the chest should be a little bigger. It looks too much like a Human. Can you extend the torso?{{'}}''" As the final maquette was a very useful starting point for the creation of a digital model, the maquette was given to Dan Curry who, in turn, gave it to digital effects supervisor [[John Teska]] at [[Eden FX]]. Teska was then able to transform the design into a fully animated [[CGI|computer-generated]] Gorn. (''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features)
+
+Meanwhile, footage of Stunt Coordinator [[Vince Deadrick, Jr.]], playing the Gorn &ndash; dressed in a fitted black leotard outfit that had white grid marks on &ndash; and acting alongside [[Scott Bakula]], was filmed. (''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features) After the same shots were repeated without Deadrick playing the Gorn, the computer-generated version of the alien was added into the shots, replacing Deadrick's movements. ([[ENT Season 4 DVD]] [[audio commentary]]; ''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features)
+
+For close-up shots of the Gorn's alien hands, a pair of Gorn gloves were especially designed by Michael Westmore's makeup effects department. (''Inside the Mirror Episodes'', [[ENT Season 4 DVD]] special features)
+
+Ultimately, Manny Coto had mixed feelings about how successful the Gorn in "In a Mirror, Darkly, Part II" had been. "''I wish our little Gorn had looked a little better than it did,''" he critiqued, "''but I would have loved to have done more Gorn stuff in season five, which would have been fun to explore [....] I think we had talked about doing Mirror-Universe Gorns. Uh, you know, expand that whole thing.''" ("Before Her Time: Decommissioning ''Enterprise'', Part Two: Memorable Voyages", [[ENT Season 4 Blu-ray]] special features)
+
+The Gorn were referenced in an ultimately omitted line of dialogue from the first draft script of {{film|10}}, in which Picard, delivering his best man's speech at the wedding of [[William T. Riker|Riker]] and [[Deanna Troi|Troi]], recalled that Riker's [[bachelor party]] had included "three Andorians, two [[Tellarite]]s and a Gorn." According to an interview given by John Logan to ''Star Trek Communicator''{{incite|date=June 2022}} in 2003, the scene was not in the final version of the film.
+
+[[File:Barney Burman's Gorn.jpg|thumb|left|The Gorn prisoner cut from ''Star Trek'']]
+A Gorn was among multiple individuals [[Barney Burman]] and his company, [[Proteus Make-up FX Team]], created for [[Rura Penthe]] prison scenes in the [[Star Trek films|film]] {{film|11}}, footage that was ultimately [[deleted scene|cut from the movie's final release]]. Including the Gorn was the idea of Sculptor [[Don Lanning]], who had spent the past year and a half sculpting surgeries for television series ''Nip/Tuck''. "''I immediately wanted to revisit the Gorn from 'Arena',''" he said, "''because I had just spent a lot of time sculpting realistic stuff, so I was ready for some hard-core fantasy!''" Hired onto the production in the role of key sculptor, Lanning was permitted his wish of furthering a redesign of the Gorn. This developed into one of two sculptures which he worked on whenever he got some down time, the other being the [[M-113 creature]]. "''The Gorn was our best effort to revisit the original material,''" observed Lanning, "''and I think it was very successful.''" Lanning was left with the impression that the Gorn was removed from the film because Director [[J.J. Abrams]] and others on the production staff wanted the upcoming film to concentrate on newer aliens. (''[[Star Trek Magazine Special 2014]]'', pp. 135 & 137)
+
+[[File:Gorn BTS.png|thumb|Gorn EV suit]]
+The Gorn EV suit was also discussed in {{TRR|Hegemony}}.
+{{clear}}
+
+=== Apocrypha ===
+The ''[[Star Fleet Battles]]'' and Federation Space board games, published by [[Task Force Games]], indicated that a Gorn confederation formed when three separate but nearly identical sentient species, each having developed on a different planet (Gdhar I, Gdhar II, and Gdhar III, presumably in the Gdhar system), joined into a single political entity. The Gorn are a civilized and cultured race. The ''Star Fleet Battles'' game universe refers to an initial brief conflict between two hotheaded starship captains over what was then considered a misunderstanding (an indirect reference to the events in "Arena"). This conflict was resolved peacefully and led to the Gorn being a close ally of the Federation. It is said to be one of the few alliances in the SFU that is apparently based on mutual trust, respect, and desire for friendship as opposed to political convenience (see also [[Star Fleet Universe]]).
+
+The [[comics|graphic novel]] ''[[The Gorn Crisis]]'' is the story of [[Jean-Luc Picard]]'s attempt to ally with the Gorn in the [[Dominion War]] despite a Gorn [[civil war]]. The novel ''{{dis|Articles of the Federation|novel}}'' followed up on this and stated that the Gorn fought in the Dominion War on the Federation's side. The crew of the {{USS|Enterprise|NCC-1701-E|-E}} helped to convince them to join the fight against the [[Dominion]]. In ''[[A Singular Destiny]]'', the Gorn joined the {{mb|Typhon Pact}} &ndash; an alliance including the [[Romulan Star Empire]], the [[Breen Confederacy]], the [[Tholian Assembly]], the [[Tzenkethi]], and the {{mb|Kinshaya}} which was set up in competition with the powers of the [[Khitomer Accords]].
+
+Sisko gets to meet the Gorn captain from "Arena" in the short story "Where I Fell Before My Enemy" that was published in the first ''{{dis|Strange New Worlds|anthology}}'' anthology.
+
+According to ''[[The Worlds of the Federation]]'' reference book, the Gorn homeworld is called Gornar, also known as Tau Lacertae IX.
+
+The Gorn appear in the [[FASA]] RPG adventure book ''[[Demand of Honor]]'', where their government is called the Gorn Alliance and their homeworld is called S'sgaron.
+
+In the ''[[Star Trek: The Original Series - Core Game Book]]'', the Gorn homeworld was called Agornu.
+
+In the [[Star Trek: Ongoing, Issue 24|twenty-fourth issue]] of the ''[[Star Trek: Ongoing]]'' comic series set in the {{NIR}}, the Gorn return following the events of the 2013 game. The Gorn featured were a more peaceful faction who separated from the Armada during the Milky Way invasion, when they settled on the planet Parthenon 559 but came into conflict with a Federation mining team there. After learning the settlers attacked first and that the Gorn only attacked in self-defense, Kirk placed the planet under [[quarantine]], deciding it was best to leave the Gorn alone.
+
+According to the ''[[Star Trek Adventures - Beta Quadrant]]'' sourcebook, there are multiple species of Gorn. The Ssessekh are the Gorn seen in ''The Original Series'' and the Russth are the Gorn seen in ''Enterprise''. Agornu, Garag, Gornar, Koreb, Shekkis, and S'sgaron are all names for the Gorn homeworld used by different Gorn species.
+
+==== Video games ====
+The Gorn are playable races in several ''[[Star Trek]]'' video games. These include ''[[Star Trek: Starfleet Command]]'', ''[[Star Trek: Tactical Assault]]'', ''[[Star Trek: Klingon Academy]]'', and ''[[Star Trek Online]]''. The game manual for ''[[Star Trek: Bridge Commander]]'' mentions the Gorn were allied with the Dominion during the Dominion War.
+
+In ''Star Trek: Klingon Academy'', the Gorn are available as a playable race in Skirmish and Multiplayer modes. According to the game's manual, their government is referred to as the "Gorn Kingdom", rather than the more common Gorn Confederation. They are engaged in a mutual exchange agreement with the Federation, and as such, their vessels are equipped with similar technologies, such as [[phaser]]s and [[tractor beam]] weapons. Like the other non-campaign races in the game, the Gorn possess fewer ship classes than the [[Klingon]]s or the Federation.
+
+The Gorn are also a playable race and allies of the [[Klingon Empire]], in ''[[Star Trek Online]]''. When designing a Gorn character, only the male gender is selectable. Gorn are also the enemies faced during many Federation missions, and some employ a rock-throwing attack reminiscent of the battle between Kirk and the Gorn captain in "Arena". Furthermore, in ''Star Trek Online'', the Gorn engaged in a late-[[24th century]] war against the Klingon Empire. The Klingons eventually prevailed &ndash; allowing the Gorn to maintain their rule over their space &ndash; but, in exchange, made allies. In this continuity, the insect-like eyes seen on the Gorn captain from "Arena" are explained as a set of eyepieces that give a tactical heads-up display. The tie-in novel ''[[The Needs of the Many]]'' reveals that the difference between the Gorn seen in ''The Original Series'' and ''Enterprise'' is part of a [[caste]] system; the silver-eyed, five-fingered Gorn are from a warrior caste, while the gold-eyed, three-fingered Gorn are members of a technological caste. In the 2026 remaster of the mission "City on the Edge of Never", the Spock of 2290 posists that the Gorn encountered in ''Strange New Worlds'' might have instead been a breed that lived on a planet that had scarce resources, thus their various biological differences to the other Gorn are an evolution towards that scarcity.
+
+[[File:Gorn Star Trek Game.jpg|thumb|The Gorn of the alternate reality]]
+The Gorn are the villains of the 2013 ''{{dis|Star Trek|video game}}'' game set before {{film|12}}, featuring fifteen varieties of male and female Gorn ranging in size, intelligence, and color, designed by [[Neville Page]]. {{el|forbes.com/sites/danielnyegriffiths/2013/03/07/star-trek-video-game-preview}} They are depicted as originating from another galaxy, which they have conquered by the time they reach the [[Milky Way Galaxy]] via a [[wormhole]] created by a [[terraforming]] device on [[New Vulcan]]. The Gorn utilize a [[mind control]]ling [[virus]] to turn enemies on each other and practice [[Genetic engineering|bio-enhancement]], and just as in the film, McCoy mentions they are {{w|Viviparous lizard|viviparous}}. He recounts {{NIR|Hikaru Sulu}} having stunned a [[pregnant]] female while on the surface of the Lymax planet, necessitating McCoy's medical intervention to deliver the babies.
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia|Gorn (Star Trek)|Gorn}}
+[[de:Gorn]]
+[[es:Gorn]]
+[[fr:Gorn]]
+[[it:Gorn]]
+[[ja:ゴーン]]
+[[mu:Gorn]]
+[[pl:Gorn]]
+[[Category:Species]]

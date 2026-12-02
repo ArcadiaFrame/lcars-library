@@ -1,0 +1,63 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Leland", revision 951824. https://memory-beta.fandom.com/wiki/Leland?oldid=951824
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Characterbox
+|Image = Operative Leland.jpg
+|Species = Human
+|Gender = Male
+|Affiliation = *[[Starfleet Intelligence]]
+*[[Section 31]]
+|Died = [[2257]] <small>(body taken over by Control)</small>
+|Occupation = Covert operative
+Head of Section 31
+|altimage = section 31 faction logo.jpg
+|Rank = [[Captain]]}}
+
+'''Leland''' was a male [[Human]], a [[Federation]] citizen serving as a [[covert operative]] in [[Section 31]] and a captain in [[Starfleet Intelligence]] in the mid-[[23rd century]]. ({{g|ST|Star Trek Timelines}} portal packs "Fresh Faces" and "New Talent", {{e|DSC|Point of Light}})
+
+==Biography==
+At one point Leland and [[Captain]] [[Christopher Pike]] had been friends, but had a falling out of sorts due to Leland's involvement in Section 31. ({{e|DSC|Saints of Imperfection}})
+
+In the [[year]] [[2257]], Leland, disguised as [[Trill]], offered [[Philippa Georgiou (mirror)|Philippa Georgiou]] a Section 31 [[Starfleet]] badge, and asked her to join Section 31. ({{g|ST|Star Trek Timelines}} portal packs "Fresh Faces" and "New Talent", {{e|DSC|Will You Take My Hand?}})
+:''Leland's scene with Georgiou was not actually included in the broadcast version of the episode, but was posted to the Internet as a bonus scene{{minicite}} following the broadcast. It was included in the deleted scenes in the blu-ray release of Season 1 of {{ST|Discovery}}.''
+
+Later that year, [[Control (program)|Control]] advised Leland that [[Voq|Ash Tyler]] would be a useful asset to Section 31, which Leland in turn passed along to Georgiou. He took Tyler and VoQ's son, [[Tenavik]] to Boreth. ({{e|DSC|Point of Light}})
+
+When the {{USS|Discovery|NCC-1031}} intercepted a shuttle craft with former [[Emperor of the Terran Empire|Terran Emperor]] [[Philippa Georgiou (mirror)|Philippa Georgiou]] on board Leland contacted Captain Pike to request she be released to continue her pursuit of [[Spock]].  He later assisted the ''Discovery'' in their mission to rescue [[Sylvia Tilly]].({{e|DSC|Saints of Imperfection}})
+
+
+At Essof IV, Leland assisted the crew of ''Discovery'' in capturing the [[Red Angel]]. However, Leland was captured by control. Leland was restrained by Control, injected with [[Nanite]]s and was subsequently killed. Control used Leland's body as a puppet in its attempt to take ''Discovery''{{'}}s {{dis|Sphere|lifeform}} data. However, Tyler and Georgiou were able to realize that Leland's body had been taken over by Control. ({{e|DSC|The Red Angel|Perpetual Infinity}})
+
+Around [[2380]], Leland was one of the people brought into a reorganized [[Milky Way Galaxy]] during the [[temporal anomaly crisis]]. ({{g|ST|Star Trek Timelines}})
+
+{{incomplete}}
+
+==Appendices==
+===Connections===
+{{section 31 members}}
+===Appearances===
+{{Scroll box|
+;[[2257]]
+*{{e|DSC|{{a|Will You Take My Hand?|Will You Take My Hand? <small>(bonus scene)</small>}}}}
+*{{e|DSC|Point of Light}}
+*{{e|DSC|Saints of Imperfection}}
+*{{e|DSC|Light and Shadows}}
+*{{e|DSC|If Memory Serves}}
+*{{e|DSC|The Red Angel}}
+*{{E|DSC|Perpetual Infinity}}
+;[[2258]]
+*{{e|DSC|Such Sweet Sorrow}}}}
+
+==External links==
+*{{memoryalpha}}
+*{{sttimelineswiki}}
+*{{sttimelineswiki|Covert_Operative_Leland}}
+[[category:humans]]
+[[category:humans (23rd century)]]
+[[category:section 31 associates]]
+[[category:covert operatives]]
+[[Category:Captains]]
+[[Category:2257 deaths]]
+[[Category:Starfleet captains]]
+[[Category:Starfleet casualties]]
+[[Category:Starfleet Intelligence personnel]]

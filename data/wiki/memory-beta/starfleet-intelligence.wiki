@@ -1,0 +1,229 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Starfleet Intelligence", revision 974148. https://memory-beta.fandom.com/wiki/Starfleet_Intelligence?oldid=974148
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried}}
+[[file:starfleetIntelligence.jpg|thumb|Emblem [[insignia]] of Starfleet Intelligence used in the [[24th century]].]]
+'''Starfleet Intelligence''', also known as '''Starfleet Intelligence Command''', is the fact-finding, threat-assessing, covert operations [[intelligence]] division of the [[Federation]]'s [[Starfleet]].
+
+==History and specifics==
+===Organization===
+{{main|Starfleet Intelligence organization}}
+One of the positions within SI included the [[Director of Covert Operations]]. ({{n|VOY|The Farther Shore}})
+
+The rogue intelligence division known by some as [[Section 31]] was originally considered a vital component in the larger intelligence network, but later came to operate separately from Starfleet Intelligence and had no official connection to SI. ({{e|DS9|Inquisition}}, etc.)
+
+====Subdivisions====
+*[[Listeners]]
+*[[Six Branch]]
+
+===History===
+====Pre-Federation====
+Starfleet Intelligence was originally a division of [[Earth Starfleet]]. In [[2154]], they discovered the [[Klingon Empire]] had established a genetic research facility on [[Qu'Vat colony]]. ({{e|ENT|Divergence}})
+
+====23rd century====
+Due to the strategic location and continued growth of the [[The Triangle|Triangle]], the Triangle Sector Group is formed in [[2260]]. ({{rpg|FASA RPG|Star Trek IV Sourcebook Update}})
+
+[[file:Starfleet Intelligence.jpg|thumb|200px||The Starfleet Intelligence logo as used in the late-[[23rd century]].]]
+In the year [[2263]], after the discovery of the [[meta-genome]] in the [[Taurus Reach]] by the {{USS|Constellation|NCC-1017}}, Starfleet Intelligence initiated [[Operation Vanguard]] in order to study the meta-genome and find information about the race that had created it. This project was based on the newly-constructed {{dis|Vanguard|station}}, in a secret area of the station called "the [[Vault]]." Starfleet Intelligence assigned agent [[Lieutenant Commander]] [[T'Prynn]] to ''Vanguard'' in order to oversee this classified project. In order to keep information about this project secret, T'Prynn orchestrated the public disgrace of [[Federation News Service]] reporter [[Tim Pennington]]. ({{n|VAN|{{nd|Harbinger}}|Summon the Thunder}})
+
+When the [[Klingon Empire]] and [[Romulan Star Empire]] unexpectedly formed an alliance in [[2267]], SI's entire Romulan Activities Unit was replaced. ({{rpg|FASA RPG|Star Trek IV Sourcebook Update}}) They reported in 2268 that, as a result of this alliance, Romulans were now using Klingon starship designs. At the same time, they also enlisted [[Captain]] [[James T. Kirk]] to steal a prototype for an advanced Romulan [[cloaking device]]. ({{e|TOS|The Enterprise Incident}}) 
+
+In [[2270]], several operatives and the {{USS|Enterprise|NCC-1701}}'s [[Chief engineer]] [[Montgomery Scott]] went to a secret Romulan depot to retake the {{USS|Confederate}}.({{C|TOS|None But the Brave}}) 
+
+====24th century====
+In the year [[2311]] Starfleet Intelligence, acting out a plan devised by [[Captain]] [[John Harriman]] of the {{USS|Enterprise|NCC-1701-B|-B}}, averted a certain war with the [[Romulan Star Empire]] by orchestrating the events that became known as the [[Tomed Incident]]. ({{n|TLE|Serpents Among the Ruins}})
+
+From the years [[2328]] to [[2344]], Starfleet Intelligence kept a close watch on the unstable situation on the [[planet]] [[Raknal V]] near the [[Betreka Nebula]], where the [[Klingon Empire]] and the [[Cardassian Union]] were attempting to develop separate continents of the planet according to terms developed by Federation [[Ambassador]] [[Curzon Dax]]. The ''[[Betreka Nebula Incident]]'', as it came to be known, finally came to a close after Dax and '''S.I.''' operative [[Elias Vaughn]] discovered the truth about the legendary [[Klingon]] vessel known as [[Ch'gran]]. The vessels remains were found on the planet, and the Klingons wanted them back. After delivering the truth about the vessels history to the new [[Chancellor of the High Council of the Klingon Empire|Klingon Chancellor]], [[K'mpec]], K'mpec decided to withdraw from ''Raknal'', thus ending the ''Betreka Nebula Incident''. ({{n|TLE|The Art of the Impossible}})
+
+In [[2347]], T'Prynn, Vaughn, and '''S.I.''' operative [[Ruriko Tenmei]] facilitated the defection of [[Cardassian]] scientist [[Cren Veruda]], who had developed an advanced [[Artificial Intelligence]] for [[Cardassia]]. ({{n|DS9|Lesser Evil}})
+
+In [[2360]], Chief of Starfleet Intelligence [[Admiral]] [[Nyota Uhura|Uhura]] authorized a covert mission to Romulan space to gather intelligence on the Romulan disease known as the ''[[gnawing]]''. ({{n|TLE|Catalyst of Sorrows}})
+
+By [[2363]], SI was attempting to learn more of the mysterious race known only as the [[Ferengi]] but had failed to gather anymore information about this species genetic profile or any other aspect of their civilization. ({{n|TLE|The Buried Age}})
+
+In [[2369]], a team from Starfleet Intelligence joined similar teams from [[Starfleet Research and Development]] and the [[Starfleet Corps of Engineers]] in boarding [[Deep Space 9]] after the [[Cardassian]]s had left the [[space station]]. ({{r|DS9|{{st|Deep Space Nine Technical Manual}}}})
+
+By the year [[2371]], SI suspected that there was Borg activity on [[New Titan]]. Thus, they dispatched their elite anti-Borg intelligence unit and recruited Captain Jean-Luc Picard as well as Doctor Beverly Crusher to aid the team. Starfleet Intelligence was also responsible for the retrieval operation on Romulus in order to recover Ambassador Spock on Romulus so that he could attend the funeral of Captain James Tiberius Kirk. ({{n|TOS|The Return}})
+
+In [[2374]], [[Miles O'Brien]] was recruited by [[Chadwick]] of Starfleet Intelligence to infiltrate the [[Orion Syndicate]] on [[Farius Prime]] and determine who in Starfleet was leaking classified information to the Syndicate. ({{e|DS9|Honor Among Thieves}})
+
+In [[2379]], upon being assigned to open peace talks with the [[Romulan Star Empire]], [[Jean-Luc Picard]] requested information on the new [[Romulan Praetor]], [[Shinzon]], from SI. Unfortunately the agency was only able to provide him with a partial dossier containing Shinzon's service record from the [[Dominion War]]. ({{M|TNG|Star Trek Nemesis}})
+
+=====First Splinter timeline=====
+After the return of the {{USS|Voyager}} from the [[Delta Quadrant]] in [[2378]], SI Director of Covert Ops [[Brenna Covington]] was involved in a secret conspiracy which involved the deployment of a [[Borg virus]] that was slowly [[assimilation|assimilating]] the populace. This was part of plot by Covington to use the [[Borg]] [[Royal Protocol]] to establish herself as a new [[Borg Queen]]. Her plans were later discovered by the crew of the ''USS Voyager'' who ended her plans of dominating a new Borg race. ({{n|VOY|The Farther Shore}})
+
+In [[2382]], President [[Nanietta Bacco]] authorized SI to conduct a military covert operation against the [[Typhon Pact]] after [[slipstream]] technology was stolen from the [[Mars]] [[Utopia Planitia|shipyards]]. Bacco gave the order that all means were to be made in order to eliminate reverse engineering of the technology by the Pact members. ({{n|ST|Zero Sum Game}})
+
+=====Path to the 25th century=====
+Starfleet Intelligence by the year [[2387]] recommended the Federation keep a close watch on the activities of the [[Orion Syndicate]] which led to a crackdown on their operations. Whilst it was initially successful in curbing their threat, the death of their leader [[Ramius]] which SI later determined led to the rise of [[Melani D'ian]] who controlled 30% of the Syndicate's operations. Analysts determined that her dominance in the Syndicate was the first time in over twenty years that an [[Orion]] had taken control of the organization and led some to believe that the race may return as an interstellar power.
+
+In [[2406]], Admiral [[Chakotay]] was promoted to head of the organization; he believed there were at least 30 [[Undine]] infiltrators in Starfleet or high-level Federation posts. They did not yet have a foolproof way to detect shapeshifted Undine, but were actively developing such countermeasures. ({{web|ST|The Path to 2409}})
+
+Starfleet Intelligence took an active role in the conflicts of the early part of the [[25th century]]. In [[2409]] SI officer [[Ethan Burgess]] dispatched his aide [[Kyla VanZyl]] to assist a Starfleet naval [[CO]] in investigating and destroying a reported "[[Doomsday machine|doomsday weapon]]" held by Klingon [[Ambassador]] [[B'vat]]. Meanwhile [[Kyle DeSoto]] operated out of [[Starbase 39-Sierra]] under [[Admiral]] [[T'nae]], working to counter Romulan efforts. ({{STO|The Doomsday Device|{{stod|The Vault}}}})
+
+In [[2410]], Ethan Burgess was based out of [[Delta Quadrant Command]] alongside [[Klingon Intelligence]]'s [[Galera]] and [[Commander]] [[Mena]] of [[Republic Intelligence]], and had a major coordinating role for the Starfleet contribution to [[Operation Delta Rising]]. ({{e|STO|{{stod|Delta Quadrant}}}})
+
+==Personnel==
+{{categoried|Starfleet Intelligence personnel}}
+===Chiefs of Starfleet Intelligence===
+* [[Selim Aziz]]
+* [[Marta Batanides]]
+* [[Tilamon Dorr]]
+* [[Ko Ji-hoon]]
+* [[Nyota Uhura]]
+
+===Other personnel===
+* [[Ahlen tai-Vresta]]
+* [[Ajard vestai-Rondal]]
+* [[Mohaith Alamakirza]]
+* [[Nareesa Albarka]]
+* [[Guy Albery-Aleissa]]
+* [[Peter Alden]]
+* [[Almur tai-Sahran]]
+* [[Aloth tai-Verren]]
+* [[Amostai vestai-Rovir]]
+* [[Amrin vestai-Lorrax]]
+* [[Estellan Angerich]]
+* [[Dexter Armbruster]]
+* [[Arnen vestai-Donar]]
+* [[Tier Arooth]]
+* [[Avox tai-Sannid]]
+* [[Amalkazeer Avrennan]]
+* [[Firlin Azhabeth]]
+* [[Alemir Bahrkandi]]
+* [[Edward Banner]]
+* [[Jacob Barrows]]
+* [[Carson Bass]]
+* [[Robyn Blackwall]]
+* [[Trevor Blake]]
+* [[Bradden]]
+* [[Bur'Gun]]
+* [[Laura Burke]]
+* [[Liz Bywall]]
+* [[Mackenzie Calhoun]]
+* [[Jack Casden]]
+* [[Chakotay]]
+* [[Wendy Chaplin]]
+* [[Cofell]]
+* [[Brenna Covington]]
+* [[C'Raal]]
+* [[Paul Crandall]]
+* [[Gage Darres]]
+* [[Ilirra Deel]]
+* [[Antonio Delgado]]
+* [[Rebecca Desjardin]]
+* [[Kyle DeSoto]]
+* [[Tobias Donovan]]
+* [[Sarina Douglas]]
+* [[Jon Eaglefeather]]
+* [[Enderby]]
+* [[Aldo Erdona]]
+* [[Lars Ericsson]]
+* [[Mark Fischer]]
+*[[Fujisaki]]
+* [[Alex Gardner]]
+* [[Mrenza Gendermane]]
+* [[Arlen Glover]]
+* [[Drysi Gravenor]]
+* [[Oki Gwamningdo]]
+* [[Terise Haleakala-LoBrutto]]
+* [[Rudash Harazak]]
+* [[Scott Heisenberg]]
+* [[Travis Higgins]]
+* [[Hrevet]]
+* [[Hu'Ghrovlatrei]]
+* [[Valentina Ilianov]]
+* [[Zharad Irkho]]
+* [[Riadja Isadera]]
+* [[Aretha iXJohns]]
+* [[Jazzam Izraidka]]
+* [[Jack]]
+* [[Jedburgh]]
+* [[Cory Jinsik]]
+* [[Gwen Jones]]
+* [[Lyn Kane]]
+* [[Karn vestai-Azith]]
+* [[Regis Kedder]]
+* [[Kerax vestai-Jomrak]]
+* [[J.L. Kilgore]]
+* [[Kirn tai-Kondro]]
+* [[Klevas tai-Tr'teel]]
+* [[Stephen Klisiewicz]]
+* [[Green Koral]]
+* [[Kornath vestai-Kenza]]
+* [[Kreen vestai-Klinho]]
+* [[Margaret Kuykendall]]
+* [[Lauren (24th century)]]
+* [[Ron Luks]]
+* [[Guy Marlow]]
+* [[Bridget McLellan]]
+* [[Menax tai-Vroden]]
+* [[Darius Miller]]
+* [[Minrath tai-Vregin]]
+* [[Miross vestai-Gron]]
+* [[C.S. Mooningham]]
+* [[Mrann tai-Larig]]
+* [[Mreth tai-Grova]]
+* [[Fendri Mustanza]]
+* [[Tazeen Muviir]]
+* [[Yarist Navakom]]
+* [[Serrosel ch'Nayla]]
+* [[Alynna Nechayev]]
+* [[Ahmri Niaziir]]
+* [[Antonia Niccomachi]]
+* [[Anton Novochaeoive]]
+* [[Glynis O'Donoghue]]
+* [[Patrick O'Shea]]
+* [[Thadiun Okona]]
+* [[Our man]]
+* [[Patrick]]
+* [[Stephen Perry]]
+* [[Parvati Rao]]
+* [[Holly Hostetler Richman]]
+* [[Javier Rodriquez]]
+* [[Tomas Roeder]]
+* [[Rondon]]
+* [[William Ross]]
+* [[Caimar Rouhosa]]
+* [[Haimul Roukaffan]]
+* [[Kinrod Sainoth]]
+* [[Salon]]
+* [[Immalla Saneekad]]
+* [[Ortees Sharad]]
+* [[Alexander Soloviev]]
+* [[Sotak (officer)]]
+* [[David St. James]]
+* [[Adamm Stone]]
+* [[Ibranhai Taraja]]
+* [[Garrett Tarses]]
+* [[Ruriko Tenmei]]
+* [[Shisar Thon]]
+* [[Michael Thorn]]
+* [[Shiarth Threvan]]
+* [[Thysis]]
+* [[Ren T'Karr]]
+* [[Hilar Tohm]]
+* [[T'Prynn]]
+* [[Allen Trask]]
+* [[Jane vander Todd]]
+* [[Kyla VanZyl]]
+* [[Elias Vaughn]]
+* [[Verheiden]]
+* [[Volkri tai-Amira]]
+* [[Libby Webber]]
+* [[Xon]]
+* [[Zetha]]
+* [[Camraz Zubeeri]]
+
+==Appendices==
+===Connections===
+{{starfleet agencies}}
+
+===References===
+* {{rpg|FASA RPG|The Dixie Gambit}}
+
+===External links===
+* {{memoryalpha}}
+
+[[category:Starfleet agencies|Intelligence]]
+[[category:intelligence agencies]]

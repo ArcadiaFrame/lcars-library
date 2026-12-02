@@ -1,0 +1,225 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Andor", revision 975303. https://memory-beta.fandom.com/wiki/Andor?oldid=975303
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried|Andoria}}
+{{mirror counterpart}}
+{{otheruses|Andor}}
+{{planetInfobox
+| type = fed
+| Bodytype = moon
+| Image = andoria 2370s.jpg
+| Caption = Andor in [[2371]].
+| Classification = [[Arctic world|arctic]] [[Class M|class M moon]]
+| Affiliation = [[Andorian Empire]]<br>[[United Federation of Planets]]<br>[[Emerald Chain]] (32nd century) 
+| Location = [[Andorian system]], [[Beta Quadrant]]
+| Moons = 2
+| Species = [[Andorian]], [[Aenar]] (formerly)
+| Warp = [[1154]] AD<ref name="StarCharts">{{r|ST|Star Charts}}</ref>, [[2083]]<ref name="AmongtheClans">{{rpg|Last Unicorn RPG|The Andorians: Among the Clans}}</ref>
+| Population = 1.8 billion ([[2385]])
+| Capital = [[Laikan]]
+| Gravity = 1.0 [[G]]
+| Diameter = 10,084 [[km]]
+| Length of day = 30 [[hour]]s
+| altimage = [[file:andoria surface map.jpg|220px|World image.]]{{bsmall|Surface details.}}}}
+'''Andor''', also known as '''Andoria''', was the [[Andorian]] [[homeworld]] and capital of its [[Andorian Empire|empire]]—a founding member of the [[United Federation of Planets]]. A [[moon|satellite]] of a [[gas giant]] in the [[Beta Quadrant]], its [[capital city]] was [[Laikan]]. It was also home to the [[Aenar]], a minority sub-species. ({{n|DS9|sub=Worlds of DS9|Andor: Paradigm}}, {{e|ENT|The Aenar}})
+
+:''The {{r|ST|The Worlds of the Federation}} gives the native [[Andorian languages|Andorian]] name of their homeworld as '''Fesoan'''.''
+:''The {{ss|TNG|The Captain and the King}} names [[Laibok]] as Andoria's capital. The {{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}} clarifies this by stating Laikan is the capital and Laibok a major industrial city.''
+
+Andor's population in [[2269]] was just under 1 billion. However, in [[2376]], the population had dropped to under 90 million. By [[2385]], the population of Andoria was reported as 1.8 billion Andorians and 4.1 million Aenar. ({{rpg|Last Unicorn RPG|The Andorians: Among the Clans}}; {{n|Worlds of DS9|Andor: Paradigm}}; {{r|ST|Stellar Cartography: The Starfleet Reference Library}}: ''[[Federation Historical Highlights, 2161-2385]]'')
+
+Andor's day-night cycle lasted 32 [[Earth]] [[hour]]s. ({{n|Worlds of DS9|Andor: Paradigm}})
+
+==Nomenclature==
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Andor vicinity.]]
+The homeworld of the Andorians was known in the mid-[[24th century]] by Andorians as 'Andor', although some non-Andorians in the Federation mistakenly called the planet 'Andoria'. This was comparable to Andorians and other non-[[human]]s growing up knowing Earth as 'Terra', and learning its usual Human name only in contact with Humans. ({{n|DS9|Andor: Paradigm}})
+
+==Inhabitants==
+Andor was homeworld of the Andorian race and was, at least until the mid-[[22nd century]], home to the Andorian subspecies, the [[Aenar]]. Both of these species, alone of all on Andor, had four [[Andorian genders|genders]] - [[zhen]], {{dis|shen|gender}}, [[chan]], and [[thaan]]. The complicated process of reproduction between the four genders would lead to a more difficult reproductive cycle. Over the centuries this lead to a declining population for both species, so that by [[2376]] only fifteen-to-twenty generations were thought possible. By [[2385]] it was thought—perhaps exaggeratedly—that Andor was at a tipping point of no possible return. The reproductive crisis had already seen that the minority Aenar, unable to reproduce in large numbers, had died off in the preceding century. ({{n|ENT|The Good That Men Do}}, {{n|DS9|Avatar, Book Two}}, {{n|DS9|sub=Mission Gamma|{{nd|Twilight}}|This Gray Spirit}}, {{n|DS9|Andor: Paradigm}}, {{n|ST|sub={{st|Typhon Pact}}|Paths of Disharmony}}, {{n|ST|sub={{st|The Fall}}|A Ceremony of Losses}})
+
+==History==
+===Ancient history===
+Andorian understanding of their history on Andor was tied deeply for many to their mythological and religious history. The Andorians' mythology would remain a powerful facet of society in the late-[[24th century]], particularly for those from the northern territories of Andor and those connected to the [[Visionist]] movements. The most important and well-known origin myth of the Andorians tells that the hero [[Thirishar]] attempted to claim the "[[Empty Throne of Uzaveh|Empty Throne]] from the deity, [[Uzaveh]]. She was amused by his passion, but asked if he was [[Whole]]. In evidence of his awareness in the face of her question, Uzaveh separated Thirishar into four distinct beings: [[Charaleas]], [[Zheusal]], [[Shanchen]] and [[Thirizaz]] - the first of each Andorian gender. 
+
+The ancient codices of the Andorians also presented more naturalistic presentations of the species's origin - in a manner synchronized with the Thirishar myth. The protected [[Reserve]] on [[Cheshras Island]] and/or the [[Eastern Archipelago]] was suggested in the codices to be the place Andorians developed and evolved in. Certainly, the Archipelago was the oldest inhabited place on Andor, but it could not conclusively be said to be Andorian, and so may not have been the origin point of the species-but equally, it could have been. ({{n|DS9|Andor: Paradigm}})
+
+===Clan period===
+Ancient Andorian society was feudal and highly subdivided, with geography subdivided into family units known as [[Andorian Clans|Clans]]. The clans effectively formed small nation-states, and often existed at war with one another. Clans controlled territory through fortified buildings known as [[Andorian keep|keeps]]. ({{n|DS9|Andor: Paradigm}})
+
+Being a predominantly water-covered planet, geography contributed to the separation of the clans. This changed when an ice cutter, the [[Kumari (ice cutter)|''Kumari'']], was the first vessel to circumnavigate Andor. ({{e|ENT|United}})
+
+However, the period of internecine clan warfare came to an end "centuries" before the twenty-fourth century. [[Thalisar the Last]], a monarchical ruler, unified Andoria under her own throne. Thalisar, in the words of [[Charivretha zh'Thane]], "deliberately died childless-but not before implementing the parliamentary system that she had created to succeed her, and which had governed Andor ever since." In a single lifetime, Thalisar had utterly abolished the clan warfare that had kept Andor divided until that point. Thalisar's throne was known as the [[Empty Throne of the Andorian Empire|Empty Throne]], and remained a symbolic focal point in the government. From that point Andor was governed by a parliamentary system, the [[Parliament Andoria]], with the government appointed by the choice of parliamentarian members, headed by a leader known as the [[Presider of the Parliament Andoria|Presider]] ({{n|DS9|Andor: Paradigm}})
+
+While still in a state of early-modernity, Andor was surveyed by the [[Vulcan]] [[civilization]]'s [[starship]] ''[[Yeht Fai-Tukh]]''. ({{rpg|Decipher RPG|Starships}})
+
+===Interstellar Andor===
+In time the Andorians reached into [[space]], and developed [[warp drive]]. The Andorians began forming an interstellar empire. Their military, the [[Andorian Imperial Guard]], was formed to protect Andor and fight for it.
+
+The Andorian expansion led to conflict with their most powerful neighbor, the [[Vulcan]]s, who were at that point in history belligerent and somewhat xenophobic. In early [[2154]] the [[Vulcan High Command]] launched an attack on Andor, but the invasion was aborted when the bellicose Administrator [[V'Las]] was deposed. ({{e|ENT|{{ed|Kir'Shara}}}})
+
+[[file:andorian moon ent.jpg|thumb|Andor in [[2154]].]]
+Conflict with Vulcan continued into the 22nd century, when the increasingly exploratory and important actions of [[Earth]] began to change the interstellar scene. A commander of the Imperial Guard, [[Hravishran th'Zoarhi]], formed a close relationship with the [[Earth Starfleet]] [[captain]], [[Jonathan Archer]] as well as his Vulcan officer, [[T'Pol]]. Their close affiliation in the face of several conflicts, the reformation of the Vulcan society, and the ambassadorial expansion of the Earth and its colonies during this period, led to the formation of the [[Coalition of Planets]] in [[2155]]. Andor joined Earth, Vulcan, and [[Tellar]] in forming a diplomatic and security network between the four states. 
+
+The progress to the formation of the Coaltion, however, led to an aggressive response by the secretive [[Romulan Star Empire]]. At first the Romulans persecuted a secret war, using drones [[pilot]]ed by kidnapped Aenar pilots. When this was foiled by Archer and Hravishran, the Romulans subsided into sneak attacks, claiming Coalition convoys and [[starship]]s. However, a devastating total attack on the potential Coalition state of the [[People's Republic of Coridan]], and a subsequent increase in conflict, formed the beginning of open war. ({{e|ENT|{{ed|Demons}}|{{ed|Terra Prime}}}}, {{n|ENT|The Good That Men Do|ENT|{{nd|Kobayashi Maru}}}})
+
+The war did not leave Andor itself untouched. During the [[Romulan War]] Andor was the site of a battle between [[Coalition of Planets|Coalition]] and [[Romulan]] forces. The moon was spared a devastating bombardment by a Romulan [[Romulan bird-of-prey (22nd century)|bird-of-prey]] due to the sacrifice of the [[Earth]] ship ''[[Challenger (NX-03)]]''. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+However, as the war proceeded, old xenophobia and fears led to the Coalition itself falling apart, with Vulcan entering a period of isolation. The humans, with the Tellarites and Andorians, continued the fight against the Romulans. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|Beneath the Raptor's Wing}})
+
+The old Coalition planets all pulled together at the close of the war and defeated the secretive enemy by [[2160]]. The war led Earth, Tellar, Vulcan and the independent colonies of [[Mars]] and [[Alpha Centauri]] to form the [[United Federation of Planets]] in [[2161]]. ({{n|ENT|sub={{dis1|The Romulan War|ENT}}|To Brave the Storm}})
+
+===Federation Andor===
+In [[2161]] Andor co-founded the United Federation of Planets.({{e|ENT|These Are the Voyages...}})
+
+The Andor capital [[city]] of [[Laikan]] had a large population disaffected immigrants, most of them were [[miner]]s from the neighboring [[system]] of [[Charulh]] who had lived on Andor for seven generations. The [[Andorian]]s were not very hospitable to outworlders which caused some friction between the [[Charulhan]]s and the Andorians. In [[2280]] a small group of Charulhans attempted to force the Andorians to allow them to have a voice in the government by taking several influential citizens hostage. This included the son of Laikan's governor. The [[human]] [[diplomat]] to Andor [[St. John Talbot]], believing himself to be in the top of his form, refused any cultural advisers. He sent a message intended to defuse the situation. However, thanks to Talbot's limited knowledge of Charulhan culture, the message had the opposite effect and insulted the hostage takers. The immediate response was to kill the Governor's only son and dump his body on the road outside of Talbot's office. The human diplomat was the first to find the child's body, and the first to inform the Governor, whom Talbot had been working with closely. It was Talbot's first failure. ({{n1|TOS|Star Trek V: The Final Frontier}})
+
+:''Laikan was not mentioned by name in the Star Trek V novelization. It was referred to as the Andorian capital city.'' 
+
+Some time prior to 2363, [[Lisa Cusak]] was assigned as an attaché to the Federation embassy on Andor. ({{e|DS9|The Sound of Her Voice}})
+
+Several weeks before the beginning of the [[Dominion War]], [[Kai]] [[Winn Adami]] asked [[Captain]] [[Benjamin Sisko]] if the [[United Federation of Planets]] would be willing to sacrifice Andor to save [[Bajor]] from the [[Dominion]]. ({{e|DS9|In the Cards}})
+
+With the fall of [[Betazed]] a year later, several people, including [[Kira Nerys]] saw Andor as the [[Dominion]]'s next possible target. ({{e|DS9|In the Pale Moonlight}})
+
+===After the Burn===
+In the [[32nd century]], after [[the Burn]], Andoria became part of the territory controlled by the [[Emerald Chain]]. After its collapse and the crisis instigated after an [[Dark matter anomaly|artificial]] [[spatial anomaly]] destroyed the planet [[Kwejian (planet)|Kwejian]], which the crew of the {{USS|Discovery}} underneath [[Captain]] [[Michael Burnham]] solved, the Starfleet officer reflected that Andoria had entered into talks with the Federation to rejoin. ({{e|DSC|{{ed|Scavengers}}}})
+
+===Alternate timelines===
+In an [[alternate timeline]] where [[Montgomery Scott]] rescued [[James T. Kirk]] before he could be absorbed into the [[Nexus]], Andor was one of the worlds that had been assimilated and was in the process of being converted into raw materials by [[2293]]. When the {{USS|Enterprise|NCC-1701-D|-D}} scanned the planet, [[Data]] reported that there were two billion [[Borg drone]]s, with most having been Andorians before their assimilation. The [[Alliance]] had secretly placed several hundred [[interphase cloaking device|cloaked]] [[photon torpedo]]es near the system, intent on destroying the [[Borg]] presence there. ({{n|Star Trek|Engines of Destiny}})
+
+====First Splinter timeline====
+In the [[First Splinter timeline]], in late [[2377]], an unknown terrorist organization [[bomb]]ed a number of targets on Andor, including the [[Shran memorial]], the [[Wall of Heroes]], and [[Therin Park]]. ({{eb|CoE|Remembrance of Things Past, Book I}})
+
+Laibok, Laikan and much of Andor were devastated by the [[Borg]] during [[Borg Invasion of 2381|their invasion]] in February [[2381]]. ({{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+In [[2382]], Andor seceded from the Federation due to the ongoing reproductive crisis on the planet. However, normal diplomatic relations were maintained, and any Andorians serving in Starfleet were allowed to remain there if they chose. ({{n|ST|sub={{st|Typhon Pact}}|Paths of Disharmony}})
+
+Three years later, after a cure for Andoria's reproductive crisis was finally found, a new governing coalition came into power. [[Parliament Andoria]] voted to repeal the secession ordinance and Andor applied for readmission into the Federation. With the support of a number of councilors the readmission of one of the Federation's founding states was fast-tracked through the [[Federation Council]]. ({{n|ST|sub={{st|The Fall}}|A Ceremony of Losses}})
+
+[[Julian Bashir (1ST)|Julian Bashir]] and [[Sarina Douglas]] made their home on Andor after his release from captivity. ({{n|S31|Disavowed}})
+
+==Location==
+Andor was a moon of Procyon VIII (Alpha Canis Minoris) in the Beta Quadrant. ({{r|ST|Star Charts}}; {{n|ENT|{{nd|Kobayashi Maru}}|Beneath the Raptor's Wing}})
+
+''Other sources claim Andor's location to be Epsilon Indi VIII ([[Star Fleet Technical Manual]]) or Epsilon Indi V, Kay'va V in Andorian.'' ({{rpg|Decipher RPG|Narrator's Guide}})
+
+Andor is considered one of the core worlds of the Federation and is situated relatively close to both [[Earth]] and {{planet|Vulcan}}. It is located on the other side of the Federation from [[Deep Space 9]] and particularly distant from the [[Ferengi Alliance]]. ({{n|DS9|The 34th Rule}}, {{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+==Geography==
+[[file:andor TWotF.jpg|thumb|Surface of Andoria (''Alternate''<ref>{{r|ST|The Worlds of the Federation}}</ref>)]]
+[[file:snowy andor.jpg|thumb|The [[snow]]y plains of Andor]]
+[[file:andorian empire.jpg|thumb|Emblem of the Andorian Empire.]]<!--
+
+[[Agrana]] • [[Agrara]] • [[Bevassa Mountains]] • [[Bo'ab]] • [[Chekthora]] • [[Dhara]] • [[Dharan Uplands]] • [[Enessi Mountains]] • [[Gatha]] • [[Ghutha]] • [[InikYoyla]] • [[Inik Yaru]] • [[Irinari]] • [[Kul'san]] • [[Kul'Sun]] • [[Ler'nelsh Village]] • [[Li'Mi'sha]]/[[Li-Mi'sha]] • [[Lor'Tan]] • [[Lor'vela]]/[[Lor'Vela]] • [[Lor'Tan]] • [[L'uvan]]/[[L'Uvan]] • [[Mar'it]] • [[Navesha Downport]] • [[Ohehtloo]] • [[Onshoma]] • [[Rhi Ruins]] • [[Tarsk]] • [[Lake Thalassa]] • [[Tharon Mountains]] • [[Uskit]]
+
+[[Barva]] • [[Borva Castle]] • [[Clorisev]] • [[Davis Starport]] • [[Deshna]] • [[Deshna Coliseum]]/[[Doshna Coliseum]] • [[Dira]] • [[Dreshna]] • [[Emarnl Lake]] • [[Endas Mountains]] • [[Ivari Launch Site]] • [[Jonava]] • [[Jonava Mountains]] • [[Kal'Tan]] • [[Kul'Tan]] • [[La'Len's Trail]] • [[New Sheras]] • [[Sheras]] • [[Smathl Lake]] • [[Tarda Mountains]] • [[Tavda Mountains]] • [[Trathen Ridge]] • [[Tratlen Ridge]] • [[Ukalno Field]]/[[Ucalni Field]] -->
+
+Andor had a much cooler climate than the [[class M]] norm. During the summer months in [[Laikan]] the temperature was barely above freezing and in the northern polar wastes averaged around -28°C.({{n|ST|sub={{st|Myriad Universes}}|The Tears of Eridanus}}) ({{e|ENT|The Aenar}}) 
+
+Eighty-five percent of the planet was covered in [[water]], with the remaining fifteen percent divided into two continents. [[Zhevra]] was the largest of the two and was located in the southern hemisphere. As well as the two continents a series of island chains existed, most notably in the northern hemisphere where the Andorian species is believed to have first evolved.
+
+:''[[The Andorians: Among the Clans]] alternatively states that poles are covered by two continents, [[Issa]] in the north and [[Tlanek]] to the south. Of Andor's 35.1% surface landmass, the inhabitants predominantly reside on two equatorial continents, [[Ka'Thela]] (also known as [[Kathela]]) and [[Voral]], which are linked by the mountainous isthmus [[Akalath]], home to the [[Tharan Mountains]].''
+
+Many, but not all, cities were located underground to take advantage of [[geothermal]] heat. Major population centers included the capital, [[Laikan]], [[Laibok]], and [[Harbortown]] located on the northern islands. ({{n|DS9|Andor: Paradigm}}, {{e|ENT|The Aenar}})
+
+Andoria's mountain ranges were popular destinations for tourists. Both [[Worf]] and [[Kasidy Yates]] suggested them as possible locations for their [[honeymoon]]s. ({{e|DS9|{{ed|Change of Heart}}|{{ed|Strange Bedfellows}}}})
+
+The moon endured strong magnetic fields around its poles and its circumpolar [[Northern Wastes]]. The fields disrupted regional security grids, and allowed in pre-Federation times, for [[piracy|pirate]]s, slavers and others to covertly make planetfall there. ({{n|ENT|The Good That Men Do}})
+
+During storm season ionization levels could reach very high levels, this could lead to severe storms that made air travel difficult. ({{n|DS9|sub=Worlds of DS9|Andor: Paradigm}})
+
+
+===Provinces and cities===
+* [[Gazawahaida]]
+* [[Harbortown]]
+* [[Laibok]]
+* [[Laikan]]
+* [[Lor'Tan]]
+* [[Lor'Vela (city)|Lor'vela]]
+* [[Shess]]
+* [[Tarsk]]
+* [[Thelasa-vei]] province
+* [[Wethesa]]
+* [[Neshilev Settlement Project]]
+
+====Points of interest and other landmarks====
+* [[Andorian Academy]] 
+* [[Atlin Zoological Park]]
+*[[Cheshras Islands]]
+* [[Eastern Archipelago]]
+* [[Emarni Lake]]
+* [[Grand Staircase]]
+* [[Great Rift Range]]
+* [[Hand of Cheshras]]
+* [[Hill Country]]
+* [[Nitra Bridge]]
+* [[Northern Wastes]]
+* [[Palace of Zhevazha]]
+* [[Plaza of Freedom]]
+*[[Cheshras Islands]]
+* [[Therin Park]]
+* [[Vezhdar Plain]]
+* [[Wall of Heroes]]
+
+====Bodies of water====
+:[[Anshim Ocean]] • [[Bo'ab]] • [[Central Canal]] • [[Emarnl Lake]] • [[Frost River]] • [[Khyzhon Sea]] • [[La Len Ocean]] • [[La'Vor Sea]] • [[Lor'Tan Strait]] • [[Mar'it]] • [[Moss River]] • [[Smathl Lake]] • [[Lake Thalassa]]
+
+==Natural history==
+===Flora===
+There were not many plants on Andoria, but some of the flora were carnivorous. ({{g|ST|Elite Force II}})
+* [[Andorian rose]] ({{ss|DS9|sub=Strange New Worlds VI|Best Tools Available}})
+*[[Andorian tuber root]]
+
+===Fauna===
+
+*''[[ahleesh]]''
+*''[[alicorne]]''
+*[[Andorian amoeba]]
+*[[Andorian forest spider]]
+*[[Andorian redbat]]
+*''[[atlirith]]''
+*''[[canya]]''
+*''[[engoru]]''
+*''[[glikar'ma]]''
+*''[[gopa]]''
+*''[[grayth]]''
+*[[Grelth]]
+*''[[hybor]]''
+*[[ice bore]]
+*''[[korelath]]''
+*''[[makra]]''
+*''[[preshava]]''
+*[[rock slug]]
+* [[stinging centipede]]
+*''[[zabathu]]''
+
+==Appendices==
+===Appearances===
+*{{n|DS9|sub=Worlds of DS9|Andor: Paradigm}}
+*{{e|ENT|The Aenar}}
+*{{n|S31|Disavowed}}
+*{{n|S31|Control}}
+*{{n|ST|Lost Souls}}
+*{{n|ST|Paths of Disharmony}}
+*{{n|ST|A Ceremony of Losses}}
+===References===
+<references />
+* {{rpg|Last Unicorn RPG|Raiders, Renegades & Rogues}}
+* {{g|ST|Infinite}}
+* {{fltCmd}}
+
+===External links===
+* {{memoryalpha|Andoria|Andoria}}
+* {{memoryalpha}}
+* {{sfu-wiki}}
+
+[[category:moons]]
+[[category:beta Quadrant moons]]
+[[category:planets]]
+[[category:beta Quadrant planets]]
+[[category:federation worlds]]
+[[category:andorian worlds]]
+[[category:planets attacked by the Borg (2381)]]
+[[category:andor system]]
+[[de:Kay'va V]]
+[[Category:Emerald Chain planets]]

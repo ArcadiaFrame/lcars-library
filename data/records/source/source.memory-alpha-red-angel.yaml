@@ -1,0 +1,59 @@
+id: source.memory-alpha-red-angel
+type: source
+title: 'Memory Alpha: Red Angel'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-red-angel
+    revision_id: 3447470
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Red Angel
+    url: https://memory-alpha.fandom.com/wiki/Red_Angel
+    revision_id: 3447470
+    retrieved: '2026-12-01'
+    pageid: 242968
+    timestamp: '2026-02-23T17:37:09Z'
+    categories:
+    - Aliases
+    - Mythological figures
+    redirects_from:
+    - Red angel
+    sections:
+    - Daedalus Project
+    - Known appearances
+    - Earth
+    - Vulcan
+    - Second encounter with Spock
+    - USS Hiawatha
+    - Terralysium
+    - Kaminar
+    - Essof IV
+    - Boreth
+    - Xahea
+    - Appendices
+    - Appearances
+    - Apocrypha
+    - References
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Red Angel", revision 3447470
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/red-angel.wiki

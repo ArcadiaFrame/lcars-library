@@ -1,0 +1,71 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Mark Piper", revision 927915. https://memory-beta.fandom.com/wiki/Mark_Piper?oldid=927915
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{surname|Piper}}
+{{Characterbox|
+type=fed|
+Character Name = Mark Piper|
+Image = Piper on Archernar.jpg|
+Caption = Piper in [[2264]].|
+Gender = Male|
+Species = [[Human]]|
+Born = [[2191]]{{minicite}}|
+Died = [[2271]]|
+Temporal Displacement = |
+Parents = |
+Sibling(s) = |
+Marital Status = Married|
+Spouse(s) = Unnamed spouse|
+Children = Five unnamed children|
+Affiliation = [[Federation Starfleet]], retired [[2265]]|
+PrevAssign = [[Chief Medical Officer]], {{USS|Enterprise|NCC-1701}}|
+FinalAssign = [[Chief Medical Officer]], [[Starfleet Academy]]<ref name="Piper, Mark entry" />|
+Rank = [[Commander]] (retired)|
+Insignia = [[File:Blu Cmdr 2266.png]]|
+Height = 5'10"<ref name="Piper, Mark entry">{{c|TOS|Who's Who in Star Trek 2}}</ref>|
+Weight = 159 lbs.<ref name="Piper, Mark entry" />|
+Eye Color = Brown<ref name="Piper, Mark entry" />|
+Hair Color = Brown/Grey<ref name="Piper, Mark entry" />|
+altimage = Mark Piper.jpg|
+altcaption = Piper in [[2265]].|
+}}
+'''Mark Piper''' (also known as '''Paul Piper''') was a respected [[Starfleet]] doctor for many years.
+
+==Biography==
+Piper was born in [[New England]], [[North America]] on [[Earth]], in [[2191]].{{minicite}} As a child he took a keen interest in medicine and treating people, and eventually entered medical school in the [[2210s]]. As well as spending his early life building a successful [[Starfleet]] career as a doctor, he also spent time raising a family. By [[2265]], Piper would have five children and fifteen grandchildren. ([[Star Trek: The Original Series|''TOS'']] [[novel]]s: ''[[Traitor Winds]]'', ''[[My Brother's Keeper]]: {{nov|Constitution}}'', and ''[[Captain's Peril]]'')
+
+In [[2264]], Piper came aboard the {{USS|Enterprise|NCC-1701}} as [[chief medical officer]] to replace Dr. [[Leonard McCoy]], who had begun an extended leave of absence. Although Piper was about to retire at this point, he decided to postpone his retirement. ({{n|TOS|Strangers from the Sky}})
+
+Piper participated in the [[first contact]] mission with the [[Archernarian]]s of [[Archernar IV]]. ({{c|TOS|sub=Mission's End|{{a|Mission's End, Issue 1|Issue 1}}}})
+
+During his one-year tenure aboard the ''Enterprise'', the ship was assigned to divert deadly [[x-ray|x-ray radiation]] that was being emitted from a rogue [[pulsar]], and threatened to destroy the environment of the [[planet]] [[Mestiko]]. Despite a valiant attempt, the ''Enterprise'''s attempt failed and the environment was destroyed. Although there were many survivors from the disaster, who had escaped to underground bunkers, millions died and Piper was forced to watch. He admitted that after nearly 60 years as a doctor, he could not stand any more death and destruction, which hastened his decision to retire. ({{eb|TOS|sub=Mere Anarchy|Things Fall Apart}})
+
+Following the ''Enterprise'''s mission to [[Delta Vega I|Delta Vega]], Piper finally requested retirement, and Captain Kirk accepted. ({{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}})
+
+During his long Starfleet career, Piper acquired many gifts and rewards from those that he had helped and treated. He was presented with a carving of a [[Baliba'an fertility goddess]] by some [[Oritixx]] traders after he treated them after their ship exploded; he was also awarded with a [[latinum honor medallion]] by the [[Hiinkan]]s of [[Cerebus Prime]], after he discovered a cure for the [[Hiinkan Plague]]. In the following years, the Hiinkan's would also name at least three medical centers in his honor. ({{n|TOS|sub=My Brother's Keeper|{{nd|Constitution}}}})
+
+By [[2270]], Piper was performing research at [[John Hopkins University]] in [[Baltimore]].  ({{n|TOS|War Dragons}}) Piper was murdered there in December [[2271]] by [[Jim Leong]], in an attempt to implicate [[Pavel Chekov]], and spark an interstellar war with the [[Klingon]]s and [[Romulan]]s. ({{n|TOS|Traitor Winds}})
+
+==Appendices==
+===Connections===
+{{Enterprise CMOs}}
+{{USS Enterprise (NCC-1701) senior staff}}
+{{USS Enterprise (NCC-1701) medical personnel}}
+
+===References===
+<references />
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Piper, Mark}}
+[[category:Humans]]
+[[category:Starfleet personnel]]
+[[category:Starfleet personnel (23rd century)]]
+[[category:Starfleet commanders]]
+[[category:Starfleet chief medical officers]]
+[[category:USS Enterprise (NCC-1701) personnel]]
+[[category:Starfleet casualties]]
+[[category:2270 deaths]]
+[[Category:2191 births]]
+[[Category:Humans (23rd century)]]

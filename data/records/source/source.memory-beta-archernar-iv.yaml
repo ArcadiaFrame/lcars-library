@@ -1,0 +1,66 @@
+id: source.memory-beta-archernar-iv
+type: source
+title: 'Memory Beta: Archernar IV'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-archernar-iv
+    revision_id: 906942
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Archernar IV
+    url: https://memory-beta.fandom.com/wiki/Archernar_IV
+    revision_id: 906942
+    retrieved: '2026-12-01'
+    pageid: 126933
+    timestamp: '2024-06-21T12:04:51Z'
+    categories:
+    - Generational ships
+    - Memory Beta articles sourced from comics
+    - Planets
+    - Worldships
+    redirects_from: []
+    infobox:
+      template: planetInfobox
+      fields:
+        bodytype: planetoid
+        planet name: Archernar IV
+        classification: planetoid / generational ship with class M analogous interior
+        icon1: ''
+        location: Archernar star system, the galaxy's Alpha Quadrant, coordinates 4029.27, mark 1329
+        population: millions
+    sections:
+    - History and specifics
+    - History
+    - Species
+    - Technology
+    - Appendices
+    - Connections
+    - Appearances and references
+    - Appearances
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Archernar IV", revision 906942
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/archernar-iv.wiki

@@ -1,0 +1,96 @@
+id: source.memory-alpha-starfleet
+type: source
+title: 'Memory Alpha: Starfleet'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-starfleet
+    revision_id: 3526906
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Starfleet
+    url: https://memory-alpha.fandom.com/wiki/Starfleet
+    revision_id: 3526906
+    retrieved: '2026-12-01'
+    pageid: 42947
+    timestamp: '2026-11-16T14:35:13Z'
+    categories:
+    - Starfleet
+    redirects_from:
+    - Federation Starfleet
+    - Space Command
+    - Space Service
+    - Star Fleet
+    - Star Service
+    - United Earth Starfleet
+    infobox:
+      template: sidebar organization
+      fields:
+        founded: c. 2130s
+        headquarters: Federation Headquarters (3089–)
+        location: Milky Way Galaxy
+        affiliation: United Federation of Planets
+        founder: United Earth
+        members: Starfleet personnel
+        mission: Exploration and defense
+        status: Active (33rd century, prime reality); Active
+        datestatus: 2379, Narada incursion realityNarada incursion reality
+    sections:
+    - History
+    - United Earth
+    - Federation
+    - Representative species
+    - Organization
+    - Commander in chief
+    - Starfleet Command
+    - Sector commands
+    - Operational forces
+    - Starfleet Academy
+    - Branches and agencies
+    - Personnel
+    - Officers
+    - Enlisted personnel
+    - Career progression
+    - Uniforms
+    - Bases and installations
+    - Starbases
+    - Shipyards
+    - Training facilities
+    - Vessels
+    - Starships
+    - Fleet composition
+    - Starship classes
+    - Fleet and task force organization
+    - Additional starship classification
+    - Other vessels
+    - Fleet size
+    - General Orders and Regulations
+    - Opinions
+    - Appendices
+    - See also
+    - Background information
+    - Military
+    - Trivia
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Starfleet", revision 3526906
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/starfleet.wiki

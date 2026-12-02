@@ -1,0 +1,34 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Comparative Alien Physiology", revision 708694. https://memory-beta.fandom.com/wiki/Comparative_Alien_Physiology?oldid=708694
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+'''''Comparative Alien Physiology''''' is a reference book written by [[Doctor]] [[Leonard McCoy]]. ({{e|VOY|Message in a Bottle}})
+
+==History==
+In [[2268]], he told his daughter [[Joanna McCoy]] that he'd begun making notes for a reference work on the subject. ({{n|TOS|sub=Crucible|Provenance of Shadows}})
+
+In [[2273]], McCoy accepted a challenge from [[Doctor]] [[Reiko Onami]] aboard the refit {{uSS|Enterprise|NCC-1701}} that he would become such an expert on the subject that he'd be able to write a definitive text on the field. He felt such research was needed for him to become useful with the addition of a richly diverse crew. ({{n|TOS|Ex Machina}})
+
+[[James T. Kirk]] suggested that McCoy could continue his research during a voyage to the [[Aquarius Formation]]. In [[2276]], McCoy began writing the reference, but he was still working on it in [[2293]]. ({{n|TOS|sub=Crucible|Provenance of Shadows}})
+
+In [[2312]], he finished an intensive edit of the manuscript. ({{n|TOS|sub=Crucible|The Fire and the Rose}})
+
+==Legacy==
+In [[2364]], when McCoy introduced himself to [[Beverly Crusher]] aboard the {{uSS|Enterprise|NCC-1701-D|-D}}, she knew that he wrote the reference, and she kept a copy of it handy. He lamented that it'd could never be kept current since new [[alien]] [[species]] were always being encountered. ({{n|TOS|sub=Crucible|Provenance of Shadows}})
+
+In [[2374]], the reference was regarded as a classic along with ''[[Gray's Anatomy]]''. [[Tom Paris]] and [[Harry Kim]] included its text along with the medical library database while constructing a substitute for the ship's [[EMH]]. ({{e|VOY|Message in a Bottle}})
+
+In [[2376]], [[Mor glasch Tev]] mentioned it while talking with [[Carol Abramowitz]] and [[Fabian Stevens]] about a semi-[[water|aquatic]] [[mammal]]ian species they encountered called the [[Dancidii]]. He compared their evolutionary origins to that of [[otter]]s, which shared a similar trait of having nostrils and eyes aligned to form a low profile while the rest of their bodies were submerged. ({{eb|SCE|{{dis1|Orphans|eBook}}}})
+
+==Appendices==
+===References===
+* {{e|VOY|Message in a Bottle}}
+* {{n|TOS|Ex Machina}}
+* {{n|TOS|sub=Crucible|Provenance of Shadows}}
+* {{n|TOS|sub=Crucible|The Fire and the Rose}}
+* {{eb|SCE|{{dis1|Orphans|eBook}}}}
+* {{r|ST|USS Enterprise Owners' Workshop Manual}}
+
+===External link===
+* {{memoryalpha}}
+
+[[category:literature]]

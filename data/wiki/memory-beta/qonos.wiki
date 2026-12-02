@@ -1,0 +1,162 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Qo'noS", revision 971067. https://memory-beta.fandom.com/wiki/Qo'noS?oldid=971067
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoilers}}{{categoried}}
+{{mirror counterpart}}
+{{planetInfobox
+| type = kling
+| Bodytype = [[planet]]
+| Planet Name = Qo'noS
+| Image = Qo'nos the Klingon Homeworld.png
+| Caption = Qo'noS the Klingon homeworld from space.
+| Alternate name = Kling
+| Classification = [[class M planet]]
+| Affiliation = [[Klingon Empire]] (capital)
+| Location = [[klinzhai system|Klinzhai]] [[star]] [[system]], [[Qo'noS sector]], [[Omega Leonis sector block]], sub[[quadrant 2]], [[the galaxy]]'s [[Beta Quadrant]]
+| Moons = [[Corvix]], [[Praxis]] (destroyed [[2293]])
+| Species = [[Klingon]]s
+| Warp = [[930 AD]]
+| Population = 11 billion (late 24th century) <ref name="Star Trek: Day of Blood">{{Star Trek: Day of Blood}}</ref>
+| Capital = [[First City]]
+| Gravity = 1.23
+| Diameter = 19,500 km
+| Equatorial circumference = 60,000 km
+| Length of day = 28 hours
+| land mass = 30%
+| Icon1 = {{icon|klingon Empire.jpg|Klingon}} {{icon|betaQuadrant.jpg|Beta Quadrant}}
+| altimage = qo'noS2.JPG
+}}
+[[File:Qo'noS in 2257.jpg|thumb|Qo'noS and Praxis in 2257.]]
+'''Qo'noS''', also known as '''Kling''', was the ancestral [[homeworld]] of the [[Klingon]] [[civilization]], located in the [[Klinzhai system]], and the former capital [[planet]] of the [[Klingon Empire]] until its devastation in a [[dilithium]] catastrophe called "[[the Burn]]". ({{mnc|TOS|Star Trek VI: The Undiscovered Country}}; {{n|TOS|Cast No Shadow}}; {{e|SA|Vox In Excelso}})
+
+:''In the {{n|TOS|The Final Reflection}} and the {{rpg|FASA RPG|The Klingons}} (both by [[John M. Ford]]), the Klingon homeworld was given the name '''Klinzhai''', which was used in some later works such as ''[[The IDIC Epidemic]]'' and ''[[Ishmael]]'' before being superseded by ''The Undiscovered Country''. ''Klinzhai'' was restyled as the system name in ''Cast No Shadow''.''
+
+==History and specifics==
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Qo&#39;noS vicinity.]]
+[[File:Klingon Capital in the 2150s.jpg|thumb|The Klingon capital city in 2151.]]
+The world orbited an orange bright sub-giant (Type K1 IV) star and possessed two moons: [[Corvix]] and [[Praxis]], the latter of which became remnants that circled the planet after it exploded in [[2293]]. The planet itself possessed a single landmass that comprised the entire habitable surface. The terrain consisted primarily of high, rocky mountains, jagged cliffs, and rivers of lava, which were the result of unstable tectonics. A greenhouse effect caused by the [[volcano|volcanic]] ash kept the planet's surface warm and trapped its [[oxygen]]-[[nitrogen]] [[atmosphere]]. The interaction of cold air over the ocean and extremely hot air over the continents gave rise to sizable storms; with no land on the planet's far side to halt their growth, hurricanes the size of [[Earth]]'s [[North America]] formed over the sea and slammed into the land like a sledgehammer. Visitors to Qo'noS found it difficult to move around in the high gravity (1.23G) and thick atmosphere causing fatigue among those who visited the planet. ({{rpg|Decipher RPG|Aliens}})
+
+Out of the other five planets in the system, Qo'noS was the only habitable [[Class M]] planet, though it required a certain level of technology in order to maintain the environment. ({{g|TOS|{{gd|Starfleet Command}}}})
+
+: ''This clashes with the information in the {{rpg|Decipher RPG|Aliens}} book which states it is the third world within a ten planet system.''
+
+===History===
+[[File:Klingon City.jpg|thumb|The Klingon homeworld in 2291, two years prior to Chancellor Gorkon's assassination in 2293.]]
+500,000 years ago, what would be considered the "earlier recognizable Klingons" appeared on Qo'noS. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}})
+
+In the [[year]] [[2293]], the most significant change yet to occurr to Qo'noS was the destruction of its moon Praxis due to over-mining. ({{m|TOS|Star Trek VI: The Undiscovered Country}}) The remains of the moon formed an asteroid belt around the planet which removed any detection systems the Klingons had in place. Furthermore, the asteroid field resulted in frequent meteor showers raining on the planet below with the larger pieces crashing into the Klingon homeworld fifty years after Praxis' explosion. This was a dangerous event for the Klingon homeworld and the species itself as it may have resulted in a slow death without assistance from the [[Federation]]. ({{n|TOS|{{nd|Sarek}}}})
+
+In [[2376]], Qo'noS was listed as the host location of a current or past marathon. ({{ss|New Worlds, New Civilizations|The Footfalls of Tradition}})
+
+In [[2410]], Qo'noS orbit was invaded by a surprise [[Undine]] force intent on damaging the Klingon Empire. The invasion was stopped due to the efforts of a Federation fleet led by [[Rear Admiral]] [[Tuvok]], commanding the {{uSS|Voyager}}. The actions of the Federation led to a ceasefire between the two superpowers, both realizing there were more prevalent threats. ({{STO|Surface Tension}})
+
+Before the disastrous turn which marked the middle of the [[31st century]], Qo'noS had become a member world inside the [[United Federation of Planets]]. ({{c|TLS|{{a|The Last Starship, Issue 1|Issue 1}}}})
+
+Qo'noS was badly damaged as a result of [[The Burn]] in 3069 as dilithium reactors on the planet exploded.  These explosions killed billions and rendered the planet uninhabitable.  Once a major galactic power, the Klingons were reduced to a race of refugees teetering on the edge of extinction.  In the late 32nd century Starfleet determined that a planet called Faan Alpha was well suited to be a new homeworld for the Klingons.  Starfleet staged a mock battle with the Klingons, allowing the Klingons to claim Faan Alpha as their new homeworld. ({{e|STA|Vox In Excelso}})
+===First splinter timeline===
+
+Qo'noS was thrown into chaos in [[2375]] when [[Gothmara]] and [[Morjod]] initiated a coup against [[Martok, grandfather of Martok|Martok]]. The Great Hall was destroyed by [[Morjod's Hammer]] and the Klingon High Council were killed. ({{n|DS9|sub=The Left Hand of Destiny|The Left Hand of Destiny, Book One{{!}}Book One}}, {{n|DS9|sub=The Left Hand of Destiny|The Left Hand of Destiny, Book Two{{!}}Book Two}})
+
+In [[2381]], the [[Borg]] bombarded Qo'noS from orbit, killing a total of 77 million people. ({{n|ST|sub={{st|Destiny}}|Lost Souls}})
+
+==Defenses==
+[[File:Klingon Elite Command Academy.jpg|thumb|The Klingon navy's [[Elite Command Academy]] is located in the the vicinity of these buildings]]
+[[File:Klingon First City.jpg|thumb|A view of the [[First City]] of the Klingon Empire in 2366.]]
+The Klingon homeworld is the most heavily defended planet in known space, due to the Klingons' natural distrust and paranoia being at its peak when it comes to the defense of their homeworld. It's planetary defenses include a huge network of defense satellites, both manned and unmanned. Orbital stations which are similar to those near most Klingon colony worlds but significantly larger, each of which is capable of fighting off a small fleet. These orbital stations are powered by antimatter generators, making them useful not only against spaceborne invaders but also against the capital's population (as a check against rebellion, as they face a network of the largest bombs known in orbit).({{rpg|FASA RPG|The Klingons: Star Fleet Intelligence Manual}})
+
+==Lifeforms==
+[[File:Qo'noS in 2366.jpg|thumb|Qo'noS in 2366.]]
+
+===Flora===
+* [[Arhksamm tree]]
+* [[En'tach]]
+* [[Micayah]]
+* [[M'ressa bush|M'ressa ]]
+[[File:Qo'noS streets.jpg|thumb|A ground-level view of Qo'noS's streets]]
+
+===Fauna===
+* [[BireQT]]
+*[[Blas Rika]]
+* [[Cob'lat]]
+* [[Drownfish]]
+* [[Firespitter]]
+* [[Grint hound]]
+* [[Grishnar cat]]
+* [[Kolar beast]]
+* [[Kraw'za]]
+* [[Krencha]]
+* [[LIngta']]
+* [[Minn'hor]]
+* [[Pipius]]
+* [[Ratifer]]
+* [[Sabre bear]]
+* [[Sark]]
+* [[S'tarahk]]
+* [[Targ]]
+*[[Tar Chop]]
+* [[to'baj]]
+* [[Yolok]]
+
+==Alternate realities==
+===Myriad universe===
+[[File:Land of Mo'Kai.jpg|thumb|The lands of the [[House of Mo'Kai]] in 2257.]]
+In an [[alternate reality]] where [[Bajor]] and the [[Bajoran wormhole]] remained under [[Cardassian]] control, the [[Dominion]] formed an alliance with the [[Cardassian Union]] and targeted Qo'noS in a [[Jem'Hadar]] attack. Over 100 Jem'Hadar ships left Cardassian space for Qo'noS, and while only 40 ships actually made it to the planet, they were still able to inflict considerable damage to the Klingon Defense Forces. As the battle raged, five Jem'Hadar ships focused their attention on the planet, entered the atmosphere, and bombarded its surface. Billions were killed, including [[Worf]]'s brother [[Kurn]], who sat on the [[Klingon High Council]]. 
+
+By this time, the {{uSS|Defiant|prototype}}, under the command of Worf, had entered the system and begun to attack the Jem'Hadar fleet, but it was unable to stop the planetary bombardment. Scans of the surface revealed that the First City had been entirely destroyed and that only a few thousand survivors remained on the planet. 
+
+With news that an additional 20 Jem'Hadar ships were approaching the system, Worf ordered the ''Defiant'' into Qo'noS's sun with plans to initiate a warp core breach that would then cause a [[supernova]], destroying the system and the Jem'Hadar fleet. The attack and destruction of Qo'noS left the Klingons significantly weakened to the point that the remaining two [[Founders]] trapped in the [[Alpha Quadrant]] no longer considered the Klingon Empire to be a power in the region. ({{n|{{st|Myriad Universes}}|A Gutted World}})
+
+===Alternate reality (Nero, 2233)===
+[[File:Kronos Into Darkness.jpg|thumb|A random Klingon patrol flies past several abandoned structures in the alternate reality Kelvin timeline.]]
+In [[2261]] of the [[Kelvin timeline]], Qo'noS came under attack by the Romulans and their [[Section 31]] allies. ({{c|TOS|sub=The Khitomer Conflict|{{a|The Khitomer Conflict, Part 2|Part 2}}}})
+
+==Gallery==
+<gallery>
+First City 10.jpg|The [[First City]], the capital city of the Klingon Empire.
+Krennla 10.jpg|The city of Krennla.
+Quin'lat 10.jpg|The city of Quin'lat.
+</gallery>
+
+===Geography===
+{{qo'noS}}
+
+==Appendices==
+===Appearances===
+*[[Star Trek VI: The Undiscovered Country]]
+*[[Star Trek Into Darkness]]
+*{{e|TNG|Sins of the Father}}
+*{{e|TNG|Redemption, Part I}}
+*{{e|TNG|Redemption, Part II}}
+*{{e|DS9|The House of Quark}}
+*{{n|DS9|The Left Hand of Destiny, Book One}}
+*{{e|ENT|Broken Bow}}
+*{{e|ENT|The Expanse}}
+* {{e|DIS|Will You Take My Hand?}}
+* {{e|DIS|Point of Light}}
+*{{n|ST|The Return}}
+*{{n|ST|The Art of the Impossible}}
+===Connections===
+{{qo'noS system}}
+
+===References===
+* {{g|ST|Starfleet Command III}}
+* {{rpg|Decipher RPG|Worlds}}
+* {{rpg|FASA RPG|The Klingons}}
+* {{rpg|Star Trek Adventures RPG|The Klingon Empire Core Rulebook}}
+* {{g|ST|Klingon Academy}}
+* {{g|ST|Infinite}}
+
+===External link===
+* {{memoryalpha}}
+
+{{DEFAULTSORT:Qonos}}
+[[category:planets]]
+[[category:klingon worlds]]
+[[category:beta Quadrant planets]]
+[[category:planets attacked by the Borg (2381)]]
+[[category:klinzhai system]]
+[[category:qo'noS sector]]
+[[category:omega Leonis sector block]]
+[[category:quadrant 2 planets]]
+[[category:second planets]]
+[[Category:Federation worlds]]

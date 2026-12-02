@@ -1,0 +1,218 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Romulan Star Empire", revision 974494. https://memory-beta.fandom.com/wiki/Romulan_Star_Empire?oldid=974494
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{good}}
+{{mirror counterpart1|Romulan Republic}}
+{{state
+| type = rom
+| state name = Romulan Star Empire{{bsmall|Rihannsu Imperium}}{{bsmall|''Latasam Stelai Rom'lnz''}}
+| emblem image = newRomulanSeal.jpg
+| species = [[Romulan]], [[Reman]]
+| location = [[Beta Quadrant]]
+| capital = [[Ki Baratan]], [[Romulus]] (destroyed in [[2387]]); [[Nova Roma]], [[Rator III]]
+| big city = [[Krocton Segment]], [[Romulus]]
+| sovereignty = prior to [[22nd century]]
+| military = [[Romulan Imperial Fleet]]
+| government = military theocracy; aristocratic authoritarian oligarchy
+| legislature = [[Tricameron]] ([[23rd century]]); [[imperial Senate of the Romulan Star Empire|Imperial Senate]] ([[24th century]])
+| seat of government = [[Hall of State]]
+| head of state = [[Praetor]]/[[emperor of the Romulan Star Empire|Emperor]]
+| head of government = [[Praetor]] [[Gell Kamemor]] ([[2382]]); [[empress of the Romulan Star Empire|Empress]] [[Sela]] ([[2408]])
+| currency = [[Talons]]
+| language = [[romulan language|Romulan ("''Rihan''")]]
+| territory image = map Romulan Empire.jpg
+}}
+The '''Romulan Star Empire''', also known in some [[Romulan language]]s as the '''Rihannsu Imperium''' and as the '''Latasam Stelai Rom'lnz''' which when translated meant '''Star Road of the People''', was the primary [[Romulan]] state. Located in the [[Beta Quadrant]], the Romulan Star Empire was founded through the unification and conquest of the planet [[Romulus]] and of dozens of star systems over many sectors of space. The Romulan Star Empire is known to have existed as long ago as [[2152]], when it made [[first contact]] with [[United Earth]], and is infamous for its ethnocentric, xenophobic, and expansionist foreign policy.
+
+==History and specifics==
+[[file:known space.jpg|thumb|Romulan Star Empire in known space.]]
+Within known space, the Romulan Star Empire was the fifth largest interstellar entity. The larger entities were the [[United Federation of Planets]], the [[Klingon Empire]], the [[Tholian Assembly]], and the [[Breen Confederacy]]. The two largest interstellar powers of known space, the United Federation of Planets and the Klingons were its neighbors. The Romulan Star Empire controlled more territory than the [[Cardassian Union]].
+
+===History===
+:''See main article: '''[[Romulan history]]'''.''
+[[file:ufpmapLUGTOSCoreGameBook.jpg|thumb|Romulan Star Empire vicinity.]]
+The Romulan Star Empire formed after a group of [[Vulcan]]s left the [[Vulcan (planet)|Vulcan homeworld]] and resettled on [[Romulus]] in the [[3rd century]]. <ref>{{g|ST|Armada II}} Game manual, ''The Romulan Star Empire'', page 54: ''“The Romulans are an offshoot of the Vulcan people, having left the planet over 2000 years ago to relocate on the twin planets of Romulus and Remus. This exodus was in rebellion against the dogmatic Vulcan philosophy of logic and pacifism prevalent in Vulcan society at the time.”''</ref>
+
+In the [[22nd century]] the Empire made attempts to destabilize local space eventually leading to the [[Earth-Romulan War]]. The Romulans saw defeat in the war and retreated behind the newly established [[Romulan Neutral Zone]] for the next century.
+
+The Romulans re-emerged in the mid-23rd century, had several minor aggressive encounters with the Federation and entered a short lived [[Klingon-Romulan alliance|alliance]] with the [[Klingon Empire]] before retreated back behind their borders early in the [[24th century]] following the [[Tomed Incident]].
+
+The Empire re-emerged once more in the mid-24th century following attacks by the Borg and later participated in the Dominion War. After the war the Empire suffered a coup by the Human clone Shinzon which while short lived left the Empire divided and led to the creation of second independent Romulan state, the [[Imperial Romulan State]]. ({{e|DS9|In the Pale Moonlight|Tears of the Prophets|What You Leave Behind}}; {{mn|TNG|{{st|Nemesis}}}}; {{web|STO|The Path to 2409}})
+
+In [[2387]], the [[Hobus]] [[star]] went [[supernova]]. The shockwave breached [[subspace]] and destroyed the [[Romulan system]], killing billions. ({{mnc|TOS|{{dis1|Star Trek|2009}}}}; {{web|STO|The Path to 2409}})
+
+====Post-Supernova====
+The Empire was devastated for many years; however, by [[2408]], the Romulans had established a new homeworld on [[Rator III]] and had restored their monarchy with [[Sela]] as the new Empress. ({{web|STO|The Path to 2409}})
+
+A short while later, after a series of conflicts between the [[Reman Resistance]] and the [[Tal Shiar]], a group of Romulans and [[Reman]]s led by [[D'Tan]] and [[Obisek]] settled on the planet they named [[Mol'Rihan]], or [[New Romulus]]. Both the [[Federation]] and the [[Klingon Empire]] lent their assistance to the colonization process in the interests of fostering peace in the region. ({{STO|New Romulus Aid}})
+
+The empire, on the other hand, fell into disaster as the Empire had fallen into disarray when Sela was kidnapped by [[Iconian]]s. By [[2410]], the Romulan Star Empire lost all political clout as more and more of its people began defecting towards the [[Romulan Republic]]. {{minicite}}
+
+===Government===
+[[file:hall of State.jpg|left|thumb|The Hall of State in Ki Baratan]]
+The [[head of state]] of the Romulan Star Empire was said to be the [[Emperor of the Romulan Star Empire|Emperor]] who was aided by a special [[Emperor's Legate|Legate]] but in reality the power rested with the [[head of government]] who was the [[Praetor of the Romulan Star Empire|Praetor]] who presided over the [[Imperial Romulan Senate]]. The Senate served as the legislature of the Romulan empire where numerous [[Senator]]s represented their respective territories. Senators ascended into power through either inherited station, riches or elevation by the Senate itself. Romulan aristocracy held a great deal of sway over the Senate, and many of the nobility's richest and most powerful noblemen are members of the government. Beneath the position of Praetor was the [[Proconsul]], [[Vice-Proconsul]] and the [[First Consul of the Romulan Star Empire|First Consul]]. Numerous coalitions dominated the Senate with [[Consul]]'s serving as leaders of their respective factions whilst the Proconsul managed the Senate.
+
+Though the Senate was an important chamber within the Romulan Star Empire, another powerful body was that of the [[Continuing Committee]] who regulated elevation to the various levels of governments. It was the members of the Committee who were responsible for confirming the ascent of an individual to the post of Praetor and had the authority to expel senators. The Committee was typically presided over by the praetor and composed of senators as well as high ranking Romulan officials which at times included the [[Chairman of the Tal Shiar]]. ({{e|DS9|Inter Arma Enim Silent Leges}})
+
+Ultimately, it was the Senate that represents the people of the Star Empire, and is responsible for the appointment of a Praetor. The Praetor serves as the head of government, rules as the supreme military commander, and is responsible for foreign policy. A monarchy stills exists in the form of the Emperor and the [[Empress of the Romulan Star Empire|Empress]]; these positions are nothing more than figureheads with little political power. ({{g|ST|SFC2}})
+
+The only other two authorities left that manage the Star Empire include the [[Romulan Guard]] and the [[Imperial Romulan Fleet]], which handle the military, and [[Romulan Civil Administration]], who's governors administrate Romulan worlds. ({{sFCmd}})
+
+The [[Tal Shiar]] was the secret police agency of the Star Empire, ruthlessly enforcing the law upon the Romulan populace. Even the members of the Imperial Fleet and the Senate often lived in fear of the Tal Shiar, with its ''carte blanche'' to deal with threats to the state as it sees fit. Very little in the way of free speech or sentient rights exists within the Empire because of the Tal Shiar's actions, as dissent was not tolerated. ({{e|TNG|Face of the Enemy}})
+
+The Romulan [[seat of government]] was the [[Hall of State]] in [[Ki Baratan]], [[Romulus]].
+
+====Divisions====
+* [[Romulan Senate]]
+* [[Senate Intelligence Committee]]
+* [[War Plans Council]]
+* [[Romulan High Council]]
+* [[Tal Diann]]
+* [[Tal Shiar]]
+* [[Tal Prai'ex]]
+* [[Romulan Guard]]
+* [[Romulan Ministry of Science]]
+* [[Compliance Division]]
+
+====Groups====
+* [[Ejhoi Ormiin]]
+* [[Empty Crown]]
+* [[Jolan Movement]]
+* [[Unification movement]]
+* [[Zhat Vash]]
+
+====Diplomatic Treaties====
+* [[Cheron Accords]]
+* [[Narendra Agreement]]
+* [[Neutral Zone Treaty]]
+* [[Polaric Test Ban Treaty]]
+* [[Treaty of Algeron]]
+* [[Treaty of Ectair]]
+* [[Treaty of Trianguli]]
+
+===External Relations===
+In external application, Romulan political agendas appeared largely unified over the centuries. Their goals focused on maintaining Imperial security through vigilance, and negating the perceived advantages of their rivals. Both goals were accompanied by a near-paranoid reticence to reveal information, even facts as basic as their racial identity, that might illuminate other Romulan ambitions or motivations. Short of war, the means to those ends have generally varied between favored methods:
+
+* '''Surreptitious political disruption of rivals''' – as in the secret relationship with V'Las of the Vulcan High Command in the 2150s, participation in the Khitomer Conspiracy of 2293, the alliance with the Klingon House of Duras from the 2340s, or the aborted attempt to replace key Starfleet officers with clones in the late 24th century. ({{e|ENT|Kir'Shara}}; {{m|TOS|Star Trek VI: The Undiscovered Country}}; {{e|TNG|Sins of the Father}}; {{mn|TNG|{{st|Nemesis}}}})
+
+* '''Limited, surprise or covert military action''' – as in the use of telepresence-operated drone-ships to spark the "Babel Crisis" among neighboring powers in 2154, a single Bird-of-Prey used to attack the Federation border and gauge its weaknesses in the Neutral Zone incursion of 2266, or the attack on the Klingon outpost at Narendra III in 2344. ({{e|ENT|Babel One|United}}; {{e|TOS|Balance of Terror}}; {{e|TNG|Yesterday's Enterprise}}) 
+
+The Empire did resort to open warfare when it was deemed necessary, but in typical fashion, their reasons for war were less than candidly expressed, as in the Earth-Romulan War and the enigmatic Tomed Incident of 2311. Unlike the Klingon objectives of the Federation-Klingon War (2267), Romulans do not appear to have gone to war with neighboring powers under a flag of "expansion", and no competition existed for the development of Class M worlds along the Romulan Neutral Zone. Romulans expressed little resentment for the negotiated Zone they zealously guarded, and following their conflicts, the Empire withdrew behind the safety of the buffer for many decades of self-imposed isolation from Federation affairs . ({{e|TOS|Balance of Terror|Errand of Mercy|The Trouble with Tribbles}}; {{e|TNG|The Neutral Zone}})
+
+After a clone intended to replace decorated Starfleet Captain Jean-Luc Picard, Shinzon, turned on the Romulans and committed a coup in 2379, the Federation (including Picard himself) helped stop Shinzon's plans of interstellar domination. The Romulans at that point suggested that an era of warm relations may be beginning with the Federation ({{mn|TNG|{{st|Nemesis}}}})
+
+The Romulan Star Empire was noted to had poor relations with the [[Talavian]] species and had even driven them out of Romulan space. ({{n|DS9|Tunnel Through the Stars}})
+[[file:romulan starships in battle with the Federation.png|thumb|220x220px|Romulan starships battling the Federation Starfleet.]]
+===Military===
+:''See main articles: [[Romulan Guard]] and [[Romulan Star Navy]].''
+
+The military wing of the Romulan Empire consists of both a naval branch and one dedicated to the protection of the colonial assets on planets. The former function is fulfilled by the [[Romulan Guard]]'s [[Romulan Star Navy|Star Navy]] while the latter is conducted by the [[Colonial Battalions]]. A civilian police force known as the [[Compliance Division]] also exists which fights criminal activity on Romulan worlds.
+
+====Conflicts====
+* [[Vulcan Schism]]
+* [[Vulcan-Romulan War]]
+* [[Babel Crisis]]
+* [[Earth-Romulan War]]
+* [[Battle of Okardo]]
+* [[Battle of Icarus IV]]
+* [[Romulan Civil War]]
+* [[Tomed Incident]]
+* [[Norkan Campaign]]
+* [[Romulan-Klingon War]]
+* [[Taurhai Offensive]]
+* [[Dominion War]]
+* [[Watraii Conflict]]
+* [[Celesian campaign]]
+
+===Culture===
+The emblem of the Romulan Star Empire is known as "the Eagle". It is a symbol of military might and honor, displayed on the bridge of every Romulan warship, yet also symbolizes civilian pride in the Romulan state, and is found at public facilities throughout the Empire. Romulan officers, and sometimes civilians, swear oaths upon the Eagle, and defacing the symbol is a serious offense. The original inspiration for the design came when the family emblem of [[S'task]] was crossed with an artistic representation of an avian life-form native to Romulus. The first scout parties to chart the Rihannsu's new homeworld encountered huge eagles carrying their eggs in their talons; today the Eagle grasps Romulus and Remus in its claws. ({{n|TOS|sub=Vulcan's Soul|{{dis1|Exiles|Vulcan's Soul}}}}) The former is gripped protectively, indeed as a mother cradles an egg, the latter, held in thinner, sharper claws, appears instead as a prey item. The bird itself is spread in an aggressive posture of display, representing the glory and majesty of the Star Empire. Its head is positioned with the beak pointing down, mirroring the triangle on which it is mounted. This triangle recalls the Vulcan [[Kol-ut-shan]], the symbol of Surak's philosophies, which were without end, but began at a single point, [[Mount Seleya]]. ({{e|ENT|The Forge}}) The Romulans have used the same design, representative of the (one sided) noble hatred and honorable feud between S'task's followers and Surak's. On the Romulan banner, however, the point of beginning is missing, as the triangle's point is detached from any anchoring symbol. This, of course, is because Mount Seleya has been left far behind. Vulcan philosophies, here taken to mean the passionate warrior culture Surak destroyed, are still presented as being without end, widening out and leading the entire galaxy into the glory of the Romulan Empire, whose perfect strength and honor is announced by the slogan always displayed at the inverted triangle's top. It should also be noted that the triangle resembles a dagger, especially as it is colored in a dull metallic silver. The fact that the Eagle's beak mirrors the triangle, pointing with the dagger and looking back towards the sundered beginning, serves to make the symbol an aggressive attack on Surak's Vulcan, which, while clearly out of sight, can never be out of mind. The emblem as a whole is split into two halves, the Romulus side, on the left, colored in blood-green to symbolize aggressive strength and passion; the right-hand side, featuring Remus, rendered an icy blue.
+
+The image of the Eagle is mirrored in the design of Romulan warships, which are known as "Birds-of-Prey" or "Warbirds". Subordinate warriors within the military, especially young cadets, are also frequently referred to as "Eaglets". ({{n|ST|Vulcan's Heart}}) 
+
+The Star Empire is driven by a martial philosophy which preaches the dictates of duty, glory and obedience. The members of the military are filled with well trained and disciplined warriors who believe that serving the Star Empire is one of the highest honors available. Certain Romulans are known to believe in the concept of the strong controlling the weak. As such, should weakness be perceived by the Romulans, then it can very well lead to an act of war on the part of the Star Empire. ({{SFC2}})
+
+The primary information service within the Star Empire is the [[Romulan Central Information Net]]. Access is highly restricted and it was protected by a progressive encryption lock which featured a forty-three part cypher key. The Klingons spent many years attempting to crack the database but failed to do so, however with assistance from Ambassador [[Spock]], [[Lieutenant Commander]] [[Data]] was able to break into the system. ({{e|TNG|Unification II}})
+
+Within Romulan society, condemned criminals are allowed a [[Right of Statement]] which allows the accused to state fully the reasons they committed their actions. There is no regulation on the content of the material provided. ({{e|TOS|The Enterprise Incident}}) [[Legal intercessor]]s may be involved in legal matters. ({{e|TNG|Unification I}})
+
+====Artifacts====
+* [[Sword of S'task]]
+* [[Debrune Teral'n]]
+* [[Sword of the Raptor Star]]
+
+===Territory===
+In the [[23rd century]], the territory of the Romulan Star Empire resembled an [[amoeba]], sharing borders with the Federation and Klingon Empire. The only clearly defined border was the Romulan Neutral Zone. The Romulan territory lay entirely in the Beta Quadrant. ({{n|TOS|sub={{dis1|Rihannsu|novels}}|My Enemy, My Ally}})
+
+====Planets====
+''Capital''
+* [[Ki Baratan]], [[Romulus]] (destroyed)
+* [[Nova Roma]] (also known as "Mol'Rihan", New Romulus in high Rihannsu), at [[Rator III]]
+
+''Colonies''
+* [[Abraxas IX]] 
+* [[Algeron III]] (destroyed)
+* [[Artaleirh]]
+* [[Carraya IV]] (prison colony)
+* [[Chaltok IV]] 
+* [[Chetzia III]] 
+* [[Constanthus]]
+* [[Devoras planet]]
+* [[Khazara planet]]
+* [[Nequencia colony]]
+* [[Terix II]]
+* [[Unroth III]] 
+
+''Subject Worlds''
+* [[Eloh]]
+* [[Kevratas]]
+* [[Remus]]
+
+====Star systems====
+* [[Algeron system]]
+* [[Artaleirh system]]
+* [[Unroth system]]
+
+====Maps====
+<gallery>
+neutral Zone.jpg|Section of the Neutral Zone, 2266.
+romulan space.jpg|Romulan space, 23rd century.
+map Romulan Empire.jpg|Territory outline, 24th century.
+romulan Star Empire map 2371.jpg|Star map, 2371. 
+map Romulan systems.jpg|Star map, 2386.
+romulan Star Empire map 2387.jpg|Praetor's map, 2387.
+romulan star map 2387.jpg|Praetor's map, including distant regions.
+romulan Star Empire map 2409.jpg|Territory in 2409.
+romulan states 2410.jpg|Romulan Star Empire and Romulan Republic, 2410.
+</gallery>
+
+===Alternate realities===
+In an [[alternate timeline]] created by the death of [[Gabriel Bell]] prior to the [[Bell Riots]] in [[2024]], [[Earth#Alternate timelines|Earth]] remained a [[pre-warp civilization]], which never expanded beyond the [[Sol System]], in the [[24th century]]. Consequently, the [[United Federation of Planets]] nor [[Federation Starfleet|Starfleet]] ever existed. The [[USS Defiant (NX-74205) (I)|USS ''Defiant'']], having been protected from the changes in the timeline by a [[subspace bubble]], detected Romulan transmissions emanating from [[Alpha Centauri#Alternate timelines|Alpha Centauri]]. This would indicate that the Romulan Star Empire was able to expand considerably further in this timeline due to the lack of Federation interference. ({{e|DS9|Past Tense, Part I}})
+
+In one timeline, by the 24th century, the Romulan Star Empire had totally conquered both the [[United Federation of Planets]] and the [[Klingon Empire]]. [[Earth Spacedock]] was used as trophy vault where the Romulans kept the immobilized {{USS|Enterprise|NCC-1701}}. ({{c|TNG|Deviations}})
+
+====Mirror universe====
+In a number of [[alternate reality|alternate realities]], including variations of the [[parallel universe|parallel]] reality [[mirror universe]], there are alternate Romulan states. The mirror version of the Romulan Star Empire is alternately called the "Romulan Empire" or the "[[Romulan Republic (mirror)|Romulan Republic]]". ({{g|ST|Shattered Universe}})
+
+==Appendices==
+===Connections===
+{{Majorstatesinlocalspace}}
+
+===References===
+* {{sFCmd}}
+* {{sFC2}}
+* {{sFC:OP}}
+* {{sFC3}}
+* {{rpg|Last Unicorn RPG|The Way of D'era: The Romulan Star Empire}}
+** {{rpg|Last Unicorn RPG|sub=The Way of D'era: The Romulan Star Empire|The Romulans (LUG){{!}}The Romulans}}
+** {{rpg|Last Unicorn RPG|sub=The Way of D'era: The Romulan Star Empire|Romulan Characters}}
+** {{rpg|Last Unicorn RPG|sub=The Way of D'era: The Romulan Star Empire|Romulan Adventures}}
+
+===External links===
+* {{memoryalpha}}
+* [http://romulan-legacy.de Romulan Legacy]Information about Romulans including canon and non-canon sources.
+* [http://rihannsu.theari.com/index.php Catoena ih'Swaet Doaege Rihanai] The Central Institute of the Romulan Language
+
+[[category:states]]
+[[category:alpha Quadrant states]]
+[[category:alpha and Beta Quadrant states]]
+[[category:beta Quadrant states]]

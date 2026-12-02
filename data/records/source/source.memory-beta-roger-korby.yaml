@@ -1,0 +1,80 @@
+id: source.memory-beta-roger-korby
+type: source
+title: 'Memory Beta: Roger Korby'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-roger-korby
+    revision_id: 983814
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Roger Korby
+    url: https://memory-beta.fandom.com/wiki/Roger_Korby
+    revision_id: 983814
+    retrieved: '2026-12-01'
+    pageid: 6654
+    timestamp: '2026-11-30T01:51:03Z'
+    categories:
+    - 2210s births
+    - 2261 deaths
+    - 2266 deaths
+    - Androids
+    - Archaeologists
+    - Articles with spoilers
+    - Biologists
+    - Doctors
+    - Engineers
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Scientists
+    - Sociologists
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        occupation: archaeologist, biologist, sociologist, and engineer
+        marital status: engaged (Christine Chapel)
+        affiliation: Federation Science Council
+        height: 5'8 1/2"
+        weight: 149 lbs.
+        eye color: brown
+        hair color: reddish brown (graying)
+        status: deceased
+        born: 2210s
+        died: '2261'
+        species: Human
+    sections:
+    - Biography
+    - Appendices
+    - Background
+    - Appearances
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Roger Korby", revision 983814
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/roger-korby.wiki

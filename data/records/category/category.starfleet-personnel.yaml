@@ -1,0 +1,18 @@
+id: category.starfleet-personnel
+type: category
+title: Starfleet personnel
+summary: Everyone who served in Starfleet, in any continuity. Sample category.
+placeholder: true
+tags:
+  status: proposed
+  sources: [{ source: source.chat-2026-12-01-wiki-structure }]
+  continuity: [prime, omega-001]
+  date_range: {}
+  visibility: { level: players }
+data:
+  kind: computed
+  applies_to: [person]
+  rule: { type: person, field: /affiliations, equals: org.starfleet }
+  wiki:
+    - { site: memory-alpha, name: Starfleet personnel }
+    - { site: memory-beta, name: Starfleet personnel }

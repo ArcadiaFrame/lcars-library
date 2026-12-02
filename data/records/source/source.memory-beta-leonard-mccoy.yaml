@@ -1,0 +1,138 @@
+id: source.memory-beta-leonard-mccoy
+type: source
+title: 'Memory Beta: Leonard McCoy'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-leonard-mccoy
+    revision_id: 980917
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Leonard McCoy
+    url: https://memory-beta.fandom.com/wiki/Leonard_McCoy
+    revision_id: 980917
+    retrieved: '2026-12-01'
+    pageid: 2602
+    timestamp: '2026-10-27T19:02:11Z'
+    categories:
+    - 2227 births
+    - Doctors
+    - HMS Bounty personnel
+    - Humans
+    - Humans (23rd century)
+    - Humans (24th century)
+    - Medical practitioners
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from comic adaptations
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novelizations
+    - Memory Beta articles sourced from novellas
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from short stories
+    - Memory Beta articles sourced from video games
+    - Rura Penthe prisoners
+    - Scientists
+    - Starbase 7 personnel
+    - Starfleet Award of Valor recipients
+    - Starfleet admirals
+    - Starfleet chief medical officers
+    - Starfleet commanders
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - Starfleet personnel (24th century)
+    - Time travellers
+    - USS Constitution (NCC-1700) personnel
+    - USS Enterprise (NCC-1701) personnel
+    - USS Enterprise (NCC-1701-A) personnel
+    - USS Excelsior personnel
+    - USS Intrepid II (Oberth class) personnel
+    - USS Richard Feynman personnel
+    - USS Sacagawea personnel
+    redirects_from:
+    - Bones
+    - Leonard H. McCoy
+    - McCoy
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        name: Leonard Horatio McCoy
+        alias: Leonard Edward McCoy
+        species: Human
+        gender: male
+        homeworld: Earth
+        birthplace: Georgia, Earth
+        born: '2227'
+        affiliation: Federation, Starfleet
+        father: David Andrew McCoy aka Robert Edward Lee McCoy
+        mother: Eleanora McCoy aka Louise McCoy aka Maureen Abney
+        sibling(s): Donna Withers, Henry Clay McCoy, Landor Abney McCoy, Melissa Jane McCoy, Elizabeth Ashley McCoy
+        marital status: divorced (twice)
+        spouse(s): Jocelyn Treadway, Natira
+        children: Barbara McCoy, Joanna McCoy (b. 2249)
+        other relatives: grandchildren and great-grandchildren; T.J. McCoy (paternal grandfather)
+        occupation: Starfleet officer, doctor
+        prevassign: CMO, USS Enterprise (NCC-1701-A)
+        finalassign: Starfleet Medical
+        rank: admiral (retired)
+        insignia: 110px|Uniform epaulet image. 110px|Uniform sleeve image 110px|Dress uniform sleeve image.
+        height: 6'
+        weight: 158 lbs.
+        eye color: blue
+        hair color: brown (grayed)
+    sections:
+    - Biography
+    - Family
+    - Early years
+    - Early Starfleet Career
+    - Aboard the Republic
+    - Aboard the Richard Feynman
+    - Aboard Starbase 7
+    - Aboard the Constitution
+    - Starfleet Teaching Hospital
+    - The Enterprise (NCC-1701) Years
+    - The Three-Month Voyage
+    - Mission to Capella IV
+    - Return to the Enterprise
+    - '2285'
+    - '2286'
+    - '2287'
+    - Later years
+    - First Splinter timeline
+    - Legacy
+    - Starfleet service record
+    - Appendices
+    - Connections
+    - Appearances
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Leonard McCoy", revision 980917
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/leonard-mccoy.wiki

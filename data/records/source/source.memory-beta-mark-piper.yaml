@@ -1,0 +1,85 @@
+id: source.memory-beta-mark-piper
+type: source
+title: 'Memory Beta: Mark Piper'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-mark-piper
+    revision_id: 927915
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Mark Piper
+    url: https://memory-beta.fandom.com/wiki/Mark_Piper
+    revision_id: 927915
+    retrieved: '2026-12-01'
+    pageid: 2885
+    timestamp: '2025-04-28T18:02:03Z'
+    categories:
+    - 2191 births
+    - 2270 deaths
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from eBooks
+    - Memory Beta articles sourced from novels
+    - Memory Beta pages needing citation
+    - Starfleet casualties
+    - Starfleet chief medical officers
+    - Starfleet commanders
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Enterprise (NCC-1701) personnel
+    redirects_from: []
+    infobox:
+      template: Characterbox
+      fields:
+        type: fed
+        character name: Mark Piper
+        gender: Male
+        species: Human
+        born: '2191'
+        died: '2271'
+        marital status: Married
+        spouse(s): Unnamed spouse
+        children: Five unnamed children
+        affiliation: Federation Starfleet, retired 2265
+        prevassign: Chief Medical Officer, USS Enterprise (NCC-1701)
+        finalassign: Chief Medical Officer, Starfleet Academy
+        rank: Commander (retired)
+        insignia: File:Blu Cmdr 2266.png
+        height: 5'10"
+        weight: 159 lbs.
+        eye color: Brown
+        hair color: Brown/Grey
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+    - References
+    - External link
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Mark Piper", revision 927915
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/mark-piper.wiki

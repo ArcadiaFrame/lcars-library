@@ -1,0 +1,70 @@
+id: source.memory-alpha-united-earth
+type: source
+title: 'Memory Alpha: United Earth'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-united-earth
+    revision_id: 3527784
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: United Earth
+    url: https://memory-alpha.fandom.com/wiki/United_Earth
+    revision_id: 3527784
+    retrieved: '2026-12-01'
+    pageid: 4386
+    timestamp: '2026-11-22T01:26:34Z'
+    categories:
+    - Earth
+    - Governments
+    redirects_from:
+    - United Earth Government
+    - World Government
+    infobox:
+      template: Sidebar government
+      fields:
+        name: United Earth
+        founded: Unknown; Final holdouts joined in 2150
+        location: Sol system, Sol Sector, Alpha Quadrant
+        affiliation: United Federation of Planets (2161–31st century, 3190–)
+        capital: Earth
+        head of state: President of United Earth
+        major species: Humans
+        military: United Earth Military; Earth Forces; United Earth Defense Force (3089 –)
+        intelligence: Starfleet Intelligence; Section 31 (unofficial)
+        language: Human language
+    sections:
+    - Territory
+    - Pre-Federation
+    - Later eras
+    - Structure
+    - History
+    - Politicians
+    - Symbols
+    - Gallery
+    - Appendices
+    - Background information
+    - Apocrypha
+    - External link
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "United Earth", revision 3527784
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/united-earth.wiki

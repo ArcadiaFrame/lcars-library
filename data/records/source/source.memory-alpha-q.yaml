@@ -1,0 +1,80 @@
+id: source.memory-alpha-q
+type: source
+title: 'Memory Alpha: Q'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-q
+    revision_id: 3502082
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Q
+    url: https://memory-alpha.fandom.com/wiki/Q
+    revision_id: 3502082
+    retrieved: '2026-12-01'
+    pageid: 25118
+    timestamp: '2026-08-15T17:09:56Z'
+    categories:
+    - Q
+    redirects_from:
+    - Chokuzan commander 001
+    - Mr. Alphabet
+    infobox:
+      template: Sidebar individual
+      fields:
+        tab: '2402'
+        tab2: '2380'
+        tab3: '2366'
+        tab4: '2261'
+        species: ''
+        affiliation: Q Continuum
+        spouse: Miss
+        children: Trelane
+        status: Active
+        datestatus: '2402'
+        actor: Bartell La Rue (voice) John de Lancie (primary) Michael Kagan (as a Chokuzan)
+    sections:
+    - History
+    - Picard and the Enterprise-D
+    - Trial
+    - Game
+    - Guide
+    - Being Human
+    - Meeting Vash and acting as benefactor
+    - Never-ending trial
+    - Janeway and Voyager
+    - Quinn
+    - War
+    - Junior
+    - The Cerritos
+    - The Road Not Taken
+    - Visiting Jack Crusher
+    - Q's disguises
+    - Locations "created" by Q
+    - Appendices
+    - Appearances
+    - Background information
+    - Apocrypha
+    - External links
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Q", revision 3502082
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/q.wiki

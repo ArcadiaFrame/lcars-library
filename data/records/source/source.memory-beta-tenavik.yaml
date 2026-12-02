@@ -1,0 +1,74 @@
+id: source.memory-beta-tenavik
+type: source
+title: 'Memory Beta: Tenavik'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-tenavik
+    revision_id: 975984
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Tenavik
+    url: https://memory-beta.fandom.com/wiki/Tenavik
+    revision_id: 975984
+    retrieved: '2026-12-01'
+    pageid: 122975
+    timestamp: '2026-08-31T06:08:03Z'
+    categories:
+    - Klingons
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from Timelines
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from video games
+    - Religious leaders
+    - Time travellers
+    redirects_from: []
+    infobox:
+      template: characterbox
+      fields:
+        type: kling
+        name: Tenavik, Son of None
+        species: Klingon
+        gender: male
+        hair color: white
+        homeworld: Boreth
+        born: '2257'
+        temporal displacement: accelerated aging
+        affiliation: Clerics of Boreth
+        mother: L'Rell
+        father: Voq
+        other relatives: Ujilli (great uncle), T'Kuvma (kinsman), J'Ula (kinswoman), T'Klor (kinsman)
+        occupation: monk
+    sections:
+    - Biography
+    - Appendices
+    - Appearances and references
+    - Appearances
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Tenavik", revision 975984
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/tenavik.wiki

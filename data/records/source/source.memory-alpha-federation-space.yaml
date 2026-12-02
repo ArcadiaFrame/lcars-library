@@ -1,0 +1,57 @@
+id: source.memory-alpha-federation-space
+type: source
+title: 'Memory Alpha: Federation space'
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-federation-space
+    revision_id: 3484885
+  continuity:
+  - prime
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-alpha
+    page: Federation space
+    url: https://memory-alpha.fandom.com/wiki/Federation_space
+    revision_id: 3484885
+    retrieved: '2026-12-01'
+    pageid: 12884
+    timestamp: '2026-06-11T08:30:40Z'
+    categories:
+    - Federation
+    - Regions
+    redirects_from:
+    - Federation territory
+    infobox:
+      template: sidebar planet
+      fields:
+        name: Federation space
+        aka: Federation territory
+        type: Territorial region
+        location: Alpha and Beta Quadrants
+        affiliation: United Federation of Planets
+    sections:
+    - Location and size
+    - Outside of Federation space
+    - Neighboring powers
+    - Border territory
+    - Laws
+  licence:
+    name: CC BY-NC 4.0
+    url: https://memory-alpha.fandom.com/wiki/Memory_Alpha:Copyrights
+    terms:
+    - attribution
+    - non-commercial
+    - personal-use-only
+    verified: true
+    verified_from: 'Memory Alpha:Copyrights, revision 3497067, read 2026-12-01: "Memory Alpha is intended for personal
+      and non-profit use only. Content ... is licensed under the Creative Commons Attribution-NonCommercial 4.0
+      (CC BY-NC 4.0) license." The API''s rightsinfo agrees (CC-BY-NC).'
+    attribution: Memory Alpha (memory-alpha.fandom.com), page "Federation space", revision 3484885
+  handling: attribution-required
+  default_status: canon
+  path: data/wiki/memory-alpha/federation-space.wiki

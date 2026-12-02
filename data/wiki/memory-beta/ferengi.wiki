@@ -1,0 +1,605 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Ferengi", revision 967589. https://memory-beta.fandom.com/wiki/Ferengi?oldid=967589
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{Spoilers}}{{mirror counterpart}}
+{{species|
+| type = fer
+| Species Name = Ferengi
+| Image = ferengi Fleet Command.jpg
+| Planet = [[Ferenginar]]<ref name="Life Support">{{e|DS9|Life Support}}</ref>, [[Alpha Quadrant]]
+| Icon1 = {{icon|FerengiAlliance.jpg|Ferengi Alliance}}
+| Warp capable = after [[1947]]<ref name="Little Green Men">{{e|DS9|Little Green Men}}</ref> and [[2151]]<ref name="Acquisition">
+{{e|ENT|Acquisition}}</ref>
+| Borg = [[borg species designations|Species 180]]<ref name="Infinite Regress">{{e|VOY|Infinite Regress}}</ref>
+| Classification = [[humanoid]]<ref name="The Last Outpost">{{e|TNG|The Last Outpost}}</ref>
+| Environmental = [[class M]] conditions<ref name="The Last Outpost"/>
+| Lifespan = approx. 300 years
+| Sexes = female<ref name="Rules of Acquisition">{{e|DS9|{{ed|Rules of Acquisition}}}}</ref> and male<ref name="The Last Outpost"/>
+| Racial = various skin tones<ref name="STO">{{sTO|sub=Klingon War|Welcome to Earth Spacedock}}</ref>, pointed ears<ref name="Anomaly">{{e|DSC|{{dis1|Anomaly|DSC episode}}}}</ref>
+| Distinctive Features = four-lobed [[brain]], large ears, pointed teeth<ref name="The Battle">{{e|TNG|The Battle}}</ref> 
+| Telepathy = near-impervious to [[telepathy]]<ref name="The Battle"/>
+| Blood = red
+| altimage = gint.jpg}}
+The '''Ferengi''' were an extremely capitalistic warp capable humanoid race from the [[planet]] [[Ferenginar]]. Most Ferengi were affiliated with the [[Ferengi Alliance]] which was led by the [[Grand Nagus]], who from [[2375]] was [[Rom]].
+
+A Ferengi's entire existence revolved around the acquisition of wealth, even above family and friends, according to their sacred [[Ferengi Rules of Acquisition|Rules of Acquisition]].
+
+==Biology==
+Ferenginar may have also been home to the Gree (though this could have only been a myth used to illustrate the 3rd Rule of Acquisition). ({{n|DS9|Legends of the Ferengi}})
+
+They were all considered small in stature by other humanoid species. ({{n|DS9|Betrayal}})
+
+The Ferengi were physically distinguishable by their large ear lobes (larger and more pronounced on males than females), which gave the Ferengi keen hearing. Their lower ear lobes also served as erogenous zones.
+
+Unlike many other species whose ears were made primarily of skin and cartilage, Ferengi ears were partially made of bone. ({{e|PIC|Penance}}) 
+
+Ferengi eyes were much less sensitive compared to that of a Human. ({{n|DS9|Devil in the Sky}})
+
+The scoop-like ear was, however, highly sensitive and was a product of evolution in the thin atmosphere of Ferengal. Under certain conditions, Ferengi blood is violet in color. ({{n|TNG|Debtors' Planet}})
+
+The Ferengi [[species]] also had poor vision. They were considered short but "highly energetic." ({{g|TNG|Echoes from the Past}})
+
+Ferengi biology included special cells called [[pyrocyte]]s. These could provoke deadly allergic reactions in other species if exposed to them. ({{e|TNG|The Price}})
+
+They tended to generate a sharp fermented scent. ({{n|DS9|The Big Game}})
+
+There were rumors among [[Human]] children that the sharp teeth among Ferengi were a sign that the species were cannibals. However, this appeared to had been a misconception and an amusing one to those who knew the species well. ({{n1|DS9|Emissary}})
+
+Their physiology was noted as being very different from other species to the point that they were able to survive certain forms of stab wounds that would have kill Humans or Klingons and leave Romulans in a critical condition. ({{n|DS9|The Big Game}})
+
+They were used to heavier atmospheric pressures when compared to Humans. ({{n|DS9|Fallen Heroes}})
+
+Ferengi also had four-lobed brains, making them resistant to [[telepathy|telepathic]] or empathic "reading" by species with such abilities, like the [[Betazoid]]s. ({{e|TNG|The Battle}})
+
+With proper care, the average Ferengi life expectancy was up to 300 years. ({{r|DS9|Legends of the Ferengi}})
+
+===Medical conditions===
+* [[Dorek Syndrome]]
+* [[Gruw'r]]
+
+==Psychology==
+===Greed===
+They were considered a greedy people and highly dishonest. ({{n|DS9|Antimatter}})
+
+Greed was never enough amongst Ferengi with true members of their kind believing that they combined greed with pure corruption with a passion for staying out of other peoples' business unless there was profit to be made. ({{n|DS9|Vengeance}})
+
+Some believed the concept of money and the particular manner it flowed from other sources into the possession of the Ferengi was an implicit factor in any conversation with the species. Their reputation meant that it was held that the species never did favors without either receiving payment or because they had an ulterior motive. ({{n|DS9|Valhalla}})
+
+As such, they were noted for being an acquisitive race. ({{n|DS9|Trial by Error}})
+
+One old proverb of the race involved not looking so intently for the silver coin an individual dropped that they missed the gold ones around it. ({{n|DS9|Valhalla}})
+
+One tactic used was the art of [[Kraggnish]] whereby a Ferengi attempted to get their enemy to think that their rival was their friend and dying to do them a favor when in actual fact the Ferengi was only dying to see the latinum in their pockets. ({{n|DS9|The Laertian Gamble}})
+
+Repeated acts of berating and verbal abuse were a means for them to vent any tensions. ({{n|DS9|The Long Night}})
+
+===Self Preservation===
+Suspicion was considered a natural state of mind amongst the Ferengi who tended to hold a sharp mind. ({{n|TNG|Debtors' Planet}})
+
+Ferengi proudly lay claim to holding the most highly developed sense of self-preservation in the known galaxy. When a warning was heard, they took cover first and asked questions later. When feeling threatened, a common act was to back up near the wall with the reason being so that no one attacked them from behind. ({{n|DS9|{{nd|The Siege}}}})
+
+They were considered holding a particular instinct towards self-preservation. ({{n|DS9|Fallen Heroes}})
+
+The cowardice of the species was noted to be legendary amongst other races. ({{n|DS9|The Long Night}})
+
+==Society==
+===Business and crime===
+A Ferengi's word was worth nothing without profit. ({{n|DS9|The Long Night}})
+
+Their culture had a caste system based on profits. ({{g|TNG|Echoes from the Past}})
+
+Caste-tattoos sometimes featured on the forehead of a Ferengi. ({{n|TNG|Debtors' Planet}})
+
+All Ferengi were answerable to the [[Ferengi Commerce Authority]]. ({{n|TLE|The Art of the Impossible}})
+
+Businessmen were expected to memorize their business account going back five years. ({{n|DS9|Vengeance}})
+
+Under their law, any deal fairly and lawfully made meant that any Ferengi seeking revenge, especially unprofitable revenge, was committing an illegal act. ({{n|DS9|{{nd|The Siege}}}})
+
+As such, business was considered the priority before revenge. ({{n|DS9|Antimatter}})
+
+A highly placed legal position included that of the Ferengi Supreme Contract Arbitration barrister. ({{n|DS9|Fallen Heroes}})
+
+The simple act of not wanting to start a business was seen as sacrilege amongst their kind. ({{n|DS9|The Long Night}})
+
+Ferengi without a head of business were even believed to hold no future. ({{n|DS9|{{nd|Saratoga}}}})
+
+Contracts and regulations were seen as being sacred items within their civilization. Breaking contracts was seen as the greatest taboo within their society. Such violations can bring about the loss of standing with the offender potentially getting their business license revoked and all their assets being seized to pay the victim with the government getting a cut. Though guided by the Rules of Acquisition, additional legal books provide further guidance on specific regulation's and covered all aspects of business as well as social conduct. Despite this volume of guidance, Ferengi law was noted for ironically being flexible with all aspects of the legal system being subject to interpretation. As such, even the lowest ranking functionary was capable of freely interpreting the law if they felt necessary to do so. ({{rpg|Decipher RPG|Worlds}})
+
+Stealing was against the Ferengi code of honor. ({{g|TNG|The Transinium Challenge}})
+
+Yet, at the same time, it as not considered a big deal amongst their species. ({{n|DS9|Devil in the Sky}})
+
+Though kidnapping was seen as an old business practice. ({{n|TNG|Debtors' Planet}})
+
+In their legal system, their courts did not distinguish a line between breaching a contract due to greed and breaching it because the act was illegal. Both cases led to a swift and severe punishment of the offending party. ({{n|TNG|Balance of Power}})
+
+A Ferengi business was noted to never close. They often kept many hidden resources that they were able to tap at a later date. No Ferengi ever admitted that if they were broke that the fault lay on them and that reason for such a failure lay somewhere else. ({{n|DS9|The Laertian Gamble}})
+
+They were considered practical businessmen who always believed that no matter how good their business was going that their ''"marks"'' might figure out the rules of their game. At which point, their customers would storm the Ferengi's ships with torches and pitchforks. In fact, a standard business practice was to always build an tunnel or bolt-hole into their establishments as a means of escape. ({{n|DS9|Vengeance}})
+
+All of their kind were unable to resist the idea of bargaining. One practice made by the Ferengi that was considered an archaic form of scams was the use of insurances. ({{n|DS9|Devil in the Sky}})
+
+Their physicians did not bother with pleasantries such as a bedside manner unless they were paid extra. ({{n|DS9|{{nd|Saratoga}}}})
+
+===Females===
+Some considered that Ferengi tend to hold a protective view towards their mates. They preferred to keep them unclothed as a sign of submissiveness and some speculated as a strange way of making them less provocative. Medical experts in the Federation theorized that this was perhaps indicative of a low birth rate and high chances of genetic reason being the reason why they were so protective of their females. Others, however, believed that Ferengi psychology may had evolved in a way that it was seen as a great sign of prestige of taking a female from another. This was further linked to the other theory that a lack of clothing was seen as an open challenge to rivals to attempt to seize a Ferengi's female. These theories were based on initial observations of interactions with the species that required confirmation or to be disproved. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+: ''The above section was based on early analysis of Ferengi culture after extended initial contact and thus may contradict other sources.''
+
+Male Ferengi had high libidos with their tastes not restricted to their own species. ({{rpg|Last Unicorn RPG|Star Trek: The Next Generation Core Game Book}})
+
+One common habit seen among their kind was the pestering of non-Ferengi women with some wondering what was the fascination of their species with female aliens. ({{n|TNG|Debtors' Planet}})
+
+Ferengi were known to parade their most lewd sexual thoughts to others in a constant attempt to outdo one another by proving who was more base. ({{n|DS9|{{nd|The Siege}}}})
+
+It was believed that male Ferengi did not live with their mothers. ({{n1|DS9|Emissary}})
+
+They gained great deal of pleasure when females touched their ears which were known erogenous zones. ({{n|DS9|Fallen Heroes}})
+
+Some female Ferengi were quite comfortable with their nudity and took the wild-eyed stares of others as compliments. They enjoyed being naked as they believed they had great physical forms and because their men desired them in such a manner. The practice of keeping multiple naked female Ferengi were seen within their harems. ({{n|DS9|Antimatter}})
+
+Their culture held the symbolism of a hammer as a sign of sexual prowess. ({{e|TNG|Birthright}})
+
+Ferengi children's toys include [[erotic action figure]]s and the popular line of ''[[Marauder Mo]]'' toys.
+
+Despite claims which the Rules of Acquisition made about how "females and finances don't mix", information with anthropologists gathered from limited interactions with the Ferengi suggested that the womenfolk of this species were in fact sharper than their male counterparts. There were various cases where mothers, sisters, wives and daughters urged their companions towards profitable deals through subtle encouragement. One of the most famous (or notorious) cases was [[Ishka]], a Ferengi woman with the "lobes for business" who tried to assist her less-able minded husband [[Keldar]] and later built a significant fortune with investments she made through aliases. Despite resistance from a certain liquidator, Ishka became the secret financial advisor of [[Grand Nagus of the Ferengi Alliance|Grand Nagus]] [[Zek]] and helped him to coordinate affairs of the entire Ferengi Alliance as the "power behind the throne". Centuries later, females on Ferenginar had risen far enough that one of them, [[Kishka]], came to serve as the official representative of their planet. ({{rpg|Star Trek Adventures RPG|Alpha Quadrant Sourcebook}}; {{E|DS9|Family Business|Ferengi Love Songs|The Magnificent Ferengi}}; {{c|TLS|{{a|The Last Starship, Issue 6|Issue 6}}}})
+
+== Technology ==
+While none have accused them of being among the galaxy's greater warriors, Ferengi are known to possess excellent shielding. ({{n|DS9|Antimatter}})
+
+===Ferengi weapons, common===
+* [[Energy whip]]
+* Concealable plasma disruptor-pistol
+* Plasma disruptor-rifle with detachable [[Antican]] laser-bayonet
+* Selayan "[[slug-thrower]]" pistol
+
+====Plasma pistol stats====
+;Size: 19.6 cm x 5 cm x 4 cm
+;Weight: 1.8 kilograms
+;Maximum range: 180 meters
+;Overload radius: 195 meters
+
+====Plasma rifle stats====
+;Size: 56 cm x 16 cm x 8 cm
+;Weight: 3 kilograms
+;Maximum Range: 195 meters
+;Overload Radius: 225 meters
+
+==Culture==
+===Profit and loss===
+:''"Look rich, be rich."'' -- old Ferengi proverb<ref name="DebtorsPlanet">{{n|TNG|Debtors' Planet}}</ref>
+
+Within their society, power and wealth were equated as being the same quality. By displaying wealth, a Ferengi displayed their power and in turn commanded respect. Poor families were thus considered a handicap in their civilization. This focus on business acumen meant that they were more impressed with those individuals with these qualities instead of ancestry. ({{n|TNG|Debtors' Planet}})
+
+In fact, the goal of almost every Ferengi was to become incredibly rich. ({{n|DS9|Valhalla}})
+
+Their focus on profit meant that the Ferengi looked down on the obsessions of justice, honor, logic, compassion or warrior pride which they saw as being foolish notions. Greed was an exalted trait and seen as a noble virtue. ({{rpg|Last Unicorn RPG|Star Trek: The Next Generation Core Game Book}})
+
+They held a story similar to that of the [[Terran]] "boy who cried wolf" fable. In the Ferengi version, a boy cried "Audit" so many times that when a real Auditor arrived, no one believed him. ({{n|DS9|Vengeance}})
+
+"Charity" was considered a particularly rude swear word among Ferengi. ({{n|DS9|sub=Mission Gamma|Cathedral}})
+
+They lacked a word for ''"admiration"'' in their language. ({{n|DS9|The Laertian Gamble}})
+
+Initial impressions of the social characteristics of Ferengi society indicated that the species had a pack based mentality. Dominance was equated to the acquisition of wealth and the head of the pack had to contend with constant challenges to their command from the lower ranks. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+A basic unit within their society was that of the family business that was headed by a male head. He managed the direction of the household who are encouraged and expected to exploit labor from the rest of the family. Those of lower status work as employees of others until they can afford to establish their own operations. Any addition to the family business were expected to be exploited to the same extent as the other employees. Their society was male dominated with females not even allowed to hold a business license. ({{rpg|Last Unicorn RPG|Star Trek: The Next Generation Core Game Book}})
+
+The standard pose of subservience involved squeezing their hands. ({{n|DS9|{{nd|The Siege}}}})
+
+One old adage that was considered a source of eternal wisdom was that; children should be worked and not seen. ({{n|DS9|Devil in the Sky}})
+
+Ferengi claimed that they did not work but rather operated by a trading, bargaining and selling. The secret of their success on the bargaining table was the fact that any Ferengi already knew what they wanted before they entered into a deal. This provided them a key advantage as while other parties studied the game rules, a Ferengi already knew what they needed exactly out of the bargain. ({{n|DS9|Fallen Heroes}})
+
+They were noted to always hold a major business deal in the making, and at the end of their lives many Ferengi claimed that they couldn't pass as they had major deals in the works. ({{n|DS9|{{nd|The Siege}}}})
+
+In addition, while they were acknowledged as being greedy, Ferengi were known to know the value of reinvestment with the goal of achieving greater profits in the future. This was used as a way of distinguishing them race from the Cardassians who tended to be misers by comparison. ({{n|DS9|Warchild}})
+
+An old proverb of their people when facing a losing situation was; to fold our tents like the Gortz and silently steal away. This saying was only used when a Ferengi needed to make a particularly dire point. ({{n|DS9|The Laertian Gamble}})
+
+The Rules of Acquisition served as only the most basic of guidelines. ({{n|DS9|{{nd|Saratoga}}}})
+
+Most members of the species wore their pockets on the inside of their clothes. ({{n|DS9|Devil in the Sky}})
+
+It was believed that they held a fairly underdeveloped sense of humor. ({{n|DS9|{{nd|The Siege}}}})
+
+A unique specialist aspect of the Ferengi language was similar to [[Human]] [[Morse code]], known as [[B'Zal]]. This was a pattern of lights in the darkness designed to reveal codes that only another user could identify. ({{e|TNG|Bloodlines}})
+
+Ferengi [[energy whip]] included. ({{n|DS9|Devil in the Sky}}, {{e|DS9|Ferengi Love Songs}})
+
+Though extremely materialistic, the species did have some forms of poetry. This included an epic about a price war that almost wiped out three whole families. It read, ''"Though cities burn, and all the land's consumed by ravening fire,/Go forth, my son, and buy them out! Acquire! Acquire! Acquire!"'' ({{n|DS9|Warchild}})
+
+They hated to fight prolonged engagements as such acts ate away at their precious profits. ({{n|DS9|The Long Night}})
+
+===Beliefs===
+Ferengi were never noted for being a greatly spiritual race and never openly showed their religious side. Despite this being the case, this did not mean that they did not have their own religion. Its dictates held that Gain was a sacred matter while Loss was a device of the devil. Thus, the concept of loss was seen as an act of supernatural retribution and though few Ferengi were believers all feared such an act. The act of being broke was considered a sin amongst Ferengi. ({{n|DS9|The Laertian Gamble}})
+
+They were noted to hold a pantheon of gods. ({{n|DS9|The Big Game}}) Modern Ferengi believed in a number of evil spirits though they did not believe in superstitions as their age old ancestors though at the same time still feared them. ({{n|DS9|The Laertian Gamble}})
+
+[[Ultab]] was one such ancient deity that personified self-doubt. He was considered a demon of self-doubt and its dark shadow that was commercial failure. His arrival meant that many that suffered from such times believed that they had done something wrong to warrant his presence. ({{n|DS9|The Laertian Gamble}})
+
+Most Ferengi believed in the [[Great Material Continuum]], a spiritual belief that guided them when they accumulated wealth. Only those that followed the [[Ferengi Rules of Acquisition]] were said to travel the "river" that is the Great Material Continuum. {{minicite}}
+
+Those that profited in life and accumulated well were said to be allowed a place in the [[Divine Treasury]]. However, those that failed to do so were doomed to suffer within the [[Vault of Eternal Destitution]] as punishment for not following the profit-driven ways of the Ferengi. ({{e|DS9|Treachery, Faith, and the Great River|{{ed|The Dogs of War}}}})
+
+When a Ferengi died, they went to the Divine Treasury. ({{n|DS9|Vengeance}})
+
+Priests such as those that were part of the [[Charismatic Fathers of Profit and Loss]] wore long blue-and-yellow striped robes of office and sometimes were a rare sight for outsiders. ({{n|DS9|The Laertian Gamble}})
+
+===Rituals===
+:''"The dead don't deal."'' -- old Ferengi adage<ref name="FallenHeroes">{{n|DS9|Fallen Heroes}}</ref>
+
+Their society were different from Humans to the point that while their customs may seem wrong they had worked for the species for a long time. ({{n|DS9|The Long Night}}) Their sacred death rituals often saw a Ferengi lying on their deathbed where they said that they could not go as they had a deal to close. ({{n|DS9|{{nd|The Siege}}}})
+
+Two Ferengi closed a business deal by pressing the backs of their hands together, then bringing in the palm to clasp their own chest or shoulder. The maneuver signified mutual suspicion and distrust, yet a willingness to work together honestly for the betterment of both parties. The ritual began with contact and agreement, albeit with undertones of confrontation, followed by a reminder that each Ferengi is motivated by his own greed and is co-operating for self-serving reasons. No successful Ferengi would respect anyone not motivated by their own greed; that would signify they were mere servants, agents of another’s wealth. {{minicite}}
+
+Ferengi commonly greeted one another by putting their wrists together, hands apart, with fingers curled inward; this appeared to be their equivalent of the Human handshake. The grasping gesture of course signified that the person making it was a true Ferengi, always ready to acquire. A Ferengi acting in some form of service or submission would usually bow low, or even kneel, with their face raised, and make the same gesture. When used in concurrence with the excessively low posture, it signified the individual as yet possessed nothing - and was therefore subordinate to the wealthier, more successful Ferengi - but it also served as a visual hint that they expected payment for any services they performed; the hands were waiting to be filled. The cultural connotations of displaying open hands were echoed again in the "obscene" gesture of a person waving empty hands above his head; obviously, overtly signifying you possessed nothing was a disgustingly deviant action. {{minicite}}
+
+* [[Naming Day]]
+* [[Ferengi Attainment Ceremony]]
+* [[Ferengi death ritual]]
+
+===Diplomacy===
+:''"An angry man is an enemy, and a satisfied man is an ally."'' -- Ferengi saying<ref name="Antimatter">{{n|DS9|Antimatter}}</ref>
+
+Their society was believed to had evolved to form a different set of values with traits such as cheating and stealing not being considered bad so long as the perpetrator was not stupid enough to be caught. To them, there was nothing worse to their standards than stupidity. As such, acts of dishonesty and thievery were approved by their society. Yet, concepts of justice and honesty were traits that were mocked amongst Ferengi. They also did not approve of courage either. ({{n1|DS9|Emissary}})
+
+Despite this being the case, they were considered to hold honor but a very different kind of concept of it compared to other species. Ultimately, they were more concerned with profit rather than rules. ({{n|DS9|The Big Game}})
+
+Ferengi believed that their centuries of prosperity in the galactic community was due to the fact that their race knew how to turn any circumstance into a profitable deal. ({{n|DS9|Fallen Heroes}})
+
+They had their own definition for what constituted ''"civilized"'' behavior though recognized that this was not accepted by other species. ({{n|DS9|Valhalla}})
+
+They also had a universal reputation as being perfect hosts. ({{n|DS9|Warchild}})
+
+It was claimed that the Ferengi did not travel much. ({{n|DS9|The Laertian Gamble}})
+
+Food and Drink
+*[[Slug-o-Cola]]
+*[[Eelwasser]]
+*[[Tube grub]]s
+
+==History==
+:''See main article: '''[[Ferengi history]]'''.''
+
+==Individuals==
+{{categoried}}
+===Civilians and businesspeople===
+*[[Broik]]
+*[[Frin]]
+*[[Gaila]]
+*[[Ishka]] 
+*[[Jubbletta]]
+*[[Keldar]]
+*[[Leck]]
+*[[Munk]]
+*[[Nilva]]
+*[[Parilka]]
+*[[Pel]]
+* [[Quark]]
+*[[Sekki]]
+===Military===
+* [[Bok]]
+*[[Bractor]]
+*{{dis|Letek|Ferengi}}
+===Government===
+*[[Brunt]]
+*[[Gint]]
+*[[Krax]] 
+*[[Rom]]
+*[[Zek]]
+*[[Zhrel]]
+===Law enforcement===
+*[[Quirk]]
+===Starfleet===
+*[[Bralik]]
+*[[Nog]]
+==Appendices==
+===Appearances and references===
+====Appearances====
+* {{e|TNG|The Last Outpost}}
+* {{e|TNG|The Battle}}
+* {{e|TNG|Peak Performance}}
+* {{e|TNG|The Price}}
+* {{e|TNG|Captain's Holiday}}
+* {{e|TNG|Ménage à Troi}}
+* {{e|TNG|{{ed|Future Imperfect}}}}
+* {{e|TNG|Unification}}
+* {{e|TNG|The Perfect Mate}}
+* {{e|TNG|Rascals}}
+* {{e|TNG|Chain Of Command}}
+* {{e|TNG|Suspicions}}
+* {{e|TNG|Force of Nature}}
+* {{e|TNG|Firstborn}}
+* {{e|TNG|Bloodlines}}
+* {{n|TNG|{{nd|Masks}}}}
+* {{n|TNG|Fortune's Light}}
+* {{n|TNG|Balance of Power}}
+* {{n|TNG|Quarantine}}
+* {{n|TNG|Vectors}}
+* {{n|TNG|I, Q}}
+* {{n|TNG|sub=The Dominion War|Behind Enemy Lines}}
+* {{n|TNG|{{nd|Dead Zone}}|sub=Maximum Warp}}
+* {{n|TNG|Indistinguishable from Magic}}
+* {{n|TNG|Shadows Have Offended}}
+* {{ss|TNG|sub=Slings and Arrows|The Oppressor's Wrong}}
+* {{c|TNG|Prisoners of the Ferengi}}
+* {{c|TNG|Holiday on Ice}}
+* {{e|DS9|Emissary}}
+* {{e|DS9|A Man Alone}}
+* {{e|DS9|{{ed|Babel}}}}
+* {{e|DS9|Captive Pursuit}}
+* {{e|DS9|Q-Less}}
+* {{e|DS9|{{ed|Dax}}}}
+* {{e|DS9|The Passenger}}
+* {{e|DS9|Move Along Home}}
+* {{e|DS9|The Nagus}}
+* {{e|DS9|{{ed|Vortex}}}}
+* {{e|DS9|The Storyteller}}
+* {{e|DS9|{{ed|Progress}}}}
+* {{e|DS9|If Wishes Were Horses}}
+* {{e|DS9|The Forsaken}}
+* {{e|DS9|Dramatis Personae}}
+* {{e|DS9|Duet}}
+* {{e|DS9|In the Hands of the Prophets}}
+* {{e|DS9|The Homecoming}}
+* {{e|DS9|The Circle}}
+* {{e|DS9|{{ed|The Siege}}}}
+* {{e|DS9|Invasive Procedures}}
+* {{e|DS9|Cardassians}}
+* {{e|DS9|Melora}}
+* {{e|DS9|{{ed|Rules of Acquisition}}}}
+* {{e|DS9|{{ed|Necessary Evil}}}}
+* {{e|DS9|Second Sight}}
+* {{e|DS9|{{ed|Sanctuary}}}}
+* {{e|DS9|{{ed|Rivals}}}}
+* {{e|DS9|The Alternate}}
+* {{e|DS9|Armageddon Game}}
+* {{e|DS9|Whispers}}
+* {{e|DS9|Shadowplay}}
+* {{e|DS9|Playing God}}
+* {{e|DS9|Profit and Loss}}
+* {{e|DS9|Blood Oath}}
+* {{e|DS9|The Maquis, Part I}}
+* {{e|DS9|The Maquis, Part II}}
+* {{e|DS9|The Wire}}
+* {{e|DS9|The Collaborator}}
+* {{e|DS9|The Jem'Hadar}}
+* {{e|DS9|The Jem'Hadar}}
+* {{e|DS9|The Search, Part I}}
+* {{e|DS9|The Search, Part II}}
+* {{e|DS9|The House of Quark}}
+* {{e|DS9|Equilibrium}}
+* {{e|DS9|Second Skin}}
+* {{e|DS9|{{ed|The Abandoned}}}}
+* {{e|DS9|Civil Defense}}
+* {{e|DS9|{{ed|Meridian}}}}
+* {{e|DS9|{{ed|Defiant}}}}
+* {{e|DS9|Fascination}}
+* {{e|DS9|Past Tense, Part I}}
+* {{e|DS9|Life Support}}
+* {{e|DS9|Heart of Stone}}
+* {{e|DS9|{{ed|Destiny}}}}
+* {{e|DS9|Prophet Motive}}
+* {{e|DS9|Visionary}}
+* {{e|DS9|Distant Voices}}
+* {{e|DS9|{{ed|Through the Looking Glass}}}}
+* {{e|DS9|Explorers}}
+* {{e|DS9|Family Business}}
+* {{e|DS9|Shakaar}}
+* {{e|DS9|Facets}}
+* {{e|DS9|The Adversary}}
+* {{e|DS9|The Way of the Warrior}}
+* {{n|DS9|The Way of the Warrior}}
+* {{e|DS9|The Visitor}}
+* {{e|DS9|{{ed|Hippocratic Oath}}}}
+* {{e|DS9|Indiscretion}}
+* {{e|DS9|Rejoined}}
+* {{e|DS9|Starship Down}}
+* {{e|DS9|Little Green Men}}
+* {{e|DS9|The Sword of Kahless}}
+* {{e|DS9|Our Man Bashir}}
+* {{e|DS9|Homefront}}
+* {{e|DS9|Crossfire}}
+* {{e|DS9|Sons of Mogh}}
+* {{e|DS9|Bar Association}}
+* {{e|DS9|Accession}}
+* {{e|DS9|{{ed|Rules of Engagement}}}}
+* {{e|DS9|Hard Time}}
+* {{e|DS9|Shattered Mirror}}
+* {{e|DS9|The Muse}}
+* {{e|DS9|For the Cause}}
+* {{e|DS9|To the Death}}
+* {{e|DS9|The Quickening}}
+* {{e|DS9|Body Parts}}
+* {{e|DS9|Broken Link}}
+* {{e|DS9|Body Parts}}
+* {{e|DS9|Broken Link}}
+* {{e|DS9|Apocalypse Rising}}
+* {{e|DS9|The Ship}}
+* {{e|DS9|Looking for par'Mach in All the Wrong Places}}
+* {{e|DS9|Nor the Battle to the Strong}}
+* {{e|DS9|Trials and Tribble-ations}}
+* {{e|DS9|The Ascent}}
+* {{e|DS9|Rapture}}
+* {{e|DS9|The Darkness and the Light}}
+* {{e|DS9|The Begotten}}
+* {{e|DS9|In Purgatory's Shadow}}
+* {{e|DS9|By Inferno's Light}}
+* {{e|DS9|Doctor Bashir, I Presume}}
+* {{e|DS9|A Simple Investigation}}
+* {{e|DS9|Business as Usual}}
+* {{e|DS9|Ties of Blood and Water}}
+* {{e|DS9|Ferengi Love Songs}}
+* {{e|DS9|{{ed|Blaze of Glory}}}}
+* {{e|DS9|{{ed|Empok Nor}}}}
+* {{e|DS9|In the Cards}}
+* {{e|DS9|{{ed|Call to Arms}}}}
+* {{n|DS9|Call to Arms...}}
+* {{e|DS9|A Time to Stand}}
+* {{e|DS9|Sons and Daughters}}
+* {{e|DS9|Behind the Lines}}
+* {{e|DS9|Favor the Bold}}
+* {{e|DS9|{{ed|Sacrifice of Angels}}}}
+* {{n|DS9|...Sacrifice of Angels}}
+* {{e|DS9|You Are Cordially Invited}}
+* {{e|DS9|Resurrection}}
+* {{e|DS9|Statistical Probabilities}}
+* {{e|DS9|The Magnificent Ferengi}}
+* {{e|DS9|Who Mourns for Morn?}}
+* {{e|DS9|One Little Ship}}
+* {{e|DS9|Honor Among Thieves}}
+* {{e|DS9|{{ed|Change of Heart}}}}
+* {{e|DS9|Wrongs Darker Than Death or Night}}
+* {{e|DS9|Inquisition}}
+* {{e|DS9|In the Pale Moonlight}}
+* {{e|DS9|His Way}}
+* {{e|DS9|The Reckoning}}
+* {{e|DS9|Valiant}}
+* {{e|DS9|Profit and Lace}}
+* {{e|DS9|Time's Orphan}}
+* {{e|DS9|The Sound of Her Voice}}
+* {{e|DS9|Tears of the Prophets}}
+* {{e|DS9|Image in the Sand}}
+* {{e|DS9|Shadows and Symbols}}
+* {{e|DS9|Afterimage}}
+* {{e|DS9|Take Me Out to the Holosuite}}
+* {{e|DS9|{{ed|Chrysalis}}}}
+* {{e|DS9|Treachery, Faith, and the Great River}}
+* {{e|DS9|Once More Unto the Breach}}
+* {{e|DS9|The Siege of AR-558}}
+* {{e|DS9|Covenant}}
+* {{e|DS9|It's Only a Paper Moon}}
+* {{e|DS9|The Emperor's New Cloak}}
+* {{e|DS9|Field of Fire}}
+* {{e|DS9|Chimera}}
+* {{e|DS9|Badda-Bing, Badda-Bang}}
+* {{e|DS9|Penumbra}}
+* {{e|DS9|'Til Death Do Us Part}}
+* {{e|DS9|{{ed|Strange Bedfellows}}}}
+* {{e|DS9|The Changing Face of Evil}}
+* {{e|DS9|When It Rains...}}
+* {{e|DS9|{{ed|The Dogs of War}}}}
+* {{e|DS9|What You Leave Behind}}
+* {{n|DS9|{{nd|The Siege}}}}
+* {{n|DS9|Bloodletter}}
+* {{n|DS9|Warped}}
+* {{n|DS9|Warchild}}
+* {{n|DS9|Valhalla}}
+* {{n|DS9|Betrayal}}
+* {{n|DS9|The Big Game}}
+* {{n|DS9|Fallen Heroes}}
+* {{n|DS9|Devil in the Sky}}
+* {{n|DS9|{{nd|Antimatter}}}}
+* {{n|DS9|The Search}}
+* {{n|DS9|The Laertian Gamble}}
+* {{n|DS9|Proud Helios}}
+* {{n|DS9|The Long Night}}
+* {{n|DS9|Station Rage}}
+* {{n|DS9|sub=Invasion!|Time's Enemy}}
+* {{n|DS9|{{nd|Saratoga}}}}
+* {{n|DS9|Wrath of the Prophets}}
+* {{n|DS9|The Tempest}}
+* {{n|DS9|sub=Day of Honor|Armageddon Sky}}
+* {{n|DS9|The Heart of the Warrior}}
+* {{n|DS9|Trial by Error}}
+* {{n|DS9|Vengeance}}
+* {{n|DS9|The Conquered}}
+* {{n|DS9|The Courageous}}
+* {{n|DS9|The Liberated}}
+* {{n|DS9|The 34th Rule}}
+* {{n|DS9|A Stitch in Time}}
+* {{n|DS9|The Fall of Terok Nor}}
+* {{n|DS9|The War of the Prophets}}
+* {{n|DS9|Hollow Men}}
+* {{n|DS9|Avatar, Book One|Avatar, Book Two}}
+* {{n|DS9|sub=S31|Abyss}}
+* {{n|DS9|sub=Gateways|Demons of Air and Darkness}}
+* {{n|DS9|sub=Mission Gamma|{{nd|Twilight}}}}
+* {{n|DS9|sub=Mission Gamma|This Gray Spirit}}
+* {{n|DS9|sub=Mission Gamma|Cathedral}}
+* {{n|DS9|sub=Mission Gamma|Lesser Evil}}
+* {{n|DS9|The Left Hand of Destiny, Book One}}
+* {{n|DS9|The Left Hand of Destiny, Book Two}}
+* {{n|DS9|{{nd|Unity}}}}
+* {{n2|DS9|sub=Worlds of Star Trek: Deep Space Nine|Bajor: Fragments and Omens}}
+* {{n2|DS9|sub=Worlds of DS9|sub2={{a|Worlds of Star Trek: Deep Space Nine, Volume Three|Volume Three}}|Ferenginar: Satisfaction is Not Guaranteed}}
+* {{n|DS9|Warpath}}
+* {{n|DS9|Fearful Symmetry}}
+* {{n|DS9|The Soul Key}}
+* {{n|DS9|Sacraments of Fire}}
+* {{n|DS9|Ascendance}}
+* {{n|DS9|The Missing}}
+* {{n|DS9|Force and Motion}}
+* {{n|DS9|The Long Mirage}}
+* {{n|DS9|The Star Ghost}}
+* {{n|DS9|Stowaways}}
+* {{ny|DS9|The Pet}}
+* {{ny|DS9|{{nd|Field Trip}}}}
+* {{ny|DS9|Gypsy World}}
+* {{ny|DS9|Highest Score}}
+* {{ny|DS9|Cardassian Imps}}
+* {{ny|DS9|Space Camp}}
+* {{n2|DS9|The Badlands, Part IV}}
+* {{ss|DS9|Barclay Program Nine}}
+* {{c|DS9|{{cd|Requiem}}}}
+* {{c|DS9|Requiem II}}
+* {{c|DS9|N-Vector}}
+* {{c|DS9|Lapse}}
+* {{c|DS9|The Looking Glass War}}
+* {{c|DS9|Star Trek: Ferengi}}
+* {{ss|DS9|Chiaroscuro}}
+* {{ss|DS9|The Orb of Opportunity}}
+* {{ss|DS9|Broken Oaths}}
+* {{ss|DS9|Foundlings}}
+* {{ss|DS9|... Loved I Not Honor More}}
+* {{ss|DS9|Three Sides to Every Story}}
+* {{ss|DS9|The Best Defense...}}
+* {{ss|DS9|Reservoir Ferengi}}
+* {{ss|DS9|Lust's Latinum Lost (and Found)}}
+* {{ss|DS9|Rules of Accusation}}
+* {{ss|DS9|The Dreamer and the Dream}}
+* {{ss|DS9|I, The Constable}}
+* {{g|DS9|Crossroads of Time}}
+* {{g|DS9|{{gd|Harbinger}}}}
+* {{g|DS9|{{gd|The Fallen}}}}
+* {{e|VOY|Caretaker}}
+* {{e|VOY|False Profits}}
+* {{e|VOY|Inside Man}}
+* {{e|ENT|Acquisition}}
+* {{e|PIC|Disengage}}
+* {{n|PIC|Rogue Elements}}
+* {{e|LDs|Envoys}}
+* {{e|LDs|Temporal Edict}}
+* {{e|LDs|Mugato, Gumato}}
+* {{e|LDs|An Embarrassment Of Dooplers}}
+* {{e|LDs|{{ed|Reflections}}}}
+* {{e|LDs|Hear All, Trust Nothing}}
+* {{e|LDs|The Stars at Night}}
+* {{n|TTN|Taking Wing}}
+* {{n|TTN|The Red King}}
+* {{n|TTN|Sword of Damocles}}
+* {{n|TTN|Fallen Gods}}
+* {{n|TTN|Fortune of War}}
+* {{n|ST|The Return}}
+* {{n|ST|{{nd|Preserver}}}}
+* {{n|ST|sub={{st|Typhon Pact}}|Plagues of Night}}
+* {{n|ST|sub={{st|Typhon Pact}}|Zero Sum Game}}
+* {{n|ST|sub={{st|Typhon Pact}}|Plagues of Night}}
+* {{n|ST|sub={{st|Typhon Pact}}|Plagues of Night}}
+* {{n|ST|sub={{st|Typhon Pact}}|Raise the Dawn}}
+* {{n|ST|sub={{st|The Fall}}|Revelation and Dust}}
+* {{n|ST|sub={{st|The Fall}}|A Ceremony of Losses}}
+* {{n|ST|sub={{st|The Fall}}|The Poisoned Chalice}}
+* {{n|ST|sub={{st|Coda}}|The Ashes of Tomorrow}}
+
+====References====
+* {{n|PIC|{{nd|Firewall}}}}
+<references/>
+
+===External link===
+* {{memoryalpha}}
+[[Category:Humanoid species]]
+[[Category:Races and cultures]]
+[[Category:Alpha Quadrant races and cultures]]

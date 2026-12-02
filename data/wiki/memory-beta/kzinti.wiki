@@ -1,0 +1,120 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "Kzinti", revision 949778. https://memory-beta.fandom.com/wiki/Kzinti?oldid=949778
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{species
+|type = pat
+| Species Name = Kzinti 
+| Image = chuft-Captain.jpg 
+| Planet = {{planet|Kzin}}
+| Affiliation = [[The Patriarchy]] 
+| Warp capable = Unknown date 
+| Classification = [[feline]] [[humanoid]] 
+| Environmental = [[Class M]] conditions 
+| Sexes = Male and Female 
+| Telepathy = In some members 
+| Distinctive Features = Cat-like features; bat-wing ears; naked tail  
+|}}
+The '''Kzinti''' are a [[felinoid]] race which fought a few minor [[war]]s with [[Earth]] in the late-[[21st century|21st]] or early-[[22nd century]]. Their political state is known as [[The Patriarchy]], a name which reflects the sexist culture of the species.
+
+==Physiology==
+[[file:kzinti.JPG|thumb|left|A Kzinti man in [[military]] [[uniform|garb]].]]
+The Kzinti are a large, carnivorous [[cat]]-like species. They typically feature orange/brown [[fur]] with prominent fangs and tufted ears.
+
+Some Kzinti possess [[telepathy|telepathic]] abilities allowing them to read other beings' minds. However, Kzinti telepaths are neurotic, and one can deter them from doing so by thinking about eating raw [[vegetable]]s, which disgusts them. ({{e|TAS|The Slaver Weapon}})
+
+An average Kzinti was 8.2 feet tall. One in eight Kzinti had potential [[psychokinesis|psychokinetic]] ability. Although 35% of such Kzinti were telepathic, 25% were empathic, 20% were [[telekinesis|telekinetic]], 10% were clairvoyant, 5% were precognitive, 3% could control minds, and 2% were capable of teleportation. ({{rpg|Heritage Models RPG|Adventure Gaming in the Final Frontier}})
+
+The Kzinti [[respiratory system]] did not react well to [[helium]]. In [[2278]], [[Miles O'Brien]] was familiar with that weakness, and flooded {{uSS|Defiant|NX-74205) (II}}'s [[corridor]]s with helium to compel a group of Kzinti scavengers to abort their raid on the ''Defiant''. ({{c|DFT|sub=The Stars of Home|{{a|The Stars of Home, Part 2|Part 2}}}})
+
+==Culture==
+The Kzinti culture is a violent one and highly prejudiced; they pay no respect to females or herbivores of any race, since Kzinti are sexist in the extreme - females of their species are not sentient and are regarded as 'dumb animals'. ({{e|TAS|The Slaver Weapon}})
+
+One Kzinti language is called the Hero's Tongue. ({{c|TOS|The Wristwatch Plantation}})
+
+Kzinti practice an annual coming-of-age ritual on [[Mimit]], located "just outside" former borders of Kzinti space, called a [[Ravager Hunt]]. Ravagers are large, violent, omnivorous, and hibernate for some periods. ({{c|TOS|The Wristwatch Plantation}})
+
+==Spacecraft==
+[[File:LA12-Kzinti-Giant-Killer.jpg|thumb|right|Giant Killer]]
+[[Hikaru Sulu]] said "Kzinti always had planet-based weapons that cause circuit failure in artificial gravity generators." By applying the miniaturization skills of enslaved [[Bebebebeque]] engineers, Kzinti were able to place such a weapon, called the [[Hamstringer]], on a warship in [[2274]] in violation of the [[Treaty of Sirius]]. The warship, ''[[Giant Killer]]'', was propelled with a first generation [[warp engine]] (maximum warp near 3.8), was heavily [[shields|shielded]] and armed with four [[laser]] banks and four [[particle beam]] [[cannon]]s.
+
+[[File:LA12-Hamstringer-engaged.jpg|thumb|right|Hamstringer affecting the Enterprise]]
+The [[unnamed Kzinti|Kzin Patriarch]] officially denied such a ship existed, and said that any found should be destroyed as [[pirate]]s. ''Giant Killer''{{'}}s crew included its [[cO|commander]], [[Fth-Captain]], its [[helmsman]], {{dis|Flyer|Giant Killer}}, a [[weapons officer]] named {{dis|Gunner|Kzinti}}, an [[engineering officer]] named [[Arm-of-the-Hamstringer]], and {{dis|Telepath|Giant Killer}}. Its crew were motivated to earn real names and land. ''Giant Killer'' was intended to be the first of many, but when defeated and ordered to surrender, its crew destroyed it. ({{c|TOS|The Wristwatch Plantation}})
+
+[[File:LA12-Kzinti-fighters.jpg|thumb|left|''Blood Gnat'' and other [[Mimit Defense Squadron]] ships.]]
+A [[Mimit Defense Squadron]] of at least seven [[fighter]]s operated in [[2274]] from [[Mimit]], a captured [[Bebebebeque]] colony converted into a secret Kzinti base. The flagship of these ships was ''[[Blood Gnat]]'', armed with particle cannons. The others, including one named ''[[Death Dagger]]'', were destroyed in combat. ''Blood Knat'' survived and escaped toward [[Free Trader]] [[space]], its crew [[exile]]d from Kzin. ({{c|TOS|The Wristwatch Plantation}})
+
+==History==
+The Kzinti had some capacity for [[space]] travel for some time. [[Chuft-Captain]] was one Kzinti commander who has encountered the Federation before (as per Kzinti naming conventions, his rank is contained within his given name). ({{e|TAS|The Slaver Weapon}}) It was thought the [[Caitian]]s of the planet [[Cait]] are descended from an ancient Kzinti [[colony]]. ({{r|ST|The Worlds of the Federation}}) They actually shared the same common roots, comparable to [[Vulcan]]s and [[Romulan]]s. ({{web|ST|StarTrek.com}})
+
+Not long after the planet [[Earth]] developed warp drive the Kzinti fought a series of minor wars with the planet. The conflicts came to an end with the [[Treaty of Sirius]] which disarmed the Kzinti and limited their space force to a collection of police vessels.
+
+:''Exactly when the [[Earth-Kzin Wars]] took place is unknown. [[Hikaru Sulu]] stated they took place 200 years prior to [[2270]], however this was presumably an approximation. The wars taking place nearer to the end of the [[21st century]], or even the early [[22nd century]] would be more likely as this would give Earth time to build a space force capable of fighting a war so soon after the devastation of [[World War III]] and the recent development of warp drive in [[2063]]. Although [[Stavos Keniclius 5]] had knowledge of the Kzin in {{e|TAS|The Infinite Vulcan}}, it isn't known if this was inherited from the [[Stavos Keniclius|original's]] [[memory]], or learned about through [[Spock 2]]'s.''
+
+In the [[23rd century]] Kzinti archaeologists discovered a pair of {{dis|Slaver|species}} [[stasis box]]es; they turned one over to [[Starfleet]] but kept the other in the hope of profiting from a valuable content typical of Slaver boxes. Unfortunately, the box was empty so instead the Kzin opted to use it to as bait to capture another box. They were successful in luring the [[shuttlecraft]] carrying the box to a landing site on [[Beta Lyrae]], and in the other box found a [[slaver weapon]]; after a period of experimentation the [[weapon]] [[self destruct]]ed, killing the Kzinti who possessed it. ({{e|TAS|The Slaver Weapon}})
+
+At some point in the [[23rd century]], the {{uSS|Hood|NCC-1703}} stopped a proposed invasion of Federation space by the Kzinti. ({{C|TOS|Who's Who in Star Trek 2}})
+
+[[Maria Kellog]] served as chief engineer of the {{uSS|Republic|NCC-1371}} as one of six Human crewmembers aboard that craft; the rest were [[Orion]]s, Kzinti, and [[Trisk]]. ({{N|TOS|Ishmael}})
+
+Sometime between [[2266]] and [[2268]], the [[bridge crew]] of the {{USS|Hood|NCC-1703}} were killed during a Kzinti attack. [[Communications officer]] [[Shiboline M'Ress]] deceived the Kzin long enough for the ''Hood'' to summon help. ({{n1|TAS|The Ambergris Element}})
+
+The Kzinti returned when Kirk and crew were investigating the fate of a [[Bebebebeque]] colony. ({{c|TOS|The Wristwatch Plantation}})
+
+[[file:kzinti scavengers on Defiant.jpg|thumb|Kzinti scavengers in the [[2370s]].]]
+
+Decimated during the [[Dominion War]] of the [[2370s]], the Kzin government found itself having to ally with the [[Klingon Empire]] and [[Federation]] to survive. In the aftermath of the [[war]], Kzinti were able to enroll in the [[Klingon Defense Force]] and [[Starfleet]]. Kzinti women, previously considered non-sentient, won a rights movement and began taking on roles in the military and government. ({{rpg|Adventures RPG|Lower Decks Campaign Guide}})
+
+At least one Kzinti served in [[Starfleet]] by [[2381]]. ({{e|LDs|Mugato, Gumato}})
+
+In [[2399]], the Kzinti were said to be "causing a little trouble" around [[Nepenthe]]. This was part of the reason that the home of [[William T. Riker]] and [[Deanna Troi]] was outfitted with shields and the ability to perform perimeter scans. ({{e|PIC|{{ed|Nepenthe}}}})
+
+==Notable Kzinti==
+* [[Arm-of-the-Hamstringer]]
+* [[Chuft-Captain]]
+* [[Flyer (Giant Killer)]]
+* [[Flyer (Traitor's Claw)]]
+* [[Fth-Captain]]
+* {{dis|Gunner|Kzinti}}
+* [[Srith]]
+* {{dis|Taylor|Kzinti}}
+* [[Telepath (Giant Killer)]]
+* [[Telepath (Traitor's Claw)]]
+* [[unnamed Kzinti]]
+
+{{Realworldsection}}
+==Background==
+[[File:Kzinti attack 2280.jpg|thumb|Kzinti artwork developed for "Star Trek: The Lions of the Night" and later printed in ''[[Star Trek Communicator]]''.]]
+The Kzinti were created by Larry Niven, making their first appearance in the short story "The Warriors," part of his ''Known Space'' series. When he wrote an episode for [[Star Trek: The Animated Series]] he based it on one of his Known Space stories, "The Soft Weapon," in the process putting the Kzinti into the ''Star Trek'' universe.
+
+The [[Los Angeles Times]] syndicated [[comic strip]] storyline of "[[The Wristwatch Plantation]]", by [[Sharman DiVono]] and Larry Niven, almost became a novelization. ("The Lost Ideas," essay in ''Playgrounds of the Mind,'' Larry Niven, 1991, Tor Books)
+
+Jimmy Diggs, a writer for ''[[Star Trek: Deep Space Nine]]'' and ''[[Star Trek: Voyager]]'', has on a number of occasions attempted to tell more stories of the Kzinti, first with a proposal for a feature-length animation "Star Trek: The Lions of the Night". Material developed for that project was later worked into an article for the ''[[Star Trek Communicator]]'' in which he put forth the idea that the Kzinti would make excellent ''Star Trek'' villains. His most recent attempt would have seen the Kzinti appear in a season five episode of ''[[Star Trek: Enterprise]]''. However, the series was cancelled before this came to fruition.
+
+:''The novelization of the [[Star Trek: The Animated Series]] episode [[The Time Trap]] names the Kzinti "Berikazin" instead. Other Alien species names, such as the [[Gorn]] ("Gorin"), [[Tellarite]] ("Tellarine") and [[Andorian]]s ("Edoan") names were altered as well for reasons unknown.''
+
+== Mirak and M'dok==
+
+Due to licensing problems, the Kzinti race was renamed to the '''[[Mirak]]''' in ''[[Starfleet Command II: Empires at War]]''. The novel [[The Captains' Honor]] introduces the '''[[M'dok]]''' with a very similar backstory and appearance.
+
+==Appendices==
+===Appearances===
+*{{e|TAS|The Slaver Weapon}}
+*{{n|TOS|Ishmael}}
+*{{c|TOS|The Wristwatch Plantation}}
+*{{c|DS9|Star Trek: Ferengi}}
+*{{e|LDs|An Embarrassment Of Dooplers}}
+*{{e|LDs|The Spy Humongous}}
+*{{e|LDs|First First Contact}}
+*{{e|LDs|The Stars at Night}}
+
+===External links===
+* {{memoryalpha}}
+* [https://www.startrek.com/database_article/kzinti Kzinti] article at {{web|ST|StarTrek.com}}.
+* [https://larryniven.fandom.com/wiki/Kzin Kzinti] article at Fandom's [https://larryniven.fandom.com/wiki/Larry_Niven_Wiki Larry Niven Wiki].
+* [https://aliens.fandom.com/wiki/Kzin Kzinti] article at Fandom's [https://aliens.fandom.com/wiki/Alien_Species_Wiki Alien Species Wiki].
+
+[[Category:Humanoid species]]
+[[Category:Races and cultures]]
+[[Category:Alpha and Beta Quadrant races and cultures]]
+[[category:felinoid races and cultures]]
+[[Category:Kzinti| ]]

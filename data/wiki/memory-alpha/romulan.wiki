@@ -1,0 +1,471 @@
+<!-- Memory Alpha (memory-alpha.fandom.com), page "Romulan", revision 3522815. https://memory-alpha.fandom.com/wiki/Romulan?oldid=3522815
+     Licence: CC BY-NC 4.0 (attribution, non-commercial, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{multiple}}
+{{sidebar species
+| image     = Romulan Senate.jpg
+| image2      = Valdore (Admiral).jpg
+| caption2   = [[Valdore]], a Romulan male in [[2154]]
+| type      = [[Humanoid]]
+| language = [[Romulan language]]
+| planet    = [[Romulus]], [[Romulus system]]
+| quadrant  = [[Beta Quadrant]]
+| image3     = Tal'aura.jpg
+| caption3  = Senator Tal'aura in 2379
+}}
+
+{{aquote|The Romulans are very [[morality|moral]], Captain. They have an absolute certainty about what is right and what is wrong, who is a [[friend]] and who is an [[enemy]], a strict [[moral compass]] which provides them with a clarity of purpose.|[[DeSeve]]|2369|Face Of The Enemy}}
+{{aquote|Romulans. They're so predictably treacherous!|[[Weyoun 5|Weyoun]]|2375|Image in the Sand}}
+The '''Romulans''' were a [[humanoid]] race from the [[planet]] [[Romulus]]. The Romulans were biological cousins of [[Vulcan]]s, descended from those who rejected [[Surak]]'s reforms during the [[Time of Awakening]]. By the [[24th century]], the [[Romulan Star Empire]] was one of the [[major power]]s in [[Milky Way Galaxy|the galaxy]]. Following the [[2387]] [[supernova]] of Romulus' [[Romulus (star)|star]], the Star Empire collapsed due to the loss of its [[capital planet]] and the [[Romulan Free State]] became the official government. Eventually, the Romulans [[Vulcan reunification|reunified]] with the Vulcans and settled on the planet Vulcan, which was renamed [[Ni'Var]].
+
+== History ==
+:''See main article: [[Romulan history]]''
+
+=== Origins ===
+[[Spock]] once theorized that the Vulcans might be descendants of the [[Arretan]]s. ({{TOS|Return to Tomorrow}}) In [[2369]], evidence was discovered that several species including the Romulans, and therefore also the [[Vulcan]]s, trace back to [[DNA]] seeded on many planets by [[ancient humanoid]]s [[4.5 billion years ago|billions of years ago]]. ({{TNG|The Chase}})
+
+{{bginfo|[[T'Pol]] stated that Vulcans evolved on {{dis|Vulcan|planet}} in {{ENT|The Forge}}. However, this was roughly a century before "Return to Tomorrow" took place and T'Pol probably just cited the scientific theory of her time. If Sargon's people resulted from DNA seeded by the ancient humanoids themselves, both "Return to Tomorrow" and "The Chase" are in fact compatible.}}
+
+By the [[2399|late 24th century]], some Romulans believed that the story of [[Ganmadan]] predated the arrival of the ancestors of the Romulans and Vulcans on Vulcan. ({{PIC|Et in Arcadia Ego, Part 2}})
+
+[[File:Romulus2379.jpg|thumb|Romulus]]
+When Surak's reforms of embracing [[logic]]al principles and rejecting [[emotion]] spread rapidly across Vulcan in the [[4th century]], a minority rejected Surak's ideals. They were described as "''those who march beneath the Raptor's wings''", a symbol later to be used in the Romulan Star Empire, and eventually departed Vulcan after losing a [[atomic weapon|nuclear war]] called the [[Time of Awakening]]. At some point, they settled on twin planets that became known as [[Romulus]] and [[Remus]], thereby laying the foundation of the Romulan Star Empire. ({{ENT|Kir'Shara}}; {{TNG|Gambit, Part I|Gambit, Part II}}; {{film|10}})
+
+=== Relationship with Humans and the Federation ===
+Romulans were aware of Humanity for some time before [[Earth]] knew of them. Infiltrating the highest levels of the [[Vulcan High Command]], the Romulans were impressed and seemingly confused by Humans. {{EnterpriseNX}} inadvertently encountered a Romulan [[minefield]] at one point, officially the first time Humanity became aware of the Romulans. Even after fighting the [[Earth-Romulan War]], it wasn't until the [[23rd century]] that Humans actually made visual contact with Romulans. ({{ENT|Minefield}}; {{TOS|Balance of Terror}})
+
+After the [[Treaty of Algeron]] went into effect, the Romulans retreated into political and social isolation from the Federation. In late [[2364]], an unprovoked attack on a Romulan [[outpost]] near the Federation [[Romulan Neutral Zone|Neutral Zone]] occurred. The Romulans initially suspected the [[Federation]] had executed the attack but it was later learned that the [[Borg]] may have been responsible. This event marked the end of Romulan political isolationism with the Federation. ({{TNG|The Neutral Zone}})
+
+=== Relationships with other species ===
+In keeping with their [[xenophobic]] attitudes, the Romulans tend to conquer species rather than form alliances with them, and individual Romulans tend to treat other species with varying degrees of disdain.
+
+Unbeknownst to the Federation, the Romulans were highly militant in the early [[23rd century]]. As of [[2266]], [[Romulan 23rd commander 001|one Romulan commander]] was war-weary after fighting "a hundred campaigns", including the [[Reman Campaign]]. ({{TOS|Balance of Terror}}; {{SNW|A Quality of Mercy}})
+
+That did not prevent them from employing [[diplomacy]] when it suited their purposes. Soon after their emergence from a century of isolation from the Federation in the mid [[2260s]], they had established at least two embassies with the Federation. One such embassy was a three-way endeavor on the planet [[Nimbus III]], along with the [[Klingon Empire]], and the other was on [[Earth]] itself. ({{film|5}}; {{film|6}})
+[[File:Federation Alliance fleet departs DS9.jpg|thumb|left|The Romulans allied with the Federation and the Klingons against the Dominion]]
+Klingons and Romulans once shared an [[Romulan-Klingon Alliance|alliance]] for a number of years, beginning in the [[2260s]]. But over the years, a number of unfortunate incidents, including the [[Khitomer Massacre]], led the Klingons to develop a deep-seated hatred for the Romulans, and the Romulans were arguably the species that Klingon society in general despised most of all. ({{TOS|The Enterprise Incident}}; {{TNG|The Neutral Zone}})
+
+A [[Cardassian]] [[embassy]] existed on Romulus for a time, and [[Elim Garak]] was "employed" there as a "[[gardener]]," suggesting that the two species maintained an active diplomatic relationship. ({{DS9|Broken Link}}) In [[2371]], Romulan and Cardassian agents in the [[Tal Shiar]] and the [[Obsidian Order]] cooperated in an attempted attack on the [[Dominion]]. ({{DS9|Improbable Cause|The Die is Cast}}) The Romulans had cut ties with the Cardassians by the time they entered into the [[Dominion War]], but precisely when their relationship ended prior to this was unclear.
+
+One common saying among the Romulans was, "''Never turn your back on a [[Breen]].''" While this statement could be taken as partially humorous and not in itself indicative of hostilities between the two species, the Breen [[Thot]]'s apparent condition that the Breen be given Romulus in exchange for their help in the Dominion War suggested there was some degree of unfriendly history between the two. ({{DS9|By Inferno's Light|Strange Bedfellows}})
+
+The species that Romulans seem to dislike most, however, were Vulcans, and this feud goes back many centuries. The two powers once fought in a war that lasted a hundred years which was ignited due to a misunderstanding created by one of [[Quinn|Q]]'s [[suicide|self-destructive stunts]]. ({{VOY|Death Wish}})
+
+The two species remained distrustful of one another for an incredibly long time, but some Romulans grew tired of this, and a grassroots movement for [[Unification#Vulcan-Romulan reunification|reunification of the two species]] was active for a time on Romulus. It was generally assumed that after the split, Romulans and Vulcans were unaware of their common ancestry until the [[23rd century]]. ({{ENT|Kir'Shara}}; {{TOS|Balance of Terror}})
+{{bginfo|The exact date, or even time frame, of the Vulcan/Romulan split is unclear, though it certainly happened some time after Surak's teachings were introduced, which, on the Earth calendar, would be approximately the 4th century of Earth's Common Era.}}
+
+=== Catastrophe and betrayal ===
+[[File:Romulus Destroyed in 2387.jpg|thumb|The destruction of Romulus]]
+In [[2387]], the star {{dis|Romulus|star}} went [[supernova]]. [[Ambassador]] [[Spock]] attempted to prevent the supernova from striking the planet using [[red matter]], but he was unsuccessful and Romulus was destroyed. A [[mining vessel]], the ''[[Narada]]'', survived and was captained by [[Nero]], who exploited the [[black hole]]'s creation of a [[time warp]] into the past to attack Spock's home planet of Vulcan in revenge and planned to destroy all planets of the Federation so that Romulus could be "free" and possibly conquer everywhere else. The first part of Nero's plan was mostly successful as Vulcan and most of the Vulcan species was destroyed. However, the ''Narada'' and its crew were destroyed in the [[Battle of Earth]] by the crew of the ''Enterprise'' led by the {{NIR|James T. Kirk}} of the {{NIR}}. ({{film|11}})
+
+Just prior to the destruction of Romulus, the Romulans reached out to the Federation, which accepted their request for help. [[Admiral]] [[Jean-Luc Picard]] would lead a fleet of rescue ships to Romulus in an attempt to evacuate as many Romulans as possible but the rescue ships were attacked and destroyed by, [[Zhat Vash|what appeared to be at the time]], a group of malfunctioning, rogue [[Synthetic|synthetic life forms]] during their [[attack on Mars]]. This action led [[Starfleet]] to withdraw the rescue mission, thus betraying the Romulans in their hour of need. Not wanting to be a spectator in what he viewed as a dereliction of duty and criminal action by Starfleet, Picard gave Starfleet a choice of either accepting his revised plan for the mission, or his resignation, in which [[Starfleet Command]] chose the latter. In disgust, he retreated to his [[Château Picard|vineyard]] on [[Earth]]. ({{PIC|Remembrance|The End is the Beginning}})
+
+After the destruction of Romulus, some of the surviving Romulans were politically organized as the [[Romulan Free State]]. ({{PIC|Maps and Legends}})
+
+The Zhat Vash were later exposed as the true culprits of the attack on Mars, ending the [[ban on synthetics]]. Federation and Romulan forces had a brief standoff over the planet [[Coppelius]], but the Romulans backed down when [[Soji Asha]] was proven not to be the Destroyer as the Zhat Vash feared. ({{PIC|Et in Arcadia Ego, Part 2}})
+
+Following this, tensions between the two powers abated again with [[Elnor]] being welcomed as the first fully-blooded Romulan Starfleet [[cadet]]. ({{PIC|The Star Gazer}})
+
+=== Reunification ===
+Centuries after Spock's death, the Romulans reunified with the Vulcans and returned to their former home of Vulcan, which was renamed [[Ni'Var]]. In the early days, the [[Qowat Milat]] were crucial in establishing trust between the two peoples, though their reconciliation remained difficult. After [[the Burn]] in the [[31st century]], the Romulans advocated for remaining in the Federation, though they were overruled. ({{DIS|Unification III}})
+
+After Ni'Var rejoined the Federation, Romulans joined Starfleet in various roles. One was a member of [[Commander]] [[Nhan]]'s team from [[Federation Security]]. ({{DIS|Erigah}}) Others, such as [[Dzolo]] have also joined the [[War College]], which prior to re-establishment of Starfleet Academy was responsible for the officer training
+
+== Mirror universe ==
+In the [[mirror universe]], the Romulans appeared to be uninvolved in the conflict between the [[Terran Rebellion]] and the [[Klingon-Cardassian Alliance]].
+
+[[Benjamin Sisko]], posing as {{mu|Benjamin Sisko|his mirror universe counterpart}}, indicated to {{mu|Jennifer Sisko}} that he was going to visit the Romulans to see if he could get their support. This was, in reality, a ruse to explain his return to [[Deep Space 9]]. ({{DS9|Through the Looking Glass}})
+
+{{bginfo|In the first draft script of "Through the Looking Glass", [[Intendant]] {{mu|Kira Nerys|Kira}}, in her office on {{mu|Terok Nor}}, threatened a pair of Klingon soldiers with permanent reassignment to "the Romulan front," if they ever again failed to demonstrate "the proper respect" to a [[Bajoran]] [[vedek]].}}
+
+== Physiology ==
+[[File:Romulan commander and Centurian.jpg|thumb|Romulans in [[2266]]]]
+Due to their shared ancestry, Vulcans and Romulans possessed very similar [[physiology]]. ({{DS9|Image in the Sand}}) In addition, much like being an offshoot from their Vulcan [[cousin]]s themselves, a race known as the [[Debrune]] were an ancient offshoot of the Romulans. ({{TNG|Unification I|Gambit, Part I}})
+
+Romulans had pointed [[ear]]s, eyebrows that were arched and up-swept, varied skin color, and [[copper]]-based [[blood]] that appeared green when [[oxygen]]ated in the arteries, or copper or rust-colored when deoxygenated in the veins. ({{film|7}}; {{PIC|Absolute Candor}})
+
+Some Romulans had two brow [[cranial ridge|ridges]] above the bridge of their nose, forming a V-shape on the forehead, while other Romulans lacked these ridges, making them outwardly indistinguishable from Vulcans. Ridges were a trait associated with [[Northerner]]s. ({{PIC|The End is the Beginning}})
+{{bginfo|For more information on the history of the Romulan forehead, see [[northerner]].}}
+
+The Romulan heart was gray in color. According to Garak, this fact was "''altogether appropriate for such an unimaginative race.''" ({{DS9|Inter Arma Enim Silent Leges}})
+
+Despite their common ancestry, there were also many subtle internal physiological differences between Vulcans and Romulans. Their life signs registered distinctly enough on the scanners of the {{USS|Enterprise|NCC-1701}} in [[2268]] that officer [[Pavel Chekov]] was able to distinguish his crewmate [[Spock]] from the crew complement of a Romulan starship, though he did note the difficulty of the task. ({{TOS|The Enterprise Incident}})
+
+The physical differences between Romulans and Vulcans were evidenced in Dr. [[Beverly Crusher]]'s failed attempt to treat a Romulan, [[Patahk]], who had suffered advanced synaptic breakdown, with the methods used to treat Vulcans. Describing that, between the two, there were "''subtle differences... too many of them.''" In fact, it was later determined that the genetic similarities between Romulans and Klingons allowed for the two species to have a compatible [[ribosome]] match to effect treatment. ({{TNG|The Enemy}})
+
+The [[Terothka virus]] was a [[disease]] unique to Romulan physiology. Romulans were also susceptible to [[Tuvan Syndrome]]. ({{VOY|Message in a Bottle}}; {{DS9|Inter Arma Enim Silent Leges}})
+
+<gallery>
+File:Oh, Romulan Uniform.jpg|[[Oh]]:<br>Romulan-Vulcan hybrid
+File:Sela.jpg|[[Sela]]:<br>Romulan (father)<br>Human (mother)
+File:Simon Tarses.jpg|[[Simon Tarses]]:<br>Human with Romulan (paternal grandfather)
+File:Ba'el.jpg|[[Ba'el]]:<br>Romulan (father)<br>Klingon (mother)
+</gallery>
+
+Romulans were known to be inter-fertile with [[Human]]s, [[Klingon]]s, and [[Vulcan]]s. ({{TNG|The Drumhead|Redemption II|Birthright, Part II}}; {{PIC|Et in Arcadia Ego, Part 1}}, et al.)
+{{bginfo|A reference to [[Saavik]] being half-Romulan and half-Vulcan was cut from the final edit of {{film|2}}. It was, however, mentioned in the {{novel}}ization of ''{{dis|Star Trek III: The Search for Spock|novel}}''.|[[T'Pol]] was also to have been revealed to be half-Romulan if [[ENT]] had gotten a fifth season. (Information provided by [[Michael Sussman]])}}
+
+Romulans lacked the rigorous mental disciplines developed by the followers of Surak. ({{TOS|The Enterprise Incident}})
+
+{{bginfo|According to a [[deleted scene]] in {{film|5}}, [[General]] [[Korrd]] indicated in a conversation with [[Caithlin Dar]], as translated through [[St. John Talbot]], that "''the only thing he'd like to open is your blouse. He's heard Romulan women are different.''"}}
+
+== Society ==
+{{aquote|Paranoia is a way of life for you, isn't it?|[[The Doctor]]''' to [[Rekar]]'''<nowiki />|2374|Message in a Bottle}}
+In Romulan society, military/political rank influences social standing. Because Romulans were members of a militaristic civilization, who considered defending the Romulan Empire and their own personal honor of foremost importance, military service and its accompanying rank were decisive factors in determining social eminence. ({{TOS|Balance of Terror}}) However, while the military played an important role in Romulan society, it was the Romulan Senate that controlled the government. ({{film|10}})
+[[File:Shinzon as Praetor.jpg|thumb|Human clone Shinzon, who briefly became Praetor in 2379 after a ''coup d'etat'', on his throne]]
+At one point in history, Romulus was a sovereign nation ruled by an [[Romulan unk empress 001|Empress]], as indicated by [[Q]]. ({{VOY|The Q and the Grey}}) By the 23rd century, the highest position of {{dis|power|social and political}} was held by the [[Praetor]], who presided over the [[Romulan Senate]]. ({{TOS|Balance of Terror}}; {{film|10}}) The Praetor headed the [[Romulan Continuing Committee|Continuing Committee]], which was composed of the Empire's most elite individuals, who made decisions of the utmost importance. ({{DS9|Inter Arma Enim Silent Leges}})
+
+By the [[24th century]], the government of Romulus was dependent upon the [[Tal Shiar]], the Romulan secret police, to maintain order and stability among both civilians and the military. The Tal Shiar was known for its brutal tactics, which included routine kidnapping, torture, and assassination. Many Romulans feared even expressing dissenting opinions in order to not bring the attention of the Tal Shiar. There were also indications that tension existed between the military and the Tal Shiar. ({{TNG|Face Of The Enemy}})
+[[File:Ayel.jpg|thumb|left|Ayel, a Romulan miner]]
+Romulan society was based upon a highly structured caste system. Unlike most of the highly evolved species in the [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s, Romulans still practiced [[slavery]], in this case of the [[Reman]]s, which they used for slave labor and as shock troops. ({{film|10}})
+
+Romulans tended to be highly [[Xenophobia|xenophobic]], engaging in extended periods of [[isolation]]ism, and could be perceived as outright racist to other species, believing themselves to be superior. At least some Romulans believed that, one day, the Romulan Empire would rule the entire galaxy and that Humans would be extinct. ({{TNG|The Neutral Zone|Data's Day|The Enemy}}) According to [[Miles O'Brien]], there was no piece of [[technology]] in existence that the Romulans didn't claim they invented before everyone else. ({{DS9|Explorers}}) According to [[Worf]], Romulans tried to claim as territory all that was in their field of vision. ({{TNG|Tin Man}})
+
+Both males and females could command warships, obtain high political positions, and could be members of the Tal Shiar. ({{TOS|The Enterprise Incident}}; {{TNG|Contagion|Face Of The Enemy}}; {{DS9|Image in the Sand}})
+
+After the destruction of Romulus, some of the surviving Romulans were politically organized as the [[Romulan Free State]]. ({{PIC|Maps and Legends}}){{bginfo|Showrunner [[Michael Chabon]] stated that the Free State was just one of several competing successor states. ''{{instagram|stories/highlights/18134558401031871/}}'' However, no other Romulan nations have been mentioned on-screen.}}
+
+=== See also ===
+* [[Romulan language]]
+
+== Culture ==
+[[File:Street in the Krocton Segment.png|thumb|A street in the [[Krocton Segment]] on Romulus]]
+{{aquote|Here in the Federation, you refer to the Tal Shiar as the Romulan secret police. But it's a bit redundant. You could put the word "secret" in front of almost any aspect of Romulan culture.|[[Laris]]|2399|Remembrance}}
+
+The Romulans lacked the rigorous mental disciplines developed by the followers of Surak. Like the Vulcans, the Romulans gave up unrestrained violence as a way of life. However, in the case of the Romulans, this was replaced with a controlled deviousness: as a species, the Romulans were generally thought of as duplicitous, a reputation reinforced by the actions of their government over time. ({{TNG|The Neutral Zone}})
+
+The Romulans saw and valued themselves as a passionate people. They dealt with loss differently from Humans: they loved deeply, and if it ended they honored that love by loving again, more deeply still. ({{TNG|Unification I}}; {{PIC|The Star Gazer}})
+
+During the [[23rd century]], Romulans practiced the [[death penalty]] on criminals by means both painful and unpleasant. Prior to the presenting of the charges, the Romulans allowed the accused a [[Right of Statement]]. ({{TOS|The Enterprise Incident}})
+
+Reluctance to rely on overt hostility generally led the Romulans to play a waiting game with their opponents, attempting to manipulate an adversary into breaking &ndash; or appearing to break &ndash; an agreement so as to give them a solid justification for striking. ({{TNG|The Defector|The Pegasus}})
+
+They were also well-known for fearing disgrace over death. ({{TAS|The Practical Joker}}) With this frame of mind, Romulan parents disposed of any newborn carrying birth defects, as the alternative would mean a waste of resources. ({{TNG|The Enemy}})
+
+Romulan custom was to promise males and females to each other from birth. ({{PIC|The Star Gazer}})
+
+The totalitarian nature of Romulan society, in which dissent was often a crime and Romulan security officers masqueraded as citizens, led many Romulans to be extremely paranoid. ({{TNG|Unification I}})
+
+[[Artificial life]] was completely absent from Romulan culture. They didn't employ [[android]]s or [[artificial intelligence]]. According to [[Laris]], they did not study [[cybernetics]]. Nevertheless, in [[2366]] "[[Alidar Jarok|Setal]]" claimed to know "''a host of Romulan cyberneticists''" who wanted to study [[Data]] (although considering his other lies, this testimony may not be reliable). In the late [[24th century]] Romulans operated the [[Borg Artifact Research Institute]] to study the cybernetic [[Borg]]. ({{TNG|The Defector}}; {{PIC|Maps and Legends}})
+
+Romulans had three [[name]]s: one for outsiders, one for [[family]], and a [[true name]] for the one they gave their [[heart]]s to. ({{PIC|The Impossible Box}})
+
+Traditional Romulan [[house|homes]] had a false front door and their true entrance was located in the back. ({{PIC|The End is the Beginning}})
+
+A common [[Romulan language|Romulan]] saying was "''jolan tru''", which was used for both "hello" and "goodbye". ({{ENT|United}}; {{TNG|Unification I|Unification II}}; {{PIC|Absolute Candor}})
+
+Another saying was: "''Sab khut hafeth, frazhannempal was qailefeth''" ("Seize today, for we know nothing of tomorrow"). ({{PIC|The Star Gazer}})
+
+[[File:Zhal Makh.jpg|thumb|The path of ''Zhal Makh'' meditation is outlined on the floor]]
+The ''[[Zhal Makh]]'' was a traditional form of [[meditation]] practiced by the Romulans and considered [[taboo]] to non-Romulans. ({{PIC|The Impossible Box}})
+
+In the 24th century, a dissident movement began to gain momentum, based on the desire to learn about Vulcan and their ideals. The movement's ultimate goal was the [[Vulcan reunification|reunification of Romulus and Vulcan]]. Ambassador [[Spock]] was deeply involved in this movement. ({{TNG|Unification I|Face Of The Enemy}})
+
+[[Miles O'Brien]] once played a game of [[tongo]] with a Romulan mercenary ({{DS9|Change of Heart}}). In cases of anonymity, they were known for commonly using hired [[assassin]]s, such as the [[Flaxian]]s, to conduct their off-world "justice" ({{DS9|Improbable Cause}}).
+
+The deviousness, xenophobia, and practiced duplicity were notably rejected by the [[Qowat Milat]], an order of [[warrior]] [[nun]]s that were ideologically (and sometimes martially) opposed to the Tal Shiar and the [[Zhat Vash]]. They instead practiced the [[Way of Absolute Candor]], i.e. the total communication of emotion without filter between thought and word. They were also open to non-Romulan women being inducted into their ranks. ({{PIC|Absolute Candor}}; {{DIS|Unification III}})
+
+{{bginfo|In the {{film|11}} prequel comic ''[[Star Trek: Countdown]]'', it was explained that it was Romulan tradition that when a loved one died, those who suffered a loss would paint their grief upon their skin. In time, the paint would fade and with it, the period of mourning. [[Nero]] and his crew, however, burned their [[tattoo]]s deep so that they would never fade.}}
+
+=== Foods and beverages ===
+* [[Kali-fal]]
+* [[Jumbo Romulan mollusk]]
+* [[Osol twist]]
+* [[Romulan ale]]
+* [[Romulan whiskey]]
+* [[Viinerine]]
+
+== People ==
+* [[:Category:Romulans|List of named Romulans]]
+* [[Unnamed Romulans|List of unnamed Romulans]]
+
+== Technology ==
+* See main article: [[Romulan technology]]
+
+== Appendices ==
+=== Appearances ===
+<div class="appear">
+* {{ENT}}
+** {{e|Minefield}} (voice only) (Season 2)
+** {{e|Kir'Shara}} (Season 4)
+** {{e|Babel One}}
+** {{e|United}}
+** {{e|The Aenar}}
+* {{TOS}}
+** {{e|Balance of Terror}} (Season 1)
+** {{e|The Deadly Years}} (mentioned only) (Season 2)
+** {{e|The Enterprise Incident}} (Season 3)
+* {{TAS}}
+** {{e|The Survivor}} (Season 1)
+** {{e|The Time Trap}}
+** {{e|The Practical Joker}} (Season 2)
+* [[Star Trek films|TOS films]]:
+** {{film|5}}
+** {{film|6}}
+** {{film|11}}
+* {{TNG}}
+** {{e|The Neutral Zone}} (Season 1)
+** {{e|Contagion}} (Season 2)
+** {{e|The Enemy}} (Season 3)
+** {{e|The Defector}}
+** {{e|Tin Man}}
+** {{e|Future Imperfect}} ([[hologram]] only) (Season 4)
+** {{e|Data's Day}}
+** {{e|The Drumhead}}
+** {{e|The Mind's Eye}}
+** {{e|Redemption}}
+** {{e|Redemption II}} (Season 5)
+** {{e|Unification I}}
+** {{e|Unification II}}
+** {{e|The Next Phase}}
+** {{e|Face Of The Enemy}} (Season 6)
+** {{e|Birthright, Part I}}
+** {{e|Birthright, Part II}}
+** {{e|The Chase}}
+** {{e|Timescape}}
+** {{e|The Pegasus}} (Season 7)
+** {{e|All Good Things...}}
+* [[Star Trek films|TNG films]]:
+** {{film|7}} (corpse only)
+** {{film|10}}
+* {{DS9}}
+** {{e|The Search, Part I}} (Season 3)
+** {{e|The Search, Part II}}
+** {{e|Visionary}}
+** {{e|Improbable Cause}}
+** {{e|The Die is Cast}}
+** {{e|Homefront}} (Season 4)
+** {{e|In Purgatory's Shadow}} (Season 5)
+** {{e|By Inferno's Light}}
+** {{e|In the Pale Moonlight}} (Season 6)
+** {{e|Tears of the Prophets}}
+** {{e|Image in the Sand}} (Season 7)
+** {{e|Shadows and Symbols}}
+** {{e|Inter Arma Enim Silent Leges}}
+** {{e|When It Rains...}}
+** {{e|The Dogs of War}}
+** {{e|What You Leave Behind}}
+* {{VOY}}
+** {{e|Eye of the Needle}} (Season 1)
+** {{e|Unity}} (Season 3)
+** {{e|Message in a Bottle}} (Season 4)
+** {{e|Infinite Regress}} (flashback [[nightmare]]) (Season 5)
+** {{e|Flesh and Blood}} (hologram only) (Season 7)
+** {{e|Q2}} (hologram only)
+* {{PIC}}
+** {{e|Remembrance}} (Season 1)
+** {{e|Maps and Legends}}
+** {{e|The End is the Beginning}}
+** {{e|Absolute Candor}}
+** {{e|Stardust City Rag}}
+** {{e|The Impossible Box}}
+** {{e|Nepenthe}}
+** {{e|Broken Pieces}}
+** {{e|Et in Arcadia Ego, Part 1}}
+** {{e|Et in Arcadia Ego, Part 2}}
+** {{e|The Star Gazer}} (Season 2)
+** {{e|Penance}}
+** {{e|Assimilation}}
+** {{e|Watcher}}
+** {{e|Fly Me to the Moon}}
+** {{e|Two of One}}
+** {{e|Monsters}}
+** {{e|Mercy}}
+** {{e|Hide and Seek}}
+** {{e|Farewell}}
+** {{e|The Next Generation}} (Season 3)
+** {{e|Imposters}} (photo only)
+* {{LD}}
+** {{e|Veritas}} (Season 1)
+** {{e|Crisis Point 2: Paradoxus}} (hologram only) (Season 3)
+** {{e|I Have No Bones Yet I Must Flee}} (Season 4)
+** {{e|Empathological Fallacies}}
+** {{e|The Inner Fight}}
+** {{e|Old Friends, New Planets}}
+* {{DIS}}
+** {{e|Unification III}} (Season 3)
+** {{e|All Is Possible}} (Season 4)
+** {{e|The Galactic Barrier}}
+* {{SNW}}
+** {{e|A Quality of Mercy}} (Season 1)
+** {{e|Tomorrow and Tomorrow and Tomorrow}} (Season 2)
+* {{PRO}}
+** {{e|Crossroads}} (Season 1)
+** {{e|Masquerade}}
+* {{SA}}
+** {{e|Beta Test}}
+** {{e|Vitus Reflux}}
+** {{e|Series Acclimation Mil}}
+</div>
+
+=== Background information ===
+==== First television appearances ====
+The Romulans were conceived by freelance writer [[Paul Schneider]] and introduced in the [[TOS Season 1]] episode {{e|Balance of Terror}}. Despite Schneider alone being given on-screen credit for the writing of that particular episode, citation for the creator of the Romulans became somewhat muddied as the years went by. In an article from {{STTM|2|11}} (p. 20), {{s|TOS}} writing staffer [[John D.F. Black]] wrote, "''It's been stated so often that the Romulans were created by producer [[Gene Coon]] that I find it difficult to keep from walking lockstep with the legend, nodding along with it, in spite of my having been there while the Romulans emerged from the imagination of Paul Schneider.''" Another person who was there at the time was [[D.C. Fontana]], who was present when Schneider pitched the episode to [[Gene Roddenberry]]. Regarding Schneider's work on the Romulans, Fontana later said, "''He defined it; he very much laid out who the Romulans were. Paul doesn't get enough credit for it.''" ({{e|Balance of Terror}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]]) (Note that Gene Coon was not yet a member of the ''Star Trek'' creative staff when "Balance of Terror" was written and produced. Coon joined Norway Corporation (Roddenberry's production company) roughly a month later, starting with {{e|Miri}}.)
+
+Paul Schneider modeled the Romulans on the ancient [[Roman]]s, naming the species' homeworlds after the mythical founders of Rome, [[Romulus and Remus]]. "''It was a matter of developing a good Romanesque set of admirable antagonists that were worthy of [[James T. Kirk|Kirk]],''" Schneider related. "''I came up with the concept of the Romulans which was an extension of the Roman civilization to the point of space travel, and it turned out quite well.''" (''[[Captains' Logs: The Unauthorized Complete Trek Voyages]]'', p. 34) D.C. Fontana reckoned that Schneider basing the aliens on the pre-existing Roman civilization was the cause for the writer receiving insufficient credit for creating the Romulans. ({{e|Balance of Terror}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]]) Gene Roddenberry, interested in ancient Rome himself, approved of the initial depiction of the Romulan species. "''He loved Paul's having endowed the enemy-Romulans with the militaristic character of the ancient Romans,''" wrote John D.F. Black and [[Mary Black]]. ({{STTM|2|11|19}}) Roddenberry's original concept of the Romulans, however, was that they represented 1960s' Chinese Communists. (''{{dis|Star Trek Nemesis|novel}}'' hardback ed., p. xx)
+
+The script for "Balance of Terror" originally implied, by describing the Romulan Bird-of-Prey as an ''Enterprise'' saucer section attached to a pair of warp nacelles, that the Romulans had somehow stolen starship components from the Federation. ({{e|Balance of Terror}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]]) When first introduced in the revised final draft script of "Balance of Terror", the Romulans were described "''with ears pointed as Spock's ears are pointed... much like Spock, the Romulans.''" A description of them from further in the script stated, "''They are Spock-like men, dressed in military tunics with strange emblems. Like Spock, their almond-colored faces are coldly impassive.''" The next paragraph in the teleplay referred to "the striking resemblance they have in common with Mister Spock &ndash; Vulcanite ears!"
+
+In common with Gene Roddenberry, the Blacks and D.C. Fontana also appreciated Paul Schneider's invention of the Romulans, the Blacks describing them as, "''Villains strong enough and clever enough that the audience would be compelled to believe they were capable of the first move that would lead to the destruction of the Federation.''" ({{STTM|2|11|20}}) Fontana enthused, "''They were a wonderful, wonderful enemy [...] to have, because we could talk about them, people had seen them once, and we didn't know a lot about them. They were wonderfully mysterious. They've always been my favorites, actually &ndash; right up there, next to the Vulcans [...] Paul did a very good job of, you know, creating this race, ultimately, in the script.''" Fontana also cited the Romulans' exoticism, their pointed ears and relation to Vulcans as one element of why she liked the Romulans. ({{e|Balance of Terror}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]])
+
+Lots of experience with Vulcan ear and eyebrow prosthetics, as worn by [[Leonard Nimoy]] in the role of Spock, stood makeup artist [[Fred Phillips]] in good stead for dealing with the Romulans in ''Star Trek: The Original Series''. (''[[Star Trek: The Original Series Sketchbook]]'', p. 185) However, the makeup was too impractical for the Romulans to be brought back on a regular basis, with the pointed ears especially bringing about several problems. The cost of manufacturing the ears, which were made from latex, was too enormous for multiple actors in any episode and the manpower required to create the ears and apply them for each individual actor would have gone over the budget. The need for costly actor-specific ears was negated via reusable helmets that were worn by the background Romulans. (''[[Star Trek: Aliens & Artifacts]]'', pp. 41 & 42) "''It took a long time for the ears to be put on [...] And you have a large number of extras coming in, that have to have these ears put on. It's very expensive, it's time,''" commented [[Denise Okuda]]. "''And so they came up with this ingenious idea of putting helmets on, so you could hide the fact that these actors did not have pointed ears on.''" ({{e|Balance of Terror}} [[Starfleet Access]], [[TOS Season 1 Blu-ray]]) The Romulan ears were manufactured by [[Wah Chang]], as were the group's helmets. For both, he charged [[Desilu Productions]] US$748.80. (This would be more than US$7,000 in 2020s money.) Chang invoiced Desilu for this payment on {{d|26|July|1966}} and the price was paid in the following month (on either [[10 August|10]] or [[13 August]]). (''[[Star Trek: The Original Series Sketchbook]]'', pp. 240-241)
+
+Following their introduction in the first season, the Romulans indirectly appeared in the [[TOS Season 2|second season]] installment {{e|The Deadly Years}}, via recycled footage of the [[Romulan Bird-of-Prey]], and were temporarily planned to appear themselves in the story that became Season 2's {{e|A Piece of the Action}}. As such, they were written into the first draft script for the latter of those two episodes, then entitled "Mission Into Chaos". {{OrionPress|articles/mission_into_chaos.htm}}
+
+The Romulans finally made a physical reappearance in the [[TOS Season 3|third season]] outing {{e|The Enterprise Incident}}, which had the [[working title]] "The Romulan Incident". {{OrionPress|articles/original titles.htm}} The same episode was an allegorical story that politically based the Romulans on North Koreans. (''[[Star Trek: The Original Series 365]]'', p. 277) Applying a pair of the Romulan ear prosthetics during production on "The Enterprise Incident" typically took forty-five minutes. Having portrayed one of the Romulans in that particular episode, {{dis|Tal|Sub-Commander}} actor [[Jack Donner]] pronounced, "''The Romulans are a great race of people.''" ({{STC|137|53}})
+
+==== Possibility of ''Star Trek III'' inclusion ====
+The Romulans were originally meant to be the villains in {{film|3}}. In an early story outline that [[Harve Bennett]] wrote for the third film, the Romulans discovered that the [[Genesis Planet]] had extraordinarily rich dilithium deposits and found Spock's coffin on the planet's surface. Even though they initiated a mining operation, the Romulans encountered trouble with this upon discovering that someone was killing members of the mining team, a mysterious individual who was later discovered to be a regenerated Spock. The story also brought the Romulans in conflict with the ''Enterprise'' and its senior officers. Though Kirk realized that the Romulans would become unstoppable if they succeeded with their mining mission, the Romulans were ultimately thwarted by the Starfleet officers, who &ndash; having caused the ''Enterprise'' to self-destruct to prevent a Romulan boarding party from seizing it &ndash; proceeded to capture the Romulan ship for themselves. ({{STTM|3|8|29-30}})
+
+As Harve Bennett subsequently discussed the story with [[Leonard Nimoy]], the Romulans were at the forefront of their thinking. "''Our first conversations were about the Romulans versus the Klingons,''" Bennett later explained. "''I was just looking for a heavy, and in the series &ndash; to me &ndash; the Romulans seemed to be more dastardly than the Klingons. So it was an error of ignorance.''" ({{STTM|3|8|30}}) Bennett went on to say, "''I could have chosen the Romulans, but from my experience seeing all the episodes, I'd never gotten that sense of determination and absolutism that the Klingon episodes have revealed.''" ([[audio commentary]], {{DVD|Star Trek III: The Search for Spock|Special Edition|(Special Edition)}} [[DVD]]/[[Star Trek III: The Search for Spock (Blu-ray)|Blu-ray]]) Moreover, Nimoy persuaded Bennett that the Romulans were less theatrical than the Klingons, so the name of the species that would serve as the movie's villain was switched. The [[Klingon Bird-of-Prey]] was intended to have been stolen from the Romulans, but this information was left out of the film. (''[[The Art of Star Trek]]'', pp. 215, 217 & 219)
+
+==== ''Next Generation'' reappearances ====
+In the first edition of the ''Star Trek: The Next Generation Writer'/Directors' Guide'', Gene Roddenberry declared that no stories concerning warfare with Romulans would be accepted for the new series. (''[[The Art of Star Trek]]'', p. 92) However, when Roddenberry was attempting to decide upon a new antagonist for regular use on {{s|TNG}} (while considering that the Klingons would no longer appear as recurring villains), writer [[D.C. Fontana]] thought of the Romulans. Fontana later recalled, "''I sent him a memo, suggesting 'How about the Romulans?' After all, they hadn't been developed all that much in ''The Original Series'', and they were a glamorous, attractive enemy.''" (''[[Star Trek - Where No One Has Gone Before]]'' paperback ed., p. 110) Secure in the knowledge that the TNG viewers had accepted the series as a new version of ''Star Trek'' rather than a retread, Roddenberry felt confident enough to bring back the Romulans at the end of the show's [[TNG Season 1|first season]]. (''[[Star Trek: The Next Generation - The Continuing Mission]]'', p. 66) Roddenberry allowed the Romulans to occasionally feature on the new series from then on, but preferred not to use them as the series' primary villains. (''[[Star Trek: The Next Generation 365]]'', p. 036)
+
+The return of the Romulans in the first season TNG episode {{e|The Neutral Zone}} was originally discussed as the first of a multi-part story that would have united them with the Federation against the newly discovered [[Borg]]. ({{tngc|3|60}}) Writing staffer [[Maurice Hurley]], who wrote "The Neutral Zone" and devised the multi-episode arc, intended for the Romulans to engage in a major battle against a Borg [[scout]] ship in the second of the three episodes, planned for the show's [[TNG Season 2|second season]]. The conflict would have culminated in the Romulans destroying the Borg vessel but being completely annihilated themselves. The extermination of the Romulan people would have left a mystery for Picard as to how they had managed to defeat the Borg ship before it had wiped them all out. ({{STTM|1|23|15-16}}) A Writers Guild strike nixed this plan and the introduction of the Borg had to wait. ({{tngc|3|60}}) Nonetheless, the reappearance of the Romulans in "The Neutral Zone" proved the species had lost none of its appeal. ({{STTM|2|12|21}})
+
+[[File:Mark Alaimo as Tebok.jpg|thumb|[[Marc Alaimo]] in Romulan makeup and costuming]]
+[[File:Stewart Romulan makeup.jpg|thumb|[[Patrick Stewart]] in Romulan makeup]]
+[[File:Sirtis in Romulan makeup.jpg|thumb|[[Marina Sirtis]] in Romulan makeup and costuming]]
+For their appearances on ''Star Trek: The Next Generation'', makeup artist [[Michael Westmore]] gave the Romulans V-shaped forehead ridges to "compete" with the Klingon redesign introduced in {{film|1}}. (''[[The Art of Star Trek]]'', p. 92) The Romulan ridges also developed from efforts to make them look more menacing than how they had appeared before and physically differentiate them from Vulcans. "''From the very first moment they appeared on-screen,''" Westmore commented, "''the viewer had to take them seriously, rather than seeing them as stereotyped villains with pointed ears [...] I devised a forehead that had a dip in the center, and then I hollowed out the temple area. We wanted to stay close to their natural forehead, not making them look Neanderthal, but giving them a built-in sullen expression they couldn't get away from.''" (''[[Star Trek: The Next Generation 365]]'', p. 068)
+
+It was found that this facial feature complemented a change to the typical Romulan hairstyle that Michael Westmore wanted to introduce. He said of the restyled Romulans, "''I gave them a little wedge to the center of the hair on their forehead instead of the Vulcans' straight-across bang.''" ({{STTM|2|12|26}})
+
+Although the Romulan genealogical tie to Vulcans was unspecified by TNG's writers when the Romulans were brought back &ndash; with "Balance of Terror" having introduced the species merely as a likely Vulcan offshoot &ndash; the opinion of the show's writers regarding the nature of this relationship had changed by the series' [[TNG Season 5|fifth season]], as had personnel in the TNG writers' room. Writer [[Ronald D. Moore]], who joined the show in its [[TNG Season 3|third season]], expressed, "''I hated the foreheads on the Romulans. The backstory [established in '{{e|Unification I|Unification}}'] was that they were basically the same race, yet somehow the Romulans got these different foreheads at some point.''" (''[[Star Trek: The Next Generation 365]]'', p. 068) However, the redesigned Romulan makeup remained for subsequent ''[[Star Trek]]'' productions, not only those set in the 24th century but also for when Romulans were featured on {{s|ENT}}. The makeup was so extensive that it required the actor's head to be measured during pre-production (at least, it did in the case of [[Vaughn Armstrong]], when preparing to play [[Telek R'Mor]] in {{VOY|Eye of the Needle}}). {{el|littlereview.com/getcritical/trektalk/armstrng.htm}}
+
+Initially, the alternate timeline in {{e|Yesterday's Enterprise}} incorporated a Romulan alliance with the Vulcans. Together, they destroyed the Klingons and almost wiped out the Federation. ({{STM|24|28}})
+
+In {{e|Tin Man}}, the Romulans were at first deliberately written about somewhat sympathetically by the episode's writers, [[Dennis Putman Bailey]] and [[David Bischoff]]. "''We knew it wasn't allowed to use the Romulans as the 'bad guys,' so we found different way to use them,''" explained Bailey. "''We presented their point of view very clearly and why they felt threatened by the Federation. Interestingly enough, the dialogue about that was cut from the final cut and I think they decided it was okay to use the Romulans as bad guys without justifying it.''" ({{STC|102|16}})
+
+[[Naren Shankar]], who wrote the teleplay for {{e|Face Of The Enemy}}, thoroughly approved of how the Romulans are shown in that installment, saying, "''The Romulans are not demonised [...] which I think is very important.''" ({{STM|17|22}})
+
+==== Return to films ====
+For {{film|6}}, Romulan makeup was designed and fabricated by [[Richard Snell]], though applied by Makeup Supervisor [[Michael J. Mills]]. Even though the Romulan facial features on TNG had significantly evolved from those on ''The Original Series'', the Romulans were returned to their earlier form for ''Star Trek VI''. "''Basically, this time they had larger, bushier eyebrows and bigger ears,''" noted Mills. "''We stayed away from the forehead pieces and the radically different ears the new TV series has featured and just went with the original look.''" (''[[Cinefex]]'', no. 49, pp. 42 & 45)
+
+Romulans were one alien race which, prior to the advent of {{s|VOY}}, had become extremely familiar elements of the ''Star Trek'' universe. Deliberately, much less attention was paid to them in ''Voyager''. (''[[Star Trek: Voyager - A Vision of the Future]]'', pp. 155 & 162)
+
+Romulans were initially intended to show up in a battle sequence near the start of {{film|7}}. In this conflict, a group of Romulans would have attacked a couple of [[ensign]]s aboard the [[Amargosa observatory]] but then been ambushed themselves by an away team from the {{USS|Enterprise|NCC-1701-D|-D}}, particularly Worf. Following comments from [[Jeri Taylor]], this was changed to become a scene aboard a holographic simulation of the {{dis|brig|vessel}} {{USS|Enterprise|brig}}, with only the aftermath of the battle being shown. (''[[The Making of the Trek Films]]'', UK ed., p. 150)
+
+The Romulans were originally to have filled the conspiratorial role that the [[Son'a]] play in {{film|9}}. According to writer [[Michael Piller]] in his unpublished [[reference works|reference book]] ''[[Fade In: From Idea to Final Draft]]'', the idea of using the Romulans as major villains in the film was inspired by the fact that the species had been a long-standing enemy of the Federation but had never been featured in a ''Star Trek'' movie before. Additionally, Piller and [[Rick Berman]] imagined that the story might be set against the threat of a new outbreak of hostilities between the two governments. The Romulans went on to be written into the first version of the film's story. {{AOLchat|Michael Piller|pillrcht|1998}}
+
+As told in ''Fade In: From Idea to Final Draft'', [[Patrick Stewart]] criticized even the thought of using the Romulans in ''Insurrection'', believing that they wouldn't make a suitable rival for the follow-up to {{film|8}}. On {{d|1|June|1997}}, he wrote a letter to Rick Berman in which Stewart stated, "''I think what dismays me most about the story is the dredging up of the Romulans &ndash; a race already unexciting in TNG &ndash; as the bad guys. It is revisionist and backward looking in a most disappointing way. After the Borg &ndash; the Romulans? Oh, my.''" On [[30 June]], Michael Piller responded to this letter with one in which he explained, "''We have, from the start, intended to re-invent the Romulans because we agree with you. We've been talking about a complete overhaul of their look as well as their character. If it means a great deal to you, I'd personally be willing to change it to another race. Do you have any suggestions?''" Stewart responded with another letter, which he sent on [[7 July]] and which confirmed that "the Romulan question" was highly important to him. Stewart continued, "''I think it is a deadly idea to have even an 'overhauled' Romulan villain. After the [[Borg Queen]] it will look as if we just couldn't come up with any new bad guys. But we must.''"
+
+The change to the newly invented Son'a was made "because ''nobody'' liked the idea of using the Romulans, ever," said Michael Piller. (''[[The Secrets of Star Trek: Insurrection]]'', p. 14) Regarding the prospect of including the Romulans, Piller clarified, "''No-one here felt a great deal of enthusiasm for that decision.''" {{AOLchat|Michael Piller|pillrcht|1998}} However, [[Eric A. Stillwell]], who contributed to the making of ''Insurrection'' as a production associate and script coordinator, believed that the Romulans should have been used, saying, "''I think this would have had a greater dramatic impact than introducing an entirely new group of bad guys.''" He also noted about the exclusion of the Romulans, "''I think that was a mistake.''" {{TrekWeb.com|stories.php?aid{{=}}LZ3JsdIFcQzqg}}
+
+One of the first concepts in the writing of {{film|10}} was to centrally feature the Romulans. A primary advocate for this choice of villain was writer [[John Logan]] &ndash; a big fan of the species and "the lethal machinations" characteristic of the group. "''For a writer, the malicious subtlety of the Romulans,''" remarked Logan, "''offers great opportunities; the cleverness and formality of their language must suggest that they are simultaneously a deadly political foe and a noble, ancient race. Besides, I had just finished working on ''Gladiator'' and was in a classical frame of mind. The serpentine rhythms of the language we created for the Roman Empire in that movie were good practice for writing the august and treacherous Romulans.''" (''{{dis|Star Trek Nemesis|novel}}'' hardback ed., pp. xvii-xviii) Logan also enthused, "''I was delighted with the chance to get to play with the Romulans, and I don't think they've quite been explored enough [...] For me the Communist Chinese is a really interesting world that was never fully explored, certainly in the movies, and not even as much as I would have liked in the series, except for individual episodes. I've always found that sort of Byzantine structure of Chinese Communism very interesting and very provocative, and lethal in a way I never found the Klingons. There is so much duplicity and mendacity and cleverness in the way the Romulans move through their world with very strategic chess moves. And also they are an old and ancient race, like the Vulcans, so they have gravitas to them, which I find very interesting.''" ({{STTM|2|2|11-12}})
+
+John Logan doubting that the Romulans would mine dilithium for themselves was a strong influence on the creation of the [[Reman]]s. "''It seemed obvious to me,''" he said, "''that the Romulans would subjugate some other race to dig dilithium for them. Much too messy for our pristine and elegant Romulans.''" As an homage to Gene Roddenberry's original conception of the Romulans as Chinese Communists, Logan and the other writers of ''Nemesis'' made all the Romulan and Reman names in the film of ancient Chinese descent. (''{{dis|Star Trek Nemesis|novel}}'' hardback ed., p. xx)
+
+Although the Remans are clearly the main villainous species in ''Nemesis'', Rick Berman was repeatedly reported as stating, in an interview on a UPN station local to Los Angeles, that the Romulans would be the major villain in the film. {{TrekWeb.com|stories.php?aid{{=}}b4RW1NMB8.tHo}} {{TrekWeb.com|stories.php?aid{{=}}Y7.6gi2jxpSEI}} In {{STC|131}}, he clarified, "''What I said was that we would be seeing the Romulans in this movie, which we are, but I did not necessarily say that they were going to be our main villains.''" {{TrekWeb.com|stories.php?aid{{=}}Y7.6gi2jxpSEI}} In {{STTM|1|23}} (p. 10), he further hinted about the Romulans, "''They are part of the villainy, but not in the way that some might think!''"
+
+Eric Stillwell was puzzled upon hearing a rumor that the Romulans might be involved in ''Nemesis'' at all. He later commented, "''I thought [that] was odd after we were asked to remove the Romulans from the original story in ''Insurrection''.''" {{TrekWeb.com|stories.php?aid{{=}}LZ3JsdIFcQzqg}}''
+
+Before the release of ''Nemesis'', Rick Berman additionally remarked, "''I'm sure you can expect a fresh, updated look for the Romulans [...] I think there will be some surprises as to what the Romulans will look like.''" {{TrekWeb.com|stories.php?aid{{=}}Y7.6gi2jxpSEI}} As it was, the Romulan designs used in the film were much as they had been in the preceding series. These similarities not only included their makeup but also stemmed to the production design of their ships, with Production Designer [[Herman Zimmerman]] saying, "''The Romulans have been kind of an art deco culture and that's what you see [in ''Nemesis''], echoes of 1930s geometry in architecture, just turned sideways.''" {{TrekWeb.com|stories.php?aid{{=}}8wPBOmFS111xE}}
+
+Applying the Romulan prosthetics for ''Nemesis'' regularly took four hours. "''I had a forehead prosthetic that they stuck to my head,''" reported [[Donatra]] actress [[Dina Meyer]]. "''The morning make-up routine consisted of me going into hair and getting my head wrapped &ndash; they make your hair all pin-curled and they put your head in a wig cap, so all your hair is pulled off your face. Then you go to the make-up trailer, where they attach the prosthetic forehead and prosthetic ear tips and then they pile on the make-up. They need a spatula to put it on, it's so thick.''" ({{STM|100|23}})
+
+==== Further television appearances ====
+Because "Balance of Terror" had established Starfleet's first confirmed visual contact with the Romulans as being in [[2266]], it was somewhat difficult for them to appear on ''Enterprise'', that prequel series primarily being set in the [[2150s]]. The show's producers wanted to include Romulans in the series, despite the risk of contaminating ''Star Trek'' canon, ever since the series began. ({{STC|135|23}})
+
+Some initial consideration was given to making [[Shroomies|unnamed aliens]] in {{ENT|Silent Enemy}} actually be Romulans. [[André Bormanis]], a writing staffer who wrote that episode, explained, "''I wondered whether they might be Romulans until we decided to do a [[CGI]] alien effect [for the aliens themselves]. I think the technology of their ship, though, was too sophisticated for Romulans in this era, so that argued against making them Romulans too.''" {{TrekWeb.com|stories.php?aid{{=}}2gxFFcW9bcXqU}}
+
+The interest in seeing the Romulans on the series of ''Enterprise'' continued, however. "''We have major continuity issues with them,''" observed Executive Producer [[Brannon Braga]], at the end of the show's [[ENT Season 1|first season]]. "''We would very much like to do Romulans, but a) we don't know quite how yet, and b) since the new movie [''Star Trek Nemesis''] deals with Romulans, we want to give them some breathing room. We'll do them eventually, but not right away.''" ({{STC|139|29}}) Intense speculation regarding whether the Romulans would appear in the series was stirred up at the end of Season 1. ({{STC|145|24}})
+
+In fact, just prior to the release of ''Star Trek Nemesis'', the Romulans seemed to have disappeared. At the time, John Logan rhetorically asked, "''Why isn't anyone using them?''" Reflected Jack Donner, "''To a great deal they have been ignored. They haven't paid that much attention to them [in recent series]. There have certainly been episodes that dealt with Romulans, but nothing like the Klingons, [[Cardassian]]s, and [[Ferengi]].''" ({{STC|137|46 & 53}})
+
+In {{STC|137}} (p. 85), Rick Berman predicted, "''I would [...] not be surprised that, within the next six to twelve months, we will have our first run-in with Romulans [...] I [...] think we will undoubtedly be running into Romulans at some point.''" However, Berman made these statements without the writing staff of ''Enterprise'' having discussed the species appearing on the series nor the art department doing any design work related to the Romulans. {{TrekWeb.com|stories.php?aid{{=}}2gxFFcW9bcXqU}} {{TrekWeb.com|stories.php?aid{{=}}reX8HR9D2y9iA}} Responding to the news, André Bormanis remarked, "''If that's the case, I'm looking forward to it.''" {{TrekWeb.com|stories.php?aid{{=}}2gxFFcW9bcXqU}}
+
+One possibility, considered at around the end of the first season, was whether John Logan would be able to write the script for the Romulans' appearance on ''Enterprise'', which then began to be a likely option for the show's [[ENT Season 2|second season]]. "''Yeah, he would love to do that, and we would love to give him that chance,''" announced Rick Berman. "''It's all going to have to do with his time &ndash; he has three huge movies that he is working on now. We'll see what happens.''" In the same interview, Berman went on to outrightly dismiss the chance that Romulans could show up in the first season. ({{STC|138|20}})
+
+Despite the second season installment {{e|Minefield}} initially excluding the Romulans and its premise being a story set entirely on the hull of {{NX|Enterprise}}, the plot evolved to include the Romulans. "''The idea that the attacking aliens would be Romulans came out a little later, during the story break process,''" Brannon Braga recollected. "''We needed to be true to continuity and this was a way to do it.''" ({{STC|145|24}}) Braga was happy that this portrayal of the Romulans seemed to come at an appropriate time, commenting, "''I think it's cool that on ''Star Trek Nemesis'' you can see the Romulans of Picard's time, and at the same time you're seeing the early encounters with them on ''Enterprise''; there's great synergy there.''" ({{STM|99|8}})
+
+At a [[Star Trek convention|convention]] in Minneapolis held on the second weekend of {{m|July|2002}}, [[Connor Trinneer]] conceded that, although he did not know any specifics about the Romulans making a return appearance on ''Enterprise'', such an appearance was very possible, saying he "wouldn't be surprised" by it, at all. {{TrekWeb.com|stories.php?aid{{=}}dtOzZoz9zLvJc}} It was merely days later, on Tuesday {{d|16|July|2002}}, that Brannon Braga finally announced the upcoming Season 2 Romulan episode, hinting, "''I think I can say without getting into too much trouble that very early in the season we will have our first brush with the Romulans. ... Capt. Archer will have a very lethal brush with the Romulans early on.''" {{TrekWeb.com|stories.php?aid{{=}}CGZMCjdDJeg3E}} On several occasions, Braga also tried to give assurances that the continuity with the Romulans was "airtight." {{TrekWeb.com|stories.php?aid{{=}}CGZMCjdDJeg3E}} {{TrekWeb.com|stories.php?aid{{=}}YUiRlSxxAYip6}}
+
+Despite featuring heavily in "Minefield", [[Malcolm Reed]] actor [[Dominic Keating]] revealed to fans, "''I have NO idea who they are!''" {{TrekWeb.com|stories.php?aid{{=}}6kzh2U.3BDh5o}}
+
+Prior to the initial airing of ''Enterprise''{{'}}s season 2 finale {{e|The Expanse}}, many fans at first incorrectly speculated that the Romulans were responsible for the attack on Earth depicted in that episode &ndash; thought to be the initial volley in the Romulans' previously established [[Earth-Romulan War|war with Earth]] &ndash; and would be the focus of the series' [[ENT Season 3|third season]], rather than the multi-species [[Xindi]]. Brannon Braga was of the opinion that, had the Romulans indeed been used, they would have become "old" and less satisfying during the relatively lengthy course of the third season arc. He also stated that this did not exempt the species from appearing in that season, in which they nevertheless ultimately did not feature. ({{STC|145|32}})
+
+The [[Earth-Romulan War]] was, however, intended to be explored in the fifth season of {{s|ENT}} and the film ''[[Star Trek: The Beginning]]'', neither of which were produced. Brannon Braga and [[Manny Coto]] considered making "[[Future Guy]]" a Romulan, while [[Michael Sussman]] intended on revealing T'Pol's father was a Romulan agent. (''Information provided by [[Michael Sussman]]'')
+
+The Romulans would have had a grander future had the animated series ''[[Star Trek: Final Frontier]]'' been produced instead of the film {{film|11}}: set in the [[25th century|2460s]], a war caused by [[Omega particle]] detonations (which was not actually the Romulans' fault) permitted them to conquer [[Qo'noS]], destroy [[Andoria]], and force the Vulcans to leave the Federation to negotiate [[Vulcan reunification|reunification]].
+
+==== Depiction in 2009 film ====
+During development of the {{y|2009}} film ''Star Trek'', the writers of the movie's script, [[Alex Kurtzman]] and [[Roberto Orci]], chose the Romulans as the villains because the film was a continuation of Spock's story from "Unification". {{TrekMovie.com|2009/04/30/interview-roberto-orci-alex-kurtzman/}} [[J.J. Abrams]] said, "''What was interesting to me was that it wasn't the Klingons. That's what you expect and it was fun to use the Romulans the way we did,''" referring to their premature appearance in Kirk's life being a clear marker of divergence from the prime reality. "''Part of the fact is that they hadn't seen them for so many years, so that it immediately breaks, for anyone who knows, the rules of ''Trek'' to start the movie and have Romulans crossing paths with Starfleet.''" {{el|empireonline.com/news/story.asp?NID{{=}}23656}} Orci and Kurtzman focused more on writing the Romulans in later drafts of the screenplay. ({{STM|146|27}})
+
+Romulan prosthetics for the film ''Star Trek'' were at first arranged to be the purview of [[Proteus FX]] Makeup Effects Supervisor [[Barney Burman]]. "''I did some early designs for the Romulans in my shop, but when my workload became too heavy, I hired [[Joel Harlow]] to come in and handle them. We all decided it would be best if Joel took over the task of creating the Romulans on set close to [Director] J.J. [Abrams] so he could see and direct their progress each day. We set up a makeup trailer for the Romulans, and Joel hired a crew of people to work on that and just did a fantastic job.''" ({{STM|155|57}}) This makeup crew, called [[Joel Harlow Designs]], sculpted and designed Romulan ear and forehead prosthetics. A total of forty main Romulan characters were created to appear in the movie, a process that started with lifecasts for each actor. (''[[Star Trek - The Art of the Film]]'', p. 37) Harlow himself remembered, "''J.J. did not want to see any hair lace in the wig applications, so we made the entire forehead and eyebrows as one piece, with hair punched into the silicone before application. I wanted to give the Romulans an animal look, so we widened their nose bridge and did some interesting stuff with their brows &ndash; but nothing so extreme that you couldn't believe they were real.''" (''[[Cinefex]]'', No. 118, pp. 46 & 47) After the individual prosthetic pieces were crafted and prepared for filming, Harlow's team also applied the prosthetics. The Romulan makeup designs from the same film incorporated tattoos that were made to look tribal. (''[[Star Trek - The Art of the Film]]'', p. 37)
+
+Alex Kurtzman and Roberto Orci admitted that, even in the {{NIR}}, not all Romulans are necessarily bald. ({{STM|149|13}}) In reality, baldness of Nero and his crew was used to set the Romulans apart, physically, from the Vulcans in the movie, due to both species having slanted eyebrows and pointed ears. ({{STM|155|57}})
+
+Casting Director [[April Webster]] was at first very puzzled as to how to cast the Romulans in the film. "''I had no idea what we were going to do with the Romulans,''" she conceded. However, an influence on overcoming this challenge was the fact that the rest of the movie's cast incorporated a wide variety of people, with different skin colors and ages. Webster continued about the Romulans, "''We just made a list of the most interesting actors we could think of who could match up and hold their own in a scene with <nowiki>[</nowiki>[[Nero]] actor] [[Eric Bana]].''" ({{STM|144|30}})
+
+There were subtle alterations made to the Romulan prosthetics (at least for the Nero character) before filming, making it easier to perform on long shooting days. Eric Bana stated, "''The prosthetics only underwent very minor changes, just for comfort and actability. Sometimes you make a really tiny change with the prosthetic, or the glue, or where it's attached, and it can really make a difference to your ability to convey expression. We had a few goes at that in pre-production to get that right.''" By the time a week of filming had gone by, Bana found the new Romulan facial appearance "began to look completely normal to me, and regular Humans started to look weird!" ({{STM|146|24}}) On the other hand, according to {{STM|146}} (p. 24), the Romulans on set seemed distinctly intimidating.
+
+==== ''Discovery'' and ''Picard'' ====
+Initially, the Romulans were purposely excluded from featuring in {{s|DIS}}. Showrunner [[Aaron Harberts]] explained, "''{{'}}Romulan' is a dirty word in our writers' room right now, because of where we are in the timeline. We don't talk about the Romulans ''[...]'' The sparks fly when the writers bring up the Romulans.''" ({{AT|O Discovery, Where Art Thou?}})
+
+When [[Neville Page]] designed the Romulan makeup for {{s|PIC}}, he decided to use a variety of forehead appliances, some with more prominent ridges and others with a more Human appearance, closer to the look of the Romulans in {{s|TOS}}. ({{TRR|Maps and Legends}})
+
+After [[PIC Season 1|''Picard'' season 1]] aired, showrunner [[Michael Chabon]] published a blog post on Medium, outlining the history and culture for the Romulan people he devised for the show. {{el|https://michaelchabon.medium.com/some-notes-on-romulans-b1c7f30a383f}}
+
+==== Reception and trivia ====
+The Romulans proved extremely popular among [[Trekkies|''Star Trek'' fans]]. "''When my episode first aired,''" remarked Jack Donner, regarding {{e|The Enterprise Incident}}, "''I got a letter from a fan named Lori Carlson in Denver, Colo. She was the president of the Leonard Nimoy/Vulcan club there, but she wrote to me and said that the club was switching their interests around. And now there are Romulan fan clubs all over the place &ndash; in Michigan, and Bakersfield, California, to name just a few.''" ({{STC|137|53}}) The Romulans had become fan favorites by the end of TNG's first season. (''[[Star Trek: The Next Generation - The Continuing Mission]]'', p. 66)
+
+''Star Trek'' novels scribe [[Susan Schwartz]] also approved of the Romulans. "''I personally like the combination of raw intellect and harnessed ferocity, with all that history underlying it,''" she explained. "''With the Romulans, I like the plotting, too, and the honor and the irony. I've always liked them, from the time I saw Marc Lenard's face in 'Balance of Terror' and realized what they were swiping from.''" {{TrekWeb.com|stories.php?aid{{=}}LIvboGuK35Uww}}
+
+A group of Romulans appeared in a {{y|1995}} television commercial for a Christmas ornament of the Romulan Warbird, made by [[Hallmark]]. Makeup for these Romulans was provided by [[Michael Westmore]]'s makeup team. ({{STM|9|50}})
+
+=== Further reading ===
+* "The Romulans" by [[Robert Greenberger]], {{STNG|12|54-55}}
+
+=== Apocrypha ===
+Much of the Romulans' origins are explored in the ''[[Rihannsu]]'' pentalogy by [[Diane Duane]], and the later ''[[Star Trek: Vulcan's Soul|Vulcan's Soul]]'' trilogy by [[Josepha Sherman]] and [[Susan Schwartz]]. Duane's novels established that the exodus from Vulcan was led by S'task, a former disciple of [[Surak]], a detail which Sherman and Schwartz followed.
+
+In Duane's novel ''[[The Romulan Way]]'', Vulcan society becomes polarized by their first encounter with an alien species &ndash; [[Orion]] [[pirate]]s attempting to invade their world. S'task, a Vulcan poet and former disciple of Surak, argues in favor of strength, while Surak's increasingly popular beliefs favor pacifism and logic. To avert [[civil war]] between the two factions, S'task leads his followers on a mass migration. As part of their exodus, they intentionally invent a new culture and a new language. They refer to themselves as the ''Rihannsu'', which means "the Declared," in their new language. Likewise, they named their new homeworlds ''ch'Rihan'' ("of the Declared") and ''ch'Havran'' ("of the Travelers"); the names [[Romulus]] and [[Remus]] were pinned on their worlds by the [[Federation]] exploration vessel that first entered their star system &ndash; according to Duane, those Rihannsu who learned about the names used for them by the Federation were puzzled, more than anything else, by the myth from which the names originated (twin brothers being raised and suckled by a [[wolf]]).
+
+In the ''Vulcan's Soul'' trilogy, the Romulans' ancestors left Vulcan as a contingency plan approved by Surak, should the wars on Vulcan have completely destroyed their civilization. The eagle emblem was inspired by a huge bird native to Romulus that clutched eggs in its talons.
+
+Duane also depicted the Romulans as being extinct in the [[mirror universe]] novel ''[[Dark Mirror]]'', as they chose to commit mass suicide rather than become subjects of the [[Terran Empire]] following the [[Battle of Cheron]].
+
+According to the novel ''[[Uncertain Logic]]'', the Rihannsu called themselves ''Rom'ielln'' during the [[Romulan-Vulcan War]] to conceal their true identity from the Vulcans. It is implied that this name became the source of the word "Romulan".
+
+The comic book ''[[Star Trek: Countdown]]'' and the video game ''[[Star Trek Online]]'' depict the lead up and the aftermath of Romulus' destruction, primarily caused by the [[Romulan Senate]] ignoring Spock's warnings about the [[supernova]], which originated from the star of the Hobus system, and the [[Vulcan Science Council]]'s refusal to lend them [[red matter]]. In spite of this, Federation-Romulan relations had been improving and Romulan citizens had become less xenophobic, as indicated in the ending of {{film|10}}. After the supernova, Federation aid is either welcomed or met with suspicion and even hostility, while the Klingon Empire seizes the opportunity to conquer Romulan territory. Despite continuing in-fighting between the survivors, a new capital called Rihan is established on [[Rator III]]. The Romulans are playable characters in the 2013 ''Online'' expansion pack ''Legacy of Romulus''. The playable Romulans and Remans are members of a splinter Republican faction on New Romulus led by [[D'Tan]]. It is eventually revealed that the supernova was not a natural occurrence, but was a deliberate act of [[genocide]] by rogue elements of the [[Tal Shiar]] at the behest of the [[Iconian]]s, the game's primary villains until the conclusion of Season 10.
+
+Romulan religious beliefs vary in non-canon sources.
+* ''[[The Way of D'era]]'' sourcebook states the Romulans believe in the Way of D'era. Tellus, an enemy of Surak, taught that the inhabitants of [[Vorta Vor]] &ndash; the mythological world mentioned in {{film|5}} &ndash; had visited the Vulcans and inspired them to become the supreme rulers of the galaxy. This explains the superiority complex and their hatred for Vulcans, whom they see as traitors.
+* In Duane's ''Rihannsu'' series, the Romulan religion is animistic, born out of the apparently innocuous comment, made by one philosopher aboard the ships outbound from Vulcan, that "things notice" &ndash; i.e., that lost objects remain lost as long as you are looking for them, then reappear as soon as you stop looking. From this observation grew an entire theological colloquy, and eventually a religion based on worship of the classical elements of fire, air, water, earth and the "Archelement" which oversees the others.
+* In ''[[Killing Time]]'', they worship a demon called Bettatan'ru.
+* The ''Countdown''/''Nero'' story portrays the Romulans as polytheistic.
+
+There are also various, conflicting explanations for the Romulans' lack of telepathic ability:
+* In Duane's ''[[My Enemy, My Ally]]'', [[Spock]] explains that the Romulans left Vulcan before the mental disciplines of Vulcan were fully developed, and genetic drift has caused them to lose any latent ability they might have;
+* This is contradicted in Duane's sequel ''[[The Romulan Way]]'', which explains that a number of trained telepaths accompanied the Rihannsu ships leaving Vulcan, but eventually died as a result of having to use their [[psionic]] abilities to propel the ships from one star system to another; because it required a group of telepaths to train new adepts, the Rihannsu's telepaths died at a faster rate than they could be replaced; according to this novel, Vulcans in the [[23rd century]] believe that the Romulans still possess the raw potential to produce telepaths, but will never do so without hands-on instruction from Vulcan adepts;
+* In the novel ''{{dis|Sarek|novel}}'' by [[A.C. Crispin]], the Romulans kidnap a group of Vulcans, several decades before the [[Khitomer Conference]], and interbreed with them, producing telepathically sensitive [[hybrid]]s.
+* According to the ''Vulcan's Soul'' trilogy, the Romulans rejected the [[telepathy]] of the Vulcans and slaughtered or enslaved the telepaths among themselves during their exodus from Vulcan: these telepaths became the [[Reman]]s. This explains why no Romulan displays telepathic skills in canon, while some Remans, such as [[Shinzon]]'s [[Reman Viceroy]], do.
+* In ''Nero'', the titular character takes a drug that enables him to meditate, and to develop the skills to communicate telepathically, without mind melding.
+
+''The Way of D'era'' explains that the Romulans lack the physical strength of the Vulcans because they no longer live on a harsh environment. ''Killing Time'' shows Romulans slightly adverse to the effects of ''[[pon farr]]''.
+
+The alternate reality Romulans themselves debut in the two-part "Vulcan's Vengeance" story from [[IDW Publishing]]'s ''[[Star Trek: Ongoing]]'' comic book series. It is stated the Senate approved of Nero's actions. A group of Vulcans led by {{NIR|Sarek}} infiltrate Romulus and attempt to avenge their homeworld by detonating [[red matter]] recovered from Vulcan. Spock convinces his father the plot is a mistake, and prevents the detonation. He and his fellow crew members are allowed to return as a "fair exchange" while the Senate keeps the red matter. They also gain the ''Narada''{{'}}s schematics. Later in the series, [[Section 31]] allies with the Romulans to start a war with the Klingons, in a successful ploy to regain the last piece of red matter.
+
+=== External links ===
+* {{mbeta}}
+* {{Wikipedia}}
+
+[[Category:Species]]
+[[Category:Romulus]]
+
+[[bg:Ромуланец]]
+[[ca:Romulans]]
+[[cs:Romulané]]
+[[de:Romulaner]]
+[[es:Romulanos]]
+[[fr:Romulien]]
+[[it:Romulano]]
+[[ja:ロミュラン]]
+[[nl:Romulan]]
+[[pl:Romulanie]]
+[[pt:Romulano]]
+[[ro:Romulani]]
+[[ru:Ромуланцы]]
+[[sr:Ромуланци]]
+[[sv:Romulaner]]

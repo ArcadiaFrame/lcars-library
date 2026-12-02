@@ -1,0 +1,36 @@
+id: species.talosian
+type: species
+title: Talosian
+aliases:
+- Talosian (mirror)
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-talosian
+    revision_id: 3500904
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+  homeworld: planet.talos-iv
+facts:
+- id: ma-planet
+  claim: The Talosian homeworld is Talos IV, Talos system.
+  tags:
+    sources:
+    - source: source.memory-alpha-talosian
+      revision_id: 3500904
+      section: infobox
+- id: ma-quadrant
+  claim: Talosian space is in the Alpha Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-talosian
+      revision_id: 3500904
+      section: infobox
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-talosian, import.memory-beta-talosian (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

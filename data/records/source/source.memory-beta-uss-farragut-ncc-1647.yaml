@@ -1,0 +1,91 @@
+id: source.memory-beta-uss-farragut-ncc-1647
+type: source
+title: 'Memory Beta: USS Farragut (NCC-1647)'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-uss-farragut-ncc-1647
+    revision_id: 962603
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: USS Farragut (NCC-1647)
+    url: https://memory-beta.fandom.com/wiki/USS_Farragut_(NCC-1647)
+    revision_id: 962603
+    retrieved: '2026-12-01'
+    pageid: 3446
+    timestamp: '2026-03-26T12:27:26Z'
+    categories:
+    - 2257 spacecraft losses
+    - 23rd century Federation starships
+    - 25th century Federation starships
+    - Achernar class starships
+    - Constitution class starships
+    - Farragut class starships
+    - Federation cruisers
+    - Federation starships
+    - Memory Beta articles sourced from RPGs
+    - Memory Beta articles sourced from Star Trek Online
+    - Memory Beta articles sourced from comics
+    - Memory Beta articles sourced from episodes and movies
+    - Memory Beta articles sourced from games
+    - Memory Beta articles sourced from novels
+    - Memory Beta articles sourced from reference works
+    - Memory Beta articles sourced from video games
+    - Memory Beta articles sourced from websites
+    redirects_from:
+    - USS Farragut (Achernar class)
+    - USS Farragut (Constitution class) (I)
+    - USS Farragut (NCC-1702)
+    infobox:
+      template: Starship
+      fields:
+        type: fed
+        name: USS Farragut
+        class: Constitution class. (mk I/mk-IX).; Bellerophon class.; Farragut class
+        registry: NCC-1647; NCC-1702
+        icon1: ''
+        affiliation: Federation Starfleet
+        commander: Capt. Nechama Rabin, Capt. , Capt. Kelly Bogle
+        launched: reference stardate 1/8806 (2 October 2243)
+        status: active (2411)
+    sections:
+    - Service history
+    - Construction and launch
+    - Constitution class
+    - Bellerophon class
+    - Legacy
+    - Farragut class
+    - Alternate timeline
+    - USS Farragut personnel
+    - Appendices
+    - Background
+    - Connections
+    - Appearances and references
+    - References
+    - External links
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "USS Farragut (NCC-1647)", revision 962603
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/uss-farragut-ncc-1647.wiki

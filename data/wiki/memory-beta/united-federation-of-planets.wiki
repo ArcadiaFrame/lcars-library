@@ -1,0 +1,219 @@
+<!-- Memory Beta (memory-beta.fandom.com), page "United Federation of Planets", revision 976385. https://memory-beta.fandom.com/wiki/United_Federation_of_Planets?oldid=976385
+     Licence: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms (attribution, non-commercial, share-alike, personal-use-only). Private to the group; never publish.
+     Imported 2026-12-01 by tools/import_wiki.py. Do not edit: re-import instead. -->
+{{categoried|Federation}}
+{{otheruses|Federation}}
+:''See also {{nov|Federation}}, a [[novel]].''
+:''For the [[mirror universe]] counterparts, see [[Terran Empire]], [[Terran Republic]], [[Galactic Commonwealth]].''
+{{state
+| type = fed
+| emblem image = federation emblem 3188.jpg
+| species = various
+| location = [[the galaxy]]'s [[alpha Quadrant|Alpha]] and [[Beta Quadrant]]s
+| capital = [[Paris]], [[Earth]]{{bsmall|until [[Earth]] secession}}
+| big city = [[San Francisco]], [[Earth]]{{bsmall|until [[Earth]] secession}}
+| sovereignty = [[12 August]], [[2161]]
+| military = [[Federation Starfleet]]
+| government = federal republic
+| legislature = [[Federation Council]]
+| seat of government = [[federation Headquarters (station)|Federation HQ]]
+| head of state = [[president of the United Federation of Planets|President]] ([[Laira Rillak]], c.[[3189]])
+| head of government = [[president of the United Federation of Planets|President]] ([[Laira Rillak]], c.[[3189]])
+| volume = 8,000 [[light-year]]s
+| population = 985 billion [[sentience|sentient]] [[lifeform]]s
+| currency = [[Federation credit]]
+| language = [[Federation Standard]]
+| flag = federationFlag.jpg
+| holiday = [[Federation Day]], [[Frontier Day]]
+| territory image = ufpmapLUGTOSCoreGameBook.jpg
+}}
+The '''United Federation of Planets''', also called the '''UFP''', is an interstellar [[state]] composed of 154 [[Federation members|member states]], [[Federation colonies|colonies]], [[Federation protectorate|protectorates]], and other planetary governments unified under the goals of universal liberty, justice, equality, trade, exploration, scientific advancement, peace, and mutual protection. The most powerful state in local space, the Federation encompasses 10,000 [[light-year]]s and is by far the largest state in the known [[Alpha Quadrant|Alpha]] and [[Beta Quadrant]]s. The Federation, along with the [[Klingon Empire]] and the [[Romulan Star Empire]], is one of the three traditional superpowers of known space. Unlike its traditional rivals who derive power from a single dominant species subjugating other races within the boundaries of their empire, the Federation's various Member States join willingly and are equals in the Federation's democratic society. For [[century|centuries]], the Federation's [[capital city]] was [[Paris]], [[Earth]]. ({{n|ST|Articles of the Federation}})
+
+==History and specifics==
+===History===
+[[file:articlesSigning.jpg|thumb|The Signing of the Articles of the Federation on 12 August 2161.]]
+:''See main article: '''[[Federation history]]'''.''
+
+The Federation was formed on [[12 August]] [[2161]], the successor to the [[Coalition of Planets]]. ({{n|ENT|Last Full Measure}}, {{e|TNG|The Outcast}}, {{e|ENT|Zero Hour}}, {{e|ENT|{{ed|Demons}}}}) 
+
+The founding Member States of [[United Earth]], the [[Confederacy of Vulcan]], the [[Andorian Empire]], the [[United Planets of Tellar]], and the [[Alpha Centauri Concordium]] were subsequently joined by [[Federation members|numerous other worlds]] to form one of the largest states in the galaxy. ({{e|ENT|Zero Hour}}, {{n|ST|Articles of the Federation}}) 
+
+By [[2380]], the Federation consisted of 155 Member States. ({{n|ST|Articles of the Federation}})
+
+Alongside periods of peaceful relations and expansion, the Federation was also involved with numerous conflicts, some of the largest and most prolonged being with the [[Klingon]]s in the [[23rd century]], and the [[Borg]] and the [[Dominion]] in the [[24th century]].
+
+Around [[Far Future|12,250]], a Galaxy wide [[Mega-Federation]] was founded, consisting of the vast majority of civilizations in the whole of the Milky Way Galaxy. It is speculated that the Federation loosely united a chunk of the universe later on. [[Our Million-Year Mission|(ST Short Story: “Our One-Million Year Mission”)]]
+
+===Politics===
+'''''See also: [[Federation Government]]'''''
+
+The Federation is a representative republic, with an elected [[Federation President|president]] as the head of the entire interstellar state. An election is held every four years, and a president may serve for an unlimited number of terms.
+
+Political and direct administrative power is held within the [[Federation Council]], which is composed of one councillor from every Member World. There is no limit as to how many terms a person may serve as councillor. [[T'Latrek]] of Vulcan, for instance, served on the Federation Council for nearly a century. Each individual Member determines how its councillors will be determined; the [[First Minister of the Republic of Bajor|First Minister]] of [[Bajor]], for instance, nominates that world's councillor and the [[Chamber of Ministers]] ratifies him or her, while the electorates of many other Members elect their councillors directly.
+
+The Federation government has several executive departments whose heads form the [[Presidential Cabinet]], who advise the president on their issues of jurisdiction and run their departments on a day-to-day basis. Cabinet members can have strong influence on Federation policy based upon their work with the president and the appropriate members of the Federation Council.
+
+By the late [[23rd century|23rd]] and [[24th century]], the capital city of the Federation is [[Paris]], and the capital planet is [[Earth]]. The seat of government is the [[Palais de la Concorde]].{{minicite}}
+
+Earlier in the [[23rd century]] the Federation government was based out of [[Geneva]], [[Switzerland]]. ({{n|TOS|Crisis on Centaurus}})
+
+Still earlier, a Federation capital was [[Federa-Terra]], [[Florida]]. ({{n|TOS|The Final Reflection}})
+
+=== Membership ===
+
+Member worlds had a series of privileges and obligations:
+
+* Federation members were privileged to receive security and assistance by [[Starfleet]] which routinely paroled Federation space between member worlds.<ref>{{rpg|Adventures RPG|Core Rulebook}}
+;Chapter 3.05: ''In addition, while each Federation member provides for their own planetary and solar system security, Starfleet patrols the routes inside Federation space between member worlds, to ensure the safety and security of civilian traffic.''
+;Chapter 09: ''YOUR CONTINUING MISSION […] TO PROVIDE SECURITY AND ASSISTANCE TO FEDERATION MEMBERS, COLONIES, AND TRAVELERS''
+</ref>
+* The latest Federation technology was shared among all member Planets. <ref>{{n|TNG|Survivors}}: ''Besides, she can’t get one of these babies legally. This is the latest Federation technology, traded only to Federation planets, not even to allies.”''</ref>
+
+{{stub}}
+
+==== Membership process ====
+
+When a world applied for Federation membership, a preliminary survey was be conducted. <ref>{{n|TNG|Survivors}} Chapter 2: ''When the silence threatened to stretch forever, Data volunteered, “Treva has applied for Federation membership, but only the preliminary survey has been completed.”''</ref> It had to comply with a series of standards:
+* A member's [[homeworld]] was required to use a [[democracy|democratic]] system of government<ref>{{R|ST|Federation: The First 150 Years}} CHAPTER IV: ''Federation members’ homeworlds must be governed under a democracy.''</ref> and had to reject all forms of of [[caste]]-based discrimination. <ref>{{R|ST|The Star Trek Book}}: ''Signed in San Francisco by dignitaries of the era including Captain Jonathan Archer of the Enterprise NX-01, the charter also sets out certain conditions for achieving membership, such as a unified world government and the rejection of caste-based discrimination.''</ref>
+* A member must be technologically capable of warp flight.<ref name="startrekbook">{{R|ST|The Star Trek Book}} Threats to the Federation: ''Perhaps more importantly in times of danger rather than of calm, the UFP continues to invite applications for membership. It welcomes all worlds with united governments and warp capability, so long as its inhabitants are dedicated to peace, and agree to abide by the rule of law.''</ref>
+* A member world must have had a single planet-wide<ref name="startrekbook" />, stable<ref>{{rpg|Decipher RPG|Worlds}}: ''Bolarus IX finished its reunification and petitioned for Federation membership—which was declined. The Federation felt that, despite their progress, the Bolians remained unstable.</ref> government. 
+* A Federation member was required to be exempt from the [[Prime Directive]]. <ref>{{rpg|Decipher RPG|Worlds}} ''Corvan II was advanced enough that the Prime Directive did not apply, but they still could benefit greatly from Federation membership.''</ref>
+
+Many historians questioned whether the Tellarites and Andorians would have been admitted to the Federation after these requirements were established.<ref>{{R|ST|Federation: The First 150 Years}} CHAPTER IV: ''In fact, many historians question whether the Tellarites and Andorians, had they not been founding members, would have been admitted today under the requirements they helped establish.''</ref>
+
+The sixth amendment to [[Federation Charter]] Section 4 stated that, if all requirements were met, a candidate had to be referred to the [[Federation administrative council]] and couldn't be simply dismissed. <ref>{{n|TNG|Spartacus (novel)}}: ''If the applicants meet all the requirements for membership, in your opinion, then they have to be referred to the Federation administrative council.”<br />
+“Yes. You’re right, of course,” he said. He had forgotten about that. It was an amendment to the Federation Charter, number six, section four, paragraph something or other. You could not summarily dismiss a proposed application.</ref>
+
+There were instances where the legitimacy of potential membership candidate was disputed among member worlds. In those cases a conference with representatives of several different planets were held.<ref>{{R|ST|The Monsters of Star Trek}} Chapter 7: ''One such issue is the admission of Coridan to the Federation. The Coridan System has several underpopulated and unprotected planets. These planets contain a huge supply of valuable Dilithium crystals, the basic mineral substance needed to power starships.
+The Enterprise is given the delicate job of transporting the representatives of several different planets to a conference on Coridan admission. In this episode, called “Journey to Babel,” we meet the representatives of several different alien races.''</ref> 
+
+If a member failed to upload the Federation Charter, the [[Federation Council]] was empowered to revoke or restrict membership of a planet.<ref>{{rpg|Adventures RPG|Beta Quadrant Sourcebook}}: The Council also operates in an oversight role: at its own discretion, the Council may investigate Federation executive agencies and planetary governments. In extreme cases, the Council may restrict or revoke the membership of a planet that fails to uphold the Federation Charter.</ref>
+
+{{stub}}
+
+===Departments===
+{{federationexecutivedepartments}}
+====Groups====
+* [[Federation Bureau of Colonization]]
+* [[Bureau of Interplanetary Affairs|Federation Bureau of Interplanetary Affairs]]
+* [[Federation Council]]
+* [[Federation Diplomatic Corps]]
+* [[Federation Grand Jury]]
+* [[Federation Medical Council]]
+* [[Federation Naval Patrol]]
+* [[Federation Planetary Development Council]]
+* [[Federation Science Council]]
+* [[Federation Security]]
+* [[Federation Supreme Court]]
+* [[First Contact Division]] ([[Director of Exosocial Relations]])
+* [[Starfleet]]
+
+===Members of the Federation===
+:''See: [[Federation members]].
+
+===Presidents of the Federation===
+:''See: [[Federation President|Presidents of the United Federation of Planets]].
+
+===Federation Council===
+:''See: [[Federation Council|Council of the United Federation of Planets]].
+
+===Relations with other states===
+:''See: [[Federation Relations with the Klingon Empire]].
+
+====Diplomatic treaties====
+* [[Cheron Accords]]
+* [[Khitomer Accords]]
+* [[Frontier Accord]]
+* [[Neutral Zone Treaty]]
+* [[Treaty of Algeron]]
+* [[Treaty of Alliance]]
+* [[Treaty of Ectair]]
+
+===Symbols===
+Symbols of Federation patriotism include the [[Great Seal of the United Federation of Planets]], which serves as the official emblem of the UFP. The [[Flag of the United Federation of Planets]] is also a prominent Federation symbol, often displayed at government buildings, official events, and at state and Starfleet funerals. The [[Anthem of the United Federation of Planets]] is the official musical composition of the UFP.
+
+===Awards===
+As a [[government]] body, the Federation issues [[award]]s and [[medal]]s for beneficial [[military]], [[medicine|medical]] or exploratory service. While many of these are generally given to members of Starfleet, there are some that are for citizens in general. The constituent [[nation-state]]s of the Federation also sometimes have their own similar awards. One such award that is given to members of [[Starfleet]] for victories in battle is the [[Andorian Battle Star]] which recognizes command officers who demonstrate superior tactical abilities. ({{rpg|FASA RPG|Star Trek: The Next Generation Officer's Manual}})
+
+===Culture===
+There is no official Federation religion, although members are free to practice their own religious and philosophical beliefs, as protected by the Guarantees contained in the [[Articles of the United Federation of Planets]].
+
+Every August 12, Federation citizens observe [[Federation Day]], a patriotic holiday established in remembrance of the founding of the Federation.
+
+===Economy===
+The credit became the Federation's standard currency unit in [[2227]]. ({{rpg|Last Unicorn RPG|All Our Yesterdays: The Time Travel Sourcebook}}) [[Poverty]] was eliminated though a policy of [[Guaranteed personal income]] and public housing. ({{n|TOS|Best Defense}})
+
+===Language===
+:''See main article: '''[[Federation Standard]]'''.''
+
+===Territory===
+====Planets====
+:''See the [[:category:federation worlds|category for Federation worlds]].''
+* [[Earth]]
+* {{planet|Vulcan}}
+* [[Andor]]
+* [[Tellar]]
+* [[Betazed]]
+* [[Pacifica]]
+* [[Beta Nirobi II]]
+* [[Europa Nova]]
+
+====Stars and systems====
+:''See [[Federation stars and star systems]] and the [[:category:federation stars and systems|category for Federation stars and star systems]].''
+
+====Borders====
+* [[Romulan Neutral Zone]]
+* [[Klingon Neutral Zone]]
+* [[Federation-Cardassian border]]
+:''Maps of Federation space can be found the {{r|ST|Star Charts}} and {{rpg|Last Unicorn RPG|The Way of D'era: The Romulan Star Empire}}.''
+
+===Conflicts===
+* [[Earth-Romulan War]]
+* [[Earth-Kzin Wars]]
+* [[Tholian expansionist programs]]
+* [[Four Years War]]
+* [[Galen border conflicts]]
+* [[Federation-Cardassian War]]
+* [[Battle of the Border]] ([[Alternate reality|alternate timeline]])
+* [[Tzenkethi War]]
+* [[Dominion War]]
+* [[Federation-Klingon War of 2405-2410]]
+* [[Iconian War]]
+
+===Alternate timelines and realities===
+In an [[alternate timeline]] created by the [[death]] of [[Gabriel Bell]] prior to the [[Bell Riots]] in [[2024]], [[Earth]] remained a [[pre-warp civilization]], which had never expanded beyond the [[Sol system]] by the [[24th century]]. Consequently, neither the Federation nor [[Starfleet]] ever existed. The {{uSS|Defiant|NX-74205) (I}}, having been protected from the changes in the timeline by a [[subspace bubble]], detected [[Romulan]] transmissions emanating from [[Alpha Centauri]]. This would indicate that the [[Romulan Star Empire]] was able to expand considerably further in this timeline due to the lack of Federation interference. ({{e|DS9|Past Tense, Part I}})
+
+In [[2269]], the Romulans implemented their [[Second History]] project, briefly creating a timeline in which the Federation never existed. ({{n|TOS|Killing Time}})
+
+In another alternate timeline, [[Captain]] [[James T. Kirk]] was unable to prevent the [[assassination]] of [[President of the United Federation of Planets|Federation President]] [[Ra-ghoratreii]] at the [[Khitomer Conference]] in [[2293]], leading to war between the Federation and the Klingon Empire. The Klingons eventually emerged victorious and controlled most of the Federation's former territory by the [[2360s]]. ({{c|TNG|sub={{st|Myriad Universes}}|Do Not Close Your Eyes}})
+
+In another [[Yesterday's Enterprise timeline|alternate timeline]] created when the {{USS|Enterprise|NCC-1701-C|-C}} was accidentally sent through a [[temporal rift]] from [[2344]] to [[2366]], the Federation had been at war with the Klingon Empire for almost 20 years as the ''Enterprise''-C's disappearance resulted in the destruction of the Klingon colony [[Narendra III]]. By 2366, 40 billion people had died in the war and, although it was not generally known, Starfleet believed that surrender would be inevitable within six months. ({{e|TNG|Yesterday's Enterprise}})
+
+In an [[alternate reality]], the [[Borg Collective]] had succeeded in conquering the Federation and much of the Alpha Quadrant by [[2370]]. The {{USS|Enterprise|NCC-1701-D|-D}} was one of the last surviving Federation starships by this time. ({{e|TNG|Parallels}})
+
+In another alternate reality, the Federation had absorbed many of its former enemies including the Klingons, the Romulans, the [[Cardassian]]s, the [[Tzenkethi]] and the [[Breen]] by [[2377]]. ({{n|DS9|Fearful Symmetry}})
+
+In another alternate reality, the Federation had fallen to the Borg by 2377. ({{n|DS9|Fearful Symmetry}})
+
+In another alternate reality, the Klingon Empire had conquered the Federation and most of the Alpha and Beta Quadrants by [[2380]]. ({{n|TNG|Q & A}})
+
+==Appendices==
+
+===References===
+<references />
+
+===Connections===
+{{majorstatesinlocalspace}}
+
+===External links===
+* {{memoryalpha}}
+* {{wikipedia}}
+* {{sfu-wiki|Federation|Federation}}
+
+[[category:states]]
+[[category:alpha Quadrant states]]
+[[category:beta Quadrant states]]
+[[category:alpha and Beta Quadrant states]]
+[[Category:Federation government| ]]
+
+[[de:Vereinigte Föderation der Planeten]]

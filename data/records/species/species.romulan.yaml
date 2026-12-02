@@ -1,0 +1,61 @@
+id: species.romulan
+type: species
+title: Romulan
+aliases:
+- Romulan (mirror)
+- Romulan society
+- Romulan tradition
+- Romulans
+- Species 3783
+tags:
+  status: canon
+  sources:
+  - source: source.memory-alpha-romulan
+    revision_id: 3522815
+  continuity:
+  - prime
+  - omega-001
+  date_range: {}
+  visibility:
+    level: players
+data:
+  classification: Humanoid
+facts:
+- id: ma-planet
+  claim: The Romulan homeworld is Romulus, Romulus system.
+  tags:
+    sources:
+    - source: source.memory-alpha-romulan
+      revision_id: 3522815
+      section: infobox
+- id: ma-quadrant
+  claim: Romulan space is in the Beta Quadrant.
+  tags:
+    sources:
+    - source: source.memory-alpha-romulan
+      revision_id: 3522815
+      section: infobox
+- id: mb-planet
+  claim: The Romulan homeworld is Romulus, originating from Vulcan.
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-romulan
+      revision_id: 972399
+      section: infobox
+    continuity:
+    - apocrypha-general
+- id: mb-classification
+  claim: 'Romulan: mammalian humanoid (Vulcanoid).'
+  field: /classification
+  value: mammalian humanoid (Vulcanoid)
+  tags:
+    status: apocrypha
+    sources:
+    - source: source.memory-beta-romulan
+      revision_id: 972399
+      section: infobox
+    continuity:
+    - apocrypha-general
+notes: Created 2026-12-01 from wiki imports import.memory-alpha-romulan, import.memory-beta-romulan (Arcadia approved
+  creating the proposals). Canon holds in Carrington (omega-001) unless a ruling or a Carrington theory says otherwise (Arcadia, Dec 1).

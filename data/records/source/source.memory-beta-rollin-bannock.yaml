@@ -1,0 +1,71 @@
+id: source.memory-beta-rollin-bannock
+type: source
+title: 'Memory Beta: Rollin Bannock'
+tags:
+  status: apocrypha
+  sources:
+  - source: source.memory-beta-rollin-bannock
+    revision_id: 974729
+  continuity:
+  - apocrypha-general
+  date_range: {}
+  visibility:
+    level: players
+data:
+  kind: wiki-page
+  wiki:
+    site: memory-beta
+    page: Rollin Bannock
+    url: https://memory-beta.fandom.com/wiki/Rollin_Bannock
+    revision_id: 974729
+    retrieved: '2026-12-01'
+    pageid: 8244
+    timestamp: '2026-08-17T22:35:29Z'
+    categories:
+    - Humans
+    - Humans (23rd century)
+    - Memory Beta articles sourced from novels
+    - Starfleet captains
+    - Starfleet personnel
+    - Starfleet personnel (23rd century)
+    - USS Excalibur personnel
+    - USS Republic (NCC-1371) personnel
+    redirects_from:
+    - Bannock
+    infobox:
+      template: characterbox
+      fields:
+        type: fed
+        family: 'no'
+        character name: Rollin Bannock
+        icon1: 40px|Starfleet emblem. 25px|Starfleet assignment insignia.
+        gender: male
+        species: Human
+        rank: captain
+        affiliation: Federation, Starfleet
+        occupation: officer
+        assign: CO, USS Excalibur (2240s) (2240s); CO, USS Republic (NCC-1371) (2250s)
+        insignia: Uniform sleeve.
+    sections:
+    - Biography
+    - Appendices
+    - Connections
+  licence:
+    name: CC BY-SA (Fandom default), with Memory Beta's own non-commercial terms
+    url: https://www.fandom.com/licensing
+    terms:
+    - attribution
+    - non-commercial
+    - share-alike
+    - personal-use-only
+    verified: true
+    verified_from: 'Two sources disagree, so we apply both. (1) The wiki''s configured licence (API siteinfo rightsinfo,
+      read 2026-12-01) is CC-BY-SA, linking Fandom''s licensing page. (2) Memory Beta:Copyrights, revision 226295,
+      which the page itself flags as "may be outdated or incorrect", says text may be reused under its Creative
+      Commons licence if you do not use it commercially, acknowledge authorship and state the licence, and that
+      the site is "for personal and non-profit use only". We follow the stricter union: attribution + share-alike
+      + non-commercial, private to the group.'
+    attribution: Memory Beta (memory-beta.fandom.com), page "Rollin Bannock", revision 974729
+  handling: attribution-required
+  default_status: apocrypha
+  path: data/wiki/memory-beta/rollin-bannock.wiki
