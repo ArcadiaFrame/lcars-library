@@ -20,10 +20,13 @@ python tools/import_project_docs.py   # refresh source records after a new archi
 python tools/import_wiki.py plan      # Memory Alpha / Beta import (spec 07)
 python tools/build_links.py           # backlinks, categories, eras -> build/links.json
 python tools/build_index.py --selftest  # build/library.sqlite for the app; proves the players copy has no GM-only content
+python tools/build_obsidian.py --out "<vault>/LCARS Library"   # read-only Obsidian notes, one per record
 cd app && npm install && npm run dev  # the Library at http://localhost:5173 (see app/README.md)
 ```
 
 The tools read and write UTF-8 themselves, so on Windows `PYTHONUTF8=1` is no longer needed.
+
+**Obsidian:** `tools/build_obsidian.py` writes every record as a markdown note with `[[links]]` between records (default `build/obsidian/`, git-ignored). The Carrington Codex vault keeps a generated `LCARS Library` folder; its own notes link in with `lcars_id`. Notes are never edited: change the YAML and regenerate. The script only replaces files listed in its own manifest and refuses any folder it didn't create.
 
 | Read | What |
 |---|---|
@@ -52,8 +55,11 @@ tests/invalid/      records that must fail validation
 design/             tokens.json (source), tokens.css (built), preview.html
 archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
 tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py, build_index.py,
-                    import_project_docs.py, import_wiki.py (+ wiki/)
-app/                SvelteKit LCARS shell + Library + /api/v1 (reads build/library.sqlite)
+                    build_obsidian.py, import_project_docs.py, import_wiki.py (+ wiki/), create_from_imports.py,
+                    workspace.py (GM workspace saves)
+app/                SvelteKit LCARS shell + Library + GM screen + /api/v1 (reads build/library.sqlite)
+campaign/           GM workspace: records made on the GM screen, their pictures, defaults
+mcp/                MCP server (search, research, workspace notes) over the API
 desktop/            Electron desktop app (local server or network server)
 Dockerfile, docker-compose.yml, docker/   home-network hosting
 ```
