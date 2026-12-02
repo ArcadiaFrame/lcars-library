@@ -8,6 +8,7 @@ Private LCARS library computer for Star Trek Adventures and *Star Trek: Carringt
 
 - **Phase 0 (Spec):** done. Schemas validate the sample records.
 - **Wiki structure + importer:** first sample batch Dec 1, 2026 (9 records from Memory Alpha and Memory Beta, as candidate facts). See [06-wiki-structure.md](docs/spec/06-wiki-structure.md) and [07-wiki-import.md](docs/spec/07-wiki-import.md).
+- **Phase 2 (LCARS shell + Library):** first pass Dec 2, 2026: a SvelteKit app in [app/](app/README.md) over a SQLite index built from the files. See [08-library-app.md](docs/spec/08-library-app.md).
 - **Phase 1 (Migrate):** first pass done Dec 1, 2026. Carrington facts are browsable as files: start at [docs/catalog.md](docs/catalog.md). See [05-phase-1-migration.md](docs/spec/05-phase-1-migration.md).
 
 ```sh
@@ -18,7 +19,11 @@ python tools/build_catalog.py         # docs/catalog.md
 python tools/import_project_docs.py   # refresh source records after a new archive export
 python tools/import_wiki.py plan      # Memory Alpha / Beta import (spec 07)
 python tools/build_links.py           # backlinks, categories, eras -> build/links.json
+python tools/build_index.py --selftest  # build/library.sqlite for the app; proves the players copy has no GM-only content
+cd app && npm install && npm run dev  # the Library at http://localhost:5173 (see app/README.md)
 ```
+
+The tools read and write UTF-8 themselves, so on Windows `PYTHONUTF8=1` is no longer needed.
 
 | Read | What |
 |---|---|
@@ -29,6 +34,7 @@ python tools/build_links.py           # backlinks, categories, eras -> build/lin
 | [docs/spec/05-phase-1-migration.md](docs/spec/05-phase-1-migration.md) | What Phase 1 migrated, the rulings, conventions, open questions |
 | [docs/spec/06-wiki-structure.md](docs/spec/06-wiki-structure.md) | Wiki + Kanka + 5e.tools structure: infoboxes, links and backlinks, categories, redirects, disambiguation, eras, compendium views |
 | [docs/spec/07-wiki-import.md](docs/spec/07-wiki-import.md) | Memory Alpha / Beta importer, licences, scope, first sample |
+| [docs/spec/08-library-app.md](docs/spec/08-library-app.md) | Phase 2 app: build step, GM/players visibility, what the Library does, data gaps |
 | [docs/catalog.md](docs/catalog.md) | Every record, browsable |
 
 ## Layout
@@ -44,8 +50,9 @@ data/records/       the library itself: <type>/<id>.yaml (+ optional <id>.md art
 tests/invalid/      records that must fail validation
 design/             tokens.json (source), tokens.css (built), preview.html
 archive/st-fanfiction/  Arcadia's project docs, verbatim (cited by source.doc-* records)
-tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py,
+tools/              validate.py, build_tokens.py, build_catalog.py, build_links.py, build_index.py,
                     import_project_docs.py, import_wiki.py (+ wiki/)
+app/                SvelteKit LCARS shell + Library (reads build/library.sqlite)
 ```
 
 ## What's in the library
