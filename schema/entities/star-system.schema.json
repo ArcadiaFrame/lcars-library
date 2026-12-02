@@ -26,6 +26,11 @@
           },
           "description": "Catalogue names, e.g. 'HD 26965'."
         },
+        "astra_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$",
+          "description": "The matching entity id in ASTRA's universe catalogue (e.g. 'madena', 'hyg-159'). ASTRA owns geometry and generated contents; the library owns continuity facts. See docs/spec/06-astrometrics-operations.md."
+        },
         "region": {
           "$ref": "../common/ref.schema.json"
         },
