@@ -2,6 +2,12 @@
 
 Decided by Arcadia, Dec 2, 2026: ASTRA and the STA GM Oracle stay **their own repositories**, with their own history and releases. The library links to them and reads their data. Neither is copied into `lcars-library`.
 
+| Repo | Home (Gitea, homelab only) |
+|---|---|
+| lcars-library | http://192.168.1.111:3001/Ty/lcars-library (main remote; GitHub kept as backup) |
+| ASTRA | http://192.168.1.111:3001/Ty/astra |
+| STA GM Oracle | http://192.168.1.111:3001/Ty/sta-oracle |
+
 ## What exists (inspected Dec 2)
 
 | App | Version | Shape | Port |
@@ -13,7 +19,7 @@ Both bind to 127.0.0.1 by default and need no accounts. The library must not cha
 
 ## Repository notes
 
-- ASTRA's release zip is 385 MB. `data/universe.sqlite` (200 MB) is over GitHub's 100 MB file limit; it and the other derived files (`web/data/*.js`, `ASTRA_Campaign_Lab.html`, `bridge_points.json`, logs and screenshots) are rebuilt with ASTRA's own tools (`tools/build_universe.py`, `build.py`), so they belong in release assets or Git LFS, not normal git.
+- ASTRA's release zip is 385 MB. `data/universe.sqlite` (200 MB) is over GitHub's 100 MB file limit, so it can't go to a GitHub backup of the ASTRA repo; Gitea has no such limit. It and the other derived files (`web/data/*.js`, `ASTRA_Campaign_Lab.html`, `bridge_points.json`, logs and screenshots) are rebuilt with ASTRA's own tools (`tools/build_universe.py`, `build.py`), so Git LFS or release assets keep the history small even on Gitea.
 - The scanned commercial star charts (`data/2017.jpg`, `2259.jpg`, `2401.jpg`, `starcharts.jpg`, `toolkit.jpg`, `voyagerPanels.jpg`, `fan*.jpg`) are personal-use references. Keep them in a local folder outside git.
 - Filled Oracle tables and fill reports stay in the Oracle's external data folder (`~/STA-Oracle-data`), never in any repo.
 - `astra-generators.js` is the same file in ASTRA, the Oracle and `archive/st-fanfiction/astra/generator/`.
@@ -29,5 +35,4 @@ Both bind to 127.0.0.1 by default and need no accounts. The library must not cha
 
 ## Open questions
 
-- Are ASTRA and the Oracle already repositories on Arcadia's Gitea? If so, these links point there.
 - Which further integrations Arcadia wants (Kanka, Foundry, others).
