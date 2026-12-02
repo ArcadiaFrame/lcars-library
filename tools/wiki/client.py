@@ -51,7 +51,7 @@ class WikiClient:
         params = {**params, "format": "json", "formatversion": "2"}
         cp = self._cache_path(params, daily)
         if cp.exists():
-            return json.loads(cp.read_text())
+            return json.loads(cp.read_text(encoding="utf-8"))
         if self.offline:
             raise RuntimeError(f"offline and not cached: {params}")
         url = self.api + "?" + urllib.parse.urlencode({**params, "maxlag": "5"})
@@ -78,7 +78,7 @@ class WikiClient:
                 continue
             if "error" in body:
                 raise RuntimeError(f"{self.site} API error: {body['error']}")
-            cp.write_text(json.dumps(body))
+            cp.write_text(json.dumps(body), encoding="utf-8", newline="\n")
             return body
         raise RuntimeError(f"{self.site}: gave up after {self.max_retries} tries: {params}")
 

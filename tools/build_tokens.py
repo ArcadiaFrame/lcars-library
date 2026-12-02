@@ -4,6 +4,7 @@
 Each era becomes a [data-era="..."] block; tng is also the :root default.
 Exit 1 if any contrast check fails, or (with --check) if tokens.css is stale.
 """
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import json, sys
 from pathlib import Path
 
@@ -45,7 +46,7 @@ def build(t):
 
 
 def main():
-    t = json.loads(SRC.read_text())
+    t = json.loads(SRC.read_text(encoding="utf-8"))
     ok = True
     for era, spec in t["eras"].items():
         c = vals(spec["color"])
@@ -61,10 +62,10 @@ def main():
         print(f"{'ok  ' if good else 'FAIL'} status chip {k:<17} black text {r:5.2f} (min 4.5)")
     css = build(t) + "\n"
     if "--check" in sys.argv:
-        if not OUT.exists() or OUT.read_text() != css:
+        if not OUT.exists() or OUT.read_text(encoding="utf-8") != css:
             print("FAIL design/tokens.css is stale: run python tools/build_tokens.py"); ok = False
     else:
-        OUT.write_text(css); print(f"wrote {OUT.relative_to(ROOT)}")
+        OUT.write_text(css, encoding="utf-8", newline="\n"); print(f"wrote {OUT.relative_to(ROOT)}")
     sys.exit(0 if ok else 1)
 
 

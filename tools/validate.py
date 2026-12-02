@@ -10,6 +10,7 @@ Exit code 0 = all good. Warnings never fail the run.
 """
 from __future__ import annotations
 
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import argparse
 import json
 import re
@@ -50,7 +51,7 @@ NEEDS_RULING = {"adopted", "adapted", "not-in-carrington"}
 def load_registry() -> tuple[Registry, dict[str, dict]]:
     resources, entities = [], {}
     for path in sorted(SCHEMA_DIR.rglob("*.schema.json")):
-        schema = json.loads(path.read_text())
+        schema = json.loads(path.read_text(encoding="utf-8"))
         resources.append((schema["$id"], Resource.from_contents(schema)))
         if path.parent.name == "entities":
             entities[path.name.removesuffix(".schema.json")] = schema
@@ -58,7 +59,7 @@ def load_registry() -> tuple[Registry, dict[str, dict]]:
 
 
 def load_yaml(path: Path):
-    with path.open() as f:
+    with path.open(encoding="utf-8") as f:
         return yaml.safe_load(f)
 
 
@@ -266,7 +267,7 @@ def main():
             # Validate the bad file alongside the good records, so cross-record checks can fire.
             validate_files(valid_paths + [bad], registry, entities, continuities, r)
             hits = [e for e in r.errors if e.startswith(str(bad.relative_to(ROOT)))]
-            expect = (bad.read_text().splitlines() or [""])[0].removeprefix("# expect:").strip()
+            expect = (bad.read_text(encoding="utf-8").splitlines() or [""])[0].removeprefix("# expect:").strip()
             matched = bool(hits) and (not expect or any(expect in h for h in hits))
             print(f"  {'pass' if matched else 'FAIL'}  {bad.name}: {hits[0] if hits else 'accepted (should have been rejected)'}")
             ok &= matched

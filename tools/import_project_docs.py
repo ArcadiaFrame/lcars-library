@@ -10,6 +10,7 @@ in their notes, so hand edits are safe. Run again after a newer archive export.
 """
 from __future__ import annotations
 
+import _utf8  # noqa: F401  (UTF-8 console on Windows)
 import re
 from pathlib import Path
 
@@ -44,7 +45,7 @@ def slug(path: str) -> str:
 
 def index_descriptions() -> dict[str, str]:
     out = {}
-    for line in (ARCHIVE / "01-INDEX.md").read_text().splitlines():
+    for line in (ARCHIVE / "01-INDEX.md").read_text(encoding="utf-8").splitlines():
         m = re.match(r"^\| `([^`]+)` \| [^|]* \| (.*) \|$", line)
         if m:
             out[m.group(1)] = m.group(2).strip()
@@ -89,10 +90,10 @@ def main():
         continuity, status, tier = FOLDERS.get(top, (["omega-001"], "proposed", 3))
         if rel in TIER2:
             tier = 2
-        text = f.read_text(errors="replace") if f.suffix in {".md", ".txt", ".csv", ".py", ".js"} else ""
+        text = f.read_text(encoding="utf-8", errors="replace") if f.suffix in {".md", ".txt", ".csv", ".py", ".js"} else ""
         rid = slug(rel)
         target = OUT / f"{rid}.yaml"
-        if target.exists() and MARK not in target.read_text():
+        if target.exists() and MARK not in target.read_text(encoding="utf-8"):
             skipped += 1
             continue
         data = {
@@ -121,7 +122,7 @@ def main():
             "data": data,
             "notes": f"{MARK} (from the Star Trek Fanfiction archive export of 2026-12-01)",
         }
-        target.write_text(yaml.safe_dump(rec, sort_keys=False, allow_unicode=True, width=100))
+        target.write_text(yaml.safe_dump(rec, sort_keys=False, allow_unicode=True, width=100), encoding="utf-8", newline="\n")
         written += 1
     print(f"wrote {written} source records, kept {skipped} hand-edited ones")
 
