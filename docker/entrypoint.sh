@@ -17,9 +17,9 @@ if [ "$BUILD_INDEX" = "1" ]; then
   fi
   build
   if [ "${REINDEX_SECONDS:-0}" -gt 0 ]; then
-    # After a git pull, rebuild when any record, vocab or schema file is newer than the index.
+    # After a git pull, rebuild when any record, vocab, schema or workspace file is newer than the index.
     ( while sleep "$REINDEX_SECONDS"; do
-        if [ -n "$(find "$LCARS_ROOT/data" "$LCARS_ROOT/schema" -type f -newer "$DB" 2>/dev/null | head -n 1)" ]; then
+        if [ -n "$(find "$LCARS_ROOT/data" "$LCARS_ROOT/schema" "${LCARS_WORKSPACE:-$LCARS_ROOT/campaign}" -type f -newer "$DB" 2>/dev/null | head -n 1)" ]; then
           echo "records changed: rebuilding the index"; build || echo "index rebuild failed; keeping the old one"
         fi
       done ) &

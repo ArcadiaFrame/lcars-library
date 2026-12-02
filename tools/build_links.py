@@ -23,7 +23,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import REF_RE, walk_strings  # noqa: E402
+from validate import FILE_LOC_RE, REF_RE, load_yaml, record_files, walk_strings  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "data" / "records"
@@ -34,8 +34,8 @@ NOT_PAGES = {"source", "wiki-import"}  # citations and import staging don't coun
 
 def load():
     recs = {}
-    for f in sorted(REC.rglob("*.yaml")):
-        r = yaml.safe_load(f.read_text(encoding="utf-8"))
+    for f in record_files():
+        r = load_yaml(f)
         recs[r["id"]] = (f, r)
     return recs
 
@@ -78,7 +78,7 @@ def compute(recs: dict, eras: list) -> dict:
         if r["type"] in NOT_PAGES:
             continue
         for loc, s in walk_strings(r):
-            if loc == "/id" or not REF_RE.match(s) or "/sources/" in loc or loc.endswith("/source"):
+            if loc == "/id" or FILE_LOC_RE.search(loc) or not REF_RE.match(s) or "/sources/" in loc or loc.endswith("/source"):
                 continue
             if s.split("#")[0] != rid:
                 backlinks[s.split("#")[0]].add(rid)

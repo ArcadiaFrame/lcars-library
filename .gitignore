@@ -7,3 +7,6 @@ build/
 *.sqlite
 *.db
 .cache/
+
+# Local secrets (docker compose reads LCARS_EDIT_TOKEN from here)
+.env

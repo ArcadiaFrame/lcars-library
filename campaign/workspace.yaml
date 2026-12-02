@@ -1,0 +1,15 @@
+# GM workspace (spec 10): the editable "Kanka mode" part of the Library.
+# Records here use the same schemas as data/records and are built into the same
+# index, but only these can be created and edited from the app, API and MCP.
+# Point LCARS_WORKSPACE at another folder to keep the workspace elsewhere
+# (e.g. its own Gitea repo); it needs records/, media/ and this file.
+
+# Defaults for new entries. GM-only until revealed. [Proposed] Arcadia to adjust.
+defaults:
+  status: carrington          # original to the fic or campaign
+  continuity: [polis-legacy]  # the STA campaign; use omega-001 for fic notes
+  visibility: gm              # switch to players to reveal
+  source: source.gm-workspace
+
+# What the GM screen offers under "New". Any record type can live here.
+create_types: [person, note, session, quest, site, planet, star-system, organization, ship, species, event, phenomenon]

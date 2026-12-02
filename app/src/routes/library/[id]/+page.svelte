@@ -32,6 +32,8 @@
     <span class="mono muted">{cn(r.tags.continuity)}</span>
     {#if r.tags.visibility.level !== 'players'}<span class="gm-flag">GM only</span>{/if}
     {#if r.placeholder}<span class="placeholder-flag">Sample</span>{/if}
+    {#if data.workspace}<span class="ws-flag">GM workspace</span>{/if}
+    {#if data.canEdit}<a class="pill" href="/gm/edit/{data.id}">Edit</a>{/if}
     {#if data.pending.length}<a class="pending" href="#pending">{data.pending.length} pending wiki {data.pending.length === 1 ? 'import' : 'imports'}</a>{/if}
   </div>
   {#if r.aliases.length}<p class="aliases muted">Also: {r.aliases.join(' · ')}</p>{/if}
@@ -58,6 +60,17 @@
 
   <div class="body">
     {#if r.summary}<p class="summary">{r.summary}</p>{/if}
+
+    {#if data.images.length}
+      <div class="gallery">
+        {#each data.images as img}
+          <figure>
+            <a href="/media/{data.id}/{encodeURIComponent(img.file)}" target="_blank" rel="noopener"><img src="/media/{data.id}/{encodeURIComponent(img.file)}" alt={img.caption ?? img.file} loading="lazy" /></a>
+            <figcaption>{img.caption ?? ''}{#if img.credit}<span class="muted"> · {img.credit}</span>{/if}{#if img.tags?.visibility && img.tags.visibility.level !== 'players'} <span class="gm-flag">GM</span>{/if}</figcaption>
+          </figure>
+        {/each}
+      </div>
+    {/if}
 
     {#if data.html}
       <div class="prose">{@html data.html}</div>
@@ -199,6 +212,11 @@
   .catbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: var(--space-8); padding-top: var(--space-3); border-top: 4px solid var(--color-frame-4); }
   .catbar .display { color: var(--color-frame-4); text-transform: uppercase; letter-spacing: 0.05em; }
   .file { margin-left: auto; font-size: 0.75rem; }
+  .ws-flag { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.75rem; padding: 2px 8px 1px; background: var(--color-frame-2); color: #000; border-radius: 3px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-3); margin: var(--space-4) 0; max-width: var(--size-measure); }
+  .gallery figure { margin: 0; background: var(--color-panel); border-top: 4px solid var(--color-frame-3); }
+  .gallery img { display: block; width: 100%; height: 160px; object-fit: cover; }
+  .gallery figcaption { padding: 6px 10px; font-size: 0.85rem; }
   @media (max-width: 1000px) {
     .article { grid-template-columns: minmax(0, 1fr); }
     .infobox, .body { grid-column: 1; grid-row: auto; }

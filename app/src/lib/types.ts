@@ -15,7 +15,8 @@ export const TYPE_LABELS: Record<string, string> = {
   'ship-class': 'Starship classes', 'star-system': 'Star systems', planet: 'Planets', region: 'Regions',
   phenomenon: 'Phenomena', event: 'Events', 'mission-brief': 'Mission briefs', theory: 'Theories',
   publication: 'Publications', award: 'Awards', ruling: 'Rulings', category: 'Categories',
-  disambiguation: 'Disambiguation', source: 'Sources', 'wiki-import': 'Wiki imports (queue)'
+  disambiguation: 'Disambiguation', source: 'Sources', 'wiki-import': 'Wiki imports (queue)',
+  note: 'Notes', session: 'Sessions', quest: 'Quests', site: 'Sites'
 };
 
 export const SOURCE_KIND_LABELS: Record<string, string> = {

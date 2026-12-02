@@ -2,7 +2,8 @@
 //   npm run dev   (or npm start)   then   npm run check:players
 // For every record with GM-only content, fetch its page as a player and fail if
 // any GM-only fact claim, GM-only nested text or GM-only record id shows up
-// anywhere in the HTML (including the page data SvelteKit embeds).
+// anywhere in the HTML (including the page data SvelteKit embeds), the record API
+// or the research dossier for its title.
 // build_index.py --selftest checks the database; this checks the app on top of it.
 import { DatabaseSync } from 'node:sqlite';
 import { join } from 'node:path';
@@ -37,7 +38,9 @@ for (const r of rows) {
   for (const s of [...secrets]) if (players.includes(JSON.stringify(s).slice(1, -1))) secrets.delete(s);
   // The page as a player, and the same record from the API as a player.
   const html = (await (await fetch(`${BASE}/library/${r.id}`, { headers })).text())
-    + (await (await fetch(`${BASE}/api/v1/records/${r.id}`, { headers: { 'x-lcars-view': 'players' } })).text());
+    + (await (await fetch(`${BASE}/api/v1/records/${r.id}`, { headers: { 'x-lcars-view': 'players' } })).text())
+    // The research dossier for this record's title, as a player (JSON carries the markdown too).
+    + (await (await fetch(`${BASE}/api/v1/research?view=players&limit=5&q=${encodeURIComponent(rec.title)}`)).text());
   const plain = html.replace(/\\"/g, '"').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
   for (const s of secrets) {
     if (plain.includes(s)) { failures++; console.log(`LEAK ${r.id}: "${s.slice(0, 70)}…"`); }

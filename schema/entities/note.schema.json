@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/note.schema.json",
+  "title": "Note",
+  "description": "A GM note or journal entry (Kanka 'note'/'journal'). Usually in the GM workspace (spec 10).",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "note"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^note\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "note",
+            "journal",
+            "idea",
+            "todo",
+            "handout"
+          ],
+          "description": "handout = meant to be shown to players once visibility allows."
+        },
+        "written": {
+          "type": "string",
+          "format": "date",
+          "description": "Real-world date written."
+        },
+        "about": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "description": "Records this note is mainly about."
+        },
+        "pinned": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lcars-library.invalid/schema/entities/session.schema.json",
+  "title": "Campaign session",
+  "description": "One played session of a campaign (Captain's Log): when it was played, the in-universe date, who was there and what happened.",
+  "allOf": [
+    {
+      "$ref": "../common/record.schema.json"
+    }
+  ],
+  "properties": {
+    "type": {
+      "const": "session"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^session\\.[a-z0-9][a-z0-9-]*$"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "campaign": {
+          "type": "string",
+          "description": "Campaign name, e.g. Polis Legacy."
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "played": {
+          "type": "string",
+          "format": "date",
+          "description": "Real-world date played."
+        },
+        "when": {
+          "$ref": "../common/in-universe-date.schema.json"
+        },
+        "players": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Player names (real people) present."
+        },
+        "characters": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "description": "Player characters present (person.*)."
+        },
+        "where": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "description": "Places visited."
+        },
+        "quests": {
+          "type": "array",
+          "items": {
+            "$ref": "../common/ref.schema.json"
+          },
+          "description": "Quests touched (quest.*)."
+        },
+        "recap": {
+          "type": "string",
+          "description": "Short recap; the full log goes in the .md body."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "unevaluatedProperties": false
+}

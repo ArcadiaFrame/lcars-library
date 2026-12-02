@@ -284,3 +284,51 @@ export function resolveTitle(title: string, view: View) {
   const disambiguation = dis && titles([dis], view).has(dis) ? dis : null;
   return { matches, disambiguation };
 }
+
+export function isWorkspaceRecord(id: string): boolean {
+  return !!one('SELECT workspace FROM records WHERE id = ?', id)?.workspace;
+}
+
+/** Recent workspace records, newest file first is not tracked, so by type then title. */
+export function workspaceRecords(view: View): (Summary & { path: string })[] {
+  return all(`SELECT ${SUMMARY_COLS}, r.path FROM records r WHERE r.workspace = 1 AND r.type != 'source' AND ${visibleClause(view)}
+              ORDER BY r.type, r.sort_title`).map((r) => ({ ...toSummary(r), path: r.path }));
+}
+
+// ---------------------------------------------------------------- research (spec 10)
+/** Full-text hits ranked by relevance, with a short snippet. Every word first; any word if that finds little. */
+export function rankedSearch(q: string, view: View, limit = 8): (Summary & { snippet: string; rank: number })[] {
+  const words = q.normalize('NFKC').match(/[\p{L}\p{N}]+/gu) ?? [];
+  if (!words.length) return [];
+  const body = view === 'players' ? 4 : 5;
+  const cols = view === 'players' ? '{title aliases summary body_players}' : '{title aliases summary body_gm}';
+  const run = (expr: string) => all(
+    `SELECT ${SUMMARY_COLS}, snippet(search, ${body}, '«', '»', ' … ', 24) AS snip,
+            bm25(search, 0, 10, 6, 3, 1, 1) AS rank
+       FROM search s JOIN records r ON r.id = s.id
+      WHERE search MATCH ? AND ${visibleClause(view)} AND r.type NOT IN ('wiki-import', 'source')
+      ORDER BY rank LIMIT ?`, `${cols}: ${expr}`, limit);
+  let rows = run(ftsQuery(q));
+  if (rows.length < Math.min(3, limit) && words.length > 1) {
+    const seen = new Set(rows.map((r) => r.id));
+    const stop = new Set(['the', 'a', 'an', 'of', 'and', 'or', 'in', 'on', 'to', 'is', 'was', 'what', 'who', 'why', 'how', 'did', 'does', 'with', 'for']);
+    const any = words.filter((w) => !stop.has(w.toLowerCase())).map((w) => `"${w}"*`).join(' OR ');
+    if (any) rows = [...rows, ...run(any).filter((r) => !seen.has(r.id))].slice(0, limit);
+  }
+  return rows.map((r) => ({ ...toSummary(r), snippet: String(r.snip ?? ''), rank: Number(r.rank) }));
+}
+
+/** Records one step away from `id` (relations both ways and article links both ways), as the view may see them. */
+export function neighbours(id: string, view: View): { id: string; via: string }[] {
+  return all(
+    `SELECT dst AS id, 'relation:' || type AS via FROM relations WHERE src = ? AND (players = 1 OR ? = 0)
+     UNION SELECT src, 'relation-in:' || type FROM relations WHERE dst = ? AND (players = 1 OR ? = 0)
+     UNION SELECT dst, 'link' FROM links WHERE src = ? AND (players = 1 OR ? = 0)
+     UNION SELECT src, 'linked-from' FROM links WHERE dst = ? AND (players = 1 OR ? = 0)`,
+    id, pl(view), id, pl(view), id, pl(view), id, pl(view)) as any;
+}
+
+export function summaries(ids: string[], view: View): Summary[] {
+  if (!ids.length) return [];
+  return all(`SELECT ${SUMMARY_COLS} FROM records r WHERE ${visibleClause(view)} AND r.id IN (${ids.map(() => '?').join(',')})`, ...ids).map(toSummary);
+}

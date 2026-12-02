@@ -32,7 +32,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_links import ARTICLE_LINK, NOT_PAGES, compute, load, years  # noqa: E402
-from validate import REF_RE, walk_strings  # noqa: E402
+from validate import FILE_LOC_RE, REF_RE, relpath, walk_strings, workspace_dir  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 VOCAB = ROOT / "data" / "vocab"
@@ -47,7 +47,8 @@ CREATE TABLE records (
   summary TEXT, status TEXT NOT NULL, visibility TEXT NOT NULL, placeholder INTEGER NOT NULL,
   year_from INTEGER, year_to INTEGER, path TEXT NOT NULL,
   json_gm TEXT NOT NULL, json_players TEXT,           -- json_players NULL = hidden from players
-  article_gm TEXT, article_players TEXT, has_gm_content INTEGER NOT NULL
+  article_gm TEXT, article_players TEXT, has_gm_content INTEGER NOT NULL,
+  workspace INTEGER NOT NULL DEFAULT 0  -- 1 = GM workspace record (editable, spec 10)
 );
 -- Facets. "players" = 1 when the value is visible in the players view.
 CREATE TABLE facet (record_id TEXT NOT NULL, kind TEXT NOT NULL, value TEXT NOT NULL, players INTEGER NOT NULL);
@@ -77,6 +78,8 @@ TREE_FIELDS = [
     ("planet", "/system", "system"),
     ("planet", "/located_in", "located in"),
     ("category", "/parents", "parent"),
+    ("site", "/located_in", "located in"),
+    ("quest", "/parent", "parent"),
 ]
 TREE_RELATIONS = {"located-in", "part-of", "orbits", "subordinate-to"}
 TREE_CHILDREN = [("star-system", "/bodies")]  # parent lists its children
@@ -151,7 +154,7 @@ def pointer(data, ptr):
 
 def refs(node) -> set[str]:
     return {s.split("#")[0] for loc, s in walk_strings(node)
-            if loc != "/id" and REF_RE.match(s) and "/sources/" not in loc and not loc.endswith("/source")}
+            if loc != "/id" and not FILE_LOC_RE.search(loc) and REF_RE.match(s) and "/sources/" not in loc and not loc.endswith("/source")}
 
 
 def article_text(rec: dict, path: Path, players: bool, hidden_facts: set[str]) -> str | None:
@@ -189,12 +192,14 @@ def git_commit() -> str:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(ROOT / "build" / "library.sqlite"))
+    # LIBRARY_DB (as the app uses it) wins, so a save from the GM screen rebuilds the index the app reads.
+    ap.add_argument("--out", default=os.environ.get("LIBRARY_DB") or str(ROOT / "build" / "library.sqlite"))
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args()
     t0 = time.time()
 
     recs = load()
+    ws = workspace_dir().resolve()
     eras = yaml.safe_load((VOCAB / "eras.yaml").read_text(encoding="utf-8"))
     computed = compute(recs, eras)
     vocab = {name: yaml.safe_load((VOCAB / f"{name}.yaml").read_text(encoding="utf-8"))
@@ -226,14 +231,14 @@ def main():
         art_gm = article_text(r, f, False, set())
         art_pl = article_text(r, f, True, hidden_facts) if players_rec is not None else None
         span = years(r) if r["type"] not in NOT_PAGES else None
-        db.execute("INSERT INTO records VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+        db.execute("INSERT INTO records VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             rid, r["type"], r["title"], r["title"].casefold().removeprefix("the ").removeprefix("uss "),
             r.get("summary"), r["tags"]["status"], top, int(bool(r.get("placeholder"))),
             span[0] if span else None, span[1] if span else None,
-            f.relative_to(ROOT).as_posix(),
+            relpath(f),
             json.dumps(r, ensure_ascii=False, default=str),
             json.dumps(players_rec, ensure_ascii=False, default=str) if players_rec is not None else None,
-            art_gm, art_pl, has_gm))
+            art_gm, art_pl, has_gm, int(f.resolve().is_relative_to(ws))))
 
         # Facets: every status / continuity / source used anywhere in the record, so
         # "Adapted" finds Gary Mitchell (canon record, adapted fact).
@@ -324,6 +329,7 @@ def main():
         "titles_count": str(len(titles)),
         "built_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "commit": git_commit(),
+        "workspace": workspace_dir().as_posix(),
     }
     db.executemany("INSERT INTO meta VALUES (?,?)", meta.items())
     db.commit()

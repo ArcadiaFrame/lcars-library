@@ -5,8 +5,9 @@ export interface Node { id: string; title: string; type: string; status: string;
 
 // Kanka-style trees. Places nest quadrant › region › system › planet; organisations by parent.
 export const TREES = [
-  { key: 'places', label: 'Places', types: ['region', 'star-system', 'planet', 'phenomenon'] },
+  { key: 'places', label: 'Places', types: ['region', 'star-system', 'planet', 'site', 'phenomenon'] },
   { key: 'organizations', label: 'Organizations', types: ['organization'] },
+  { key: 'quests', label: 'Quests', types: ['quest'] },
   { key: 'categories', label: 'Categories', types: ['category'] }
 ];
 

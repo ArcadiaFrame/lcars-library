@@ -88,6 +88,7 @@ function buildIndex(repo, python) {
 
 function newestMtime(dir) {
   let newest = 0;
+  if (!fs.existsSync(dir)) return newest;
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     newest = Math.max(newest, e.isDirectory() ? newestMtime(p) : fs.statSync(p).mtimeMs);
@@ -112,6 +113,8 @@ async function startLocal(s) {
     env: {
       ...process.env, ELECTRON_RUN_AS_NODE: '1', NODE_NO_WARNINGS: '1',
       PORT: String(port), HOST: '127.0.0.1', LIBRARY_DB: db, LCARS_ROOT: s.repo,
+      // GM screen saves run tools/workspace.py with the same Python (HOST 127.0.0.1 = edit allowed).
+      LCARS_PYTHON: [python[0], ...python[1]].join(' '),
       ...(s.players ? { LCARS_VIEW: 'players' } : {})
     },
     windowsHide: true
@@ -127,7 +130,7 @@ async function startLocal(s) {
   reindexTimer = setInterval(async () => {
     try {
       const built = fs.statSync(db).mtimeMs;
-      if (newestMtime(path.join(s.repo, 'data')) > built) await buildIndex(s.repo, python);
+      if (Math.max(newestMtime(path.join(s.repo, 'data')), newestMtime(path.join(s.repo, 'campaign'))) > built) await buildIndex(s.repo, python);
     } catch (e) { console.error('[lcars] reindex failed:', e.message); }
   }, 30000);
   return serverUrl;

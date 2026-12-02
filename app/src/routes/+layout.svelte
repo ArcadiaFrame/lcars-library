@@ -10,10 +10,11 @@
 
   let { data, children } = $props();
 
-  // Modules from the roadmap. Only the Library exists yet; the rest show their phase.
+  // Modules from the roadmap; later ones show their phase. The GM screen shows in GM view only.
   const modules = [
     { href: '/library', label: 'Library', code: '01', phase: 0 },
     { href: '/library/nesting', label: 'Nesting', code: '01-2', phase: 0, sub: true },
+    { href: '/gm', label: 'GM screen', code: '00', phase: 0, gm: true },
     { href: null, label: 'Adjudication', code: '02', phase: 3 },
     { href: null, label: 'Compendium', code: '03', phase: 4 },
     { href: null, label: 'Chronometrics', code: '04', phase: 5 },
@@ -40,7 +41,7 @@
   </header>
 
   <nav class="sidebar" aria-label="Modules">
-    {#each modules as m}
+    {#each modules.filter((m) => !m.gm || prefs.view === 'gm') as m}
       {#if m.href}
         <a class="mod" class:sub={m.sub} class:active={active(m.href)} href={m.href} aria-current={active(m.href) ? 'page' : undefined}>
           <span class="code">{m.code}</span><span class="lbl">{m.label}</span>

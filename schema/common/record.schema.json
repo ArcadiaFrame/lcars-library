@@ -69,6 +69,34 @@
     "placeholder": {
       "type": "boolean",
       "description": "true = sample or guessed content that must be checked before use."
+    },
+    "images": {
+      "type": "array",
+      "description": "Pictures for this record (e.g. ASTRA screenshots of a system), stored beside the record under media/<record id>/. Each image may have its own tags (e.g. visibility: gm until revealed). Spec 10.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._ -]*\\.(png|jpg|jpeg|webp|gif)$",
+            "description": "File name in media/<record id>/."
+          },
+          "caption": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string",
+            "description": "Where it came from, e.g. 'ASTRA 0.16 screenshot'."
+          },
+          "tags": {
+            "$ref": "tags.schema.json#/$defs/partial"
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

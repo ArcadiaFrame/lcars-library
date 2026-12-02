@@ -1,0 +1,14 @@
+id: source.gm-workspace
+type: source
+title: GM workspace (entered in the Library)
+summary: Entries Arcadia makes in the Library's GM screen, API or MCP tools. Spec 10.
+tags:
+  status: carrington
+  sources: [{ source: source.gm-workspace }]
+  continuity: [polis-legacy, omega-001]
+  date_range: {}
+  visibility: { level: gm }
+data:
+  kind: other
+  handling: own-work
+  default_status: carrington

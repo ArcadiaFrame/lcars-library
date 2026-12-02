@@ -4,6 +4,8 @@
 # Homelab only: never forward these ports on the router.
 # The GM service shows GM-only content to anyone who can reach its port. Give the
 # group the players port; to keep GM on this machine only, set LCARS_GM_BIND=127.0.0.1.
+# GM screen editing: put LCARS_EDIT_TOKEN=some-long-secret in a .env file next to this
+# one (git-ignored). Without it the GM service is read-only. The players copy never edits.
 
 services:
   library:
@@ -15,9 +17,11 @@ services:
       - "${LCARS_GM_BIND:-0.0.0.0}:${LCARS_GM_PORT:-3000}:3000"
     volumes:
       - ./:/library:ro          # the records (source of truth), read-only
+      - ./campaign:/library/campaign   # the GM workspace: the GM screen writes here
       - index:/data             # build/library.sqlite lives here, rebuilt any time
     environment:
       REINDEX_SECONDS: "60"     # rebuild within a minute of a git pull; 0 = only on start
+      LCARS_EDIT_TOKEN: "${LCARS_EDIT_TOKEN:-}"   # empty = no editing over the network
 
   library-players:
     profiles: ["players"]
@@ -29,6 +33,7 @@ services:
       - "${LCARS_PLAYERS_BIND:-0.0.0.0}:${LCARS_PLAYERS_PORT:-3001}:3000"
     volumes:
       - index:/data:ro          # no records mounted: this copy only ever reads the index
+      - ./campaign/media:/library/campaign/media:ro   # pictures; served only when revealed
     environment:
       LCARS_VIEW: players       # no GM switch; GM-only content never leaves the server
       BUILD_INDEX: "0"

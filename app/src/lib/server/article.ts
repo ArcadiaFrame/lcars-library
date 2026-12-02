@@ -1,6 +1,6 @@
 import {
   backlinks, categoryMembers, childrenOf, citedBy, getRecord, incomingRelations, meta,
-  parentsOf, pendingImports, recordFacets, titles
+  isWorkspaceRecord, parentsOf, pendingImports, recordFacets, titles
 } from './db';
 import { renderArticle, type FactInfo } from './markdown';
 import { effective, pointer, factContinuity } from '$lib/effective';
@@ -80,6 +80,8 @@ export function loadArticle(id: string, view: View, lens: string) {
     id: rec.id,
     summary,
     path,
+    workspace: isWorkspaceRecord(rec.id),
+    images: (rec.images ?? []) as { file: string; caption?: string; credit?: string; tags?: any }[],
     rec: { title: rec.title, type: rec.type, summary: rec.summary, aliases: rec.aliases ?? [], notes: rec.notes ?? null,
            tags: rec.tags, relations: rec.relations ?? [], see_also: rec.see_also ?? [], placeholder: !!rec.placeholder },
     lens,
