@@ -38,6 +38,8 @@
   --color-frame-2: #CC99CC;
   --color-frame-3: #9999FF;
   --color-frame-4: #FFCC99;
+  --color-frame-5: #FFCC66;
+  --color-frame-6: #CC6666;
   --color-accent: #99CCFF;
   --color-on-frame: #000000;
   --color-alert-red: #FF3B30;
@@ -61,6 +63,8 @@
   --color-frame-2: #F2C12E;
   --color-frame-3: #3D7DD8;
   --color-frame-4: #3FB56B;
+  --color-frame-5: #E8A33D;
+  --color-frame-6: #E85A4F;
   --color-accent: #F2C12E;
   --color-on-frame: #000000;
   --color-alert-red: #FF3B30;
@@ -72,5 +76,105 @@
   --shape-frame-bar: 20px;
   --shape-sidebar: 140px;
   --shape-gap: 4px;
+}
+
+/* Late-24th-century LCARS: warmer oranges, deeper violets and blues. Fan approximation. */
+[data-era="voyager"] {
+  --color-bg: #000000;
+  --color-panel: #0B0B12;
+  --color-text: #F3E9DC;
+  --color-text-muted: #B8AFA4;
+  --color-frame-1: #FF9966;
+  --color-frame-2: #CC99CC;
+  --color-frame-3: #9966CC;
+  --color-frame-4: #FFCC99;
+  --color-frame-5: #FFAA66;
+  --color-frame-6: #D45050;
+  --color-accent: #6699CC;
+  --color-on-frame: #000000;
+  --color-alert-red: #FF3B30;
+  --color-alert-yellow: #FFD60A;
+  --color-focus: #FFFFFF;
+  --shape-elbow-radius: 64px;
+  --shape-elbow-inner-radius: 28px;
+  --shape-pill-radius: 999px;
+  --shape-frame-bar: 28px;
+  --shape-sidebar: 160px;
+  --shape-gap: 6px;
+}
+
+/* 2380s second-contact style: brighter, more saturated blocks. Fan approximation. */
+[data-era="cerritos"] {
+  --color-bg: #000000;
+  --color-panel: #0B0B12;
+  --color-text: #F3E9DC;
+  --color-text-muted: #B8AFA4;
+  --color-frame-1: #FF8C1A;
+  --color-frame-2: #C08CFF;
+  --color-frame-3: #7A7AFF;
+  --color-frame-4: #FFB86B;
+  --color-frame-5: #FFD23F;
+  --color-frame-6: #E8453C;
+  --color-accent: #4FB3FF;
+  --color-on-frame: #000000;
+  --color-alert-red: #FF3B30;
+  --color-alert-yellow: #FFD60A;
+  --color-focus: #FFFFFF;
+  --shape-elbow-radius: 64px;
+  --shape-elbow-inner-radius: 28px;
+  --shape-pill-radius: 999px;
+  --shape-frame-bar: 28px;
+  --shape-sidebar: 160px;
+  --shape-gap: 6px;
+}
+
+/* 2400s steel-blue style with cyan and amber highlights. Fan approximation. */
+[data-era="titan"] {
+  --color-bg: #000000;
+  --color-panel: #0A0F18;
+  --color-text: #F3E9DC;
+  --color-text-muted: #B8AFA4;
+  --color-frame-1: #4F8FC0;
+  --color-frame-2: #7E8FB8;
+  --color-frame-3: #5F7FAF;
+  --color-frame-4: #A9C4DD;
+  --color-frame-5: #E8A35A;
+  --color-frame-6: #D9534F;
+  --color-accent: #66D4E8;
+  --color-on-frame: #000000;
+  --color-alert-red: #FF3B30;
+  --color-alert-yellow: #FFD60A;
+  --color-focus: #FFFFFF;
+  --shape-elbow-radius: 64px;
+  --shape-elbow-inner-radius: 28px;
+  --shape-pill-radius: 999px;
+  --shape-frame-bar: 28px;
+  --shape-sidebar: 160px;
+  --shape-gap: 6px;
+}
+
+/* Alert mode, not a period: every frame red. Apps may pulse it. */
+[data-era="redalert"] {
+  --color-bg: #000000;
+  --color-panel: #120808;
+  --color-text: #F3E9DC;
+  --color-text-muted: #B8AFA4;
+  --color-frame-1: #FF3333;
+  --color-frame-2: #E04848;
+  --color-frame-3: #D04545;
+  --color-frame-4: #FF8080;
+  --color-frame-5: #FFAAAA;
+  --color-frame-6: #FF0000;
+  --color-accent: #FF6666;
+  --color-on-frame: #000000;
+  --color-alert-red: #FF3B30;
+  --color-alert-yellow: #FFD60A;
+  --color-focus: #FFFFFF;
+  --shape-elbow-radius: 64px;
+  --shape-elbow-inner-radius: 28px;
+  --shape-pill-radius: 999px;
+  --shape-frame-bar: 28px;
+  --shape-sidebar: 160px;
+  --shape-gap: 6px;
 }
 
