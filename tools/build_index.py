@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sqlite3
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -87,11 +88,21 @@ def level(tags: dict | None, inherited: str) -> str:
     return inherited
 
 
+HIDDEN_IDS: set[str] = set()   # GM-only record ids, filled in main()
+POINTER_KEYS = {"source", "target", "ref", "record"}  # a dict that only exists to point at something
+
+
+def hidden_ref(v) -> bool:
+    return isinstance(v, str) and v.split("#")[0] in HIDDEN_IDS
+
+
 def redact(node, inherited: str):
-    """Copy of node with every tagged value the players may not see removed (None = drop)."""
+    """Copy of node with everything the players may not see removed (None = drop): values
+    tagged GM-only, and every mention of a GM-only record's id (an id like
+    ruling.gary-mitchell-survives is itself a spoiler)."""
     if isinstance(node, dict):
         lv = level(node.get("tags"), inherited)
-        if lv in HIDDEN_FROM_PLAYERS:
+        if lv in HIDDEN_FROM_PLAYERS or any(hidden_ref(node.get(k)) for k in POINTER_KEYS):
             return None
         out = {}
         for k, v in node.items():
@@ -101,7 +112,9 @@ def redact(node, inherited: str):
         return out
     if isinstance(node, list):
         out = [redact(v, inherited) for v in node]
-        return [v for v in out if v is not None or False]
+        return [v for v in out if v is not None]
+    if hidden_ref(node):
+        return None
     return node
 
 
@@ -152,6 +165,8 @@ def article_text(rec: dict, path: Path, players: bool, hidden_facts: set[str]) -
     if players:
         text = GM_BLOCK.sub("", text)
         text = FACT_BLOCK.sub(lambda m: "" if m.group(1) in hidden_facts else m.group(0), text)
+        # A link to a GM-only record keeps its label as plain text and loses the id.
+        text = ARTICLE_LINK.sub(lambda m: (m.group(3) or "|")[1:] if m.group(1) in HIDDEN_IDS else m.group(0), text)
     return text
 
 
@@ -160,6 +175,16 @@ def plain(md: str | None) -> str:
         return ""
     md = ARTICLE_LINK.sub(lambda m: (m.group(3) or "|" + m.group(1))[1:], md)
     return re.sub(r"[#*_`>]|^:::.*$", " ", md, flags=re.M)
+
+
+def git_commit() -> str:
+    """Short commit of the records, or "unknown" (no git in the Docker image, or not a checkout)."""
+    try:
+        out = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"],
+                             capture_output=True, text=True, timeout=10)
+        return out.stdout.strip() or "unknown"
+    except (OSError, subprocess.SubprocessError):
+        return "unknown"
 
 
 def main():
@@ -188,6 +213,7 @@ def main():
     visible = {}  # id -> visible to players
     for rid, (f, r) in recs.items():
         visible[rid] = r["tags"]["visibility"]["level"] not in HIDDEN_FROM_PLAYERS
+    HIDDEN_IDS.update(rid for rid, v in visible.items() if not v)
 
     n_gm_bits = 0
     for rid, (f, r) in recs.items():
@@ -219,12 +245,12 @@ def main():
             for c in eff.get("continuity") or []:
                 facets.add(("continuity", c, pl))
             for s in eff.get("sources") or []:
-                facets.add(("source", s["source"], pl))
+                facets.add(("source", s["source"], int(pl and s["source"] not in HIDDEN_IDS)))
                 facets.add(("source_kind", source_kind.get(s["source"], "other"), pl))
         for era in computed["eras"].get(rid, []):
             facets.add(("era", era, int(visible[rid])))
         for c in computed["categories"].get(rid, []):
-            facets.add(("category", c, int(visible[rid])))
+            facets.add(("category", c, int(visible[rid] and visible.get(c, False))))
         # A value visible to players is also visible to the GM; keep only the most open row.
         best = {}
         for k, v, pl in facets:
@@ -297,7 +323,7 @@ def main():
         "source_kinds": json.dumps(sorted(set(source_kind.values()))),
         "titles_count": str(len(titles)),
         "built_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "commit": os.popen(f'git -C "{ROOT}" rev-parse --short HEAD').read().strip() or "unknown",
+        "commit": git_commit(),
     }
     db.executemany("INSERT INTO meta VALUES (?,?)", meta.items())
     db.commit()
@@ -333,6 +359,9 @@ def selftest(path: Path, recs: dict) -> int:
             if level(fact.get("tags"), top) in HIDDEN_FROM_PLAYERS:
                 if f"{rid}#{fact['id']}" in (art or "") or fact["claim"] in pj:
                     problems.append(f"{rid}#{fact['id']}: GM-only fact visible to players")
+        mentioned = ({x.split("#")[0] for _, x in walk_strings(rec)} | {m.group(1) for m in ARTICLE_LINK.finditer(art or "")}) & hidden_ids
+        if mentioned:
+            problems.append(f"{rid}: players copy names GM-only record(s) {sorted(mentioned)[:3]}")
         if art and GM_BLOCK.search(art):
             problems.append(f"{rid}: ::: gm block in players article")
     n = db.execute("SELECT count(*) FROM search s JOIN records r ON r.id = s.id "
@@ -343,6 +372,11 @@ def selftest(path: Path, recs: dict) -> int:
                    "WHERE l.players = 1 AND r.json_players IS NULL").fetchone()[0]
     if n:
         problems.append(f"{n} players links come from GM-only records")
+    for table, col in (("facet", "value"), ("links", "dst"), ("relations", "dst"), ("tree", "parent")):
+        n = db.execute(f"SELECT count(*) FROM {table} t JOIN records r ON r.id = t.{col} "
+                       "WHERE t.players = 1 AND r.json_players IS NULL").fetchone()[0]
+        if n:
+            problems.append(f"{n} players rows in {table} point at GM-only records")
     for p in problems:
         print("FAIL", p)
     print(f"selftest: {'ok' if not problems else f'{len(problems)} problems'} "

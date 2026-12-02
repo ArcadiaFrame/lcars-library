@@ -35,21 +35,27 @@ for (const r of rows) {
   gmStrings(rec, rec.tags.visibility.level, secrets);
   // A string that the players copy legitimately also holds (e.g. repeated text) is not a secret.
   for (const s of [...secrets]) if (players.includes(JSON.stringify(s).slice(1, -1))) secrets.delete(s);
-  const html = await (await fetch(`${BASE}/library/${r.id}`, { headers })).text();
+  // The page as a player, and the same record from the API as a player.
+  const html = (await (await fetch(`${BASE}/library/${r.id}`, { headers })).text())
+    + (await (await fetch(`${BASE}/api/v1/records/${r.id}`, { headers: { 'x-lcars-view': 'players' } })).text());
   const plain = html.replace(/\\"/g, '"').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
   for (const s of secrets) {
     if (plain.includes(s)) { failures++; console.log(`LEAK ${r.id}: "${s.slice(0, 70)}…"`); }
   }
   for (const id of gmOnly) {
-    if (html.includes(`/library/${id}"`)) { failures++; console.log(`LEAK ${r.id}: links to GM-only ${id}`); }
+    if (html.includes(`/library/${id}"`) || html.includes(`"${id}"`) || html.includes(`"${id}#`)) { failures++; console.log(`LEAK ${r.id}: names GM-only ${id}`); }
   }
 }
 for (const id of gmOnly.slice(0, 40)) {
   const res = await fetch(`${BASE}/library/${id}`, { headers });
   if (res.status !== 404) { failures++; console.log(`LEAK ${id}: GM-only record served to players (${res.status})`); }
+  const api = await fetch(`${BASE}/api/v1/records/${id}?view=players`);
+  if (api.status !== 404) { failures++; console.log(`LEAK ${id}: GM-only record served by the API to players (${api.status})`); }
 }
-const list = await (await fetch(`${BASE}/library?type=${['ruling', 'theory', 'publication'].join('&type=')}`, { headers })).text();
-for (const id of gmOnly) if (list.includes(`/library/${id}"`)) { failures++; console.log(`LEAK browse lists GM-only ${id}`); }
+const list = await (await fetch(`${BASE}/library?type=${['ruling', 'theory', 'publication'].join('&type=')}`, { headers })).text()
+  + await (await fetch(`${BASE}/api/v1/records?view=players&page_size=200&type=ruling,theory,publication,mission-brief,organization,event,ship,category`)).text()
+  + await (await fetch(`${BASE}/api/v1/tree?view=players`)).text();
+for (const id of gmOnly) if (list.includes(`/library/${id}"`) || list.includes(`"${id}"`)) { failures++; console.log(`LEAK browse/API lists GM-only ${id}`); }
 
 console.log(`players view: ${rows.length} pages with GM-only content checked, ${Math.min(40, gmOnly.length)} GM-only records probed: ${failures ? failures + ' leaks' : 'no leaks'}`);
 process.exit(failures ? 1 : 0);

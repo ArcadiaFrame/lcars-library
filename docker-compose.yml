@@ -1,0 +1,37 @@
+# LCARS Library on the home network. From this folder:
+#   docker compose up -d --build                      # GM view on port 3000
+#   docker compose --profile players up -d --build    # + players-only copy on port 3001
+# Homelab only: never forward these ports on the router.
+# The GM service shows GM-only content to anyone who can reach its port. Give the
+# group the players port; to keep GM on this machine only, set LCARS_GM_BIND=127.0.0.1.
+
+services:
+  library:
+    build: .
+    image: lcars-library:latest
+    container_name: lcars-library
+    restart: unless-stopped
+    ports:
+      - "${LCARS_GM_BIND:-0.0.0.0}:${LCARS_GM_PORT:-3000}:3000"
+    volumes:
+      - ./:/library:ro          # the records (source of truth), read-only
+      - index:/data             # build/library.sqlite lives here, rebuilt any time
+    environment:
+      REINDEX_SECONDS: "60"     # rebuild within a minute of a git pull; 0 = only on start
+
+  library-players:
+    profiles: ["players"]
+    image: lcars-library:latest
+    container_name: lcars-library-players
+    restart: unless-stopped
+    depends_on: [library]
+    ports:
+      - "${LCARS_PLAYERS_BIND:-0.0.0.0}:${LCARS_PLAYERS_PORT:-3001}:3000"
+    volumes:
+      - index:/data:ro          # no records mounted: this copy only ever reads the index
+    environment:
+      LCARS_VIEW: players       # no GM switch; GM-only content never leaves the server
+      BUILD_INDEX: "0"
+
+volumes:
+  index:

@@ -206,14 +206,14 @@ export function ftsQuery(q: string): string {
   return words.map((w, i) => `"${w}"${i === words.length - 1 ? '*' : ''}`).join(' ');
 }
 
-export function browse(f: Filters, view: View) {
+export function browse(f: Filters, view: View, pageSize = PAGE_SIZE) {
   const w = where(f, view);
   const order = f.sort === 'year' ? 'r.year_from IS NULL, r.year_from, r.sort_title'
     : f.sort === 'type' ? 'r.type, r.sort_title' : 'r.sort_title';
   const total = one(`SELECT count(*) AS n FROM records r WHERE ${w.sql}`, ...w.params)!.n as number;
   const page = Math.max(1, f.page ?? 1);
   const rows = all(`SELECT ${SUMMARY_COLS} FROM records r WHERE ${w.sql} ORDER BY ${order} LIMIT ? OFFSET ?`,
-    ...w.params, PAGE_SIZE, (page - 1) * PAGE_SIZE).map(toSummary);
+    ...w.params, pageSize, (page - 1) * pageSize).map(toSummary);
 
   // Per-row chips: every continuity and status the record carries (in this view).
   const ids = rows.map((r) => r.id);
@@ -240,7 +240,7 @@ export function browse(f: Filters, view: View) {
   }
   const yr = one(`SELECT min(year_from) AS lo, max(year_to) AS hi FROM records r WHERE ${visibleClause(view)}`)!;
   return {
-    total, page, pageSize: PAGE_SIZE, counts, years: { lo: yr.lo as number, hi: yr.hi as number },
+    total, page, pageSize, counts, years: { lo: yr.lo as number, hi: yr.hi as number },
     rows: rows.map((r) => ({ ...r, chips: chips.get(r.id) ?? { status: [r.status], continuity: [] } }))
   };
 }
@@ -273,4 +273,14 @@ export function citedBy(sourceId: string, view: View): Summary[] {
 /** Does the record exist at all (used to tell "hidden" from "missing" in the GM view only). */
 export function exists(id: string): boolean {
   return !!one('SELECT 1 AS x FROM records WHERE id = ?', id);
+}
+
+/** Title or alias -> visible records, plus the disambiguation page if the term has one. */
+export function resolveTitle(title: string, view: View) {
+  const key = title.normalize('NFKC').toLocaleLowerCase();
+  const matches = all(`SELECT DISTINCT ${SUMMARY_COLS} FROM aliases a JOIN records r ON r.id = a.record_id
+                       WHERE a.alias = ? AND ${visibleClause(view)} ORDER BY r.sort_title`, key).map(toSummary);
+  const dis = meta().disambiguation[key];
+  const disambiguation = dis && titles([dis], view).has(dis) ? dis : null;
+  return { matches, disambiguation };
 }

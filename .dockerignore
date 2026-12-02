@@ -1,0 +1,10 @@
+# Only app/, design/tokens.css, requirements.txt and docker/ go into the image.
+# The records are mounted at run time, never baked in.
+*
+!app/
+!design/tokens.css
+!requirements.txt
+!docker/
+app/node_modules/
+app/build/
+app/.svelte-kit/
